@@ -1,0 +1,86 @@
+# The brain in the cloud. Runs the Apify + trend scripts on GitHub's computers with the APIFY_TOKEN repo secret,
+# so nothing waits on Shadab's PC or on the Antigravity model.
+# - twice a day: trends + the insider-news radar + Shadab's own latest LinkedIn posts
+# - Mondays (morning run): also the watchlist on LinkedIn and X, then rank (what works, by lift)
+# - any time: Brain pushes jobs/run.json with a "tasks" list (see jobs/README.md)
+# Results: data/trends.md, data/trends.json, data/winners.md, data/brain-log.md on main.
+# Raw scrapes: the brain-data branch (one commit, replaced every run, so the repo stays small).
+name: brain
+on:
+  schedule:
+    - cron: "0 1 * * *"
+    - cron: "0 13 * * *"
+  push:
+    branches: [main]
+    paths: ["jobs/run.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: brain
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: pick the tasks
+        id: t
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            TASKS=$(node -e 'const j=require("./jobs/run.json");console.log((j.tasks||[]).join(" "))')
+          elif [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" = "01" ]; then
+            TASKS="scrape:linkedin:all scrape:x:all rank trends-social"
+          else
+            TASKS="scrape:linkedin:me trends-social"
+          fi
+          echo "tasks=$TASKS" >> "$GITHUB_OUTPUT"
+          echo "tasks: $TASKS"
+      - name: bring back earlier raw scrapes
+        run: |
+          mkdir -p data/raw
+          if git fetch -q origin brain-data; then git archive origin/brain-data | tar -x -C data/raw; fi
+          ls data/raw | tail -n 5 || true
+      - name: run
+        run: |
+          LOG=data/brain-log.md
+          echo "# brain log, $(date -u +'%Y-%m-%d %H:%M') UTC (${{ github.event_name }})" > $LOG
+          if [ -z "$APIFY_TOKEN" ]; then echo "WARNING: no APIFY_TOKEN secret. Add it in Settings, Secrets and variables, Actions. Free sources only." >> $LOG; fi
+          for t in ${{ steps.t.outputs.tasks }}; do
+            case "$t" in
+              trends) cmd="node scripts/trends.mjs" ;;
+              trends-social) if [ -n "$APIFY_TOKEN" ]; then cmd="node scripts/trends.mjs --social"; else cmd="node scripts/trends.mjs"; fi ;;
+              scrape:*) IFS=: read -r _ net who max <<< "$t"; cmd="node scripts/scrape.mjs $net $who $max" ;;
+              rank) cmd="node scripts/rank.mjs" ;;
+              *) echo "- skipped unknown task: $t" >> $LOG; continue ;;
+            esac
+            echo "" >> $LOG; echo "## $t" >> $LOG; echo '```' >> $LOG
+            if out=$($cmd 2>&1); then echo "$out" | tail -n 20 >> $LOG; else echo "FAILED"; echo "FAILED" >> $LOG; echo "$out" | tail -n 20 >> $LOG; fi
+            echo '```' >> $LOG
+          done
+          cat $LOG
+      - name: save the raw scrapes to brain-data
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ls data/raw/*.json >/dev/null 2>&1 || exit 0
+          ls data/raw/*.json | sort | head -n -60 | xargs -r rm
+          D=$(mktemp -d); cp data/raw/*.json "$D"/; cd "$D"
+          git init -q; git checkout -q -b brain-data; git add -A
+          git -c user.name=brain-bot -c user.email=brain-bot@users.noreply.github.com commit -qm "raw scrapes $(date -u +%F_%H%M)"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" brain-data
+      - name: save the results to main
+        run: |
+          git config user.name brain-bot; git config user.email brain-bot@users.noreply.github.com
+          for f in data/trends.md data/trends.json data/winners.md data/posts.json data/brain-log.md data/corpus; do if [ -e "$f" ]; then git add "$f"; fi; done
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -qm "brain: ${{ steps.t.outputs.tasks }}"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
