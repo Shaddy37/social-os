@@ -13,6 +13,7 @@ from coming back too soon. 3 variants per post = 3 different worlds.
 | receipt | a till receipt with totals, a stamp, ticket stubs | catalogue, cost, ranked | list | print |
 | split | messy side jiggles, calm side ticks (r10 Charlie) | compare | compare | chaos-calm |
 | circuit | harness hub + 6 wired cards, pixel invader, SAVE THE MAP (Charlie's graphic for Shadab) | system, steps, catalogue | six, four | pulse-type |
+| claudecode | a real Claude Code CLI: welcome box, prompt typed in the input box, ⏺ tool calls, todos tick off | steps, system, catalogue | session | type-run |
 
 Files:
 - `WORLDS.json` the catalogue: label, shapes, structures, motions, every slot limit (check.mjs enforces them)
@@ -21,7 +22,7 @@ Files:
 
 ## How variety stays high
 
-- **Many worlds.** 7 today. `WISHLIST.md` lists 50+ more, the road to 500+ looks. Every new world multiplies the looks.
+- **Many worlds.** 8 today. `WISHLIST.md` lists 50+ more, the road to 500+ looks. Every new world multiplies the looks.
 - **Structures inside worlds.** The terminal alone is a grouped list, a `tree`, or a ranking with block bars.
 - **The repeat guard** (`brand/rules.json` freshness): no world from the last N graphic posts (N = half the kit, max 10), no structure from the last 2, never the same motion twice in a row.
 - **Two themes**, alternating daily, and per-post section colours.

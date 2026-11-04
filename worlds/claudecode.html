@@ -1,0 +1,98 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<!-- CLAUDECODE: a Claude Code CLI session. Welcome box, the prompt is typed into the input box, then the transcript
+     prints: ⏺ tool calls, ⎿ results, a todo list that checks itself off, a spinner while it works.
+     structures: session. motion: type-run. Glyphs (⏺ ⎿ ☐ ☒ ✻) are drawn in CSS/SVG so every machine renders them. -->
+<style>
+#cc { position: absolute; left: 32px; right: 32px; top: 262px; height: 838px; background: #141413; border: 1px solid #2B2A27; border-radius: 18px; overflow: hidden; box-shadow: 0 26px 60px -24px rgba(11,18,32,0.55); display: flex; flex-direction: column; }
+body.dark #cc { background: #11110F; box-shadow: 0 0 0 1px #2B2A27; }
+.tbar { height: 46px; flex: 0 0 46px; background: #1E1D1B; border-bottom: 1px solid #2E2D2A; display: flex; align-items: center; padding: 0 16px; position: relative; }
+.tbar .dots { display: flex; gap: 8px; } .tbar .dots i { width: 12px; height: 12px; border-radius: 50%; display: block; }
+.tbar .ttl { position: absolute; left: 0; right: 0; text-align: center; font-family: "JetBrains Mono"; font-size: 13.5px; color: #A3A097; font-weight: 600; }
+.tbar .tab { margin-left: auto; font-family: "JetBrains Mono"; font-size: 12px; color: #A3A097; border: 1px solid #3A3833; border-radius: 6px; padding: 3px 8px; position: relative; }
+#body { flex: 1; display: flex; flex-direction: column; padding: 16px 22px 12px; font-family: "JetBrains Mono", monospace; color: #ECEAE4; min-height: 0; }
+#wel { border: 1.5px solid #D77757; border-radius: 10px; padding: 12px 16px; flex: 0 0 auto; }
+#wel .w1 { display: flex; align-items: center; gap: 10px; font-size: 15.5px; font-weight: 700; color: #FFFFFF; } #wel .w1 img { width: 18px; height: 18px; }
+#wel .w2 { margin-top: 6px; font-size: 13.5px; color: #8E8B82; padding-left: 28px; white-space: nowrap; overflow: hidden; }
+#tx { flex: 1; min-height: 0; overflow: hidden; padding-top: 12px; }
+.ln { display: flex; align-items: center; gap: 10px; white-space: nowrap; font-size: 14.5px; }
+.ln .t { flex: 1; min-width: 0; overflow: hidden; } .ln b { color: #FFFFFF; font-weight: 800; }
+.usr { background: #2A2926; border-radius: 6px; padding: 0 10px; color: #CFCBC2; margin-bottom: 6px; } .usr .gt { color: #8E8B82; font-weight: 700; }
+.dot { width: 9px; height: 9px; border-radius: 50%; flex: 0 0 9px; margin: 0 2px 0 3px; }
+.hd .t { color: #ECEAE4; } .sb { color: #A3A097; padding-left: 4px; } .sb .t { color: #A3A097; }
+.elb { width: 12px; height: 12px; flex: 0 0 12px; margin: -10px 4px 0 6px; border-left: 1.5px solid #6E6B63; border-bottom: 1.5px solid #6E6B63; } .sp { width: 12px; flex: 0 0 12px; margin: 0 4px 0 6px; }
+.box { width: 14px; height: 14px; flex: 0 0 14px; border: 1.5px solid #8E8B82; border-radius: 2px; position: relative; } .box svg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+.td .t { color: #CFCBC2; } .td.now .t { color: #FFFFFF; font-weight: 800; } .td.now .box { border-color: #FFFFFF; }
+.td.done .box { border-color: #4EBA65; background: #4EBA6522; } .td.done .box svg { opacity: 1; } .td.done .t { color: #B9B5AC; }
+.res .t { color: #FFFFFF; font-weight: 700; }
+#spin { flex: 0 0 28px; display: flex; align-items: center; gap: 10px; font-size: 14.5px; color: #D77757; font-weight: 700; } #spin img { width: 15px; height: 15px; } #spin .dim { color: #8E8B82; font-weight: 500; }
+#inp { flex: 0 0 50px; border: 1.5px solid #4A4842; border-radius: 10px; display: flex; align-items: center; gap: 10px; padding: 0 16px; font-size: 15.5px; } #inp .gt { color: #ECEAE4; font-weight: 700; } #typed { color: #FFFFFF; font-weight: 600; }
+.cur { display: inline-block; width: 9px; height: 19px; background: #ECEAE4; vertical-align: middle; margin-left: -6px; }
+#hint { flex: 0 0 24px; display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; color: #8E8B82; padding: 2px 6px 0; }
+#proof { position: absolute; left: 32px; right: 32px; top: 1118px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+.pc { background: var(--win); border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; } .pc .big { font-size: 34px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; } .pc .lb { margin-top: 5px; font-size: 14.5px; color: var(--muted); font-weight: 500; white-space: nowrap; overflow: hidden; }
+footer { position: absolute; left: 44px; right: 44px; top: 1262px; display: flex; align-items: center; justify-content: space-between; gap: 24px; } .src { font-size: 15px; color: var(--muted); font-weight: 500; line-height: 1.35; max-width: 700px; }
+</style></head><body>
+<div id="stage"><div id="orb"></div><div id="hdr"></div>
+<div id="cc"><div class="tbar"><div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div><div class="ttl" id="ttl"></div><div class="tab">claude</div></div>
+ <div id="body">
+  <div id="wel"><div class="w1"><img id="spark1"><span>Welcome to Claude Code!</span></div><div class="w2">/help for help, /status for your current setup</div><div class="w2" data-fit data-slot="window.cwd" id="cwd"></div></div>
+  <div id="tx"></div>
+  <div id="spin"><img id="spark2"><span id="spt" data-fit data-slot="window.spinner"></span><span class="dim">(esc to interrupt)</span></div>
+  <div id="inp"><span class="gt">&gt;</span><span id="typed"></span><span class="cur" id="icur"></span></div>
+  <div id="hint"><span>? for shortcuts</span><span id="hr" data-fit data-slot="window.hint"></span></div>
+ </div></div>
+<div id="proof"></div>
+<footer><div class="src" data-maxlines="2" data-slot="source" id="src"></div><div class="cta" id="cta"></div></footer></div>
+<script src="lib.js"></script>
+<script>
+const { S, esc, md, header, tick, ease, smooth, A, col } = L;
+document.getElementById("hdr").outerHTML = header();
+const W = S.window || {}; const GREEN = "#4EBA65", WHITE = "#ECEAE4";
+document.getElementById("ttl").textContent = W.title || "claude · ~/app";
+document.getElementById("cwd").textContent = "cwd: " + (W.cwd || "~/app");
+document.getElementById("spt").textContent = W.spinner || "Working…";
+document.getElementById("hr").textContent = W.hint || "";
+["spark1", "spark2"].forEach(id => document.getElementById(id).src = A + "logos/claude.svg");
+const X = `<svg viewBox="0 0 14 14"><path d="M3.5 3.5l7 7M10.5 3.5l-7 7" stroke="${GREEN}" stroke-width="1.8" stroke-linecap="round"/></svg>`;
+// build the transcript as lines
+const L2 = []; L2.push({ k: "usr", html: `<span class="gt">&gt;</span><span class="t" data-fit data-slot="window.prompt">${esc(W.prompt || "")}</span>` });
+const blocks = (S.blocks || []).slice(0, 6);
+blocks.forEach((b, bi) => {
+  const isTodo = Array.isArray(b.todos) && b.todos.length; const head = b.tool ? `<b>${esc(b.tool)}</b>(${esc(b.arg || "")})` : isTodo ? `<b>${esc(b.title || "Update Todos")}</b>` : md(b.say || "");
+  L2.push({ k: "hd", block: bi, gap: bi > 0, color: b.tool || isTodo ? GREEN : WHITE, html: `<span class="t" data-fit data-slot="blocks.head">${head}</span>` });
+  (b.lines || []).slice(0, 3).forEach((s, i) => L2.push({ k: "sb", block: bi, html: `${i === 0 ? '<span class="elb"></span>' : '<span class="sp"></span>'}<span class="t" data-fit data-slot="blocks.lines">${md(s)}</span>` }));
+  if (isTodo) b.todos.slice(0, 10).forEach((s, i) => L2.push({ k: "td", block: bi, todo: i, html: `${i === 0 && !(b.lines || []).length ? '<span class="elb"></span>' : '<span class="sp"></span>'}<span class="box">${X}</span><span class="t" data-fit data-slot="blocks.todos">${md(s)}</span>` }));
+});
+if (S.result) L2.push({ k: "res", gap: true, color: WHITE, html: `<span class="t" data-fit data-slot="result">${md(S.result)}</span>` });
+const tx = document.getElementById("tx");
+const proofOn = (S.proof || []).length > 0; if (!proofOn) { document.getElementById("proof").style.display = "none"; document.getElementById("cc").style.height = "960px"; }
+tx.innerHTML = L2.map((l, i) => `<div class="ln ${l.k}${l.k === "td" ? " td" : ""}" id="x${i}" style="${l.gap ? "margin-top:8px;" : ""}">${l.color ? `<i class="dot" style="background:${l.color}"></i>` : ""}${l.html}</div>`).join("");
+// line height: fill the space we have, never more than 30px
+const avail = tx.clientHeight - 12 - 6 - L2.filter(l => l.gap).length * 8; const LH = Math.max(20, Math.min(30, Math.floor(avail / L2.length)));
+L2.forEach((l, i) => document.getElementById("x" + i).style.height = LH + "px"); if (LH < 23) tx.querySelectorAll(".ln").forEach(e => e.style.fontSize = "13.5px");
+document.getElementById("proof").innerHTML = (S.proof || []).slice(0, 3).map(p => `<div class="pc"><div class="big" style="color:${col(p.color)}">${md(p.big)}</div><div class="lb" data-fit data-slot="proof.label">${md(p.label)}</div></div>`).join("");
+document.getElementById("src").innerHTML = md(S.source); document.getElementById("cta").textContent = S.cta || "";
+// timeline: type the prompt, submit, then the transcript runs. Todos tick off one by one.
+const P = W.prompt || ""; const typeS = 0.55, typeE = typeS + P.length * 0.045, submit = typeE + 0.35;
+const T = []; const TD = []; let t = submit;
+L2.forEach((l, i) => { if (l.k === "usr") { T[i] = t; t += 0.3; return; }
+  if (l.k === "td") { const prev = L2[i - 1]; if (prev.k !== "td") TD.push({ first: i, n: 0 }); TD[TD.length - 1].n++; T[i] = t; t += 0.07; const next = L2[i + 1];
+    if (!next || next.k !== "td") { const g = TD[TD.length - 1]; const dur = Math.min(0.32, 2.9 / g.n); g.s = t + 0.2; g.dur = dur; t = g.s + g.n * dur + 0.15; } return; }
+  T[i] = t; t += l.k === "hd" || l.k === "res" ? 0.32 : 0.12; });
+let endT = t; const LIMIT = 8.4; if (endT > LIMIT) { const k = (LIMIT - submit) / (endT - submit); T.forEach((v, i) => T[i] = submit + (v - submit) * k); TD.forEach(g => { g.s = submit + (g.s - submit) * k; g.dur *= k; }); endT = LIMIT; }
+const finish = T[L2.length - 1] ?? endT;
+window.DURATION = 10;
+window.at = time => { tick(ease(time / 0.9)); const fade = 1 - smooth((time - 9.55) / 0.4);
+  document.getElementById("wel").style.opacity = (smooth((time - 0.1) / 0.3) * fade).toFixed(3);
+  const typing = time < submit; const k = Math.max(0, Math.min(1, (time - typeS) / (typeE - typeS)));
+  document.getElementById("typed").textContent = typing ? P.slice(0, Math.round(k * P.length)) : "";
+  const blink = Math.abs(time - (window.FINAL || 0)) < 0.25 || Math.floor(time * 2) % 2 === 0 ? 1 : 0; document.getElementById("icur").style.opacity = ((time > typeS && time < typeE) ? 1 : blink) * fade;
+  ["inp", "hint"].forEach(id => document.getElementById(id).style.opacity = (smooth((time - 0.2) / 0.3) * fade).toFixed(3));
+  L2.forEach((l, i) => { const el = document.getElementById("x" + i); const a = smooth((time - T[i]) / 0.15); el.style.opacity = (a * fade).toFixed(3); el.style.transform = `translateY(${(4 * (1 - a)).toFixed(2)}px)`;
+    if (l.k === "td") { const g = TD.find(g => i >= g.first && i < g.first + g.n); const j = i - g.first; const s0 = g.s + j * g.dur;
+      el.classList.toggle("done", time >= s0 + g.dur * 0.85); el.classList.toggle("now", time >= s0 && time < s0 + g.dur * 0.85); } });
+  const working = time > submit + 0.2 && time < finish; const sp = document.getElementById("spin");
+  sp.style.opacity = (working ? 1 : 0) * fade; document.getElementById("spark2").style.opacity = (0.55 + 0.45 * Math.sin(time * 9)).toFixed(3);
+};
+window.FINAL = Math.min(9.2, Math.max(endT + 0.5, 8.6)); window.at(0);
+</script></body></html>

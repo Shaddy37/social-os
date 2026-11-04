@@ -1,0 +1,52 @@
+{
+  "_help": "CLAUDECODE. A Claude Code CLI session. window.prompt is typed into the input box, then blocks print in order. A block is ONE of: tool+arg (green dot, e.g. Skill(unslop)), say (white dot, plain sentence), title+todos (a todo list that checks itself off). lines = the ⎿ results under it (0 to 3). Never invent file names, line counts or results: only what the source says. Copy examples/_gold/claudecode.json.",
+  "world": "claudecode",
+  "theme": "<<FILL: from post.json>>",
+  "structure": "session",
+  "motion": "type-run",
+  "headline": "<<FILL: line 1\nline 2 with [[accent]]>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "window": {
+    "title": "claude · ~/<<FILL: folder>>",
+    "cwd": "~/<<FILL: folder>>",
+    "prompt": "<<FILL: the exact prompt or /command>>",
+    "spinner": "<<FILL: 1 word…>>",
+    "hint": "<<FILL or empty>>"
+  },
+  "blocks": [
+    {
+      "tool": "<<FILL: Skill, Read, Bash...>>",
+      "arg": "<<FILL>>",
+      "lines": [
+        "<<FILL>>"
+      ]
+    },
+    {
+      "say": "<<FILL: **Label:** sentence>>",
+      "lines": [
+        "<<FILL>>"
+      ]
+    },
+    {
+      "title": "Update Todos",
+      "todos": [
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>"
+      ]
+    }
+  ],
+  "result": "<<FILL: the final line, bold the payoff>>",
+  "proof": [
+    {
+      "big": "<<FILL>>",
+      "label": "<<FILL>>",
+      "color": "violet"
+    }
+  ],
+  "source": "<<FILL>>",
+  "cta": "DM me BUILD"
+}

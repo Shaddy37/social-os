@@ -347,5 +347,58 @@
       "cta": 18,
       "handle": 32
     }
+  },
+  "claudecode": {
+    "label": "Claude Code session",
+    "look": "a real Claude Code CLI: orange welcome box, the prompt typed into the input box, ⏺ tool calls with ⎿ results, a todo list that checks itself off, a spinner while it works",
+    "inspired_by": "Shadab's own Claude Code sessions (he asked for the real CLI look, Nov 4 2026)",
+    "shapes": [
+      "steps",
+      "system",
+      "catalogue"
+    ],
+    "structures": [
+      "session"
+    ],
+    "motions": [
+      "type-run"
+    ],
+    "limits": {
+      "headline_line": 26,
+      "sub.bold": 40,
+      "sub.rest": 30,
+      "window.title": 40,
+      "window.cwd": 34,
+      "window.prompt": 44,
+      "window.spinner": 22,
+      "window.hint": 28,
+      "blocks": [
+        3,
+        6
+      ],
+      "blocks[].tool": 12,
+      "blocks[].arg": 30,
+      "blocks[].say": 60,
+      "blocks[].title": 20,
+      "blocks[].lines": [
+        0,
+        3
+      ],
+      "blocks[].lines[]": 62,
+      "blocks[].todos": [
+        0,
+        10
+      ],
+      "blocks[].todos[]": 44,
+      "result": 62,
+      "proof": [
+        0,
+        3
+      ],
+      "proof[].big": 8,
+      "proof[].label": 34,
+      "source": 100,
+      "cta": 20
+    }
   }
 }

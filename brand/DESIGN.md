@@ -23,3 +23,4 @@ Newest first.
 | 2026-11-03 | Templates are HTML filled from JSON, rendered by Playwright | a weak model can fill JSON reliably; it cannot design reliably |
 | 2026-11-03 | The model never judges; check.mjs prints PASS/FAIL + FIX | Flash agrees with itself. Scripts do not |
 | 2026-11-04 | Every topic comes from `npm run trends`; /idea topic test 7/10; check fails a post with no trend or one older than 4 days | Shadab: "best trending topics always". His 4 biggest posts (79k, 72k, 53k, 51k) were all Claude Code in March 2026, at the peak of that wave. Documents kept going May to July and flopped, so timing on a hot topic was the lever, not format |
+| 2026-11-04 | New world: claudecode (Claude Code CLI session, todos tick off one by one) | Shadab asked for the real Claude Code look on the terminal variant. Glyphs drawn in CSS/SVG so Windows renders them. Source line says "Mock session" because it is one |

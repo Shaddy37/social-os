@@ -1,0 +1,80 @@
+{
+  "world": "claudecode",
+  "theme": "light",
+  "structure": "session",
+  "motion": "type-run",
+  "headline": "How to Unslop Your UI\nwith [[1 Claude Skill]]",
+  "sub": {
+    "bold": "9 passes, in this order.",
+    "rest": "Like a designer's redline."
+  },
+  "window": {
+    "title": "claude · ~/vibecoded-app",
+    "cwd": "~/vibecoded-app",
+    "prompt": "/unslop this dashboard",
+    "spinner": "Unslopping…",
+    "hint": "skill: unslop"
+  },
+  "blocks": [
+    {
+      "tool": "Skill",
+      "arg": "unslop",
+      "lines": [
+        "Audits first, proposes a direction, then edits"
+      ]
+    },
+    {
+      "say": "**Audit:** every tell, with where it lives",
+      "lines": [
+        "purple gradients · glows · emoji labels",
+        "shouty copy · uneven spacing"
+      ]
+    },
+    {
+      "say": "**Direction:** taken from your product, not a preset",
+      "lines": [
+        "character, world, 1 or 2 colour moments, 1 signature detail"
+      ]
+    },
+    {
+      "title": "Update Todos",
+      "todos": [
+        "Spacing: uneven gaps go first",
+        "Colour: only 1 or 2 moments",
+        "Icons: no emoji labels",
+        "Copy: no shouting",
+        "Type: its own character",
+        "Layout: redline review",
+        "Details: the signature detail",
+        "Visuals: your product, not a blob",
+        "Motion: always last"
+      ]
+    },
+    {
+      "say": "**Story video:** square, under 10 s, ready to post",
+      "lines": [
+        "needs Playwright and ffmpeg"
+      ]
+    }
+  ],
+  "result": "Unslopped in 9 passes. Already good? **It tells you so.**",
+  "proof": [
+    {
+      "big": "7,690",
+      "label": "GitHub stars in **6 days**",
+      "color": "violet"
+    },
+    {
+      "big": "9",
+      "label": "passes, **spacing to motion**",
+      "color": "blue"
+    },
+    {
+      "big": "<10s",
+      "label": "story video, **ready to post**",
+      "color": "green"
+    }
+  ],
+  "source": "**Stars read 04/11/2026** (GitHub API). Mock session: steps as the unslop README lists them.",
+  "cta": "DM me BUILD"
+}

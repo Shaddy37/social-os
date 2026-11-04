@@ -8,8 +8,8 @@ hero: the 9 passes in order, spacing first, motion last
 
 A: world=split structure=compare motion=chaos-calm
    why: the slop it hunts jiggles on the left, the calm unslopped side ticks on the right. The motion IS the skill
-B: world=terminal structure=list motion=typewriter
-   why: /unslop this dashboard typed once, then the audit and the 9 passes print in order, like a real session
+B: world=claudecode structure=session motion=type-run
+   why: the real Claude Code CLI: /unslop typed into the input box, then the audit, the direction and a todo list of the 9 passes checking itself off
 C: world=circuit structure=six motion=pulse-type
    why: the whole skill as a map: audit, direction, passes, visuals, video, install wired to one hub. Save-worthy
 ## Menu (written by npm run design. Do not edit below this line)
