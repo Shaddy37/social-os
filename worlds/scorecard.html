@@ -1,39 +1,51 @@
 <!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
-<!-- SCORECARD: a boxing "tale of the tape". Two corners (A vs B), stat rows with the winning side lit, the rounds tally
-     counts itself from the rows, and a WINNER stamp lands on the side with more rounds (DRAW if level).
-     structure: tape. motion: stamp. Use for: A vs B, model vs model, tool vs tool. Each corner owns one colour. -->
+<!-- SCORECARD: a boxing "tale of the tape", packed. Two corner cards (logo, name, maker, what it is, the install line,
+     where it runs). 6 to 8 stat rows: a label with a one-line "why it matters", both values, and live bars that grow out
+     from the centre on numeric rows (av / bv). The rounds tally counts itself, a WINNER stamp lands in the tally strip,
+     then 3 judge cards say who should pick which. structure: tape. motion: stamp. Use for: A vs B, model vs model. -->
 <style>
-#sc { position: absolute; left: 44px; right: 44px; top: 280px; height: 868px; background: var(--win); border: 1.5px solid var(--line); border-radius: 22px; overflow: hidden; }
-.sc-corners { position: relative; height: 184px; display: flex; border-bottom: 1px solid var(--line); }
-.sc-c { position: relative; flex: 1; padding: 26px 30px 0; }
+#sc { position: absolute; left: 44px; right: 44px; top: 278px; height: 958px; background: var(--win); border: 1.5px solid var(--line); border-radius: 22px; overflow: hidden; display: flex; flex-direction: column; }
+.sc-corners { position: relative; height: 252px; flex: 0 0 252px; display: flex; border-bottom: 1px solid var(--line); }
+.sc-c { position: relative; flex: 1; padding: 24px 28px 0; min-width: 0; }
 .sc-c .sc-band { position: absolute; left: 0; right: 0; top: 0; height: 7px; }
-.sc-c.b { text-align: right; } .sc-c.b .sc-id { flex-direction: row-reverse; }
+.sc-c.b { text-align: right; } .sc-c.b .sc-id { flex-direction: row-reverse; } .sc-c.b .sc-chips { justify-content: flex-end; }
 .sc-tag { font-family: "JetBrains Mono"; font-size: 12px; font-weight: 800; letter-spacing: 0.16em; }
-.sc-id { display: flex; align-items: center; gap: 18px; margin-top: 16px; }
-.sc-id .logo { width: 84px; height: 84px; flex-basis: 84px; border-radius: 20px; } .sc-id .logo img { width: 48px; height: 48px; } .sc-id .logo .m { font-size: 30px; }
-.sc-nm { font-size: 36px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.2; white-space: nowrap; overflow: hidden; max-width: 290px; }
-.sc-by { font-size: 16px; color: var(--muted); font-weight: 500; margin-top: 6px; white-space: nowrap; overflow: hidden; max-width: 290px; }
-#sc-vs { position: absolute; left: 50%; top: 96px; transform: translate(-50%, -50%); width: 74px; height: 74px; border-radius: 50%; background: var(--strip); color: #fff; display: grid; place-items: center; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; z-index: 3; box-shadow: 0 0 0 7px var(--win); }
-#sc-rows { position: absolute; left: 0; right: 0; top: 184px; bottom: 132px; display: flex; flex-direction: column; }
-.sc-r { position: relative; flex: 1; display: grid; grid-template-columns: 1fr 250px 1fr; align-items: center; border-bottom: 1px solid var(--line); }
-.sc-r:last-child { border-bottom: 0; }
-.sc-lb { text-align: center; font-family: "JetBrains Mono"; font-size: 13px; font-weight: 800; letter-spacing: 0.12em; color: var(--muted); white-space: nowrap; overflow: hidden; }
-.sc-v { font-size: 25px; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; overflow: hidden; color: var(--body); display: flex; align-items: center; gap: 10px; }
-.sc-v.a { justify-content: flex-end; padding-right: 8px; } .sc-v.b { justify-content: flex-start; padding-left: 8px; }
-.sc-v .sc-pill { border-radius: 10px; padding: 6px 12px; }
-.sc-v .sc-win { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; flex: 0 0 22px; opacity: 0; } .sc-v .sc-win svg { width: 12px; height: 12px; }
-.sc-adv { position: absolute; bottom: -1px; height: 3px; width: 0; }
-#sc-tally { position: absolute; left: 0; right: 0; bottom: 0; height: 132px; border-top: 1.5px solid var(--line); background: var(--side); display: grid; grid-template-columns: 1fr 250px 1fr; align-items: center; }
-#sc-tally .sc-n { font-size: 76px; font-weight: 700; letter-spacing: -0.04em; line-height: 1; } #sc-tally .sc-n.a { text-align: right; padding-right: 36px; } #sc-tally .sc-n.b { padding-left: 36px; }
+.sc-id { display: flex; align-items: center; gap: 16px; margin-top: 12px; }
+.sc-id .logo { width: 72px; height: 72px; flex-basis: 72px; border-radius: 18px; } .sc-id .logo img { width: 42px; height: 42px; } .sc-id .logo .m { font-size: 26px; }
+.sc-nm { font-size: 34px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.2; white-space: nowrap; overflow: hidden; max-width: 300px; }
+.sc-by { font-size: 15.5px; color: var(--muted); font-weight: 500; margin-top: 2px; white-space: nowrap; overflow: hidden; max-width: 300px; }
+.sc-line { font-size: 16px; color: var(--body); font-weight: 500; margin-top: 14px; white-space: nowrap; overflow: hidden; }
+.sc-inst { display: inline-flex; align-items: center; gap: 8px; margin-top: 10px; max-width: 100%; font-family: "JetBrains Mono"; font-size: 12.5px; font-weight: 600; color: var(--body); background: var(--side); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; white-space: nowrap; overflow: hidden; }
+.sc-inst i { font-style: normal; color: var(--muted); }
+.sc-chips { display: flex; gap: 6px; margin-top: 10px; flex-wrap: nowrap; overflow: hidden; } .sc-chip { font-family: "JetBrains Mono"; font-size: 11.5px; font-weight: 700; border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+#sc-vs { position: absolute; left: 50%; top: 104px; transform: translate(-50%, -50%); width: 70px; height: 70px; border-radius: 50%; background: var(--strip); color: #fff; display: grid; place-items: center; font-size: 23px; font-weight: 700; letter-spacing: -0.02em; z-index: 3; box-shadow: 0 0 0 7px var(--win); }
+#sc-rows { position: relative; flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.sc-r { position: relative; flex: 1; display: grid; grid-template-columns: 1fr 236px 1fr; align-items: center; border-bottom: 1px solid var(--line); min-height: 0; }
+.sc-mid { text-align: center; min-width: 0; padding: 0 8px; }
+.sc-lb { font-family: "JetBrains Mono"; font-size: 13px; font-weight: 800; letter-spacing: 0.12em; color: var(--ink); white-space: nowrap; overflow: hidden; }
+.sc-note { font-size: 12.5px; color: var(--muted); font-weight: 500; margin-top: 3px; white-space: nowrap; overflow: hidden; }
+.sc-side { position: relative; height: 100%; display: flex; align-items: center; min-width: 0; }
+.sc-side.a { justify-content: flex-end; padding-right: 10px; } .sc-side.b { justify-content: flex-start; padding-left: 10px; }
+.sc-trk { position: absolute; top: 50%; height: 34px; transform: translateY(-50%); border-radius: 9px; width: 0; }
+.sc-side.a .sc-trk { right: 6px; } .sc-side.b .sc-trk { left: 6px; }
+.sc-v { position: relative; font-size: 23px; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; overflow: hidden; color: var(--body); display: flex; align-items: center; gap: 9px; padding: 0 10px; }
+.sc-v.w { color: var(--ink); }
+.sc-win { width: 21px; height: 21px; border-radius: 50%; display: grid; place-items: center; flex: 0 0 21px; opacity: 0; } .sc-win svg { width: 11px; height: 11px; }
+#sc-tally { position: relative; height: 92px; flex: 0 0 92px; border-top: 1.5px solid var(--line); background: var(--side); display: grid; grid-template-columns: 1fr 236px 1fr; align-items: center; }
+#sc-tally .sc-n { font-size: 62px; font-weight: 700; letter-spacing: -0.04em; line-height: 1; } #sc-tally .sc-n.a { text-align: right; padding-right: 30px; } #sc-tally .sc-n.b { padding-left: 30px; }
 #sc-tally .sc-tl { text-align: center; font-family: "JetBrains Mono"; font-size: 13px; font-weight: 800; letter-spacing: 0.16em; color: var(--muted); }
-#sc-stamp { position: absolute; bottom: 31px; padding: 10px 20px; border: 5px solid; border-radius: 12px; font-family: "JetBrains Mono"; font-size: 34px; font-weight: 800; letter-spacing: 0.14em; background: var(--win); opacity: 0; z-index: 6; white-space: nowrap; }
-#verdict { position: absolute; left: 44px; right: 44px; top: 1172px; font-size: 23px; font-weight: 500; color: var(--body); letter-spacing: -0.015em; white-space: nowrap; overflow: hidden; }
-#verdict b { color: var(--ink); }
-footer { position: absolute; left: 44px; right: 44px; top: 1250px; display: flex; align-items: center; justify-content: space-between; gap: 24px; } .src { font-size: 15px; color: var(--muted); font-weight: 500; line-height: 1.35; max-width: 700px; }
+#sc-stamp { position: absolute; top: 50%; padding: 7px 16px; border: 4px solid; border-radius: 10px; font-family: "JetBrains Mono"; font-size: 28px; font-weight: 800; letter-spacing: 0.14em; background: var(--win); opacity: 0; z-index: 6; white-space: nowrap; }
+#sc-judges { height: 138px; flex: 0 0 138px; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1fr 1fr; }
+.sc-j { padding: 16px 22px; border-right: 1px solid var(--line); min-width: 0; position: relative; } .sc-j:last-child { border-right: 0; }
+.sc-j .sc-jk { font-family: "JetBrains Mono"; font-size: 11.5px; font-weight: 800; letter-spacing: 0.14em; display: flex; align-items: center; gap: 8px; white-space: nowrap; overflow: hidden; }
+.sc-j .sc-jk img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; }
+.sc-j .sc-jt { font-size: 17px; font-weight: 500; color: var(--body); margin-top: 10px; line-height: 1.38; letter-spacing: -0.01em; }
+.sc-j .sc-jt b { color: var(--ink); }
+.sc-j .sc-bar3 { position: absolute; left: 0; top: 0; bottom: 0; width: 4px; }
+footer { position: absolute; left: 44px; right: 44px; top: 1256px; display: flex; align-items: center; justify-content: space-between; gap: 24px; } .src { font-size: 15px; color: var(--muted); font-weight: 500; line-height: 1.35; max-width: 700px; }
 </style></head><body>
 <div id="stage"><div id="orb"></div><div id="hdr"></div>
-<div id="sc"><div class="sc-corners" id="sc-corners"></div><div id="sc-vs">vs</div><div id="sc-rows"></div><div id="sc-tally"></div><div id="sc-stamp"></div></div>
-<div id="verdict" data-fit data-slot="verdict"></div>
+<div id="sc"><div class="sc-corners" id="sc-corners"></div><div id="sc-vs">vs</div><div id="sc-rows"></div><div id="sc-tally"></div><div id="sc-judges"></div></div>
 <footer><div class="src" data-maxlines="2" data-slot="source" id="src"></div><div class="cta" id="cta"></div></footer></div>
 <script src="lib.js"></script>
 <script>
@@ -41,35 +53,42 @@ const { S, esc, md, header, tick, ease, smooth, logo, col, tint } = L;
 document.getElementById("hdr").outerHTML = header();
 const A = S.a || {}, B = S.b || {}; const ac = A.color || "orange", bc = B.color || "blue";
 const corner = (X, side, c) => `<div class="sc-c ${side}" id="sc-${side}"><div class="sc-band" style="background:${col(c)}"></div><div class="sc-tag" style="color:${col(c)}">${esc(X.tag || (side === "a" ? "RED CORNER" : "BLUE CORNER"))}</div>
-  <div class="sc-id"><div class="logo">${logo(X)}</div><div><div class="sc-nm" data-fit data-slot="${side}.name">${esc(X.name)}</div><div class="sc-by" data-fit data-slot="${side}.by">${md(X.by)}</div></div></div></div>`;
+  <div class="sc-id"><div class="logo">${logo(X)}</div><div style="min-width:0"><div class="sc-nm" data-fit data-slot="${side}.name">${esc(X.name)}</div><div class="sc-by" data-fit data-slot="${side}.by">${md(X.by)}</div></div></div>
+  ${X.line ? `<div class="sc-line" data-fit data-slot="${side}.line">${md(X.line)}</div>` : ""}
+  ${X.install ? `<div class="sc-inst" data-fit data-slot="${side}.install"><i>$</i>${esc(X.install)}</div>` : ""}
+  ${(X.chips || []).length ? `<div class="sc-chips" data-fit data-slot="${side}.chips">${X.chips.slice(0, 4).map(x => `<span class="sc-chip" style="background:${tint(c)};color:${col(c)}">${esc(x)}</span>`).join("")}</div>` : ""}</div>`;
 document.getElementById("sc-corners").innerHTML = corner(A, "a", ac) + corner(B, "b", bc);
 const rows = (S.rows || []).slice(0, 8); const win = r => (r.win === "a" || r.win === "b") ? r.win : "tie";
 const ck = `<svg viewBox="0 0 12 12"><path d="M2.5 6.3 5 8.6 9.6 3.6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-const val = (r, side, c) => { const w = win(r) === side; const dot = `<span class="sc-win" style="background:${col(c)}">${ck}</span>`; const txt = `<span class="sc-pill" style="${w ? `background:${tint(c)};color:${col(c)}` : ""}">${md(r[side])}</span>`;
-  return `<div class="sc-v ${side}" data-fit data-slot="rows.${side}">${side === "a" ? (w ? dot : "") + txt : txt + (w ? dot : "")}</div>`; };
-document.getElementById("sc-rows").innerHTML = rows.map(r => `<div class="sc-r">${val(r, "a", ac)}<div class="sc-lb" data-fit data-slot="rows.label">${esc(r.label)}</div>${val(r, "b", bc)}
-  ${win(r) !== "tie" ? `<i class="sc-adv" data-side="${win(r)}" style="background:${col(win(r) === "a" ? ac : bc)};${win(r) === "a" ? "right:50%" : "left:50%"}"></i>` : ""}</div>`).join("");
+const side = (r, s, c) => { const w = win(r) === s, num = typeof r.av === "number" && typeof r.bv === "number"; const v = s === "a" ? r.av : r.bv, mx = Math.max(r.av || 0, r.bv || 0) || 1;
+  const trk = num ? `<i class="sc-trk" data-w="${(92 * v / mx).toFixed(1)}" style="background:${w ? tint(c) : "var(--side)"};${w ? `box-shadow:inset ${s === "a" ? "-" : ""}4px 0 0 ${col(c)}` : ""}"></i>` : "";
+  const dot = w ? `<span class="sc-win" style="background:${col(c)}">${ck}</span>` : "";
+  const txt = `<span ${w ? `style="color:${col(c)}"` : ""}>${md(r[s])}</span>`;
+  return `<div class="sc-side ${s}">${trk}<div class="sc-v${w ? " w" : ""}" data-fit data-slot="rows.${s}" style="${!num && w ? `background:${tint(c)};border-radius:10px;padding:6px 12px` : ""}">${s === "a" ? dot + txt : txt + dot}</div></div>`; };
+document.getElementById("sc-rows").innerHTML = rows.map(r => `<div class="sc-r">${side(r, "a", ac)}<div class="sc-mid"><div class="sc-lb" data-fit data-slot="rows.label">${esc(r.label)}</div>${r.note ? `<div class="sc-note" data-fit data-slot="rows.note">${md(r.note)}</div>` : ""}</div>${side(r, "b", bc)}</div>`).join("");
 const aw = rows.filter(r => win(r) === "a").length, bw = rows.filter(r => win(r) === "b").length;
-document.getElementById("sc-tally").innerHTML = `<div class="sc-n a" style="color:${col(ac)}" id="na">0</div><div class="sc-tl" data-fit data-slot="tally_label">${esc(S.tally_label || "ROUNDS WON")}</div><div class="sc-n b" style="color:${col(bc)}" id="nb">0</div>`;
+document.getElementById("sc-tally").innerHTML = `<div class="sc-n a" style="color:${col(ac)}" id="na">0</div><div class="sc-tl" data-fit data-slot="tally_label">${esc(S.tally_label || "ROUNDS WON")}</div><div class="sc-n b" style="color:${col(bc)}" id="nb">0</div><div id="sc-stamp"></div>`;
+const JC = [ac, bc, "violet"];
+document.getElementById("sc-judges").innerHTML = (S.judges || []).slice(0, 3).map((j, i) => { const c = j.color || JC[i]; return `<div class="sc-j"><i class="sc-bar3" style="background:${col(c)}"></i><div class="sc-jk" style="color:${col(c)}">${j.me ? `<img src="${L.A}headshot.jpg">` : ""}<span data-fit data-slot="judges.kicker">${esc(j.kicker)}</span></div><div class="sc-jt" data-maxlines="3" data-slot="judges.text">${md(j.text)}</div></div>`; }).join("");
 const st = document.getElementById("sc-stamp"); const champ = aw > bw ? "a" : bw > aw ? "b" : "";
 st.textContent = champ ? (S.stamp || "WINNER") : "DRAW"; const sc = champ ? col(champ === "a" ? ac : bc) : "var(--muted)"; st.style.color = sc; st.style.borderColor = sc;
-document.getElementById("verdict").innerHTML = md(S.verdict); document.getElementById("src").innerHTML = md(S.source); document.getElementById("cta").textContent = S.cta || "";
+document.getElementById("src").innerHTML = md(S.source); document.getElementById("cta").textContent = S.cta || "";
 { const box = document.getElementById("sc").getBoundingClientRect(), sw = st.getBoundingClientRect().width;
-  // in the tally strip, on the winner's side, away from the number (centre of the outer half of that cell)
-  st.style.left = (champ === "a" ? box.width * 0.17 : champ === "b" ? box.width * 0.83 : box.width / 2) - sw / 2 + "px"; if (!champ) st.style.bottom = "auto", st.style.top = "16px"; }
-const ROWS = [...document.querySelectorAll(".sc-r")], CA = document.getElementById("sc-a"), CB = document.getElementById("sc-b");
-const R0 = 1.5, RS = 0.6, STAMP = R0 + rows.length * RS + 0.35;
+  // in the tally strip, on the winner's side, out of the way of the number
+  st.style.left = (champ === "a" ? box.width * 0.15 : champ === "b" ? box.width * 0.85 : box.width / 2) - sw / 2 + "px"; }
+const ROWS = [...document.querySelectorAll(".sc-r")], CA = document.getElementById("sc-a"), CB = document.getElementById("sc-b"), JS = [...document.querySelectorAll(".sc-j")];
+const R0 = 1.3, RS = Math.min(0.55, 4.4 / Math.max(1, rows.length)), STAMP = R0 + rows.length * RS + 0.3, J0 = STAMP + 0.45;
 window.DURATION = 10;
-window.at = t => { tick(ease(t / 0.9)); const fade = 1 - smooth((t - 9.55) / 0.4);
-  const kc = smooth((t - 0.35) / 0.6); CA.style.opacity = (0.15 + 0.85 * kc).toFixed(3); CB.style.opacity = (0.15 + 0.85 * kc).toFixed(3);
-  CA.style.transform = `translateX(${(-40 * (1 - kc)).toFixed(2)}px)`; CB.style.transform = `translateX(${(40 * (1 - kc)).toFixed(2)}px)`;
+window.at = t => { tick(ease(t / 0.9));
+  const kc = smooth((t - 0.3) / 0.6); [CA, CB].forEach((c, i) => { c.style.opacity = (0.12 + 0.88 * kc).toFixed(3); c.style.transform = `translateX(${((i ? 40 : -40) * (1 - kc)).toFixed(2)}px)`; });
   let na = 0, nb = 0;
-  ROWS.forEach((e, i) => { const s = R0 + i * RS, k = smooth((t - s) / 0.3); e.style.opacity = (0.18 + 0.82 * k).toFixed(3); e.style.transform = `translateY(${(10 * (1 - k)).toFixed(2)}px)`;
-    const kw = smooth((t - s - 0.22) / 0.3); e.querySelectorAll(".sc-win").forEach(d => d.style.opacity = kw.toFixed(3));
-    const adv = e.querySelector(".sc-adv"); if (adv) adv.style.width = (46 * kw).toFixed(2) + "%";
-    if (t >= s + 0.3) { if (win(rows[i]) === "a") na++; if (win(rows[i]) === "b") nb++; } });
+  ROWS.forEach((e, i) => { const s = R0 + i * RS, k = smooth((t - s) / 0.3); e.style.opacity = (0.15 + 0.85 * k).toFixed(3); e.style.transform = `translateY(${(8 * (1 - k)).toFixed(2)}px)`;
+    const kb = smooth((t - s - 0.05) / 0.5); e.querySelectorAll(".sc-trk").forEach(b => b.style.width = (b.dataset.w * kb).toFixed(2) + "%");
+    const kw = smooth((t - s - 0.3) / 0.25); e.querySelectorAll(".sc-win").forEach(d => d.style.opacity = kw.toFixed(3));
+    if (t >= s + 0.35) { if (win(rows[i]) === "a") na++; if (win(rows[i]) === "b") nb++; } });
   document.getElementById("na").textContent = na; document.getElementById("nb").textContent = nb;
-  const ks = smooth((t - STAMP) / 0.28); st.style.opacity = (ks * fade + (1 - fade) * ks).toFixed(3); st.style.transform = `translateY(${(-22 * (1 - ks)).toFixed(2)}px) rotate(-8deg)`;
+  const ks = smooth((t - STAMP) / 0.28); st.style.opacity = ks.toFixed(3); st.style.transform = `translateY(calc(-50% + ${(-20 * (1 - ks)).toFixed(2)}px)) rotate(-7deg)`;
+  JS.forEach((e, i) => { const k = smooth((t - J0 - i * 0.18) / 0.35); e.style.opacity = (0.12 + 0.88 * k).toFixed(3); e.style.transform = `translateY(${(10 * (1 - k)).toFixed(2)}px)`; });
 };
-window.FINAL = Math.min(9.2, STAMP + 0.8); window.at(0);
+window.FINAL = Math.min(9.2, J0 + 0.36 + 0.6); window.at(0);
 </script></body></html>
