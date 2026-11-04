@@ -18,8 +18,9 @@
   "reddit": ["ClaudeAI", "ClaudeCode", "ChatGPTCoding", "LocalLLaMA", "OpenAI", "vibecoding"],
   "watch_repos": ["anthropics/claude-code", "openai/codex", "anomalyco/opencode", "NousResearch/hermes-agent", "google-gemini/gemini-cli"],
   "social": {
-    "queries": ["claude code", "codex", "ai agents", "antigravity", "mcp server", "vibe coding"],
+    "queries": ["claude code", "codex", "ai agents", "antigravity", "mcp server", "vibe coding", "anthropic", "claude skills"],
     "linkedin": { "actor": "harvestapi~linkedin-post-search", "input": { "postedLimit": "24h", "sortBy": "relevance", "maxPosts": 25 }, "queries_field": "searchQueries" },
-    "x": { "actor": "apidojo~tweet-scraper", "input": { "sort": "Top", "maxItems": 120 }, "queries_field": "searchTerms" }
+    "x": { "actor": "apidojo~tweet-scraper", "input": { "sort": "Top", "maxItems": 160, "twitterHandles": ["AnthropicAI", "claudeai", "bcherny", "alexalbert__", "OpenAIDevs", "OfficialLoganK"] }, "queries_field": "searchTerms",
+      "_radar": "twitterHandles = the insider-news radar (brand/WINNERS.md W1): Anthropic, Claude, Boris Cherny (built Claude Code), Alex Albert (Claude relations), OpenAI Devs (Codex), Logan Kilpatrick (Gemini, Antigravity). His 2 biggest posts were this kind of news, explained within 48 hours." }
   }
 }
