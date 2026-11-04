@@ -10,10 +10,12 @@ You never decide what looks good on your own. You never grade your own work. You
 ## Start every session with this
 
 ```
+/update          (pulls the newest OS from GitHub: Brain pushes improvements there)
 npm run today
 ```
 
 It prints today's pillar, theme (light or dark), and the ONE next step. Do that step. Nothing else.
+Shadab never types npm or git. You run every command. If he forgets a command, run /help.
 
 ## The daily loop (the /post workflow runs all of it)
 
@@ -35,7 +37,7 @@ It prints today's pillar, theme (light or dark), and the ONE next step. Do that 
 | 14 | /ship | examples/ + calendar/log.json | no |
 | 15 | /result (48 hours later) | data/top10.md | **YES: he gives the numbers** |
 
-## The 16 laws. Break one and the post fails.
+## The 18 laws. Break one and the post fails.
 
 1. **Never invent a number.** Every number goes in `facts.json` with a source and a date first. Numbers 0 to 12 are free.
 2. **Never guess Shadab's story.** If brief.md has an empty answer, ask him. Do not fill it yourself.
@@ -47,12 +49,14 @@ It prints today's pillar, theme (light or dark), and the ONE next step. Do that 
 8. **Never edit** `worlds/`, `scripts/`, `brand/rules.json` or `AGENTS.md` unless Shadab types "edit the system".
 9. **When check prints FIX, do exactly the FIX.** Change only that slot. Render, check again. After 5 loops, stop and show Shadab the FAIL lines.
 10. **Copy before you create.** Before filling a world file, open `examples/_gold/<world>.json` and copy its shape. Change words, never structure.
-11. **No fake images.** Never generate faces, logos or screenshots. Logos come from `npm run logos -- <name>` (svgl.app). No logo found? Use `"mono": "2 letters"`. The only photos of Shadab are in `stickers/photos/` (made once, on his request). Use them as they are.
+11. **No fake images.** Never generate faces, logos or screenshots. Logos come from `npm run logos -- <name>` (svgl.app). No logo found? Use `"mono": "2 letters"`. The only photos of Shadab are in `stickers/photos/`. Use them as they are. New ones only when he asks, with /sticker, and he approves each one.
 12. **You never post and never message anyone.** Shadab posts. You hand him finished files.
 13. **Every topic comes from `data/trends.md`.** Run `npm run trends` first. Never pick a topic from memory, never "a post about X" out of nowhere. check FAILS a post with no trend or a trend older than 4 days.
 14. **A graphic talks like a person.** No meta words on a graphic, ever: "stars read", dates, "GitHub API", "mock", "session", "README", "as the docs list them", "illustration". Shadab calls that slop. Sources and dates live in facts.json only. The footer line is proof in his voice ("Every repo here is one I actually ship with.") or a credit ("Free skill by Damir Sokolovsky."). check FAILS meta words.
 15. **Two comments on every post, and you hand Shadab both in chat.** C1 = "Here's the link 👇" with the full https:// link and how to use it (or, on a trigger post, the comment trigger with `out/trigger.jpg`). C2 = the repost ask with `out/repost.jpg`. C3 is optional. Never leave the link only in a file.
 16. **Every post ships in 4 formats:** LinkedIn, `## X post` (under 250 characters), `## Facebook` (under 250), and `## DM` (the reply when someone sends BUILD). Credit the maker of any tool by name, and on X by their real handle (their GitHub profile lists it).
+17. **Read `brand/REJECTED.md` before every graphic and every caption.** Each entry is a real "no" from Shadab. Never bring one back. When he rejects something new, add the entry there first, then fix the post.
+18. **After any system edit, run `npm run selftest`.** It must print ALL PASS before anything is pushed. It proves check.mjs and the sticker laws still catch every rejection. A FAIL means the edit weakened a judge: undo it.
 
 ## Where everything lives
 
@@ -78,6 +82,8 @@ It prints today's pillar, theme (light or dark), and the ONE next step. Do that 
 | `data/top10.md` | best posts made with this repo, by world / theme / pillar | `npm run result` |
 | `references/` | the target posts Shadab picked, analysed. `references/COMMENTS.md` = what top creators post under their posts | Shadab |
 | `stickers/` | the comment images (repost, comment trigger, follow) + `COPY.md`, the lines that go with them | `npm run sticker` |
+| `references/comments/` | the approved comment images + Shadab's reference. `INDEX.md` says why each one works | Shadab approves, /sticker adds |
+| `brand/REJECTED.md` | everything Shadab already said no to, in his words, and the rule that replaced it | add an entry on every new "no" |
 
 ## Words you will see
 

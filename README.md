@@ -65,17 +65,21 @@ Type **`/post`**. It walks the whole thing and stops when it needs you:
 | `npm run import` | reads your LinkedIn exports in `data/imports/` |
 | `npm run scrape -- linkedin all` | Apify, no-login, your profile + watchlist |
 | `npm run rank` | `data/winners.md`: what works, by lift |
+| `npm run sticker -- --post posts/<folder>` | the 2 comment images this post needs (`out/repost.jpg`, `out/trigger.jpg` on trigger posts) |
+| `npm run sticker -- --lint` | checks every comment image against the sticker laws |
+| `npm run selftest` | tests the judges: proves check still catches everything in brand/REJECTED.md. Run after any system edit |
 | `npm run doctor` | checks the install |
 
 ## Workflows (type these in Antigravity)
 
-`/post` · `/idea` · `/detail` · `/hooks` · `/facts` · `/design` · `/graphic` · `/caption` · `/check` · `/ship` · `/result` · `/onboard` · `/refresh` · `/snap` · `/new-world`
+`/update` · `/help` · `/post` · `/idea` · `/detail` · `/hooks` · `/facts` · `/design` · `/graphic` · `/caption` · `/check` · `/ship` · `/result` · `/onboard` · `/refresh` · `/snap` · `/new-world` · `/sticker`
 
 ## Files to copy in (git can't carry these from ClickUp)
 
 - `brand/assets/headshot.jpg`: your real headshot (from personal-social-system/linkedin-infographic/assets/shadab_official_headshot.jpg)
 - Logos are already in (12 real ones from svgl.app + Nous Research). New ones: `npm run logos -- <name>`.
 - `references/charlie/`, `references/ayan/`, `references/gold/`, `references/mine/`: the reference GIFs (optional, for humans). They come in the zip, git ignores them.
+- `stickers/photos/`, `references/comments/` images and `examples/2026-11-04-unslop/claudecode.png`: they come in the v0.6 zip. Unzip at the repo root, then `git add . && git commit -m "v0.6 images" && git push`.
 - Every `posts/*/out/` folder: renders. Git ignores them. `npm run render -- posts/<folder>` rebuilds them in seconds.
 
 ## Where things live
@@ -84,15 +88,16 @@ Type **`/post`**. It walks the whole thing and stops when it needs you:
 AGENTS.md            the model reads this first (GEMINI.md points here)
 .agent/rules/        always-on rules for Antigravity
 .agent/workflows/    the slash commands, as numbered checklists
-brand/               VOICE, HOOKS, PROOF, REFERENCE, DESIGN (decision log), rules.json, assets/
-worlds/              the kit: 7 worlds (HTML), WORLDS.json, WISHLIST.md (the next 50+), skeletons
+brand/               VOICE, HOOKS, PROOF, REFERENCE, DESIGN (decision log), REJECTED (every "no"), rules.json, assets/
+worlds/              the kit: 8 worlds (HTML), WORLDS.json, WISHLIST.md (the next 50+), skeletons
 examples/_gold/      one perfect file per world the model copies
 examples/            every shipped winner + INDEX.md
 posts/               work in progress, one folder per day
 calendar/            weekly rotation (plan.json) + log of everything shipped
 data/                exports, scrapes, winners, top10
-references/          the 15 target posts, analysed
-scripts/             render, check, today, new, ship, result, import, scrape, rank, doctor
+references/          the 15 target posts, analysed + COMMENTS.md and comments/ (the comment images)
+stickers/            the comment image maker: photos, jobs.json, card.html, COPY.md
+scripts/             render, check, selftest, sticker, trends, today, new, ship, result, import, scrape, rank, doctor
 ```
 
 ## Rules that never bend
