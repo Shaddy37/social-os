@@ -4,7 +4,7 @@
 import fs from "fs"; import path from "path"; import { P, readJSON, kit, guard } from "./lib/common.mjs";
 const dir = process.argv[2];
 if (!dir || !fs.existsSync(dir)) { console.log("FAIL  give a post folder: npm run check -- posts/<folder>"); process.exit(1); }
-const R = readJSON(P("brand/rules.json")); const K = kit(); const G = guard();
+const R = readJSON(P("brand/rules.json")); const K = kit(); const G = guard(path.basename(path.resolve(dir)));
 let pass = 0, fail = 0;
 const ok = m => { pass++; console.log("  PASS  " + m); };
 const bad = (m, fix) => { fail++; console.log("  FAIL  " + m); if (fix) console.log("        FIX  " + fix); };

@@ -6,6 +6,7 @@ description: Fill the 3 world files picked in design.md. Same facts, 3 different
 
 You fill text into slots. The worlds do the design. Never touch HTML or CSS.
 
+0. Read `brand/REJECTED.md`. Everything in it, Shadab already said no to. Never bring one back.
 1. Read `posts/<folder>/design.md` (the 3 concepts and their "why" lines) and `post.json`.
 2. For EACH world file in the post folder (`<world>.json`):
    a. Open `examples/_gold/<world>.json`. This is the shape to copy.
