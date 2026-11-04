@@ -1,0 +1,119 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<!-- DIFF: a code review. Red lines (the old way) print, the green line that replaces each one prints under it,
+     the +/- counters tally themselves, a review comment slides in, then the cursor clicks Merge and the badge flips.
+     structure "unified": one column, red line then green line. structure "split": old on the left, new on the right.
+     motion: line-by-line. Use for: before vs after, vague vs clear, what people do vs what works. -->
+<style>
+:root { --df-del-bg:#FFEBE9; --df-del-ink:#82071E; --df-del-num:#FFD7D5; --df-del-hl:rgba(255,129,130,0.45); --df-add-bg:#E6FFEC; --df-add-ink:#116329; --df-add-num:#CCFFD8; --df-add-hl:rgba(74,194,107,0.42); --df-merged:#8250DF; --df-open:#1A7F37; }
+body.dark { --df-del-bg:rgba(248,81,73,0.12); --df-del-ink:#FFA198; --df-del-num:rgba(248,81,73,0.22); --df-del-hl:rgba(248,81,73,0.42); --df-add-bg:rgba(46,160,67,0.15); --df-add-ink:#7EE787; --df-add-num:rgba(46,160,67,0.26); --df-add-hl:rgba(46,160,67,0.48); --df-merged:#A371F7; --df-open:#3FB950; }
+#df { position: absolute; left: 44px; right: 44px; top: 280px; height: 870px; background: var(--win); border: 1.5px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 30px 60px -38px rgba(11,18,32,0.45); }
+.df-bar { height: 58px; flex: 0 0 58px; display: flex; align-items: center; gap: 16px; padding: 0 20px; border-bottom: 1px solid var(--line); }
+.df-lights { display: flex; gap: 8px; } .df-lights i { width: 13px; height: 13px; border-radius: 50%; display: block; }
+.df-file { display: flex; align-items: center; gap: 10px; min-width: 0; } .df-file svg { width: 20px; height: 20px; flex: 0 0 20px; color: var(--muted); }
+.df-fn { font-family: "JetBrains Mono"; font-size: 17px; font-weight: 700; white-space: nowrap; overflow: hidden; max-width: 380px; }
+.df-cnt { margin-left: auto; font-family: "JetBrains Mono"; font-size: 15px; font-weight: 800; display: flex; gap: 12px; } .df-cnt .a { color: var(--df-open); } .df-cnt .d { color: #CF222E; } body.dark .df-cnt .d { color: #F85149; }
+.df-boxes { display: flex; gap: 3px; } .df-boxes i { width: 10px; height: 10px; border-radius: 2px; display: block; background: var(--line); }
+.df-pill { display: flex; align-items: center; gap: 7px; border-radius: 999px; padding: 7px 14px; font-size: 15px; font-weight: 700; color: #fff; background: var(--df-open); white-space: nowrap; } .df-pill svg { width: 15px; height: 15px; }
+.df-hunk { height: 40px; flex: 0 0 40px; display: flex; align-items: center; padding: 0 20px; background: var(--side); border-bottom: 1px solid var(--line); font-family: "JetBrains Mono"; font-size: 14px; color: var(--muted); white-space: nowrap; overflow: hidden; }
+.df-hunk b { color: var(--body); font-weight: 600; margin-left: 10px; }
+#df-body { position: relative; flex: 1; overflow: hidden; }
+.df-row { position: absolute; left: 0; right: 0; display: grid; align-items: center; }
+.df-u { grid-template-columns: 54px 54px 30px 1fr; }
+.df-s { grid-template-columns: 1fr 1fr; }
+.df-half { display: grid; grid-template-columns: 46px 26px 1fr; align-items: center; height: 100%; min-width: 0; } .df-half + .df-half { border-left: 1px solid var(--line); }
+.df-n { font-family: "JetBrains Mono"; font-size: 12.5px; color: var(--muted); text-align: right; padding-right: 10px; height: 100%; display: flex; align-items: center; justify-content: flex-end; }
+.df-sg { font-family: "JetBrains Mono"; font-size: 17px; font-weight: 700; text-align: center; }
+.df-t { font-family: "JetBrains Mono"; font-size: 17px; font-weight: 500; white-space: nowrap; overflow: hidden; padding-right: 18px; color: var(--body); min-width: 0; }
+.df-s .df-t { font-size: 15.5px; white-space: normal; line-height: 1.42; }
+.df-t b { font-weight: 700; border-radius: 4px; padding: 1px 3px; }
+.del .df-t, .del .df-sg { color: var(--df-del-ink); } .del { background: var(--df-del-bg); } .del .df-n { background: var(--df-del-num); } .del .df-t b { background: var(--df-del-hl); color: var(--df-del-ink); }
+.add .df-t, .add .df-sg { color: var(--df-add-ink); } .add { background: var(--df-add-bg); } .add .df-n { background: var(--df-add-num); } .add .df-t b { background: var(--df-add-hl); color: var(--df-add-ink); }
+.df-empty { background: repeating-linear-gradient(135deg, transparent 0 7px, var(--line) 7px 8px); }
+.df-ctx .df-t { color: var(--muted); }
+.df-cm { position: absolute; left: 108px; right: 22px; height: 86px; border: 1.5px solid var(--line); border-radius: 14px; background: var(--card); display: flex; align-items: center; gap: 14px; padding: 0 20px; box-shadow: 0 14px 30px -22px rgba(11,18,32,0.5); }
+.df-cm img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; flex: 0 0 40px; }
+.df-cm .df-who { font-size: 14px; font-weight: 700; color: var(--ink); white-space: nowrap; } .df-cm .df-say { font-size: 19px; font-weight: 500; color: var(--body); margin-top: 3px; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+.df-merge { height: 128px; flex: 0 0 128px; border-top: 1px solid var(--line); background: var(--side); display: flex; align-items: center; gap: 18px; padding: 0 26px; position: relative; }
+.df-ok { width: 48px; height: 48px; border-radius: 50%; flex: 0 0 48px; display: grid; place-items: center; background: var(--df-open); } .df-ok svg { width: 24px; height: 24px; }
+.df-mt { min-width: 0; flex: 1; } .df-mt .df-mh { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; overflow: hidden; } .df-mt .df-ml { font-size: 16px; color: var(--body); font-weight: 500; margin-top: 4px; white-space: nowrap; overflow: hidden; }
+.df-btn { position: relative; border-radius: 12px; padding: 14px 26px; font-size: 18px; font-weight: 700; color: #fff; background: var(--df-open); white-space: nowrap; min-width: 150px; text-align: center; }
+.df-btn span { position: absolute; inset: 0; display: grid; place-items: center; }
+.df-btn .df-done { opacity: 0; }
+.df-btn .df-bg2 { position: absolute; inset: 0; border-radius: 12px; background: var(--df-merged); opacity: 0; }
+#df-cur { position: absolute; width: 30px; height: 36px; z-index: 9; left: 0; top: 0; opacity: 0; filter: drop-shadow(0 3px 4px rgba(0,0,0,0.35)); }
+#verdict { position: absolute; left: 44px; right: 44px; top: 1172px; font-size: 23px; font-weight: 500; color: var(--body); letter-spacing: -0.015em; white-space: nowrap; overflow: hidden; }
+#verdict b { color: var(--ink); }
+footer { position: absolute; left: 44px; right: 44px; top: 1250px; display: flex; align-items: center; justify-content: space-between; gap: 24px; } .src { font-size: 15px; color: var(--muted); font-weight: 500; line-height: 1.35; max-width: 700px; }
+</style></head><body>
+<div id="stage"><div id="orb"></div><div id="hdr"></div>
+<div id="df"><div class="df-bar" id="df-bar"></div><div class="df-hunk" id="df-hunk"></div><div id="df-body"></div><div class="df-merge" id="df-merge"></div></div>
+<div id="verdict" data-fit data-slot="verdict"></div>
+<footer><div class="src" data-maxlines="2" data-slot="source" id="src"></div><div class="cta" id="cta"></div></footer>
+<svg id="df-cur" data-decor viewBox="0 0 30 36"><path d="M3 2v27l7.2-6.6 4.6 10.6 4.8-2.1-4.6-10.4H25z" fill="#fff" stroke="#0B1220" stroke-width="2" stroke-linejoin="round"/></svg></div>
+<script src="lib.js"></script>
+<script>
+const { S, esc, md, header, tick, ease, smooth } = L;
+document.getElementById("hdr").outerHTML = header();
+const split = S.structure === "split", F = S.file || {}, M = S.merge || {}, ST = S.status || {};
+const ck = c => `<svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7" fill="none" stroke="${c}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const prIcon = `<svg viewBox="0 0 16 16"><circle cx="4" cy="3.5" r="1.8" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="4" cy="12.5" r="1.8" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="12" cy="12.5" r="1.8" fill="none" stroke="#fff" stroke-width="1.5"/><path d="M4 5.3v5.4M12 10.7V6.5a2 2 0 0 0-2-2H7.5" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg>`;
+const doc = `<svg viewBox="0 0 20 20"><path d="M5 2.5h6.5L15.5 6.5V17a.5.5 0 0 1-.5.5H5a.5.5 0 0 1-.5-.5V3a.5.5 0 0 1 .5-.5z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11.5 2.5v4h4M7.5 10h5M7.5 13h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`;
+// build the line list: ctx lines, and pairs (old -> new). unified splits a pair into a red line + a green line.
+const items = (S.lines || []).slice(0, 8); let on = S.start || 1, nn = S.start || 1; const rows = []; let adds = 0, dels = 0;
+items.forEach((it, i) => { if (it.ctx != null) { rows.push({ k: "ctx", text: it.ctx, o: on++, n: nn++, i }); return; }
+  if (split) { rows.push({ k: "pair", old: it.old, nw: it.new, o: it.old != null ? on++ : "", n: it.new != null ? nn++ : "", i }); }
+  else { if (it.old != null) rows.push({ k: "del", text: it.old, o: on++, n: "", i }); if (it.new != null) rows.push({ k: "add", text: it.new, o: "", n: nn++, i }); }
+  if (it.old != null) dels++; if (it.new != null) adds++; });
+const CM = (S.comments || []).slice(0, 2);
+document.getElementById("df-bar").innerHTML = `<div class="df-lights"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div>
+  <div class="df-file">${doc}<span class="df-fn" data-fit data-slot="file.name">${esc(F.name || "prompt.md")}</span></div>
+  <div class="df-cnt"><span class="a" id="ca">+0</span><span class="d" id="cd">\u22120</span><span class="df-boxes">${[0, 1, 2, 3, 4].map(j => `<i data-j="${j}"></i>`).join("")}</span></div>
+  <div class="df-pill" id="pill">${prIcon}<span id="pill-t">${esc(ST.open || "Open")}</span></div>`;
+document.getElementById("df-hunk").innerHTML = `@@ <b data-fit data-slot="hunk">${esc(S.hunk || "")}</b>`;
+const cell = (sign, cls, n, text, slot) => `<div class="df-n">${n}</div><div class="df-sg">${sign}</div><div class="df-t" data-${split ? "maxlines=\"2\"" : "fit"} data-slot="${slot}">${md(text)}</div>`;
+const half = (cls, sign, n, text, slot) => text == null ? `<div class="df-half df-empty"></div>` : `<div class="df-half ${cls}">${cell(sign, cls, n, text, slot)}</div>`;
+const body = document.getElementById("df-body");
+body.innerHTML = rows.map(r => r.k === "pair" ? `<div class="df-row df-s">${half("del", "\u2212", r.o, r.old, "lines.old")}${half("add", "+", r.n, r.nw, "lines.new")}</div>`
+  : r.k === "ctx" ? (split ? `<div class="df-row df-s df-ctx"><div class="df-half">${cell(" ", "", r.o, r.text, "lines.ctx")}</div><div class="df-half">${cell(" ", "", r.n, r.text, "lines.ctx")}</div></div>`
+    : `<div class="df-row df-u df-ctx"><div class="df-n">${r.o}</div><div class="df-n">${r.n}</div><div class="df-sg"></div><div class="df-t" data-fit data-slot="lines.ctx">${md(r.text)}</div></div>`)
+  : `<div class="df-row df-u ${r.k}"><div class="df-n">${r.o}</div><div class="df-n">${r.n}</div><div class="df-sg">${r.k === "del" ? "\u2212" : "+"}</div><div class="df-t" data-fit data-slot="lines.${r.k === "del" ? "old" : "new"}">${md(r.text)}</div></div>`).join("")
+  + CM.map((c, j) => `<div class="df-cm" data-j="${j}"><img src="${L.A}headshot.jpg"><div style="min-width:0"><div class="df-who">${esc(S.name || "Muhammad Shadab Shams")}</div><div class="df-say" data-fit data-slot="comments.text">${md(c.text)}</div></div></div>`).join("");
+document.getElementById("df-merge").innerHTML = `<div class="df-ok">${ck("#fff")}</div><div class="df-mt"><div class="df-mh" data-fit data-slot="merge.title">${md(M.title)}</div><div class="df-ml" data-fit data-slot="merge.line">${md(M.line)}</div></div>
+  <div class="df-btn" id="btn"><i class="df-bg2" id="bg2"></i><span class="df-go" id="go" style="position:relative">${esc(M.button || "Merge")}</span><span class="df-done" id="done">${esc(M.done || "Merged")}</span></div>`;
+document.getElementById("verdict").innerHTML = md(S.verdict); document.getElementById("src").innerHTML = md(S.source); document.getElementById("cta").textContent = S.cta || "";
+// layout: every row the same height, comments slot in under the line they answer (after = index in lines)
+const BH = body.getBoundingClientRect().height, CH = 86, CG = 12, cap = split ? 96 : 58;
+const RH = Math.min(cap, (BH - 16 - CM.length * (CH + CG * 2)) / Math.max(1, rows.length));
+const EL = [...body.querySelectorAll(".df-row")], CEL = [...body.querySelectorAll(".df-cm")]; let y = 8; const at = [];
+rows.forEach((r, k) => { EL[k].style.top = y.toFixed(1) + "px"; EL[k].style.height = RH.toFixed(1) + "px"; at[k] = y; y += RH;
+  CM.forEach((c, j) => { const last = rows.map((q, m) => q.i === c.after ? m : -1).filter(m => m >= 0).pop(); if (last === k) { CEL[j].style.top = (y + CG).toFixed(1) + "px"; y += CH + CG * 2; } }); });
+CM.forEach((c, j) => { if (!CEL[j].style.top) { CEL[j].style.top = (y + CG).toFixed(1) + "px"; y += CH + CG * 2; } });
+// timeline
+const T0 = 1.0, LS = Math.min(0.42, 4.6 / Math.max(1, rows.length)); const show = rows.map((r, k) => T0 + k * LS);
+const cmT = CM.map((c, j) => { const last = rows.map((q, m) => q.i === c.after ? m : -1).filter(m => m >= 0).pop(); return (last != null ? show[last] : show[show.length - 1]) + 0.45; });
+const END = Math.max(show[show.length - 1] + 0.4, ...cmT.map(t => t + 0.3)); const CUR0 = END + 0.1, CLICK = END + 0.95;
+const btn = document.getElementById("btn"), stage = document.getElementById("stage").getBoundingClientRect(); const bb = btn.getBoundingClientRect();
+const cur = document.getElementById("df-cur"), BX = bb.left - stage.left + bb.width * 0.9, BY = bb.top - stage.top + bb.height * 0.78;
+const W = document.getElementById("df"); const boxes = [...document.querySelectorAll(".df-boxes i")];
+const total = Math.max(1, adds + dels), ga = Math.round(5 * adds / total);
+window.DURATION = 10;
+window.at = t => { tick(ease(t / 0.9));
+  const kw = smooth((t - 0.2) / 0.6); W.style.opacity = (0.2 + 0.8 * kw).toFixed(3); W.style.transform = `translateY(${(16 * (1 - kw)).toFixed(2)}px)`;
+  let a = 0, d = 0;
+  EL.forEach((e, k) => { const r = rows[k], s = show[k];
+    if (r.k === "pair") { const hs = e.querySelectorAll(".df-half"); const k1 = smooth((t - s) / 0.25), k2 = smooth((t - s - LS * 0.5) / 0.25);
+      hs[0].style.opacity = (0.06 + 0.94 * k1).toFixed(3); hs[1].style.opacity = (0.06 + 0.94 * k2).toFixed(3); hs[1].style.transform = `translateX(${(-10 * (1 - k2)).toFixed(2)}px)`;
+      if (t >= s + 0.12 && r.old != null) d++; if (t >= s + LS * 0.5 + 0.12 && r.nw != null) a++; }
+    else { const k1 = smooth((t - s) / 0.25); e.style.opacity = (0.06 + 0.94 * k1).toFixed(3); e.style.transform = `translateX(${(-10 * (1 - k1)).toFixed(2)}px)`; if (t >= s + 0.12) { if (r.k === "del") d++; if (r.k === "add") a++; } } });
+  CEL.forEach((e, j) => { const k = smooth((t - cmT[j]) / 0.35); e.style.opacity = k.toFixed(3); e.style.transform = `translateY(${(12 * (1 - k)).toFixed(2)}px)`; });
+  document.getElementById("ca").textContent = "+" + a; document.getElementById("cd").textContent = "\u2212" + d;
+  const shown = Math.max(1, a + d), sa = Math.round(5 * a / shown); boxes.forEach((b, j) => b.style.background = a + d === 0 ? "" : j < sa ? "var(--df-open)" : (j < 5 ? (getComputedStyle(document.body).getPropertyValue("--df-del-ink")) : ""));
+  // the cursor glides in from the bottom right and clicks Merge
+  const kc = smooth((t - CUR0) / 0.75); cur.style.opacity = (t > CUR0 ? Math.min(1, (t - CUR0) / 0.2) : 0).toFixed(3);
+  cur.style.transform = `translate(${(BX + 180 * (1 - kc)).toFixed(1)}px, ${(BY + 150 * (1 - kc)).toFixed(1)}px)`;
+  const km = smooth((t - CLICK) / 0.3); document.getElementById("bg2").style.opacity = km.toFixed(3); document.getElementById("go").style.opacity = (1 - km).toFixed(3); document.getElementById("done").style.opacity = km.toFixed(3);
+  const pill = document.getElementById("pill"); pill.style.background = t >= CLICK + 0.1 ? "var(--df-merged)" : "var(--df-open)"; document.getElementById("pill-t").textContent = t >= CLICK + 0.1 ? (ST.done || "Merged") : (ST.open || "Open");
+  document.querySelector(".df-ok").style.background = t >= CLICK + 0.1 ? "var(--df-merged)" : "var(--df-open)";
+};
+window.FINAL = Math.min(9.2, CLICK + 0.7); window.at(0);
+</script></body></html>
