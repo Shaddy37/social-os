@@ -1,12 +1,12 @@
 ---
-description: Write the LinkedIn post, the X thread and the 3-comment stack in caption.md.
+description: Write the LinkedIn post, the 2 comments, the X post, the Facebook post and the DM reply in caption.md.
 ---
 
-# /caption: LinkedIn + X + comments
+# /caption: LinkedIn + comments + X + Facebook + DM
 
 1. Open `examples/_gold/caption.md`. Copy its structure line by line.
 2. Open `brand/VOICE.md` (sections "Line rules" and "Caption shape") and `posts/<folder>/hooks.md` (the PICKED hook).
-3. Write `posts/<folder>/caption.md` with exactly 3 sections: `## LinkedIn`, `## X`, `## Comments`.
+3. Start from `worlds/skeletons/caption.md`. Write `posts/<folder>/caption.md` with these sections: `## LinkedIn`, `## Comments`, `## X post`, `## Facebook`, `## DM`. A `## X thread` is optional.
 
 **LinkedIn**
 - Line 1 = the picked hook. Lines 1 to 3 together under 210 characters.
@@ -19,10 +19,16 @@ description: Write the LinkedIn post, the X thread and the 3-comment stack in ca
 - No links in the LinkedIn body. Links go in C1.
 - Hard Sell days: under 150 words, no ✦ needed.
 
-**X**
-- 3 to 8 tweets. A blank line between tweets. Each under 280 characters.
-- Lowercase openers are fine. One point and one number per tweet. No hashtags.
-- Last tweet ends with: dm me BUILD
+**X post**
+- ONE post, under 250 characters (check counts them). Line 1 = the hook, lowercase is fine.
+- What it does in 1 line, 1 number, the maker's real @handle, the link last. No hashtags.
+- Optional `## X thread`: 3 to 8 tweets, a blank line between them, each under 280 characters, the last ends with dm me BUILD.
+
+**Facebook**
+- Under 250 characters. The hook, 1 or 2 lines with 1 number, then `Link in comments. Want one built? DM me BUILD`. The link comment (C1) goes under the Facebook post too.
+
+**DM**
+- The reply Shadab sends when someone DMs BUILD. Copy `## DM` from `examples/_gold/caption.md`, change only the line that names the post.
 
 **Comments** (2 that matter, C3 is optional)
 - First run `npm run sticker -- --post posts/<folder>`. It makes `out/repost.jpg`, plus `out/trigger.jpg` when post.json has a trigger.
@@ -35,4 +41,5 @@ description: Write the LinkedIn post, the X thread and the 3-comment stack in ca
 - `C2 (about 45 minutes, attach out/repost.jpg):` the repost ask. A line from stickers/COPY.md not used in the last 3 posts.
 - `C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg):` one bonus fact (its number is in facts.json) + the follow line from stickers/COPY.md.
 
-4. Next: /check.
+4. Paste C1 and C2 in chat for Shadab, with the image each one gets.
+5. Next: /check.

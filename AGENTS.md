@@ -28,14 +28,14 @@ It prints today's pillar, theme (light or dark), and the ONE next step. Do that 
 | 7 | /design | design.md (3 concepts = 3 worlds) | no |
 | 8 | `npm run variants -- posts/<folder>` | 3 empty world files | no |
 | 9 | /graphic | fills the 3 world files | no |
-| 10 | /caption | caption.md | no |
+| 10 | /caption | caption.md + `npm run sticker -- --post posts/<folder>` | no |
 | 11 | /check | render + check in a loop | only after 5 failed loops |
 | 12 | show `out/sheet.png` | nothing | **YES: he picks the winner** |
 | 13 | `npm run gif -- posts/<folder> --only <winner>` | the GIF | no |
 | 14 | /ship | examples/ + calendar/log.json | no |
 | 15 | /result (48 hours later) | data/top10.md | **YES: he gives the numbers** |
 
-## The 13 laws. Break one and the post fails.
+## The 16 laws. Break one and the post fails.
 
 1. **Never invent a number.** Every number goes in `facts.json` with a source and a date first. Numbers 0 to 12 are free.
 2. **Never guess Shadab's story.** If brief.md has an empty answer, ask him. Do not fill it yourself.
@@ -47,9 +47,12 @@ It prints today's pillar, theme (light or dark), and the ONE next step. Do that 
 8. **Never edit** `worlds/`, `scripts/`, `brand/rules.json` or `AGENTS.md` unless Shadab types "edit the system".
 9. **When check prints FIX, do exactly the FIX.** Change only that slot. Render, check again. After 5 loops, stop and show Shadab the FAIL lines.
 10. **Copy before you create.** Before filling a world file, open `examples/_gold/<world>.json` and copy its shape. Change words, never structure.
-11. **No fake images.** Never generate faces, logos or screenshots. Logos come from `npm run logos -- <name>` (svgl.app). No logo found? Use `"mono": "2 letters"`.
+11. **No fake images.** Never generate faces, logos or screenshots. Logos come from `npm run logos -- <name>` (svgl.app). No logo found? Use `"mono": "2 letters"`. The only photos of Shadab are in `stickers/photos/` (made once, on his request). Use them as they are.
 12. **You never post and never message anyone.** Shadab posts. You hand him finished files.
 13. **Every topic comes from `data/trends.md`.** Run `npm run trends` first. Never pick a topic from memory, never "a post about X" out of nowhere. check FAILS a post with no trend or a trend older than 4 days.
+14. **A graphic talks like a person.** No meta words on a graphic, ever: "stars read", dates, "GitHub API", "mock", "session", "README", "as the docs list them", "illustration". Shadab calls that slop. Sources and dates live in facts.json only. The footer line is proof in his voice ("Every repo here is one I actually ship with.") or a credit ("Free skill by Damir Sokolovsky."). check FAILS meta words.
+15. **Two comments on every post, and you hand Shadab both in chat.** C1 = "Here's the link 👇" with the full https:// link and how to use it (or, on a trigger post, the comment trigger with `out/trigger.jpg`). C2 = the repost ask with `out/repost.jpg`. C3 is optional. Never leave the link only in a file.
+16. **Every post ships in 4 formats:** LinkedIn, `## X post` (under 250 characters), `## Facebook` (under 250), and `## DM` (the reply when someone sends BUILD). Credit the maker of any tool by name, and on X by their real handle (their GitHub profile lists it).
 
 ## Where everything lives
 
@@ -73,7 +76,8 @@ It prints today's pillar, theme (light or dark), and the ONE next step. Do that 
 | `data/winners.md` | what works for other creators (lift vs their median) | `npm run rank` |
 | `data/my-top.md` | Shadab's own best posts | `npm run import` |
 | `data/top10.md` | best posts made with this repo, by world / theme / pillar | `npm run result` |
-| `references/` | the target posts Shadab picked, analysed | Shadab |
+| `references/` | the target posts Shadab picked, analysed. `references/COMMENTS.md` = what top creators post under their posts | Shadab |
+| `stickers/` | the comment images (repost, comment trigger, follow) + `COPY.md`, the lines that go with them | `npm run sticker` |
 
 ## Words you will see
 

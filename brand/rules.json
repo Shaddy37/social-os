@@ -44,7 +44,9 @@
       "BUILD"
     ],
     "no_links_in_linkedin_body": true,
-    "no_hashtags_on_x": true
+    "no_hashtags_on_x": true,
+    "x_post_max_chars": 250,
+    "facebook_max_chars": 250
   },
   "variants_per_post": 3,
   "banned_openers": [
@@ -66,5 +68,23 @@
     "_what": "Every post starts from data/trends.md. /idea runs the topic test; check.mjs blocks old trends.",
     "max_age_days": 4,
     "topic_test_min": 7
-  }
+  },
+  "banned_on_graphic": [
+    "\\b(stars?|forks?|counts?|numbers?|data)\\s*,?\\s*read\\b",
+    "\\bread (on|at|from|via)\\b",
+    "\\bgithub api\\b",
+    "\\bapi\\)",
+    "\\bmock(up|ed|s)?\\b",
+    "\\bsession\\b",
+    "\\bread ?me\\b",
+    "\\blists? them\\b",
+    "\\billustrat(ion|ive|ed)\\b",
+    "\\bplaceholder\\b",
+    "\\bas of\\b",
+    "\\bsources?\\s*:",
+    "\\bdata from\\b",
+    "\\baccording to\\b",
+    "\\bper the\\b"
+  ],
+  "_banned_on_graphic": "Shadab, Nov 4: meta words make a graphic look like slop (stars read DATE, GitHub API, mock session, steps as the README lists them). Regex patterns. Never on a graphic: sources and dates live in facts.json. Plain verbs are fine (agents read my repos)."
 }

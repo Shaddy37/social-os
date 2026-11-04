@@ -43,6 +43,9 @@ const words = (s, where) => { const low = clean(s).toLowerCase();
   R.banned_claims.forEach(w => { if (low.includes(w.toLowerCase())) bad(`${where} uses a BANNED CLAIM "${w}"`, "delete it. Use proof from brand/PROOF.md instead"); });
   (R.banned_patterns || []).forEach(p => { if (new RegExp(p, "i").test(low)) bad(`${where} uses the "It's not X, it's Y" shape`, "say the point directly in one sentence"); });
   R.banned_characters.forEach(c => { if (s.includes(c)) bad(`${where} has a dash "${c}"`, `replace "${c}" with a comma, colon or full stop`); }); };
+const meta = (s, where) => { const low = clean(s).toLowerCase(); // Shadab's rule (Nov 4): a graphic never explains where its numbers came from
+  (R.banned_on_graphic || []).forEach(p => { const m = low.match(new RegExp(p, "i")); if (m) bad(`${where} says "${m[0].trim()}" on the graphic`, "no meta words on a graphic (stars read, dates, GitHub API, mock, session, README). Say it like a person or cut it. Sources live in facts.json"); });
+  if (/\b\d{1,2}[\/.]\d{1,2}[\/.]\d{2,4}\b/.test(low)) bad(`${where} has a date on the graphic`, "cut the date. Dates live in facts.json, never on the image"); };
 const numbers = (s, where) => tokens(s).forEach(t => { const n = norm(t); if (/^\d+$/.test(n) && +n <= R.free_numbers_max) return; if (!allowed.has(n)) bad(`${where} has the number "${t}" with no source`, `add "${t}" to facts.json with source and date, or remove it`); });
 // path walker for limits: "cards[].name", "columns[].items", "receipt.meta[]"
 function walk(obj, p) { let cur = [["", obj]];
@@ -97,7 +100,7 @@ if (format === "graphic") {
     if (fail === before) ok("every slot inside its limit");
     const logos = []; JSON.stringify(S, (k, v) => { if (k === "logo" && v) logos.push(v); return v; });
     const missing = logos.filter(l => !fs.existsSync(P("brand/assets/logos", l))); if (missing.length) bad(`missing logo files: ${[...new Set(missing)].join(", ")}`, `run: npm run logos -- <name>   (or remove "logo" and use "mono")`); else ok(`${logos.length} logos found`);
-    const b2 = fail; scan(S, "", (s, w) => { words(s, w); numbers(s, w); }); if (fail === b2) ok("words, dashes and numbers clean");
+    const b2 = fail; scan(S, "", (s, w) => { words(s, w); numbers(s, w); meta(s, w); }); if (fail === b2) ok("words, dashes, numbers and meta words clean");
     const repF = path.join(dir, "out", x.name + ".report.json"); const rep = readJSON(repF);
     if (!rep) bad("not rendered yet", `run: npm run render -- ${dir}`);
     else { const stale = fs.statSync(path.join(dir, x.f)).mtimeMs > fs.statSync(repF).mtimeMs; if (stale) bad("slots changed after the last render", `run: npm run render -- ${dir}`);
@@ -106,11 +109,11 @@ if (format === "graphic") {
       rep.offCanvas.forEach(o => bad(`text falls off the canvas: ${o}`, "shorten text or remove an item"));
       if (!rep.overflow.length && !rep.tooManyLines.length && !rep.offCanvas.length && !stale) ok("render: everything fits, nothing clipped"); } } }
 // ---------- caption ----------
-console.log("\ncaption.md"); const cap = read(path.join(dir, "caption.md")); let li = "", xt = [];
+console.log("\ncaption.md"); const cap = read(path.join(dir, "caption.md")); let li = "", xt = [], xpost = "";
 if (!cap) bad("caption.md is missing", "write caption.md with ## LinkedIn, ## X and ## Comments sections");
 else if (cap.includes("<<FILL")) bad("caption.md still has <<FILL>> placeholders", "run /caption: replace every <<FILL ...>> with real lines");
 else { const sec = {}; let cur = null; cap.split("\n").forEach(l => { const m = l.match(/^##\s+(.+)/); if (m) { cur = m[1].trim().toLowerCase(); sec[cur] = []; } else if (cur) sec[cur].push(l); });
-  li = (sec["linkedin"] || []).join("\n").trim(); const x = (sec["x"] || []).join("\n").trim(); const cmRaw = (sec["comments"] || []).join("\n").trim(); const cm = cmRaw.replace(/^(C\d)\s*\([^)]*\):?/gm, "$1:");
+  li = (sec["linkedin"] || []).join("\n").trim(); const x = (sec["x thread"] || sec["x"] || []).join("\n").trim(); xpost = (sec["x post"] || []).join("\n").trim(); const fb = (sec["facebook"] || []).join("\n").trim(); const dm = [sec["dm"], sec["dm link"]].filter(Boolean).map(a => a.join("\n")).join("\n").trim(); const cmRaw = (sec["comments"] || []).join("\n").trim(); const cm = cmRaw.replace(/^(C\d)\s*\([^)]*\):?/gm, "$1:");
   xt = x.split(/\n\s*\n/).map(t => t.trim()).filter(Boolean);
   if (!li) bad("no ## LinkedIn section", "add the LinkedIn post under ## LinkedIn"); else {
     const trailer = li.split("\n").filter(l => l.trim()).slice(0, 3).join("\n"); if (trailer.length > R.caption.trailer_max_chars) bad(`first 3 lines are ${trailer.length} characters (max ${R.caption.trailer_max_chars})`, "shorten the hook lines"); else ok(`hook fits above the fold (${trailer.length} chars)`);
@@ -120,10 +123,15 @@ else { const sec = {}; let cur = null; cap.split("\n").forEach(l => { const m = 
     if (/\*\*|^#/m.test(li)) bad("markdown in the LinkedIn copy", "plain text only, no ** and no #");
     if (/hard sell/i.test(post.pillar || "")) { const wc = li.split(/\s+/).filter(Boolean).length; if (wc > 150) bad(`Hard Sell is ${wc} words (max 150)`, "cut to 150 words: who it is for, what I build, one proof, DM me BUILD"); }
     const b = fail; words(li, "LinkedIn"); numbers(li, "LinkedIn"); if (fail === b) ok("LinkedIn words, dashes and numbers clean"); }
-  if (!x) bad("no ## X section", "add the X thread under ## X"); else { if (/#\w/.test(x)) bad("hashtag on X", "remove hashtags");
+  if (xpost) { const xm = R.caption.x_post_max_chars || 250; if (xpost.length > xm) bad(`X post is ${xpost.length} characters (max ${xm})`, "cut words until it fits"); if (/#\w/.test(xpost)) bad("hashtag on X", "remove hashtags");
+    const b = fail; words(xpost, "X post"); numbers(xpost, "X post"); if (fail === b) ok(`X post clean (${xpost.length} chars)`); }
+  if (fb) { const fm = R.caption.facebook_max_chars || 250; if (fb.length > fm) bad(`Facebook post is ${fb.length} characters (max ${fm})`, "cut words until it fits");
+    const b = fail; words(fb, "Facebook"); numbers(fb, "Facebook"); if (fail === b) ok(`Facebook clean (${fb.length} chars)`); }
+  if (dm) { const b = fail; words(dm, "DM"); if (fail === b) ok("DM reply clean"); }
+  if (!x && !xpost) bad("no ## X post section", "add ## X post: one post under 250 characters (a ## X thread is optional)"); else if (x) { if (/#\w/.test(x)) bad("hashtag on X", "remove hashtags");
     xt.forEach((t, i) => { if (t.length > 280) bad(`X tweet ${i + 1} is ${t.length} characters (max 280)`, `split tweet ${i + 1} in two or cut words`); });
     const b = fail; words(x, "X"); numbers(x, "X"); if (fail === b) ok("X clean"); }
-  if (!/C1/.test(cmRaw) || !/C2/.test(cmRaw) || !/C3/.test(cmRaw)) bad("comment stack incomplete", "write C1 (links + image, 60 sec), C2 (repost ask, 45 min), C3 (bonus stat, 3 h)"); else { const b = fail; words(cm, "Comments"); numbers(cm, "Comments"); if (fail === b) ok("comment stack C1 C2 C3"); } }
+  if (!/C1/.test(cmRaw) || !/C2/.test(cmRaw)) bad("comment stack incomplete", "write C1 (the link, or the comment trigger) and C2 (the repost ask with out/repost.jpg). C3 is optional"); else { const b = fail; words(cm, "Comments"); numbers(cm, "Comments"); if (!/https?:\/\//.test(cmRaw) && !/trigger/i.test(cmRaw)) bad("C1 has no link", "C1 starts with Here's the link and carries every full https:// link from the post (or it is the comment trigger)"); if (fail === b) ok(`comment stack ${/C3/.test(cmRaw) ? "C1 C2 C3" : "C1 C2"}`); } }
 // ---------- SCORE /100 ----------
 let score = 0; const lost = [];
 if (li) { const lines = li.split("\n").map(l => l.trim()).filter(Boolean); const hook = lines[0] || "";
@@ -139,7 +147,7 @@ if (li) { const lines = li.split("\n").map(l => l.trim()).filter(Boolean); const
    [format !== "graphic" || named >= 3, `only ${named} items from the graphic are named in the caption`, "name at least 3 tools/items from the graphic"],
    [/^P\.S\..*\?\s*$/m.test(li), "no P.S. question", "end with: P.S. <one specific question>?"],
    [/DM me BUILD/.test(li), "no DM me BUILD", "add: Want one built for your team? DM me BUILD."],
-   [xt.length >= 3 && xt.length <= 8, `X thread has ${xt.length} tweets`, "write 3 to 8 tweets"]].forEach(([p, why, fix]) => { if (p) score += 10; else lost.push(`-10  ${why}.  FIX ${fix}`); }); }
+   [(xpost && xpost.length <= (R.caption.x_post_max_chars || 250)) || (xt.length >= 3 && xt.length <= 8), xpost ? "X post too long" : `X thread has ${xt.length} tweets`, "write ## X post under 250 characters"]].forEach(([p, why, fix]) => { if (p) score += 10; else lost.push(`-10  ${why}.  FIX ${fix}`); }); }
 console.log(`\nSCORE ${score}/100${lost.length ? "\n" + lost.map(l => "  " + l).join("\n") : ""}`);
 if (score < 80) { fail++; console.log("  FAIL  score under 80\n        FIX  apply the score FIX lines above"); }
 console.log(`\n${pass} passed, ${fail} failed`);

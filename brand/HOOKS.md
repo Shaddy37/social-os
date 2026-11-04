@@ -32,6 +32,12 @@ Rules: anything in [brackets] comes from Shadab's answers, never from you. The n
 
 Accent rules: the accent is the payoff phrase (the result, the number, the named tool). Never a small word (in, to, my, the).
 
+## Shadab's posted hooks (fill the numbers at /result)
+
+| date | formula | hook | impressions | engagements |
+|---|---|---|---|---|
+| 2026-11-04 | Stack count | 1 Claude skill. 9 passes. 0 purple gradients. | | |
+
 ## Proven hooks (from data)
 
 /onboard and /refresh paste the 5 highest-lift hooks from data/winners.md here, verbatim, with author and lift.

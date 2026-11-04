@@ -20,3 +20,5 @@ posts/*/out/
 references/gold/*.gif
 references/mine/*.gif
 stickers/out/
+# shipped GIFs stay on your PC (they are big). PNG + JSON go in git
+examples/*/*.gif
