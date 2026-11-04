@@ -174,6 +174,60 @@
       "means": "Shadab's live products: gopickstack.com, apepublish.com",
       "source": "brand/PROOF.md",
       "date": "2026-11-04"
+    },
+    {
+      "value": "154k (154,470)",
+      "means": "anthropics/claude-code GitHub stars",
+      "source": "https://api.github.com/repos/anthropics/claude-code",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "133k (133,094)",
+      "means": "openai/codex GitHub stars",
+      "source": "https://api.github.com/repos/openai/codex",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "25.6k (25,557)",
+      "means": "anthropics/claude-code forks",
+      "source": "https://api.github.com/repos/anthropics/claude-code",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "21.1k (21,073)",
+      "means": "openai/codex forks",
+      "source": "https://api.github.com/repos/openai/codex",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "Feb 2025 (2025-02-22)",
+      "means": "anthropics/claude-code repo created (launched the same month)",
+      "source": "https://api.github.com/repos/anthropics/claude-code",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "Apr 2025 (2025-04-13)",
+      "means": "openai/codex repo created (launched the same month)",
+      "source": "https://api.github.com/repos/openai/codex",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "Apache 2.0",
+      "means": "openai/codex license",
+      "source": "https://api.github.com/repos/openai/codex",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "proprietary",
+      "means": "anthropics/claude-code license: All rights reserved, use under Anthropic's Commercial Terms",
+      "source": "https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "TypeScript / Rust",
+      "means": "main language: claude-code / codex",
+      "source": "https://api.github.com/repos/anthropics/claude-code and /openai/codex",
+      "date": "2026-11-04"
     }
   ]
 }

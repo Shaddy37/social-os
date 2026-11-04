@@ -17,6 +17,7 @@ Shadab never runs git or npm by hand. You do all of it.
      `git add <folder>`, `git commit -m "images: <folder>"`, `git push`.
    - Then `git add -A`, `git commit -m "images from Brain"` (skip if nothing left), `git push`.
    - A push fails with 408 or a timeout: run the same `git push` again. Still failing: stop and show Shadab the last 10 lines.
+   - A push is rejected ("fetch first" or "non-fast-forward", Brain pushed while you were pushing): run `git pull --rebase`, then `git push` again.
 3. If `package.json` changed in this pull: `npm install`.
 4. `npm run selftest`. It must say ALL PASS. If not, stop and show Shadab the FAIL lines.
 5. Tell Shadab in one or two lines what is new (from `git log --oneline -5`), in plain English.

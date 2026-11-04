@@ -14,6 +14,9 @@ from coming back too soon. 3 variants per post = 3 different worlds.
 | split | messy side jiggles, calm side ticks (r10 Charlie) | compare | compare | chaos-calm |
 | circuit | harness hub + 6 wired cards, pixel invader, SAVE THE MAP (Charlie's graphic for Shadab) | system, steps, catalogue | six, four | pulse-type |
 | claudecode | a real Claude Code CLI: welcome box, prompt typed in the input box, ⏺ tool calls, todos tick off | steps, system, catalogue | session | type-run |
+| scorecard | boxing tale of the tape: 2 corners, stat rows, the winner lit, rounds tally, a WINNER stamp lands | compare | tape | stamp |
+| finder | a macOS Finder list view: favorites sidebar, coloured folders open one by one, tags, a status bar (r04 Charlie) | catalogue, system | tree | expand |
+| pipeline | stages on a rail, numbered passes, a yes/no branch, a result strip with proof (r07 Charlie) | steps, system | linear, branch | focus-walk |
 
 Files:
 - `WORLDS.json` the catalogue: label, shapes, structures, motions, every slot limit (check.mjs enforces them)
@@ -22,7 +25,7 @@ Files:
 
 ## How variety stays high
 
-- **Many worlds.** 8 today. `WISHLIST.md` lists 50+ more, the road to 500+ looks. Every new world multiplies the looks.
+- **Many worlds.** 11 today. `WISHLIST.md` lists 50+ more, the road to 500+ looks. Every new world multiplies the looks.
 - **Structures inside worlds.** The terminal alone is a grouped list, a `tree`, or a ranking with block bars.
 - **The repeat guard** (`brand/rules.json` freshness): no world from the last N graphic posts (N = half the kit, max 10), no structure from the last 2, never the same motion twice in a row.
 - **Two themes**, alternating daily, and per-post section colours.
