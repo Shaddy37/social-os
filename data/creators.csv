@@ -1,0 +1,101 @@
+#,name,group,linkedin_url,x_handle,followers_est,topic
+1,Andrew Ng,Big (80k+ on LinkedIn),https://www.linkedin.com/in/andrewyng,@AndrewYNg,2665763,Practical generative AI and machine-learning education
+2,Allie Miller,Big (80k+ on LinkedIn),https://www.linkedin.com/in/alliekmiller,@alliekmiller,1678682,"AI business strategy, practical adoption, and AI transformation"
+3,Ruben Hassid,Big (80k+ on LinkedIn),https://www.linkedin.com/in/ruben-hassid,@ruben,940580,AI workflows; ChatGPT; LinkedIn growth; AI education
+4,Aishwarya Srinivasan,Big (80k+ on LinkedIn),https://www.linkedin.com/in/aishwarya-srinivasan,@aishwarya,653876,"AI, data science, open source, and technical career education"
+5,Jess Ramos,Big (80k+ on LinkedIn),https://www.linkedin.com/in/jessramosmsba,@jessramos,305548,"Data, AI careers, SQL, and practical analyst workflows"
+6,Charlie Hills,Big (80k+ on LinkedIn),https://www.linkedin.com/in/charlie-hills,@charliehills,260699,Practical AI marketing systems and Claude Code workflows
+7,Alex Banks,Big (80k+ on LinkedIn),https://uk.linkedin.com/in/a-banks,@alexbanksai,202158,"AI news, tools, and weekly signal-rich explainers"
+8,Conor Grennan,Big (80k+ on LinkedIn),https://linkedin.com/in/conorgrennan,,164592,"Practical AI agents, Claude, and workplace experimentation"
+9,Dickie Bush,Big (80k+ on LinkedIn),https://linkedin.com/in/dickiebush,@dickiebush,157281,"AI writing, digital writing, and creator business systems"
+10,T. Scott Clendaniel,Big (80k+ on LinkedIn),https://linkedin.com/in/tscottclendaniel,,120938,"ChatGPT, Claude, Copilot, agents, and AI productivity"
+11,Rowan Cheung,Big (80k+ on LinkedIn),https://linkedin.com/in/rowancheung,@rowancheung,104983,"Daily AI news, tools, workflows, and implementation guides"
+12,Jeff Su,Big (80k+ on LinkedIn),https://linkedin.com/in/jsu05,@jsu05,99728,"AI productivity, ChatGPT workflows, and professional systems"
+13,Simon Høiberg,Big (80k+ on LinkedIn),https://linkedin.com/in/simonhoiberg,@simonhoiberg,89278,"AI SaaS building, no-code products, and automation experiments"
+14,Awa K. Penn,Big (80k+ on LinkedIn),https://linkedin.com/in/awa-k-penn,@awakpenn,81382,"AI-powered personal branding, content, and business growth"
+15,Hamza Khalid,Big elsewhere (X / YouTube),https://linkedin.com/in/hamzakhalid431,@hamzakhalid,77595,"AI tools, step-by-step workflows, and practical cheatsheets"
+16,Muhammad Ayan,Big elsewhere (X / YouTube),https://linkedin.com/in/ai-ayan,,76294,"AI tools, news, workflows, and no-code systems"
+17,Nate Herk,Big elsewhere (X / YouTube),https://linkedin.com/in/nateherkelman,@nateherk,76287,"No-code AI automations, n8n, and small-business systems"
+18,Dr Philippa Hardman,Big elsewhere (X / YouTube),https://linkedin.com/in/dr-philippa-hardman-057851120,@drphilh,67428,AI and learning science for educators and L&D teams
+19,Anna Poplevina,Big elsewhere (X / YouTube),https://linkedin.com/in/annapoplevina,,52801,AI and tech explainers for creators and businesses
+20,Rachel Woods,Big elsewhere (X / YouTube),https://linkedin.com/in/woodsrach,@rachelwoods,47721,"AI operations, agent workflows, and business implementation"
+21,Liam Ottley,Big elsewhere (X / YouTube),https://linkedin.com/in/liamottley,@liamottley,45212,"AI agents, automation agencies, and AI business building"
+22,Nate B. Jones,Big elsewhere (X / YouTube),https://www.linkedin.com/in/natebjones,,26840,"AI news, strategy, and actionable guidance for builders and executives"
+23,Martin Musiol,Big elsewhere (X / YouTube),https://linkedin.com/in/martinmusiol1,,24886,"Generative AI concepts, tools, and practical implementation"
+24,Dan Shipper,Big elsewhere (X / YouTube),https://linkedin.com/in/danshipper,@danshipper,23528,"AI agents, personal workflows, and Every product experiments"
+25,Matt Palmer,Big elsewhere (X / YouTube),https://linkedin.com/in/matt-palmer,,21898,"Vibe coding, Replit Agent, and rapid product building"
+26,Duke Pan,Big elsewhere (X / YouTube),https://linkedin.com/in/dukepan,@imdukepan,16859,"AI agents, vibe coding, and real client implementations"
+27,Joe Njenga,Big elsewhere (X / YouTube),https://linkedin.com/in/njengah,@njengah,13825,"Claude Code, RAG, MCP, agents, and AI engineering"
+28,Ben Tossell,Big elsewhere (X / YouTube),https://linkedin.com/in/ben-tossell-70453537,@bentossell,13365,"No-code building, AI developer tools, and practical AI education"
+29,Matt Wolfe,Big elsewhere (X / YouTube),https://linkedin.com/in/matt-wolfe-30841712,@mreflow,11859,"AI tools, models, news, and practical creator workflows"
+30,Matthew Berman,Big elsewhere (X / YouTube),https://linkedin.com/in/matthewberman,@MatthewBerman,10008,"AI news, model releases, tools, and hands-on explainers"
+31,Laurie Wang,Big elsewhere (X / YouTube),https://linkedin.com/in/lauriewang,,7975,"Practical AI upskilling, productivity, and professional growth"
+32,Alex Finn,Big elsewhere (X / YouTube),https://linkedin.com/in/alex-finn-1848684a,@AlexFinnX,4855,"AI tools, agents, vibe coding, and creator-business experiments"
+33,Mike Russell,Big elsewhere (X / YouTube),https://linkedin.com/in/imikerussell,,2149,"No-code AI apps, creator workflows, and practical mentorship"
+34,Leon van Zyl,Big elsewhere (X / YouTube),https://linkedin.com/in/leonvz,@leonvanzyl,1792,"Agentic coding, vibe coding, Claude Code, Cursor, Codex, and OpenCode"
+35,Jack Appleby,Big elsewhere (X / YouTube),https://linkedin.com/in/jackappleby,@jappleby,unverified,"AI-assisted social strategy, content, and creator marketing"
+36,Greg Isenberg,Big elsewhere (X / YouTube),,@gregisenberg,unverified,"Startup ideas, AI products, community-led businesses"
+37,McKay Wrigley,Big elsewhere (X / YouTube),,@mckaywrigley,unverified,"AI coding, Claude Code workflows, building apps with agents"
+38,Peter Yang,Big elsewhere (X / YouTube),,@petergyang,unverified,"AI product building, interviews with AI builders"
+39,Zain Kahn,Big elsewhere (X / YouTube),,@heykahn,unverified,AI tools and productivity for professionals
+40,Aakash Gupta,Big elsewhere (X / YouTube),,@aakashg0,unverified,"AI for product managers, product growth"
+41,Ray Villalobos,Peer (your size),https://linkedin.com/in/planetoftheweb,,"67,997","Claude Code, vibe coding, agentic AI, and hands-on developer education"
+42,Louis-François Bouchard,Peer (your size),https://ca.linkedin.com/in/whats-ai,,"46,934","AI tools, applications, engineering education, and weekly AI explainers"
+43,Kristiyan Velkov,Peer (your size),https://linkedin.com/in/kristiyanvelkov,,"31,024","Cursor, MCP, AI security, frontend, and developer workflows"
+44,Yuval Avidani,Peer (your size),https://linkedin.com/in/yuval-avidani-87081474,,"30,548","AI agents, GenAI tools, ML experiments, and technical PoCs"
+45,Jenny Wen,Peer (your size),https://www.linkedin.com/in/jennywen,,"25,875","Claude, Cowork, Cursor, AI product design, and agent experiences"
+46,Shrey Shah,Peer (your size),https://linkedin.com/in/shreyshahh,,"22,339","AI agents, orchestration, graphs, and building with coding agents"
+47,Jax S.,Peer (your size),https://linkedin.com/in/iamjax,,"22,005",AI adoption and a free AI-agent builder for leaders
+48,Anul Agarwal,Peer (your size),https://in.linkedin.com/in/anulagarwal,,"19,399",Solo indie games and apps built with AI-assisted coding
+49,Shaw Talebi,Peer (your size),https://www.linkedin.com/in/shawhintalebi,,"16,455","AI engineering, data products, and AI builder education"
+50,Luigi Pederzani,Peer (your size),https://www.linkedin.com/in/luigipederzani,,"13,153","MCP frameworks, Claude connectors, ChatGPT apps, and developer tools"
+51,Zamina Ahmad,Peer (your size),https://www.linkedin.com/in/zamina-ahmad/,,"12,346","Applied AI systems, AI product leadership, and responsible AI"
+52,Jeff Williams,Peer (your size),https://www.linkedin.com/in/j-m-w,,"11,843","Secure enterprise vibe coding, AI agents, Cursor, and Superblocks"
+53,Ryo Lu,Peer (your size),https://www.linkedin.com/in/ryo-lu-7060b534,,"8,037",Cursor product design and turning ideas into software with AI
+54,Florian Bansac,Peer (your size),https://linkedin.com/in/florianbansac,,"7,884","AI-agent economy, agent monetization, workflows, and automation"
+55,Daniel Kan,Peer (your size),https://www.linkedin.com/in/danielkan,,"7,094","AI-assisted game building, daily game experiments, and shipping game prototypes"
+56,Gabriel Higareda,Peer (your size),https://www.linkedin.com/in/gabriel-higareda,,"6,804","Vibe coding, software builds, and lessons from shipping"
+57,Dayle Feliciano,Peer (your size),https://linkedin.com/in/daylefeliciano,,"6,799","AI agents, local LLMs, multi-agent workflows, and startup automations"
+58,Yeachan Heo,Peer (your size),https://linkedin.com/in/yeachan-heo-225b02219,,"6,768",Open-source Claude Code and Codex orchestration infrastructure
+59,Andrew Zhai,Peer (your size),https://www.linkedin.com/in/andrew-zhai-2796ab34,,"6,284",ML engineering at Cursor and AI coding-agent development
+60,Sean Johnson,Peer (your size),https://www.linkedin.com/in/sean-johnson-437b67a,,"6,226","Claude Code GTM modules, recipes, APIs, and open-source workflows"
+61,Dennis W.,Peer (your size),https://www.linkedin.com/in/denncc,,"6,213","Vibe coding, AI experiments, and software engineering"
+62,Brent Locks,Peer (your size),https://www.linkedin.com/in/brentlocks,,"6,178",AI frontend engineering and Builder.io product development
+63,Awoke Zemenu Getahun,Peer (your size),https://linkedin.com/in/awoke-zemenu-getahun,,"5,304","Multi-agent orchestration, LangGraph, ReAct, and visual agent builders"
+64,David Soria Parra,Peer (your size),https://uk.linkedin.com/in/david-soria-parra-4a78b3a,,"5,014","Model Context Protocol, developer tooling, and agent infrastructure"
+65,Alex Kim,Peer (your size),https://linkedin.com/in/alexanderkim,,"4,617","Production AI on Claude, MCP servers, automations, and agent orchestration"
+66,Carlton Aikins,Peer (your size),https://linkedin.com/in/carltonaikins,@31carlton7,"4,580","Open-source workspace coordinating Claude, Codex, Cursor, and other agents"
+67,Joe Marks,Peer (your size),https://www.linkedin.com/in/marksjoe,,"4,038",Agentic AI for Shopify advertising and practical AI tools
+68,Robin Singh Rawat,Peer (your size),https://linkedin.com/in/robinrawat1,,"3,861","AI agents, RAG, voice agents, n8n automation, and full-stack apps"
+69,Tyler Mashkow,Peer (your size),https://linkedin.com/in/tylermashkow,,"3,325","Custom dashboards, websites, CRMs, bots, and portals built with AI"
+70,Chad Metcalf,Peer (your size),https://www.linkedin.com/in/chadmetcalf,,"3,095",Open-source AI coding assistants and developer-tool startups
+71,Brian Casel,Peer (your size),https://www.linkedin.com/in/briancasel,,unverified,"AI-first development workflows, Agent OS, and SaaS product building"
+72,William Moss,Peer (your size),https://www.linkedin.com/in/thewillmoss,,unverified,"Claude Code, Codex, MCP, OpenCode, and agent-native development"
+73,James Harmon,Peer (your size),https://www.linkedin.com/in/jamesharmon-ai,,unverified,"Claude Code, AI agents, MCP servers, and developer training"
+74,Michael Murr,Peer (your size),https://www.linkedin.com/in/michel-murr,,unverified,"Claude Code, Codex, Cowork, and AI workflows for professionals"
+75,Ivana Todorovic (AuthoredUp),Competitor,https://linkedin.com/in/ivanatodorovic,,"18,336","Co-founder of AuthoredUp, LinkedIn drafting, formatting, and growth analytics"
+76,Elliott Murray (Postwise),Competitor,https://linkedin.com/in/elliottmurray,,"17,446","Founder of Postwise, AI ghostwriter and scheduler for LinkedIn, X, Threads"
+77,Eva Johanna Egg (Scripe),Competitor,https://linkedin.com/in/evajohannaegg,,"17,051","Co-founder of Scripe, AI personal-brand workspace for companies and creators"
+78,Tom Jacquesson (Taplio/Tweet Hunter),Competitor,https://linkedin.com/in/tomsaas,@tomjacquesson,"10,837","Built Taplio and Tweet Hunter for AI writing, growth, and engagement"
+79,Nevo David (Postiz),Competitor,https://linkedin.com/in/nevo-david,,"8,969","Founder of Postiz, agentic social scheduling across 25-plus channels"
+80,Chait Jain (9Catalyst),Competitor,https://linkedin.com/in/chait-jain,,"8,917","Builds AI SaaS, agents, automation, and rapid MVPs for founders"
+81,John Rice (AI Peekaboo),Competitor,https://www.linkedin.com/in/johnwilliamrice,,"5,086",SaaS and AI founder; builds AI-powered products for teams
+82,Alex L. (RooRoo AI Holding),Competitor,https://linkedin.com/in/alexander-lee-nyc,,"4,932","AI product builder offering agents, custom apps, and automation"
+83,Vivek Varma (Futurepedia),Competitor,https://linkedin.com/in/vivekvarma15516,,"2,179","Built Futurepedia, an AI discovery platform helping millions find tools"
+84,Francesco D. (Typefully),Competitor,https://linkedin.com/in/frankdilo,,"2,007","Co-founder of Typefully for writing, scheduling, and analytics across social networks"
+85,Christian Gruber (Halvday/ZODD),Competitor,https://linkedin.com/in/christiangruber,,"1,956","AI product engineering studio for agents, MVPs, and automation"
+86,Zahi Ariss (ARISSAI),Competitor,https://linkedin.com/in/arissai,,"1,459",AI product and SaaS architect building platforms end-to-end
+87,Abhishek Verma (PlanMySaaS),Competitor,https://linkedin.com/in/abhishek-verma-191531206,,"1,219","AI product architect covering SaaS planning, automation, and startup systems"
+88,Danilo Nikaljevic (ToolSignal),Competitor,https://linkedin.com/in/danilo-nikaljevic-96954b400,@toolsignalai,165,Reviews three AI tools weekly with practical workflow recommendations
+89,Nick Shawnley (Midnight Labs),Competitor,https://linkedin.com/in/shawnley,,unverified,AI consultant and SaaS builder delivering automation and software products
+90,Franziskus Borrmann (KiVenture),Competitor,https://linkedin.com/in/franziskusb,,unverified,AI automation consultant building rapid pilots for SaaS and SMEs
+91,Dhananjay Prajapati (ProExpert),Competitor,https://linkedin.com/in/dhananjayms,,unverified,"Builds production SaaS with LangGraph, CrewAI, and agentic workflows"
+92,Varinder S. (AsyncCraft),Competitor,https://linkedin.com/in/varindernagra,,unverified,AI automation consultant shipping AI-native products and rapid MVPs
+93,Tyler Dreher (Sprinter Consulting),Competitor,https://linkedin.com/in/tyler-dreher,,unverified,Agentic AI expert building custom software and AI operating systems
+94,Oleksandr Rybalchenko (Nocodly),Competitor,https://linkedin.com/in/oleksandr-rybalchenko,,unverified,Solo AI product engineer building SaaS and helping founders ship faster
+95,Talukder Sobur Ahmed (iaiagency),Competitor,https://linkedin.com/in/talukder-sobur-ahmed,,unverified,"AI agent builder delivering LLM applications, SaaS, and automation"
+96,Pankaj Kumar (AI Consultant),Competitor,https://pk.linkedin.com/in/pankaj-malhi,,unverified,"Builds AI agents, automations, and MVPs for SaaS founders"
+97,Shubhankar S (1 Percent AI Solutions),Competitor,https://in.linkedin.com/in/shubhankarai,,unverified,SaaS founder building LinkedIn AI agents and business automation tools
+98,Deven Bhooshan (Supergrow),Competitor,https://linkedin.com/in/devenbhooshan,,unverified,"Co-founder of Supergrow, an AI LinkedIn branding and scheduling platform"
+99,Stephen S. (The Prompt Index),Competitor,https://linkedin.com/in/stephen-gpt,,unverified,"Maintains AI tools, prompts, images, GPTs databases and weekly newsletter"
+100,Andrew Wall (theaidirectory.io),Competitor,https://linkedin.com/in/drewwall,,unverified,"Built a curated AI directory with tools, news, learning, and reports"
