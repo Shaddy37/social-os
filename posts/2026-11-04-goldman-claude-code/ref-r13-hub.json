@@ -1,0 +1,144 @@
+{
+  "world": "ref-r13-hub",
+  "structure": "hub",
+  "motion": "reveal",
+  "theme": "dark",
+  "name": "Muhammad Shadab Shams",
+  "source": "Every rule here runs on GoPickStack and ApePublish today.",
+  "cta": "DM me BUILD",
+  "headline": "Goldman Sachs Took\n[[Claude Code]] Away",
+  "sub": {
+    "bold": "Bankers out. Engineers stay.",
+    "rest": "Why, and the 5 rules I use."
+  },
+  "core": {
+    "mono": "GS",
+    "kicker": "GOLDMAN SACHS · OCTOBER RULE",
+    "title": "Claude Code is for engineers only now",
+    "rest": "Bankers built their own tools with it. October's new rules ended that.",
+    "rows": [
+      {
+        "ok": false,
+        "color": "pink",
+        "label": "LOST",
+        "text": "Bankers and traders"
+      },
+      {
+        "ok": true,
+        "color": "green",
+        "label": "KEPT",
+        "text": "Engineers and strats"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "tag": "01 WHO LOST IT",
+      "color": "pink",
+      "title": "Bankers and traders",
+      "chips": [
+        "client trades",
+        "market tests",
+        "charts"
+      ],
+      "fact": "They used it to **follow client trades**, test market moves and draft text and visuals.",
+      "label": "WHAT THEY LOST",
+      "line": "Their own build tool."
+    },
+    {
+      "tag": "02 WHO KEPT IT",
+      "color": "green",
+      "title": "Engineers and strats",
+      "chips": [
+        "{{12,000}} engineers",
+        "strats"
+      ],
+      "fact": "Strats **code, research and trade**, so they kept their access.",
+      "label": "THE NEW RULE",
+      "line": "Only people who build for a living."
+    },
+    {
+      "tag": "03 WHY",
+      "color": "orange",
+      "title": "Agents on work laptops",
+      "chips": [
+        "passwords",
+        "bad orders",
+        "bad add-ons"
+      ],
+      "fact": "The worry: an agent on a work laptop can **leak passwords** or pull in a poisoned add-on.",
+      "label": "REPLIT'S CEO",
+      "line": "“The ban hammer is coming down.”"
+    },
+    {
+      "tag": "MY RULE 1",
+      "color": "violet",
+      "title": "Reads yes, writes ask",
+      "chips": [
+        {
+          "t": "Supabase",
+          "logo": "supabase.svg"
+        }
+      ],
+      "fact": "My agents can **read** my database. Every change to real data waits for my yes.",
+      "label": "STOPS",
+      "line": "An agent wiping real data."
+    },
+    {
+      "tag": "MY RULE 2",
+      "color": "blue",
+      "title": "Keys stay locked away",
+      "chips": [
+        {
+          "t": "GitHub secrets",
+          "logo": "github.svg"
+        }
+      ],
+      "fact": "Every key lives in **GitHub secrets**. Never in a chat, never in the code.",
+      "label": "STOPS",
+      "line": "A leaked key on a laptop."
+    },
+    {
+      "tag": "MY RULE 3",
+      "color": "teal",
+      "title": "One builds, one checks",
+      "chips": [
+        "Antigravity",
+        {
+          "t": "Claude",
+          "logo": "claude.svg"
+        }
+      ],
+      "fact": "Antigravity writes the code. **A second agent reviews it** before I see it.",
+      "label": "STOPS",
+      "line": "An agent grading its own work."
+    },
+    {
+      "tag": "MY RULE 4",
+      "color": "orange",
+      "title": "Green tests or it waits",
+      "chips": [
+        {
+          "t": "Workers",
+          "logo": "workers.svg"
+        },
+        "tests"
+      ],
+      "fact": "Nothing goes live until **every test passes**. I batch changes, then ship once.",
+      "label": "STOPS",
+      "line": "A broken page in front of users."
+    },
+    {
+      "tag": "MY RULE 5",
+      "color": "pink",
+      "title": "Agents never share a desk",
+      "chips": [
+        "own copy"
+      ],
+      "fact": "Each agent works on **its own copy**. None of them can overwrite another.",
+      "label": "STOPS",
+      "line": "Two agents breaking each other."
+    }
+  ],
+  "verdict": "Big bank or one person: **give the tool rules before access.**"
+}

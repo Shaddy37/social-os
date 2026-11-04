@@ -1,0 +1,173 @@
+{
+  "world": "ref-r15-tree",
+  "structure": "tree",
+  "motion": "walk",
+  "theme": "dark",
+  "name": "Muhammad Shadab Shams",
+  "source": "Every rule here runs on GoPickStack and ApePublish today.",
+  "cta": "DM me BUILD",
+  "headline": "What My Agents Can\nand [[Can't Touch]]",
+  "sub": {
+    "bold": "Goldman locked it down.",
+    "rest": "My version for one person."
+  },
+  "root": {
+    "title": "Me + my agents",
+    "line": "I give the job. The rules do the rest.",
+    "tools": [
+      {
+        "logo": "claude.svg",
+        "name": "Claude Code"
+      },
+      {
+        "logo": "openai.svg",
+        "name": "Codex"
+      },
+      {
+        "logo": "opencode.svg",
+        "name": "OpenCode"
+      },
+      {
+        "logo": "hermes.png",
+        "name": "Hermes"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "name": "Do it alone",
+      "color": "green",
+      "ruleLabel": "RULE",
+      "rule": "no need to ask",
+      "rows": [
+        {
+          "mono": "PL",
+          "name": "Plan the work",
+          "job": "before any code"
+        },
+        {
+          "logo": "github.svg",
+          "name": "Read the code",
+          "job": "every repo"
+        },
+        {
+          "logo": "supabase.svg",
+          "name": "Read the data",
+          "job": "read tools only"
+        },
+        {
+          "mono": "TV",
+          "name": "Search the web",
+          "job": "with Tavily"
+        },
+        {
+          "mono": "CP",
+          "name": "Draft a change",
+          "job": "on its own copy"
+        },
+        {
+          "mono": "TS",
+          "name": "Run the tests",
+          "job": "any time"
+        }
+      ]
+    },
+    {
+      "name": "Ask me first",
+      "color": "orange",
+      "ruleLabel": "RULE",
+      "rule": "waits for my yes",
+      "rows": [
+        {
+          "logo": "supabase.svg",
+          "name": "Change real data",
+          "job": "writes ask me"
+        },
+        {
+          "logo": "github.svg",
+          "name": "Merge a change",
+          "job": "only on green"
+        },
+        {
+          "logo": "workers.svg",
+          "name": "Go live",
+          "job": "GoPickStack"
+        },
+        {
+          "mono": "VC",
+          "name": "Ship ApePublish",
+          "job": "one batch a day"
+        },
+        {
+          "mono": "OS",
+          "name": "Edit the rules",
+          "job": "only if I say so"
+        },
+        {
+          "mono": "AP",
+          "name": "Start a cloud run",
+          "job": "only on my call"
+        }
+      ]
+    },
+    {
+      "name": "Never",
+      "color": "pink",
+      "ruleLabel": "RULE",
+      "rule": "blocked, always",
+      "rows": [
+        {
+          "logo": "github.svg",
+          "name": "See my keys",
+          "job": "GitHub secrets"
+        },
+        {
+          "mono": "CP",
+          "name": "Overwrite others",
+          "job": "own copy only"
+        },
+        {
+          "mono": "QA",
+          "name": "Check its own work",
+          "job": "never"
+        },
+        {
+          "mono": "IN",
+          "name": "Post for me",
+          "job": "I hit publish"
+        },
+        {
+          "mono": "DM",
+          "name": "Message anyone",
+          "job": "I send every DM"
+        }
+      ]
+    }
+  ],
+  "first": {
+    "title": "**Set this up in your first hour.** One rule at a time.",
+    "steps": [
+      {
+        "text": "Turn off **write tools** for your database agent.",
+        "chip": "read only"
+      },
+      {
+        "text": "Move every key into **your host's secrets**.",
+        "chip": "GitHub secrets"
+      },
+      {
+        "text": "Let **a second agent** review each change.",
+        "chip": "builder + checker"
+      },
+      {
+        "text": "Ship only when **every test is green**.",
+        "chip": "red means wait"
+      },
+      {
+        "text": "Give each agent **its own copy** of the code.",
+        "chip": "one copy each"
+      }
+    ]
+  },
+  "verdict": "Goldman pulled the tool. **You only need the rules.**"
+}

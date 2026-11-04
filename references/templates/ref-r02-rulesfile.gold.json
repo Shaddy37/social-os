@@ -1,0 +1,110 @@
+{
+  "_help": "GOLD for ref-r02-rulesfile: first used on posts/2026-11-04-goldman-claude-code",
+  "world": "ref-r02-rulesfile",
+  "structure": "file",
+  "motion": "write",
+  "theme": "dark",
+  "name": "Muhammad Shadab Shams",
+  "source": "Every rule here runs on GoPickStack and ApePublish today.",
+  "cta": "DM me BUILD",
+  "eyebrow": "MY AGENT RULES · CLAUDE CODE · ANTIGRAVITY",
+  "headline": "The 5 Rules That Keep\nMy [[AI Agents Safe]]",
+  "sub": {
+    "bold": "Goldman pulled it from bankers.",
+    "rest": "I run agents with these."
+  },
+  "file": "agent-rules.md",
+  "path": "",
+  "button": "Copy rules",
+  "done": "Copied",
+  "split": 3,
+  "sections": [
+    {
+      "title": "Reads yes, writes ask",
+      "color": "violet",
+      "lines": [
+        "Agents may **read** the database.",
+        "Every change to real data **waits for my yes**.",
+        "Supabase: read tools on, write tools ask.",
+        "If it needs to write, it asks me in chat.",
+        "One wrong write can wipe real data."
+      ]
+    },
+    {
+      "title": "Keys stay locked away",
+      "color": "blue",
+      "lines": [
+        "Every key lives in **GitHub secrets**.",
+        "Never pasted in a chat. Never in the code.",
+        "Same rule for every agent, every repo.",
+        "OpenRouter and Tavily keys: secrets only.",
+        "A key in a chat is a key in the logs."
+      ]
+    },
+    {
+      "title": "One builds, one checks",
+      "color": "teal",
+      "lines": [
+        "Antigravity writes the code.",
+        "**A second agent reviews** every change.",
+        "No agent ever grades its own work.",
+        "I read the review, then I say merge.",
+        "Two agents catch what one agent misses."
+      ]
+    },
+    {
+      "title": "Green tests or it waits",
+      "color": "green",
+      "lines": [
+        "Nothing goes live until **every test passes**.",
+        "I batch changes, then ship once.",
+        "A red test means the agent fixes it first.",
+        "Vercel has a daily cap. No wasted deploys.",
+        "A broken page never reaches a real user."
+      ]
+    },
+    {
+      "title": "Agents never share a desk",
+      "color": "orange",
+      "lines": [
+        "Each agent works on **its own copy**.",
+        "Before a push: check nobody changed it.",
+        "Never overwrite another agent's work.",
+        "3 agents at once, each on its own part.",
+        "Their work meets only after review."
+      ]
+    },
+    {
+      "tag": "GO",
+      "title": "Copy this into your agent",
+      "color": "pink",
+      "lines": [
+        "Open your agent's rules file.",
+        "Claude Code: CLAUDE.md. Codex: AGENTS.md.",
+        "Paste rules **01 to 05** at the top.",
+        "Change the names to your own tools.",
+        "Start with rule 01 today. Add one a week."
+      ]
+    }
+  ],
+  "proof": {
+    "color": "orange",
+    "title": "Why I wrote these down",
+    "text": "Goldman Sachs gave Claude Code back to **engineers only**. A solo builder needs the same rules, just smaller.",
+    "stats": [
+      {
+        "v": "2",
+        "l": "live SaaS, built solo"
+      },
+      {
+        "v": "{{224+}}",
+        "l": "tools tested on GoPickStack"
+      },
+      {
+        "v": "{{50,000+}}",
+        "l": "posts made on ApePublish"
+      }
+    ]
+  },
+  "verdict": "Big bank or one person: **give the tool rules before access.**"
+}

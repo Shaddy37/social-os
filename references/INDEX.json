@@ -1,0 +1,270 @@
+{
+  "_what": "Every reference Shadab saved. Written by npm run ref (never by hand). r11 was a copy of r06, so it does not exist. Comment-image references live in references/comments/.",
+  "refs": [
+    {
+      "id": "r01",
+      "title": "How to Edit Videos with Claude",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie/r01.gif",
+      "card": "references/cards/r01.md",
+      "why": "",
+      "added": "2026-11-03",
+      "status": "studied",
+      "shapes": [
+        "steps"
+      ],
+      "template": null,
+      "world": null
+    },
+    {
+      "id": "r02",
+      "title": "How to Edit Videos with Claude (the prompt itself)",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie/r02.gif",
+      "card": "references/cards/r02.md",
+      "why": "",
+      "added": "2026-11-03",
+      "status": "made",
+      "shapes": [
+        "steps",
+        "system"
+      ],
+      "template": "ref-r02-rulesfile",
+      "world": null
+    },
+    {
+      "id": "r03",
+      "title": "Top 30 Claude Code Plugins",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie/r03.jpg",
+      "card": "references/cards/r03.md",
+      "why": "",
+      "added": "2026-11-03",
+      "status": "studied",
+      "shapes": [
+        "catalogue",
+        "ranked"
+      ],
+      "template": null,
+      "world": null
+    },
+    {
+      "id": "r04",
+      "title": "27 Things to Install in Claude for LinkedIn",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie/r04.gif",
+      "card": "references/cards/r04.md",
+      "why": "",
+      "added": "2026-11-03",
+      "status": "world",
+      "shapes": [
+        "catalogue",
+        "system"
+      ],
+      "template": null,
+      "world": "finder"
+    },
+    {
+      "id": "r05",
+      "title": "\"Marketing is dead\"",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie/r05.gif",
+      "card": "references/cards/r05.md",
+      "why": "",
+      "added": "2026-11-03",
+      "status": "studied",
+      "shapes": [
+        "compare",
+        "ranked"
+      ],
+      "template": null,
+      "world": null
+    },
+    {
+      "id": "r06",
+      "title": "The Second Brain Behind My LinkedIn",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie/r06.gif",
+      "card": "references/cards/r06.md",
+      "why": "",
+      "added": "2026-11-03",
+      "status": "studied",
+      "shapes": [
+        "system"
+      ],
+      "template": null,
+      "world": null
+    },
+    {
+      "id": "r07",
+      "title": "Clean up your AI automations (with Zapier)",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie/r07.gif",
+      "card": "references/cards/r07.md",
+      "why": "",
+      "added": "2026-11-03",
+      "status": "world",
+      "shapes": [
+        "steps"
+      ],
+      "template": null,
+      "world": "pipeline"
+    },
+    {
+      "id": "r08",
+      "title": "Make Claude your Graphic Designer",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie/r08.gif",
+      "card": "references/cards/r08.md",
+      "why": "",
+      "added": "2026-11-03",
+      "status": "studied",
+      "shapes": [
+        "steps",
+        "system"
+      ],
+      "template": null,
+      "world": null
+    },
+    {
+      "id": "r09",
+      "title": "Claude and I run every channel",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie/r09.gif",
+      "card": "references/cards/r09.md",
+      "why": "",
+      "added": "2026-11-03",
+      "status": "world",
+      "shapes": [
+        "system",
+        "catalogue"
+      ],
+      "template": null,
+      "world": "orgchart"
+    },
+    {
+      "id": "r10",
+      "title": "Design 2025 vs Design 2026",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie/r10.gif",
+      "card": "references/cards/r10.md",
+      "why": "",
+      "added": "2026-11-03",
+      "status": "world",
+      "shapes": [
+        "compare"
+      ],
+      "template": null,
+      "world": "split"
+    },
+    {
+      "id": "r12",
+      "title": "12 Free Repos To Build Games With AI",
+      "creator": "Muhammad Ayan",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/ayan/r12.gif",
+      "card": "references/cards/r12.md",
+      "why": "his #1 target in the first batch",
+      "added": "2026-11-03",
+      "status": "world",
+      "shapes": [
+        "catalogue"
+      ],
+      "template": null,
+      "world": "library"
+    },
+    {
+      "id": "r13",
+      "title": "How Does Boris Cherny Use Claude Code Now?",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie/r13.gif",
+      "card": "references/cards/r13.md",
+      "why": "",
+      "added": "2026-11-03",
+      "status": "made",
+      "shapes": [
+        "steps",
+        "system"
+      ],
+      "template": "ref-r13-hub",
+      "world": null
+    },
+    {
+      "id": "r14",
+      "title": "Claude Motion Physics",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie/r14.gif",
+      "card": "references/cards/r14.md",
+      "why": "",
+      "added": "2026-11-03",
+      "status": "studied",
+      "shapes": [
+        "catalogue"
+      ],
+      "template": null,
+      "world": null
+    },
+    {
+      "id": "r15",
+      "title": "42 Things to Install in Claude",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie/r15.gif",
+      "card": "references/cards/r15.md",
+      "why": "",
+      "added": "2026-11-03",
+      "status": "made",
+      "shapes": [
+        "catalogue",
+        "system"
+      ],
+      "template": "ref-r15-tree",
+      "world": null
+    },
+    {
+      "id": "r16",
+      "title": "How I Really Use AI to Ship Products (the graphic Charlie made for Shadab)",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/mine/charlie-made-for-shadab.gif",
+      "card": "references/cards/r16.md",
+      "why": "Charlie made it for him: his north star",
+      "added": "2026-11-03",
+      "status": "world",
+      "shapes": [
+        "system",
+        "steps",
+        "catalogue"
+      ],
+      "template": null,
+      "world": "circuit"
+    }
+  ]
+}
