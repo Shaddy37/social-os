@@ -1,0 +1,82 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../worlds/base.css">
+<!-- REF-R13-HUB: Shadab's version of r13 (Charlie Hills, "How Does Boris Cherny Use Claude Code Now?").
+     Shape kept: one subject in the centre, 8 cards around it on curved wires, each card = tab, title, chips, one fact, a label line.
+     Motion kept: everything starts grey, cards light up in colour one by one in reading order with their wire.
+     Changed: his tokens, his accent, his headshot, the centre is a news card (never a photo we may not use). -->
+<style>
+#wires { position: absolute; inset: 0; pointer-events: none; }
+.card { position: absolute; width: 320px; height: 288px; border-radius: 18px; border: 1.5px solid; background: var(--card); padding: 26px 20px 16px; display: flex; flex-direction: column; }
+.card .tab { position: absolute; top: -13px; left: 16px; font-family: "JetBrains Mono", monospace; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 5px 11px; border-radius: 999px; color: #fff; white-space: nowrap; }
+.card .t { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.12; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.chip { font-family: "JetBrains Mono", monospace; font-size: 13.5px; font-weight: 600; padding: 5px 9px; border-radius: 8px; border: 1px solid var(--line); background: var(--win); color: var(--ink); white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
+.chip img { width: 16px; height: 16px; padding: 1.5px; border-radius: 4px; background: #FFFFFF; box-sizing: border-box; } /* white tile: dark logos (GitHub) stay visible on the dark theme */
+.card .q { font-size: 17px; color: var(--body); font-weight: 500; line-height: 1.38; margin-top: 12px; }
+.card .q b { color: var(--ink); }
+.card .foot { margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--line); }
+.card .foot .lab { font-size: 10.5px; display: block; margin-bottom: 3px; }
+.card .foot .ln { font-size: 15px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; }
+#core { position: absolute; left: 380px; top: 582px; width: 320px; height: 288px; border-radius: 22px; background: var(--strip); color: #EEF2F9; padding: 20px 20px 16px; display: flex; flex-direction: column; box-shadow: 0 24px 50px -24px rgba(11,18,32,0.55); }
+body.dark #core { background: #EEF2F9; color: #0B1220; }
+#core .k { display: flex; align-items: center; gap: 10px; font-family: "JetBrains Mono", monospace; font-size: 11.5px; font-weight: 800; letter-spacing: 0.12em; color: #93A0B8; }
+body.dark #core .k { color: #687187; }
+#core .k .logo { width: 34px; height: 34px; flex-basis: 34px; border-radius: 9px; }
+#core .big { font-size: 27px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.08; margin-top: 12px; }
+#core .big .grad { padding-right: 2px; }
+#core .rest { font-size: 14.5px; line-height: 1.38; margin-top: 8px; color: #C9D3E4; font-weight: 500; }
+body.dark #core .rest { color: #343D52; }
+#core .rows { margin-top: auto; display: flex; flex-direction: column; gap: 6px; }
+#core .row { display: flex; align-items: center; gap: 9px; font-size: 14.5px; font-weight: 700; border-radius: 10px; padding: 7px 10px; background: rgba(238,242,249,0.08); white-space: nowrap; overflow: hidden; }
+body.dark #core .row { background: rgba(11,18,32,0.06); }
+#core .row .m { width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; flex: 0 0 20px; color: #fff; font-size: 12px; font-weight: 800; }
+#core .row .lb { font-family: "JetBrains Mono", monospace; font-size: 11px; letter-spacing: 0.1em; opacity: 0.7; }
+#verdict { position: absolute; left: 44px; right: 44px; top: 1204px; font-size: 22px; font-weight: 500; color: var(--body); letter-spacing: -0.015em; white-space: nowrap; overflow: hidden; }
+#verdict b { color: var(--ink); }
+footer { position: absolute; left: 44px; right: 44px; top: 1262px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.src { font-size: 15px; color: var(--muted); font-weight: 500; line-height: 1.35; max-width: 700px; }
+</style></head><body>
+<div id="stage"><div id="orb"></div><div id="hdr"></div>
+<svg id="wires" width="1080" height="1350"></svg>
+<div id="cards"></div>
+<div id="core"></div>
+<div id="verdict" data-fit data-slot="verdict"></div>
+<footer><div class="src" data-maxlines="2" data-slot="source" id="src"></div><div class="cta" id="cta"></div></footer></div>
+<script>window.ASSETS = "../../brand/assets/";</script><script src="../../worlds/lib.js"></script>
+<script>
+const { S, esc, md, header, tick, ease, smooth, col, tint, logo } = L;
+document.getElementById("hdr").outerHTML = header();
+const COLS = ["violet", "blue", "green", "orange", "pink", "teal", "violet", "blue"];
+// 8 seats around the core, in reading order: top row left to right, middle left, middle right, bottom row left to right
+const SEAT = [[32, 272], [380, 272], [728, 272], [32, 582], [728, 582], [32, 892], [380, 892], [728, 892]];
+const cards = (S.cards || []).slice(0, 8);
+document.getElementById("cards").innerHTML = cards.map((c, i) => { const k = c.color || COLS[i]; const [x, y] = SEAT[i];
+  return `<div class="card" data-i="${i}" style="left:${x}px;top:${y}px;border-color:${col(k)};background:linear-gradient(${tint(k)},${tint(k)}),var(--card)">
+  <span class="tab" style="background:${col(k)}">${esc(c.tag)}</span>
+  <div class="t" data-fit data-maxlines="2" data-slot="cards.title">${md(c.title)}</div>
+  <div class="chips" data-fit data-slot="cards.chips">${(c.chips || []).slice(0, 3).map(ch => typeof ch === "string" ? `<span class="chip">${md(ch)}</span>` : `<span class="chip">${ch.logo ? `<img src="${L.A}logos/${esc(ch.logo)}">` : ""}${md(ch.t)}</span>`).join("")}</div>
+  <div class="q" data-maxlines="3" data-slot="cards.fact">${md(c.fact)}</div>
+  <div class="foot"><span class="lab" style="color:${col(k)}">${esc(c.label || "WHY")}</span><div class="ln" data-fit data-maxlines="2" data-slot="cards.line">${md(c.line)}</div></div></div>`; }).join("");
+const C = S.core || {};
+document.getElementById("core").innerHTML = `<div class="k"><span class="logo">${logo(C)}</span><span data-fit data-slot="core.kicker">${esc(C.kicker)}</span></div>
+  <div class="big" data-maxlines="3" data-slot="core.title">${md(C.title)}</div>
+  <div class="rest" data-maxlines="3" data-slot="core.rest">${md(C.rest)}</div>
+  <div class="rows">${(C.rows || []).slice(0, 2).map(r => `<div class="row"><span class="m" style="background:${col(r.color || "green")}">${r.ok ? "✓" : "✕"}</span><span class="lb">${esc(r.label)}</span><span data-fit data-slot="core.rows.text">${md(r.text)}</span></div>`).join("")}</div>`;
+document.getElementById("verdict").innerHTML = md(S.verdict); document.getElementById("src").innerHTML = md(S.source); document.getElementById("cta").textContent = S.cta || "";
+// curved wires from the core's edge to each card, in the card's colour
+const core = document.getElementById("core").getBoundingClientRect(); const cx = core.left + core.width / 2, cy = core.top + core.height / 2;
+const W = document.getElementById("wires"); const CE = [...document.querySelectorAll(".card")];
+W.innerHTML = CE.map((e, i) => { const r = e.getBoundingClientRect(); const k = cards[i].color || COLS[i];
+  const ex = r.left + r.width / 2 < cx - 10 ? r.right : r.left + r.width / 2 > cx + 10 ? r.left : r.left + r.width / 2;
+  const ey = r.top + r.height / 2 < cy - 10 ? (Math.abs(r.left + r.width / 2 - cx) < 10 ? r.bottom : r.top + r.height / 2) : r.top + r.height / 2 > cy + 10 ? (Math.abs(r.left + r.width / 2 - cx) < 10 ? r.top : r.top + r.height / 2) : r.top + r.height / 2;
+  const sx = ex < cx - 10 ? core.left : ex > cx + 10 ? core.right : cx, sy = ey < cy - 10 ? core.top : ey > cy + 10 ? core.bottom : cy;
+  const mx = (sx + ex) / 2, my = (sy + ey) / 2; const d = `M${sx},${sy} Q${sx === cx ? sx : mx},${sy === cy ? sy : my} ${ex},${ey}`;
+  return `<path d="${d}" fill="none" stroke="${col(k)}" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5" data-w="${i}" opacity="0.25"/><circle cx="${ex}" cy="${ey}" r="4.5" fill="${col(k)}" data-d="${i}" opacity="0.25"/>`; }).join("");
+const WP = [...W.querySelectorAll("path")], WD = [...W.querySelectorAll("circle")];
+window.DURATION = 10;
+// grey to colour, card by card in reading order (r13's motion). Filter + opacity only, never scale.
+window.at = t => { tick(ease(t / 0.9)); const fade = 1 - smooth((t - 9.55) / 0.4);
+  CE.forEach((e, i) => { const k = smooth((t - 0.6 - i * 0.62) / 0.4) * fade; e.style.filter = `grayscale(${(1 - k).toFixed(3)})`; e.style.opacity = (0.5 + 0.5 * k).toFixed(3);
+    WP[i].setAttribute("opacity", (0.25 + 0.75 * k).toFixed(3)); WD[i].setAttribute("opacity", (0.25 + 0.75 * k).toFixed(3)); });
+};
+window.FINAL = 6.4; window.at(0);
+</script></body></html>

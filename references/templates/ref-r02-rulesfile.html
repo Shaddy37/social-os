@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../worlds/base.css">
+<!-- REF-R02-RULESFILE: Shadab's version of r02 (Charlie Hills, the video-edit PROMPT itself in an app window).
+     Shape kept: the graphic IS the copy-ready file, in one app window with a Copy button, two dense columns of sections,
+     a mono caps eyebrow, and a proof card bottom right. Changed: his tokens, his accent, his real rules, his proof.
+     Motion: the lines write in, section by section, then the Copy button turns into Copied. -->
+<style>
+#eyebrow { position: absolute; left: 44px; top: 22px; font-family: "JetBrains Mono", monospace; font-size: 12.5px; font-weight: 800; letter-spacing: 0.16em; color: var(--muted); white-space: nowrap; }
+header { top: 52px; }
+#win { position: absolute; left: 32px; right: 32px; top: 272px; height: 914px; border-radius: 18px; border: 1px solid var(--line); background: var(--win); overflow: hidden; box-shadow: 0 30px 60px -34px rgba(11,18,32,0.45); }
+.wbar { height: 48px; display: flex; align-items: center; gap: 8px; padding: 0 14px; border-bottom: 1px solid var(--line); background: var(--side); }
+.wbar i { width: 12px; height: 12px; border-radius: 50%; display: block; }
+.wbar .tabf { margin-left: 12px; font-family: "JetBrains Mono", monospace; font-size: 13.5px; font-weight: 700; color: var(--ink); padding: 6px 12px; border-radius: 8px; background: var(--win); border: 1px solid var(--line); }
+.wbar .path { font-family: "JetBrains Mono", monospace; font-size: 12.5px; color: var(--muted); margin-left: 6px; }
+.wbar .copy { margin-left: auto; font-size: 14px; font-weight: 700; padding: 7px 14px; border-radius: 9px; border: 1.5px solid var(--ink); color: var(--ink); display: flex; align-items: center; gap: 8px; white-space: nowrap; position: relative; }
+.wbar .copy .done { position: absolute; inset: -1.5px; border-radius: 9px; background: #059669; color: #fff; display: flex; align-items: center; justify-content: center; gap: 6px; opacity: 0; }
+#cols { position: absolute; left: 0; right: 0; top: 48px; bottom: 182px; display: grid; grid-template-columns: 1fr 1fr; }
+.col { padding: 18px 20px 10px 0; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; }
+.col + .col { border-left: 1px solid var(--line); }
+.sec { border-radius: 12px; }
+.sec .h, .sec .ln { position: relative; padding-left: 54px; }
+.sec .h::after, .sec .ln::after { content: attr(data-n); position: absolute; left: 0; width: 36px; text-align: right; font-family: "JetBrains Mono", monospace; font-size: 12.5px; font-weight: 500; color: var(--muted); opacity: 0.55; top: 0.35em; }
+.sec .h { font-family: "JetBrains Mono", monospace; font-size: 17.5px; font-weight: 800; letter-spacing: -0.01em; display: flex; align-items: baseline; gap: 8px; white-space: nowrap; line-height: 1.7; }
+.sec .h .n { font-size: 12px; padding: 2px 7px; border-radius: 6px; color: #fff; }
+.sec .ln { font-family: "JetBrains Mono", monospace; font-size: 16px; line-height: 1.75; color: var(--body); }
+.sec .ln::before { content: "- "; color: var(--muted); }
+.sec .ln b { color: var(--ink); font-weight: 800; }
+#proof { position: absolute; left: 22px; right: 22px; bottom: 18px; height: 148px; border-radius: 14px; border: 1.5px solid; padding: 16px 18px; display: grid; grid-template-columns: 1fr 1.15fr; gap: 18px; align-items: center; }
+#proof .pt { font-size: 18px; font-weight: 700; letter-spacing: -0.015em; }
+#proof .pl { font-size: 14.5px; line-height: 1.4; color: var(--body); margin-top: 6px; font-weight: 500; }
+#proof .pl b { color: var(--ink); }
+#proof .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+#proof .st { border-radius: 10px; background: var(--win); border: 1px solid var(--line); padding: 9px 10px; }
+#proof .st .v { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; }
+#proof .st .l { font-size: 12px; color: var(--muted); font-weight: 600; margin-top: 2px; line-height: 1.25; }
+#verdict { position: absolute; left: 44px; right: 44px; top: 1206px; font-size: 22px; font-weight: 500; color: var(--body); letter-spacing: -0.015em; white-space: nowrap; overflow: hidden; }
+#verdict b { color: var(--ink); }
+footer { position: absolute; left: 44px; right: 44px; top: 1262px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.src { font-size: 15px; color: var(--muted); font-weight: 500; line-height: 1.35; max-width: 700px; }
+</style></head><body>
+<div id="stage"><div id="orb"></div><div id="eyebrow" data-fit data-slot="eyebrow"></div><div id="hdr"></div>
+<div id="win"><div class="wbar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><span class="tabf" id="file"></span><span class="path" id="path"></span>
+  <span class="copy" id="copy"><span id="cbtn"></span><span class="done" id="cdone"></span></span></div>
+  <div id="cols"><div class="col" id="c1"></div><div class="col" id="c2"></div></div></div>
+<div id="verdict" data-fit data-slot="verdict"></div>
+<footer><div class="src" data-maxlines="2" data-slot="source" id="src"></div><div class="cta" id="cta"></div></footer></div>
+<script>window.ASSETS = "../../brand/assets/";</script><script src="../../worlds/lib.js"></script>
+<script>
+const { S, esc, md, header, tick, ease, smooth, col, tint } = L;
+document.getElementById("hdr").outerHTML = header();
+document.getElementById("eyebrow").textContent = S.eyebrow || "";
+document.getElementById("file").textContent = S.file || "rules.md"; document.getElementById("path").textContent = S.path || "";
+document.getElementById("cbtn").textContent = S.button || "Copy"; document.getElementById("cdone").textContent = "✓ " + (S.done || "Copied");
+const COLS = ["violet", "blue", "teal", "green", "orange", "pink"];
+const secs = (S.sections || []).slice(0, 6); const split = S.split || Math.ceil(secs.length / 2);
+const sec = (s, i) => { const k = s.color || COLS[i]; return `<div class="sec" data-s="${i}"><div class="h" style="color:${col(k)}" data-fit data-slot="sections.title"><span class="n" style="background:${col(k)}">${s.tag ? esc(s.tag) : String(i + 1).padStart(2, "0")}</span>${esc(s.title)}</div>
+  ${(s.lines || []).slice(0, 5).map(l => `<div class="ln" data-maxlines="2" data-slot="sections.lines">${md(l)}</div>`).join("")}</div>`; };
+document.getElementById("c1").innerHTML = secs.slice(0, split).map((s, i) => sec(s, i)).join("");
+const P = S.proof || {}; const pk = P.color || "pink";
+document.getElementById("c2").innerHTML = secs.slice(split).map((s, i) => sec(s, i + split)).join("");
+document.getElementById("win").insertAdjacentHTML("beforeend", `<div id="proof" style="border-color:${col(pk)};background:linear-gradient(${tint(pk)},${tint(pk)}),var(--win)"><div><div class="pt" data-fit data-slot="proof.title">${md(P.title)}</div><div class="pl" data-maxlines="3" data-slot="proof.text">${md(P.text)}</div></div>
+  <div class="stats">${(P.stats || []).slice(0, 3).map(s => `<div class="st"><div class="v" style="color:${col(pk)}">${md(s.v)}</div><div class="l" data-maxlines="2" data-slot="proof.stats.l">${md(s.l)}</div></div>`).join("")}</div></div>`);
+document.getElementById("verdict").innerHTML = md(S.verdict); document.getElementById("src").innerHTML = md(S.source); document.getElementById("cta").textContent = S.cta || "";
+{ let n = 1; document.querySelectorAll(".col").forEach((c, ci) => { if (ci === 1) n = Math.max(n, 1); c.querySelectorAll(".sec").forEach(sc => { [sc.querySelector(".h"), ...sc.querySelectorAll(".ln")].forEach(e => e.dataset.n = n++); n++; }); }); }
+const LN = [...document.querySelectorAll(".sec")].map(s => [s.querySelector(".h"), ...s.querySelectorAll(".ln")]).flat();
+const PR = document.getElementById("proof"), DONE = document.getElementById("cdone");
+window.DURATION = 10;
+// the file writes itself line by line (left column, then right), the proof card lands, then Copy turns into Copied
+window.at = t => { tick(ease((t - 4.6) / 1.2)); const fade = 1 - smooth((t - 9.55) / 0.4);
+  LN.forEach((e, i) => { const k = smooth((t - 0.3 - i * 0.16) / 0.22) * fade; e.style.opacity = (0.08 + 0.92 * k).toFixed(3); e.style.transform = `translateX(${((1 - k) * -8).toFixed(1)}px)`; });
+  const p = smooth((t - 0.3 - LN.length * 0.16) / 0.4) * fade; PR.style.opacity = (0.1 + 0.9 * p).toFixed(3); PR.style.transform = `translateY(${((1 - p) * 14).toFixed(1)}px)`;
+  DONE.style.opacity = (smooth((t - 6.6) / 0.25) * fade).toFixed(3);
+};
+window.FINAL = 7.4; window.at(0);
+</script></body></html>
