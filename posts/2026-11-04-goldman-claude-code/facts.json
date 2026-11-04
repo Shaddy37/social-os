@@ -1,0 +1,41 @@
+{
+  "_help": "Every number on the graphic or in the caption. value = exactly as written. No source = no number.",
+  "facts": [
+    {
+      "value": "12,000",
+      "means": "Goldman's pool of engineers who polish what non-engineers built (CIO Marco Argenti, July)",
+      "source": "https://qz.com/goldman-sachs-restricts-ai-coding-tools-traders-bankers-110226",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "224+",
+      "means": "tools tested on GoPickStack",
+      "source": "brand/PROOF.md (gopickstack.com)",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "50,000+",
+      "means": "posts generated on ApePublish",
+      "source": "brand/PROOF.md (apepublish.com)",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "Goldman limits Claude Code and GitHub coding tools to engineers; bankers and traders lose access; strats exempt; internal guidance updated in October",
+      "means": "the news",
+      "source": "https://www.bloomberg.com/news/articles/2026-11-02/goldman-restricts-traders-and-bankers-from-using-some-ai-tools",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "\"The ban hammer is coming down.\"",
+      "means": "Replit CEO Amjad Masad on X, quoted by The New Stack",
+      "source": "https://thenewstack.io/ai-coding-agents-security/",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "traders used it to follow client trading, simulate market moves and positions, draft text and visuals",
+      "means": "what they lost",
+      "source": "https://qz.com/goldman-sachs-restricts-ai-coding-tools-traders-bankers-110226",
+      "date": "2026-11-04"
+    }
+  ]
+}

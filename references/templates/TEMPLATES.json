@@ -1,0 +1,148 @@
+{
+  "_what": "Shadab's 'my versions' of references (game 1). Written by npm run ref -- make. status: made (waiting for his yes) | approved (he said yes) | world (promoted to worlds/) | no (he said no). Same fields as worlds/WORLDS.json, plus from, status and his_words.",
+  "ref-r13-hub": {
+    "label": "News hub",
+    "look": "one news card in the middle, 8 cards on curved wires, grey to colour",
+    "shapes": [
+      "steps",
+      "system"
+    ],
+    "structures": [
+      "hub"
+    ],
+    "motions": [
+      "reveal"
+    ],
+    "limits": {
+      "headline_line": 26,
+      "sub.bold": 34,
+      "sub.rest": 32,
+      "cards": [
+        8,
+        8
+      ],
+      "cards[].tag": 16,
+      "cards[].title": 26,
+      "cards[].chips": [
+        1,
+        3
+      ],
+      "cards[].fact": 96,
+      "cards[].label": 16,
+      "cards[].line": 40,
+      "core.kicker": 30,
+      "core.title": 44,
+      "core.rest": 84,
+      "core.rows": [
+        2,
+        2
+      ],
+      "core.rows[].label": 8,
+      "core.rows[].text": 22,
+      "verdict": 64,
+      "source": 90,
+      "cta": 20
+    },
+    "from": "r13",
+    "inspired_by": "r13 Charlie Hills: How Does Boris Cherny Use Claude Code Now?",
+    "status": "made",
+    "made": "2026-11-04"
+  },
+  "ref-r02-rulesfile": {
+    "label": "Copy-ready file",
+    "look": "one app window holding the real rules file, two columns, a Copy button, a proof card",
+    "shapes": [
+      "steps",
+      "system"
+    ],
+    "structures": [
+      "file"
+    ],
+    "motions": [
+      "write"
+    ],
+    "limits": {
+      "eyebrow": 46,
+      "headline_line": 26,
+      "sub.bold": 34,
+      "sub.rest": 30,
+      "file": 24,
+      "path": 30,
+      "button": 14,
+      "sections": [
+        4,
+        6
+      ],
+      "sections[].title": 26,
+      "sections[].lines": [
+        2,
+        5
+      ],
+      "proof.title": 30,
+      "proof.text": 120,
+      "proof.stats": [
+        3,
+        3
+      ],
+      "proof.stats[].l": 28,
+      "verdict": 64,
+      "source": 90,
+      "cta": 20
+    },
+    "from": "r02",
+    "inspired_by": "r02 Charlie Hills: How to Edit Videos with Claude (the prompt itself)",
+    "status": "made",
+    "made": "2026-11-04"
+  },
+  "ref-r15-tree": {
+    "label": "Root and 3 columns",
+    "look": "him on top, a tree into 3 coloured columns of one-line rows, a numbered first-hour strip",
+    "shapes": [
+      "system",
+      "catalogue"
+    ],
+    "structures": [
+      "tree"
+    ],
+    "motions": [
+      "walk"
+    ],
+    "limits": {
+      "headline_line": 26,
+      "sub.bold": 30,
+      "sub.rest": 30,
+      "root.title": 22,
+      "root.line": 44,
+      "root.tools": [
+        2,
+        5
+      ],
+      "columns": [
+        3,
+        3
+      ],
+      "columns[].name": 16,
+      "columns[].rule": 24,
+      "columns[].rows": [
+        4,
+        7
+      ],
+      "columns[].rows[].name": 18,
+      "columns[].rows[].job": 18,
+      "first.title": 56,
+      "first.steps": [
+        5,
+        5
+      ],
+      "verdict": 64,
+      "source": 90,
+      "cta": 20,
+      "first.steps[].text": 60,
+      "first.steps[].chip": 18
+    },
+    "from": "r15",
+    "inspired_by": "r15 Charlie Hills: 42 Things to Install in Claude",
+    "status": "made",
+    "made": "2026-11-04"
+  }
+}

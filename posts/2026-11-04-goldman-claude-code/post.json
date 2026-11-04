@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-04",
+  "slug": "goldman-claude-code",
+  "format": "graphic",
+  "theme": "dark",
+  "trend": {
+    "id": "T5",
+    "title": "Goldman Sachs just ended their vibe coding experiment.",
+    "url": "https://www.linkedin.com/posts/jamesduez_ai-banking-riskmanagement-activity-7523350591868153857-dHMt",
+    "score": 12.7,
+    "seen": "2026-11-04",
+    "numbers": [
+      {
+        "value": "321",
+        "means": "LinkedIn reactions on James Duez's post",
+        "source": "https://www.linkedin.com/posts/jamesduez_ai-banking-riskmanagement-activity-7523350591868153857-dHMt",
+        "read": "2026-11-04"
+      }
+    ]
+  },
+  "pillar": "Tool Breakdowns",
+  "funnel": "MOFU",
+  "worlds": [
+    "ref-r13-hub",
+    "ref-r02-rulesfile",
+    "ref-r15-tree"
+  ]
+}
