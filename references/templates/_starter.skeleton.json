@@ -1,0 +1,20 @@
+{
+  "world": "_starter",
+  "theme": "light",
+  "structure": "board",
+  "motion": "reveal",
+  "_help": "STARTER. Rebuild these slots to match the reference's shape. Every text slot gets a limit in TEMPLATES.json.",
+  "headline": "<<FILL: line 1\nline 2 with one [[accent phrase]]>>",
+  "sub": { "bold": "<<FILL: the bold clause>>", "rest": "<<FILL: the grey clause>>" },
+  "items": [
+    { "tag": "<<FILL: 01 or a 1 word label>>", "title": "<<FILL>>", "text": "<<FILL: one full sentence, one **bold** clause>>", "color": "violet" },
+    { "tag": "<<FILL>>", "title": "<<FILL>>", "text": "<<FILL>>", "color": "blue" },
+    { "tag": "<<FILL>>", "title": "<<FILL>>", "text": "<<FILL>>", "color": "green" },
+    { "tag": "<<FILL>>", "title": "<<FILL>>", "text": "<<FILL>>", "color": "orange" },
+    { "tag": "<<FILL>>", "title": "<<FILL>>", "text": "<<FILL>>", "color": "pink" },
+    { "tag": "<<FILL>>", "title": "<<FILL>>", "text": "<<FILL>>", "color": "teal" }
+  ],
+  "verdict": "<<FILL: one line. **bold** payoff>>",
+  "source": "<<FILL: proof in Shadab's voice, or a credit. Never a source line or a date>>",
+  "cta": "DM me BUILD"
+}

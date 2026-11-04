@@ -1,0 +1,19 @@
+{
+  "label": "<<FILL>>",
+  "look": "<<FILL>>",
+  "shapes": ["steps"],
+  "structures": ["board"],
+  "motions": ["reveal"],
+  "limits": {
+    "headline_line": 26,
+    "sub.bold": 40,
+    "sub.rest": 34,
+    "items": [4, 8],
+    "items[].tag": 14,
+    "items[].title": 34,
+    "items[].text": 120,
+    "verdict": 60,
+    "source": 100,
+    "cta": 20
+  }
+}
