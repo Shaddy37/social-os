@@ -1,0 +1,379 @@
+diff --git a/.agent/workflows/caption.md b/.agent/workflows/caption.md
+index e210764dad7cc8c2be14aea932636a90d802c88b..b249c37357a7b5eb84d14cc468c9bcfd706ce1e3 100644
+--- a/.agent/workflows/caption.md
++++ b/.agent/workflows/caption.md
+@@ -27,4 +27,10 @@ description: Write the LinkedIn post, the 2 comments, the X post, the Facebook p
+
+-**Facebook**
+-- Under 250 characters. The hook, 1 or 2 lines with 1 number, then `Link in comments. Want one built? DM me BUILD`. The link comment (C1) goes under the Facebook post too.
++**Facebook** (Shadab: "a very proper Facebook post". Copy `## Facebook` in examples/_gold/caption.md line by line)
++- 500 to 1,800 characters. Shape: brand/VOICE.md, "Facebook shape". Plain words: Facebook readers are wider than LinkedIn.
++- Line 1 = the hook with zero tech words. No ✦ or ↳, no links (the C1 link comment goes under the Facebook post too).
++- End with `Full breakdown in the image 👇 Links in the first comment.`, `Want something built with AI? DM me BUILD.`, then one specific question.
++- Its image: `npm run render -- posts/<folder> --only <winner> --facebook` writes `out/facebook.png` (4:5, the feed size).
++
++**Clean pass (before /check)**
++- Run `.agents/skills/plain-words`, then `.agents/skills/anti-slop`, then `.agents/skills/humanizer` on LinkedIn, X and Facebook. They change words only, never numbers, names, links or facts.
+
+diff --git a/.agent/workflows/idea.md b/.agent/workflows/idea.md
+index 14bc397e2e965d5844a0d91bdf4b1eff73866763..d88e6153d08e6c4e38e2c04ef7e3cec0c6b95eef 100644
+--- a/.agent/workflows/idea.md
++++ b/.agent/workflows/idea.md
+@@ -16,3 +16,3 @@ Shadab's rule: "we choose the best trending topics, always".
+    `brand/WINNERS.md` (his 4 winning formulas and his flops, READ IT ALL), `brand/GROWTH.md`, `data/my-top.md`, `data/winners.md` top 10 rows, `examples/INDEX.md` last 14 rows, `brand/PROOF.md`, today's pillar in `brand/VOICE.md`.
+-4. **Topic test.** Score each of the top 8 from 0 to 2 on six things. Keep only 9/12 or more.
++4. **Topic test.** Score each of the top 8 from 0 to 2 on seven things. Keep only 11/14 or more, and "simple" must score 1 or 2.
+
+@@ -26,3 +26,5 @@ Shadab's rule: "we choose the best trending topics, always".
+ | formula | fits W1 insider news (under 48h), W2 you-are-using-it-wrong, W3 free resource with a count, or W4 money (brand/WINNERS.md) | close to one | about himself with no news or lesson, or about LinkedIn writing: DROP (those got 37 to 136 impressions) |
++| simple | a stranger who has never coded gets it in 5 seconds: a free thing, a price, a ban, a famous company, a habit | technical, but you can say what changes for a normal person in one plain line | needs tech knowledge to care (APIs, tokens, protocols): DROP (REJECTED 15) |
+
++   Before you score "simple", run `.agents/skills/plain-words` on the topic. For the top 2, if `.agents/skills/last30days` is installed, run it: what real people said this month decides close calls.
+    If fewer than 3 topics pass, show the ones that pass and say "only N passed today". **Never lower the bar.**
+@@ -43,3 +45,3 @@ Trends read at <time from the data/trends.md header>.
+    idea: <one sentence: his angle, with a number or a named tool>
+-   test: hot 2 · lane 2 · angle 2 · number 2 · fresh 1 · formula 2 = 11/12
++   test: hot 2 · lane 2 · angle 2 · number 2 · fresh 1 · formula 2 · simple 2 = 13/14
+    formula: W1 insider news | W2 using it wrong | W3 free resource | W4 money
+diff --git a/.agent/workflows/post.md b/.agent/workflows/post.md
+index d2eaf2797ef06c46f07e633b241b87b3150a180f..09445429d7edaf28bb21119cded265db7e5611b2 100644
+--- a/.agent/workflows/post.md
++++ b/.agent/workflows/post.md
+@@ -22,2 +22,3 @@ Do these in order. Each step points to its own workflow. Never skip a STOP.
+     `npm run render -- posts/<folder> --only <winner> --theme <the other theme>`
+-11. Hand Shadab: the GIF, the other-theme PNG, and caption.md. Run /ship once he says he posted.
++    Then the Facebook image: `npm run render -- posts/<folder> --only <winner> --facebook` (writes `out/facebook.png`).
++11. Hand Shadab: the GIF, the other-theme PNG (C1), `out/facebook.png` and caption.md. Run /ship once he says he posted.
+diff --git a/AGENTS.md b/AGENTS.md
+index e6ede2404d4c947e7cde4bf319d980ecd70775b0..689876c9d5a118a6e5580c227d4d507ababfde0d 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -39,3 +39,3 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
+
+-## The 19 laws. Break one and the post fails.
++## The 21 laws. Break one and the post fails.
+
+@@ -56,3 +56,3 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
+ 15. **Two comments on every post, and you hand Shadab both in chat.** C1 = "Here's the link 👇" with the full https:// link and how to use it (or, on a trigger post, the comment trigger with `out/trigger.jpg`). C2 = the repost ask with `out/repost.jpg`. C3 is optional. Never leave the link only in a file.
+-16. **Every post ships in 4 formats:** LinkedIn, `## X post` (under 250 characters), `## Facebook` (under 250), and `## DM` (the reply when someone sends BUILD). Credit the maker of any tool by name, and on X by their real handle (their GitHub profile lists it).
++16. **Every LinkedIn post ships 5 things:** the LinkedIn post, `## X post` (under 250 characters; add a `## X thread` when the topic needs steps), a PROPER `## Facebook` post (500 to 1,800 characters, plain words, 3 numbered points, a question; shape in brand/VOICE.md) with its image `out/facebook.png` (`npm run render -- posts/<folder> --only <winner> --facebook`), the 2 comments, and `## DM`. Credit the maker of any tool by name, and on X by their real handle (their GitHub profile lists it).
+ 17. **Read `brand/REJECTED.md` before every graphic and every caption.** Each entry is a real "no" from Shadab. Never bring one back. When he rejects something new, add the entry there first, then fix the post.
+@@ -60,2 +60,4 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
+ 19. **Growth first.** Before /idea, /hooks and /caption read `brand/WINNERS.md` (what got HIS reach) and `brand/GROWTH.md` (how LinkedIn and X rank in 2026). Every post uses one of his 4 formulas (W1 insider news, W2 using it wrong, W3 free resource, W4 money). Never a post about himself with no news or lesson. Never a post about LinkedIn writing. `brand/SLOP.md` explains every AI tell check fails.
++20. **Simple topics, plain words.** Pick topics anyone in the world understands in 5 seconds: a free thing, a price, a ban, a famous company or person, a habit. A hard topic is allowed only when you can say what changes for a normal person in one plain line. LinkedIn lines 1 to 3, the Facebook hook, the X hook and every graphic headline use zero tech words (`brand/rules.json` plain_words; check fails them). Run `.agents/skills/plain-words` in /idea, /hooks and /caption. The Nov 4 message-threads demo broke this and Shadab called it the worst post he had seen (REJECTED 15).
++21. **Brain writes missions, you run them.** If `setup/missions/` has a mission that `setup/missions/DONE.md` does not list, do it first, step by step, stopping at every STOP. Skills live in `.agents/skills/` (which step uses which: `.agents/skills/README.md`). Skills are tools inside the /post steps, never a way around them: /post, /caption and check.mjs always win. Interview answers live in `brand/INTERVIEW.md`, never only in a chat.
+
+diff --git a/README.md b/README.md
+index 1544966282367c8664be0d5f8592d77b9cd5c0f7..bacf1b14ec34824cddbeb295bb0b8b84b9671eb5 100644
+--- a/README.md
++++ b/README.md
+@@ -45,2 +45,9 @@ Type **`/post`**. It walks the whole thing and stops when it needs you:
+
++## Missions from Brain (setup/missions)
++
++Brain (in ClickUp) writes a mission file and pushes it. You paste one prompt into Antigravity (`setup/PROMPT.md`).
++Antigravity pulls, does every step, runs the self-test, pushes, and pastes a report. Brain checks the push.
++Skills Antigravity installs live in `.agents/skills/` (which step uses which, and the licenses: `.agents/skills/README.md`).
++Your interview answers live in `brand/INTERVIEW.md`.
++
+ ## Commands
+@@ -61,2 +68,3 @@ Type **`/post`**. It walks the whole thing and stops when it needs you:
+ | `npm run gif -- posts/<folder> --only <winner>` | the 10 s GIF |
++| `npm run render -- posts/<folder> --only <winner> --facebook` | the PNG for the Facebook post (`out/facebook.png`) |
+ | `npm run check -- posts/<folder>` | the judge: PASS/FAIL + FIX + SCORE /100 |
+diff --git a/brand/DESIGN.md b/brand/DESIGN.md
+index bf356fb7f5ee092e4b5b7b105fe42b8c925c9b6c..8b971e9476107ea71ce27d126402069566cc7da4 100644
+--- a/brand/DESIGN.md
++++ b/brand/DESIGN.md
+@@ -40 +40,2 @@ Newest first.
+ | 2026-11-04 | A stat row label says what a person would say: "LAUNCHED", "LICENSE", never "ON GITHUB SINCE" or "none listed" | those read like a data source talking, the same slop as "stars read" |
++| 2026-11-04 | Every LinkedIn post ships a proper Facebook post (500 to 1,800 characters) + `out/facebook.png`; plain-words judge on hooks and headlines; topic test row "simple" (pass 11/14); X radar searches `since:` + `from:`; Brain writes missions in setup/missions, Antigravity runs them; skills in .agents/skills | Shadab's interview and REJECTED 15 ("what is this resending") |
+diff --git a/brand/HOOKS.md b/brand/HOOKS.md
+index a5085f4f2b8a4a59daac1ea9b83989ec0f21ef2f..6fdeedf721e990e2df97b15bdc7bbc4c8347ea30 100644
+--- a/brand/HOOKS.md
++++ b/brand/HOOKS.md
+@@ -14,2 +14,4 @@
+ | Direct offer | If you're [ICP] and [pain], here's what I do. | If you're a founder doing this by hand, read on. |
++| Insider news (W1) | [famous name] just [shipped or shared X]. [twist, under 10 words]. | Anthropic just dropped 13 free AI courses. All certified. |
++| Using it wrong (W2) | Most people [common habit]. [That's the mistake.] | Most people open Claude Code and start typing. That is the mistake. |
+
+diff --git a/brand/PROOF.md b/brand/PROOF.md
+index 32d3a24ac67c98410604379ccaabca04d4ecd332..988090d75f5ad232df94f72b6ef2cfea5204d84a 100644
+--- a/brand/PROOF.md
++++ b/brand/PROOF.md
+@@ -15,2 +15,4 @@ If a claim is not on this page or in the post's facts.json, it does not go in th
+ | Team size | "1 person on the team" | Shadab | 2026-11-03 |
++| The offer | "SaaS builds and AI consulting. Builds start at $1,000." | Shadab, interview (brand/INTERVIEW.md) | 2026-11-04 |
++| Clients | none yet: never write a client result, a client quote or "my clients" | Shadab, interview | 2026-11-04 |
+
+diff --git a/brand/REJECTED.md b/brand/REJECTED.md
+index 8f3cc4c4038056bc59374f639a52649b13159658..e0cabcdd87c6fede97d4562f382d7e98d0d63d8e 100644
+--- a/brand/REJECTED.md
++++ b/brand/REJECTED.md
+@@ -92,2 +92,8 @@ then fix the post. If a script can catch it, add the check and a case to `script
+
++### 15. A post nobody outside AI dev could understand (Nov 4)
++- **He said:** "this post is one of the worst posts I have ever seen. It has no topic, it has nothing great here... even the visuals are not even good, and what is this, I don't understand what is this resending." And: "choose one of the best topics, but simple topics that can be understood by any person in the world. Some topics will be complex, so you will have to understand them and explain them too."
++- **We did:** Anthropic's message threads (a Messages API change: time to first token, 500k to 1M tokens, threads that expire after 5 idle minutes). Headlines "What Claude Code Stopped Resending" and "35% Less Wait, Same Token Bill", and a code-review diff full of API words.
++- **Rule:** the topic passes the 5-second stranger test first (idea.md row "simple" scores 1 or 2). Lines 1 to 3, the hooks and every headline use zero tech words. A technical topic leads with what changes for a normal person, in an everyday picture; if you can't say that in one plain line, drop the topic. W1 insider news must ALSO be simple: "Anthropic just dropped 13 free AI courses" (72,043) worked because anyone gets free courses.
++- **Enforced by:** check ("jargon above the fold", "jargon in the headline", the Facebook and X hooks), plain_words in rules.json, the topic test row "simple", `.agents/skills/plain-words`, selftest.
++
+ ### Standing dislikes (always)
+diff --git a/brand/VOICE.md b/brand/VOICE.md
+index 2a72cfe56384acbacd7be8c353c257d49ee88735..ee90cfd2e6776ee819947e366c3c973d6ea3de82 100644
+--- a/brand/VOICE.md
++++ b/brand/VOICE.md
+@@ -16,2 +16,11 @@ what broke, and what he would do differently. A real repo behind every claim.
+
++## Who reads, what he sells (his interview, Nov 4: brand/INTERVIEW.md)
++
++- **Readers:** founders and developers. Every post does 2 jobs: they learn something they can use today, and they see someone they could hire.
++- **What he sells:** SaaS builds for creators and founders, and AI consulting (how to use AI in their business). Builds start at $1,000.
++- **Proof:** ApePublish and GoPickStack, both live, built solo with agents. No client results yet. Never invent one.
++- **Never post about:** deep coding or machine learning (Python, ML math, training models). His lane is building with AI agents.
++- **Platforms:** LinkedIn and Facebook are his 2 main ones (Facebook almost daily), plus X. Every LinkedIn post gets a proper X post and a proper Facebook post with a PNG. Instagram (carousels) and Substack get their own OS later.
++- **Plain words:** the reader may be a founder who has never opened a terminal. If a stranger can't get the hook in 5 seconds, the topic is wrong (law 20).
++
+ ## Line rules
+@@ -63,2 +72,27 @@ Tweet 1 = the claim with the biggest number. Last tweet = proof + "dm me BUILD".
+
++## Facebook shape (a proper post, never a teaser)
++
++```
++<the hook in plain words: a famous name, a free thing, a price or a number> <1 emoji max>
++<the twist, 1 line>
++
++<what happened, 2 or 3 short lines, everyday words>
++
++Here's what it does, in plain words:
++1. <point>
++2. <point>
++3. <point>
++
++<the honest line>
++<proof: I build SaaS products with AI agents every day (GoPickStack and ApePublish are both mine), ...>
++
++Full breakdown in the image 👇 Links in the first comment.
++Want something built with AI? DM me BUILD.
++
++<one specific question>?
++```
++
++500 to 1,800 characters. Facebook readers are wider than LinkedIn: friends, students, shop owners, many in Pakistan
++and India. No ✦ or ↳, no links in the post (C1 goes under it too), 1 to 3 emoji. The image is `out/facebook.png`.
++
+ ## C2 options (the repost ask, rotate, never the same as the last 3 posts)
+diff --git a/brand/WINNERS.md b/brand/WINNERS.md
+index d385adcbe4cb407e2ff2ed3a1c69784d0f999631..9ac9bc32d16238e894ae1c1021df57117b78c606 100644
+--- a/brand/WINNERS.md
++++ b/brand/WINNERS.md
+@@ -77,2 +77,5 @@ can use today decide it.** 10 of the top 15 are about Claude Code or Claude.
+ 4. Never claim a number he does not own. His old hook "After 200+ workflows" is a BANNED CLAIM now.
++5. A stranger gets line 1 in 5 seconds. His 79,217 and 72,043 hooks need zero tech knowledge ("13 free AI courses",
++   "how his team trains AI agents. One file."). The Nov 4 message-threads demo needed API words and he called it the
++   worst post he had seen (REJECTED 15).
+
+diff --git a/brand/rules.json b/brand/rules.json
+index 125cb42e02ccea53397e54f0b6336a9b67df4710..00209871c05849a7d81273f992ad678dbdbaa84f 100644
+--- a/brand/rules.json
++++ b/brand/rules.json
+@@ -119,3 +119,9 @@
+     "x_post_max_chars": 250,
+-    "facebook_max_chars": 250
++    "facebook": {
++      "_what": "A proper Facebook post for every LinkedIn post (Shadab, Nov 4): plain words, short paragraphs, 3 numbered points, proof, question. The PNG is out/facebook.png.",
++      "min_chars": 500,
++      "max_chars": 1800,
++      "hook_max_chars": 150
++    },
++    "facebook_max_chars": 1800
+   },
+@@ -140,3 +146,3 @@
+     "max_age_days": 4,
+-    "topic_test_min": 9
++    "topic_test_min": 11
+   },
+@@ -160,3 +166,39 @@
+   "_banned_on_graphic": "Shadab, Nov 4: meta words make a graphic look like slop (stars read DATE, GitHub API, mock session, steps as the README lists them). Regex patterns. Never on a graphic: sources and dates live in facts.json. Plain verbs are fine (agents read my repos).",
+-  "_slop": "AI-writing tells (banned_phrases + banned_words), adapted from blader/humanizer (26 patterns from Wikipedia's Signs of AI writing) plus Shadab's own flops. brand/SLOP.md says why and how to rewrite."
++  "_slop": "AI-writing tells (banned_phrases + banned_words), adapted from blader/humanizer (26 patterns from Wikipedia's Signs of AI writing) plus Shadab's own flops. brand/SLOP.md says why and how to rewrite.",
++  "plain_words": {
++    "_what": "Law 20 + REJECTED 15 (Shadab, Nov 4: 'what is this resending'). These never appear in LinkedIn lines 1 to 3, the Facebook hook, the X hook or a graphic headline. Lower down, explain them in everyday words or cut them.",
++    "above_the_fold": [
++      "ttft",
++      "time to first token",
++      "latency",
++      "parameter",
++      "payload",
++      "tokenize",
++      "tokenizes",
++      "tokenized",
++      "token",
++      "tokens",
++      "endpoint",
++      "resend",
++      "resends",
++      "resending",
++      "inference",
++      "context window",
++      "embedding",
++      "embeddings",
++      "fine-tune",
++      "fine-tuning",
++      "rag",
++      "schema",
++      "sdk",
++      "runtime",
++      "throughput",
++      "api call",
++      "beta header",
++      "prefill",
++      "cache hit",
++      "deterministic",
++      "orchestration"
++    ]
++  }
+ }
+\ No newline at end of file
+diff --git a/data/lanes.json b/data/lanes.json
+index e8e0228d281ca57c46dd31c5f7188bc14e19aa8f..85202523b246c05a175e5583491787c1c49dd887 100644
+--- a/data/lanes.json
++++ b/data/lanes.json
+@@ -16,3 +16,3 @@
+   "hn_queries": ["claude", "codex", "anthropic", "openai", "gemini", "agent", "mcp", "llm", "opencode", "vibe coding"],
+-  "news_queries": ["claude code", "openai codex", "opencode", "google antigravity", "coding agent", "anthropic claude", "gemini model release", "ai agents developers"],
++  "news_queries": ["claude code", "openai codex", "opencode", "google antigravity", "coding agent", "anthropic claude", "gemini model release", "ai agents developers", "anthropic launches", "openai launches", "chatgpt new feature", "claude new feature"],
+   "reddit": ["ClaudeAI", "ClaudeCode", "ChatGPTCoding", "LocalLLaMA", "OpenAI", "vibecoding"],
+@@ -22,3 +22,3 @@
+     "linkedin": { "actor": "harvestapi~linkedin-post-search", "input": { "postedLimit": "24h", "sortBy": "relevance", "maxPosts": 25 }, "queries_field": "searchQueries" },
+-    "x": { "actor": "apidojo~tweet-scraper", "input": { "sort": "Top", "maxItems": 160, "twitterHandles": ["AnthropicAI", "claudeai", "bcherny", "alexalbert__", "OpenAIDevs", "OfficialLoganK"] }, "queries_field": "searchTerms",
++    "x": { "actor": "apidojo~tweet-scraper", "input": { "sort": "Top", "maxItems": 160, "twitterHandles": ["AnthropicAI", "claudeai", "bcherny", "alexalbert__", "OpenAIDevs", "OfficialLoganK"] }, "queries_field": "searchTerms", "min_faves": 100,
+       "_radar": "twitterHandles = the insider-news radar (brand/WINNERS.md W1): Anthropic, Claude, Boris Cherny (built Claude Code), Alex Albert (Claude relations), OpenAI Devs (Codex), Logan Kilpatrick (Gemini, Antigravity). His 2 biggest posts were this kind of news, explained within 48 hours." }
+diff --git a/examples/_gold/caption.md b/examples/_gold/caption.md
+index 8f7a5dbf0a9d823826b25960162aac634684eabf..068105749555fe2b84ac029a913e1bb06a564d85 100644
+--- a/examples/_gold/caption.md
++++ b/examples/_gold/caption.md
+@@ -63,7 +63,22 @@ github.com/heydamir/unslop
+ ## Facebook
+-1 Claude skill. 9 passes. 0 purple gradients.
++Your AI-built app has a look. People can spot it in 1 second 👀
++Purple gradients, glowing cards, emoji everywhere.
++
++There's a free Claude skill that fixes it. It's called unslop, and it got 7,690 stars on GitHub in 6 days.
++
++Here's what it does, in plain words:
++1. It checks your screen and lists every "made by AI" sign it finds, and where it is.
++2. It picks a style that fits your product, so you don't get a random template.
++3. It fixes the screen in 9 passes: spacing first, motion last, the way a designer would.
++
++The best part: if your screen already looks good, it tells you so.
++
++It works in Claude Code and Codex, and even on a live website.
++
++I build SaaS products with AI agents every day (GoPickStack and ApePublish are both mine), and the design is where AI work gives itself away first.
+
+-unslop makes vibecoded UI look designed. It audits the AI tells, picks a direction from your product, then fixes spacing to motion. 7,690 stars in 6 days.
++Full breakdown in the image 👇 Link in the first comment.
++Want something built with AI? DM me BUILD.
+
+-Link in comments. Want one built? DM me BUILD
++Which one do you spot first: the purple, the glow or the emoji?
+
+@@ -79,3 +94,3 @@ Saw you came in from the unslop post. Quick context: I build SaaS products, inte
+
+-You own the repo, it runs on your infra, and it's documented so any developer can take it over. No retainer, no lock-in.
++Builds start at $1,000. You own the repo, it runs on your infra, and it's documented so any developer can take it over. No retainer, no lock-in.
+
+diff --git a/scripts/check.mjs b/scripts/check.mjs
+index 905e1203a7c1fa7d220ec45eceecfc73a4ac6bd9..a03b3eb231ec25741ebd7e0fa7667d7967958934 100644
+--- a/scripts/check.mjs
++++ b/scripts/check.mjs
+@@ -11,2 +11,5 @@ const bad = (m, fix) => { fail++; console.log("  FAIL  " + m); if (fix) console.
+ const warn = m => console.log("  WARN  " + m);
++// plain words (law 20, REJECTED 15): the lines a stranger sees first never need tech knowledge
++const PW = R.plain_words?.above_the_fold || []; const jar = t => PW.filter(w => new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^a-z0-9]|$)", "i").test(String(t || "")));
++const PWFIX = "say it so anyone in the world gets it in 5 seconds (.agents/skills/plain-words). Explain the tech lower down, in everyday words";
+ const read = f => fs.existsSync(f) ? fs.readFileSync(f, "utf8") : null;
+@@ -94,2 +97,3 @@ if (format === "graphic") {
+     hl.forEach((l, i) => { const n = clean(l).length; if (n > (L.headline_line || 26)) bad(`headline line ${i + 1} is ${n} characters (max ${L.headline_line || 26})`, `cut headline line ${i + 1}`); });
++    { const j = jar(clean([S.headline, S.sub?.bold, S.sub?.rest, typeof S.sub === "string" ? S.sub : ""].filter(Boolean).join(" "))); if (j.length) bad(`jargon in the headline: ${j.join(", ")}`, PWFIX); }
+     for (const [p, lim] of Object.entries(L)) { if (p === "headline_line") continue;
+@@ -118,3 +122,3 @@ else { const sec = {}; let cur = null; cap.split("\n").forEach(l => { const m =
+   if (!li) bad("no ## LinkedIn section", "add the LinkedIn post under ## LinkedIn"); else {
+-    const trailer = li.split("\n").filter(l => l.trim()).slice(0, 3).join("\n"); if (trailer.length > R.caption.trailer_max_chars) bad(`first 3 lines are ${trailer.length} characters (max ${R.caption.trailer_max_chars})`, "shorten the hook lines"); else ok(`hook fits above the fold (${trailer.length} chars)`);
++    const trailer = li.split("\n").filter(l => l.trim()).slice(0, 3).join("\n"); if (trailer.length > R.caption.trailer_max_chars) bad(`first 3 lines are ${trailer.length} characters (max ${R.caption.trailer_max_chars})`, "shorten the hook lines"); else ok(`hook fits above the fold (${trailer.length} chars)`); { const j = jar(trailer); if (j.length) bad(`jargon above the fold: ${j.join(", ")}`, PWFIX); }
+     const first = li.split("\n")[0].toLowerCase(); (R.banned_openers || []).forEach(o => { if (first.startsWith(o)) bad(`hook opens with "${o}"`, "open with a number, a result or a claim"); });
+@@ -125,5 +129,13 @@ else { const sec = {}; let cur = null; cap.split("\n").forEach(l => { const m =
+     const b = fail; words(li, "LinkedIn"); numbers(li, "LinkedIn"); if (fail === b) ok("LinkedIn words, dashes and numbers clean"); }
+-  if (xpost) { const xm = R.caption.x_post_max_chars || 250; if (xpost.length > xm) bad(`X post is ${xpost.length} characters (max ${xm})`, "cut words until it fits"); if (/#\w/.test(xpost)) bad("hashtag on X", "remove hashtags");
++  if (xpost) { const xm = R.caption.x_post_max_chars || 250; if (xpost.length > xm) bad(`X post is ${xpost.length} characters (max ${xm})`, "cut words until it fits"); if (/#\w/.test(xpost)) bad("hashtag on X", "remove hashtags"); { const j = jar(xpost.split("\n")[0]); if (j.length) bad(`jargon in the X hook: ${j.join(", ")}`, PWFIX); }
+     const b = fail; words(xpost, "X post"); numbers(xpost, "X post"); if (fail === b) ok(`X post clean (${xpost.length} chars)`); }
+-  if (fb) { const fm = R.caption.facebook_max_chars || 250; if (fb.length > fm) bad(`Facebook post is ${fb.length} characters (max ${fm})`, "cut words until it fits");
++  if (!fb) bad("no ## Facebook section", "every LinkedIn post ships a proper Facebook post too: see /caption, Facebook");
++  else { const F = R.caption.facebook || {}; const fmin = F.min_chars || 500, fmax = F.max_chars || 1800, fhook = F.hook_max_chars || 150; const fl = fb.split("\n").filter(l => l.trim());
++    if (fb.length < fmin) bad(`Facebook post is ${fb.length} characters (min ${fmin})`, "write a proper Facebook post: the hook, what changed in plain words, 3 numbered points, your proof, the question. Not a teaser");
++    if (fb.length > fmax) bad(`Facebook post is ${fb.length} characters (max ${fmax})`, "cut words until it fits");
++    if (fl.slice(0, 2).join("\n").length > fhook) bad(`Facebook first 2 lines are ${fl.slice(0, 2).join("\n").length} characters (max ${fhook})`, "shorten the hook: Facebook cuts the rest behind See more");
++    if (/https?:\/\//.test(fb)) bad("link in the Facebook post", "links go in the first comment (C1 goes under the Facebook post too)");
++    if (!/BUILD/.test(fb)) bad("Facebook post has no BUILD", "add: Want something built with AI? DM me BUILD");
++    if (!/\?\s*\S*\s*$/.test(fb.trim())) bad("Facebook post does not end with a question", "end with one specific question to the reader");
++    if (/✦|↳/.test(fb)) bad("LinkedIn badges (✦ ↳) in the Facebook post", "Facebook = plain short paragraphs and 1. 2. 3. points"); { const j = jar(fl.slice(0, 2).join(" ")); if (j.length) bad(`jargon in the Facebook hook: ${j.join(", ")}`, PWFIX); }
+     const b = fail; words(fb, "Facebook"); numbers(fb, "Facebook"); if (fail === b) ok(`Facebook clean (${fb.length} chars)`); }
+@@ -137,3 +149,3 @@ let score = 0; const lost = [];
+ if (li) { const lines = li.split("\n").map(l => l.trim()).filter(Boolean); const hook = lines[0] || "";
+-  const names = new Set(); slots.forEach(x => JSON.stringify(x.S, (k, v) => { if (k === "name" && typeof v === "string" && v.length > 2 && !/shams/i.test(v)) names.add(v.toLowerCase()); return v; }));
++  const names = new Set(); slots.forEach(x => JSON.stringify(x.S, (k, v) => { if (["name", "t", "chip", "tag"].includes(k) && typeof v === "string" && v.length > 2 && !/shams/i.test(v)) names.add(v.toLowerCase()); if (k === "chips" && Array.isArray(v)) v.forEach(c => typeof c === "string" && c.length > 2 && names.add(c.toLowerCase())); return v; }));
+   const named = [...names].filter(n => li.toLowerCase().includes(n)).length;
+diff --git a/scripts/render.mjs b/scripts/render.mjs
+index 549b839ef10dfee05af1e4387347d2656a0aadf8..2c8a0ee80b99cfbe933722988a2a608f315aa97e 100644
+--- a/scripts/render.mjs
++++ b/scripts/render.mjs
+@@ -3,2 +3,3 @@
+ //        npm run gif -- posts/<folder> --only <winner>
++//        npm run render -- posts/<folder> --only <winner> --facebook   (also writes out/facebook.png, the PNG for the Facebook post)
+ // You never edit this file. If it fails, copy the error to Shadab.
+@@ -42,2 +43,3 @@ for (const f of files) {
+   console.log(`made  ${path.join(out, name + ".png")}  (${theme})`); made.push(name);
++  if (flag("facebook")) { fs.copyFileSync(path.join(out, `${name}.png`), path.join(out, "facebook.png")); console.log(`made  ${path.join(out, "facebook.png")}  (Facebook image, 4:5, ${theme})`); }
+   if (flag("gif")) {
+diff --git a/scripts/selftest.mjs b/scripts/selftest.mjs
+index 7f8af2cd64b3e410ea7c60c0f1186c95ad7790f2..d0ae74db78ddfb8362eb78adf701491eeecd0d2b 100644
+--- a/scripts/selftest.mjs
++++ b/scripts/selftest.mjs
+@@ -28,3 +28,3 @@ const expect = (label, out, must = [], mustNot = []) => {
+ const CONTENT = [/on the graphic/, /banned word/, /banned phrase/, /BANNED CLAIM/, /has a dash/, /with no source/, /characters \(max/, /items \(need/,
+-  /accent phrase/, /C1 has no link/, /link in the LinkedIn body/, /X post is/, /Facebook post is/, /hashtag on X/, /comment stack incomplete/, /<<FILL/];
++  /accent phrase/, /C1 has no link/, /link in the LinkedIn body/, /X post is/, /Facebook/, /hashtag on X/, /comment stack incomplete/, /<<FILL/, /jargon/];
+ try {
+@@ -64,2 +64,7 @@ try {
+
++  expect("jargon a stranger cannot read (REJECTED 15, law 20)", check(copy("jargon", d => { editText(d, "caption.md", t => t.replace(/(## LinkedIn\n)[^\n]*\n/, "$1Claude Code cut time to first token by 35%.\n")); editJSON(d, "receipt.json", j => { j.headline = "What Claude Code\n[[Stopped Resending]]"; }); })),
++    [/jargon above the fold: time to first token/, /jargon in the headline: resending/]);
++  expect("Facebook teaser instead of a proper post", check(copy("fbshort", d => editText(d, "caption.md", t => t.replace(/(## Facebook\n)([\s\S]*?)(\n## )/, "$1Short teaser. Link in comments.\n$3")))),
++    [/Facebook post is \d+ characters \(min/, /Facebook post has no BUILD/, /does not end with a question/]);
++
+   console.log("\n4. the sticker laws (stickers/jobs.json)");
+diff --git a/scripts/trends.mjs b/scripts/trends.mjs
+index c06cbe9ced9d967010e4824723e3d17b09d19914..470c15b1d99e6bd188bcb70f1655daabc73cb1ce 100644
+--- a/scripts/trends.mjs
++++ b/scripts/trends.mjs
+@@ -67,3 +67,6 @@ function liMap(list, src) { return (list || []).map(p => { const at = p.postedAt
+ async function linkedin() { const c = L.social.linkedin; const items = FX ? FX.linkedin : await runActor(c.actor, { ...c.input, [c.queries_field]: L.social.queries }); return liMap(items, "linkedin"); }
+-async function x() { const c = L.social.x; const items = FX ? FX.x : await runActor(c.actor, { ...c.input, [c.queries_field]: L.social.queries });
++async function x() { const c = L.social.x; const since = new Date(NOW - WIN * 36e5).toISOString().slice(0, 10); const { twitterHandles = [], ...input } = c.input || {};
++  // X search words: top posts per query since the window opened, plus every post from the radar handles (W1 insider news). Handles + "Top" alone returned 3 tweets (4 Nov).
++  const terms = [...L.social.queries.map(q => `${q} min_faves:${c.min_faves ?? 100} since:${since}`), ...twitterHandles.map(h => `from:${h} since:${since}`)];
++  const items = FX ? FX.x : await runActor(c.actor, { ...input, [c.queries_field]: terms });
+   return (items || []).map(t => { const text = t.text || t.fullText || ""; if (!text || !t.createdAt || ageH(new Date(t.createdAt).toISOString()) > WIN) return null;
+diff --git a/worlds/skeletons/caption.md b/worlds/skeletons/caption.md
+index 26643c8a2337d1a39af84b203c58478ae07b826a..d1702fb98362a213be868dbba60fcc437ef05082 100644
+--- a/worlds/skeletons/caption.md
++++ b/worlds/skeletons/caption.md
+@@ -25,3 +25,6 @@ C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg): <<FILL: one bonu
+ ## Facebook
+-<<FILL: under 250 characters. The hook, 1 or 2 lines on what it does with 1 number, then: Link in comments. Want one built? DM me BUILD>>
++<<FILL: a PROPER Facebook post, 500 to 1,800 characters, attach out/facebook.png. Copy ## Facebook in examples/_gold/caption.md line by line:
++line 1 = the hook in plain words (no tech words, a stranger gets it in 5 seconds), line 2 = the twist. Then what it is in everyday words,
++"Here's what it does, in plain words:" + 3 numbered points, the honest line, your proof (GoPickStack and ApePublish),
++"Full breakdown in the image 👇 Links in the first comment.", "Want something built with AI? DM me BUILD.", then ONE specific question.>>
+
