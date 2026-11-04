@@ -16,15 +16,15 @@ Each one is a job for a strong model with `npm run new-world -- <id> --like <clo
 | done | receipt | till receipt + stubs | catalogue, cost, ranked | list | print | "what it took" posts |
 | done | split | messy side vs calm side | compare | compare | chaos-calm | r10 Charlie |
 | done | circuit | harness hub + 6 wired cards | system, steps, catalogue | six, four | pulse-type | Charlie's graphic for Shadab |
-| ★ | pipeline | vertical stages with a branch | steps | linear, branch | focus-walk | r07 Charlie x Zapier |
+| done | scorecard | boxing "tale of the tape" | compare | tape | stamp | A vs B posts |
+| done | finder | macOS Finder list, coloured folders | catalogue, system | tree | expand | r04 Charlie |
+| done | pipeline | stages on a rail with a branch | steps, system | linear, branch | focus-walk | r07 Charlie x Zapier |
 | ★ | phone-hub | phone in the middle, numbered cards around | steps, system | ring, sides | proof-plays | r01/r13 Charlie |
-| ★ | finder | macOS Finder tree, coloured folders | system, catalogue | tree, columns | pulse | r04 Charlie |
 | ★ | chart | annotated real-data line chart | compare, ranked | line, bars | draw-on | r05 Charlie |
 | ★ | github | a GitHub repo page: README, stars, files | catalogue, system | repo, stars-list | scroll | Shadab's 3 repos |
 | ★ | profile | a LinkedIn profile + Featured section | system | featured, about | tick | r06 Charlie |
 | ★ | chat | a Claude/ChatGPT chat thread | steps, compare | thread, side-by-side | typewriter | Shadab's daily use |
 | ★ | diff | a git diff, red and green lines | compare | unified, split | line-by-line | code reviews |
-| ★ | scorecard | boxing "tale of the tape" | compare | two-fighters | stamp | A vs B posts |
 | ★ | prompt | the prompt itself in an app window | steps | xml, numbered | highlight | r02 Charlie |
 | | ide | VS Code: file tree + editor + panel | system, steps | tree-editor | cursor | Shadab's repos |
 | | kanban | a board with columns and moving cards | steps, system | columns | card-move | workflow posts |

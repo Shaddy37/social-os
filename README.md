@@ -88,7 +88,7 @@ AGENTS.md            the model reads this first (GEMINI.md points here)
 .agent/rules/        always-on rules for Antigravity
 .agent/workflows/    the slash commands, as numbered checklists
 brand/               VOICE, HOOKS, PROOF, REFERENCE, DESIGN (decision log), REJECTED (every "no"), rules.json, assets/
-worlds/              the kit: 8 worlds (HTML), WORLDS.json, WISHLIST.md (the next 50+), skeletons
+worlds/              the kit: 11 worlds (HTML), WORLDS.json, WISHLIST.md (the next 50+), skeletons
 examples/_gold/      one perfect file per world the model copies
 examples/            every shipped winner + INDEX.md
 posts/               work in progress, one folder per day
