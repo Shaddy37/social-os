@@ -1,0 +1,109 @@
+{
+  "world": "spreadsheet",
+  "theme": "light",
+  "structure": "totals",
+  "motion": "calc",
+  "headline": "What Every Coding Agent\nCosts [[Per Month]]",
+  "sub": {
+    "bold": "8 plans, 4 agents.",
+    "rest": "Billed monthly, before tax."
+  },
+  "window": {
+    "title": "coding-agent-plans",
+    "share": "Share",
+    "tabs": [
+      "plans",
+      "notes"
+    ]
+  },
+  "columns": [
+    "#",
+    "Plan",
+    "Agent",
+    "$ / month",
+    "What you get"
+  ],
+  "rows": [
+    {
+      "name": "Copilot Pro",
+      "logo": "github.svg",
+      "agent": "Copilot",
+      "display": "$10",
+      "value": 10,
+      "note": "agents in your editor",
+      "color": "violet"
+    },
+    {
+      "name": "Claude Pro",
+      "logo": "claude.svg",
+      "agent": "Claude Code",
+      "display": "$20",
+      "value": 20,
+      "note": "Claude Code included",
+      "color": "orange"
+    },
+    {
+      "name": "ChatGPT Plus",
+      "logo": "openai.svg",
+      "agent": "Codex",
+      "display": "$20",
+      "value": 20,
+      "note": "Codex in CLI, IDE and web",
+      "color": "teal"
+    },
+    {
+      "name": "Cursor Premium",
+      "mono": "Cu",
+      "agent": "Cursor",
+      "display": "$30",
+      "value": 30,
+      "note": "Claude billed on top",
+      "color": "blue"
+    },
+    {
+      "name": "Copilot Pro+",
+      "logo": "github.svg",
+      "agent": "Copilot",
+      "display": "$39",
+      "value": 39,
+      "note": "premium models, Opus too",
+      "color": "violet"
+    },
+    {
+      "name": "Claude Max",
+      "logo": "claude.svg",
+      "agent": "Claude Code",
+      "display": "$100",
+      "value": 100,
+      "note": "5x Pro usage",
+      "color": "orange"
+    },
+    {
+      "name": "ChatGPT Pro",
+      "logo": "openai.svg",
+      "agent": "Codex",
+      "display": "$100",
+      "value": 100,
+      "note": "the first Pro tier",
+      "color": "teal"
+    },
+    {
+      "name": "Claude Ultra",
+      "logo": "claude.svg",
+      "agent": "Claude Code",
+      "display": "$200",
+      "value": 200,
+      "note": "no 5-hour limit",
+      "color": "orange"
+    }
+  ],
+  "total": {
+    "label": "CHEAPEST WAY IN",
+    "formula": "=MIN(D2:D9)",
+    "value": "$10",
+    "note": "Copilot Pro"
+  },
+  "verdict": "Entry plans: **$10 to $30**. Power plans: **$100 to $200**.",
+  "source": "**Pick the agent you'll open every day.** Then pick the plan.",
+  "cta": "DM me BUILD"
+}

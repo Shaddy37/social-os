@@ -8,72 +8,140 @@
     "bold": "4 steps, in this order.",
     "rest": "From audit to story video."
   },
+  "io": {
+    "in": "a vibecoded dashboard",
+    "cmd": "/unslop this dashboard",
+    "out": "designed UI + story video"
+  },
   "stages": [
     {
       "kicker": "STEP 1 · AUDIT",
-      "title": "It names every tell",
-      "line": "Purple gradients, glows, emoji, **with where each lives**",
-      "chips": [
-        "gradients",
-        "glows",
-        "emoji labels",
-        "shouty copy",
-        "uneven spacing"
-      ],
-      "color": "pink"
+      "title": "It lists every tell",
+      "line": "Each one with **where it lives**, before it edits a thing.",
+      "color": "pink",
+      "cols": 3,
+      "items": [
+        {
+          "t": "Purple gradients",
+          "d": "the default AI look"
+        },
+        {
+          "t": "Glows",
+          "d": "neon on every card"
+        },
+        {
+          "t": "Emoji labels",
+          "d": "where icons belong"
+        },
+        {
+          "t": "Shouty copy",
+          "d": "hype in every line"
+        },
+        {
+          "t": "Uneven spacing",
+          "d": "no rhythm at all"
+        },
+        {
+          "t": "Glossy blobs",
+          "d": "not your product"
+        }
+      ]
     },
     {
       "kicker": "STEP 2 · DIRECTION",
       "title": "It picks a direction",
-      "line": "Taken from **your product**, not from a preset",
-      "chips": [
-        "a character",
-        "a world",
-        "1 or 2 colours",
-        "1 signature detail"
-      ],
-      "color": "violet"
+      "line": "All of it taken from **your product**, never a preset.",
+      "color": "violet",
+      "cols": 2,
+      "items": [
+        {
+          "t": "Character",
+          "d": "who the product is"
+        },
+        {
+          "t": "World",
+          "d": "where it lives"
+        },
+        {
+          "t": "1 or 2 moments",
+          "d": "the only places with colour"
+        },
+        {
+          "t": "Signature detail",
+          "d": "the one thing you remember"
+        }
+      ]
     },
     {
       "kicker": "STEP 3 · 9 PASSES",
       "title": "Then 9 passes, in order",
-      "line": "**Spacing first.** Motion always goes last.",
-      "chips": [
-        "spacing",
-        "colour",
-        "icons",
-        "copy",
-        "type",
-        "layout",
-        "details",
-        "visuals",
-        "motion"
-      ],
+      "line": "**Spacing first, motion last.** Like a designer's redline review.",
+      "color": "blue",
+      "cols": 3,
       "numbered": true,
-      "color": "blue"
+      "items": [
+        {
+          "t": "Spacing"
+        },
+        {
+          "t": "Colour"
+        },
+        {
+          "t": "Icons"
+        },
+        {
+          "t": "Copy"
+        },
+        {
+          "t": "Type"
+        },
+        {
+          "t": "Layout"
+        },
+        {
+          "t": "Details"
+        },
+        {
+          "t": "Visuals"
+        },
+        {
+          "t": "Motion"
+        }
+      ]
     },
     {
       "kicker": "STEP 4 · THE CALL",
       "question": "Already good?",
+      "line": "It checks before it redesigns anything.",
+      "color": "green",
       "branch": {
         "a": {
           "tag": "YES",
           "title": "It tells you so",
-          "line": "and suggests **small fixes**",
+          "line": "and suggests a few small fixes",
           "color": "green"
         },
         "b": {
           "tag": "NO",
-          "title": "It unslops the screen",
-          "line": "then renders a **story video**",
+          "title": "It unslops it",
+          "line": "then cuts a **story video**",
           "color": "orange"
         }
-      },
-      "color": "green"
+      }
     }
   ],
-  "resultLabel": "THE RESULT",
-  "result": "1 command: **/unslop this dashboard**",
+  "works": {
+    "label": "WORKS ON",
+    "chips": [
+      "Next.js",
+      "React",
+      "Vue",
+      "Svelte",
+      "Tailwind",
+      "HTML + CSS"
+    ],
+    "note": "`/unslop` in Claude Code, `$unslop` in Codex, even a live link"
+  },
   "proof": [
     {
       "big": "7,690",
@@ -82,10 +150,10 @@
     },
     {
       "big": "<10s",
-      "label": "story video, **ready**",
+      "label": "square story video",
       "color": "green"
     }
   ],
-  "source": "**Free skill by Damir Sokolovsky.** Run it before you show anyone.",
+  "source": "**Free skill by Damir Sokolovsky.** CC BY 4.0: use it, change it, credit him.",
   "cta": "DM me BUILD"
 }

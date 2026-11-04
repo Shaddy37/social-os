@@ -1,0 +1,58 @@
+{
+  "world": "diff",
+  "theme": "dark",
+  "structure": "unified",
+  "motion": "line-by-line",
+  "headline": "Same Model, Same Repo:\nThe [[Brief Is the Diff]]",
+  "sub": {
+    "bold": "4 lines I'd change in any prompt.",
+    "rest": "Red is vague, green ships."
+  },
+  "file": {
+    "name": "brief.md"
+  },
+  "hunk": "the same 4 asks, rewritten",
+  "lines": [
+    {
+      "ctx": "# today: the GoPickStack dashboard"
+    },
+    {
+      "old": "make the dashboard look better",
+      "new": "Fix spacing on **/dashboard** only. Touch nothing else."
+    },
+    {
+      "old": "add some tests",
+      "new": "Write **failing tests** for checkout first, then make them pass."
+    },
+    {
+      "old": "fix the bug",
+      "new": "Find **why /api/posts fails**. Show me the cause before code."
+    },
+    {
+      "old": "use best practices",
+      "new": "Copy the patterns in **src/lib/**. No new packages."
+    },
+    {
+      "ctx": "# done = tests green and a diff I can read in one screen"
+    }
+  ],
+  "comments": [
+    {
+      "after": 2,
+      "text": "Same model, same repo. **Only the brief changed.**"
+    }
+  ],
+  "status": {
+    "open": "Open",
+    "done": "Merged"
+  },
+  "merge": {
+    "title": "Every ask has a scope, a check and a stop",
+    "line": "The agent knows when it's done, and so do you.",
+    "button": "Merge",
+    "done": "Merged"
+  },
+  "verdict": "Vague in, vague out. **Give it a scope, a check and a stop.**",
+  "source": "**Same model either way.** The brief decides what ships.",
+  "cta": "DM me BUILD"
+}

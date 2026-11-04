@@ -13,56 +13,112 @@
     "name": "Claude Code",
     "by": "by **Anthropic**",
     "logo": "claude.svg",
-    "color": "orange"
+    "color": "orange",
+    "line": "Lives in your terminal, knows your codebase",
+    "install": "curl -fsSL claude.ai/install.sh | bash",
+    "chips": [
+      "terminal",
+      "IDE",
+      "@claude on GitHub"
+    ]
   },
   "b": {
     "tag": "BLUE CORNER",
     "name": "Codex",
     "by": "by **OpenAI**",
     "logo": "openai.svg",
-    "color": "blue"
+    "color": "blue",
+    "line": "A coding agent that runs on your machine",
+    "install": "curl -fsSL chatgpt.com/codex/install.sh | sh",
+    "chips": [
+      "terminal",
+      "IDE",
+      "desktop app",
+      "web"
+    ]
   },
   "rows": [
     {
       "label": "GITHUB STARS",
+      "note": "who has the crowd",
       "a": "154k",
       "b": "133k",
+      "av": 154470,
+      "bv": 133094,
       "win": "a"
     },
     {
       "label": "FORKS",
+      "note": "people building on top",
       "a": "25.6k",
       "b": "21.1k",
+      "av": 25557,
+      "bv": 21073,
       "win": "a"
     },
     {
-      "label": "WRITTEN IN",
-      "a": "TypeScript",
-      "b": "Rust",
-      "win": "tie"
+      "label": "OPEN ISSUES",
+      "note": "fewer is better",
+      "a": "16.4k",
+      "b": "26.3k",
+      "av": 16384,
+      "bv": 26344,
+      "win": "a"
     },
     {
       "label": "LICENSE",
+      "note": "can you read and fork it",
       "a": "proprietary",
       "b": "Apache 2.0",
       "win": "b"
     },
     {
-      "label": "LAUNCHED",
-      "a": "Feb 2025",
-      "b": "Apr 2025",
+      "label": "WRITTEN IN",
+      "note": "under the hood",
+      "a": "TypeScript",
+      "b": "Rust",
       "win": "tie"
     },
     {
-      "label": "RUNS IN",
-      "a": "your terminal",
-      "b": "your terminal",
+      "label": "ENTRY PLAN",
+      "note": "cheapest plan that has it",
+      "a": "Claude Pro $20",
+      "b": "ChatGPT Plus $20",
+      "win": "tie"
+    },
+    {
+      "label": "TOP PLAN",
+      "note": "the most usage you can buy",
+      "a": "Ultra $200",
+      "b": "Pro $500",
+      "win": "tie"
+    },
+    {
+      "label": "LAUNCHED",
+      "note": "first out of the gate",
+      "a": "Feb 2025",
+      "b": "Apr 2025",
       "win": "tie"
     }
   ],
   "tally_label": "ROUNDS WON",
   "stamp": "WINNER",
-  "verdict": "Claude Code has the crowd. **Codex has the open license.**",
-  "source": "**I run both.** Claude Code ships my 3 products, Codex reviews the diffs.",
+  "judges": [
+    {
+      "kicker": "PICK CLAUDE CODE IF",
+      "text": "You already pay for **Claude Pro**. It comes in the box, plugins too."
+    },
+    {
+      "kicker": "PICK CODEX IF",
+      "text": "You want code you can **read and fork**. Apache 2.0, in ChatGPT Plus."
+    },
+    {
+      "kicker": "MY CALL",
+      "me": true,
+      "color": "violet",
+      "text": "Both start at **$20**. Pick the one your hands already know."
+    }
+  ],
+  "source": "**I run both, daily.** They're 2 of the 4 agents I ship with.",
   "cta": "DM me BUILD"
 }
