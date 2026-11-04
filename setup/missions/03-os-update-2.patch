@@ -1,0 +1,733 @@
+diff --git a/brand/rules.json b/brand/rules.json
+index 43fdd04..a24da36 100644
+--- a/brand/rules.json
++++ b/brand/rules.json
+@@ -95,14 +95,26 @@
+     "mind blowing",
+     "blew my mind",
+     "this is huge",
+-    "deep dive"
++    "deep dive",
++    "dm me build",
++    "builds start at",
++    "want one built",
++    "built for your team",
++    "set up for your team",
++    "hire me",
++    "book a call"
+   ],
+   "banned_claims": [
+     "$2,000",
+     "200+ workflows",
+     "85% reduction",
+     "1,000+ content pieces",
+-    "i know how to use ai"
++    "i know how to use ai",
++    "2 live SaaS",
++    "both live",
++    "live and earning",
++    "co-founder of apepublish",
++    "international clients"
+   ],
+   "banned_characters": [
+     "—",
+@@ -111,19 +123,20 @@
+   "free_numbers_max": 12,
+   "caption": {
+     "trailer_max_chars": 210,
+-    "must_contain": [
+-      "BUILD"
+-    ],
++    "must_contain": [],
+     "no_links_in_linkedin_body": true,
+     "no_hashtags_on_x": true,
+     "x_post_max_chars": 250,
+-    "facebook": { "on_hold": true, "_hold": "Shadab, Nov 4 evening: \"keep fb on hold dont get confuse\". No Facebook post, no facebook.png, check skips it. Set false only when he says Facebook is back.",
++    "facebook": {
++      "on_hold": true,
++      "_hold": "Shadab, Nov 4 evening: \"keep fb on hold dont get confuse\". No Facebook post, no facebook.png, check skips it. Set false only when he says Facebook is back.",
+       "_what": "A proper Facebook post for every LinkedIn post (Shadab, Nov 4): plain words, short paragraphs, 3 numbered points, proof, question. The PNG is out/facebook.png.",
+       "min_chars": 500,
+       "max_chars": 1800,
+       "hook_max_chars": 150
+     },
+-    "facebook_max_chars": 1800
++    "facebook_max_chars": 1800,
++    "_endings": "AGENTS law 24 (option C, Nov 4 night): a post ends with Save this for your next build, Follow for the daily breakdown, or a trigger: Comment WORD. Never a pitch."
+   },
+   "variants_per_post": 3,
+   "banned_openers": [
+@@ -201,4 +214,4 @@
+       "orchestration"
+     ]
+   }
+-}
+\ No newline at end of file
++}
+diff --git a/calendar/CALENDAR.md b/calendar/CALENDAR.md
+index dec9d0e..287b106 100644
+--- a/calendar/CALENDAR.md
++++ b/calendar/CALENDAR.md
+@@ -4,16 +4,19 @@ One post a day on LinkedIn and X. Edit the rotation in `calendar/plan.json`.
+ 
+ | day | pillar | funnel | format |
+ |---|---|---|---|
+-| Mon | System Reveals | MOFU | graphic, 3 variants |
+-| Tue | Trend Commentary | TOFU | graphic, 3 variants |
+-| Wed | Tool Breakdowns | MOFU | graphic, 3 variants |
+-| Thu | Screenshot Bangers | BOFU | one raw screenshot, never rendered |
++| Mon | AI News, Explained | TOFU | graphic, 3 variants |
++| Tue | Tool Breakdowns | MOFU | graphic, 3 variants |
++| Wed | Costs and Comparisons | MOFU | graphic, 3 variants |
++| Thu | My Real Setup | MOFU | graphic, 3 variants |
+ | Fri | Honest Takes | MOFU | graphic, 3 variants |
+-| Sat | Trend Commentary | TOFU | graphic, 3 variants |
+-| Sun | Hard Sell | BOFU | text only, under 150 words |
++| Sat | Quick Win | TOFU | graphic, 3 variants |
++| Sun | Weekly Recap | BOFU | text only, under 200 words, the soft link in C1 |
++
++No days off (AGENTS law 26). The plan behind it: brand/POSITIONING.md.
+ 
+ - **Theme:** light and dark alternate on graphic posts. `npm run new` picks it from `log.json`. Never pick it by hand.
+ - **Never the same pillar twice in a row.** `npm run today` swaps it automatically.
+-- **Week check:** at least 1 BOFU. Zero BOFU = the week failed, however many impressions.
++- **Week check:** the Sunday recap is the BOFU day: C1 carries the one soft link (newsletter or the ApePublish waitlist). No recap = the week failed.
++- **Before posting:** 5 real comments on other people's posts (2 big, 2 his size, 1 competitor). `npm run today` names them from data/creators.csv.
+ - **Posting time:** 7:30 to 9:00 or 12:00 to 13:00 in your audience's timezone.
+-- **After posting:** C1 at 60 s, C2 at 45 min, C3 at 3 h, reply to every comment for 2 h.
++- **After posting:** C1 at 60 s, C2 at 45 min, C3 at 3 h, reply to every comment for 2 h. Every DM through /dm (`npm run dm -- due` says who needs one).
+diff --git a/calendar/plan.json b/calendar/plan.json
+index 54b676e..3792e8b 100644
+--- a/calendar/plan.json
++++ b/calendar/plan.json
+@@ -1,25 +1,25 @@
+ {
+-  "_what": "The weekly rotation. npm run today reads this. format: graphic = 3 variants in 3 different worlds, text = no image, screenshot = one raw screenshot (never rendered). Theme alternates light/dark on graphic posts only.",
++  "_what": "The 7 day week (AGENTS law 26: one post a day, no days off. Shadab, Nov 4). npm run today reads this. format: graphic = 3 variants in 3 different references or worlds, text = no image, screenshot = one raw screenshot (never rendered). Theme alternates light/dark on graphic posts only.",
+   "week": {
+     "Mon": {
+-      "pillar": "System Reveals",
+-      "funnel": "MOFU",
++      "pillar": "AI News, Explained",
++      "funnel": "TOFU",
+       "format": "graphic"
+     },
+     "Tue": {
+-      "pillar": "Trend Commentary",
+-      "funnel": "TOFU",
++      "pillar": "Tool Breakdowns",
++      "funnel": "MOFU",
+       "format": "graphic"
+     },
+     "Wed": {
+-      "pillar": "Tool Breakdowns",
++      "pillar": "Costs and Comparisons",
+       "funnel": "MOFU",
+       "format": "graphic"
+     },
+     "Thu": {
+-      "pillar": "Screenshot Bangers",
+-      "funnel": "BOFU",
+-      "format": "screenshot"
++      "pillar": "My Real Setup",
++      "funnel": "MOFU",
++      "format": "graphic"
+     },
+     "Fri": {
+       "pillar": "Honest Takes",
+@@ -27,16 +27,16 @@
+       "format": "graphic"
+     },
+     "Sat": {
+-      "pillar": "Trend Commentary",
++      "pillar": "Quick Win",
+       "funnel": "TOFU",
+       "format": "graphic"
+     },
+     "Sun": {
+-      "pillar": "Hard Sell",
++      "pillar": "Weekly Recap",
+       "funnel": "BOFU",
+       "format": "text"
+     }
+   },
+   "never_twice_in_a_row": true,
+   "first_theme": "light"
+-}
+\ No newline at end of file
++}
+diff --git a/examples/_gold/brief.md b/examples/_gold/brief.md
+index ec633bb..cc77771 100644
+--- a/examples/_gold/brief.md
++++ b/examples/_gold/brief.md
+@@ -1,7 +1,7 @@
+ # Brief
+ 
+ ## 1. The idea (one sentence)
+-The 12 repos I actually ship my 2 SaaS with, and the job each one does.
++The 12 repos I actually ship my 2 products with, and the job each one does.
+ 
+ ## 2. Pillar and job
+ Pillar: Tool Breakdowns   Funnel: MOFU
+diff --git a/examples/_gold/caption.md b/examples/_gold/caption.md
+index b27353d..d8c2dc2 100644
+--- a/examples/_gold/caption.md
++++ b/examples/_gold/caption.md
+@@ -29,12 +29,11 @@ unslop kills it in Claude Code and Codex. 7,690 GitHub stars in 6 days.
+ 
+ The honest part: if your screen is already good, it says so.
+ 
+-I ship 2 SaaS with agents.
++I build 2 products with agents.
+ The UI is where agent work gives itself away.
+ Run this before you show anyone.
+ 
+ Save this for your next build.
+-Want one built for your team? DM me BUILD.
+ 
+ P.S. Which tell do you spot first: the gradient, the glow or the emoji?
+ 
+@@ -61,18 +60,11 @@ unslop by @heydamir audits the ai tells in your vibecoded ui, picks a direction
+ github.com/heydamir/unslop
+ 
+ ## DM
+-Hey [name], thanks for the BUILD.
++(No trigger on this post. When someone leaves a real comment: npm run dm -- comment "[name]" --post posts/<folder>. This is version 1.)
+ 
+-Saw you came in from the unslop post. Quick context: I build SaaS products, internal systems and workflows with AI agents. GoPickStack and ApePublish are both mine, built solo this way.
++Hey [name], saw your comment on my Unslop post. Really appreciate it.
+ 
+-3 quick questions so I don't waste your time:
+-1. What do you want built, or which task eats your team's week?
+-2. Who uses it, and how often?
+-3. When do you need it live?
+-
+-Builds start at $1,000. You own the repo, it runs on your infra, and it's documented so any developer can take it over. No retainer, no lock-in.
+-
+-And if AI is the wrong tool for it, I'll tell you straight.
++What are you building at the moment?
+ 
+ ## X
+ a claude skill hit 7,690 github stars in 6 days. one job: it strips the ai look out of vibecoded ui. runs in claude code and codex
+@@ -85,4 +77,4 @@ then 9 passes, in order: spacing, colour, icons, copy, type, layout, details, vi
+ 
+ 2 extras: it shows your product instead of a glossy blob, and it renders a square story video, under 10 seconds, of your screen unslopping itself
+ 
+-already good? it tells you so. install is 2 lines, then /unslop this dashboard. github.com/heydamir/unslop. i ship 2 saas with agents. dm me BUILD
++already good? it tells you so. install is 2 lines, then /unslop this dashboard. github.com/heydamir/unslop. i build 2 products with agents. follow for the daily breakdown
+diff --git a/examples/_gold/claudecode.json b/examples/_gold/claudecode.json
+index 352a038..2d2bc94 100644
+--- a/examples/_gold/claudecode.json
++++ b/examples/_gold/claudecode.json
+@@ -76,7 +76,7 @@
+     }
+   ],
+   "source": "**Free skill by Damir Sokolovsky.** Run it before you show anyone.",
+-  "cta": "DM me BUILD",
++  "cta": "Follow for more",
+   "reveal": {
+     "say": "**Before / after:** one frame from the story video",
+     "file": "before-after.png",
+diff --git a/examples/_gold/diff.json b/examples/_gold/diff.json
+index aae9dc2..6e91e2f 100644
+--- a/examples/_gold/diff.json
++++ b/examples/_gold/diff.json
+@@ -54,5 +54,5 @@
+   },
+   "verdict": "Vague in, vague out. **Give it a scope, a check and a stop.**",
+   "source": "**Same model either way.** The brief decides what ships.",
+-  "cta": "DM me BUILD"
++  "cta": "Follow for more"
+ }
+\ No newline at end of file
+diff --git a/examples/_gold/facebook-on-hold.md b/examples/_gold/facebook-on-hold.md
+index 2261b33..d8c04ea 100644
+--- a/examples/_gold/facebook-on-hold.md
++++ b/examples/_gold/facebook-on-hold.md
+@@ -23,7 +23,7 @@ It works in Claude Code and Codex, and even on a live website.
+ I build SaaS products with AI agents every day (GoPickStack and ApePublish are both mine), and the design is where AI work gives itself away first.
+ 
+ Full breakdown in the image 👇 Link in the first comment.
+-Want something built with AI? DM me BUILD.
++Save this for your next build.
+ 
+ Which one do you spot first: the purple, the glow or the emoji?
+ 
+diff --git a/examples/_gold/facts.json b/examples/_gold/facts.json
+index 0dd3aef..5b1e55d 100644
+--- a/examples/_gold/facts.json
++++ b/examples/_gold/facts.json
+@@ -170,7 +170,7 @@
+       "date": "2026-11-04"
+     },
+     {
+-      "value": "2 SaaS",
++      "value": "2 products",
+       "means": "Shadab's live products: gopickstack.com, apepublish.com",
+       "source": "brand/PROOF.md",
+       "date": "2026-11-04"
+diff --git a/examples/_gold/finder.json b/examples/_gold/finder.json
+index 602f465..1f538a8 100644
+--- a/examples/_gold/finder.json
++++ b/examples/_gold/finder.json
+@@ -172,7 +172,7 @@
+       }
+     ]
+   },
+-  "status": "12 repos · **{{1.36M}}** ★ between them · 2 SaaS shipped",
++  "status": "12 repos · **{{1.36M}}** ★ between them · 2 products built",
+   "source": "**Every repo here is one I actually ship with.**",
+-  "cta": "DM me BUILD"
++  "cta": "Follow for more"
+ }
+\ No newline at end of file
+diff --git a/examples/_gold/hooks.md b/examples/_gold/hooks.md
+index 39b2975..8aafe04 100644
+--- a/examples/_gold/hooks.md
++++ b/examples/_gold/hooks.md
+@@ -1,13 +1,13 @@
+ PICKED: hook 1, title 1
+ 
+ ## Hooks (line 1 of the LinkedIn post)
+-1. [formula: Stack count] 2 SaaS. 0 cofounders. 12 repos.
+-2. [formula: Raw proof] 1.36M GitHub stars. 1 builder. 2 live SaaS.
+-3. [formula: Contrarian] Everyone says you need a team. I shipped 2 SaaS.
++1. [formula: Stack count] 2 products. 0 cofounders. 12 repos.
++2. [formula: Raw proof] 1.36M GitHub stars. 1 builder. 2 products.
++3. [formula: Contrarian] Everyone says you need a team. I built 2 products.
+ 
+ ## Titles (the graphic headline, 2 lines, max 26 characters per line)
+-1. [shape: The N things Behind My result] The 12 Repos Behind My / [[2 SaaS]], Built Solo
+-2. [shape: My team and I Run scope] My Agents and I Run / [[2 SaaS]] on 12 Repos
+-3. [shape: Ranked by metric] The Stack Behind My / [[2 SaaS]], Ranked by Stars
++1. [shape: The N things Behind My result] The 12 Repos Behind My / [[2 Products]], Built Solo
++2. [shape: My team and I Run scope] My Agents and I Run / [[2 Products]] on 12 Repos
++3. [shape: Ranked by metric] The Stack Behind My / [[2 Products]], Ranked by Stars
+ 4. [shape: N Things to Install] 12 Things to Install / Before [[Your First SaaS]]
+-5. [shape: How to verb X with tool] How to Ship 2 SaaS / with [[4 Agents]]
++5. [shape: How to verb X with tool] How to Build 2 Products / with [[4 Agents]]
+diff --git a/examples/_gold/leaderboard.json b/examples/_gold/leaderboard.json
+index 5076991..29f44a1 100644
+--- a/examples/_gold/leaderboard.json
++++ b/examples/_gold/leaderboard.json
+@@ -3,7 +3,7 @@
+   "theme": "light",
+   "structure": "ranked",
+   "motion": "bars-grow",
+-  "headline": "The Stack Behind My\n[[2 SaaS]], Ranked by Stars",
++  "headline": "The Stack Behind My\n[[2 Products]], Ranked by Stars",
+   "sub": {
+     "bold": "{{1.36M}} GitHub stars, 12 repos.",
+     "rest": "All of them in my stack."
+@@ -160,5 +160,5 @@
+     }
+   ],
+   "footer": "**Stars are not value.** A 4.7k-star repo runs a whole site.",
+-  "cta": "DM me BUILD"
++  "cta": "Follow for more"
+ }
+\ No newline at end of file
+diff --git a/examples/_gold/library.json b/examples/_gold/library.json
+index fbf78ca..7d7fe2c 100644
+--- a/examples/_gold/library.json
++++ b/examples/_gold/library.json
+@@ -3,7 +3,7 @@
+   "theme": "light",
+   "structure": "grid",
+   "motion": "cursor-tour",
+-  "headline": "The {{12}} Repos Behind My\n[[2 SaaS]], Built Solo",
++  "headline": "The {{12}} Repos Behind My\n[[2 Products]], Built Solo",
+   "sub": {
+     "bold": "{{1.36M}} GitHub stars between them.",
+     "rest": "What each does for me."
+diff --git a/examples/_gold/orgchart.json b/examples/_gold/orgchart.json
+index 976968e..0dd465d 100644
+--- a/examples/_gold/orgchart.json
++++ b/examples/_gold/orgchart.json
+@@ -3,7 +3,7 @@
+   "theme": "light",
+   "structure": "tree",
+   "motion": "pulse",
+-  "headline": "My Agents and I Run\n[[2 SaaS]] on {{12}} Repos",
++  "headline": "My Agents and I Run\n[[2 Products]] on {{12}} Repos",
+   "sub": {
+     "bold": "No team. No cofounder.",
+     "rest": "Every repo and the job it does."
+@@ -152,5 +152,5 @@
+     ]
+   },
+   "source": "**★ = GitHub stars.** Every repo here is one I actually ship with. Find each by its name on GitHub.",
+-  "cta": "DM me BUILD"
++  "cta": "Follow for more"
+ }
+\ No newline at end of file
+diff --git a/examples/_gold/pipeline.json b/examples/_gold/pipeline.json
+index 3685584..0b232a5 100644
+--- a/examples/_gold/pipeline.json
++++ b/examples/_gold/pipeline.json
+@@ -155,5 +155,5 @@
+     }
+   ],
+   "source": "**Free skill by Damir Sokolovsky.** CC BY 4.0: use it, change it, credit him.",
+-  "cta": "DM me BUILD"
++  "cta": "Follow for more"
+ }
+\ No newline at end of file
+diff --git a/examples/_gold/receipt.json b/examples/_gold/receipt.json
+index 98a0b02..65c9744 100644
+--- a/examples/_gold/receipt.json
++++ b/examples/_gold/receipt.json
+@@ -3,7 +3,7 @@
+   "theme": "light",
+   "structure": "list",
+   "motion": "print",
+-  "headline": "What It Took to Ship\n[[2 SaaS]] Solo",
++  "headline": "What It Took to Build\n[[2 Products]] Solo",
+   "sub": {
+     "bold": "No team. No cofounder.",
+     "rest": "Just these 12 repos."
+@@ -12,7 +12,7 @@
+     "shop": "SHADAB BUILD CO.",
+     "meta": [
+       "PAID IN GITHUB STARS",
+-      "ORDER: 2 SAAS, BUILT SOLO"
++      "ORDER: 2 PRODUCTS, BUILT SOLO"
+     ]
+   },
+   "groups": [
+@@ -167,5 +167,5 @@
+     }
+   ],
+   "source": "**Every repo here is one I actually ship with.**",
+-  "cta": "DM me BUILD"
++  "cta": "Follow for more"
+ }
+\ No newline at end of file
+diff --git a/examples/_gold/scorecard.json b/examples/_gold/scorecard.json
+index a68095c..d9d9da5 100644
+--- a/examples/_gold/scorecard.json
++++ b/examples/_gold/scorecard.json
+@@ -120,5 +120,5 @@
+     }
+   ],
+   "source": "**I run both, daily.** They're 2 of the 4 agents I ship with.",
+-  "cta": "DM me BUILD"
++  "cta": "Follow for more"
+ }
+\ No newline at end of file
+diff --git a/examples/_gold/split.json b/examples/_gold/split.json
+index 07a5cba..5e3c583 100644
+--- a/examples/_gold/split.json
++++ b/examples/_gold/split.json
+@@ -5,7 +5,7 @@
+   "motion": "chaos-calm",
+   "headline": "The Team You Think\nYou Need vs [[Mine]]",
+   "sub": {
+-    "bold": "2 SaaS shipped.",
++    "bold": "2 products shipped.",
+     "rest": "Here's who did the work."
+   },
+   "left": {
+@@ -103,9 +103,9 @@
+         "logo": "remotion.svg"
+       }
+     ],
+-    "caption": "1 person. **2 live SaaS.**"
++    "caption": "1 person. **2 products.**"
+   },
+   "verdict": "The right side shipped **gopickstack.com** and **apepublish.com**.",
+   "source": "**Every agent on the right is one I use daily.**",
+-  "cta": "DM me BUILD"
++  "cta": "Follow for more"
+ }
+\ No newline at end of file
+diff --git a/examples/_gold/spreadsheet.json b/examples/_gold/spreadsheet.json
+index 3bf547a..ffab064 100644
+--- a/examples/_gold/spreadsheet.json
++++ b/examples/_gold/spreadsheet.json
+@@ -105,5 +105,5 @@
+   },
+   "verdict": "Entry plans: **$10 to $30**. Power plans: **$100 to $200**.",
+   "source": "**Pick the agent you'll open every day.** Then pick the plan.",
+-  "cta": "DM me BUILD"
++  "cta": "Follow for more"
+ }
+\ No newline at end of file
+diff --git a/examples/_gold/terminal.json b/examples/_gold/terminal.json
+index d269fb8..9f947bc 100644
+--- a/examples/_gold/terminal.json
++++ b/examples/_gold/terminal.json
+@@ -3,7 +3,7 @@
+   "theme": "light",
+   "structure": "tree",
+   "motion": "typewriter",
+-  "headline": "{{12}} Repos, 1 Terminal,\n[[2 SaaS]] Shipped",
++  "headline": "{{12}} Repos, 1 Terminal,\n[[2 Products]] Built",
+   "sub": {
+     "bold": "{{1.36M}} GitHub stars between them.",
+     "rest": "The whole stack, as I run it."
+@@ -154,7 +154,7 @@
+       "job": "Renders my 1080x1920 reels"
+     }
+   ],
+-  "result": "2 SaaS live · 1 person · 0 cofounders",
++  "result": "2 products · 1 person · 0 cofounders",
+   "proof": [
+     {
+       "big": "224+",
+@@ -173,5 +173,5 @@
+     }
+   ],
+   "source": "**Every repo here is one I actually ship with.**",
+-  "cta": "DM me BUILD"
++  "cta": "Follow for more"
+ }
+\ No newline at end of file
+diff --git a/package.json b/package.json
+index 162b440..9018e54 100644
+--- a/package.json
++++ b/package.json
+@@ -1,6 +1,6 @@
+ {
+   "name": "linkedin-os",
+-  "version": "0.6.0",
++  "version": "0.7.0",
+   "private": true,
+   "type": "module",
+   "description": "Shadab's AI OS for LinkedIn + X. Files hold the taste, the model fills slots, scripts judge.",
+@@ -26,7 +26,8 @@
+     "sticker": "node scripts/sticker.mjs",
+     "selftest": "node scripts/selftest.mjs",
+     "ref": "node scripts/ref.mjs",
+-    "review": "node scripts/ref.mjs month"
++    "review": "node scripts/ref.mjs month",
++    "dm": "node scripts/dm.mjs"
+   },
+   "dependencies": {
+     "playwright": "^1.48.0"
+diff --git a/posts/2026-11-04-goldman-claude-code/caption.md b/posts/2026-11-04-goldman-claude-code/caption.md
+index 3b06233..7cded98 100644
+--- a/posts/2026-11-04-goldman-claude-code/caption.md
++++ b/posts/2026-11-04-goldman-claude-code/caption.md
+@@ -11,7 +11,7 @@ I build alone with agents, so I wrote 5 rules first.
+ ✦ My 5 rules (they run on GoPickStack and ApePublish today)
+ ↳ Reads yes, writes ask: agents read the database, every change waits for my yes
+ ↳ Keys stay locked: every key lives in GitHub secrets, never in a chat
+-↳ One builds, one checks: Antigravity writes the code, a second agent reviews it
++↳ A second agent checks: Antigravity writes the code, another agent reviews it
+ ↳ Green tests or it waits: nothing goes live until every test passes
+ ↳ Agents never share a desk: each one works on its own copy
+ 
+@@ -22,24 +22,22 @@ I build alone with agents, so I wrote 5 rules first.
+ 
+ Big bank or one person: give the tool rules before access.
+ 
+-I ship 2 SaaS solo with agents.
++I build GoPickStack and ApePublish solo with agents.
+ Every rule above runs on both of them today.
+ 
+ Save this for your next build.
+-Want this set up for your team? DM me BUILD.
++Want the 5 rules as a file you can paste? Comment BUILD and I'll send it.
+ 
+ P.S. Which rule would you add first: read only, locked keys or a second reviewer?
+ 
+ ## Comments
+-C1 (right after posting, attach the light PNG): Here's the link 👇
++C1 (right after posting, attach out/trigger.jpg): Comment BUILD below 👇 and I'll DM you my 5 agent rules, ready to paste. Connect with me first so the DM lands.
++
++The full story, if you want it:
+ Bloomberg, the Goldman news: https://www.bloomberg.com/news/articles/2026-11-02/goldman-restricts-traders-and-bankers-from-using-some-ai-tools
+ Quartz, what traders lost: https://qz.com/goldman-sachs-restricts-ai-coding-tools-traders-bankers-110226
+ The New Stack, why agents on work laptops worry banks: https://thenewstack.io/ai-coding-agents-security/
+ 
+-↳ Copy the 5 rules from the graphic into CLAUDE.md (Claude Code) or AGENTS.md (Codex)
+-↳ Change the tool names, keep the rules
+-↳ Start with rule 1 today, add one a week
+-
+ C2 (about 45 minutes, attach out/repost.jpg): Know someone shipping with agents this week? Repost this for them ♻️
+ 
+ C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg): Bonus: Goldman's tech chief said in July the bank has 12,000 engineers who polish what non-engineers build. That pool is exactly who kept access. Follow me for more real AI builds: the system, the prompts, and what broke.
+@@ -47,21 +45,26 @@ C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg): Bonus: Goldman's
+ ## X post
+ goldman sachs just took claude code away from its bankers. engineers kept it.
+ 
+-my 5 rules for agents: reads yes, writes ask. keys in secrets. one builds, one checks. green tests first. own copy each.
++my 5 rules for agents: reads yes, writes ask. keys in secrets. a second agent checks. green tests first. own copy each.
+ 
+ via @business
+ bloomberg.com/news/articles/2026-11-02/goldman-restricts-traders-and-bankers-from-using-some-ai-tools
+ 
+ ## DM
+-Hey [name], thanks for the BUILD.
++(npm run dm -- BUILD "<their name>" writes this with their name, rotates the wording and logs it. This is version 1.)
++
++Hey [name], thanks for the BUILD 🙌
++
++Here it is, my 5 agent rules, ready to paste:
+ 
+-Saw you came in from the Goldman Claude Code post. Quick context: I build SaaS products, internal systems and workflows with AI agents. GoPickStack and ApePublish are both mine, built solo this way.
++(Paste them at the top of CLAUDE.md for Claude Code, or AGENTS.md for Codex.)
+ 
+-3 quick questions so I don't waste your time:
+-1. What do you want built, or which task eats your team's week?
+-2. Who uses it, and how often?
+-3. When do you need it live?
++1. Reads yes, writes ask. You may read the database. Every change to real data waits for my yes. If you need to write, ask me in chat first.
++2. Keys stay locked away. Every key lives in GitHub secrets. Never paste a key in a chat, never put one in the code.
++3. A second agent checks. You write the code, a second agent reviews every change before I merge it. Never grade your own work.
++4. Green tests or it waits. Nothing goes live until every test passes. A red test gets fixed first. Batch the changes, ship once.
++5. Never share a desk. Work on your own copy of the code. Before you push, check nobody changed it. Never overwrite another agent's work.
+ 
+-Builds start at $1,000. You own the repo, it runs on your infra, and it's documented so any developer can take it over. No retainer, no lock-in.
++Change the tool names to your own. Start with rule 1 today, add one a week.
+ 
+-And if AI is the wrong tool for it, I'll tell you straight.
++Quick question: what are you building with AI right now?
+diff --git a/posts/2026-11-04-goldman-claude-code/post.json b/posts/2026-11-04-goldman-claude-code/post.json
+index 9097e0a..0307ccb 100644
+--- a/posts/2026-11-04-goldman-claude-code/post.json
++++ b/posts/2026-11-04-goldman-claude-code/post.json
+@@ -24,5 +24,11 @@
+     "ref-r13-hub",
+     "ref-r02-rulesfile",
+     "ref-r15-tree"
+-  ]
++  ],
++  "name": "Goldman Claude Code",
++  "trigger": {
++    "word": "BUILD",
++    "gives": "my 5 agent rules, ready to paste",
++    "file": "gift.md"
++  }
+ }
+diff --git a/posts/2026-11-04-goldman-claude-code/ref-r02-rulesfile.json b/posts/2026-11-04-goldman-claude-code/ref-r02-rulesfile.json
+index 96ce608..e300c31 100644
+--- a/posts/2026-11-04-goldman-claude-code/ref-r02-rulesfile.json
++++ b/posts/2026-11-04-goldman-claude-code/ref-r02-rulesfile.json
+@@ -5,7 +5,7 @@
+   "theme": "dark",
+   "name": "Muhammad Shadab Shams",
+   "source": "Every rule here runs on GoPickStack and ApePublish today.",
+-  "cta": "DM me BUILD",
++  "cta": "Comment BUILD",
+   "eyebrow": "MY AGENT RULES · CLAUDE CODE · ANTIGRAVITY",
+   "headline": "The 5 Rules That Keep\nMy [[AI Agents Safe]]",
+   "sub": {
+@@ -41,7 +41,7 @@
+       ]
+     },
+     {
+-      "title": "One builds, one checks",
++      "title": "A second agent checks",
+       "color": "teal",
+       "lines": [
+         "Antigravity writes the code.",
+@@ -93,7 +93,7 @@
+     "stats": [
+       {
+         "v": "2",
+-        "l": "live SaaS, built solo"
++        "l": "products, built solo"
+       },
+       {
+         "v": "{{224+}}",
+diff --git a/posts/2026-11-04-goldman-claude-code/ref-r13-hub.json b/posts/2026-11-04-goldman-claude-code/ref-r13-hub.json
+index e83c04a..c0596e8 100644
+--- a/posts/2026-11-04-goldman-claude-code/ref-r13-hub.json
++++ b/posts/2026-11-04-goldman-claude-code/ref-r13-hub.json
+@@ -5,7 +5,7 @@
+   "theme": "dark",
+   "name": "Muhammad Shadab Shams",
+   "source": "Every rule here runs on GoPickStack and ApePublish today.",
+-  "cta": "DM me BUILD",
++  "cta": "Comment BUILD",
+   "headline": "Goldman Sachs Took\n[[Claude Code]] Away",
+   "sub": {
+     "bold": "Bankers out. Engineers stay.",
+@@ -101,7 +101,7 @@
+     {
+       "tag": "MY RULE 3",
+       "color": "teal",
+-      "title": "One builds, one checks",
++      "title": "A second agent checks",
+       "chips": [
+         "Antigravity",
+         {
+diff --git a/posts/2026-11-04-goldman-claude-code/ref-r15-tree.json b/posts/2026-11-04-goldman-claude-code/ref-r15-tree.json
+index bd77e9c..c2f91ce 100644
+--- a/posts/2026-11-04-goldman-claude-code/ref-r15-tree.json
++++ b/posts/2026-11-04-goldman-claude-code/ref-r15-tree.json
+@@ -5,7 +5,7 @@
+   "theme": "dark",
+   "name": "Muhammad Shadab Shams",
+   "source": "Every rule here runs on GoPickStack and ApePublish today.",
+-  "cta": "DM me BUILD",
++  "cta": "Comment BUILD",
+   "headline": "What My Agents Can\nand [[Can't Touch]]",
+   "sub": {
+     "bold": "Goldman locked it down.",
+diff --git a/references/templates/_starter.skeleton.json b/references/templates/_starter.skeleton.json
+index e615e97..23f4abb 100644
+--- a/references/templates/_starter.skeleton.json
++++ b/references/templates/_starter.skeleton.json
+@@ -16,5 +16,5 @@
+   ],
+   "verdict": "<<FILL: one line. **bold** payoff>>",
+   "source": "<<FILL: proof in Shadab's voice, or a credit. Never a source line or a date>>",
+-  "cta": "DM me BUILD"
++  "cta": "Follow for more"
+ }
+diff --git a/references/templates/ref-r02-rulesfile.gold.json b/references/templates/ref-r02-rulesfile.gold.json
+index 292b296..edc3415 100644
+--- a/references/templates/ref-r02-rulesfile.gold.json
++++ b/references/templates/ref-r02-rulesfile.gold.json
+@@ -6,7 +6,7 @@
+   "theme": "dark",
+   "name": "Muhammad Shadab Shams",
+   "source": "Every rule here runs on GoPickStack and ApePublish today.",
+-  "cta": "DM me BUILD",
++  "cta": "Follow for more",
+   "eyebrow": "MY AGENT RULES · CLAUDE CODE · ANTIGRAVITY",
+   "headline": "The 5 Rules That Keep\nMy [[AI Agents Safe]]",
+   "sub": {
+@@ -42,7 +42,7 @@
+       ]
+     },
+     {
+-      "title": "One builds, one checks",
++      "title": "A second agent checks",
+       "color": "teal",
+       "lines": [
+         "Antigravity writes the code.",
+@@ -94,7 +94,7 @@
+     "stats": [
+       {
+         "v": "2",
+-        "l": "live SaaS, built solo"
++        "l": "products, built solo"
+       },
+       {
+         "v": "{{224+}}",
+diff --git a/references/templates/ref-r13-hub.gold.json b/references/templates/ref-r13-hub.gold.json
+index 7d6d58f..2ceacc6 100644
+--- a/references/templates/ref-r13-hub.gold.json
++++ b/references/templates/ref-r13-hub.gold.json
+@@ -6,7 +6,7 @@
+   "theme": "dark",
+   "name": "Muhammad Shadab Shams",
+   "source": "Every rule here runs on GoPickStack and ApePublish today.",
+-  "cta": "DM me BUILD",
++  "cta": "Follow for more",
+   "headline": "Goldman Sachs Took\n[[Claude Code]] Away",
+   "sub": {
+     "bold": "Bankers out. Engineers stay.",
+@@ -102,7 +102,7 @@
+     {
+       "tag": "MY RULE 3",
+       "color": "teal",
+-      "title": "One builds, one checks",
++      "title": "A second agent checks",
+       "chips": [
+         "Antigravity",
+         {
