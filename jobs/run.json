@@ -1,0 +1,9 @@
+{
+  "tasks": [
+    "trends-social",
+    "scrape:linkedin:me:250",
+    "rank"
+  ],
+  "why": "Shadab's call, 4 Nov 4:40 PM: the demo post. Trends with the insider-news radar, then his full LinkedIn history for the voice corpus",
+  "at": "2026-11-04T16:40:00+05:00"
+}

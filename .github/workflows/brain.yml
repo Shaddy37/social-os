@@ -1,15 +1,11 @@
 # The brain in the cloud. Runs the Apify + trend scripts on GitHub's computers with the APIFY_TOKEN repo secret,
 # so nothing waits on Shadab's PC or on the Antigravity model.
-# - twice a day: trends + the insider-news radar + Shadab's own latest LinkedIn posts
-# - Mondays (morning run): also the watchlist on LinkedIn and X, then rank (what works, by lift)
-# - any time: Brain pushes jobs/run.json with a "tasks" list (see jobs/README.md)
+# It runs ONLY when Shadab asks (his rule, 4 Nov): Brain pushes jobs/run.json with a "tasks" list (see jobs/README.md),
+# or Shadab presses Run workflow on GitHub. No schedule.
 # Results: data/trends.md, data/trends.json, data/winners.md, data/brain-log.md on main.
 # Raw scrapes: the brain-data branch (one commit, replaced every run, so the repo stays small).
 name: brain
 on:
-  schedule:
-    - cron: "0 1 * * *"
-    - cron: "0 13 * * *"
   push:
     branches: [main]
     paths: ["jobs/run.json"]
@@ -35,12 +31,10 @@ jobs:
       - name: pick the tasks
         id: t
         run: |
-          if [ "${{ github.event_name }}" = "push" ]; then
+          if [ -f jobs/run.json ]; then
             TASKS=$(node -e 'const j=require("./jobs/run.json");console.log((j.tasks||[]).join(" "))')
-          elif [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" = "01" ]; then
-            TASKS="scrape:linkedin:all scrape:x:all rank trends-social"
           else
-            TASKS="scrape:linkedin:me trends-social"
+            TASKS="trends-social"
           fi
           echo "tasks=$TASKS" >> "$GITHUB_OUTPUT"
           echo "tasks: $TASKS"
