@@ -1,0 +1,173 @@
+{
+  "world": "ref-r15-tree",
+  "structure": "tree",
+  "motion": "walk",
+  "theme": "dark",
+  "name": "Muhammad Shadab Shams",
+  "source": "<<FILL>>",
+  "cta": "DM me BUILD",
+  "headline": "<<FILL>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "root": {
+    "title": "<<FILL>>",
+    "line": "<<FILL>>",
+    "tools": [
+      {
+        "logo": "claude.svg",
+        "name": "Claude Code"
+      },
+      {
+        "logo": "openai.svg",
+        "name": "Codex"
+      },
+      {
+        "logo": "opencode.svg",
+        "name": "OpenCode"
+      },
+      {
+        "logo": "hermes.png",
+        "name": "Hermes"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "name": "Do it alone",
+      "color": "green",
+      "ruleLabel": "<<FILL>>",
+      "rule": "<<FILL>>",
+      "rows": [
+        {
+          "mono": "<<FILL>>",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "logo": "github.svg",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "logo": "supabase.svg",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "mono": "<<FILL>>",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "mono": "<<FILL>>",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "mono": "<<FILL>>",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        }
+      ]
+    },
+    {
+      "name": "Ask me first",
+      "color": "orange",
+      "ruleLabel": "<<FILL>>",
+      "rule": "<<FILL>>",
+      "rows": [
+        {
+          "logo": "supabase.svg",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "logo": "github.svg",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "logo": "workers.svg",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "mono": "<<FILL>>",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "mono": "<<FILL>>",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "mono": "<<FILL>>",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        }
+      ]
+    },
+    {
+      "name": "Never",
+      "color": "pink",
+      "ruleLabel": "<<FILL>>",
+      "rule": "<<FILL>>",
+      "rows": [
+        {
+          "logo": "github.svg",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "mono": "<<FILL>>",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "mono": "<<FILL>>",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "mono": "<<FILL>>",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        },
+        {
+          "mono": "<<FILL>>",
+          "name": "<<FILL>>",
+          "job": "<<FILL>>"
+        }
+      ]
+    }
+  ],
+  "first": {
+    "title": "<<FILL>>",
+    "steps": [
+      {
+        "text": "<<FILL>>",
+        "chip": "<<FILL>>"
+      },
+      {
+        "text": "<<FILL>>",
+        "chip": "<<FILL>>"
+      },
+      {
+        "text": "<<FILL>>",
+        "chip": "<<FILL>>"
+      },
+      {
+        "text": "<<FILL>>",
+        "chip": "<<FILL>>"
+      },
+      {
+        "text": "<<FILL>>",
+        "chip": "<<FILL>>"
+      },
+    ]
+  },
+  "verdict": "<<FILL>>"
+}

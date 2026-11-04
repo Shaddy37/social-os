@@ -1,0 +1,109 @@
+{
+  "world": "ref-r02-rulesfile",
+  "structure": "file",
+  "motion": "write",
+  "theme": "dark",
+  "name": "Muhammad Shadab Shams",
+  "source": "<<FILL>>",
+  "cta": "DM me BUILD",
+  "eyebrow": "<<FILL>>",
+  "headline": "<<FILL>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "file": "<<FILL>>",
+  "path": "<<FILL>>",
+  "button": "<<FILL>>",
+  "done": "<<FILL>>",
+  "split": 3,
+  "sections": [
+    {
+      "title": "<<FILL>>",
+      "color": "violet",
+      "lines": [
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>"
+      ]
+    },
+    {
+      "title": "<<FILL>>",
+      "color": "blue",
+      "lines": [
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>"
+      ]
+    },
+    {
+      "title": "<<FILL>>",
+      "color": "teal",
+      "lines": [
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>"
+      ]
+    },
+    {
+      "title": "<<FILL>>",
+      "color": "green",
+      "lines": [
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>"
+      ]
+    },
+    {
+      "title": "<<FILL>>",
+      "color": "orange",
+      "lines": [
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>"
+      ]
+    },
+    {
+      "tag": "GO",
+      "title": "<<FILL>>",
+      "color": "pink",
+      "lines": [
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>"
+      ]
+    }
+  ],
+  "proof": {
+    "color": "orange",
+    "title": "<<FILL>>",
+    "text": "<<FILL>>",
+    "stats": [
+      {
+        "v": "<<FILL>>",
+        "l": "<<FILL>>"
+      },
+      {
+        "v": "<<FILL>>",
+        "l": "<<FILL>>"
+      },
+      {
+        "v": "<<FILL>>",
+        "l": "<<FILL>>"
+      }
+    ]
+  },
+  "verdict": "<<FILL>>"
+}

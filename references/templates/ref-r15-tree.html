@@ -1,0 +1,75 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../worlds/base.css">
+<!-- REF-R15-TREE: Shadab's version of r15 (Charlie Hills, "42 Things to Install in Claude").
+     Shape kept: a root card (him + his tools) on top, a tree into 3 coloured columns, a mono rule row under each column
+     header (r15's INSTALL row), one-line rows with a real logo, a bold name and a right aligned grey job, and a numbered
+     "first hour" strip at the bottom. Motion kept: a soft highlight walks down the rows, column by column. -->
+<style>
+#root { position: absolute; left: 50%; transform: translateX(-50%); top: 270px; display: flex; align-items: center; gap: 14px; padding: 12px 18px 12px 12px; border-radius: 18px; border: 1.5px solid var(--ink); background: var(--win); box-shadow: 0 18px 40px -26px rgba(11,18,32,0.5); white-space: nowrap; }
+#root .face { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; }
+#root .rt { font-size: 21px; font-weight: 700; letter-spacing: -0.02em; }
+#root .rs { font-size: 14px; color: var(--muted); font-weight: 600; margin-top: 2px; }
+#root .tools { display: flex; gap: 6px; margin-left: 8px; }
+#root .tools .logo { width: 34px; height: 34px; flex-basis: 34px; border-radius: 9px; }
+#root .tools .logo img { width: 20px; height: 20px; }
+#tree { position: absolute; inset: 0; pointer-events: none; }
+.colm { position: absolute; top: 420px; width: 326px; border-radius: 18px; border: 1.5px solid; background: var(--win); overflow: hidden; display: flex; flex-direction: column; }
+.ch { padding: 14px 16px 10px; display: flex; align-items: center; gap: 9px; }
+.ch .dot { width: 12px; height: 12px; border-radius: 50%; flex: 0 0 12px; }
+.ch .cn { font-size: 19px; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; }
+.ch .cc { margin-left: auto; font-family: "JetBrains Mono", monospace; font-size: 12px; font-weight: 800; padding: 3px 8px; border-radius: 999px; color: #fff; }
+.rule { margin: 0 12px 6px; padding: 8px 10px; border-radius: 10px; font-family: "JetBrains Mono", monospace; font-size: 12.5px; display: flex; gap: 8px; align-items: center; white-space: nowrap; overflow: hidden; }
+.rule .rl { font-weight: 800; letter-spacing: 0.1em; font-size: 10.5px; opacity: 0.8; }
+.rows { display: flex; flex-direction: column; padding: 2px 0 4px; }
+.rw { position: relative; height: 68px; display: flex; align-items: center; gap: 10px; padding: 0 14px; border-top: 1px solid var(--line); min-height: 0; }
+.rw .hl { position: absolute; inset: 0; opacity: 0; }
+.rw .logo { width: 30px; height: 30px; flex-basis: 30px; border-radius: 8px; position: relative; z-index: 1; }
+.rw .logo img { width: 18px; height: 18px; } .rw .logo .m { font-size: 12px; }
+.rw .nm { font-size: 17px; font-weight: 700; letter-spacing: -0.015em; white-space: nowrap; position: relative; z-index: 1; }
+.rw .jb { margin-left: auto; font-size: 13.5px; color: var(--muted); font-weight: 600; white-space: nowrap; position: relative; z-index: 1; text-align: right; }
+#first { position: absolute; left: 32px; right: 32px; top: 990px; height: 196px; display: flex; flex-direction: column; border-radius: 18px; background: var(--strip); color: var(--stripText); padding: 16px 18px; }
+#first .ft { font-size: 18px; font-weight: 700; color: #EEF2F9; letter-spacing: -0.015em; } #first .ft span { color: #93A0B8; font-weight: 500; }
+#first .steps { flex: 1; display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 12px; }
+#first .sp { border-radius: 12px; background: rgba(238,242,249,0.06); border: 1px solid rgba(238,242,249,0.12); padding: 12px 12px 10px; }
+#first .sp .sn { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-family: "JetBrains Mono", monospace; font-weight: 800; font-size: 12px; color: #fff; }
+#first .sp { display: flex; flex-direction: column; }
+#first .sp .sk { margin-top: auto; align-self: flex-start; font-family: "JetBrains Mono", monospace; font-size: 12.5px; font-weight: 700; color: #EEF2F9; padding: 5px 8px; border-radius: 7px; background: rgba(238,242,249,0.1); border: 1px solid rgba(238,242,249,0.16); white-space: nowrap; }
+#first .sp .sx { font-size: 17px; line-height: 1.32; margin-top: 8px; color: #C9D3E4; font-weight: 500; } #first .sp .sx b { color: #EEF2F9; }
+body.dark #first { background: #16203A; }
+#verdict { position: absolute; left: 44px; right: 44px; top: 1206px; font-size: 22px; font-weight: 500; color: var(--body); letter-spacing: -0.015em; white-space: nowrap; overflow: hidden; }
+#verdict b { color: var(--ink); }
+footer { position: absolute; left: 44px; right: 44px; top: 1262px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.src { font-size: 15px; color: var(--muted); font-weight: 500; line-height: 1.35; max-width: 700px; }
+</style></head><body>
+<div id="stage"><div id="orb"></div><div id="hdr"></div>
+<svg id="tree" width="1080" height="1350"></svg>
+<div id="root"></div><div id="cols"></div><div id="first"></div>
+<div id="verdict" data-fit data-slot="verdict"></div>
+<footer><div class="src" data-maxlines="2" data-slot="source" id="src"></div><div class="cta" id="cta"></div></footer></div>
+<script>window.ASSETS = "../../brand/assets/";</script><script src="../../worlds/lib.js"></script>
+<script>
+const { S, esc, md, header, tick, ease, smooth, col, tint, logo } = L;
+document.getElementById("hdr").outerHTML = header();
+const R = S.root || {};
+document.getElementById("root").innerHTML = `<img class="face" src="${L.A}headshot.jpg"><div><div class="rt" data-fit data-slot="root.title">${md(R.title)}</div><div class="rs" data-fit data-slot="root.line">${md(R.line)}</div></div>
+  <div class="tools">${(R.tools || []).slice(0, 5).map(t => `<span class="logo">${logo(t)}</span>`).join("")}</div>`;
+const COLS = ["green", "orange", "pink"]; const X = [32, 377, 722];
+const cols = (S.columns || []).slice(0, 3);
+document.getElementById("cols").innerHTML = cols.map((c, i) => { const k = c.color || COLS[i];
+  return `<div class="colm" data-c="${i}" style="left:${X[i]}px;border-color:${col(k)}"><div class="ch"><span class="dot" style="background:${col(k)}"></span><span class="cn" data-fit data-slot="columns.name">${md(c.name)}</span><span class="cc" style="background:${col(k)}">${(c.rows || []).length}</span></div>
+  <div class="rule" style="background:${tint(k)};color:${col(k)}"><span class="rl">${esc(c.ruleLabel || "RULE")}</span><span data-fit data-slot="columns.rule" style="color:var(--ink)">${esc(c.rule)}</span></div>
+  <div class="rows">${(c.rows || []).slice(0, 7).map(r => `<div class="rw" data-fit data-slot="columns.rows"><div class="hl" style="background:${tint(k)}"></div><span class="logo">${logo(r)}</span><span class="nm">${esc(r.name)}</span><span class="jb">${md(r.job)}</span></div>`).join("")}</div></div>`; }).join("");
+const F = S.first || {};
+document.getElementById("first").innerHTML = `<div class="ft" data-fit data-slot="first.title">${md(F.title)}</div><div class="steps">${(F.steps || []).slice(0, 5).map((s, i) => `<div class="sp"><span class="sn" style="background:${col(["violet", "blue", "teal", "green", "orange"][i])}">${i + 1}</span><div class="sx" data-maxlines="4" data-slot="first.steps">${md(typeof s === "string" ? s : s.text)}</div>${s.chip ? `<span class="sk" data-fit data-slot="first.steps.chip">${esc(s.chip)}</span>` : ""}</div>`).join("")}</div>`;
+document.getElementById("verdict").innerHTML = md(S.verdict); document.getElementById("src").innerHTML = md(S.source); document.getElementById("cta").textContent = S.cta || "";
+// the tree: root down to a rail, then one drop into each column
+{ const r = document.getElementById("root").getBoundingClientRect(); const y0 = r.bottom, y1 = 392, y2 = 420; const xs = [...document.querySelectorAll(".colm")].map(e => { const b = e.getBoundingClientRect(); return b.left + b.width / 2; });
+  document.getElementById("tree").innerHTML = `<path d="M540,${y0} L540,${y1}" stroke="var(--rail)" stroke-width="2" fill="none"/>` + (xs.length ? `<path d="M${xs[0]},${y1} L${xs[xs.length - 1]},${y1}" stroke="var(--rail)" stroke-width="2" fill="none"/>` : "") +
+    xs.map((x, i) => `<path d="M${x},${y1} L${x},${y2}" stroke="${col(cols[i].color || COLS[i])}" stroke-width="2" fill="none"/><circle cx="${x}" cy="${y1}" r="5" fill="${col(cols[i].color || COLS[i])}"/>`).join(""); }
+{ const bot = Math.max(...[...document.querySelectorAll(".colm")].map(e => e.getBoundingClientRect().bottom)); const F = document.getElementById("first"); F.style.top = (bot + 20) + "px"; F.style.height = (1186 - bot - 20) + "px"; }
+const RW = [...document.querySelectorAll(".colm")].map(c => [...c.querySelectorAll(".rw .hl")]);
+window.DURATION = 10;
+// a soft highlight walks down the rows, column by column (r15's motion). Opacity only.
+window.at = t => { tick(ease(t / 0.9)); let n = 0;
+  RW.forEach(col => col.forEach(h => { const s = 0.8 + n * 0.34; n++; const on = Math.min(smooth((t - s) / 0.16), 1 - smooth((t - s - 0.42) / 0.3)); h.style.opacity = Math.max(0, on).toFixed(3); })); };
+window.FINAL = 0.2; window.at(0);
+</script></body></html>

@@ -1,0 +1,144 @@
+{
+  "world": "ref-r13-hub",
+  "structure": "hub",
+  "motion": "reveal",
+  "theme": "dark",
+  "name": "Muhammad Shadab Shams",
+  "source": "<<FILL>>",
+  "cta": "DM me BUILD",
+  "headline": "<<FILL>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "core": {
+    "mono": "<<FILL>>",
+    "kicker": "<<FILL>>",
+    "title": "<<FILL>>",
+    "rest": "<<FILL>>",
+    "rows": [
+      {
+        "ok": false,
+        "color": "pink",
+        "label": "<<FILL>>",
+        "text": "<<FILL>>"
+      },
+      {
+        "ok": true,
+        "color": "green",
+        "label": "<<FILL>>",
+        "text": "<<FILL>>"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "tag": "01 WHO LOST IT",
+      "color": "pink",
+      "title": "<<FILL>>",
+      "chips": [
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>"
+      ],
+      "fact": "<<FILL>>",
+      "label": "<<FILL>>",
+      "line": "<<FILL>>"
+    },
+    {
+      "tag": "02 WHO KEPT IT",
+      "color": "green",
+      "title": "<<FILL>>",
+      "chips": [
+        "<<FILL>>",
+        "<<FILL>>"
+      ],
+      "fact": "<<FILL>>",
+      "label": "<<FILL>>",
+      "line": "<<FILL>>"
+    },
+    {
+      "tag": "03 WHY",
+      "color": "orange",
+      "title": "<<FILL>>",
+      "chips": [
+        "<<FILL>>",
+        "<<FILL>>",
+        "<<FILL>>"
+      ],
+      "fact": "<<FILL>>",
+      "label": "<<FILL>>",
+      "line": "<<FILL>>"
+    },
+    {
+      "tag": "MY RULE 1",
+      "color": "violet",
+      "title": "<<FILL>>",
+      "chips": [
+        {
+          "t": "<<FILL>>",
+          "logo": "supabase.svg"
+        }
+      ],
+      "fact": "<<FILL>>",
+      "label": "<<FILL>>",
+      "line": "<<FILL>>"
+    },
+    {
+      "tag": "MY RULE 2",
+      "color": "blue",
+      "title": "<<FILL>>",
+      "chips": [
+        {
+          "t": "<<FILL>>",
+          "logo": "github.svg"
+        }
+      ],
+      "fact": "<<FILL>>",
+      "label": "<<FILL>>",
+      "line": "<<FILL>>"
+    },
+    {
+      "tag": "MY RULE 3",
+      "color": "teal",
+      "title": "<<FILL>>",
+      "chips": [
+        "<<FILL>>",
+        {
+          "t": "<<FILL>>",
+          "logo": "claude.svg"
+        }
+      ],
+      "fact": "<<FILL>>",
+      "label": "<<FILL>>",
+      "line": "<<FILL>>"
+    },
+    {
+      "tag": "MY RULE 4",
+      "color": "orange",
+      "title": "<<FILL>>",
+      "chips": [
+        {
+          "t": "<<FILL>>",
+          "logo": "workers.svg"
+        },
+        "<<FILL>>"
+      ],
+      "fact": "<<FILL>>",
+      "label": "<<FILL>>",
+      "line": "<<FILL>>"
+    },
+    {
+      "tag": "MY RULE 5",
+      "color": "pink",
+      "title": "<<FILL>>",
+      "chips": [
+        "<<FILL>>"
+      ],
+      "fact": "<<FILL>>",
+      "label": "<<FILL>>",
+      "line": "<<FILL>>"
+    }
+  ],
+  "verdict": "<<FILL>>"
+}
