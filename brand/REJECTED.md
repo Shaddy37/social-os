@@ -84,6 +84,12 @@ then fix the post. If a script can catch it, add the check and a case to `script
 - **Rule:** 2 comments with images: the link (or trigger) and the repost ask. Images come from `npm run sticker -- --post posts/<folder>`.
 - **Enforced by:** check (C1 + C2), the sticker laws (references/COMMENTS.md).
 
+### 14. Empty graphics (Nov 4)
+- **He said:** "Claude Code vs Codex and What 1 Claude Skill Does to a Vibecoded UI, these 2 look very very bad. Not enough content, very empty."
+- **We did:** scorecard rows held one short word per side with big blank halves. Pipeline cards had a title and a few chips, with the right half of every card empty.
+- **Rule:** every panel is packed with real detail, the way Charlie's posts are. A card has words on one side AND detail on the other (tiles with a title and a line, an install command, where it runs, a why-it-matters note, a bar). Blank space means a slot is missing: fill it with a real fact, never a bigger font. Each world's skeleton says which slots fill it.
+- **Enforced by:** item minimums in WORLDS.json limits (scorecard 5 to 8 rows and 2 to 3 judges, pipeline io + item tiles), the packed golds (scorecard, pipeline, diff, spreadsheet), "Fill EVERY slot" in every new skeleton.
+
 ### Standing dislikes (always)
 - Generic AI-slop design: glowing purple card dashboards, emoji headers, "SUPERCHARGE" copy. That is the BEFORE pane, never our style.
 - The old positioning: "200+ workflows", "$2,000+/mo saved", "85% reduction", n8n as the headline. Banned in rules.json.

@@ -19,12 +19,13 @@ Each one is a job for a strong model with `npm run new-world -- <id> --like <clo
 | done | scorecard | boxing "tale of the tape" | compare | tape | stamp | A vs B posts |
 | done | finder | macOS Finder list, coloured folders | catalogue, system | tree | expand | r04 Charlie |
 | done | pipeline | stages on a rail with a branch | steps, system | linear, branch | focus-walk | r07 Charlie x Zapier |
+| done | diff | a code review, red then green, Merge | compare, steps | unified, split | line-by-line | code reviews |
+| done | spreadsheet | a sheet with data bars, a formula and a total | cost, ranked, compare | totals, ranked | calc | cost posts |
 | ★ | phone-hub | phone in the middle, numbered cards around | steps, system | ring, sides | proof-plays | r01/r13 Charlie |
 | ★ | chart | annotated real-data line chart | compare, ranked | line, bars | draw-on | r05 Charlie |
 | ★ | github | a GitHub repo page: README, stars, files | catalogue, system | repo, stars-list | scroll | Shadab's 3 repos |
 | ★ | profile | a LinkedIn profile + Featured section | system | featured, about | tick | r06 Charlie |
 | ★ | chat | a Claude/ChatGPT chat thread | steps, compare | thread, side-by-side | typewriter | Shadab's daily use |
-| ★ | diff | a git diff, red and green lines | compare | unified, split | line-by-line | code reviews |
 | ★ | prompt | the prompt itself in an app window | steps | xml, numbered | highlight | r02 Charlie |
 | | ide | VS Code: file tree + editor + panel | system, steps | tree-editor | cursor | Shadab's repos |
 | | kanban | a board with columns and moving cards | steps, system | columns | card-move | workflow posts |
@@ -32,7 +33,6 @@ Each one is a job for a strong model with `npm run new-world -- <id> --like <clo
 | | inbox | an email inbox with subjects | catalogue, ranked | list | arrive | news roundups |
 | | slack | a Slack/Discord channel | steps | thread | typing | agent logs |
 | | notion | a Notion page with toggles | system, catalogue | doc, database | expand | SOP posts |
-| | spreadsheet | a sheet with formulas and a total | cost, ranked | table, totals | calc | cost posts |
 | | invoice | an invoice with line items | cost | items | stamp | pricing posts |
 | | boarding-pass | a ticket with from/to | compare, steps | single, stack | tear | "from X to Y" |
 | | trading-card | collectible cards with stats | catalogue | 3-up, 6-up | flip-free reveal | tool roundups |
