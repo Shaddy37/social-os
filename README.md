@@ -78,8 +78,7 @@ Type **`/post`**. It walks the whole thing and stops when it needs you:
 
 - `brand/assets/headshot.jpg`: your real headshot (from personal-social-system/linkedin-infographic/assets/shadab_official_headshot.jpg)
 - Logos are already in (12 real ones from svgl.app + Nous Research). New ones: `npm run logos -- <name>`.
-- `references/charlie/`, `references/ayan/`, `references/gold/`, `references/mine/`: the reference GIFs (optional, for humans). They come in the zip, git ignores them.
-- `stickers/photos/`, `references/comments/` images and `examples/2026-11-04-unslop/claudecode.png`: they come in the v0.6 zip. Unzip at the repo root, then `git add . && git commit -m "v0.6 images" && git push`.
+- Images (reference GIFs, sticker photos, comment images): Brain sends one zip. Drop it in the repo folder and type `/update`: Antigravity unzips it, commits and pushes it. Brain cannot push images itself (its GitHub connection carries text only).
 - Every `posts/*/out/` folder: renders. Git ignores them. `npm run render -- posts/<folder>` rebuilds them in seconds.
 
 ## Where things live
