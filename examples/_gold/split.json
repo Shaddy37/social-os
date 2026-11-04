@@ -58,7 +58,7 @@
         "name": "Hermes Agent",
         "logo": "hermes.png",
         "display": "260k",
-        "job": "Learns my setup the longer it runs"
+        "job": "Learns my setup as it runs"
       },
       {
         "name": "OpenCode",
@@ -70,13 +70,13 @@
         "name": "Claude Code",
         "logo": "claude.svg",
         "display": "154k",
-        "job": "Reads the repo, ships the change"
+        "job": "Reads the repo, ships it"
       },
       {
         "name": "Codex",
         "logo": "openai.svg",
         "display": "133k",
-        "job": "OpenAI's terminal agent, in Rust"
+        "job": "OpenAI's agent, built in Rust"
       }
     ],
     "stackLabel": "THE STACK THEY RUN",

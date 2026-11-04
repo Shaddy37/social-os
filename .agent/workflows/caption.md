@@ -4,6 +4,7 @@ description: Write the LinkedIn post, the 2 comments, the X post, the Facebook p
 
 # /caption: LinkedIn + comments + X + Facebook + DM
 
+0. Read `brand/REJECTED.md` (11 to 13 are about captions and comments).
 1. Open `examples/_gold/caption.md`. Copy its structure line by line.
 2. Open `brand/VOICE.md` (sections "Line rules" and "Caption shape") and `posts/<folder>/hooks.md` (the PICKED hook).
 3. Start from `worlds/skeletons/caption.md`. Write `posts/<folder>/caption.md` with these sections: `## LinkedIn`, `## Comments`, `## X post`, `## Facebook`, `## DM`. A `## X thread` is optional.

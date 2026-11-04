@@ -1,0 +1,90 @@
+# REJECTED.md: everything Shadab already said no to
+
+Read this before every graphic and every caption. Each entry is a real "no" from Shadab, in his words,
+with what we did wrong and the rule that replaced it. **Never bring a rejected thing back**, not even
+"just this once". If a rule here and your idea disagree, the rule wins.
+
+When Shadab rejects something new: add an entry here FIRST (his words, what we did, the rule, what enforces it),
+then fix the post. If a script can catch it, add the check and a case to `scripts/selftest.mjs`.
+
+---
+
+### 1. Generic infographic cards (Nov 3)
+- **He said:** "these are not what I want", then sent Charlie Hills and Muhammad Ayan posts as the target.
+- **We did:** poster-style cards with icons and bullet text.
+- **Rule:** a graphic is a real-looking app (Finder tree, terminal, library app, org chart, receipt) holding real items. Start from `references/` and `examples/_gold/`.
+- **Enforced by:** law 10 (copy the gold), the worlds kit.
+
+### 2. One orange word on navy (Nov 3)
+- **He said:** orange on navy looks bad. He uses purple and wants a gradient.
+- **We did:** a flat orange accent word.
+- **Rule:** exactly ONE accent phrase per headline, in the violet to magenta to orange gradient (`[[ ]]`).
+- **Enforced by:** check ("headline has N accent phrases").
+
+### 3. Laggy motion (Nov 3)
+- **He said:** "this feels laggy".
+- **We did:** 15 fps with uneven frame delays, and scale animations that made text shimmer.
+- **Rule:** 25 fps, even frames, 10 s, under 5 MB. Motion = move, fade, clip-path reveal. Never animate scale.
+- **Enforced by:** render.mjs, test-world (GIF size), worlds/README.md contract.
+
+### 4. Templates (Nov 3)
+- **He said:** templates will be repetitive. He wants "a proper thinking system that think what kind of style or the design we should make for this post".
+- **We did:** fixed layouts filled with new words.
+- **Rule:** design.md thinks first (shape, 3 concepts), 3 variants = 3 different worlds, the repeat guard blocks recent worlds and structures.
+- **Enforced by:** check (variants, repeat guard, 3 headline angles).
+
+### 5. Missing or drawn logos (Nov 3)
+- **He said:** V3 logos missing. Use svgl.app.
+- **We did:** blank tiles and letters where logos should be.
+- **Rule:** real logos only, from `npm run logos -- <name>`. None found: `"mono": "2 letters"`. Never draw or generate a logo.
+- **Enforced by:** check ("missing logo files"), law 11.
+
+### 6. Washed-out light theme (Nov 3)
+- **He said:** light and pastel palettes are unreadable to him.
+- **Rule:** light days are crisp: white or near-white canvas, dark ink, strong section colours. Never pastel, never washed out, never grey on grey.
+- **Enforced by:** the theme tokens in worlds/base.css (never edit them).
+
+### 7. Posts about nothing (Nov 4)
+- **He said:** "we need a very good topic... the best trending topics always, not thinking make a post for this. I already made very bad posts and I don't want to anymore."
+- **We did:** picked a topic from memory (the 12-repos post, now parked in posts/_hold-12-repos).
+- **Rule:** every topic comes from `npm run trends`, passes the /idea topic test (7/10), and is at most 4 days old.
+- **Enforced by:** check ("no trend", "the trend is N days old").
+
+### 8. A generic terminal (Nov 4)
+- **He said:** keep the terminal one but use the real Claude Code CLI UI, with the prompt typed into it.
+- **We did:** a plain terminal with rows.
+- **Rule:** when the topic runs inside a real tool, the world looks like that tool (the `claudecode` world: welcome box, typed prompt, tool calls, todos ticking off).
+- **Enforced by:** design.md "why" line, worlds kit.
+
+### 9. A demo that stops at the input (Nov 4)
+- **He said:** "it shows only the input. Make a way to go more below and see a before and after."
+- **We did:** the session ended right after the prompt and the tool calls.
+- **Rule:** a demo ends on the outcome. claudecode `reveal`: scroll down, mouse hovers the small preview, it opens to fill the terminal with before vs after.
+- **Enforced by:** the claudecode gold (copy its `reveal`).
+
+### 10. A white box over the brand name (Nov 4, caught in review)
+- **We did:** the slop dashboard used the class `.logo`, inherited base.css's white logo tile, and covered "VibeDash".
+- **Rule:** a world's own CSS never reuses a base.css class name for something new. Give it a name base.css does not use (the fix: `.logo` became `.brand`).
+- **Enforced by:** worlds/README.md contract, review of every new world's sheet.
+
+### 11. No link anywhere (Nov 4)
+- **He said:** "where is the link for the users? I see nowhere, not in post, not in the comment."
+- **We did:** the link lived in a file, never in chat.
+- **Rule:** C1 = "Here's the link 👇" + the full https link + how to use it. C2 = the repost ask with a sticker. Paste BOTH in chat every time.
+- **Enforced by:** check ("C1 has no link", "comment stack incomplete"), law 15.
+
+### 12. Meta words on a graphic (Nov 4)
+- **He said:** "never ever use a word in an infographic like stars read, date, GitHub API, mock, session, steps as unslop README lists them. This is slop."
+- **We did:** footers like "stars read 04/11/2026 via GitHub API" and "Mock session, steps as the README lists them", and a title with "(illustration)".
+- **Rule:** a graphic talks like a person. No source talk, no dates, no "mock", "session", "README", "illustration", "as of", "according to". The footer is proof in his voice or a credit: "Free skill by Damir Sokolovsky. Run it before you show anyone." Sources live in facts.json only.
+- **Enforced by:** check ("says X on the graphic", "date on the graphic"), the sticker lint, selftest.
+
+### 13. One comment, no images (Nov 4)
+- **He said:** "all top creators post two comments under their posts", and sent a creator photo pointing at Repost.
+- **Rule:** 2 comments with images: the link (or trigger) and the repost ask. Images come from `npm run sticker -- --post posts/<folder>`.
+- **Enforced by:** check (C1 + C2), the sticker laws (references/COMMENTS.md).
+
+### Standing dislikes (always)
+- Generic AI-slop design: glowing purple card dashboards, emoji headers, "SUPERCHARGE" copy. That is the BEFORE pane, never our style.
+- The old positioning: "200+ workflows", "$2,000+/mo saved", "85% reduction", n8n as the headline. Banned in rules.json.
+- Claiming he did something he did not (ran a tool, contributes to open source). If he has not run it, the copy never says he did.

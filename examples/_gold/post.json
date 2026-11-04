@@ -1,12 +1,21 @@
 {
   "date": "2026-11-04",
-  "slug": "12-repos",
+  "slug": "unslop",
+  "format": "graphic",
   "theme": "light",
+  "trend": {
+    "id": "T1",
+    "title": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+    "url": "https://github.com/heydamir/unslop",
+    "score": null,
+    "seen": "2026-11-04",
+    "note": "the trend Shadab picked from data/trends.md. npm run new -- <slug> --trend T<n> fills this for you"
+  },
   "pillar": "Tool Breakdowns",
   "funnel": "MOFU",
   "worlds": [
-    "orgchart",
-    "terminal",
-    "receipt"
+    "split",
+    "claudecode",
+    "circuit"
   ]
 }
