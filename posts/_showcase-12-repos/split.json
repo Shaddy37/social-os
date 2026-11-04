@@ -1,0 +1,111 @@
+{
+  "world": "split",
+  "theme": "light",
+  "structure": "compare",
+  "motion": "chaos-calm",
+  "headline": "The Team You Think\nYou Need vs [[Mine]]",
+  "sub": {
+    "bold": "2 SaaS shipped.",
+    "rest": "Here's who did the work."
+  },
+  "left": {
+    "tag": "THE PLAN",
+    "label": "The team you think you need",
+    "color": "pink",
+    "tiles": [
+      {
+        "name": "Cofounder",
+        "note": "equity"
+      },
+      {
+        "name": "Frontend dev",
+        "note": "salary"
+      },
+      {
+        "name": "Backend dev",
+        "note": "salary"
+      },
+      {
+        "name": "Designer",
+        "note": "contract"
+      },
+      {
+        "name": "DevOps",
+        "note": "on call"
+      },
+      {
+        "name": "QA tester",
+        "note": "contract"
+      },
+      {
+        "name": "Product manager",
+        "note": "salary"
+      },
+      {
+        "name": "Copywriter",
+        "note": "per post"
+      }
+    ],
+    "caption": "8 hires **before line 1 of code.**"
+  },
+  "right": {
+    "tag": "WHAT I HAD",
+    "label": "Me + 4 agents",
+    "color": "violet",
+    "title": "~/stack/agents",
+    "rows": [
+      {
+        "name": "Hermes Agent",
+        "logo": "hermes.png",
+        "display": "260k",
+        "job": "Learns my setup the longer it runs"
+      },
+      {
+        "name": "OpenCode",
+        "logo": "opencode.svg",
+        "display": "224k",
+        "job": "Open source agent, any model"
+      },
+      {
+        "name": "Claude Code",
+        "logo": "claude.svg",
+        "display": "154k",
+        "job": "Reads the repo, ships the change"
+      },
+      {
+        "name": "Codex",
+        "logo": "openai.svg",
+        "display": "133k",
+        "job": "OpenAI's terminal agent, in Rust"
+      }
+    ],
+    "stackLabel": "THE STACK THEY RUN",
+    "stack": [
+      {
+        "logo": "react.svg"
+      },
+      {
+        "logo": "tailwind.svg"
+      },
+      {
+        "logo": "tanstack.svg"
+      },
+      {
+        "logo": "workers.svg"
+      },
+      {
+        "logo": "supabase.svg"
+      },
+      {
+        "logo": "github.svg"
+      },
+      {
+        "logo": "remotion.svg"
+      }
+    ],
+    "caption": "1 person. **2 live SaaS.**"
+  },
+  "verdict": "The right side shipped **gopickstack.com** and **apepublish.com**.",
+  "source": "**GitHub stars read 03/11/2026.** Every agent on the right is one I use daily.",
+  "cta": "DM me BUILD"
+}

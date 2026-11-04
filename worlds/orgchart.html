@@ -1,0 +1,76 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<!-- ORGCHART: you at the top, a rail into 3 coloured columns of 4 rows, a proof number under each column, an optional split bar. Motion: a pulse runs down the rail, rows tick one by one. Use for: "my system", "my stack", "who does what". -->
+<style>
+#root { position: absolute; left: 50%; transform: translateX(-50%); top: 276px; width: 560px; height: 96px; background: var(--win); border: 1.5px solid var(--g1); border-radius: 18px; display: flex; align-items: center; gap: 16px; padding: 0 20px; box-shadow: 0 18px 40px -22px rgba(109,40,217,0.45); z-index: 3; }
+#root img.hs { width: 58px; height: 58px; border-radius: 50%; object-fit: cover; }
+#root .t { font-size: 23px; font-weight: 700; letter-spacing: -0.02em; } #root .s { font-size: 15px; color: var(--muted); font-weight: 500; margin-top: 2px; white-space: nowrap; }
+#root .tiles { margin-left: auto; display: flex; } #root .tiles .logo { width: 34px; height: 34px; flex-basis: 34px; margin-left: -8px; border-radius: 9px; box-shadow: 0 0 0 2px var(--win); } #root .tiles .logo img { width: 19px; height: 19px; }
+svg#wires { position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; z-index: 1; }
+.node { position: absolute; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-family: "JetBrains Mono"; font-size: 11.5px; font-weight: 700; color: #fff; z-index: 3; transform: translate(-50%, -50%); }
+#pulse { position: absolute; width: 14px; height: 14px; border-radius: 50%; z-index: 4; transform: translate(-50%, -50%); }
+.col { position: absolute; top: 470px; width: 318px; border-radius: 18px; border: 1.5px solid; background: var(--win); z-index: 2; overflow: hidden; }
+.chead { padding: 16px 18px 14px; } .chead .row1 { display: flex; align-items: center; gap: 10px; } .chead .d { width: 10px; height: 10px; border-radius: 50%; }
+.chead .ttl { font-size: 21px; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; } .chead .cnt2 { margin-left: auto; font-family: "JetBrains Mono"; font-size: 12.5px; font-weight: 700; border-radius: 999px; padding: 3px 9px; }
+.chead .chip { margin-top: 10px; display: inline-flex; gap: 8px; align-items: center; font-family: "JetBrains Mono"; font-size: 11.5px; color: var(--body); background: var(--side); border: 1px solid var(--line); border-radius: 8px; padding: 5px 9px; white-space: nowrap; max-width: 280px; overflow: hidden; }
+.chead .chip b { color: var(--muted); letter-spacing: 0.1em; font-size: 10.5px; }
+.rows { border-top: 1px solid var(--line); }
+.r { position: relative; display: flex; align-items: center; gap: 12px; height: 92px; padding: 0 16px; border-bottom: 1px solid var(--line); }
+.r .hl { position: absolute; inset: 0; opacity: 0; } .r .lw { position: relative; z-index: 1; } .r .logo { width: 42px; height: 42px; flex-basis: 42px; }
+.r .ck { position: absolute; right: -6px; top: -6px; width: 19px; height: 19px; border-radius: 50%; display: grid; place-items: center; opacity: 0; box-shadow: 0 0 0 2px var(--win); } .r .ck svg { width: 11px; height: 11px; }
+.r .tx { min-width: 0; z-index: 1; flex: 1; } .r .nl { display: flex; align-items: center; gap: 8px; } .r .nl .star { margin-left: auto; }
+.r .nm { font-size: 18.5px; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; overflow: hidden; } .r .jb { font-size: 13.8px; color: var(--muted); font-weight: 500; margin-top: 2px; white-space: nowrap; overflow: hidden; }
+.proof { padding: 18px 18px 20px; } .proof .big { font-size: 46px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; transform-origin: left center; } .proof .lb { font-size: 15px; color: var(--body); font-weight: 500; margin-top: 6px; white-space: nowrap; overflow: hidden; }
+#share { position: absolute; left: 44px; right: 44px; top: 1088px; background: var(--win); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; }
+.sh-top { display: flex; align-items: baseline; justify-content: space-between; } .sh-top .tot { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; }
+.sh-bar { margin-top: 10px; height: 16px; border-radius: 999px; overflow: hidden; display: flex; background: var(--side); } .sh-bar i { display: block; height: 100%; }
+.sh-leg { margin-top: 10px; display: flex; gap: 26px; font-size: 15px; color: var(--muted); font-weight: 500; } .sh-leg span { display: flex; align-items: center; gap: 8px; } .sh-leg i { width: 10px; height: 10px; border-radius: 3px; display: block; } .sh-leg b { font-family: "JetBrains Mono"; font-size: 14px; }
+footer { position: absolute; left: 44px; right: 44px; top: 1250px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.src { font-size: 15px; color: var(--muted); font-weight: 500; line-height: 1.35; max-width: 700px; }
+</style></head><body>
+<div id="stage"><div id="orb"></div><div id="hdr"></div><svg id="wires"></svg><div id="root"></div><div id="cols"></div><div id="pulse"></div><div id="share"></div>
+<footer><div class="src" data-maxlines="2" data-slot="source" id="src"></div><div class="cta" id="cta"></div></footer></div>
+<script src="lib.js"></script>
+<script>
+const { S, col, tint, esc, md, logo, header, tick, ease, smooth, A } = L;
+document.getElementById("hdr").outerHTML = header();
+const R = S.root || {}, COLS = (S.columns || []).slice(0, 3);
+document.getElementById("root").innerHTML = `<img class="hs" src="${A}headshot.jpg"><div><div class="t">${md(R.title)}</div><div class="s" data-fit data-slot="root.line">${md(R.line)}</div></div><div class="tiles">${(R.tiles || []).map(t => `<div class="logo">${logo(t)}</div>`).join("")}</div>`;
+const W = 318, X0 = 44, GAP = (1080 - 88 - 3 * W) / 2;
+const check = `<svg viewBox="0 0 12 12"><path d="M2.5 6.3 5 8.6 9.6 3.6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+document.getElementById("cols").innerHTML = COLS.map((c, ci) => `<div class="col" style="left:${X0 + ci * (W + GAP)}px;border-color:${col(c.color)}">
+  <div class="chead" style="background:${tint(c.color)}"><div class="row1"><span class="d" style="background:${col(c.color)}"></span><span class="ttl" data-fit data-slot="columns[${ci}].title">${md(c.title)}</span><span class="cnt2" style="color:${col(c.color)};background:${col(c.color)}1A">${(c.items || []).length}</span></div>
+  <div class="chip" data-fit data-slot="columns[${ci}].chip"><b>${esc(c.chipKey || "")}</b>${md(c.chip)}</div></div>
+  <div class="rows">${(c.items || []).slice(0, 4).map((it, ri) => `<div class="r"><div class="hl" style="background:${tint(c.color)}"></div><div class="lw"><div class="logo">${logo(it)}</div><span class="ck" style="background:${col(c.color)}">${check}</span></div>
+    <div class="tx"><div class="nl"><div class="nm" data-fit data-slot="columns[${ci}].items[${ri}].name">${esc(it.name)}</div>${it.stars ? `<span class="star">★ ${esc(it.stars)}</span>` : ""}</div><div class="jb" data-fit data-slot="columns[${ci}].items[${ri}].job">${md(it.job)}</div></div></div>`).join("")}</div>
+  <div class="proof"><div class="big" style="color:${col(c.color)}">${md(c.big)}</div><div class="lb" data-fit data-slot="columns[${ci}].label">${md(c.label)}</div></div></div>`).join("");
+const SH = S.share;
+if (SH) { const tot = SH.parts.reduce((a, p) => a + p.value, 0);
+  document.getElementById("share").innerHTML = `<div class="sh-top"><span class="lab">${esc(SH.label)}</span><span class="tot">${md(SH.total)}</span></div><div class="sh-bar">${SH.parts.map((p, i) => `<i id="s${i}" style="background:${col(COLS[i] ? COLS[i].color : "violet")}" data-w="${(100 * p.value / tot).toFixed(3)}"></i>`).join("")}</div>
+  <div class="sh-leg">${SH.parts.map((p, i) => `<span><i style="background:${col(COLS[i] ? COLS[i].color : "violet")}"></i>${esc(p.label)} <b>${esc(p.display)}</b></span>`).join("")}</div>`; }
+else document.getElementById("share").style.display = "none";
+document.getElementById("src").innerHTML = md(S.source); document.getElementById("cta").textContent = S.cta || "";
+// wires
+const root = document.getElementById("root").getBoundingClientRect(), cr = [...document.querySelectorAll(".col")].map(c => c.getBoundingClientRect());
+const P = { rx: root.left + root.width / 2, ry: root.bottom, railY: 432, top: cr[0].top, cx: cr.map(c => c.left + c.width / 2) };
+const rail = getComputedStyle(document.body).getPropertyValue("--rail").trim();
+document.getElementById("wires").innerHTML = `<path d="M${P.rx} ${P.ry} V${P.railY}" stroke="${rail}" stroke-width="2" fill="none"/><path d="M${P.cx[0]} ${P.railY} H${P.cx[P.cx.length - 1]}" stroke="${rail}" stroke-width="2" fill="none"/>` +
+  P.cx.map((x, i) => `<path d="M${x} ${P.railY} V${P.top}" stroke="${col(COLS[i].color)}" stroke-width="2" fill="none" stroke-dasharray="4 5"/>`).join("");
+P.cx.forEach((x, i) => { const n = document.createElement("div"); n.className = "node"; n.style.cssText = `left:${x}px;top:${P.railY}px;background:${col(COLS[i].color)}`; n.textContent = "0" + (i + 1); document.getElementById("stage").appendChild(n); });
+function pulsePos(ci, k) { const pts = [[P.rx, P.ry], [P.rx, P.railY], [P.cx[ci], P.railY], [P.cx[ci], P.top]]; const seg = pts.slice(1).map((p, i) => Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1])); let s = k * seg.reduce((a, b) => a + b, 0);
+  for (let i = 0; i < 3; i++) { if (s <= seg[i] || i === 2) { const f = seg[i] ? Math.min(1, s / seg[i]) : 1; return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f]; } s -= seg[i]; } }
+const C0 = 0.9, PUL = 0.45, ROW = 0.42, PRF = 0.45, CD = PUL + 4 * ROW + PRF;
+window.DURATION = 10;
+window.at = t => {
+  tick(ease(t / 0.9));
+  document.querySelectorAll(".sh-bar i").forEach((b, i) => b.style.width = (b.dataset.w * ease((t - 0.1 - i * 0.18) / 0.8)).toFixed(3) + "%");
+  const fade = 1 - smooth((t - 9.55) / 0.4); const pulse = document.getElementById("pulse"); let pv = 0, pp = [P.rx, P.ry], pc = col(COLS[0].color);
+  document.querySelectorAll(".col").forEach((el, ci) => { const t0 = C0 + ci * CD, c = col(COLS[ci].color);
+    if (t >= t0 && t < t0 + PUL) { pv = 1; pp = pulsePos(ci, smooth((t - t0) / PUL)); pc = c; }
+    const a = smooth((t - (t0 + PUL - 0.08)) / 0.25) * fade; el.style.boxShadow = `0 ${18 * a}px ${40 * a}px -20px ${c}${Math.round(a * 160).toString(16).padStart(2, "0")}`;
+    el.querySelectorAll(".r").forEach((r, ri) => { const rs = t0 + PUL + ri * ROW; const on = Math.min(smooth((t - rs) / 0.16), 1 - smooth((t - rs - ROW - 0.05) / 0.25));
+      r.querySelector(".hl").style.opacity = Math.max(0, on).toFixed(3); const k = smooth((t - rs - 0.12) / 0.18) * fade; const ck = r.querySelector(".ck"); ck.style.opacity = k.toFixed(3); ck.style.transform = `scale(${(0.6 + 0.4 * k).toFixed(3)})`; });
+    const ps = t0 + PUL + 4 * ROW, pop = Math.max(0, Math.min(smooth((t - ps) / 0.2), 1 - smooth((t - ps - 0.3) / 0.3))); el.querySelector(".proof .big").style.transform = `scale(${(1 + 0.07 * pop).toFixed(3)})`; });
+  pulse.style.opacity = pv; pulse.style.left = pp[0] + "px"; pulse.style.top = pp[1] + "px"; pulse.style.background = pc; pulse.style.boxShadow = `0 0 0 4px ${pc}55, 0 0 16px 4px ${pc}88`;
+};
+window.FINAL = 9.0; window.at(0);
+</script></body></html>

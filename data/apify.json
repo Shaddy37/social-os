@@ -1,0 +1,13 @@
+{
+  "_what": "Which Apify actors to run. Both are no-login actors. If an actor changes, swap the id here and re-run npm run scrape. Check price on apify.com before big runs.",
+  "linkedin": {
+    "actor": "harvestapi~linkedin-profile-posts",
+    "input": { "maxPosts": 40, "includeReposts": false, "scrapeReactions": false, "scrapeComments": false },
+    "urls_field": "targetUrls"
+  },
+  "x": {
+    "actor": "apidojo~tweet-scraper",
+    "input": { "maxItems": 60, "sort": "Latest" },
+    "handles_field": "twitterHandles"
+  }
+}

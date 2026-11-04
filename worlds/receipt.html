@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<!-- RECEIPT: a real till receipt (itemised lines, totals, barcode, a stamp) + ticket stubs on the right.
+     structure: list. motion: print (the receipt prints top to bottom, then the stamp lands). -->
+<style>
+#paper { position: absolute; left: 48px; top: 262px; width: 600px; filter: drop-shadow(0 22px 36px rgba(11,18,32,0.22)); }
+body.dark #paper { filter: drop-shadow(0 22px 40px rgba(0,0,0,0.55)); }
+#slip { background: #FBFBF8; color: #1B1F2A; font-family: "JetBrains Mono", monospace; padding: 30px 32px 26px; position: relative; }
+#edge { height: 16px; background: linear-gradient(-45deg, transparent 8px, #FBFBF8 0) 0 0 / 16px 16px repeat-x, linear-gradient(45deg, transparent 8px, #FBFBF8 0) 0 0 / 16px 16px repeat-x; }
+.shop { text-align: center; font-family: "Space Grotesk"; font-weight: 700; font-size: 25px; letter-spacing: 0.02em; }
+.meta { text-align: center; font-size: 12.5px; color: #5A6275; margin-top: 4px; letter-spacing: 0.06em; }
+.rule { border: 0; border-top: 1.5px dashed #B9BECA; margin: 13px 0; }
+.gh { display: flex; align-items: center; gap: 8px; font-size: 11.5px; font-weight: 800; letter-spacing: 0.14em; margin: 10px 0 4px; }
+.gh i { width: 8px; height: 8px; border-radius: 2px; display: block; }
+.it { display: flex; align-items: center; gap: 10px; height: 32px; font-size: 14px; }
+.it .lg { width: 22px; height: 22px; border-radius: 6px; border: 1px solid #E3E5EB; background: #fff; display: grid; place-items: center; flex: 0 0 22px; }
+.it .lg img { width: 14px; height: 14px; object-fit: contain; } .it .lg .m { font-family: "Space Grotesk"; font-weight: 700; font-size: 10px; }
+.it .nm { font-weight: 700; white-space: nowrap; } .it .nt { color: #6A7286; font-size: 12.5px; white-space: nowrap; overflow: hidden; }
+.it .dots { flex: 1; border-bottom: 1.5px dotted #C3C8D2; transform: translateY(5px); min-width: 16px; }
+.it .v { font-weight: 800; white-space: nowrap; }
+.tot { display: flex; justify-content: space-between; font-size: 15px; font-weight: 800; height: 30px; align-items: center; } .tot.big { font-size: 21px; height: 38px; }
+.bc { margin-top: 14px; height: 44px; background: repeating-linear-gradient(90deg, #1B1F2A 0 2px, transparent 2px 4px, #1B1F2A 4px 5px, transparent 5px 8px, #1B1F2A 8px 11px, transparent 11px 12px); }
+.thx { text-align: center; font-size: 12px; color: #5A6275; margin-top: 8px; letter-spacing: 0.1em; }
+#stamp { position: absolute; right: 30px; bottom: 34px; transform: rotate(-9deg); border: 4px solid #C026D3; color: #C026D3; font-family: "Space Grotesk"; font-weight: 700; font-size: 34px; letter-spacing: 0.08em; padding: 4px 16px; border-radius: 10px; mix-blend-mode: multiply; opacity: 0.88; }
+#stubs { position: absolute; left: 676px; right: 40px; top: 262px; display: flex; flex-direction: column; gap: 16px; }
+.stub { flex: 1; display: flex; flex-direction: column; } .stub .grow { flex: 1; } .stub .big { font-size: 64px; margin-top: 0; }
+.stub { position: relative; background: var(--win); border: 1.5px solid; border-radius: 16px; padding: 18px 20px 18px 24px; overflow: hidden; }
+.stub::before { content: ""; position: absolute; left: -9px; top: 50%; width: 18px; height: 18px; margin-top: -9px; border-radius: 50%; background: var(--canvas); border-right: 1.5px solid var(--line); }
+.stub .k { font-family: "JetBrains Mono"; font-size: 11px; font-weight: 800; letter-spacing: 0.14em; }
+.stub .t { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; margin-top: 6px; white-space: nowrap; overflow: hidden; }
+.stub .big { font-size: 46px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; margin-top: 12px; }
+.stub .lb { font-size: 15px; color: var(--muted); font-weight: 500; margin-top: 6px; white-space: nowrap; overflow: hidden; }
+.stub .perf { border-top: 1.5px dashed var(--line); margin: 14px -20px 0 -24px; }
+.stub .sm { font-family: "JetBrains Mono"; font-size: 11.5px; color: var(--muted); margin-top: 10px; }
+footer { position: absolute; left: 44px; right: 44px; top: 1262px; display: flex; align-items: center; justify-content: space-between; gap: 24px; } .src { font-size: 15px; color: var(--muted); font-weight: 500; line-height: 1.35; max-width: 700px; }
+</style></head><body>
+<div id="stage"><div id="orb"></div><div id="hdr"></div>
+<div id="paper"><div id="slip"></div><div id="edge"></div></div>
+<div id="stubs"></div>
+<footer><div class="src" data-maxlines="2" data-slot="source" id="src"></div><div class="cta" id="cta"></div></footer></div>
+<script src="lib.js"></script>
+<script>
+const { S, PAL, esc, md, header, tick, ease, smooth, A, col } = L;
+document.getElementById("hdr").outerHTML = header();
+const R = S.receipt || {}; const G = S.groups || []; const rows = (S.rows || []).slice(0, 12);
+const ink = n => (PAL[n] || PAL.violet).light; // the paper is always light
+const lg = r => `<span class="lg">${r.logo ? `<img src="${A}logos/${esc(r.logo)}">` : `<span class="m">${esc(r.mono || String(r.name).slice(0, 2))}</span>`}</span>`;
+let h = `<div class="pl shop">${md(R.shop)}</div>${(R.meta || []).map(m => `<div class="pl meta">${md(m)}</div>`).join("")}<hr class="pl rule">`;
+G.forEach(g => { const rs = rows.filter(r => r.group === g.id); if (!rs.length) return;
+  h += `<div class="pl gh" style="color:${ink(g.color)}"><i style="background:${ink(g.color)}"></i>${esc(g.name.toUpperCase())}</div>`;
+  rs.forEach((r, i) => h += `<div class="pl it">${lg(r)}<span class="nm" data-slot="rows.name">${esc(r.name)}</span><span class="nt" data-fit data-slot="rows.note">${md(r.note)}</span><span class="dots"></span><span class="v">${esc(r.display)}</span></div>`); });
+h += `<hr class="pl rule">` + (S.totals || []).map((t, i) => `<div class="pl tot ${i === 0 ? "big" : ""}"><span>${md(t.label)}</span><span>${md(t.value)}</span></div>`).join("");
+h += `<div class="pl bc"></div><div class="pl thx">${esc(R.thanks || "THANK YOU. SHIP AGAIN SOON.")}</div>`;
+document.getElementById("slip").innerHTML = h + (S.stamp ? `<div id="stamp">${esc(S.stamp)}</div>` : "");
+document.getElementById("stubs").innerHTML = (S.stubs || []).slice(0, 3).map(s => `<div class="stub" style="border-color:${col(s.color)}"><div class="k" style="color:${col(s.color)}">${esc(s.kicker)}</div><div class="t" data-fit data-slot="stubs.title">${md(s.title)}</div><div class="grow"></div><div class="big" style="color:${col(s.color)}">${md(s.big)}</div><div class="lb" data-fit data-slot="stubs.label">${md(s.label)}</div><div class="perf"></div><div class="sm">${esc(s.small || "ADMIT ONE · BUILT SOLO")}</div></div>`).join("");
+document.getElementById("src").innerHTML = md(S.source); document.getElementById("cta").textContent = S.cta || "";
+// keep the receipt inside the canvas: if it is taller than the space, tighten the item rows
+const paper = document.getElementById("paper"); const maxH = 1236 - 262; const its = [...document.querySelectorAll(".it")];
+// fit the receipt to the space: grow item rows into empty space (max 42px), or tighten them if too tall
+for (let i = 0; i < 12 && paper.getBoundingClientRect().height < maxH - its.length; i++) { const hh = parseFloat(getComputedStyle(its[0]).height); if (hh >= 42) break; its.forEach(e => e.style.height = (hh + 1) + "px"); }
+for (let i = 0; i < 8 && paper.getBoundingClientRect().height > maxH; i++) its.forEach(e => e.style.height = (parseFloat(getComputedStyle(e).height) - 2) + "px");
+document.getElementById("stubs").style.height = (paper.getBoundingClientRect().height - 16) + "px";
+// print motion
+const pls = [...document.querySelectorAll(".pl")]; const n = pls.length; const P0 = 0.5, PSTEP = Math.min(0.2, 4.6 / n);
+const stubs = [...document.querySelectorAll(".stub")]; const stamp = document.getElementById("stamp");
+window.DURATION = 10;
+window.at = t => { tick(ease(t / 0.9)); const fade = 1 - smooth((t - 9.55) / 0.4);
+  pls.forEach((e, i) => { const k = smooth((t - P0 - i * PSTEP) / 0.14); e.style.opacity = (k * fade).toFixed(3); });
+  const done = P0 + n * PSTEP; const pull = smooth((t - P0) / (n * PSTEP)); paper.style.transform = `translateY(${(14 * (1 - pull)).toFixed(2)}px)`;
+  if (stamp) { const k = smooth((t - done - 0.2) / 0.3); stamp.style.opacity = (0.88 * k * fade).toFixed(3); stamp.style.transform = `rotate(-9deg) translateY(${(-18 * (1 - k)).toFixed(2)}px)`; }
+  stubs.forEach((s, i) => { const k = smooth((t - 0.9 - i * 0.5) / 0.4) * fade; s.style.opacity = k.toFixed(3); s.style.transform = `translateX(${(16 * (1 - k)).toFixed(2)}px)`; });
+};
+window.FINAL = Math.min(9.2, Math.max(P0 + n * PSTEP + 1.2, 7.5)); window.at(0);
+</script></body></html>

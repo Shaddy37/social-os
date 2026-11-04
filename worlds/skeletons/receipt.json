@@ -1,0 +1,61 @@
+{
+  "_help": "RECEIPT. 4 to 12 item rows, 1 to 3 totals, 2 to 3 ticket stubs on the right. Numbers only from facts.json.",
+  "world": "receipt",
+  "theme": "light",
+  "structure": "list",
+  "motion": "print",
+  "headline": "<<FILL: line 1>>\n<<FILL: line 2 with [[accent]]>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "receipt": {
+    "shop": "SHADAB BUILD CO.",
+    "meta": [
+      "<<FILL: e.g. STARS READ 03/11/2026>>",
+      "<<FILL: e.g. ORDER: 2 SAAS, BUILT SOLO>>"
+    ]
+  },
+  "groups": [
+    {
+      "id": "a",
+      "name": "<<FILL>>",
+      "color": "violet"
+    }
+  ],
+  "rows": [
+    {
+      "name": "<<FILL>>",
+      "group": "a",
+      "logo": "",
+      "mono": "<<FILL>>",
+      "note": "<<FILL: max 24 chars>>",
+      "display": "<<FILL: e.g. ★ 260k>>"
+    }
+  ],
+  "totals": [
+    {
+      "label": "<<FILL: TOTAL ...>>",
+      "value": "<<FILL>>"
+    }
+  ],
+  "stamp": "SHIPPED",
+  "stubs": [
+    {
+      "kicker": "SHIPPED",
+      "title": "gopickstack.com",
+      "big": "224+",
+      "label": "tools tested",
+      "color": "blue"
+    },
+    {
+      "kicker": "SHIPPED",
+      "title": "apepublish.com",
+      "big": "50,000+",
+      "label": "posts generated",
+      "color": "green"
+    }
+  ],
+  "source": "**<<FILL: source and date>>** <<FILL>>",
+  "cta": "DM me BUILD"
+}

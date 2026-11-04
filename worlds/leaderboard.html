@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<!-- STARRACE: up to 12 horizontal bars, sorted, real values, up to 3 numbered callouts, 3 proof cards. Motion: bars grow with live counters, callouts land, a highlight sweeps the rows. Use for: anything ranked by a real number. -->
+<style>
+#panel { position: absolute; left: 32px; right: 32px; top: 262px; height: 846px; background: var(--win); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+.ptop { height: 58px; display: flex; align-items: center; padding: 0 22px; border-bottom: 1px solid var(--line); gap: 14px; } .ptop .tt { font-size: 17px; font-weight: 700; white-space: nowrap; } .ptop .tt span { color: var(--muted); font-weight: 500; }
+.leg { margin-left: auto; display: flex; gap: 16px; font-size: 13.5px; color: var(--muted); font-weight: 600; } .leg span { display: flex; align-items: center; gap: 7px; } .leg i { width: 10px; height: 10px; border-radius: 3px; display: block; }
+.rows { padding: 8px 22px; }
+.row { position: relative; display: flex; align-items: center; gap: 14px; border-bottom: 1px solid var(--line); } .row:last-child { border-bottom: 0; }
+.row .hl { position: absolute; left: -22px; right: -22px; top: 0; bottom: 0; opacity: 0; } .row .rk { width: 26px; font-family: "JetBrains Mono"; font-size: 13px; font-weight: 700; color: var(--muted); z-index: 1; } .row .logo { z-index: 1; }
+.row .tx { width: 230px; flex: 0 0 230px; z-index: 1; } .row .nm { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; overflow: hidden; } .row .jb { font-size: 13px; color: var(--muted); font-weight: 500; margin-top: 1px; white-space: nowrap; overflow: hidden; }
+.track { position: relative; flex: 1; height: 26px; z-index: 1; } .fill { position: absolute; left: 0; top: 0; height: 26px; border-radius: 7px; } .val { position: absolute; top: 2px; font-family: "JetBrains Mono"; font-size: 15px; font-weight: 700; white-space: nowrap; }
+.call { position: absolute; z-index: 6; width: 418px; height: 74px; display: flex; align-items: center; gap: 12px; background: var(--card); border: 1px solid; border-radius: 12px; padding: 0 14px; font-size: 14.5px; font-weight: 500; color: var(--body); white-space: nowrap; overflow: hidden; }
+.call .k { font-family: "JetBrains Mono"; font-size: 10.5px; letter-spacing: 0.12em; display: block; margin-bottom: 2px; font-weight: 700; }
+.pin, .rpin { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-family: "JetBrains Mono"; font-size: 12px; font-weight: 800; color: #0B1220; flex: 0 0 22px; } .rpin { position: absolute; z-index: 6; }
+#proof { position: absolute; left: 32px; right: 32px; top: 1126px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+.pc { background: var(--win); border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; } .pc .big { font-size: 34px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; } .pc .lb { margin-top: 5px; font-size: 14.5px; color: var(--muted); font-weight: 500; white-space: nowrap; overflow: hidden; }
+footer { position: absolute; left: 44px; right: 44px; top: 1262px; display: flex; align-items: center; justify-content: space-between; gap: 24px; } .src { font-size: 15px; color: var(--muted); font-weight: 500; line-height: 1.35; max-width: 700px; }
+</style></head><body>
+<div id="stage"><div id="orb"></div><div id="hdr"></div>
+<div id="panel"><div class="ptop"><div class="tt" id="ptt"></div><div class="leg" id="leg"></div></div><div class="rows" id="rows"></div></div>
+<div id="calls"></div><div id="proof"></div>
+<footer><div class="src" data-maxlines="2" data-slot="footer" id="src"></div><div class="cta" id="cta"></div></footer></div>
+<script src="lib.js"></script>
+<script>
+const { S, col, esc, md, logo, header, tick, ease, smooth } = L;
+document.getElementById("hdr").outerHTML = header();
+const G = Object.fromEntries((S.groups || []).map(g => [g.id, g]));
+const list = [...(S.rows || [])].slice(0, 12).sort((a, b) => b.value - a.value), MAX = list[0] ? list[0].value : 1;
+const RH = Math.min(70, Math.floor(830 / Math.max(list.length, 1) * 0.92));
+document.getElementById("ptt").innerHTML = `${md(S.panel?.title)} <span>· ${md(S.panel?.note)}</span>`;
+document.getElementById("leg").innerHTML = (S.groups || []).map(g => `<span><i style="background:${col(g.color)}"></i>${esc(g.name)}</span>`).join("");
+const fmt = n => n >= 1e6 ? (Math.round(n / 1e4) / 100).toFixed(2) + "M" : n >= 100000 ? Math.round(n / 1000) + "k" : n >= 1000 ? (Math.round(n / 100) / 10).toFixed(1) + "k" : String(Math.round(n));
+document.getElementById("rows").innerHTML = list.map((r, i) => { const c = col((G[r.group] || {}).color);
+  return `<div class="row" style="height:${RH}px"><div class="hl" style="background:${c}1C"></div><div class="rk">${String(i + 1).padStart(2, "0")}</div><div class="logo">${logo(r)}</div>
+  <div class="tx"><div class="nm" data-fit data-slot="rows[${i}].name">${esc(r.name)}</div><div class="jb" data-fit data-slot="rows[${i}].job">${md(r.job)}</div></div>
+  <div class="track"><div class="fill" style="background:linear-gradient(90deg, ${c}CC, ${c})"></div><div class="val" style="color:${c}">0</div></div></div>`; }).join("");
+document.getElementById("proof").innerHTML = (S.proof || []).slice(0, 3).map(p => `<div class="pc"><div class="big" style="color:${col(p.color)}">${md(p.big)}</div><div class="lb" data-fit data-slot="proof.label">${md(p.label)}</div></div>`).join("");
+document.getElementById("src").innerHTML = md(S.footer); document.getElementById("cta").textContent = S.cta || "";
+const tr = document.querySelector(".track").getBoundingClientRect(), TW = tr.width - 78, rowsB = [...document.querySelectorAll(".row")].map(r => r.getBoundingClientRect()), panel = document.getElementById("panel").getBoundingClientRect();
+const CALLS = (S.callouts || []).slice(0, 3).map(c => ({ ...c, i: list.findIndex(r => r.name === c.row) })).filter(c => c.i >= 0);
+const KC = ["violet", "blue", "green"];
+document.getElementById("calls").innerHTML = CALLS.map((c, j) => { const cc = col((G[list[c.i].group] || {}).color || KC[j]);
+  return `<div class="call" id="c${j}" style="border-color:${cc}" data-fit data-slot="callouts[${j}]"><span class="pin" style="background:${cc}">${j + 1}</span><div><span class="k" style="color:${cc}">${esc(c.kicker)}</span>${md(c.text)}</div></div><span class="rpin" id="p${j}" style="background:${cc}">${j + 1}</span>`; }).join("");
+CALLS.forEach((c, j) => { const el = document.getElementById("c" + j), n = list[c.i].value, end = tr.left + TW * (n / MAX), pin = document.getElementById("p" + j);
+  el.style.left = (panel.right - 22 - 418) + "px"; el.style.top = (rowsB[Math.max(0, rowsB.length - 4)].top + 6 + j * (RH + 20)) + "px";
+  pin.style.left = (end + 10 + fmt(n).length * 9.5 + 8) + "px"; pin.style.top = (rowsB[c.i].top + rowsB[c.i].height / 2 - 11) + "px"; });
+window.DURATION = 10;
+window.at = t => { const out = 1 - smooth((t - 9.5) / 0.45);
+  tick(ease(t / 0.9));
+  document.querySelectorAll(".row").forEach((row, i) => { const n = list[i].value, g = ease((t - 0.25 - i * 0.11) / 1.15) * out, w = TW * (n / MAX) * g;
+    row.querySelector(".fill").style.width = Math.max(w, 6 * g).toFixed(2) + "px"; const v = row.querySelector(".val"); v.style.left = (Math.max(w, 6 * g) + 10).toFixed(2) + "px"; v.textContent = fmt(n * g); v.style.opacity = g > 0.02 ? 1 : 0;
+    const hs = 4.3 + i * 0.36, h = Math.min(smooth((t - hs) / 0.15), 1 - smooth((t - hs - 0.3) / 0.3)); row.querySelector(".hl").style.opacity = Math.max(0, h).toFixed(3); });
+  [3.0, 3.4, 3.8].forEach((s, j) => { const el = document.getElementById("c" + j); if (!el) return; const k = smooth((t - s) / 0.35) * out; el.style.opacity = k.toFixed(3); el.style.transform = `translateY(${(10 * (1 - k)).toFixed(2)}px)`;
+    const p = document.getElementById("p" + j); p.style.opacity = k.toFixed(3); p.style.transform = `scale(${(0.5 + 0.5 * k).toFixed(3)})`; });
+};
+window.FINAL = 9.0; window.at(0);
+</script></body></html>

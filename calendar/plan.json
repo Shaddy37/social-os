@@ -1,0 +1,42 @@
+{
+  "_what": "The weekly rotation. npm run today reads this. format: graphic = 3 variants in 3 different worlds, text = no image, screenshot = one raw screenshot (never rendered). Theme alternates light/dark on graphic posts only.",
+  "week": {
+    "Mon": {
+      "pillar": "System Reveals",
+      "funnel": "MOFU",
+      "format": "graphic"
+    },
+    "Tue": {
+      "pillar": "Trend Commentary",
+      "funnel": "TOFU",
+      "format": "graphic"
+    },
+    "Wed": {
+      "pillar": "Tool Breakdowns",
+      "funnel": "MOFU",
+      "format": "graphic"
+    },
+    "Thu": {
+      "pillar": "Screenshot Bangers",
+      "funnel": "BOFU",
+      "format": "screenshot"
+    },
+    "Fri": {
+      "pillar": "Honest Takes",
+      "funnel": "MOFU",
+      "format": "graphic"
+    },
+    "Sat": {
+      "pillar": "Trend Commentary",
+      "funnel": "TOFU",
+      "format": "graphic"
+    },
+    "Sun": {
+      "pillar": "Hard Sell",
+      "funnel": "BOFU",
+      "format": "text"
+    }
+  },
+  "never_twice_in_a_row": true,
+  "first_theme": "light"
+}

@@ -1,0 +1,90 @@
+{
+  "world": "split",
+  "theme": "light",
+  "structure": "compare",
+  "motion": "chaos-calm",
+  "headline": "Vibecoded UI vs\n[[Designed UI]]",
+  "sub": {
+    "bold": "{{7,690}} stars in 6 days.",
+    "rest": "1 skill does the redline."
+  },
+  "left": {
+    "tag": "VIBECODED",
+    "label": "What unslop hunts first",
+    "color": "pink",
+    "tiles": [
+      {
+        "name": "Purple gradient",
+        "note": "the default look"
+      },
+      {
+        "name": "Glow effects",
+        "note": "on every card"
+      },
+      {
+        "name": "Emoji labels",
+        "note": "instead of icons"
+      },
+      {
+        "name": "Shouty copy",
+        "note": "too loud to read"
+      },
+      {
+        "name": "Uneven spacing",
+        "note": "random gaps"
+      },
+      {
+        "name": "Glossy blob",
+        "note": "as the hero"
+      }
+    ],
+    "caption": "Every tell, **with where it lives.**"
+  },
+  "right": {
+    "tag": "UNSLOPPED",
+    "label": "1 skill, 9 passes",
+    "color": "violet",
+    "title": "~/.claude/skills/unslop",
+    "rows": [
+      {
+        "name": "Audit",
+        "mono": "01",
+        "job": "Every tell, and where it lives"
+      },
+      {
+        "name": "Direction",
+        "mono": "02",
+        "job": "Taken from your product"
+      },
+      {
+        "name": "9 passes",
+        "mono": "03",
+        "job": "Spacing first, motion last"
+      },
+      {
+        "name": "Story video",
+        "mono": "04",
+        "job": "Under 10 s, ready to post"
+      }
+    ],
+    "stackLabel": "WORKS IN",
+    "stack": [
+      {
+        "logo": "claude.svg"
+      },
+      {
+        "logo": "openai.svg"
+      },
+      {
+        "logo": "react.svg"
+      },
+      {
+        "logo": "tailwind.svg"
+      }
+    ],
+    "caption": "1 command: **/unslop this dashboard**"
+  },
+  "verdict": "Already good? **It tells you so** and suggests small fixes.",
+  "source": "**Stars read 04/11/2026** (GitHub). Steps from the unslop README by Damir Sokolovsky.",
+  "cta": "DM me BUILD"
+}

@@ -1,0 +1,171 @@
+{
+  "world": "receipt",
+  "theme": "light",
+  "structure": "list",
+  "motion": "print",
+  "headline": "What It Took to Ship\n[[2 SaaS]] Solo",
+  "sub": {
+    "bold": "No team. No cofounder.",
+    "rest": "Just these 12 repos."
+  },
+  "receipt": {
+    "shop": "SHADAB BUILD CO.",
+    "meta": [
+      "STARS READ 03/11/2026",
+      "ORDER: 2 SAAS, BUILT SOLO"
+    ]
+  },
+  "groups": [
+    {
+      "id": "agents",
+      "name": "Agents",
+      "color": "violet"
+    },
+    {
+      "id": "frontend",
+      "name": "Frontend",
+      "color": "blue"
+    },
+    {
+      "id": "backend",
+      "name": "Backend",
+      "color": "green"
+    },
+    {
+      "id": "mcp",
+      "name": "MCP",
+      "color": "orange"
+    },
+    {
+      "id": "video",
+      "name": "Video",
+      "color": "pink"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Hermes Agent",
+      "group": "agents",
+      "logo": "hermes.png",
+      "note": "learns my setup",
+      "display": "★ 260k"
+    },
+    {
+      "name": "OpenCode",
+      "group": "agents",
+      "logo": "opencode.svg",
+      "note": "any model, open source",
+      "display": "★ 224k"
+    },
+    {
+      "name": "Claude Code",
+      "group": "agents",
+      "logo": "claude.svg",
+      "note": "reads repo, ships change",
+      "display": "★ 154k"
+    },
+    {
+      "name": "Codex",
+      "group": "agents",
+      "logo": "openai.svg",
+      "note": "OpenAI's terminal agent",
+      "display": "★ 133k"
+    },
+    {
+      "name": "React",
+      "group": "frontend",
+      "logo": "react.svg",
+      "note": "the UI layer, React 19",
+      "display": "★ 252k"
+    },
+    {
+      "name": "Tailwind CSS",
+      "group": "frontend",
+      "logo": "tailwind.svg",
+      "note": "styling in markup, v4",
+      "display": "★ 98.1k"
+    },
+    {
+      "name": "TanStack Start",
+      "group": "frontend",
+      "logo": "tanstack.svg",
+      "note": "the full-stack framework",
+      "display": "★ 15.3k"
+    },
+    {
+      "name": "Supabase",
+      "group": "backend",
+      "logo": "supabase.svg",
+      "note": "the Postgres database",
+      "display": "★ 114k"
+    },
+    {
+      "name": "Wrangler",
+      "group": "backend",
+      "logo": "workers.svg",
+      "note": "deploys to Workers",
+      "display": "★ 4.7k"
+    },
+    {
+      "name": "GitHub MCP",
+      "group": "mcp",
+      "logo": "github.svg",
+      "note": "agents read my 3 repos",
+      "display": "★ 34.2k"
+    },
+    {
+      "name": "Supabase MCP",
+      "group": "mcp",
+      "logo": "supabase.svg",
+      "note": "reads DB, I OK writes",
+      "display": "★ 3.0k"
+    },
+    {
+      "name": "Remotion",
+      "group": "video",
+      "logo": "remotion.svg",
+      "note": "renders my reels",
+      "display": "★ 70.4k"
+    }
+  ],
+  "totals": [
+    {
+      "label": "TOTAL STARS",
+      "value": "{{1.36M}} ★"
+    },
+    {
+      "label": "COFOUNDERS",
+      "value": "0"
+    },
+    {
+      "label": "TEAM SIZE",
+      "value": "1"
+    }
+  ],
+  "stamp": "SHIPPED",
+  "stubs": [
+    {
+      "kicker": "SHIPPED",
+      "title": "gopickstack.com",
+      "big": "224+",
+      "label": "tools tested",
+      "color": "blue"
+    },
+    {
+      "kicker": "SHIPPED",
+      "title": "apepublish.com",
+      "big": "50,000+",
+      "label": "posts generated",
+      "color": "green"
+    },
+    {
+      "kicker": "PAID WITH",
+      "title": "4 agents",
+      "big": "0",
+      "label": "cofounders",
+      "color": "violet"
+    }
+  ],
+  "source": "**GitHub stars read 03/11/2026.** Every repo here is one I actually ship with.",
+  "cta": "DM me BUILD"
+}

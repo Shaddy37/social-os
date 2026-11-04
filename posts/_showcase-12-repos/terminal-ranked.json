@@ -1,0 +1,177 @@
+{
+  "world": "terminal",
+  "theme": "light",
+  "structure": "ranked",
+  "motion": "typewriter",
+  "headline": "My 12 Repos,\n[[Ranked]] in a Terminal",
+  "sub": {
+    "bold": "{{1.36M}} GitHub stars between them.",
+    "rest": "The whole stack, as I run it."
+  },
+  "window": {
+    "title": "shadab@build: ~/stack",
+    "command": "stack --sort=stars"
+  },
+  "groups": [
+    {
+      "id": "agents",
+      "name": "Agents",
+      "color": "violet",
+      "note": "they do the typing"
+    },
+    {
+      "id": "frontend",
+      "name": "Frontend",
+      "color": "blue",
+      "note": "all of GoPickStack"
+    },
+    {
+      "id": "backend",
+      "name": "Backend",
+      "color": "green",
+      "note": "data and deploys"
+    },
+    {
+      "id": "mcp",
+      "name": "MCP",
+      "color": "orange",
+      "note": "how agents see my work"
+    },
+    {
+      "id": "video",
+      "name": "Video",
+      "color": "pink",
+      "note": "my reels"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Hermes Agent",
+      "group": "agents",
+      "logo": "hermes.png",
+      "path": "NousResearch/hermes-agent",
+      "value": 260126,
+      "display": "260k",
+      "job": "Learns my setup the longer it runs"
+    },
+    {
+      "name": "OpenCode",
+      "group": "agents",
+      "logo": "opencode.svg",
+      "path": "anomalyco/opencode",
+      "value": 224270,
+      "display": "224k",
+      "job": "Open source agent, any model"
+    },
+    {
+      "name": "Claude Code",
+      "group": "agents",
+      "logo": "claude.svg",
+      "path": "anthropics/claude-code",
+      "value": 154395,
+      "display": "154k",
+      "job": "Reads the repo, ships the change"
+    },
+    {
+      "name": "Codex",
+      "group": "agents",
+      "logo": "openai.svg",
+      "path": "openai/codex",
+      "value": 132989,
+      "display": "133k",
+      "job": "OpenAI's terminal agent, in Rust"
+    },
+    {
+      "name": "React",
+      "group": "frontend",
+      "logo": "react.svg",
+      "path": "react/react",
+      "value": 251892,
+      "display": "252k",
+      "job": "The UI layer, React 19"
+    },
+    {
+      "name": "Tailwind CSS",
+      "group": "frontend",
+      "logo": "tailwind.svg",
+      "path": "tailwindlabs/tailwindcss",
+      "value": 98057,
+      "display": "98.1k",
+      "job": "Styling in the markup, v4"
+    },
+    {
+      "name": "TanStack Start",
+      "group": "frontend",
+      "logo": "tanstack.svg",
+      "path": "TanStack/router",
+      "value": 15278,
+      "display": "15.3k",
+      "job": "The full-stack framework"
+    },
+    {
+      "name": "Supabase",
+      "group": "backend",
+      "logo": "supabase.svg",
+      "path": "supabase/supabase",
+      "value": 114475,
+      "display": "114k",
+      "job": "The Postgres database"
+    },
+    {
+      "name": "Wrangler",
+      "group": "backend",
+      "logo": "workers.svg",
+      "path": "cloudflare/workers-sdk",
+      "value": 4702,
+      "display": "4.7k",
+      "job": "Deploys to Cloudflare Workers"
+    },
+    {
+      "name": "GitHub MCP",
+      "group": "mcp",
+      "logo": "github.svg",
+      "path": "github/github-mcp-server",
+      "value": 34190,
+      "display": "34.2k",
+      "job": "Agents read all 3 of my repos"
+    },
+    {
+      "name": "Supabase MCP",
+      "group": "mcp",
+      "logo": "supabase.svg",
+      "path": "supabase/mcp",
+      "value": 2990,
+      "display": "3.0k",
+      "job": "Agents read the DB, I OK writes"
+    },
+    {
+      "name": "Remotion",
+      "group": "video",
+      "logo": "remotion.svg",
+      "path": "remotion-dev/remotion",
+      "value": 70350,
+      "display": "70.4k",
+      "job": "Renders my 1080x1920 reels"
+    }
+  ],
+  "result": "2 SaaS live · 1 person · 0 cofounders",
+  "proof": [
+    {
+      "big": "224+",
+      "label": "tools tested on **gopickstack.com**",
+      "color": "blue"
+    },
+    {
+      "big": "50,000+",
+      "label": "posts generated on **apepublish.com**",
+      "color": "green"
+    },
+    {
+      "big": "1",
+      "label": "person on the team. **Agents type.**",
+      "color": "violet"
+    }
+  ],
+  "source": "**GitHub stars read 03/11/2026.** Every repo here is one I actually ship with.",
+  "cta": "DM me BUILD"
+}

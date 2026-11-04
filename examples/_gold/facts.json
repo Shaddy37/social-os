@@ -1,0 +1,131 @@
+{
+  "_help": "Every number on the graphic or in the caption. value = exactly as written. No source = no number.",
+  "facts": [
+    {
+      "value": "260k (260,126)",
+      "means": "NousResearch/hermes-agent GitHub stars",
+      "source": "https://github.com/NousResearch/hermes-agent",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "224k (224,270)",
+      "means": "anomalyco/opencode GitHub stars",
+      "source": "https://github.com/anomalyco/opencode",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "154k (154,395)",
+      "means": "anthropics/claude-code GitHub stars",
+      "source": "https://github.com/anthropics/claude-code",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "133k (132,989)",
+      "means": "openai/codex GitHub stars",
+      "source": "https://github.com/openai/codex",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "252k (251,892)",
+      "means": "react/react GitHub stars",
+      "source": "https://github.com/react/react",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "98.1k (98,057)",
+      "means": "tailwindlabs/tailwindcss GitHub stars",
+      "source": "https://github.com/tailwindlabs/tailwindcss",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "15.3k (15,278)",
+      "means": "TanStack/router GitHub stars",
+      "source": "https://github.com/TanStack/router",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "114k (114,475)",
+      "means": "supabase/supabase GitHub stars",
+      "source": "https://github.com/supabase/supabase",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "4.7k (4,702)",
+      "means": "cloudflare/workers-sdk GitHub stars",
+      "source": "https://github.com/cloudflare/workers-sdk",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "34.2k (34,190)",
+      "means": "github/github-mcp-server GitHub stars",
+      "source": "https://github.com/github/github-mcp-server",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "3.0k (2,990)",
+      "means": "supabase/mcp GitHub stars",
+      "source": "https://github.com/supabase/mcp",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "70.4k (70,350)",
+      "means": "remotion-dev/remotion GitHub stars",
+      "source": "https://github.com/remotion-dev/remotion",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "1.36M (1,363,714)",
+      "means": "sum of the 12 star counts",
+      "source": "sum of the rows above",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "772k (771,780) / 370k (369,929) / 222k (222,005)",
+      "means": "stars per column: agents / stack / data, MCP, video",
+      "source": "sums of the rows above",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "224+",
+      "means": "tools tested on gopickstack.com",
+      "source": "brand/PROOF.md",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "50,000+",
+      "means": "posts generated on apepublish.com",
+      "source": "brand/PROOF.md",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "03/11/2026",
+      "means": "the day the stars were read",
+      "source": "GitHub API",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "React 19",
+      "means": "GoPickStack runs React 19",
+      "source": "gopickstack repo package.json",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "1080x1920",
+      "means": "Remotion video size",
+      "source": "personal-social-system render/",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "Jul 2025 (2025-07-22)",
+      "means": "hermes-agent repo created",
+      "source": "GitHub API created_at",
+      "date": "2026-11-03"
+    },
+    {
+      "value": "since 2013, May 2013 (2013-05-24)",
+      "means": "react repo created",
+      "source": "GitHub API created_at",
+      "date": "2026-11-03"
+    }
+  ]
+}

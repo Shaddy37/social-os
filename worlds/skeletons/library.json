@@ -1,0 +1,78 @@
+{
+  "_help": "LIBRARY. 9 or 12 cards. Limits in worlds/WORLDS.json. **bold**, [[one accent phrase]] in the headline, {{12}} counts up, \\n breaks the headline line.",
+  "world": "library",
+  "theme": "light",
+  "structure": "grid",
+  "motion": "cursor-tour",
+  "headline": "<<FILL: line 1>>\n<<FILL: line 2 with [[accent]]>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "window": {
+    "tabs": [
+      "Library",
+      "<<FILL>>",
+      "<<FILL>>"
+    ],
+    "search": "<<FILL: Search my 12 repos>>"
+  },
+  "shelves": [
+    {
+      "id": "a",
+      "name": "<<FILL>>",
+      "color": "violet"
+    },
+    {
+      "id": "b",
+      "name": "<<FILL>>",
+      "color": "blue"
+    },
+    {
+      "id": "c",
+      "name": "<<FILL>>",
+      "color": "green"
+    }
+  ],
+  "cards": [
+    {
+      "shelf": "a",
+      "name": "<<FILL>>",
+      "path": "<<FILL: owner/repo>>",
+      "stars": "<<FILL>>",
+      "logo": "",
+      "mono": "<<FILL: 1-2 letters>>",
+      "used": "<<FILL>>",
+      "cmd": "$ <<FILL>>",
+      "desc": "<<FILL: one sentence with **one bold clause**>>"
+    }
+  ],
+  "sidebar": [
+    {
+      "label": "SHIPPED WITH THEM",
+      "items": [
+        {
+          "title": "gopickstack.com",
+          "note": "**224+** tools tested"
+        },
+        {
+          "title": "apepublish.com",
+          "note": "**50,000+** posts generated"
+        }
+      ]
+    },
+    {
+      "label": "YOU NEED",
+      "bullets": [
+        "<<FILL>>"
+      ]
+    }
+  ],
+  "stamp": {
+    "big": "1 person",
+    "small": "on the team. Agents did the typing."
+  },
+  "source": "**<<FILL: source and date>>** <<FILL>>",
+  "follow": "Follow **Muhammad Shadab Shams** for the builds",
+  "cta": "Repost to help a solo builder"
+}

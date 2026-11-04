@@ -1,0 +1,53 @@
+{
+  "_help": "Every number on the graphic or in the caption. value = exactly as written. No source = no number.",
+  "facts": [
+    {
+      "value": "7,690",
+      "means": "heydamir/unslop GitHub stars",
+      "source": "https://api.github.com/repos/heydamir/unslop",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "385",
+      "means": "heydamir/unslop GitHub forks",
+      "source": "https://api.github.com/repos/heydamir/unslop",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "6 days",
+      "means": "repo created 2026-10-29, read 2026-11-04",
+      "source": "https://api.github.com/repos/heydamir/unslop",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "04/11/2026",
+      "means": "date the star count was read",
+      "source": "https://api.github.com/repos/heydamir/unslop",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "9 passes",
+      "means": "spacing, color, icons, copy, type, layout, details, visuals, motion, in that order",
+      "source": "https://github.com/heydamir/unslop#what-it-does",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "under 10 seconds",
+      "means": "story video: a square video of the screen unslopping itself",
+      "source": "https://github.com/heydamir/unslop#what-it-does",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "1 or 2 moments",
+      "means": "the direction picks the one or two moments that carry the color",
+      "source": "https://github.com/heydamir/unslop#what-it-does",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "2 SaaS",
+      "means": "Shadab's live products: gopickstack.com, apepublish.com",
+      "source": "brand/PROOF.md",
+      "date": "2026-11-04"
+    }
+  ]
+}

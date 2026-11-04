@@ -1,0 +1,138 @@
+{
+  "world": "circuit",
+  "theme": "light",
+  "structure": "six",
+  "motion": "pulse-type",
+  "eyebrow": "BREAKING DOWN UNSLOP // A SKILL FOR CLAUDE CODE + CODEX",
+  "headline": "Make Claude Code\nyour [[UI Designer]]",
+  "sub": {
+    "bold": "{{7,690}} GitHub stars in 6 days.",
+    "rest": "The 6 parts of the skill."
+  },
+  "hub": {
+    "tag": "THE SKILL",
+    "title": "unslop by @heydamir",
+    "line": "Finds the AI look first. Then fixes it pass by pass.",
+    "stat": "**9 passes.** 1 command. Works in Claude Code and Codex."
+  },
+  "cards": [
+    {
+      "tag": "AUDIT",
+      "color": "violet",
+      "rows": [
+        {
+          "chip": "gradients",
+          "text": "Purple gradients and glows, **flagged**."
+        },
+        {
+          "chip": "emoji",
+          "text": "Emoji labels and shouty copy."
+        },
+        {
+          "chip": "spacing",
+          "text": "Uneven spacing, with where it lives."
+        }
+      ]
+    },
+    {
+      "tag": "DIRECTION",
+      "color": "blue",
+      "rows": [
+        {
+          "chip": "character",
+          "text": "Taken from **your product**, not a preset."
+        },
+        {
+          "chip": "world",
+          "text": "A world for the screen to live in."
+        },
+        {
+          "chip": "colour",
+          "text": "Only **1 or 2 moments** carry the colour."
+        },
+        {
+          "chip": "signature",
+          "text": "One signature detail."
+        }
+      ]
+    },
+    {
+      "tag": "9 PASSES",
+      "color": "green",
+      "rows": [
+        {
+          "chip": "1 to 3",
+          "text": "Spacing, colour, icons."
+        },
+        {
+          "chip": "4 to 6",
+          "text": "Copy, type, layout."
+        },
+        {
+          "chip": "7 to 9",
+          "text": "Details, visuals, **motion last**."
+        }
+      ]
+    },
+    {
+      "tag": "VISUALS",
+      "color": "orange",
+      "rows": [
+        {
+          "chip": "no blobs",
+          "text": "Shows your product, **not a glossy blob**."
+        },
+        {
+          "chip": "image MCP",
+          "text": "fal, Replicate, OpenAI images or Higgsfield."
+        },
+        {
+          "chip": "paid calls",
+          "text": "Shows the prompt. **Asks before paying.**"
+        }
+      ]
+    },
+    {
+      "tag": "STORY VIDEO",
+      "color": "pink",
+      "rows": [
+        {
+          "chip": "story",
+          "text": "Your screen unslopping itself."
+        },
+        {
+          "chip": "square",
+          "text": "**Under 10 seconds**, ready to post."
+        },
+        {
+          "chip": "needs",
+          "text": "Playwright and ffmpeg on your machine."
+        }
+      ]
+    },
+    {
+      "tag": "INSTALL",
+      "color": "teal",
+      "rows": [
+        {
+          "chip": "Claude Code",
+          "text": "Copy it into ~/.claude/skills"
+        },
+        {
+          "chip": "Codex",
+          "text": "$skill-installer, straight from the repo."
+        },
+        {
+          "chip": "run",
+          "text": "**/unslop this dashboard**"
+        },
+        {
+          "chip": "honest",
+          "text": "Already good? **It tells you so.**"
+        }
+      ]
+    }
+  ],
+  "cta": "SAVE THE MAP",
+  "handle": "@shadabshams · GoPickStack"
+}

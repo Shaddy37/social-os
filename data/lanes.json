@@ -1,0 +1,25 @@
+{
+  "_what": "What counts as Shadab's lane, and where npm run trends looks. Edit THIS file to change topics. Weights: 5 = his daily tools, 3 = core AI building, 1 = loosely related. A topic needs lane 2+ to show up.",
+  "window_hours": 72,
+  "repo_window_days": 7,
+  "github_min_stars": 200,
+  "lanes": {
+    "claude code": 5, "opencode": 5, "hermes agent": 5, "antigravity": 5, "codex": 4, "coding agent": 4, "ai coding": 4,
+    "claude": 3, "anthropic": 3, "opus": 3, "sonnet": 3, "gemini": 3, "mcp": 3, "harness": 3, "vibe cod": 3, "vibecod": 3, "agentic": 3,
+    "openai": 2, "gpt": 2, "agent": 2, "agents": 2, "skill": 2, "skills": 2, "cursor": 2, "deepseek": 2, "qwen": 2, "llm": 2, "prompt": 2,
+    "supabase": 2, "tanstack": 2, "cloudflare workers": 2, "remotion": 2, "subagent": 2, "context window": 2, "benchmark": 1,
+    "ai": 1, "plugin": 1, "plugins": 1, "api": 1, "copilot": 1, "playwright": 1, "open source": 1, "token": 1, "tokens": 1
+  },
+  "his_stack": ["claude code", "opencode", "codex", "hermes", "antigravity", "gemini", "claude", "supabase", "tanstack", "cloudflare", "tailwind", "react", "remotion", "playwright", "mcp", "skill"],
+  "block": ["crypto", "nft", "election", "bitcoin", "porn", "casino"],
+  "generic": ["ai", "claude", "code", "coding", "agent", "agents", "model", "models", "openai", "anthropic", "google", "gemini", "codex", "llm", "llms", "tool", "tools", "open", "source", "github", "release", "update", "launch", "launches", "built", "build", "app", "apps", "users", "user", "developers", "developer", "says", "report", "new", "first"],
+  "hn_queries": ["claude", "codex", "anthropic", "openai", "gemini", "agent", "mcp", "llm", "opencode", "vibe coding"],
+  "news_queries": ["claude code", "openai codex", "opencode", "google antigravity", "coding agent", "anthropic claude", "gemini model release", "ai agents developers"],
+  "reddit": ["ClaudeAI", "ClaudeCode", "ChatGPTCoding", "LocalLLaMA", "OpenAI", "vibecoding"],
+  "watch_repos": ["anthropics/claude-code", "openai/codex", "anomalyco/opencode", "NousResearch/hermes-agent", "google-gemini/gemini-cli"],
+  "social": {
+    "queries": ["claude code", "codex", "ai agents", "antigravity", "mcp server", "vibe coding"],
+    "linkedin": { "actor": "harvestapi~linkedin-post-search", "input": { "postedLimit": "24h", "sortBy": "relevance", "maxPosts": 25 }, "queries_field": "searchQueries" },
+    "x": { "actor": "apidojo~tweet-scraper", "input": { "sort": "Top", "maxItems": 120 }, "queries_field": "searchTerms" }
+  }
+}

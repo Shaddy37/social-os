@@ -1,0 +1,164 @@
+{
+  "world": "leaderboard",
+  "theme": "light",
+  "structure": "ranked",
+  "motion": "bars-grow",
+  "headline": "The Stack Behind My\n[[2 SaaS]], Ranked by Stars",
+  "sub": {
+    "bold": "{{1.36M}} GitHub stars, 12 repos.",
+    "rest": "All of them in my stack."
+  },
+  "panel": {
+    "title": "GitHub stars",
+    "note": "read 03/11/2026"
+  },
+  "groups": [
+    {
+      "id": "agents",
+      "name": "Agents",
+      "color": "violet"
+    },
+    {
+      "id": "frontend",
+      "name": "Frontend",
+      "color": "blue"
+    },
+    {
+      "id": "backend",
+      "name": "Backend",
+      "color": "green"
+    },
+    {
+      "id": "mcp",
+      "name": "MCP",
+      "color": "orange"
+    },
+    {
+      "id": "video",
+      "name": "Video",
+      "color": "pink"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Hermes Agent",
+      "group": "agents",
+      "job": "Learns my setup the longer it runs",
+      "value": 260126,
+      "logo": "hermes.png"
+    },
+    {
+      "name": "OpenCode",
+      "group": "agents",
+      "job": "Open source agent, any model",
+      "value": 224270,
+      "logo": "opencode.svg"
+    },
+    {
+      "name": "Claude Code",
+      "group": "agents",
+      "job": "Reads the repo, ships the change",
+      "value": 154395,
+      "logo": "claude.svg"
+    },
+    {
+      "name": "Codex",
+      "group": "agents",
+      "job": "OpenAI's terminal agent, in Rust",
+      "value": 132989,
+      "logo": "openai.svg"
+    },
+    {
+      "name": "React",
+      "group": "frontend",
+      "job": "The UI layer, React 19",
+      "value": 251892,
+      "logo": "react.svg"
+    },
+    {
+      "name": "Tailwind CSS",
+      "group": "frontend",
+      "job": "Styling in the markup, v4",
+      "value": 98057,
+      "logo": "tailwind.svg"
+    },
+    {
+      "name": "TanStack Start",
+      "group": "frontend",
+      "job": "The full-stack framework",
+      "value": 15278,
+      "logo": "tanstack.svg"
+    },
+    {
+      "name": "Supabase",
+      "group": "backend",
+      "job": "The Postgres database",
+      "value": 114475,
+      "logo": "supabase.svg"
+    },
+    {
+      "name": "Wrangler",
+      "group": "backend",
+      "job": "Deploys to Cloudflare Workers",
+      "value": 4702,
+      "logo": "workers.svg"
+    },
+    {
+      "name": "GitHub MCP",
+      "group": "mcp",
+      "job": "Agents read all 3 of my repos",
+      "value": 34190,
+      "logo": "github.svg"
+    },
+    {
+      "name": "Supabase MCP",
+      "group": "mcp",
+      "job": "Agents read the DB, I OK writes",
+      "value": 2990,
+      "logo": "supabase.svg"
+    },
+    {
+      "name": "Remotion",
+      "group": "video",
+      "job": "Renders my 1080x1920 reels",
+      "value": 70350,
+      "logo": "remotion.svg"
+    }
+  ],
+  "callouts": [
+    {
+      "row": "Hermes Agent",
+      "kicker": "NEWEST",
+      "text": "Hermes Agent: created Jul 2025. **Already #1.**"
+    },
+    {
+      "row": "React",
+      "kicker": "OLDEST",
+      "text": "React: on GitHub **since 2013.**"
+    },
+    {
+      "row": "Wrangler",
+      "kicker": "SMALL BAR, BIG JOB",
+      "text": "Wrangler: **puts GoPickStack on Workers.**"
+    }
+  ],
+  "proof": [
+    {
+      "big": "224+",
+      "label": "tools tested on **gopickstack.com**",
+      "color": "blue"
+    },
+    {
+      "big": "50,000+",
+      "label": "posts generated on **apepublish.com**",
+      "color": "green"
+    },
+    {
+      "big": "1",
+      "label": "person on the team. **Agents type.**",
+      "color": "violet"
+    }
+  ],
+  "footer": "**Stars are not value.** A 4.7k-star repo runs a whole site.",
+  "cta": "DM me BUILD"
+}

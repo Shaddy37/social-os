@@ -1,0 +1,220 @@
+{
+  "world": "library",
+  "theme": "light",
+  "structure": "grid",
+  "motion": "cursor-tour",
+  "headline": "The {{12}} Repos Behind My\n[[2 SaaS]], Built Solo",
+  "sub": {
+    "bold": "{{1.36M}} GitHub stars between them.",
+    "rest": "What each does for me."
+  },
+  "window": {
+    "tabs": [
+      "Library",
+      "Agents",
+      "Stack",
+      "MCP"
+    ],
+    "search": "Search my 12 repos"
+  },
+  "shelves": [
+    {
+      "id": "agents",
+      "name": "Agents",
+      "color": "violet"
+    },
+    {
+      "id": "frontend",
+      "name": "Frontend",
+      "color": "blue"
+    },
+    {
+      "id": "backend",
+      "name": "Backend",
+      "color": "green"
+    },
+    {
+      "id": "mcp",
+      "name": "MCP",
+      "color": "orange"
+    },
+    {
+      "id": "video",
+      "name": "Video",
+      "color": "pink"
+    }
+  ],
+  "cards": [
+    {
+      "shelf": "agents",
+      "name": "Hermes Agent",
+      "path": "NousResearch/hermes-agent",
+      "stars": "260k",
+      "logo": "hermes.png",
+      "used": "my daily stack",
+      "cmd": "\"The agent that grows with you\"",
+      "desc": "Open agent that **learns your setup** the longer you run it."
+    },
+    {
+      "shelf": "agents",
+      "name": "OpenCode",
+      "path": "anomalyco/opencode",
+      "stars": "224k",
+      "logo": "opencode.svg",
+      "used": "my daily stack",
+      "cmd": "$ npm i -g opencode-ai",
+      "desc": "Open source coding agent. **Plug in any model** you like."
+    },
+    {
+      "shelf": "agents",
+      "name": "Claude Code",
+      "path": "anthropics/claude-code",
+      "stars": "154k",
+      "logo": "claude.svg",
+      "used": "all 3 products",
+      "cmd": "$ npm i -g @anthropic-ai/claude-code",
+      "desc": "Agent in the terminal. **Reads the repo, ships the change.**"
+    },
+    {
+      "shelf": "agents",
+      "name": "Codex",
+      "path": "openai/codex",
+      "stars": "133k",
+      "logo": "openai.svg",
+      "used": "my daily stack",
+      "cmd": "$ npm i -g @openai/codex",
+      "desc": "OpenAI's **lightweight terminal agent**, written in Rust."
+    },
+    {
+      "shelf": "frontend",
+      "name": "React",
+      "path": "react/react",
+      "stars": "252k",
+      "logo": "react.svg",
+      "used": "GoPickStack",
+      "cmd": "$ npm i react react-dom",
+      "desc": "The UI layer. **GoPickStack runs React 19.**"
+    },
+    {
+      "shelf": "frontend",
+      "name": "Tailwind CSS",
+      "path": "tailwindlabs/tailwindcss",
+      "stars": "98.1k",
+      "logo": "tailwind.svg",
+      "used": "GoPickStack",
+      "cmd": "$ npm i tailwindcss",
+      "desc": "Styling in the markup, **no CSS files**. v4 on GoPickStack."
+    },
+    {
+      "shelf": "frontend",
+      "name": "TanStack Start",
+      "path": "TanStack/router",
+      "stars": "15.3k",
+      "logo": "tanstack.svg",
+      "used": "GoPickStack",
+      "cmd": "$ npm i @tanstack/react-start",
+      "desc": "Full-stack React framework. **The whole GoPickStack site.**"
+    },
+    {
+      "shelf": "backend",
+      "name": "Supabase",
+      "path": "supabase/supabase",
+      "stars": "114k",
+      "logo": "supabase.svg",
+      "used": "ApePublish",
+      "cmd": "$ npx supabase init",
+      "desc": "The **Postgres database** behind ApePublish."
+    },
+    {
+      "shelf": "backend",
+      "name": "Wrangler",
+      "path": "cloudflare/workers-sdk",
+      "stars": "4.7k",
+      "logo": "workers.svg",
+      "used": "GoPickStack",
+      "cmd": "$ npx wrangler deploy",
+      "desc": "Cloudflare Workers CLI. **GoPickStack runs on Workers.**"
+    },
+    {
+      "shelf": "mcp",
+      "name": "GitHub MCP",
+      "path": "github/github-mcp-server",
+      "stars": "34.2k",
+      "logo": "github.svg",
+      "used": "all 3 repos",
+      "cmd": "api.githubcopilot.com/mcp/",
+      "desc": "My agents **read all 3 repos**, PRs and commits."
+    },
+    {
+      "shelf": "mcp",
+      "name": "Supabase MCP",
+      "path": "supabase/mcp",
+      "stars": "3.0k",
+      "logo": "supabase.svg",
+      "used": "ApePublish",
+      "cmd": "mcp.supabase.com/mcp",
+      "desc": "Agents read the database. **Writes need my OK.**"
+    },
+    {
+      "shelf": "video",
+      "name": "Remotion",
+      "path": "remotion-dev/remotion",
+      "stars": "70.4k",
+      "logo": "remotion.svg",
+      "used": "my videos",
+      "cmd": "$ npx remotion render",
+      "desc": "Video written in React. **Renders my 1080x1920 reels.**"
+    }
+  ],
+  "sidebar": [
+    {
+      "label": "SHIPPED WITH THEM",
+      "items": [
+        {
+          "title": "gopickstack.com",
+          "note": "**224+** tools tested"
+        },
+        {
+          "title": "apepublish.com",
+          "note": "**50,000+** posts generated"
+        },
+        {
+          "title": "aifloxium.online",
+          "note": "blog + free guides"
+        }
+      ]
+    },
+    {
+      "label": "YOU NEED",
+      "bullets": [
+        "Claude or ChatGPT plan",
+        "Node.js installed",
+        "A GitHub account"
+      ]
+    },
+    {
+      "label": "STANDOUTS",
+      "items": [
+        {
+          "title": "Hermes Agent · 260k",
+          "note": "most starred"
+        },
+        {
+          "title": "React · 2013",
+          "note": "oldest"
+        },
+        {
+          "title": "Supabase MCP · 3.0k",
+          "note": "smallest, still daily"
+        }
+      ]
+    }
+  ],
+  "stamp": {
+    "big": "1 person",
+    "small": "on the team. Agents did the typing."
+  },
+  "source": "**GitHub stars read 03/11/2026.** Every repo here is one I actually ship with. Find each by its path.",
+  "follow": "Follow **Muhammad Shadab Shams** for the builds",
+  "cta": "Repost to help a solo builder"
+}

@@ -1,0 +1,83 @@
+{
+  "_help": "CIRCUIT. 6 cards (structure six) or 4 (four), each with 3 or 4 rows: a mono chip (a command, file or short label) + one line. A hub in the middle. Modeled on the graphic Charlie made for Shadab.",
+  "world": "circuit",
+  "theme": "light",
+  "structure": "six",
+  "motion": "pulse-type",
+  "eyebrow": "<<FILL: MONO CAPS LINE, e.g. BREAKING DOWN HOW I REALLY USE AI // CLAUDE CODE>>",
+  "headline": "<<FILL: line 1>>\n<<FILL: line 2 with [[accent]]>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "hub": {
+    "tag": "THE HARNESS",
+    "title": "<<FILL>>",
+    "line": "<<FILL: one line>>",
+    "stat": "<<FILL: the proof line, with **bold**>>"
+  },
+  "cards": [
+    {
+      "tag": "<<FILL: CAPS>>",
+      "color": "violet",
+      "rows": [
+        {
+          "chip": "<<FILL>>",
+          "text": "<<FILL: max 52 chars>>"
+        }
+      ]
+    },
+    {
+      "tag": "<<FILL: CAPS>>",
+      "color": "blue",
+      "rows": [
+        {
+          "chip": "<<FILL>>",
+          "text": "<<FILL: max 52 chars>>"
+        }
+      ]
+    },
+    {
+      "tag": "<<FILL: CAPS>>",
+      "color": "green",
+      "rows": [
+        {
+          "chip": "<<FILL>>",
+          "text": "<<FILL: max 52 chars>>"
+        }
+      ]
+    },
+    {
+      "tag": "<<FILL: CAPS>>",
+      "color": "orange",
+      "rows": [
+        {
+          "chip": "<<FILL>>",
+          "text": "<<FILL: max 52 chars>>"
+        }
+      ]
+    },
+    {
+      "tag": "<<FILL: CAPS>>",
+      "color": "pink",
+      "rows": [
+        {
+          "chip": "<<FILL>>",
+          "text": "<<FILL: max 52 chars>>"
+        }
+      ]
+    },
+    {
+      "tag": "<<FILL: CAPS>>",
+      "color": "teal",
+      "rows": [
+        {
+          "chip": "<<FILL>>",
+          "text": "<<FILL: max 52 chars>>"
+        }
+      ]
+    }
+  ],
+  "cta": "SAVE THE MAP",
+  "handle": "@shadabshams · GoPickStack"
+}

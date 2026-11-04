@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-04",
+  "slug": "unslop",
+  "format": "graphic",
+  "theme": "light",
+  "trend": {
+    "id": "T1",
+    "title": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+    "url": "https://github.com/heydamir/unslop",
+    "score": null,
+    "seen": "2026-11-04",
+    "note": "read live by Brain on 2026-11-04 (GitHub API + repo README), before npm run trends ran on Shadab's PC"
+  },
+  "pillar": "Tool Breakdowns",
+  "funnel": "MOFU",
+  "worlds": [
+    "split",
+    "terminal",
+    "circuit"
+  ]
+}

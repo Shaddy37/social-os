@@ -1,0 +1,62 @@
+{
+  "_help": "ORGCHART. Exactly 3 columns x 4 items. Limits in worlds/WORLDS.json. Colors: violet, blue, green, orange, pink, teal.",
+  "world": "orgchart",
+  "theme": "light",
+  "structure": "tree",
+  "motion": "pulse",
+  "headline": "<<FILL: line 1>>\n<<FILL: line 2 with [[accent]]>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "root": {
+    "title": "Me + my agents",
+    "line": "<<FILL: one line>>",
+    "tiles": [
+      {
+        "logo": "claude.svg"
+      },
+      {
+        "mono": "oc"
+      },
+      {
+        "mono": "cx"
+      },
+      {
+        "mono": "H"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "title": "<<FILL>>",
+      "color": "violet",
+      "chipKey": "USED",
+      "chip": "<<FILL>>",
+      "items": [
+        {
+          "name": "<<FILL>>",
+          "logo": "",
+          "mono": "<<FILL>>",
+          "stars": "<<FILL>>",
+          "job": "<<FILL>>"
+        }
+      ],
+      "big": "<<FILL: proof number>>",
+      "label": "<<FILL: what the number means>>"
+    }
+  ],
+  "share": {
+    "label": "<<FILL>>",
+    "total": "<<FILL>>",
+    "parts": [
+      {
+        "label": "<<FILL>>",
+        "value": 0,
+        "display": "<<FILL>>"
+      }
+    ]
+  },
+  "source": "**<<FILL: source and date>>** <<FILL>>",
+  "cta": "DM me BUILD"
+}

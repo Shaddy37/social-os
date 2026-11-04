@@ -1,0 +1,84 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<!-- TERMINAL: a real terminal window. One command is typed, the output prints line by line.
+     structures: list (grouped table) | tree (tree ~/stack) | ranked (sorted, block bars). motion: typewriter. -->
+<style>
+#term { position: absolute; left: 32px; right: 32px; top: 262px; height: 838px; background: #0E1524; border: 1px solid #1E2B45; border-radius: 18px; overflow: hidden; box-shadow: 0 26px 60px -24px rgba(11,18,32,0.55); display: flex; flex-direction: column; }
+body.dark #term { background: #0A101C; box-shadow: 0 0 0 1px #1E2B45; }
+.tbar { height: 46px; flex: 0 0 46px; background: #161F33; border-bottom: 1px solid #222E48; display: flex; align-items: center; padding: 0 16px; gap: 14px; }
+.tbar .dots { display: flex; gap: 8px; } .tbar .dots i { width: 12px; height: 12px; border-radius: 50%; display: block; }
+.tbar .ttl { position: absolute; left: 0; right: 0; text-align: center; font-family: "JetBrains Mono"; font-size: 13.5px; color: #93A0B8; font-weight: 600; pointer-events: none; }
+.tbar .tab { margin-left: auto; font-family: "JetBrains Mono"; font-size: 12px; color: #93A0B8; border: 1px solid #2A3A5C; border-radius: 6px; padding: 3px 8px; position: relative; }
+#out { flex: 1; padding: 18px 26px; font-family: "JetBrains Mono", monospace; font-size: 15px; color: #D7DEEA; overflow: hidden; }
+.ln { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
+.ln .p { color: #7DE3A0; font-weight: 700; } .ln .cmd { color: #EEF2F9; font-weight: 600; }
+.ln .cm { color: #6F7C96; } .ln .gh { font-weight: 800; letter-spacing: 0.06em; }
+.ln .tr { color: #4C5A78; white-space: pre; }
+.lg { width: 24px; height: 24px; border-radius: 6px; background: #FFFFFF; display: grid; place-items: center; flex: 0 0 24px; }
+.lg img { width: 15px; height: 15px; object-fit: contain; } .lg .m { font-family: "Space Grotesk"; font-weight: 700; font-size: 10.5px; color: #0B1220; }
+.nm { color: #FFFFFF; font-weight: 700; overflow: hidden; } .pa { color: #7F8BA3; overflow: hidden; }
+.st { color: #FFD66B; font-weight: 700; text-align: right; } .jb { color: #AEB8CC; overflow: hidden; }
+.rk { color: #6F7C96; width: 24px; } .bar { white-space: pre; letter-spacing: -1px; }
+.res { color: #FFFFFF; font-weight: 800; font-size: 16px; } .res .ok { color: #7DE3A0; }
+.cur { display: inline-block; width: 9px; height: 18px; background: #EEF2F9; vertical-align: middle; margin-left: 2px; }
+#proof { position: absolute; left: 32px; right: 32px; top: 1118px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+.pc { background: var(--win); border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; } .pc .big { font-size: 34px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; } .pc .lb { margin-top: 5px; font-size: 14.5px; color: var(--muted); font-weight: 500; white-space: nowrap; overflow: hidden; }
+footer { position: absolute; left: 44px; right: 44px; top: 1262px; display: flex; align-items: center; justify-content: space-between; gap: 24px; } .src { font-size: 15px; color: var(--muted); font-weight: 500; line-height: 1.35; max-width: 700px; }
+</style></head><body>
+<div id="stage"><div id="orb"></div><div id="hdr"></div>
+<div id="term"><div class="tbar"><div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div><div class="ttl" id="ttl"></div><div class="tab">zsh</div></div><div id="out"></div></div>
+<div id="proof"></div>
+<footer><div class="src" data-maxlines="2" data-slot="source" id="src"></div><div class="cta" id="cta"></div></footer></div>
+<script src="lib.js"></script>
+<script>
+const { S, PAL, esc, md, header, tick, ease, smooth, A, col } = L;
+document.getElementById("hdr").outerHTML = header();
+const D = n => (PAL[n] || PAL.violet).dark; // inside the terminal we are always on a dark surface
+const G = Object.fromEntries((S.groups || []).map(g => [g.id, g]));
+const ST = S.structure || "list"; const W = S.window || {};
+document.getElementById("ttl").textContent = W.title || "shadab@build: ~/stack";
+const logo = r => `<span class="lg">${r.logo ? `<img src="${A}logos/${esc(r.logo)}">` : `<span class="m">${esc(r.mono || String(r.name).slice(0, 2))}</span>`}</span>`;
+const slug = r => (String(r.path || "").split("/")[1] || r.name).toLowerCase();
+const rows = (S.rows || []).slice(0, 12);
+const lines = []; // each line: html, kind ("type" = typed command, "line" = printed)
+lines.push({ kind: "type", text: W.command || "stack --list" });
+if (ST === "ranked") {
+  const sorted = [...rows].sort((a, b) => b.value - a.value), max = sorted[0] ? sorted[0].value : 1;
+  sorted.forEach((r, i) => { const c = D((G[r.group] || {}).color); const n = Math.max(1, Math.round(22 * r.value / max));
+    lines.push({ kind: "line", html: `<span class="rk">${String(i + 1).padStart(2, "0")}</span>${logo(r)}<span class="nm" style="width:170px" data-fit data-slot="rows.name">${esc(r.name)}</span><span class="bar" style="color:${c};width:230px">${"█".repeat(n)}</span><span class="st" style="width:80px">${esc(r.icon ?? "★")} ${esc(r.display)}</span><span class="jb" style="flex:1" data-fit data-slot="rows.job">${md(r.job)}</span>` }); });
+} else if (ST === "tree") {
+  lines.push({ kind: "line", html: `<span class="cmd">~/stack</span>` });
+  const gs = (S.groups || []).filter(g => rows.some(r => r.group === g.id));
+  gs.forEach((g, gi) => { const lastG = gi === gs.length - 1; const c = D(g.color);
+    lines.push({ kind: "line", html: `<span class="tr">${lastG ? "└── " : "├── "}</span><span class="gh" style="color:${c}">${esc(g.name.toLowerCase())}/</span>${g.note ? `<span class="cm">  # ${md(g.note)}</span>` : ""}` });
+    const rs = rows.filter(r => r.group === g.id);
+    rs.forEach((r, ri) => { const lastR = ri === rs.length - 1;
+      lines.push({ kind: "line", html: `<span class="tr">${lastG ? "    " : "│   "}${lastR ? "└── " : "├── "}</span>${logo(r)}<span class="nm" style="width:190px" data-fit data-slot="rows.name">${esc(slug(r))}</span><span class="st" style="width:80px">${esc(r.icon ?? "★")} ${esc(r.display)}</span><span class="jb" style="flex:1" data-fit data-slot="rows.job">${md(r.job)}</span>` }); }); });
+} else {
+  (S.groups || []).forEach(g => { const rs = rows.filter(r => r.group === g.id); if (!rs.length) return; const c = D(g.color);
+    lines.push({ kind: "line", html: `<span class="gh" style="color:${c}"># ${esc(g.name.toUpperCase())}</span>${g.note ? `<span class="cm">${md(g.note)}</span>` : ""}` });
+    rs.forEach(r => lines.push({ kind: "line", html: `${logo(r)}<span class="nm" style="width:160px" data-fit data-slot="rows.name">${esc(r.name)}</span><span class="pa" style="width:250px" data-fit data-slot="rows.path">${esc(r.path)}</span><span class="st" style="width:80px">${esc(r.icon ?? "★")} ${esc(r.display)}</span><span class="jb" style="flex:1" data-fit data-slot="rows.job">${md(r.job)}</span>` })); });
+}
+lines.push({ kind: "type", text: "echo $SHIPPED" });
+lines.push({ kind: "line", html: `<span class="res"><span class="ok">✓</span> ${md(S.result)}</span>`, last: true });
+const out = document.getElementById("out"); const avail = 838 - 46 - 36; const LH = Math.min(50, Math.floor(avail / (lines.length + 1))); if (LH >= 42) out.style.fontSize = "16.5px";
+out.innerHTML = lines.map((l, i) => l.kind === "type" ? `<div class="ln" style="height:${LH}px" id="l${i}"><span class="p">$</span><span class="cmd" id="t${i}"></span><span class="cur" id="c${i}"></span></div>` : `<div class="ln" style="height:${LH}px" id="l${i}">${l.html}</div>`).join("") + `<div class="ln" style="height:${LH}px" id="lend"><span class="p">$</span><span class="cur" id="cend"></span></div>`;
+document.getElementById("proof").innerHTML = (S.proof || []).slice(0, 3).map(p => `<div class="pc"><div class="big" style="color:${col(p.color)}">${md(p.big)}</div><div class="lb" data-fit data-slot="proof.label">${md(p.label)}</div></div>`).join("");
+if (!(S.proof || []).length) { document.getElementById("proof").style.display = "none"; document.getElementById("term").style.height = "960px"; }
+document.getElementById("src").innerHTML = md(S.source); document.getElementById("cta").textContent = S.cta || "";
+// typewriter timeline
+const nPrint = lines.filter(l => l.kind === "line").length; const STEP = Math.min(0.24, 4.2 / nPrint); const T = []; let t = 0.5;
+lines.forEach((l, i) => { if (l.kind === "type") { const d = l.text.length * 0.035; T[i] = { s: t, e: t + d }; t += d + 0.3; } else { T[i] = { s: t, e: t + 0.08 }; t += STEP; } });
+const endT = t + 0.2;
+window.DURATION = 10;
+window.at = time => { tick(ease(time / 0.9)); const fade = 1 - smooth((time - 9.55) / 0.4);
+  let active = -1;
+  lines.forEach((l, i) => { const el = document.getElementById("l" + i);
+    if (l.kind === "type") { const k = Math.max(0, Math.min(1, (time - T[i].s) / (T[i].e - T[i].s))); document.getElementById("t" + i).textContent = l.text.slice(0, Math.round(k * l.text.length));
+      el.style.opacity = (time >= T[i].s - 0.25 ? 1 : 0) * fade; if (time >= T[i].s - 0.25 && time < (lines[i + 1] ? T[i + 1].s : endT)) active = i; }
+    else { const k = smooth((time - T[i].s) / 0.12); el.style.opacity = (k * fade).toFixed(3); el.style.transform = `translateY(${(4 * (1 - k)).toFixed(2)}px)`; } });
+  const blink = Math.floor(time * 2) % 2 === 0 ? 1 : 0;
+  lines.forEach((l, i) => { if (l.kind === "type") document.getElementById("c" + i).style.opacity = i === active ? (time < T[i].e ? 1 : blink) : 0; });
+  document.getElementById("lend").style.opacity = (time >= endT ? 1 : 0) * fade; document.getElementById("cend").style.opacity = blink;
+};
+window.FINAL = Math.max(endT + 0.6, 8.6); window.at(0);
+</script></body></html>

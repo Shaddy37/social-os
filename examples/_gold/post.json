@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-04",
+  "slug": "12-repos",
+  "theme": "light",
+  "pillar": "Tool Breakdowns",
+  "funnel": "MOFU",
+  "worlds": [
+    "orgchart",
+    "terminal",
+    "receipt"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "_help": "STARRACE. 6 to 12 rows, each a REAL number (value = raw number, e.g. 260126). Up to 3 callouts pointing at rows by exact name.",
+  "world": "leaderboard",
+  "theme": "light",
+  "structure": "ranked",
+  "motion": "bars-grow",
+  "headline": "<<FILL: line 1>>\n<<FILL: line 2 with [[accent]]>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "panel": {
+    "title": "<<FILL: GitHub stars>>",
+    "note": "<<FILL: read DD/MM/YYYY>>"
+  },
+  "groups": [
+    {
+      "id": "a",
+      "name": "<<FILL>>",
+      "color": "violet"
+    }
+  ],
+  "rows": [
+    {
+      "name": "<<FILL>>",
+      "group": "a",
+      "logo": "",
+      "mono": "<<FILL>>",
+      "job": "<<FILL>>",
+      "value": 0
+    }
+  ],
+  "callouts": [
+    {
+      "row": "<<FILL: exact row name>>",
+      "kicker": "<<FILL: NEWEST>>",
+      "text": "<<FILL: one line with **bold**>>"
+    }
+  ],
+  "proof": [
+    {
+      "big": "224+",
+      "label": "tools tested on **gopickstack.com**",
+      "color": "blue"
+    },
+    {
+      "big": "50,000+",
+      "label": "posts generated on **apepublish.com**",
+      "color": "green"
+    },
+    {
+      "big": "1",
+      "label": "person on the team. **Agents type.**",
+      "color": "violet"
+    }
+  ],
+  "footer": "**<<FILL>>** <<FILL>>",
+  "cta": "DM me BUILD"
+}

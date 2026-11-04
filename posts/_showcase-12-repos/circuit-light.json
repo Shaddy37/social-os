@@ -1,0 +1,154 @@
+{
+  "world": "circuit",
+  "theme": "light",
+  "structure": "six",
+  "motion": "pulse-type",
+  "eyebrow": "BREAKING DOWN MY LINKEDIN OS // GEMINI FLASH + WORLDS",
+  "headline": "How I Make Flash\nPost Like [[Opus]]",
+  "sub": {
+    "bold": "One post a day, built solo.",
+    "rest": "The 6 parts around the model."
+  },
+  "hub": {
+    "tag": "THE HARNESS",
+    "title": "Around the model",
+    "line": "The model is cheap. The files hold the taste.",
+    "stat": "**3 variants a day.** 6 worlds. 0 invented numbers."
+  },
+  "cards": [
+    {
+      "tag": "THINK",
+      "color": "violet",
+      "rows": [
+        {
+          "chip": "design.md",
+          "text": "Pick the shape first. **Then 3 worlds.**"
+        },
+        {
+          "chip": "npm run design",
+          "text": "Fresh worlds only. Recent ones blocked."
+        },
+        {
+          "chip": "3 concepts",
+          "text": "Safe, surprising, wildcard. **3 ideas.**"
+        },
+        {
+          "chip": "repeat guard",
+          "text": "No world from the last 3 posts."
+        }
+      ]
+    },
+    {
+      "tag": "FACTS",
+      "color": "blue",
+      "rows": [
+        {
+          "chip": "facts.json",
+          "text": "Every number gets a source and a date."
+        },
+        {
+          "chip": "0 to 12",
+          "text": "The only numbers that need no source."
+        },
+        {
+          "chip": "PROOF.md",
+          "text": "The only proof allowed. **No fake clients.**"
+        },
+        {
+          "chip": "/detail",
+          "text": "3 questions only I can answer."
+        }
+      ]
+    },
+    {
+      "tag": "WORLDS",
+      "color": "green",
+      "rows": [
+        {
+          "chip": "terminal",
+          "text": "One command types, the stack prints."
+        },
+        {
+          "chip": "receipt",
+          "text": "Itemised, totalled, stamped SHIPPED."
+        },
+        {
+          "chip": "split",
+          "text": "The belief jiggles. **The truth stays calm.**"
+        },
+        {
+          "chip": "orgchart",
+          "text": "Me on top, 3 teams of 4."
+        }
+      ]
+    },
+    {
+      "tag": "JUDGE",
+      "color": "orange",
+      "rows": [
+        {
+          "chip": "check.mjs",
+          "text": "PASS or FAIL. **Every FAIL prints a FIX.**"
+        },
+        {
+          "chip": "score",
+          "text": "Hook, lines, CTA and P.S., scored."
+        },
+        {
+          "chip": "5 loops",
+          "text": "Still failing? It stops and asks me."
+        },
+        {
+          "chip": "render",
+          "text": "Catches text that overflows or clips."
+        }
+      ]
+    },
+    {
+      "tag": "VOICE",
+      "color": "pink",
+      "rows": [
+        {
+          "chip": "VOICE.md",
+          "text": "How I write, from a long interview."
+        },
+        {
+          "chip": "HOOKS.md",
+          "text": "8 hook formulas. **No new shapes.**"
+        },
+        {
+          "chip": "rules.json",
+          "text": "Banned words, banned claims, no dashes."
+        },
+        {
+          "chip": "C1 C2 C3",
+          "text": "The comment stack after posting."
+        }
+      ]
+    },
+    {
+      "tag": "LEARN",
+      "color": "teal",
+      "rows": [
+        {
+          "chip": "log.json",
+          "text": "Every post: world, theme, numbers."
+        },
+        {
+          "chip": "/result",
+          "text": "Real impressions in, two days later."
+        },
+        {
+          "chip": "winners.md",
+          "text": "What works for creators I follow."
+        },
+        {
+          "chip": "/refresh",
+          "text": "Weekly scrape. **New worlds wishlisted.**"
+        }
+      ]
+    }
+  ],
+  "cta": "SAVE THE MAP",
+  "handle": "@shadabshams · GoPickStack"
+}

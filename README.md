@@ -1,0 +1,101 @@
+# linkedin-os
+
+Shadab's AI OS for LinkedIn and X. One post a day, 3 graphic variants in 3 different worlds, light and dark on alternate days. No templates.
+
+Built so a small, cheap model (Gemini Flash in Antigravity) gives big-model output:
+**the files hold the taste, the model thinks from menus and builds from a kit, the scripts judge.**
+Every post is designed fresh: a design step picks 3 different worlds (terminal, receipt, org chart, split screen...),
+a repeat guard blocks anything used recently, and `check` grades with a FIX line for every failure.
+
+Inspired by Charlie Hills' AI OS (CLAUDE.md + REFERENCE.md + examples/ + DESIGN.md). Built from scratch for Shadab.
+
+---
+
+## Setup (once, about 10 minutes)
+
+1. Install **Node.js LTS** (nodejs.org) and **ffmpeg**:
+   - Windows (yours): open PowerShell and run `winget install Gyan.FFmpeg`
+   - Mac: `brew install ffmpeg`
+   Then open a NEW terminal.
+2. Clone and install:
+   ```
+   git clone https://github.com/Shaddy37/linkedin-os
+   cd linkedin-os
+   npm run setup
+   ```
+3. Copy the binary files git doesn't carry (see "Files to copy in" below).
+4. `npm run doctor` until everything says PASS.
+5. Test the machine: `npm run render -- posts/_hold-12-repos` (3 PNGs + sheet.png in its out/ folder), then `npm run trends` (should print TOP 5 with LIVE). The 12-repos post is parked on purpose (folders starting with `_` are ignored by the daily loop).
+6. Open the folder in Antigravity. Type `/onboard`.
+
+## Every day (in Antigravity)
+
+Type **`/post`**. It walks the whole thing and stops when it needs you:
+
+1. picks today's pillar and theme (`npm run today`)
+2. scans what is trending right now (`npm run trends`: Hacker News, GitHub, Reddit, news, and LinkedIn + X with `--social`), runs a topic test, gives you 3 ideas that pass, **you pick one**
+3. asks you 3 questions only you can answer, **you answer**
+4. gives you 3 hooks + 5 titles, **you pick**
+5. thinks: picks the content shape and 3 fresh worlds (`npm run design`), then fills them
+6. writes the caption, X thread and 3 comments
+7. renders and checks in a loop until READY
+8. shows you the 3 variants side by side, **you pick the winner**
+9. makes the GIF + the other-theme PNG for comment C1
+10. after you post: `/ship`. 48 hours later: `/result` with your numbers
+
+## Commands
+
+| command | what it does |
+|---|---|
+| `npm run today` | today's pillar, theme, and the one next step |
+| `npm run trends` | what is hot in your lane right now: `data/trends.md` (free sources) |
+| `npm run trends -- --social` | + LinkedIn and X search through Apify (a few cents, needs APIFY_TOKEN) |
+| `npm run new -- <slug> --trend T<n>` | new post folder from the trend you picked, today's theme (`--format text` or `screenshot` on those days) |
+| `npm run design -- posts/<folder> --shape <shape>` | the THINK step: menu of fresh worlds + 3 suggested concepts in design.md |
+| `npm run variants -- posts/<folder>` | creates the 3 picked world files |
+| `npm run logos -- <name> ...` | real logos from svgl.app (free API); `--github Org:name` as a fallback |
+| `npm run new-world -- <id> --like <world>` | starts a new world (strong model only) without touching the OS |
+| `npm run test-world -- <id> --gif` | proves a world works: every structure, light + dark, GIF size |
+| `npm run render -- posts/<folder>` | PNGs at 2x + `out/sheet.png` side by side |
+| `npm run render -- posts/<folder> --only <t> --theme dark` | the other-theme copy for C1 |
+| `npm run gif -- posts/<folder> --only <winner>` | the 10 s GIF |
+| `npm run check -- posts/<folder>` | the judge: PASS/FAIL + FIX + SCORE /100 |
+| `npm run ship -- posts/<folder> <winner>` | saves to examples/, logs it, flips tomorrow's theme |
+| `npm run result -- <folder> <imp> <reactions> <comments> <reposts> [dms]` | real numbers in, `data/top10.md` out |
+| `npm run import` | reads your LinkedIn exports in `data/imports/` |
+| `npm run scrape -- linkedin all` | Apify, no-login, your profile + watchlist |
+| `npm run rank` | `data/winners.md`: what works, by lift |
+| `npm run doctor` | checks the install |
+
+## Workflows (type these in Antigravity)
+
+`/post` · `/idea` · `/detail` · `/hooks` · `/facts` · `/design` · `/graphic` · `/caption` · `/check` · `/ship` · `/result` · `/onboard` · `/refresh` · `/snap` · `/new-world`
+
+## Files to copy in (git can't carry these from ClickUp)
+
+- `brand/assets/headshot.jpg`: your real headshot (from personal-social-system/linkedin-infographic/assets/shadab_official_headshot.jpg)
+- Logos are already in (12 real ones from svgl.app + Nous Research). New ones: `npm run logos -- <name>`.
+- `references/charlie/`, `references/ayan/`, `references/gold/`, `references/mine/`: the reference GIFs (optional, for humans). They come in the zip, git ignores them.
+- Every `posts/*/out/` folder: renders. Git ignores them. `npm run render -- posts/<folder>` rebuilds them in seconds.
+
+## Where things live
+
+```
+AGENTS.md            the model reads this first (GEMINI.md points here)
+.agent/rules/        always-on rules for Antigravity
+.agent/workflows/    the slash commands, as numbered checklists
+brand/               VOICE, HOOKS, PROOF, REFERENCE, DESIGN (decision log), rules.json, assets/
+worlds/              the kit: 7 worlds (HTML), WORLDS.json, WISHLIST.md (the next 50+), skeletons
+examples/_gold/      one perfect file per world the model copies
+examples/            every shipped winner + INDEX.md
+posts/               work in progress, one folder per day
+calendar/            weekly rotation (plan.json) + log of everything shipped
+data/                exports, scrapes, winners, top10
+references/          the 15 target posts, analysed
+scripts/             render, check, today, new, ship, result, import, scrape, rank, doctor
+```
+
+## Rules that never bend
+
+No invented numbers (every number has a source in facts.json). No dashes. No banned words or claims
+(brand/rules.json). Headline: 2 lines, one gradient phrase. 3 variants = 3 different worlds = 3 ideas. No world from the last few posts. The model never posts.

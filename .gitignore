@@ -1,0 +1,21 @@
+node_modules/
+.env
+**/out/_frames_*/
+data/raw/*.json
+data/imports/*
+!data/imports/.gitkeep
+!data/raw/.gitkeep
+.DS_Store
+Thumbs.db
+
+# big reference GIFs: copy in by hand from ClickUp
+references/charlie/
+references/ayan/
+
+posts/_test-*/
+
+# renders: rebuild any time with npm run render. Kept out of git so pushes stay small (HTTP 408 fix)
+posts/*/out/
+# reference GIFs ship in the zip, not in git
+references/gold/*.gif
+references/mine/*.gif

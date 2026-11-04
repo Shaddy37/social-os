@@ -1,0 +1,98 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<!-- LIBRARY: an app window with shelves + a grid of 9 or 12 cards. Motion: cursor hover tour, one card lifts at a time. Use for: a catalogue of tools/repos/resources, each with a real number. -->
+<style>
+#win { position: absolute; left: 32px; right: 32px; top: 262px; height: 934px; background: var(--win); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 22px 50px -18px rgba(11,18,32,0.18); overflow: hidden; display: flex; flex-direction: column; }
+body.dark #win { box-shadow: none; }
+.bar1 { height: 52px; flex: 0 0 52px; border-bottom: 1px solid var(--line); display: flex; align-items: center; padding: 0 18px; gap: 18px; }
+.dots { display: flex; gap: 8px; } .dots i { width: 12px; height: 12px; border-radius: 50%; display: block; }
+.tabs { display: flex; gap: 6px; margin-left: 8px; }
+.tab { font-size: 14px; font-weight: 600; color: var(--muted); padding: 7px 13px; border-radius: 9px; }
+.tab.on { background: var(--side); color: var(--ink); border: 1px solid var(--line); }
+.search { margin-left: auto; width: 300px; height: 34px; border-radius: 10px; border: 1px solid var(--line); background: var(--side); display: flex; align-items: center; gap: 10px; padding: 0 12px; font-size: 14px; color: var(--muted); font-weight: 500; }
+.search .k { margin-left: auto; font-family: "JetBrains Mono"; font-size: 11.5px; border: 1px solid var(--line); border-radius: 6px; padding: 2px 6px; }
+.body { flex: 1; display: flex; min-height: 0; }
+aside { width: 206px; flex: 0 0 206px; background: var(--side); border-right: 1px solid var(--line); padding: 16px 12px; display: flex; flex-direction: column; gap: 16px; }
+aside .lab { margin: 0 6px 8px; }
+.shelf { display: flex; align-items: center; gap: 10px; padding: 8px; border-radius: 9px; font-size: 15px; font-weight: 600; }
+.shelf .d { width: 9px; height: 9px; border-radius: 50%; }
+.shelf .n { margin-left: auto; font-family: "JetBrains Mono"; font-size: 12.5px; color: var(--muted); font-weight: 600; }
+.it { padding: 6px 8px; } .it .u { font-size: 14.5px; font-weight: 700; } .it .p { font-size: 13px; color: var(--muted); margin-top: 1px; font-weight: 500; }
+.bul { font-size: 13.5px; color: var(--body); padding: 4px 8px; display: flex; gap: 8px; align-items: baseline; font-weight: 500; }
+.bul::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--muted); flex: 0 0 5px; transform: translateY(-2px); }
+.stamp { margin-top: auto; border: 1px dashed var(--line); border-radius: 10px; padding: 10px; }
+.stamp .big { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; } .stamp .sm { font-size: 12.5px; color: var(--muted); font-weight: 500; }
+main { flex: 1; min-width: 0; padding: 13px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px; }
+.card { min-width: 0; position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 11px; display: flex; flex-direction: column; }
+.thumb { border-radius: 10px; padding: 9px; display: flex; flex-direction: column; gap: 8px; }
+.trow { display: flex; align-items: center; gap: 10px; }
+.meta1 { min-width: 0; }
+.idx { font-family: "JetBrains Mono"; font-size: 10.5px; font-weight: 700; letter-spacing: 0.1em; }
+.usedon { font-size: 12px; color: var(--muted); font-weight: 500; white-space: nowrap; margin-top: 1px; overflow: hidden; }
+.cmd { background: var(--strip); color: var(--stripText); border-radius: 7px; font-family: "JetBrains Mono"; font-size: 9.6px; padding: 6px; white-space: nowrap; overflow: hidden; letter-spacing: -0.035em; }
+.cmd .dl { color: #7DE3A0; }
+.nrow { margin-top: 9px; display: flex; align-items: center; gap: 8px; } .nrow .star { margin-left: auto; }
+.name { font-size: 18.5px; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; overflow: hidden; }
+.desc { margin-top: 3px; font-size: 13.6px; line-height: 1.32; color: var(--body); font-weight: 500; }
+.path { margin-top: auto; padding-top: 7px; display: flex; align-items: center; gap: 6px; font-family: "JetBrains Mono"; font-size: 10.8px; color: var(--muted); font-weight: 500; white-space: nowrap; overflow: hidden; }
+.path img { width: 12px; height: 12px; } body.dark .path img { filter: invert(1); }
+#cursor { position: absolute; left: 0; top: 0; width: 26px; height: 34px; z-index: 50; filter: drop-shadow(0 2px 3px rgba(0,0,0,0.25)); }
+#tag { position: absolute; left: 0; top: 0; z-index: 51; font-size: 12.5px; font-weight: 700; color: #fff; background: #6D28D9; border-radius: 7px; padding: 3px 8px; box-shadow: 0 2px 6px rgba(109,40,217,0.35); }
+footer { position: absolute; left: 44px; right: 44px; top: 1214px; }
+.src { font-size: 14.5px; color: var(--muted); font-weight: 500; white-space: nowrap; overflow: hidden; }
+.frow { margin-top: 18px; display: flex; align-items: center; justify-content: space-between; }
+.pill { display: flex; align-items: center; gap: 12px; background: var(--win); border: 1px solid var(--line); border-radius: 999px; padding: 6px 18px 6px 6px; font-size: 17px; font-weight: 600; color: var(--body); }
+.pill img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+</style></head><body>
+<div id="stage"><div id="orb"></div><div id="hdr"></div>
+  <div id="win"><div class="bar1"><div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div><div class="tabs" id="tabs"></div>
+    <div class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span id="sq"></span><span class="k">⌘K</span></div></div>
+    <div class="body"><aside id="side"></aside><main id="grid"></main></div></div>
+  <footer><div class="src" data-fit data-slot="source" id="src"></div><div class="frow"><div class="pill" id="follow"></div><div class="cta" id="cta"></div></div></footer>
+  <svg id="cursor" data-decor viewBox="0 0 26 34"><path d="M2 2 L2 27 L8.5 21 L13 31.5 L17.5 29.5 L13 19.5 L22 19.5 Z" fill="#0B1220" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><div id="tag" data-decor>you</div>
+</div>
+<script src="lib.js"></script>
+<script>
+const { S, col, tint, esc, md, logo, header, tick, ease, smooth, A } = L;
+document.getElementById("hdr").outerHTML = header();
+const shelves = S.shelves || [], cards = S.cards || [];
+const SH = Object.fromEntries(shelves.map(s => [s.id, s]));
+const count = id => cards.filter(c => c.shelf === id).length;
+document.getElementById("tabs").innerHTML = (S.window?.tabs || ["Library"]).map((t, i) => `<span class="tab ${i ? "" : "on"}">${esc(t)}</span>`).join("");
+document.getElementById("sq").textContent = S.window?.search || "";
+document.getElementById("side").innerHTML = `<div><div class="lab">SHELVES</div>${shelves.map(s => `<div class="shelf" data-k="${s.id}"><span class="d" style="background:${col(s.color)}"></span>${esc(s.name)}<span class="n">${count(s.id)}</span></div>`).join("")}</div>` +
+  (S.sidebar || []).map(b => `<div><div class="lab">${esc(b.label)}</div>${(b.items || []).map(i => `<div class="it" data-fit data-slot="sidebar"><div class="u">${md(i.title)}</div><div class="p">${md(i.note)}</div></div>`).join("")}${(b.bullets || []).map(x => `<div class="bul">${md(x)}</div>`).join("")}</div>`).join("") +
+  (S.stamp ? `<div class="stamp"><div class="big">${md(S.stamp.big)}</div><div class="sm">${md(S.stamp.small)}</div></div>` : "");
+document.getElementById("grid").style.gridTemplateRows = `repeat(${Math.ceil(cards.length / 3)}, minmax(0, 1fr))`;
+document.getElementById("grid").innerHTML = cards.map((c, i) => { const sh = SH[c.shelf] || { color: "violet", name: "" };
+  const cmd = String(c.cmd || "").startsWith("$") ? `<span class="dl">$</span>${esc(c.cmd.slice(1))}` : esc(c.cmd);
+  return `<div class="card" data-k="${c.shelf}"><div class="thumb" style="background:${tint(sh.color)}"><div class="trow"><div class="logo">${logo(c)}</div>
+    <div class="meta1"><div class="idx" style="color:${col(sh.color)}">${String(i + 1).padStart(2, "0")} · ${esc(sh.name).toUpperCase()}</div><div class="usedon" data-fit data-slot="cards[${i}].used">used on <b>${esc(c.used)}</b></div></div></div>
+    <div class="cmd" data-fit data-slot="cards[${i}].cmd">${cmd}</div></div>
+    <div class="nrow"><div class="name" data-fit data-slot="cards[${i}].name">${esc(c.name)}</div>${c.stars ? `<span class="star">★ ${esc(c.stars)}</span>` : ""}</div>
+    <div class="desc" data-maxlines="2" data-slot="cards[${i}].desc">${md(c.desc)}</div>
+    <div class="path" data-fit data-slot="cards[${i}].path"><img src="${A}logos/github.svg">${esc(c.path)}</div></div>`; }).join("");
+document.getElementById("src").innerHTML = md(S.source);
+document.getElementById("follow").innerHTML = `<img src="${A}headshot.jpg"><span>${md(S.follow)}</span>`;
+document.getElementById("cta").textContent = S.cta || "";
+// motion
+const T0 = 1.0, STEP = 0.7;
+const els = [...document.querySelectorAll(".card")], rows = [...document.querySelectorAll(".shelf")];
+const cur = document.getElementById("cursor"), tag = document.getElementById("tag");
+const C = els.map(c => { const b = c.getBoundingClientRect(); return [b.left + b.width * 0.64, b.top + b.height * 0.6]; });
+const off = [1120, 1290], lerp = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
+window.DURATION = 10;
+window.at = t => {
+  tick(ease(t / 0.9));
+  const u = (t - T0) / STEP, i = Math.floor(u), f = u - i; let p;
+  if (t < T0 - 0.45) p = off; else if (t < T0) p = lerp(off, C[0], smooth((t - T0 + 0.45) / 0.45));
+  else if (i < els.length) p = lerp(C[i], i + 1 < els.length ? C[i + 1] : off, smooth((f - 0.55) / 0.45)); else p = off;
+  cur.style.transform = `translate(${p[0].toFixed(1)}px,${p[1].toFixed(1)}px)`; tag.style.transform = `translate(${(p[0] + 20).toFixed(1)}px,${(p[1] + 26).toFixed(1)}px)`;
+  let act = null;
+  els.forEach((c, j) => { let h = 0; if (t >= T0) { const v = (t - T0) / STEP - j; if (v > -0.02 && v < 1.2) h = Math.max(0, Math.min(smooth(v / 0.3), 1 - smooth((v - 0.62) / 0.5))); }
+    const k = (SH[c.dataset.k] || {}).color; c.style.transform = `translateY(${(-6 * h).toFixed(2)}px)`; c.style.zIndex = h > 0.01 ? 10 : 1;
+    c.style.boxShadow = h > 0.01 ? `0 ${(16 * h).toFixed(1)}px ${(36 * h).toFixed(1)}px -12px rgba(11,18,32,${(0.3 * h).toFixed(3)}), 0 0 0 ${(1.6 * h).toFixed(2)}px ${col(k)}` : "none";
+    if (h > 0.35) act = c.dataset.k; });
+  rows.forEach(r => { const on = r.dataset.k === act; const k = (SH[r.dataset.k] || {}).color; r.style.background = on ? tint(k) : "transparent"; r.style.boxShadow = on ? `inset 0 0 0 1px ${col(k)}` : "none"; });
+};
+window.FINAL = 9.9; window.at(0);
+</script></body></html>

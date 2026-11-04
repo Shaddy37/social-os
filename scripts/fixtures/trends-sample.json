@@ -1,0 +1,163 @@
+{
+ "_what": "Real data read on 2026-11-04 (HN front page, GitHub search, news search) for OFFLINE tests of npm run trends. Output from this file is marked FIXTURE and must never be posted from.",
+ "_now": "2026-11-04T04:30:00Z",
+ "hn": {
+  "hits": [
+   {
+    "objectID": "50354960",
+    "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
+    "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
+    "created_at": "2026-11-03T17:22:37Z",
+    "points": 1130,
+    "num_comments": 369,
+    "story_text": ""
+   },
+   {
+    "objectID": "50351111",
+    "title": "The 'Astra can read and write weights to improve Qwen' post is misleading",
+    "url": "https://honnibal.dev/blog/astra-read-write-misleading",
+    "created_at": "2026-11-03T12:21:17Z",
+    "points": 939,
+    "num_comments": 196,
+    "story_text": ""
+   },
+   {
+    "objectID": "50339288",
+    "title": "Jailbreaking my car's navigation system just so I can change the time",
+    "url": "https://blog.nns.ee/2026/11/02/renault-hack/",
+    "created_at": "2026-11-02T16:29:19Z",
+    "points": 689,
+    "num_comments": 287,
+    "story_text": ""
+   },
+   {
+    "objectID": "50355251",
+    "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+    "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
+    "created_at": "2026-11-03T17:40:00Z",
+    "points": 539,
+    "num_comments": 170,
+    "story_text": ""
+   },
+   {
+    "objectID": "50354358",
+    "title": "Stringman, an $800 open-source room scale gripper robot",
+    "url": "https://neufangled.com/",
+    "created_at": "2026-11-03T16:47:29Z",
+    "points": 471,
+    "num_comments": 163,
+    "story_text": ""
+   },
+   {
+    "objectID": "50336918",
+    "title": "Fujifilm to boost tape production 5x as AI fuels archiving demand",
+    "url": "https://arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand/",
+    "created_at": "2026-11-02T14:02:42Z",
+    "points": 422,
+    "num_comments": 179,
+    "story_text": ""
+   },
+   {
+    "objectID": "50358562",
+    "title": "Safari introduces Adaptive Dark Mode in 27.3",
+    "url": "https://webkit.org/blog/18541/introducing-adaptive-dark-mode/",
+    "created_at": "2026-11-03T21:39:05Z",
+    "points": 359,
+    "num_comments": 201,
+    "story_text": ""
+   },
+   {
+    "objectID": "50346755",
+    "title": "Show HN: HackerTV, HN's most-recommended Youtube videos as 24/7 TV channels",
+    "url": "https://hackertv.org",
+    "created_at": "2026-11-03T01:18:09Z",
+    "points": 250,
+    "num_comments": 51,
+    "story_text": "Similar to HackerTube it was built with Claude Code in a few hours."
+   },
+   {
+    "objectID": "50358702",
+    "title": "The Internals of PostgreSQL",
+    "url": "https://www.interdb.jp/pg/index.html",
+    "created_at": "2026-11-03T21:51:06Z",
+    "points": 190,
+    "num_comments": 12,
+    "story_text": ""
+   },
+   {
+    "objectID": "50355767",
+    "title": "How I use AI (Oct 2026)",
+    "url": "https://ben.stolovitz.com/posts/how-use-ai-oct-2026/",
+    "created_at": "2026-11-03T18:11:11Z",
+    "points": 116,
+    "num_comments": 102,
+    "story_text": ""
+   },
+   {
+    "objectID": "50322603",
+    "title": "We're training a Figma-fluent editing model",
+    "url": "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
+    "created_at": "2026-11-01T04:05:23Z",
+    "points": 94,
+    "num_comments": 42,
+    "story_text": ""
+   },
+   {
+    "objectID": "50358314",
+    "title": "Show HN: Kairos, Open-source risk and fraud decisioning platform",
+    "url": "https://github.com/finic-ai/kairos",
+    "created_at": "2026-11-03T21:16:48Z",
+    "points": 60,
+    "num_comments": 6,
+    "story_text": "Kairos addresses this by introducing an MCP server, so that your agent (Claude Code, Cursor, Codex, etc.) can define a decision workflow"
+   }
+  ]
+ },
+ "github": {
+  "items": [
+   {
+    "full_name": "deepseek-ai/dsh-superagent-prototype",
+    "name": "dsh-superagent-prototype",
+    "description": "Towards a More Autonomous Agent System",
+    "html_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+    "created_at": "2026-10-31T09:32:46Z",
+    "stargazers_count": 17371,
+    "forks_count": 1880,
+    "topics": []
+   },
+   {
+    "full_name": "storytold/craft-anything",
+    "name": "craft-anything",
+    "description": "Craft Anything: understand how any software works, and craft your own.",
+    "html_url": "https://github.com/storytold/craft-anything",
+    "created_at": "2026-10-31T14:50:00Z",
+    "stargazers_count": 9036,
+    "forks_count": 1497,
+    "topics": []
+   },
+   {
+    "full_name": "heydamir/unslop",
+    "name": "unslop",
+    "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+    "html_url": "https://github.com/heydamir/unslop",
+    "created_at": "2026-10-29T15:41:21Z",
+    "stargazers_count": 7690,
+    "forks_count": 385,
+    "topics": []
+   },
+   {
+    "full_name": "wangzan101/Mika",
+    "name": "Mika",
+    "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+    "html_url": "https://github.com/wangzan101/Mika",
+    "created_at": "2026-10-29T12:00:00Z",
+    "stargazers_count": 2100,
+    "forks_count": 150,
+    "topics": []
+   }
+  ]
+ },
+ "news": "<rss><channel><item><title>Anthropic speeds up Claude Code with message threads. But your token bill stays the same. - The New Stack</title><link>https://thenewstack.io/anthropic-claude-message-threads/</link><pubDate>Tue, 03 Nov 2026 13:46:14 GMT</pubDate><source url=\"x\">The New Stack</source></item><item><title>Anthropic cracks down on game cloning in Claude Code after wave of AI-built knockoffs - The Decoder</title><link>https://the-decoder.com/anthropic-cracks-down-on-game-cloning-in-claude-code-after-wave-of-ai-built-knockoffs/</link><pubDate>Tue, 03 Nov 2026 09:48:08 GMT</pubDate><source url=\"x\">The Decoder</source></item><item><title>I made Claude Code, Codex, and Antigravity build their own rivals, and one was in a different league - XDA</title><link>https://www.xda-developers.com/made-claude-code-codex-antigravity-build-own-rivals/</link><pubDate>Tue, 03 Nov 2026 11:00:20 GMT</pubDate><source url=\"x\">XDA</source></item><item><title>Codex users say OpenAI re-enabled training toggle silently - AI Weekly</title><link>https://aiweekly.co/alerts/codex-users-say-openai-re-enabled-training-toggle-silently</link><pubDate>Tue, 03 Nov 2026 18:34:24 GMT</pubDate><source url=\"x\">AI Weekly</source></item><item><title>Exclusive: Cogent Security's VR-1.1 model outscores Claude Code and Codex on vulnerability repair - SiliconANGLE</title><link>https://siliconangle.com/2026/11/03/exclusive-cogent-securitys-vr-1-1-model-outscores-claude-code-and-codex-on-vulnerability-repair/</link><pubDate>Tue, 03 Nov 2026 14:00:00 GMT</pubDate><source url=\"x\">SiliconANGLE</source></item><item><title>Accelerating engineering for the physical world - OpenAI</title><link>https://openai.com/index/accelerating-engineering-for-the-physical-world/</link><pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate><source url=\"x\">OpenAI</source></item></channel></rss>",
+ "releases": {},
+ "reddit": {}
+}

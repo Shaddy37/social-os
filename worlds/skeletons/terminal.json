@@ -1,0 +1,56 @@
+{
+  "_help": "TERMINAL. 4 to 12 rows. structure: list | tree | ranked. value = raw number (260126), display = short (260k). Logos only if the file exists in brand/assets/logos/.",
+  "world": "terminal",
+  "theme": "light",
+  "structure": "tree",
+  "motion": "typewriter",
+  "headline": "<<FILL: line 1>>\n<<FILL: line 2 with [[accent]]>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "window": {
+    "title": "shadab@build: ~/<<FILL>>",
+    "command": "<<FILL: the one command, e.g. tree ~/stack --stars>>"
+  },
+  "groups": [
+    {
+      "id": "a",
+      "name": "<<FILL>>",
+      "color": "violet",
+      "note": "<<FILL: short aside>>"
+    }
+  ],
+  "rows": [
+    {
+      "name": "<<FILL>>",
+      "group": "a",
+      "logo": "",
+      "mono": "<<FILL: 2 letters>>",
+      "path": "<<FILL: owner/repo>>",
+      "value": 0,
+      "display": "<<FILL>>",
+      "job": "<<FILL: what it does, max 34 chars>>"
+    }
+  ],
+  "result": "<<FILL: the payoff line, e.g. 2 SaaS live · 1 person · 0 cofounders>>",
+  "proof": [
+    {
+      "big": "224+",
+      "label": "tools tested on **gopickstack.com**",
+      "color": "blue"
+    },
+    {
+      "big": "50,000+",
+      "label": "posts generated on **apepublish.com**",
+      "color": "green"
+    },
+    {
+      "big": "1",
+      "label": "person on the team. **Agents type.**",
+      "color": "violet"
+    }
+  ],
+  "source": "**<<FILL: source and date>>** <<FILL>>",
+  "cta": "DM me BUILD"
+}

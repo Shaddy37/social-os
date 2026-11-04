@@ -1,0 +1,59 @@
+{
+  "_what": "Accounts to learn from. me = Shadab's own profile (his voice corpus). watch = creators whose posts work. Public profile URLs only. Never a cookie, never a login.",
+  "me": {
+    "linkedin": "https://www.linkedin.com/in/muhammad-shadab-shams-8b07132b6/",
+    "x": [
+      "ShadabLoveAi"
+    ]
+  },
+  "watch": {
+    "linkedin": [
+      {
+        "name": "Charlie Hills",
+        "url": "https://www.linkedin.com/in/charlie-hills/",
+        "why": "Shadab's favourite. Visual system, AI OS, hooks"
+      },
+      {
+        "name": "Muhammad Ayan",
+        "url": "https://www.linkedin.com/in/ai-ayan/",
+        "why": "the GIF and animation benchmark. Library posts, LAYER breakdowns"
+      },
+      {
+        "name": "Ruben Hassid",
+        "url": "https://www.linkedin.com/in/ruben-hassid/",
+        "why": "third favourite. Comment-to-access, banned-word discipline"
+      },
+      {
+        "name": "Norbert Bezzina",
+        "url": "https://www.linkedin.com/in/norbertbezzina/",
+        "why": "top-class animations"
+      },
+      {
+        "name": "alicjasmin",
+        "url": "https://www.linkedin.com/in/alicjasmin/",
+        "why": "content"
+      },
+      {
+        "name": "Maryam Asim",
+        "url": "https://www.linkedin.com/in/maryam-asim/",
+        "why": "strong visuals"
+      },
+      {
+        "name": "Awa K. Penn",
+        "url": "https://www.linkedin.com/in/awa-k-penn/",
+        "why": "visuals and GIFs"
+      },
+      {
+        "name": "Hamza Khalid",
+        "url": "https://www.linkedin.com/in/hamzakhalid431/",
+        "why": "creator Shadab follows"
+      },
+      {
+        "name": "Sana Arif",
+        "url": "https://www.linkedin.com/in/sanaarifofficial01/",
+        "why": "best personal posts, great personal visuals"
+      }
+    ],
+    "x": []
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "_what": "Machine-readable rules. scripts/check.mjs reads this. Change a rule here AND log why in brand/DESIGN.md.",
+  "banned_words": [
+    "leverage",
+    "utilize",
+    "game-changer",
+    "game changer",
+    "delve",
+    "seamless",
+    "robust",
+    "crucial",
+    "pivotal",
+    "tapestry",
+    "revolutionize",
+    "moreover",
+    "holistic",
+    "unlock",
+    "supercharge",
+    "elevate"
+  ],
+  "banned_phrases": [
+    "let's dive in",
+    "what do you think?",
+    "in today's world",
+    "the future of",
+    "in conclusion",
+    "buckle up"
+  ],
+  "banned_claims": [
+    "$2,000",
+    "200+ workflows",
+    "85% reduction",
+    "1,000+ content pieces",
+    "i know how to use ai"
+  ],
+  "banned_characters": [
+    "—",
+    "–"
+  ],
+  "free_numbers_max": 12,
+  "caption": {
+    "trailer_max_chars": 210,
+    "must_contain": [
+      "BUILD"
+    ],
+    "no_links_in_linkedin_body": true,
+    "no_hashtags_on_x": true
+  },
+  "variants_per_post": 3,
+  "banned_openers": [
+    "are you",
+    "have you ever"
+  ],
+  "banned_patterns": [
+    "\\bit'?s not [^.]{1,40}, it'?s\\b",
+    "\\bnot just [^.]{1,40}, but\\b"
+  ],
+  "freshness": {
+    "_what": "The repeat guard. world_window auto = half the number of worlds, max 10.",
+    "world_window": "auto",
+    "structure_window": 2,
+    "motion_window": 1,
+    "min_structures_per_post": 2
+  },
+  "trend": {
+    "_what": "Every post starts from data/trends.md. /idea runs the topic test; check.mjs blocks old trends.",
+    "max_age_days": 4,
+    "topic_test_min": 7
+  }
+}

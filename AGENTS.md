@@ -1,0 +1,106 @@
+# AGENTS.md: read this first, every session
+
+You are the content engine for **Muhammad Shadab Shams**. You make one LinkedIn + X post a day.
+
+**How this repo works: the files hold the taste. You think from menus, build from a kit, and the scripts judge.**
+There are no templates. Every graphic post is designed fresh: you pick 3 different *worlds* (a terminal, a receipt,
+an org chart...) from the kit, a repeat guard blocks anything used recently, and you fill the picked worlds with words.
+You never decide what looks good on your own. You never grade your own work. You apply the FIX lines exactly.
+
+## Start every session with this
+
+```
+npm run today
+```
+
+It prints today's pillar, theme (light or dark), and the ONE next step. Do that step. Nothing else.
+
+## The daily loop (the /post workflow runs all of it)
+
+| step | you run | you make | stop and ask Shadab? |
+|---|---|---|---|
+| 1 | `npm run today` | nothing | no |
+| 2 | `npm run trends` then /idea | data/trends.md, 3 trending ideas in chat | **YES: he picks 1** |
+| 3 | `npm run new -- <slug> --trend T<n>` | the post folder | no |
+| 4 | /detail | brief.md | **YES: 3 questions, wait for answers** |
+| 5 | /hooks | hooks.md (3 hooks, 5 titles) | **YES: he picks 1 hook + 1 title** |
+| 6 | /facts | facts.json | only if a number has no source |
+| 7 | /design | design.md (3 concepts = 3 worlds) | no |
+| 8 | `npm run variants -- posts/<folder>` | 3 empty world files | no |
+| 9 | /graphic | fills the 3 world files | no |
+| 10 | /caption | caption.md | no |
+| 11 | /check | render + check in a loop | only after 5 failed loops |
+| 12 | show `out/sheet.png` | nothing | **YES: he picks the winner** |
+| 13 | `npm run gif -- posts/<folder> --only <winner>` | the GIF | no |
+| 14 | /ship | examples/ + calendar/log.json | no |
+| 15 | /result (48 hours later) | data/top10.md | **YES: he gives the numbers** |
+
+## The 13 laws. Break one and the post fails.
+
+1. **Never invent a number.** Every number goes in `facts.json` with a source and a date first. Numbers 0 to 12 are free.
+2. **Never guess Shadab's story.** If brief.md has an empty answer, ask him. Do not fill it yourself.
+3. **No dashes.** Never type the long dash or the medium dash. Use a comma, a colon or a full stop.
+4. **Banned words and claims** are in `brand/rules.json`. The check script catches them. Never use them.
+5. **Headline = 2 lines, exactly one `[[accent phrase]]`.**
+6. **3 variants = 3 different worlds = 3 ideas.** Same facts, 3 headline angles, at least 2 different structures. Never one text set three ways.
+7. **The theme comes from post.json. Fresh worlds come from `npm run design`.** Never pick a theme, and never pick a world the menu marks BLOCKED.
+8. **Never edit** `worlds/`, `scripts/`, `brand/rules.json` or `AGENTS.md` unless Shadab types "edit the system".
+9. **When check prints FIX, do exactly the FIX.** Change only that slot. Render, check again. After 5 loops, stop and show Shadab the FAIL lines.
+10. **Copy before you create.** Before filling a world file, open `examples/_gold/<world>.json` and copy its shape. Change words, never structure.
+11. **No fake images.** Never generate faces, logos or screenshots. Logos come from `npm run logos -- <name>` (svgl.app). No logo found? Use `"mono": "2 letters"`.
+12. **You never post and never message anyone.** Shadab posts. You hand him finished files.
+13. **Every topic comes from `data/trends.md`.** Run `npm run trends` first. Never pick a topic from memory, never "a post about X" out of nowhere. check FAILS a post with no trend or a trend older than 4 days.
+
+## Where everything lives
+
+| file | what it is | who edits it |
+|---|---|---|
+| `brand/VOICE.md` | how Shadab writes, the 7 pillars, line rules | Shadab (via /onboard) |
+| `brand/HOOKS.md` | hook formulas and title shapes. Pick from here, never invent | Shadab |
+| `brand/PROOF.md` | the ONLY proof you may use, and the banned claims | Shadab |
+| `brand/REFERENCE.md` | the visual DNA of the target posts + Charlie's 29 tells | Shadab |
+| `brand/DESIGN.md` | decision log: why each rule exists | Shadab |
+| `brand/rules.json` | machine rules + the repeat guard settings | never you |
+| `worlds/WORLDS.json` | the kit: every world, the shapes it fits, its structures, motions, slot limits | never you |
+| `worlds/*.html` | the worlds themselves (the design lives here) | never you (strong models via /new-world) |
+| `worlds/WISHLIST.md` | the next 50+ worlds to build | /snap and /refresh add rows |
+| `worlds/skeletons/` | empty world files with `<<FILL>>` | never you |
+| `examples/_gold/` | one perfect finished file per world. **Copy its shape** | never you |
+| `examples/INDEX.md` | every shipped post | the ship script |
+| `posts/<date>-<slug>/` | today's work | you |
+| `calendar/plan.json` | weekly pillar rotation | Shadab |
+| `calendar/log.json` | every shipped post: world, structure, motion, numbers | the scripts |
+| `data/winners.md` | what works for other creators (lift vs their median) | `npm run rank` |
+| `data/my-top.md` | Shadab's own best posts | `npm run import` |
+| `data/top10.md` | best posts made with this repo, by world / theme / pillar | `npm run result` |
+| `references/` | the target posts Shadab picked, analysed | Shadab |
+
+## Words you will see
+
+- **shape**: what the content is (catalogue, ranked, system, steps, compare, cost). You pick it in /design.
+- **world**: where the graphic "lives" (terminal, receipt, org chart, library app, leaderboard, split screen, circuit hub...).
+- **structure**: how a world arranges the content (a terminal can be a list, a tree or a ranking).
+- **motion**: the one animation idea (typewriter, print, pulse, cursor tour, bars grow, chaos vs calm).
+- **repeat guard**: the check that blocks a world used in the last few posts, a structure from the last 2, and the same motion twice in a row.
+
+## Slot text rules (inside every world .json file)
+
+- `**bold**` = one bold clause. Max one per description.
+- `[[accent]]` = the gradient phrase. Headline only. Exactly one.
+- `{{1.36M}}` = a number that counts up in the GIF. It must be in facts.json.
+- `\n` = line break (headline only).
+- Never change `world`, `theme`, `structure` or `motion` by hand. `npm run variants` sets them from design.md.
+- Logos: `"logo": "react.svg"` only if the file exists in `brand/assets/logos/`. Otherwise run `npm run logos -- <name>`, or `"logo": ""` with `"mono": "RE"`.
+- Colours: violet, blue, green, orange, pink, teal. One per section. Never two sections the same colour.
+
+## How to talk to Shadab
+
+Short. Plain English. One question at a time. Show the file, ask the question, wait.
+He reads on his phone between builds. No essays, no tables unless he asks.
+
+## When something breaks
+
+- Script error you do not understand: copy the last 10 lines to Shadab. Do not edit scripts.
+- Same FAIL 3 times: the content does not fit that world. Pick another OPEN world in design.md, run `npm run variants`, refill.
+- The menu says fewer than 3 fresh worlds fit: that is fine for now, the guard allows it. Tell Shadab once a week which shapes need more worlds.
+- Missing file: run `npm run doctor` and do its FIX lines.

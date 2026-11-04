@@ -1,0 +1,156 @@
+{
+  "world": "orgchart",
+  "theme": "light",
+  "structure": "tree",
+  "motion": "pulse",
+  "headline": "My Agents and I Run\n[[2 SaaS]] on {{12}} Repos",
+  "sub": {
+    "bold": "No team. No cofounder.",
+    "rest": "Every repo and the job it does."
+  },
+  "root": {
+    "title": "Me + my agents",
+    "line": "I pick the problem. They write the code.",
+    "tiles": [
+      {
+        "logo": "claude.svg"
+      },
+      {
+        "logo": "opencode.svg"
+      },
+      {
+        "logo": "openai.svg"
+      },
+      {
+        "logo": "hermes.png"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "title": "The agents",
+      "color": "violet",
+      "chipKey": "USED",
+      "chip": "daily, on all 3 products",
+      "items": [
+        {
+          "name": "Hermes Agent",
+          "stars": "260k",
+          "job": "Learns my setup the longer it runs",
+          "logo": "hermes.png"
+        },
+        {
+          "name": "OpenCode",
+          "stars": "224k",
+          "job": "Open source agent, any model",
+          "logo": "opencode.svg"
+        },
+        {
+          "name": "Claude Code",
+          "stars": "154k",
+          "job": "Reads the repo, ships the change",
+          "logo": "claude.svg"
+        },
+        {
+          "name": "Codex",
+          "stars": "133k",
+          "job": "OpenAI's terminal agent, in Rust",
+          "logo": "openai.svg"
+        }
+      ],
+      "big": "1",
+      "label": "person on the team"
+    },
+    {
+      "title": "The stack",
+      "color": "blue",
+      "chipKey": "RUNS",
+      "chip": "all of GoPickStack",
+      "items": [
+        {
+          "name": "TanStack Start",
+          "stars": "15.3k",
+          "job": "The full-stack framework",
+          "logo": "tanstack.svg"
+        },
+        {
+          "name": "React",
+          "stars": "252k",
+          "job": "The UI layer, React 19",
+          "logo": "react.svg"
+        },
+        {
+          "name": "Tailwind CSS",
+          "stars": "98.1k",
+          "job": "Styling in the markup, v4",
+          "logo": "tailwind.svg"
+        },
+        {
+          "name": "Wrangler",
+          "stars": "4.7k",
+          "job": "Deploys to Cloudflare Workers",
+          "logo": "workers.svg"
+        }
+      ],
+      "big": "224+",
+      "label": "tools tested on **gopickstack.com**"
+    },
+    {
+      "title": "Data, MCP, video",
+      "color": "green",
+      "chipKey": "RUNS",
+      "chip": "ApePublish + my reels",
+      "items": [
+        {
+          "name": "Supabase",
+          "stars": "114k",
+          "job": "The Postgres database",
+          "logo": "supabase.svg"
+        },
+        {
+          "name": "Supabase MCP",
+          "stars": "3.0k",
+          "job": "Agents read the DB, I OK writes",
+          "logo": "supabase.svg"
+        },
+        {
+          "name": "GitHub MCP",
+          "stars": "34.2k",
+          "job": "Agents read all 3 of my repos",
+          "logo": "github.svg"
+        },
+        {
+          "name": "Remotion",
+          "stars": "70.4k",
+          "job": "Renders my 1080x1920 reels",
+          "logo": "remotion.svg"
+        }
+      ],
+      "big": "50,000+",
+      "label": "posts generated on **apepublish.com**"
+    }
+  ],
+  "share": {
+    "label": "STARS BETWEEN THE 12",
+    "total": "{{1.36M}} ★",
+    "parts": [
+      {
+        "label": "Agents",
+        "value": 771780,
+        "display": "772k"
+      },
+      {
+        "label": "Stack",
+        "value": 369929,
+        "display": "370k"
+      },
+      {
+        "label": "Data, MCP, video",
+        "value": 222005,
+        "display": "222k"
+      }
+    ]
+  },
+  "source": "**★ = GitHub stars, read 03/11/2026.** Every repo here is one I actually ship with. Find each by its name on GitHub.",
+  "cta": "DM me BUILD"
+}

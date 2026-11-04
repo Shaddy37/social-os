@@ -1,0 +1,80 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<!-- CIRCUIT: modeled on the graphic Charlie Hills made for Shadab. A central hub, 4 or 6 coloured cards wired to it
+     with circuit traces, mono command chips in every row, a pixel-invader motif, a "save the map" footer bar.
+     structures: six (3 + hub + 3) | four (2 + hub + 2). motion: pulse-type (a pulse runs to each card, its rows type in). -->
+<style>
+body { --cv: #F5F3FC; --cgrid: rgba(109,40,217,0.06); --ccard: #FFFFFF; --cink: #0B1220; --cbody: #343D52; --cmut: #6B6585; }
+body.dark { --cv: #120A24; --cgrid: rgba(167,139,250,0.075); --ccard: #1A1033; --cink: #F3F0FF; --cbody: #D9D3EE; --cmut: #A79FC4; }
+#stage { background-color: var(--cv); background-image: linear-gradient(var(--cgrid) 1px, transparent 1px), linear-gradient(90deg, var(--cgrid) 1px, transparent 1px); background-size: 30px 30px; }
+#orb { display: none; }
+#burst { position: absolute; right: 52px; top: 40px; width: 118px; height: 118px; }
+.eyebrow { position: absolute; left: 44px; top: 40px; display: flex; align-items: center; gap: 10px; font-family: "JetBrains Mono"; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; color: var(--cmut); white-space: nowrap; }
+.eyebrow i { width: 9px; height: 9px; border-radius: 50%; background: var(--g2); display: block; }
+#h { position: absolute; left: 44px; right: 200px; top: 66px; } #h h1 { color: var(--cink); }
+#h .s2 { margin-top: 14px; font-size: 21px; font-weight: 500; color: var(--cmut); white-space: nowrap; } #h .s2 b { color: var(--cink); }
+.card { position: absolute; background: var(--ccard); border: 1.5px solid; border-radius: 16px; padding: 40px 16px 10px; display: flex; flex-direction: column; justify-content: space-evenly; }
+.tab { position: absolute; left: 14px; top: -1px; transform: translateY(-50%); display: flex; align-items: center; gap: 7px; font-family: "JetBrains Mono"; font-size: 12px; font-weight: 800; letter-spacing: 0.1em; color: #0B1220; padding: 5px 10px; border-radius: 7px; white-space: nowrap; }
+.tab svg { width: 15px; height: 11px; }
+.row { display: flex; gap: 10px; align-items: flex-start; }
+.chip { font-family: "JetBrains Mono"; font-size: var(--chipfs, 12.5px); font-weight: 700; padding: 3px 7px; border-radius: 5px; white-space: nowrap; flex: 0 0 auto; margin-top: 1px; }
+.rt { font-size: var(--rowfs, 15.5px); line-height: 1.32; color: var(--cbody); font-weight: 500; } .rt b { color: var(--cink); }
+#hub { position: absolute; left: 70px; right: 70px; border-radius: 18px; padding: 28px 30px 20px 128px; background: var(--ccard); border: 2px solid transparent; background-clip: padding-box; }
+#hubring { position: absolute; left: 68px; right: 68px; border-radius: 20px; background: linear-gradient(90deg, var(--g1), var(--g2), var(--g3)); }
+#hub .tab { background: linear-gradient(90deg, #A78BFA, #E879F9); }
+#hub .inv { position: absolute; left: 30px; top: 50%; transform: translateY(-50%); width: 72px; height: 52px; }
+#hub .ht { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; color: var(--cink); } #hub .hl { font-size: 17px; color: var(--cbody); font-weight: 600; margin-top: 4px; }
+#hub .hs { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(167,139,250,0.3); font-size: 16px; color: var(--cbody); font-weight: 500; } #hub .hs b { color: var(--cink); }
+svg#traces { position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; }
+.pulse { position: absolute; width: 12px; height: 12px; border-radius: 50%; transform: translate(-50%, -50%); opacity: 0; }
+#bar { position: absolute; left: 32px; right: 32px; top: 1248px; height: 74px; border-radius: 16px; background: linear-gradient(90deg, #6D28D9, #9333EA 55%, #C026D3); display: flex; align-items: center; padding: 0 16px 0 22px; gap: 14px; }
+#bar .inv { width: 40px; height: 29px; } #bar .bt { font-size: 26px; font-weight: 700; letter-spacing: 0.02em; color: #fff; }
+#bar .me { margin-left: auto; display: flex; align-items: center; gap: 12px; background: rgba(255,255,255,0.14); border-radius: 12px; padding: 6px 14px 6px 6px; }
+#bar .me img { width: 44px; height: 44px; border-radius: 10px; object-fit: cover; } #bar .me .n { color: #fff; font-weight: 700; font-size: 17px; } #bar .me .hd { font-family: "JetBrains Mono"; font-size: 12px; color: rgba(255,255,255,0.8); }
+</style></head><body>
+<div id="stage"><div id="orb"></div>
+  <svg id="burst" viewBox="-60 -60 120 120"></svg>
+  <div class="eyebrow" id="eb"><i></i><span></span></div>
+  <div id="h"></div><svg id="traces"></svg><div id="hubring"></div><div id="hub"></div><div id="cards"></div><div id="pulses"></div>
+  <div id="bar"></div>
+</div>
+<script src="lib.js"></script>
+<script>
+const { S, PAL, esc, md, headline, tick, ease, smooth, A, col, dark } = L;
+const C = n => (PAL[n] || PAL.violet)[dark ? "dark" : "light"];
+const INV = c => `<svg viewBox="0 0 11 8" shape-rendering="crispEdges">${["00100000100","00010001000","00111111100","01101110110","11111111111","10111111101","10100000101","00011011000"].map((r, y) => [...r].map((b, x) => b === "1" ? `<rect x="${x}" y="${y}" width="1" height="1" fill="${c}"/>` : "").join("")).join("")}</svg>`;
+document.getElementById("burst").innerHTML = `<defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#E879F9"/></linearGradient></defs>` + Array.from({ length: 16 }, (_, i) => { const a = i * Math.PI / 8; return `<line x1="${(14 * Math.cos(a)).toFixed(1)}" y1="${(14 * Math.sin(a)).toFixed(1)}" x2="${(54 * Math.cos(a)).toFixed(1)}" y2="${(54 * Math.sin(a)).toFixed(1)}" stroke="url(#bg)" stroke-width="9" stroke-linecap="round"/>`; }).join("");
+document.querySelector("#eb span").textContent = S.eyebrow || "";
+document.getElementById("h").innerHTML = `<h1 data-slot="headline">${headline(S.headline)}</h1><div class="s2" data-fit data-slot="sub"><b>${md(S.sub && S.sub.bold)}</b> ${md(S.sub && S.sub.rest)}</div>`;
+const four = S.structure === "four"; if (four) { document.body.style.setProperty("--rowfs", "18px"); document.body.style.setProperty("--chipfs", "14px"); } const cards = (S.cards || []).slice(0, four ? 4 : 6); const perRow = four ? 2 : 3;
+const GAP = 16, X0 = 32, W = (1080 - 2 * X0 - (perRow - 1) * GAP) / perRow;
+const TOP = 270, CH = 340, HUBY = TOP + CH + 52, HUBH = 160, BOT = HUBY + HUBH + 50;
+document.getElementById("cards").innerHTML = cards.map((c, i) => { const r = Math.floor(i / perRow), k = i % perRow; const cc = C(c.color);
+  return `<div class="card" id="c${i}" style="left:${X0 + k * (W + GAP)}px;top:${r ? BOT : TOP}px;width:${W}px;height:${CH}px;border-color:${cc}88">
+  <div class="tab" style="background:${cc}">${INV("#0B1220")}${esc(c.tag)}</div>
+  ${(c.rows || []).slice(0, 4).map((x, j) => `<div class="row" id="r${i}_${j}"><span class="chip" style="color:${cc};background:${cc}1F;border:1px solid ${cc}55">${esc(x.chip)}</span><span class="rt" data-maxlines="2" data-slot="cards[${i}].rows[${j}].text">${md(x.text)}</span></div>`).join("")}</div>`; }).join("");
+const H = S.hub || {};
+document.getElementById("hubring").style.cssText += `top:${HUBY - 2}px;height:${HUBH + 4}px`;
+const hub = document.getElementById("hub"); hub.style.top = HUBY + "px"; hub.style.height = HUBH + "px";
+hub.innerHTML = `<div class="tab">${INV("#0B1220")}${esc(H.tag || "THE HARNESS")}</div><div class="inv">${INV(dark ? "#C4B5FD" : "#7C3AED")}</div><div class="ht">${md(H.title)}</div><div class="hl" data-fit data-slot="hub.line">${md(H.line)}</div><div class="hs" data-maxlines="2" data-slot="hub.stat">${md(H.stat)}</div>`;
+document.getElementById("bar").innerHTML = `<div class="inv">${INV("#FFFFFF")}</div><div class="bt">${esc(S.cta || "SAVE THE MAP")}</div><div class="me"><img src="${A}headshot.jpg"><div><div class="n">${esc(S.name || "Shadab Shams")}</div><div class="hd">${esc(S.handle || "@shadabshams · GoPickStack")}</div></div></div>`;
+// circuit traces: card edge -> elbow -> hub port
+const hubL = 70, hubR = 1010, hubW = hubR - hubL; const paths = [];
+cards.forEach((c, i) => { const r = Math.floor(i / perRow), k = i % perRow; const cx = X0 + k * (W + GAP) + W / 2; const port = hubL + hubW * (k + 1) / (perRow + 1) + (k - (perRow - 1) / 2) * 30;
+  const y1 = r ? BOT : TOP + CH, y2 = r ? HUBY + HUBH : HUBY, mid = r ? y2 + 22 : y1 + 26;
+  paths.push({ i, d: `M${cx} ${y1} V${mid} H${port} V${y2}`, pts: [[cx, y1], [cx, mid], [port, mid], [port, y2]], col: C(c.color) }); });
+document.getElementById("traces").innerHTML = paths.map(p => `<path d="${p.d}" stroke="${p.col}" stroke-width="2.2" fill="none" opacity="0.75"/><circle cx="${p.pts[0][0]}" cy="${p.pts[0][1]}" r="4" fill="${p.col}"/><circle cx="${p.pts[3][0]}" cy="${p.pts[3][1]}" r="4" fill="${p.col}"/>`).join("");
+document.getElementById("pulses").innerHTML = paths.map(p => `<div class="pulse" id="p${p.i}" style="background:${p.col};box-shadow:0 0 0 4px ${p.col}44, 0 0 14px 4px ${p.col}"></div>`).join("");
+const along = (pts, k) => { const seg = pts.slice(1).map((q, i) => Math.hypot(q[0] - pts[i][0], q[1] - pts[i][1])); let s = k * seg.reduce((a, b) => a + b, 0);
+  for (let i = 0; i < seg.length; i++) { if (s <= seg[i] || i === seg.length - 1) { const f = seg[i] ? Math.min(1, s / seg[i]) : 1; return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f]; } s -= seg[i]; } };
+const T0 = 0.6, CARD = four ? 1.3 : 0.95, PUL = 0.45, ROW = 0.11;
+window.DURATION = 10;
+window.at = t => { tick(ease(t / 0.9)); const fade = 1 - smooth((t - 9.55) / 0.4);
+  paths.forEach(p => { const s = T0 + p.i * CARD; const k = (t - s) / PUL; const el = document.getElementById("p" + p.i);
+    if (k >= 0 && k <= 1) { const pt = along([...p.pts].reverse(), smooth(k)); el.style.left = pt[0] + "px"; el.style.top = pt[1] + "px"; el.style.opacity = 1; } else el.style.opacity = 0;
+    const card = document.getElementById("c" + p.i); const on = Math.max(0, Math.min(smooth((t - s - PUL + 0.1) / 0.2), 1 - smooth((t - s - PUL - 0.7) / 0.4)));
+    card.style.boxShadow = on > 0.01 ? `0 0 0 ${(2 * on).toFixed(2)}px ${p.col}, 0 0 ${(28 * on).toFixed(1)}px ${(4 * on).toFixed(1)}px ${p.col}55` : "none";
+    for (let j = 0; j < 4; j++) { const row = document.getElementById(`r${p.i}_${j}`); if (!row) continue; const v = smooth((t - s - PUL - j * ROW) / 0.16) * fade; row.style.opacity = v.toFixed(3); row.style.transform = `translateY(${(5 * (1 - v)).toFixed(2)}px)`; } });
+  const hk = 0.5 + 0.5 * Math.sin(t * Math.PI * 0.8); document.getElementById("hubring").style.boxShadow = `0 0 ${(18 + 14 * hk).toFixed(1)}px ${(2 + 3 * hk).toFixed(1)}px rgba(167,139,250,${dark ? 0.35 : 0.25})`;
+};
+window.FINAL = Math.min(9.2, T0 + cards.length * CARD + 1.0); window.at(0);
+</script></body></html>

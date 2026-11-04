@@ -1,0 +1,25 @@
+# DESIGN.md: the decision log
+
+Every rule has a reason. When a rule changes, add a dated line here AND change brand/rules.json or the world.
+Newest first.
+
+| date | decision | why |
+|---|---|---|
+| 2026-11-04 | World 7: circuit (six, four), modeled on the graphic Charlie made for Shadab | Shadab: "the style here is Charlie Hills that he made for me" |
+| 2026-11-04 | World factory: npm run new-world + npm run test-world, WISHLIST.md with 50+ worlds | Shadab wants 500+ looks without rebuilding the OS. Worlds are added one file at a time by a strong model |
+| 2026-11-04 | No templates. A world kit (6 worlds, several structures each) + a design step + a repeat guard | Shadab: fixed templates make the feed repeat every few days |
+| 2026-11-04 | Added worlds: terminal (list/tree/ranked), receipt, split | the first 3 surprise worlds for catalogue, cost and compare posts |
+| 2026-11-04 | Logos from svgl.app (free API), GitHub avatar as fallback | Shadab's pick; V3 had letters instead of real logos |
+| 2026-11-04 | Calm motion only, GIF under 5 MB, split jiggle at 8 steps a second | Shadab: the first 12-repos GIF lagged; keep the V1 to V4 feel, never overdo it |
+| 2026-11-03 | Each variant gets its own headline angle; check fails identical headlines | Charlie's tell 28: 3 variants = 3 ideas, not one text set three ways |
+| 2026-11-03 | No ↻ loop arrow on graphics | tell 12 |
+| 2026-11-03 | Post daily on LinkedIn + X, alternating light and dark; 3 variants per post | Shadab liked both themes; alternating keeps the feed fresh and gives C1 a second image |
+| 2026-11-03 | Replaces the old "never light" rule | Shadab now wants light AND dark. Light must stay crisp: near-black ink, saturated borders, never pastel text |
+| 2026-11-03 | Accent = violet → magenta → orange gradient on ONE phrase | Shadab uses purple, wanted gradients; Charlie's r14 uses the same warm gradient. Never purple-to-blue (tell 5) |
+| 2026-11-03 | Orange on navy dropped as the main accent | Shadab: "orange looks very bad on the navy" |
+| 2026-11-03 | Fonts: Space Grotesk + JetBrains Mono only | tell 6; mono only for typed strings (tell 8) |
+| 2026-11-03 | Star-count pills and section tints allowed | logged exception to tell 3: they carry real data, the reference posts use them |
+| 2026-11-03 | GIF at 25 fps, even frames, no scale transforms | 15 fps with uneven delays felt laggy; scale made text shimmer |
+| 2026-11-03 | Templates are HTML filled from JSON, rendered by Playwright | a weak model can fill JSON reliably; it cannot design reliably |
+| 2026-11-03 | The model never judges; check.mjs prints PASS/FAIL + FIX | Flash agrees with itself. Scripts do not |
+| 2026-11-04 | Every topic comes from `npm run trends`; /idea topic test 7/10; check fails a post with no trend or one older than 4 days | Shadab: "best trending topics always". His 4 biggest posts (79k, 72k, 53k, 51k) were all Claude Code in March 2026, at the peak of that wave. Documents kept going May to July and flopped, so timing on a hot topic was the lever, not format |

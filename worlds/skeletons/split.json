@@ -1,0 +1,49 @@
+{
+  "_help": "SPLIT. Left = the belief / the old way (6 to 10 tiles, they jiggle). Right = what really happened (3 to 5 rows, calm, ticks). No numbers on the left unless they are in facts.json.",
+  "world": "split",
+  "theme": "light",
+  "structure": "compare",
+  "motion": "chaos-calm",
+  "headline": "<<FILL: line 1>>\n<<FILL: line 2 with [[accent]]>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "left": {
+    "tag": "<<FILL: e.g. THE PLAN>>",
+    "label": "<<FILL: the belief, max 28 chars>>",
+    "color": "pink",
+    "tiles": [
+      {
+        "name": "<<FILL>>",
+        "note": "<<FILL>>"
+      }
+    ],
+    "caption": "<<FILL: one line with **bold**>>"
+  },
+  "right": {
+    "tag": "<<FILL: e.g. WHAT I HAD>>",
+    "label": "<<FILL: max 28 chars>>",
+    "color": "violet",
+    "title": "<<FILL: window title, e.g. ~/stack/agents>>",
+    "rows": [
+      {
+        "name": "<<FILL>>",
+        "logo": "",
+        "mono": "<<FILL>>",
+        "display": "<<FILL>>",
+        "job": "<<FILL: max 30 chars>>"
+      }
+    ],
+    "stackLabel": "THE STACK THEY RUN",
+    "stack": [
+      {
+        "logo": "react.svg"
+      }
+    ],
+    "caption": "<<FILL: one line with **bold**>>"
+  },
+  "verdict": "<<FILL: one line under both sides, max 60 chars, with **bold**>>",
+  "source": "**<<FILL: source and date>>** <<FILL>>",
+  "cta": "DM me BUILD"
+}

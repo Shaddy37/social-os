@@ -1,0 +1,33 @@
+{
+  "name": "linkedin-os",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "description": "Shadab's AI OS for LinkedIn + X. Files hold the taste, the model fills slots, scripts judge.",
+  "scripts": {
+    "setup": "npm install && npx playwright install chromium && node scripts/doctor.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "today": "node scripts/today.mjs",
+    "trends": "node scripts/trends.mjs",
+    "new": "node scripts/new-post.mjs",
+    "render": "node scripts/render.mjs",
+    "gif": "node scripts/render.mjs --gif",
+    "check": "node scripts/check.mjs",
+    "ship": "node scripts/ship.mjs",
+    "result": "node scripts/log-result.mjs",
+    "import": "node scripts/import-linkedin.mjs",
+    "scrape": "node scripts/scrape.mjs",
+    "rank": "node scripts/rank.mjs",
+    "design": "node scripts/design.mjs",
+    "variants": "node scripts/variants.mjs",
+    "logos": "node scripts/logos.mjs",
+    "new-world": "node scripts/new-world.mjs",
+    "test-world": "node scripts/test-world.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

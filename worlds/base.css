@@ -1,0 +1,26 @@
+/* templates/base.css: the house look. Flash never edits this file. Values come from brand/REFERENCE.md. */
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap");
+:root { --canvas:#F4F5F9; --grid:rgba(11,18,32,0.05); --ink:#0B1220; --body:#343D52; --muted:#687187; --line:#E1E4EE; --win:#FFFFFF; --side:#F8F9FC; --card:#FFFFFF; --strip:#0B1220; --stripText:#D7DCEA; --rail:#C9CFDD; --g1:#6D28D9; --g2:#C026D3; --g3:#EA580C; }
+body.dark { --canvas:#0B1220; --grid:rgba(238,242,249,0.04); --ink:#EEF2F9; --body:#C9D3E4; --muted:#93A0B8; --line:#1E2B45; --win:#111A2E; --side:#0E1627; --card:#16203A; --strip:#080E1A; --stripText:#C9D3E4; --rail:#2A3A5C; --g1:#A78BFA; --g2:#E879F9; --g3:#FF8A50; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; }
+body { font-family: "Space Grotesk", sans-serif; color: var(--ink); background: var(--canvas); letter-spacing: -0.005em; -webkit-font-smoothing: antialiased; }
+.mono, code { font-family: "JetBrains Mono", monospace; }
+#stage { position: relative; width: 1080px; height: 1350px; overflow: hidden; background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 27px 27px; background-position: -1px -1px; }
+#orb { position: absolute; right: -170px; top: -210px; width: 560px; height: 560px; border-radius: 50%; background: conic-gradient(from 200deg, var(--g1), var(--g2), var(--g3), var(--g1)); filter: blur(70px); opacity: 0.22; }
+body.dark #orb { opacity: 0.16; }
+header { position: absolute; left: 44px; right: 44px; top: 50px; }
+h1 { font-weight: 700; font-size: 68px; line-height: 1.02; letter-spacing: -0.035em; }
+.grad { background: linear-gradient(90deg, var(--g1) 0%, var(--g2) 52%, var(--g3) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: 4px; }
+.sub { margin-top: 22px; display: flex; align-items: center; gap: 14px; font-size: 21px; color: var(--muted); font-weight: 500; letter-spacing: -0.01em; white-space: nowrap; }
+.sub b { color: var(--ink); font-weight: 700; }
+.sub .bar { width: 1px; height: 26px; background: var(--line); margin: 0 4px; }
+.me { display: flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 700; white-space: nowrap; }
+.me img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; }
+.logo { width: 38px; height: 38px; border-radius: 10px; background: #FFFFFF; display: grid; place-items: center; border: 1px solid rgba(11,18,32,0.08); flex: 0 0 38px; }
+.logo img { width: 22px; height: 22px; } .logo .m { font-weight: 700; font-size: 15px; letter-spacing: -0.02em; color: #0B1220; }
+.lab { font-family: "JetBrains Mono", monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted); }
+.star { font-family: "JetBrains Mono", monospace; font-size: 12px; font-weight: 700; color: #7A4B00; background: #FFF1C2; border-radius: 999px; padding: 3px 8px; white-space: nowrap; }
+body.dark .star { color: #FFD66B; background: #2A2410; }
+.cta { border-radius: 999px; padding: 13px 24px; font-size: 17px; font-weight: 700; color: #fff; background: linear-gradient(90deg, #6D28D9, #C026D3 55%, #EA580C); white-space: nowrap; }
+b { font-weight: 700; color: var(--ink); }
