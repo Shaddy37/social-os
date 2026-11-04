@@ -1,0 +1,141 @@
+{
+  "_what": "Every DM the OS writes for Shadab. scripts/dm.mjs picks a version, fills it, logs it in data/dm-log.csv. Shadab pastes and sends. The OS never sends anything (AGENTS law 12). Decided Nov 4 night with option C: teach in public, sell behind the profile (brand/POSITIONING.md).",
+  "links": {
+    "newsletter": null,
+    "_newsletter": "Shadab's Substack. ASK HIM for the link, then put it here. Until then dm.mjs refuses newsletter messages.",
+    "waitlist": "https://apepublish.com",
+    "blog": "https://aifloxium.online",
+    "apply": "https://forms.clickup.com/9018822343/f/8ct0kp7-2758/EVL1LX83ZQOUBYJJSN",
+    "_apply": "The Work With Me form (SaaS build or AI consultancy). Featured section on LinkedIn. Applications land in ClickUp: Work With Me: Applications."
+  },
+  "limits": {
+    "new_dms_per_day": 20,
+    "follow_up_after_days": 3,
+    "max_follow_ups": 1,
+    "regular_after_comments": 3
+  },
+  "rules": [
+    "Shadab sends every DM himself. The OS writes it, he pastes it.",
+    "No link in a first message, unless they asked for the thing (trigger, waitlist, newsletter).",
+    "Never pitch first. No price, no offer, until they told you what they are building.",
+    "At most 20 new DMs a day. Reply to every reply within 24 hours.",
+    "Never the same version to the same person twice. dm.mjs rotates for you.",
+    "One follow up after 3 quiet days. Then stop. Silence is an answer.",
+    "Same voice as the posts: short lines, first person, no dashes, no banned words (brand/rules.json)."
+  ],
+  "placeholders": {
+    "{first}": "their first name",
+    "{post}": "the post name (post.json name, or the folder slug in words)",
+    "{word}": "the trigger word they commented",
+    "{gives}": "what the trigger gives (post.json trigger.gives)",
+    "{gift}": "the link, or the text of the trigger file (post.json trigger.link or trigger.file)",
+    "{about}": "what their comment or message was about, in a few words (--about)",
+    "{waitlist}": "links.waitlist",
+    "{newsletter}": "links.newsletter",
+    "{apply}": "links.apply, the Work With Me form"
+  },
+  "situations": {
+    "trigger": {
+      "when": "They commented the post's trigger word (post.json trigger.word), for example BUILD.",
+      "goal": "Deliver the thing fast, then ask one real question.",
+      "link_ok": true,
+      "versions": [
+        "Hey {first}, thanks for the {word} 🙌\n\nHere it is, {gives}:\n\n{gift}\n\nQuick question: what are you building with AI right now?",
+        "{first}, here you go: {gives}.\n\n{gift}\n\nIf you try it, tell me what you changed. I read every reply.",
+        "Hey {first}! Sending it over: {gives}.\n\n{gift}\n\nCurious, which part will you use first?",
+        "Here's the {word} file, {first}:\n\n{gift}\n\nWhat's the one thing you want to ship this month?"
+      ]
+    },
+    "comment": {
+      "when": "They left a real comment on a post (not the trigger word).",
+      "goal": "Say thanks like a person, start a conversation. No link, no pitch.",
+      "versions": [
+        "Hey {first}, saw your comment on my {post} post. Really appreciate it.\n\nWhat are you building at the moment?",
+        "{first}, your point about {about} is spot on. Thanks for adding it under the {post} post.\n\nAre you using AI agents in your own work yet?",
+        "Hey {first}, thanks for the comment on the {post} post. Glad it was useful.\n\nWhat should I break down next?"
+      ]
+    },
+    "viewer": {
+      "when": "They viewed his profile (LinkedIn shows who). Charlie's rule: DM profile viewers.",
+      "goal": "Warm hello, one question. Never mention a sale.",
+      "versions": [
+        "Hey {first}, saw you stopped by my profile. Thanks for checking it out.\n\nAre you building something with AI right now?",
+        "{first}, thanks for the profile visit! I post one breakdown a day on how I build with AI.\n\nWhat brought you over?",
+        "Hey {first}, noticed you checked out my profile. Always good to meet people building with AI.\n\nWhat are you working on?"
+      ]
+    },
+    "connect": {
+      "when": "A new connection (he accepted theirs, or they accepted his).",
+      "goal": "Welcome them, say what they will get, ask one question.",
+      "versions": [
+        "Thanks for connecting, {first}! I post one AI breakdown a day: the tools, the setups and what they really cost.\n\nWhat are you working on these days?",
+        "Hey {first}, good to be connected.\n\nAre you building with AI yourself, or still exploring?",
+        "{first}, thanks for the connect. I break down how I really build with AI, every day.\n\nAnything you want me to cover?"
+      ]
+    },
+    "regular": {
+      "when": "Someone who commented 3 or more times (dm.mjs due lists them).",
+      "goal": "Thank a fan by name. Ask what they want next. Fans become buyers later, never push it.",
+      "versions": [
+        "Hey {first}, I keep seeing your comments on my posts. Genuinely appreciate it.\n\nWhat are you building? I like knowing who I'm writing for.",
+        "{first}, you've been showing up in my comments a lot lately. Thank you, it really helps.\n\nWhat should I break down next for you?",
+        "Hey {first}, quick thank you for the steady support on my posts.\n\nIf there's a tool or setup you want me to break down, tell me and I'll do it."
+      ]
+    },
+    "hire": {
+      "when": "They ask him to build something, ask for help on a project, or ask his price.",
+      "goal": "Understand the project first. No price and no offer in this message. When they describe it, send the form: npm run dm -- apply \"<name>\".",
+      "versions": [
+        "Hey {first}, thanks for reaching out. Happy to look at it.\n\n3 quick questions so I don't waste your time:\n1. What are you building?\n2. Where is it stuck right now?\n3. When do you need it live?",
+        "{first}, appreciate you asking. I only take on a few hands-on builds, so I like to understand the project first.\n\nWhat are you building, who is it for, and what's your timeline?",
+        "Hey {first}! Tell me a bit more:\n1. What's the project?\n2. What have you tried so far?\n3. What would done look like for you?\n\nThen I'll tell you honestly if I'm the right fit."
+      ]
+    },
+    "waitlist": {
+      "when": "They ask about ApePublish, or want to try it.",
+      "goal": "Give the waitlist link, learn what they would use it for. Never say it is live.",
+      "link_ok": true,
+      "versions": [
+        "Hey {first}, ApePublish is waitlist only for now. You can grab a spot here: {waitlist}\n\nWhat would you use it for? It helps me decide what to ship first.",
+        "{first}, thanks for asking about ApePublish! It's not open yet, but the waitlist is: {waitlist}\n\nOnce you're on it, you hear first when it opens.",
+        "Hey {first}, the waitlist is here: {waitlist}\n\nWhat's your biggest content headache right now?"
+      ]
+    },
+    "newsletter": {
+      "when": "They want more, ask where to learn, or ask for the long version.",
+      "goal": "Give the newsletter link. One line, no hard sell.",
+      "link_ok": true,
+      "versions": [
+        "Hey {first}, the long versions go out in my newsletter: {newsletter}\n\nIt's free. Hit reply on any issue, I read them all.",
+        "{first}, if you want the deeper breakdowns, they're in my newsletter: {newsletter}",
+        "Hey {first}, good question. I go deeper on this in my newsletter: {newsletter}\n\nWhat part do you want me to cover first?"
+      ]
+    },
+    "followup": {
+      "when": "No reply 3 days after a DM. Once only (dm.mjs due tells you who).",
+      "goal": "A light nudge. No guilt, no pitch.",
+      "versions": [
+        "Hey {first}, just floating this back up in case it got buried. No pressure at all.",
+        "{first}, no worries if you're busy. If it's ever useful, I'm here.",
+        "Hey {first}, quick check in: did you get a chance to try {gives}?"
+      ]
+    },
+    "apply": {
+      "when": "They told you what they are building (or what AI should fix) and it sounds like a real project. Or they asked how to start working with Shadab.",
+      "goal": "Send the form. One line on what happens next. Still no price.",
+      "link_ok": true,
+      "versions": [
+        "This sounds like a good fit, {first}. Here's the short form I use for every project, it takes 2 minutes:\n{apply}\n\nOnce it's in, I'll read it and reply to you myself.",
+        "{first}, easiest next step is this 2 minute form: {apply}\n\nPick SaaS build or AI consultancy, tell me the basics, and I'll come back with an honest yes or no.",
+        "Love it, {first}. Fill this in when you have 2 minutes: {apply}\n\nIt helps me come back with something real instead of a generic pitch."
+      ]
+    }
+  },
+  "reply_guide": [
+    "They replied. Read their words and the history (dm.mjs who). Write ONE reply yourself, 2 to 5 short lines, in Shadab's voice (brand/VOICE.md).",
+    "Answer what they asked first. Then one question back.",
+    "If they told you what they are building and it needs hands-on help: send the form (npm run dm -- apply \"<name>\"). The offers are in brand/POSITIONING.md (SaaS build, AI consultancy). Never a price in chat unless Shadab already gave one for this person.",
+    "If AI is the wrong tool for their problem, say so straight.",
+    "Show Shadab the reply. Log it with: npm run dm -- log \"<name>\" --situation reply"
+  ]
+}
