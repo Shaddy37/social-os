@@ -1,27 +1,38 @@
 {
-  "_help": "PIPELINE. 3 to 5 stages in order. A stage is EITHER kicker + title + line (+ up to 9 chips, numbered: true to number them) OR kicker + question + branch {a, b} (each: tag, title, line). structure branch shows the 2 outcomes as cards, linear shows them as chips. Copy examples/_gold/pipeline.json.",
+  "_help": "PIPELINE, packed. io = what goes in, the one command, what comes out. 3 to 5 stages. Each stage: kicker, title, line (2 lines max) AND detail on the right: items (tiles: t + d, cols 2 or 3, numbered: true to number them) OR chips OR (question + branch {a, b}). works = where it works (chips + one note, `code` allowed). Up to 2 proof numbers. Copy examples/_gold/pipeline.json. Fill EVERY slot: an empty slot leaves an empty-looking graphic (Shadab rejected that, Nov 4).",
   "world": "pipeline",
   "theme": "<<FILL: from post.json>>",
-  "structure": "<<FILL: from design.md>>",
+  "structure": "<<FILL: branch or linear>>",
   "motion": "focus-walk",
   "headline": "<<FILL: line 1>>\n<<FILL: line 2 with [[accent]]>>",
   "sub": {
     "bold": "<<FILL>>",
     "rest": "<<FILL>>"
   },
+  "io": {
+    "in": "<<FILL: what goes in>>",
+    "cmd": "<<FILL: the one command>>",
+    "out": "<<FILL: what comes out>>"
+  },
   "stages": [
     {
       "kicker": "STEP 1 · <<FILL>>",
       "title": "<<FILL>>",
-      "line": "<<FILL: one line with **bold**>>",
-      "chips": [
-        "<<FILL>>"
-      ],
-      "color": "violet"
+      "line": "<<FILL: with **bold**>>",
+      "color": "pink",
+      "cols": 3,
+      "items": [
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>"
+        }
+      ]
     },
     {
       "kicker": "STEP 2 · <<FILL>>",
       "question": "<<FILL: the decision>>",
+      "line": "<<FILL>>",
+      "color": "green",
       "branch": {
         "a": {
           "tag": "YES",
@@ -33,12 +44,16 @@
           "title": "<<FILL>>",
           "line": "<<FILL>>"
         }
-      },
-      "color": "green"
+      }
     }
   ],
-  "resultLabel": "THE RESULT",
-  "result": "<<FILL: the payoff, with **bold**>>",
+  "works": {
+    "label": "WORKS ON",
+    "chips": [
+      "<<FILL>>"
+    ],
+    "note": "<<FILL>>"
+  },
   "proof": [
     {
       "big": "<<FILL>>",
@@ -46,6 +61,6 @@
       "color": "violet"
     }
   ],
-  "source": "**<<FILL: proof or credit, said like a person. e.g. Every repo here is one I ship with. NEVER dates, stars read, GitHub API, mock, session, README>>** <<FILL: optional, or delete>>",
+  "source": "**<<FILL: proof or credit, said like a person. NEVER dates, stars read, GitHub API, mock, session, README>>** <<FILL: optional>>",
   "cta": "DM me BUILD"
 }

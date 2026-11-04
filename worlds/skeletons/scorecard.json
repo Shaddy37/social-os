@@ -1,5 +1,5 @@
 {
-  "_help": "SCORECARD. A vs B, tale of the tape. 4 to 8 rows. Each row: label (CAPS), a, b, win = \"a\", \"b\" or \"tie\". The tally and the WINNER stamp count themselves from win, never type a score. Every number in a or b must be in facts.json. Copy examples/_gold/scorecard.json.",
+  "_help": "SCORECARD. A vs B, packed. Corners: name, by, line (what it is), install (the real install command), chips (where it runs). 5 to 8 rows: label (CAPS), note (why it matters), a, b, win = a/b/tie, and av + bv (raw numbers) on numeric rows so the bars grow. 2 to 3 judges: who should pick which, the last one is MY CALL with me: true. The tally and stamp count themselves. Every number must be in facts.json. Fill EVERY slot: an empty slot leaves an empty-looking graphic (Shadab rejected that, Nov 4).",
   "world": "scorecard",
   "theme": "<<FILL: from post.json>>",
   "structure": "tape",
@@ -15,7 +15,12 @@
     "by": "by **<<FILL>>**",
     "logo": "",
     "mono": "<<FILL: 2 letters>>",
-    "color": "orange"
+    "color": "orange",
+    "line": "<<FILL: what it is, max 46>>",
+    "install": "<<FILL: real install command>>",
+    "chips": [
+      "<<FILL: where it runs>>"
+    ]
   },
   "b": {
     "tag": "BLUE CORNER",
@@ -23,19 +28,42 @@
     "by": "by **<<FILL>>**",
     "logo": "",
     "mono": "<<FILL: 2 letters>>",
-    "color": "blue"
+    "color": "blue",
+    "line": "<<FILL: what it is, max 46>>",
+    "install": "<<FILL: real install command>>",
+    "chips": [
+      "<<FILL: where it runs>>"
+    ]
   },
   "rows": [
     {
       "label": "<<FILL: CAPS>>",
+      "note": "<<FILL: why it matters>>",
       "a": "<<FILL>>",
       "b": "<<FILL>>",
+      "av": 0,
+      "bv": 0,
       "win": "<<FILL: a, b or tie>>"
     }
   ],
   "tally_label": "ROUNDS WON",
   "stamp": "WINNER",
-  "verdict": "<<FILL: one line, max 60 chars, with **bold**>>",
-  "source": "**<<FILL: proof or credit, said like a person. e.g. Every repo here is one I ship with. NEVER dates, stars read, GitHub API, mock, session, README>>** <<FILL: optional, or delete>>",
+  "judges": [
+    {
+      "kicker": "PICK <<FILL: A>> IF",
+      "text": "<<FILL>>"
+    },
+    {
+      "kicker": "PICK <<FILL: B>> IF",
+      "text": "<<FILL>>"
+    },
+    {
+      "kicker": "MY CALL",
+      "me": true,
+      "color": "violet",
+      "text": "<<FILL>>"
+    }
+  ],
+  "source": "**<<FILL: proof or credit, said like a person. NEVER dates, stars read, GitHub API, mock, session, README>>** <<FILL: optional>>",
   "cta": "DM me BUILD"
 }

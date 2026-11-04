@@ -1,0 +1,44 @@
+{
+  "_help": "DIFF. A code review. 3 to 8 lines: ctx (a grey line) or a pair old -> new (red line, then the green line that replaces it). **bold** highlights the changed words. comments: 0 to 2, after = the index in lines it answers. merge = the payoff box. structure unified (one column) or split (old left, new right). Copy examples/_gold/diff.json. Fill EVERY slot: an empty slot leaves an empty-looking graphic (Shadab rejected that, Nov 4).",
+  "world": "diff",
+  "theme": "<<FILL: from post.json>>",
+  "structure": "<<FILL: unified or split>>",
+  "motion": "line-by-line",
+  "headline": "<<FILL: line 1>>\n<<FILL: line 2 with [[accent]]>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "file": {
+    "name": "<<FILL: file.md>>"
+  },
+  "hunk": "<<FILL: what changed, in words>>",
+  "lines": [
+    {
+      "ctx": "<<FILL>>"
+    },
+    {
+      "old": "<<FILL: the old way>>",
+      "new": "<<FILL: the new way, **bold** the change>>"
+    }
+  ],
+  "comments": [
+    {
+      "after": 1,
+      "text": "<<FILL>>"
+    }
+  ],
+  "status": {
+    "open": "Open",
+    "done": "Merged"
+  },
+  "merge": {
+    "title": "<<FILL>>",
+    "line": "<<FILL>>",
+    "button": "Merge",
+    "done": "Merged"
+  },
+  "verdict": "<<FILL: one line, max 60, with **bold**>>",
+  "source": "**<<FILL: proof or credit, said like a person. NEVER dates, stars read, GitHub API, mock, session, README>>** <<FILL: optional>>",
+  "cta": "DM me BUILD"
+}

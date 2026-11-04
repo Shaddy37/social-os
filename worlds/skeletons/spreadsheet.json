@@ -1,0 +1,47 @@
+{
+  "_help": "SPREADSHEET. 4 to 10 rows: name, logo or mono, agent (column C chip), display (as shown, e.g. $20), value (the raw number, for bars and sorting), note, color. total = the bottom row: label, a real formula, value, note. structure totals (your order) or ranked (sorted by value, medals on the top 3). Copy examples/_gold/spreadsheet.json. Fill EVERY slot: an empty slot leaves an empty-looking graphic (Shadab rejected that, Nov 4).",
+  "world": "spreadsheet",
+  "theme": "<<FILL: from post.json>>",
+  "structure": "<<FILL: totals or ranked>>",
+  "motion": "calc",
+  "headline": "<<FILL: line 1>>\n<<FILL: line 2 with [[accent]]>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "window": {
+    "title": "<<FILL: file name>>",
+    "share": "Share",
+    "tabs": [
+      "<<FILL>>"
+    ]
+  },
+  "columns": [
+    "#",
+    "<<FILL>>",
+    "<<FILL>>",
+    "<<FILL>>",
+    "<<FILL>>"
+  ],
+  "rows": [
+    {
+      "name": "<<FILL>>",
+      "logo": "",
+      "mono": "<<FILL: 2 letters>>",
+      "agent": "<<FILL>>",
+      "display": "<<FILL>>",
+      "value": 0,
+      "note": "<<FILL>>",
+      "color": "violet"
+    }
+  ],
+  "total": {
+    "label": "<<FILL: CAPS>>",
+    "formula": "<<FILL: =SUM(D2:D9)>>",
+    "value": "<<FILL>>",
+    "note": "<<FILL>>"
+  },
+  "verdict": "<<FILL: one line, max 60, with **bold**>>",
+  "source": "**<<FILL: proof or credit, said like a person. NEVER dates, stars read, GitHub API, mock, session, README>>** <<FILL: optional>>",
+  "cta": "DM me BUILD"
+}
