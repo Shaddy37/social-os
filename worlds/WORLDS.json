@@ -407,5 +407,144 @@
       "reveal.after.label": 10,
       "reveal.after.note": 34
     }
+  },
+  "scorecard": {
+    "label": "Boxing scorecard",
+    "look": "a tale of the tape: two corners, stat rows with the winner lit, the rounds tally counts itself, a WINNER stamp lands",
+    "inspired_by": "fight posters; A vs B and model vs model posts",
+    "shapes": [
+      "compare"
+    ],
+    "structures": [
+      "tape"
+    ],
+    "motions": [
+      "stamp"
+    ],
+    "limits": {
+      "headline_line": 26,
+      "sub.bold": 40,
+      "sub.rest": 30,
+      "a.tag": 14,
+      "a.name": 16,
+      "a.by": 24,
+      "b.tag": 14,
+      "b.name": 16,
+      "b.by": 24,
+      "rows": [
+        4,
+        8
+      ],
+      "rows[].label": 18,
+      "rows[].a": 14,
+      "rows[].b": 14,
+      "tally_label": 16,
+      "stamp": 10,
+      "verdict": 60,
+      "source": 100,
+      "cta": 20
+    }
+  },
+  "finder": {
+    "label": "Finder window",
+    "look": "a macOS Finder list view: coloured tag folders open one by one, rows slide out, a selection walks the list and settles on the hero row",
+    "inspired_by": "r04 Charlie Hills (27 Things to Install)",
+    "shapes": [
+      "catalogue",
+      "system"
+    ],
+    "structures": [
+      "tree"
+    ],
+    "motions": [
+      "expand"
+    ],
+    "limits": {
+      "headline_line": 26,
+      "sub.bold": 40,
+      "sub.rest": 30,
+      "window.title": 20,
+      "window.search": 18,
+      "groups": [
+        2,
+        5
+      ],
+      "groups[].name": 14,
+      "groups[].note": 18,
+      "rows": [
+        6,
+        12
+      ],
+      "rows[].name": 15,
+      "rows[].job": 32,
+      "rows[].display": 6,
+      "rows[].used": 16,
+      "sidebar.proof": [
+        0,
+        3
+      ],
+      "sidebar.proof[].big": 8,
+      "sidebar.proof[].label": 40,
+      "status": 70,
+      "source": 100,
+      "cta": 20,
+      "sidebar.favorites": [
+        0,
+        4
+      ],
+      "sidebar.favorites[]": 18
+    },
+    "refs": {
+      "selected": "rows[].name"
+    }
+  },
+  "pipeline": {
+    "label": "Pipeline",
+    "look": "numbered stages on a rail, a focus dot walks down and each stage lights up; one stage can branch into two outcomes; a result strip with proof closes it",
+    "inspired_by": "r07 Charlie Hills x Zapier",
+    "shapes": [
+      "steps",
+      "system"
+    ],
+    "structures": [
+      "branch",
+      "linear"
+    ],
+    "motions": [
+      "focus-walk"
+    ],
+    "limits": {
+      "headline_line": 26,
+      "sub.bold": 40,
+      "sub.rest": 30,
+      "stages": [
+        3,
+        5
+      ],
+      "stages[].kicker": 20,
+      "stages[].title": 30,
+      "stages[].question": 30,
+      "stages[].line": 56,
+      "stages[].chips": [
+        0,
+        9
+      ],
+      "stages[].chips[]": 18,
+      "stages[].branch.a.tag": 12,
+      "stages[].branch.a.title": 22,
+      "stages[].branch.a.line": 34,
+      "stages[].branch.b.tag": 12,
+      "stages[].branch.b.title": 22,
+      "stages[].branch.b.line": 34,
+      "result": 44,
+      "proof": [
+        0,
+        3
+      ],
+      "proof[].big": 7,
+      "proof[].label": 24,
+      "source": 100,
+      "cta": 20
+    }
   }
 }
