@@ -228,6 +228,78 @@
       "means": "main language: claude-code / codex",
       "source": "https://api.github.com/repos/anthropics/claude-code and /openai/codex",
       "date": "2026-11-04"
+    },
+    {
+      "value": "16.4k (16,384)",
+      "means": "anthropics/claude-code open issues",
+      "source": "https://api.github.com/repos/anthropics/claude-code",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "26.3k (26,344)",
+      "means": "openai/codex open issues",
+      "source": "https://api.github.com/repos/openai/codex",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "curl -fsSL claude.ai/install.sh | bash",
+      "means": "Claude Code recommended install (npm is deprecated)",
+      "source": "https://github.com/anthropics/claude-code#get-started",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "curl -fsSL chatgpt.com/codex/install.sh | sh",
+      "means": "Codex CLI install",
+      "source": "https://github.com/openai/codex#quickstart",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "$10",
+      "means": "GitHub Copilot Pro, per month",
+      "source": "https://github.com/features/copilot/plans",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "$39",
+      "means": "GitHub Copilot Pro+, per month (premium models incl. Opus)",
+      "source": "https://github.com/features/copilot/plans",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "$20",
+      "means": "Claude Pro billed monthly ($17 annual), includes Claude Code; ChatGPT Plus per month, includes Codex",
+      "source": "https://claude.com/pricing and https://learn.chatgpt.com/docs/pricing",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "$30",
+      "means": "Cursor Premium per month (third-party models billed at API list price)",
+      "source": "https://cursor.com/pricing",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "$100",
+      "means": "Claude Max (5x Pro usage); ChatGPT Pro first tier",
+      "source": "https://claude.com/pricing and https://learn.chatgpt.com/docs/pricing",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "$200",
+      "means": "Claude Ultra (10x weekly Pro usage, no 5-hour limit)",
+      "source": "https://claude.com/pricing",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "$500",
+      "means": "ChatGPT Pro top tier (Pro plans: $100, $200, $500)",
+      "source": "https://learn.chatgpt.com/docs/pricing",
+      "date": "2026-11-04"
+    },
+    {
+      "value": "CC BY 4.0",
+      "means": "unslop license",
+      "source": "https://github.com/heydamir/unslop#license",
+      "date": "2026-11-04"
     }
   ]
 }
