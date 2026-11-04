@@ -37,7 +37,7 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
 | 14 | /ship | examples/ + calendar/log.json | no |
 | 15 | /result (48 hours later) | data/top10.md | **YES: he gives the numbers** |
 
-## The 21 laws. Break one and the post fails.
+## The 23 laws. Break one and the post fails.
 
 1. **Never invent a number.** Every number goes in `facts.json` with a source and a date first. Numbers 0 to 12 are free.
 2. **Never guess Shadab's story.** If brief.md has an empty answer, ask him. Do not fill it yourself.
@@ -54,12 +54,14 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
 13. **Every topic comes from `data/trends.md`.** Run `npm run trends` first. Never pick a topic from memory, never "a post about X" out of nowhere. check FAILS a post with no trend or a trend older than 4 days.
 14. **A graphic talks like a person.** No meta words on a graphic, ever: "stars read", dates, "GitHub API", "mock", "session", "README", "as the docs list them", "illustration". Shadab calls that slop. Sources and dates live in facts.json only. The footer line is proof in his voice ("Every repo here is one I actually ship with.") or a credit ("Free skill by Damir Sokolovsky."). check FAILS meta words.
 15. **Two comments on every post, and you hand Shadab both in chat.** C1 = "Here's the link 👇" with the full https:// link and how to use it (or, on a trigger post, the comment trigger with `out/trigger.jpg`). C2 = the repost ask with `out/repost.jpg`. C3 is optional. Never leave the link only in a file.
-16. **Every LinkedIn post ships 5 things:** the LinkedIn post, `## X post` (under 250 characters; add a `## X thread` when the topic needs steps), a PROPER `## Facebook` post (500 to 1,800 characters, plain words, 3 numbered points, a question; shape in brand/VOICE.md) with its image `out/facebook.png` (`npm run render -- posts/<folder> --only <winner> --facebook`), the 2 comments, and `## DM`. Credit the maker of any tool by name, and on X by their real handle (their GitHub profile lists it).
+16. **Every LinkedIn post ships 4 things:** the LinkedIn post, `## X post` (under 250 characters; add a `## X thread` when the topic needs steps), the 2 comments, and `## DM`. **Facebook is ON HOLD** (Shadab, Nov 4 evening: "keep fb on hold dont get confuse"): no Facebook post, no facebook.png, until he says it is back (the parked gold: examples/_gold/facebook-on-hold.md). Credit the maker of any tool by name, and on X by their real handle.
 17. **Read `brand/REJECTED.md` before every graphic and every caption.** Each entry is a real "no" from Shadab. Never bring one back. When he rejects something new, add the entry there first, then fix the post.
 18. **After any system edit, run `npm run selftest`.** It must print ALL PASS before anything is pushed. It proves check.mjs and the sticker laws still catch every rejection. A FAIL means the edit weakened a judge: undo it.
 19. **Growth first.** Before /idea, /hooks and /caption read `brand/WINNERS.md` (what got HIS reach) and `brand/GROWTH.md` (how LinkedIn and X rank in 2026). Every post uses one of his 4 formulas (W1 insider news, W2 using it wrong, W3 free resource, W4 money). Never a post about himself with no news or lesson. Never a post about LinkedIn writing. `brand/SLOP.md` explains every AI tell check fails.
 20. **Simple topics, plain words.** Pick topics anyone in the world understands in 5 seconds: a free thing, a price, a ban, a famous company or person, a habit. A hard topic is allowed only when you can say what changes for a normal person in one plain line. LinkedIn lines 1 to 3, the Facebook hook, the X hook and every graphic headline use zero tech words (`brand/rules.json` plain_words; check fails them). Run `.agents/skills/plain-words` in /idea, /hooks and /caption. The Nov 4 message-threads demo broke this and Shadab called it the worst post he had seen (REJECTED 15).
 21. **Brain writes missions, you run them.** If `setup/missions/` has a mission that `setup/missions/DONE.md` does not list, do it first, step by step, stopping at every STOP. Skills live in `.agents/skills/` (which step uses which: `.agents/skills/README.md`). Skills are tools inside the /post steps, never a way around them: /post, /caption and check.mjs always win. Interview answers live in `brand/INTERVIEW.md`, never only in a chat.
+22. **References first. Worlds only when Shadab says.** /design lists approved templates, then studied references that fit (`npm run design` is references-first; `--worlds` only on his word). Make "my version" of a reference: take its SHAPE, fill it with his idea, topic, example and result, never its words (`references/templates/README.md`, `brand/CHARLIE.md`). Read `brand/TASTE.md` before every graphic. A template becomes reusable only after his yes (`npm run ref -- yes`), and a world only when he asks (`npm run ref -- world`).
+23. **References are never lost.** Every style he pastes is saved the same day with /ref: the file, his words, a card, an INDEX row. Every yes and no goes in `references/TASTE-LOG.md`. Month end: /review, then `brand/TASTE.md` learns.
 
 ## Where everything lives
 
@@ -86,6 +88,10 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
 | `references/` | the target posts Shadab picked, analysed. `references/COMMENTS.md` = what top creators post under their posts | Shadab |
 | `stickers/` | the comment images (repost, comment trigger, follow) + `COPY.md`, the lines that go with them | `npm run sticker` |
 | `references/comments/` | the approved comment images + Shadab's reference. `INDEX.md` says why each one works | Shadab approves, /sticker adds |
+| `references/INDEX.md` + `cards/` | every reference he liked, his words, and the recipe for his version | `npm run ref` |
+| `references/templates/` | his "my version" templates (game 1). TEMPLATES.json = the list | strong models via `npm run ref -- make` |
+| `brand/TASTE.md` | what he likes and hates, with proof. /review updates it monthly | /review |
+| `brand/CHARLIE.md` | what we learned from Charlie Hills and where the OS does it | Brain |
 | `brand/REJECTED.md` | everything Shadab already said no to, in his words, and the rule that replaced it | add an entry on every new "no" |
 
 ## Words you will see

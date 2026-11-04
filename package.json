@@ -24,7 +24,9 @@
     "new-world": "node scripts/new-world.mjs",
     "test-world": "node scripts/test-world.mjs",
     "sticker": "node scripts/sticker.mjs",
-    "selftest": "node scripts/selftest.mjs"
+    "selftest": "node scripts/selftest.mjs",
+    "ref": "node scripts/ref.mjs",
+    "review": "node scripts/ref.mjs month"
   },
   "dependencies": {
     "playwright": "^1.48.0"

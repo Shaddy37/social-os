@@ -22,11 +22,5 @@ C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg): <<FILL: one bonu
 ## X post
 <<FILL: ONE post under 250 characters. Line 1 = the hook in lowercase. Credit the maker by @handle. Link last. No hashtags.>>
 
-## Facebook
-<<FILL: a PROPER Facebook post, 500 to 1,800 characters, attach out/facebook.png. Copy ## Facebook in examples/_gold/caption.md line by line:
-line 1 = the hook in plain words (no tech words, a stranger gets it in 5 seconds), line 2 = the twist. Then what it is in everyday words,
-"Here's what it does, in plain words:" + 3 numbered points, the honest line, your proof (GoPickStack and ApePublish),
-"Full breakdown in the image 👇 Links in the first comment.", "Want something built with AI? DM me BUILD.", then ONE specific question.>>
-
 ## DM
 <<FILL: the reply when someone sends BUILD. Copy ## DM from examples/_gold/caption.md and change only the line that names the post.>>

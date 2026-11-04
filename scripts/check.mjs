@@ -1,10 +1,10 @@
 // scripts/check.mjs: the judge. Flash never grades its own work. This does.
 // Usage: npm run check -- posts/<folder>
 // Every FAIL prints a FIX line. Apply the FIX exactly, render again, check again. Repeat until READY.
-import fs from "fs"; import path from "path"; import { P, readJSON, kit, guard } from "./lib/common.mjs";
+import fs from "fs"; import path from "path"; import { P, readJSON, kit, guard, refKit, isRef, goldOf } from "./lib/common.mjs";
 const dir = process.argv[2];
 if (!dir || !fs.existsSync(dir)) { console.log("FAIL  give a post folder: npm run check -- posts/<folder>"); process.exit(1); }
-const R = readJSON(P("brand/rules.json")); const K = kit(); const G = guard(path.basename(path.resolve(dir)));
+const R = readJSON(P("brand/rules.json")); const K = kit(); const T = refKit(); const G = guard(path.basename(path.resolve(dir))); // T = reference templates (references/templates/TEMPLATES.json)
 let pass = 0, fail = 0;
 const ok = m => { pass++; console.log("  PASS  " + m); };
 const bad = (m, fix) => { fail++; console.log("  FAIL  " + m); if (fix) console.log("        FIX  " + fix); };
@@ -49,7 +49,9 @@ const words = (s, where) => { const low = clean(s).toLowerCase();
 const meta = (s, where) => { const low = clean(s).toLowerCase(); // Shadab's rule (Nov 4): a graphic never explains where its numbers came from
   (R.banned_on_graphic || []).forEach(p => { const m = low.match(new RegExp(p, "i")); if (m) bad(`${where} says "${m[0].trim()}" on the graphic`, "no meta words on a graphic (stars read, dates, GitHub API, mock, session, README). Say it like a person or cut it. Sources live in facts.json"); });
   if (/\b\d{1,2}[\/.]\d{1,2}[\/.]\d{2,4}\b/.test(low)) bad(`${where} has a date on the graphic`, "cut the date. Dates live in facts.json, never on the image"); };
-const numbers = (s, where) => tokens(s).forEach(t => { const n = norm(t); if (/^\d+$/.test(n) && +n <= R.free_numbers_max) return; if (!allowed.has(n)) bad(`${where} has the number "${t}" with no source`, `add "${t}" to facts.json with source and date, or remove it`); });
+const URL_RE = /(?:https?:\/\/|www\.)\S+|\b[a-z0-9-]+\.(?:com|ai|io|dev|org|net|online|app|co)\/\S*/gi; // numbers inside a link are not claims
+const xLen = s => s.replace(URL_RE, "x".repeat(23)).length; // X counts every link as 23 characters
+const numbers = (s, where) => tokens(s.replace(URL_RE, " ")).forEach(t => { const n = norm(t); if (/^\d+$/.test(n) && +n <= R.free_numbers_max) return; if (!allowed.has(n)) bad(`${where} has the number "${t}" with no source`, `add "${t}" to facts.json with source and date, or remove it`); });
 // path walker for limits: "cards[].name", "columns[].items", "receipt.meta[]"
 function walk(obj, p) { let cur = [["", obj]];
   for (const part of p.split(".")) { const arr = part.endsWith("[]"), key = arr ? part.slice(0, -2) : part, next = [];
@@ -69,25 +71,27 @@ if (format === "graphic") {
   const picks = design ? [...design.split("## Menu")[0].matchAll(/^([ABC]):\s*world=(\S+)\s+structure=(\S+)\s+motion=(\S+)/gm)].map(m => ({ world: m[2], structure: m[3], motion: m[4] })) : [];
   if (!design) bad("no design.md", `run: npm run design -- ${dir} --shape <shape>`);
   else { if (design.split("## Menu")[0].includes("<<FILL")) bad("design.md still has <<FILL>>", "write the one-second read, the hero and one 'why' line per concept"); else ok("design brief written");
-    if (picks.length < 3) bad(`design.md has ${picks.length} concepts (need A, B, C)`, `run: npm run design -- ${dir} --force`); }
+    const todo = [...design.split("## Menu")[0].matchAll(/^([ABC]):\s*make=(\S+)/gm)]; todo.forEach(m => bad(`concept ${m[1]}: reference ${m[2]} has no template yet`, `npm run ref -- make ${m[2]} <short-name>, finish it, then write ${m[1]}: world=ref-${m[2]}-<short-name> structure=<s> motion=<m>`));
+    if (picks.length < 3 && !todo.length) bad(`design.md has ${picks.length} concepts (need A, B, C)`, `run: npm run design -- ${dir} --force`); }
   console.log("\nvariants");
   if (slots.length < R.variants_per_post) bad(`${slots.length} variants (need ${R.variants_per_post})`, `run: npm run variants -- ${dir}`); else ok(`${slots.length} variants`);
-  if (new Set(slots.map(x => x.world)).size < slots.length) bad("two variants use the same world", "3 variants = 3 different worlds. Change one pick in design.md, then npm run variants");
-  else if (slots.length) ok("every variant is a different world");
+  if (new Set(slots.map(x => x.world)).size < slots.length) bad("two variants use the same layout", "3 variants = 3 different templates or worlds. Change one pick in design.md, then npm run variants");
+  else if (slots.length) ok("every variant is a different layout");
   const heads = slots.map(x => clean(x.S.headline || "").toLowerCase().replace(/\s+/g, " ").trim());
   if (new Set(heads).size < heads.length) bad("two variants have the same headline (tell 28: 3 variants = 3 ideas)", "give each world its own angle on the same facts"); else if (heads.length) ok("3 different headline angles");
   const structs = new Set(slots.map(x => x.S.structure).filter(Boolean)); if (slots.length && structs.size < G.minStructures) bad(`only ${structs.size} structure across the variants`, `use at least ${G.minStructures} different structures (see the menu in design.md)`);
   // the repeat guard (against the last shipped posts)
   console.log("\nrepeat guard");
   const fresh = id => !G.blockedWorlds.has(id); let guardFails = 0;
-  for (const x of slots) { const fitsOpen = Object.keys(K).filter(id => fresh(id) && (K[id].shapes || []).some(s => (K[x.world] || { shapes: [] }).shapes.includes(s)));
-    if (G.blockedWorlds.has(x.world)) { if (fitsOpen.length >= 3) { guardFails++; bad(`world "${x.world}" was used in the last ${G.worldWindow} graphic posts`, `pick another world in design.md. Fresh options: ${fitsOpen.join(", ")}`); } else warn(`world "${x.world}" is recent, allowed because fewer than 3 fresh worlds fit`); }
+  for (const x of slots) { const fitsOpen = Object.keys(K).filter(id => fresh(id) && (K[id].shapes || []).some(s => (K[x.world] || T[x.world] || { shapes: [] }).shapes.includes(s)));
+    if (G.blockedWorlds.has(x.world)) { if (!isRef(x.world) && fitsOpen.length >= 3) { guardFails++; bad(`world "${x.world}" was used in the last ${G.worldWindow} graphic posts`, `pick another world in design.md. Fresh options: ${fitsOpen.join(", ")}`); } else warn(`world "${x.world}" is recent, allowed because fewer than 3 fresh worlds fit`); }
     if (x.S.structure && G.blockedStructures.has(x.S.structure) && (K[x.world] || { structures: [] }).structures.some(s => !G.blockedStructures.has(s))) { guardFails++; bad(`${x.world}: structure "${x.S.structure}" was used in the last ${G.structureWindow} posts`, `use another structure of ${x.world}: ${K[x.world].structures.filter(s => !G.blockedStructures.has(s)).join(", ")}`); } }
   if (!guardFails) ok(`fresh: no world from the last ${G.worldWindow} posts, no structure from the last ${G.structureWindow}`);
   for (const p of picks) if (!slots.some(x => x.world === p.world)) bad(`design.md picks ${p.world} but there is no ${p.world}.json`, `run: npm run variants -- ${dir}`);
-  for (const x of slots) { const W = K[x.world]; const S = x.S; console.log(`\n${x.f}  (${x.world} · ${S.structure || "?"} · ${S.motion || "?"})`);
-    if (!W) { bad(`unknown world "${x.world}"`, `use one of: ${Object.keys(K).join(", ")}`); continue; }
-    if (JSON.stringify(S).includes("<<FILL")) bad("still has <<FILL>> placeholders", "replace every <<FILL ...>> with real words. Copy the shape of examples/_gold/" + x.world + ".json");
+  for (const x of slots) { const W = K[x.world] || T[x.world]; const S = x.S; console.log(`\n${x.f}  (${x.world} · ${S.structure || "?"} · ${S.motion || "?"})`);
+    if (!W) { bad(`unknown world or template "${x.world}"`, `templates: ${Object.keys(T).join(", ") || "none yet (npm run ref -- make)"} · worlds (only when Shadab asks): ${Object.keys(K).join(", ")}`); continue; }
+    if (isRef(x.world) && W.status !== "approved") warn(`${x.world} is Shadab's new "my version": he has not said yes to it yet. Show it to him with the sheet`);
+    if (JSON.stringify(S).includes("<<FILL")) bad("still has <<FILL>> placeholders", "replace every <<FILL ...>> with real words. Copy the shape of " + goldOf(x.world));
     if (S.structure && !W.structures.includes(S.structure)) bad(`structure "${S.structure}" does not exist in ${x.world}`, `use: ${W.structures.join(", ")}`);
     if (S.motion && !W.motions.includes(S.motion)) bad(`motion "${S.motion}" does not exist in ${x.world}`, `use: ${W.motions.join(", ")}`);
     if (post.theme && S.theme !== post.theme) bad(`theme is "${S.theme}" but today is "${post.theme}"`, `set "theme": "${post.theme}"`); else ok(`theme ${S.theme}`);
@@ -127,9 +131,10 @@ else { const sec = {}; let cur = null; cap.split("\n").forEach(l => { const m = 
     if (/\*\*|^#/m.test(li)) bad("markdown in the LinkedIn copy", "plain text only, no ** and no #");
     if (/hard sell/i.test(post.pillar || "")) { const wc = li.split(/\s+/).filter(Boolean).length; if (wc > 150) bad(`Hard Sell is ${wc} words (max 150)`, "cut to 150 words: who it is for, what I build, one proof, DM me BUILD"); }
     const b = fail; words(li, "LinkedIn"); numbers(li, "LinkedIn"); if (fail === b) ok("LinkedIn words, dashes and numbers clean"); }
-  if (xpost) { const xm = R.caption.x_post_max_chars || 250; if (xpost.length > xm) bad(`X post is ${xpost.length} characters (max ${xm})`, "cut words until it fits"); if (/#\w/.test(xpost)) bad("hashtag on X", "remove hashtags"); { const j = jar(xpost.split("\n")[0]); if (j.length) bad(`jargon in the X hook: ${j.join(", ")}`, PWFIX); }
+  if (xpost) { const xm = R.caption.x_post_max_chars || 250; if (xLen(xpost) > xm) bad(`X post is ${xLen(xpost)} characters, links count 23 (max ${xm})`, "cut words until it fits"); if (/#\w/.test(xpost)) bad("hashtag on X", "remove hashtags"); { const j = jar(xpost.split("\n")[0]); if (j.length) bad(`jargon in the X hook: ${j.join(", ")}`, PWFIX); }
     const b = fail; words(xpost, "X post"); numbers(xpost, "X post"); if (fail === b) ok(`X post clean (${xpost.length} chars)`); }
-  if (!fb) bad("no ## Facebook section", "every LinkedIn post ships a proper Facebook post too: see /caption, Facebook");
+  if (R.caption.facebook?.on_hold) { if (fb) warn("Facebook is ON HOLD (Shadab, Nov 4: \"keep fb on hold\"). Delete the ## Facebook section"); else ok("Facebook is on hold: no Facebook post needed"); }
+  else if (!fb) bad("no ## Facebook section", "every LinkedIn post ships a proper Facebook post too: see /caption, Facebook");
   else { const F = R.caption.facebook || {}; const fmin = F.min_chars || 500, fmax = F.max_chars || 1800, fhook = F.hook_max_chars || 150; const fl = fb.split("\n").filter(l => l.trim());
     if (fb.length < fmin) bad(`Facebook post is ${fb.length} characters (min ${fmin})`, "write a proper Facebook post: the hook, what changed in plain words, 3 numbered points, your proof, the question. Not a teaser");
     if (fb.length > fmax) bad(`Facebook post is ${fb.length} characters (max ${fmax})`, "cut words until it fits");
@@ -159,7 +164,7 @@ if (li) { const lines = li.split("\n").map(l => l.trim()).filter(Boolean); const
    [format !== "graphic" || named >= 3, `only ${named} items from the graphic are named in the caption`, "name at least 3 tools/items from the graphic"],
    [/^P\.S\..*\?\s*$/m.test(li), "no P.S. question", "end with: P.S. <one specific question>?"],
    [/DM me BUILD/.test(li), "no DM me BUILD", "add: Want one built for your team? DM me BUILD."],
-   [(xpost && xpost.length <= (R.caption.x_post_max_chars || 250)) || (xt.length >= 3 && xt.length <= 8), xpost ? "X post too long" : `X thread has ${xt.length} tweets`, "write ## X post under 250 characters"]].forEach(([p, why, fix]) => { if (p) score += 10; else lost.push(`-10  ${why}.  FIX ${fix}`); }); }
+   [(xpost && xLen(xpost) <= (R.caption.x_post_max_chars || 250)) || (xt.length >= 3 && xt.length <= 8), xpost ? "X post too long" : `X thread has ${xt.length} tweets`, "write ## X post under 250 characters"]].forEach(([p, why, fix]) => { if (p) score += 10; else lost.push(`-10  ${why}.  FIX ${fix}`); }); }
 console.log(`\nSCORE ${score}/100${lost.length ? "\n" + lost.map(l => "  " + l).join("\n") : ""}`);
 if (score < 80) { fail++; console.log("  FAIL  score under 80\n        FIX  apply the score FIX lines above"); }
 console.log(`\n${pass} passed, ${fail} failed`);

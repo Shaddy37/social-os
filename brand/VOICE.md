@@ -70,7 +70,7 @@ The creator blend that makes this sound like him:
 3 to 8 tweets. Raw and technical. Lowercase is fine. One point and one number per tweet.
 Tweet 1 = the claim with the biggest number. Last tweet = proof + "dm me BUILD". No hashtags, no links in tweet 1.
 
-## Facebook shape (a proper post, never a teaser)
+## Facebook shape (ON HOLD since Nov 4 evening: do not write it until Shadab says)
 
 ```
 <the hook in plain words: a famous name, a free thing, a price or a number> <1 emoji max>

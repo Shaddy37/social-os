@@ -1,7 +1,8 @@
 // scripts/render.mjs: turns every slots file in a post folder into a PNG (and a GIF with --gif).
 // Usage: npm run render -- posts/<folder> [--only library] [--theme dark]   (--theme on the other theme writes library-dark.png for comment C1)
 //        npm run gif -- posts/<folder> --only <winner>
-//        npm run render -- posts/<folder> --only <winner> --facebook   (also writes out/facebook.png, the PNG for the Facebook post)
+//        npm run render -- posts/<folder> --only <winner> --facebook   (also writes out/facebook.png. Facebook is ON HOLD since Nov 4: only when Shadab turns it back on)
+// Slots files with "world": "ref-..." render a template from references/templates/ (the reference game).
 // You never edit this file. If it fails, copy the error to Shadab.
 import { chromium } from "playwright";
 import fs from "fs"; import path from "path"; import { fileURLToPath, pathToFileURL } from "url"; import { execFileSync } from "child_process";
@@ -21,9 +22,10 @@ async function open(slots, scale) {
   const page = await browser.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: scale });
   const theme = opt("theme") || slots.theme || "light";
   if (fontFix) await page.route(/^https?:/, r => r.abort()); // local fonts given: skip the web so nothing hangs
-  const post = path.relative(path.join(ROOT, "worlds"), path.resolve(dir)).split(path.sep).join("/") + "/"; // worlds can load images from the post folder (e.g. before.png)
+  const id = slots.world || slots.template; // ref-* = a "my version" template in references/templates/, anything else = a world in worlds/
+  const tpl = /^ref-/.test(id) ? path.join(ROOT, "references", "templates", id + ".html") : path.join(ROOT, "worlds", id + ".html"); if (!fs.existsSync(tpl)) throw new Error("no world or template called " + id);
+  const post = path.relative(path.dirname(tpl), path.resolve(dir)).split(path.sep).join("/") + "/"; // worlds and templates can load images from the post folder (e.g. before.png)
   await page.addInitScript(([s, th, po]) => { window.SLOTS = s; window.THEME = th; window.POST = po; }, [slots, theme, post]);
-  const tpl = path.join(ROOT, "worlds", (slots.world || slots.template) + ".html"); if (!fs.existsSync(tpl)) throw new Error("no world called " + (slots.world || slots.template));
   await page.goto(pathToFileURL(tpl).href, { waitUntil: "domcontentloaded", timeout: 60000 });
   if (fontFix) await page.addStyleTag({ content: fontFix });
   await page.evaluate(() => Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 6000))])); await page.waitForTimeout(500);

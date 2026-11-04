@@ -74,4 +74,4 @@ T = the world (worlds/*.html) already handles it. C = check.mjs catches it. **YO
 | 26 | a clean checklist can pass a bad build | Shadab picks the winner, not you |
 | 27 | never ship the first version | 3 variants every day |
 | 28 | 4 variants = 4 ideas, not one text set 4 ways | C + **YOU** (3 headline angles) |
-| 29 | one template reused for everybody looks like theirs | no templates: 3 fresh worlds per post + the repeat guard |
+| 29 | one template reused for everybody looks like theirs | references first: his version of a reference he liked, a template only after his yes, worlds only when he says (law 22) + the repeat guard |

@@ -25,3 +25,8 @@ export function guard(self) { const R = readJSON(P("brand/rules.json"), {}).fres
     blockedMotions: new Set(recent(R.motion_window || 1).map(x => x.motion).filter(Boolean)), last: h.slice(-5).reverse() }; }
 export function worldStats() { const s = {}; for (const x of history()) { const e = (s[x.world] ||= { uses: 0, imps: [] }); e.uses++; if (x.impressions) e.imps.push(x.impressions); }
   for (const e of Object.values(s)) e.avg = e.imps.length ? Math.round(e.imps.reduce((a, b) => a + b, 0) / e.imps.length) : null; return s; }
+// ---- reference templates (game 1): "my versions" of references, used like worlds. ids start with ref- (references/templates/) ----
+export const isRef = id => /^ref-/.test(String(id || ""));
+export const refKit = () => { const T = readJSON(P("references/templates/TEMPLATES.json"), {}); return Object.fromEntries(Object.entries(T).filter(([k, v]) => !k.startsWith("_") && ["made", "approved"].includes(v.status))); };
+export const refs = () => (readJSON(P("references/INDEX.json"), { refs: [] }).refs || []);
+export const goldOf = id => isRef(id) ? `references/templates/${id}.gold.json` : `examples/_gold/${id}.json`;

@@ -8,6 +8,7 @@ import { lintStickers, lintKeyword } from "./lib/lint-sticker.mjs";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const R = JSON.parse(fs.readFileSync(path.join(ROOT, "brand/rules.json"), "utf8"));
 const GOLD = path.join(ROOT, "examples/_gold"); const made = [];
+const FBH = !!R.caption?.facebook?.on_hold; // Facebook on hold (Shadab, Nov 4 evening): check skips it, so the Facebook cases flip
 let passed = 0, failed = 0;
 const ok = m => { passed++; console.log("  PASS  " + m); };
 const no = (m, why) => { failed++; console.log("  FAIL  " + m + (why ? "\n        " + why : "")); };
@@ -60,14 +61,22 @@ try {
     t = t.replace(/(## LinkedIn\n)/, "$1Grab it here https://example.com\n");
     t = t.replace(/(## X post\n)([\s\S]*?)(\n## )/, `$1${long}\n$3`);
     t = t.replace(/(## Facebook\n)([\s\S]*?)(\n## )/, `$1${long}\n$3`);
-    return t; }))), [/link in the LinkedIn body/, /C1 has no link/, /X post is/, /Facebook post is/]);
+    return t; }))), [/link in the LinkedIn body/, /C1 has no link/, /X post is/, ...(FBH ? [] : [/Facebook post is/])]);
 
   expect("jargon a stranger cannot read (REJECTED 15, law 20)", check(copy("jargon", d => { editText(d, "caption.md", t => t.replace(/(## LinkedIn\n)[^\n]*\n/, "$1Claude Code cut time to first token by 35%.\n")); editJSON(d, "receipt.json", j => { j.headline = "What Claude Code\n[[Stopped Resending]]"; }); })),
     [/jargon above the fold: time to first token/, /jargon in the headline: resending/]);
-  expect("Facebook teaser instead of a proper post", check(copy("fbshort", d => editText(d, "caption.md", t => t.replace(/(## Facebook\n)([\s\S]*?)(\n## )/, "$1Short teaser. Link in comments.\n$3")))),
+  expect("a link full of digits is never a number claim (X counts it as 23)", check(copy("urlnum", d => editText(d, "caption.md", t => t.replace(/(Here's the link 👇\n)/, "$1https://www.example.com/news/2026-11-02/story-110226\n")))), [], [/number "2026"/, /number "110226"/, /number "11"/]);
+  if (FBH) expect("Facebook ON HOLD: a leftover ## Facebook section never fails a post", check(copy("fbhold", d => editText(d, "caption.md", t => t.replace(/(## DM)/, "## Facebook\nShort teaser. Link in comments.\n\n$1")))), [], [/Facebook/]);
+  else expect("Facebook teaser instead of a proper post", check(copy("fbshort", d => editText(d, "caption.md", t => t.replace(/(## Facebook\n)([\s\S]*?)(\n## )/, "$1Short teaser. Link in comments.\n$3")))),
     [/Facebook post is \d+ characters \(min/, /Facebook post has no BUILD/, /does not end with a question/]);
 
-  console.log("\n4. the sticker laws (stickers/jobs.json)");
+  console.log("\n4. the reference game (references/, law 22 and 23). Shadab, Nov 4: \"reference is very important do not forget them\"");
+  { const r = spawnSync(process.execPath, [path.join(ROOT, "scripts/ref.mjs"), "check"], { cwd: ROOT, encoding: "utf8" }); r.status === 0 ? ok("references/INDEX.json, cards, files and templates agree") : no("references are out of order", (r.stdout || "").trim()); }
+  { const d = copy("design"); const run = a => spawnSync(process.execPath, [path.join(ROOT, "scripts/design.mjs"), d, "--shape", "steps", "--force", ...a], { cwd: ROOT, encoding: "utf8" });
+    run([]); const ref = fs.readFileSync(path.join(d, "design.md"), "utf8"); /^mode: references/m.test(ref) && /REFERENCES that fit/.test(ref) ? ok("/design is references first by default") : no("/design is references first by default", "design.md has no 'mode: references' menu");
+    run(["--worlds"]); const w = fs.readFileSync(path.join(d, "design.md"), "utf8"); /^mode: worlds/m.test(w) && /OPEN worlds that fit/.test(w) ? ok("--worlds still gives the world menu (only when Shadab asks)") : no("--worlds still gives the world menu"); }
+
+  console.log("\n5. the sticker laws (stickers/jobs.json)");
   const jobs = JSON.parse(fs.readFileSync(path.join(ROOT, "stickers/jobs.json"), "utf8"));
   const live = lintStickers(jobs, R); live.length ? no("stickers/jobs.json is clean", live.map(([m]) => m).join(" | ")) : ok(`stickers/jobs.json is clean (${jobs.length} stickers)`);
   const base = jobs.find(j => j.type === "repost");

@@ -29,7 +29,7 @@
   const tick = k => document.querySelectorAll(".cnt").forEach(el => el.textContent = k >= 1 ? CN[el.dataset.c] : fmt(CN[el.dataset.c], k));
   const ease = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3);
   const smooth = x => x <= 0 ? 0 : x >= 1 ? 1 : x * x * x * (x * (x * 6 - 15) + 10);
-  const A = "../brand/assets/";
+  const A = window.ASSETS || "../brand/assets/"; // templates in references/templates/ set window.ASSETS = "../../brand/assets/"
   const logo = it => it.logo ? `<img src="${A}logos/${esc(it.logo)}">` : `<span class="m">${esc(it.mono || String(it.name || "?").slice(0, 2))}</span>`;
   const header = () => `<header><h1 data-slot="headline">${headline(S.headline)}</h1>
     <div class="sub" data-fit data-slot="sub"><span><b>${md(S.sub && S.sub.bold)}</b> ${md(S.sub && S.sub.rest)}</span><span class="bar"></span>

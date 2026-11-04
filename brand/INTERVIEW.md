@@ -61,6 +61,15 @@ and the other file gets fixed.
   Antigravity pulls, does the mission, pushes. Brain checks the push.
 - "If you have any kind of confusion, you can ask me." Ask, never guess.
 
+## Nov 4, evening: Facebook on hold, references first
+
+- "keep fb on hold dont get confuse." Facebook is ON HOLD (rules.json caption.facebook.on_hold).
+- "the visuals were too bad and one thing, the topic, it was very very bad." (REJECTED 15)
+- "you are not bound to using worlds only. Use worlds only when I say. Be very very smart. You have lots of references: I want you to see them, understand them and then make my version of it. If I approve it then you will create worlds for that too... we are playing 2 games, new worlds and posts too. After the months we will have lots of worlds."
+- "read this blog from Charlie too, understand it, save things, train this OS on these things... as I play more and more with it, it gets better and understands me more." (brand/CHARLIE.md)
+- "I scroll LinkedIn or any platform and if I like any style or visuals I will paste it to reference. At the end of the month you will see lots of references and understand them, learn how others post and what I like. Worlds will not always be there... reference is very important, do not forget them. You will make templates for references too."
+- Where it lives: AGENTS laws 22 and 23, references/ (README, INDEX, cards, templates, TASTE-LOG, reviews), brand/TASTE.md, /ref, /review, npm run ref.
+
 ## What he loved
 
 - The spreadsheet world and "What Every Coding Agent Costs Per Month": "very very great". It felt like a real Excel sheet.

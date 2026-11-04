@@ -15,14 +15,16 @@ Show Shadab this list as it is, then ask what he wants to do. He never needs npm
 - `/detail`: 3 questions only Shadab can answer.
 - `/hooks`: 3 hooks + 5 titles. Shadab picks.
 - `/facts`: every number, with its source.
-- `/design`: picks 3 fresh worlds (looks) for the graphic.
+- `/design`: references first: 3 layouts from templates and references he liked (worlds only when he says).
 - `/graphic`: fills the 3 worlds with words.
-- `/caption`: LinkedIn, X post, Facebook, DM reply, and the 2 comments with their images.
+- `/caption`: LinkedIn, X post, DM reply (Facebook on hold), and the 2 comments with their images.
 - `/check`: renders and grades until it says READY. Then Shadab picks the winner.
 - `/ship`: after Shadab posts, saves the winner so the OS learns from it.
 - `/result`: 48 hours later, Shadab gives the numbers, the OS ranks what works.
 
 **Growing the OS**
+- `/ref`: Shadab pastes a style he likes. It gets saved, studied and carded. Never lost.
+- `/review`: month end. Learns his taste from every reference and every yes / no.
 - `/sticker`: a new comment image (repost, comment trigger, follow).
 - `/new-world`: a brand new graphic look (strong model only, never Flash).
 - `/snap`: Shadab shows a post he likes, it becomes a reference and a world idea.

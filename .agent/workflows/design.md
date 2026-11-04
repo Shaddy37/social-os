@@ -1,8 +1,10 @@
 ---
-description: The THINK step. Pick the content shape, get the menu of fresh worlds, write 3 concepts. No templates.
+description: The THINK step. References first (law 22): pick the shape, get the menu of templates and references that fit, write 3 concepts. Worlds only when Shadab says.
 ---
 
 # /design: think before you build
+
+**References first (AGENTS law 22).** `npm run design` lists APPROVED templates, then studied references with no template yet (`make=` lines: build them with `npm run ref -- make rNN <name>`, a strong-model job, see references/templates/README.md). Read brand/TASTE.md and brand/CHARLIE.md, OPEN every reference you pick. Add `--worlds` ONLY when Shadab asked for worlds; then the steps below apply as before.
 
 You are choosing WHERE this post lives. 3 concepts = 3 different worlds = 3 different ideas.
 
