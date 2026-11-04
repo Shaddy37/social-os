@@ -1,0 +1,24 @@
+{
+  "_what": "Brain's fingerprints (git hash-object) of every file 02-os-update.patch changes. node setup/verify.mjs 02 compares them.",
+  "files": {
+    ".agent/workflows/design.md": "a57d1136d53b62a46b68145cecf532c7d9978ad6",
+    ".agent/workflows/help.md": "16cf6ab9f09b9b20d93ee724abe47cfe24b37940",
+    ".agent/workflows/post.md": "6892caefc7ff9c20f507817163652c9a2ad684fd",
+    "AGENTS.md": "fa997b4f57ae50f62031cd5679c5bea9cddd9e03",
+    "GEMINI.md": "dbebb55c3753b6c0149f854a5c0a3d4942af1412",
+    "brand/INTERVIEW.md": "f27bf264f77a412598bf43d11c901a15fcb18dc1",
+    "brand/REFERENCE.md": "6548022ed266671c9245e664706a12c2e558074d",
+    "brand/VOICE.md": "e52287fd4074e21430be1f508c1770345a7a23cb",
+    "brand/rules.json": "43fdd04f78877c93c81a423e6b7a09283d782df6",
+    "examples/_gold/caption.md": "b27353d47ac79fd5da5106e472f38deeb469d8fc",
+    "package.json": "162b4402771e0ac128ef4cedaf2ca39e42974d6a",
+    "scripts/check.mjs": "cf95f5040f8a89c919329204958da6877c03f4e9",
+    "scripts/design.mjs": "1dba45f717b880e68a7a2b94e12be2b405a9e985",
+    "scripts/lib/common.mjs": "ac065d83e41be5f1d04ba0c4d94636825ee07d3c",
+    "scripts/render.mjs": "594d4b3fdf1a7c45d1bc285772a41bef5d4f0aa9",
+    "scripts/selftest.mjs": "171840747da6b0f35ab9d1379ed0b56fde2e1361",
+    "scripts/variants.mjs": "4316ce04f353780f95c0abe077076e31dc63baa3",
+    "worlds/lib.js": "8a131b3115c158b81a39f3e2fb2dfc360ff4711b",
+    "worlds/skeletons/caption.md": "255024846b399f69b9d5f413b575db0eb8941747"
+  }
+}
