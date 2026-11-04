@@ -52,6 +52,8 @@ try {
   expect("headline needs exactly one accent", check(copy("accent", d => editJSON(d, "receipt.json", j => { j.headline = String(j.headline).replace(/\[\[|\]\]/g, ""); }))), [/accent phrase/]);
   expect("no trend", check(copy("notrend", d => editJSON(d, "post.json", j => { delete j.trend; }))), [/has no trend/]);
   expect("a stale trend", check(copy("oldtrend", d => editJSON(d, "post.json", j => { j.trend.seen = "2026-10-01"; }))), [/days old/]);
+  expect("AI tells in the caption (brand/SLOP.md)", check(copy("slop", d => editText(d, "caption.md", t => t.replace(/(## LinkedIn\n[^\n]*\n)/, "$1Let that sink in. Here's the thing: this changes everything.\n")))),
+    [/banned phrase "let that sink in"/, /banned phrase "here's the thing"/, /banned phrase "changes everything"/]);
   expect("caption: link in body, no link in C1, X and Facebook too long", check(copy("caption", d => editText(d, "caption.md", t => {
     t = t.replace(/https?:\/\/\S+/g, "the repo");
     const long = "word ".repeat(70).trim();

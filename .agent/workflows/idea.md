@@ -13,8 +13,8 @@ Shadab's rule: "we choose the best trending topics, always".
    On Mondays, or when every topic in the top 8 scores under 6, run `npm run trends -- --social` (LinkedIn + X, costs a few cents).
    If `npm run trends` prints FAIL no internet: **STOP.** Tell Shadab. Do not make up trends.
 3. Read `data/trends.md`, top 8 only. Then read (skip missing files, never invent them):
-   `data/my-top.md` (his best posts), `data/winners.md` top 10 rows, `examples/INDEX.md` last 14 rows, `brand/PROOF.md`, today's pillar in `brand/VOICE.md`.
-4. **Topic test.** Score each of the top 8 from 0 to 2 on five things. Keep only 7/10 or more.
+   `brand/WINNERS.md` (his 4 winning formulas and his flops, READ IT ALL), `brand/GROWTH.md`, `data/my-top.md`, `data/winners.md` top 10 rows, `examples/INDEX.md` last 14 rows, `brand/PROOF.md`, today's pillar in `brand/VOICE.md`.
+4. **Topic test.** Score each of the top 8 from 0 to 2 on six things. Keep only 9/12 or more.
 
 | test | 2 | 1 | 0 |
 |---|---|---|---|
@@ -23,6 +23,7 @@ Shadab's rule: "we choose the best trending topics, always".
 | his angle | he can DO or SHOW something real today (run it, test it, compare it with his setup, tie it to his 2 SaaS) | only an opinion | nothing to add: DROP |
 | number | the trend line has a real number (stars, points, %, $) | a number exists but needs a lookup | no number |
 | fresh for him | not in his last 14 days AND LinkedIn says EARLY or unknown | LinkedIn says warming or CROWDED (needs a sharper angle) | he posted it already: DROP |
+| formula | fits W1 insider news (under 48h), W2 you-are-using-it-wrong, W3 free resource with a count, or W4 money (brand/WINNERS.md) | close to one | about himself with no news or lesson, or about LinkedIn writing: DROP (those got 37 to 136 impressions) |
 
    If fewer than 3 topics pass, show the ones that pass and say "only N passed today". **Never lower the bar.**
 5. Fit today's pillar onto the trend (from `npm run today`):
@@ -40,7 +41,8 @@ Trends read at <time from the data/trends.md header>.
 
 1. T<n> · <trend title, short> · score <score>
    idea: <one sentence: his angle, with a number or a named tool>
-   test: hot 2 · lane 2 · angle 2 · number 2 · fresh 1 = 9/10
+   test: hot 2 · lane 2 · angle 2 · number 2 · fresh 1 · formula 2 = 11/12
+   formula: W1 insider news | W2 using it wrong | W3 free resource | W4 money
    shape: catalogue | ranked | system | steps | compare | cost
    needs from you: <what Shadab must DO or TELL you first, e.g. "run unslop on the Ape dashboard (30 min), send before and after screenshots">
 
