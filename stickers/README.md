@@ -10,6 +10,7 @@ Top creators post 2 or 3 comments under every post, each with an image. These ar
 
 - `npm run sticker` renders all of them into `stickers/out/` (ignored by git).
 - `npm run sticker -- comment-1 --keyword GUIDE` puts a new keyword in the comment box.
+- `npm run sticker -- --post posts/<folder>` makes what that post needs: `out/repost.jpg` (rotates by date) and `out/trigger.jpg` when post.json has `"trigger": {"word": ...}`.
 - Positions, notes and arrows live in `jobs.json` (coordinates are on a 1024 x 1024 photo).
 - `photos/` were generated from your headshot on Nov 4. Swap in real photos any time: same file name, same pose direction, empty wall where the card sits.
 - The card, arrow and note are drawn by code, so the text is always sharp. Never ask an image model to draw the UI.

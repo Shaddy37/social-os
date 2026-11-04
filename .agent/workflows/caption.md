@@ -24,9 +24,15 @@ description: Write the LinkedIn post, the X thread and the 3-comment stack in ca
 - Lowercase openers are fine. One point and one number per tweet. No hashtags.
 - Last tweet ends with: dm me BUILD
 
-**Comments**
-- `C1 (within 60 seconds, attach the <other theme> PNG):` every link from the post.
-- `C2 (about 45 minutes):` the repost ask. Pick one from VOICE.md "C2 options" or stickers/COPY.md you have not used in the last 3 posts (check examples/). Attach a stickers/out/repost-N image, a different one from the last post.
-- `C3 (about 3 hours):` one bonus fact that did not fit. Its number is in facts.json. End with the follow line from stickers/COPY.md and attach stickers/out/follow-1.
+**Comments** (2 that matter, C3 is optional)
+- First run `npm run sticker -- --post posts/<folder>`. It makes `out/repost.jpg`, plus `out/trigger.jpg` when post.json has a trigger.
+- No trigger in post.json: `C1 (right after posting, attach the <other theme> PNG):` start with "Here's the link 👇", then every link from the post (full https:// links) and 2 or 3 `↳` lines on how to install or use it.
+- Trigger post: post.json has `"trigger": {"word": "GUIDE", "gives": "<what they get>", "link": "<url>"}`.
+  - The LinkedIn body ends with `Want <gives>? Comment <WORD> and I'll DM it to you.` right above "Save this for your next build."
+  - No public link anywhere. `C1 (right after posting, attach out/trigger.jpg):` Comment <WORD> below 👇 and I'll DM you <gives>. Connect with me first so the DM lands.
+  - Add a `## DM link` section: the reply Shadab sends every commenter (template in stickers/COPY.md).
+  - The link must already work before the post goes live. No link ready = no trigger.
+- `C2 (about 45 minutes, attach out/repost.jpg):` the repost ask. A line from stickers/COPY.md not used in the last 3 posts.
+- `C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg):` one bonus fact (its number is in facts.json) + the follow line from stickers/COPY.md.
 
 4. Next: /check.

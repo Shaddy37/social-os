@@ -39,17 +39,22 @@ Want one built for your team? DM me BUILD.
 P.S. Which tell do you spot first: the gradient, the glow or the emoji?
 
 ## Comments
-C1 (within 60 seconds, attach the dark PNG): The repo, by Damir Sokolovsky (@heydamir): github.com/heydamir/unslop
-Claude Code: copy skills/unslop into ~/.claude/skills (or .claude/skills for one project). Codex: $skill-installer with the repo link.
+C1 (right after posting, attach the dark PNG): Here's the link 👇
+unslop by Damir Sokolovsky: https://github.com/heydamir/unslop
 
-C2 (about 45 minutes): Saving this? A repost puts it in front of one more builder ↻
+Install in 2 lines:
+↳ Claude Code: copy skills/unslop into ~/.claude/skills (or .claude/skills for one project)
+↳ Codex: run $skill-installer with the repo link
+Then type: /unslop this dashboard
 
-C3 (about 3 hours): Bonus: it also works on a live site when all you have is a link. "/unslop the hero of" plus your URL. 385 forks so far, 6 days in.
+C2 (about 45 minutes, attach stickers/out/repost-2.jpg): If this was useful 💙 #Repost it. More AI builds, prompts and real use cases coming.
+
+C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg): Bonus: it also works on a live site when all you have is a link. "/unslop the hero of" plus your URL. 385 forks so far, 6 days in. Follow me for more real AI builds: the system, the prompts, and what broke.
 
 ## X post
 1 claude skill. 9 passes. 0 purple gradients.
 
-unslop audits the ai tells in your vibecoded ui, picks a direction from your product, then fixes spacing to motion.
+unslop by @heydamir audits the ai tells in your vibecoded ui, picks a direction from your product, then fixes spacing to motion.
 
 7,690 github stars in 6 days.
 
