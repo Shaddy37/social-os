@@ -1,0 +1,16 @@
+# stickers: the images under your posts
+
+Top creators post 2 or 3 comments under every post, each with an image. These are yours.
+
+| file | goes in | what it shows |
+|---|---|---|
+| repost-1 to repost-4 | C2 (45 min) | you pointing at a LinkedIn action bar, Repost highlighted |
+| comment-1, comment-2 | comment-trigger posts | you pointing at a comment box with the keyword typed in |
+| follow-1 | C3 (3 h) | you pointing at your profile card with Follow highlighted |
+
+- `npm run sticker` renders all of them into `stickers/out/` (ignored by git).
+- `npm run sticker -- comment-1 --keyword GUIDE` puts a new keyword in the comment box.
+- Positions, notes and arrows live in `jobs.json` (coordinates are on a 1024 x 1024 photo).
+- `photos/` were generated from your headshot on Nov 4. Swap in real photos any time: same file name, same pose direction, empty wall where the card sits.
+- The card, arrow and note are drawn by code, so the text is always sharp. Never ask an image model to draw the UI.
+- Copy to paste with them: `COPY.md`.

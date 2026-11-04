@@ -1,0 +1,185 @@
+[
+ {
+  "name": "repost-1",
+  "type": "repost",
+  "photo": "r1.jpg",
+  "x": 30,
+  "y": 58,
+  "note": {
+   "x": 44,
+   "y": 300,
+   "t": "if this helped,\nhit repost",
+   "r": -5
+  },
+  "arrows": [
+   {
+    "from": [
+     262,
+     548
+    ],
+    "to": "bottom",
+    "f": 0.55,
+    "bend": -60
+   }
+  ]
+ },
+ {
+  "name": "repost-2",
+  "type": "repost",
+  "photo": "r2.jpg",
+  "x": 190,
+  "y": 52,
+  "arrows": [
+   {
+    "from": [
+     205,
+     470
+    ],
+    "to": "bottom",
+    "f": 0.25,
+    "bend": -50
+   },
+   {
+    "from": [
+     815,
+     485
+    ],
+    "to": "bottom",
+    "f": 0.75,
+    "bend": 50
+   }
+  ],
+  "note": {
+   "x": 34,
+   "y": 250,
+   "t": "one tap.\nthat's it",
+   "r": -5
+  }
+ },
+ {
+  "name": "repost-3",
+  "type": "repost",
+  "photo": "r3.jpg",
+  "x": 350,
+  "y": 40,
+  "note": {
+   "x": 640,
+   "y": 250,
+   "t": "this button,\nright here",
+   "r": -4
+  },
+  "arrows": [
+   {
+    "from": [
+     468,
+     486
+    ],
+    "to": "bottom",
+    "f": 0.45,
+    "bend": -70
+   }
+  ]
+ },
+ {
+  "name": "repost-4",
+  "type": "repost",
+  "photo": "r4.jpg",
+  "x": 30,
+  "y": 58,
+  "note": {
+   "x": 46,
+   "y": 330,
+   "t": "send it to\nyour team",
+   "r": -5
+  },
+  "arrows": [
+   {
+    "from": [
+     262,
+     662
+    ],
+    "to": "bottom",
+    "f": 0.55,
+    "bend": 60
+   }
+  ]
+ },
+ {
+  "name": "comment-1",
+  "type": "comment",
+  "keyword": "UNSLOP",
+  "photo": "c1.jpg",
+  "x": 28,
+  "y": 100,
+  "w": 480,
+  "note": {
+   "x": 40,
+   "y": 36,
+   "t": "comment the word",
+   "r": -3
+  },
+  "arrows": [
+   {
+    "from": [
+     452,
+     548
+    ],
+    "to": "bottom",
+    "f": 0.75,
+    "bend": 50
+   }
+  ]
+ },
+ {
+  "name": "comment-2",
+  "type": "comment",
+  "keyword": "BUILD",
+  "photo": "c2.jpg",
+  "x": 490,
+  "y": 240,
+  "w": 500,
+  "note": {
+   "x": 530,
+   "y": 160,
+   "t": "type it, I'll DM you",
+   "r": -3
+  },
+  "arrows": [
+   {
+    "from": [
+     790,
+     600
+    ],
+    "to": "bottom",
+    "f": 0.75,
+    "bend": 40
+   }
+  ]
+ },
+ {
+  "name": "follow-1",
+  "type": "follow",
+  "photo": "f1.jpg",
+  "x": 440,
+  "y": 80,
+  "w": 556,
+  "headline": "Full-stack AI developer · I ship SaaS with agents",
+  "note": {
+   "x": 500,
+   "y": 335,
+   "t": "more real\nbuilds coming",
+   "r": -4
+  },
+  "arrows": [
+   {
+    "from": [
+     850,
+     486
+    ],
+    "to": "bottom",
+    "f": 0.72,
+    "bend": -35
+   }
+  ]
+ }
+]

@@ -19,3 +19,4 @@ posts/*/out/
 # reference GIFs ship in the zip, not in git
 references/gold/*.gif
 references/mine/*.gif
+stickers/out/

@@ -26,7 +26,7 @@ description: Write the LinkedIn post, the X thread and the 3-comment stack in ca
 
 **Comments**
 - `C1 (within 60 seconds, attach the <other theme> PNG):` every link from the post.
-- `C2 (about 45 minutes):` the repost ask. Pick one from VOICE.md "C2 options" you have not used in the last 3 posts (check examples/).
-- `C3 (about 3 hours):` one bonus fact that did not fit. Its number is in facts.json.
+- `C2 (about 45 minutes):` the repost ask. Pick one from VOICE.md "C2 options" or stickers/COPY.md you have not used in the last 3 posts (check examples/). Attach a stickers/out/repost-N image, a different one from the last post.
+- `C3 (about 3 hours):` one bonus fact that did not fit. Its number is in facts.json. End with the follow line from stickers/COPY.md and attach stickers/out/follow-1.
 
 4. Next: /check.

@@ -22,7 +22,8 @@
     "variants": "node scripts/variants.mjs",
     "logos": "node scripts/logos.mjs",
     "new-world": "node scripts/new-world.mjs",
-    "test-world": "node scripts/test-world.mjs"
+    "test-world": "node scripts/test-world.mjs",
+    "sticker": "node scripts/sticker.mjs"
   },
   "dependencies": {
     "playwright": "^1.48.0"
