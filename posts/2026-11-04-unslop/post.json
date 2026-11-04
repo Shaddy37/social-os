@@ -15,7 +15,7 @@
   "funnel": "MOFU",
   "worlds": [
     "split",
-    "terminal",
+    "claudecode",
     "circuit"
   ]
 }

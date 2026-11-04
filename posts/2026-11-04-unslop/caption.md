@@ -1,7 +1,7 @@
 ## LinkedIn
-7,690 GitHub stars in 6 days. For 1 skill.
-unslop strips the AI look out of vibecoded UI.
-It runs in Claude Code and Codex. Here's how it thinks.
+1 Claude skill. 9 passes. 0 purple gradients.
+The purple gradient is the new Comic Sans.
+unslop kills it in Claude Code and Codex. 7,690 GitHub stars in 6 days.
 
 ✦ First, the audit (it names every tell)
 ↳ Purple gradients and glows
@@ -31,15 +31,53 @@ The honest part: if your screen is already good, it says so.
 
 I ship 2 SaaS with agents.
 The UI is where agent work gives itself away.
-1 skill. 9 passes. 0 glossy blobs.
+Run this before you show anyone.
 
 Save this for your next build.
 Want one built for your team? DM me BUILD.
 
 P.S. Which tell do you spot first: the gradient, the glow or the emoji?
 
+## Comments
+C1 (within 60 seconds, attach the dark PNG): The repo, by Damir Sokolovsky (@heydamir): github.com/heydamir/unslop
+Claude Code: copy skills/unslop into ~/.claude/skills (or .claude/skills for one project). Codex: $skill-installer with the repo link.
+
+C2 (about 45 minutes): Saving this? A repost puts it in front of one more builder ↻
+
+C3 (about 3 hours): Bonus: it also works on a live site when all you have is a link. "/unslop the hero of" plus your URL. 385 forks so far, 6 days in.
+
+## X post
+1 claude skill. 9 passes. 0 purple gradients.
+
+unslop audits the ai tells in your vibecoded ui, picks a direction from your product, then fixes spacing to motion.
+
+7,690 github stars in 6 days.
+
+github.com/heydamir/unslop
+
+## Facebook
+1 Claude skill. 9 passes. 0 purple gradients.
+
+unslop makes vibecoded UI look designed. It audits the AI tells, picks a direction from your product, then fixes spacing to motion. 7,690 stars in 6 days.
+
+Link in comments. Want one built? DM me BUILD
+
+## DM
+Hey [name], thanks for the BUILD.
+
+Saw you came in from the unslop post. Quick context: I build SaaS products, internal systems and workflows with AI agents. GoPickStack and ApePublish are both mine, built solo this way.
+
+3 quick questions so I don't waste your time:
+1. What do you want built, or which task eats your team's week?
+2. Who uses it, and how often?
+3. When do you need it live?
+
+You own the repo, it runs on your infra, and it's documented so any developer can take it over. No retainer, no lock-in.
+
+And if AI is the wrong tool for it, I'll tell you straight.
+
 ## X
-a claude skill by @heydamir hit 7,690 github stars in 6 days. one job: it strips the ai look out of vibecoded ui. runs in claude code and codex
+a claude skill hit 7,690 github stars in 6 days. one job: it strips the ai look out of vibecoded ui. runs in claude code and codex
 
 step 1 is an audit. it names every tell and where it lives: purple gradients, glows, emoji labels, shouty copy, uneven spacing
 
@@ -50,11 +88,3 @@ then 9 passes, in order: spacing, colour, icons, copy, type, layout, details, vi
 2 extras: it shows your product instead of a glossy blob, and it renders a square story video, under 10 seconds, of your screen unslopping itself
 
 already good? it tells you so. install is 2 lines, then /unslop this dashboard. github.com/heydamir/unslop. i ship 2 saas with agents. dm me BUILD
-
-## Comments
-C1 (within 60 seconds, attach the dark PNG): The repo, by Damir Sokolovsky (@heydamir): github.com/heydamir/unslop
-Claude Code: copy skills/unslop into ~/.claude/skills (or .claude/skills for one project). Codex: $skill-installer with the repo link.
-
-C2 (about 45 minutes): Saving this? A repost puts it in front of one more builder ↻
-
-C3 (about 3 hours): Bonus: it also works on a live site when all you have is a link. "/unslop the hero of" plus your URL. 385 forks so far, 6 days in.
