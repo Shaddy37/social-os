@@ -1,0 +1,109 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<!-- SPREADSHEET: a real sheet. Rows type themselves in, data bars grow in the value column, the selection box walks
+     down the column, then it jumps to the total cell, the formula types into the fx bar and the answer lands.
+     structure "totals": rows in your order, a total row at the bottom. structure "ranked": rows sorted by value,
+     the top 3 get medal badges. motion: calc. Use for: what it costs, plans and prices, anything with a number per row. -->
+<style>
+:root { --ss-sel:#1A73E8; --ss-app:#188038; --ss-hd:#F1F3F6; }
+body.dark { --ss-sel:#8AB4F8; --ss-app:#34A853; --ss-hd:#16203A; }
+#ss { position: absolute; left: 44px; right: 44px; top: 280px; height: 870px; background: var(--win); border: 1.5px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 30px 60px -38px rgba(11,18,32,0.45); }
+.ss-bar { height: 54px; flex: 0 0 54px; display: flex; align-items: center; gap: 14px; padding: 0 18px; }
+.ss-app { width: 30px; height: 30px; border-radius: 7px; background: var(--ss-app); display: grid; place-items: center; flex: 0 0 30px; } .ss-app svg { width: 18px; height: 18px; }
+.ss-title { font-size: 19px; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; overflow: hidden; max-width: 420px; }
+.ss-menu { display: flex; gap: 16px; font-size: 14px; color: var(--muted); font-weight: 500; margin-left: 8px; white-space: nowrap; }
+.ss-share { margin-left: auto; border-radius: 999px; padding: 8px 18px; font-size: 15px; font-weight: 700; color: #fff; background: var(--ss-sel); white-space: nowrap; } body.dark .ss-share { color: #0B1220; }
+.ss-tools { height: 40px; flex: 0 0 40px; display: flex; align-items: center; gap: 18px; padding: 0 18px; margin: 0 12px; border-radius: 999px; background: var(--side); font-family: "JetBrains Mono"; font-size: 13.5px; color: var(--muted); font-weight: 700; white-space: nowrap; overflow: hidden; }
+.ss-tools .sep { width: 1px; height: 20px; background: var(--line); }
+.ss-fx { height: 46px; flex: 0 0 46px; display: flex; align-items: center; gap: 0; margin-top: 8px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.ss-ref { width: 92px; height: 100%; display: flex; align-items: center; justify-content: center; border-right: 1px solid var(--line); font-family: "JetBrains Mono"; font-size: 14.5px; font-weight: 700; color: var(--body); }
+.ss-fxl { width: 46px; text-align: center; font-family: "JetBrains Mono"; font-size: 15px; font-style: italic; color: var(--muted); font-weight: 700; }
+.ss-fv { flex: 1; font-family: "JetBrains Mono"; font-size: 16px; font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; padding-right: 16px; }
+.ss-fv i { display: inline-block; width: 2px; height: 18px; background: var(--ss-sel); vertical-align: -3px; margin-left: 2px; font-style: normal; }
+#ss-grid { position: relative; flex: 1; overflow: hidden; }
+.ss-letters, .ss-r { position: absolute; left: 0; right: 0; display: grid; }
+.ss-letters { top: 0; height: 28px; background: var(--ss-hd); border-bottom: 1px solid var(--line); }
+.ss-letters span { display: flex; align-items: center; justify-content: center; font-family: "JetBrains Mono"; font-size: 12px; font-weight: 700; color: var(--muted); border-right: 1px solid var(--line); }
+.ss-r > div { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); display: flex; align-items: center; padding: 0 14px; min-width: 0; position: relative; }
+.ss-r > .ss-rn { justify-content: center; padding: 0; background: var(--ss-hd); font-family: "JetBrains Mono"; font-size: 12px; font-weight: 700; color: var(--muted); }
+.ss-h > div:not(.ss-rn) { font-size: 14px; font-weight: 700; color: var(--muted); letter-spacing: 0.02em; background: var(--side); }
+.ss-h .ss-num { justify-content: flex-end; }
+.ss-nm { display: flex; align-items: center; gap: 12px; min-width: 0; } .ss-nm .logo { width: 32px; height: 32px; flex-basis: 32px; border-radius: 8px; } .ss-nm .logo img { width: 19px; height: 19px; } .ss-nm .logo .m { font-size: 12px; }
+.ss-name { font-size: 17.5px; font-weight: 700; letter-spacing: -0.015em; white-space: nowrap; overflow: hidden; }
+.ss-ag { font-size: 14px; font-weight: 700; border-radius: 999px; padding: 4px 11px; white-space: nowrap; overflow: hidden; max-width: 100%; }
+.ss-num { justify-content: flex-end; }
+.ss-bar2 { position: absolute; left: 8px; top: 22%; bottom: 22%; border-radius: 5px; width: 0; }
+.ss-val { position: relative; font-family: "JetBrains Mono"; font-size: 18px; font-weight: 700; white-space: nowrap; }
+.ss-note { font-size: 14.5px; color: var(--body); font-weight: 500; white-space: nowrap; overflow: hidden; }
+.ss-rk { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-family: "JetBrains Mono"; font-size: 13.5px; font-weight: 800; color: var(--body); margin: 0 auto; }
+.ss-t > div { border-top: 3px double var(--ink); background: var(--side); }
+.ss-t .ss-tl { font-family: "JetBrains Mono"; font-size: 13.5px; font-weight: 800; letter-spacing: 0.12em; color: var(--ink); white-space: nowrap; overflow: hidden; }
+.ss-t .ss-tv { font-family: "JetBrains Mono"; font-size: 26px; font-weight: 800; letter-spacing: -0.02em; white-space: nowrap; }
+.ss-t .ss-flash { position: absolute; inset: 0; background: var(--ss-sel); opacity: 0; }
+#ss-sel { position: absolute; border: 2.5px solid var(--ss-sel); z-index: 5; pointer-events: none; left: 0; top: 0; }
+#ss-sel::after { content: ""; position: absolute; right: -5px; bottom: -5px; width: 8px; height: 8px; background: var(--ss-sel); border: 1.5px solid var(--win); }
+.ss-tabs { height: 40px; flex: 0 0 40px; display: flex; align-items: center; gap: 6px; padding: 0 14px; border-top: 1px solid var(--line); background: var(--side); }
+.ss-tabs .ss-plus { font-family: "JetBrains Mono"; font-size: 18px; color: var(--muted); width: 30px; text-align: center; font-weight: 700; }
+.ss-tab { font-size: 14px; font-weight: 600; color: var(--muted); padding: 7px 16px; border-radius: 8px 8px 0 0; white-space: nowrap; }
+.ss-tab.on { color: var(--ss-sel); background: var(--win); box-shadow: inset 0 -3px 0 var(--ss-sel); font-weight: 700; }
+#verdict { position: absolute; left: 44px; right: 44px; top: 1172px; font-size: 23px; font-weight: 500; color: var(--body); letter-spacing: -0.015em; white-space: nowrap; overflow: hidden; }
+#verdict b { color: var(--ink); }
+footer { position: absolute; left: 44px; right: 44px; top: 1250px; display: flex; align-items: center; justify-content: space-between; gap: 24px; } .src { font-size: 15px; color: var(--muted); font-weight: 500; line-height: 1.35; max-width: 700px; }
+</style></head><body>
+<div id="stage"><div id="orb"></div><div id="hdr"></div>
+<div id="ss"><div class="ss-bar" id="ss-bar"></div><div class="ss-tools" id="ss-tools"></div><div class="ss-fx"><div class="ss-ref" id="ref">A1</div><div class="ss-fxl">fx</div><div class="ss-fv" id="fv"></div></div><div id="ss-grid"></div><div class="ss-tabs" id="ss-tabs"></div></div>
+<div id="verdict" data-fit data-slot="verdict"></div>
+<footer><div class="src" data-maxlines="2" data-slot="source" id="src"></div><div class="cta" id="cta"></div></footer></div>
+<script src="lib.js"></script>
+<script>
+const { S, esc, md, header, tick, ease, smooth, logo, col, tint } = L;
+document.getElementById("hdr").outerHTML = header();
+const ranked = S.structure === "ranked", W = S.window || {}, T = S.total || null;
+let R = (S.rows || []).slice(0, 10).map((r, i) => ({ ...r, _i: i })); if (ranked) R = R.slice().sort((a, b) => (b.value || 0) - (a.value || 0));
+const C = (S.columns || ["#", "Name", "Group", "Value", "Note"]).slice(0, 5); const LET = ["", "A", "B", "C", "D", "E"];
+const GT = "52px 64px 250px 176px 196px 1fr"; const max = Math.max(1, ...R.map(r => r.value || 0));
+const grid = `<svg viewBox="0 0 18 18"><path d="M3 3h12v12H3zM3 7.5h12M3 11.5h12M7.5 3v12" fill="none" stroke="#fff" stroke-width="1.6"/></svg>`;
+document.getElementById("ss-bar").innerHTML = `<div class="ss-app">${grid}</div><div class="ss-title" data-fit data-slot="window.title">${esc(W.title || "Sheet")}</div><div class="ss-menu"><span>File</span><span>Edit</span><span>View</span><span>Insert</span><span>Format</span><span>Data</span></div><div class="ss-share">${esc(W.share || "Share")}</div>`;
+document.getElementById("ss-tools").innerHTML = `<span>\u21B6</span><span>\u21B7</span><span class="sep"></span><span>100%</span><span class="sep"></span><span>$</span><span>%</span><span>.0</span><span>.00</span><span>123</span><span class="sep"></span><span>Mono</span><span class="sep"></span><span>B</span><span><i>I</i></span><span><s>S</s></span><span>A</span><span class="sep"></span><span>\u2261</span><span>\u229E</span>`;
+document.getElementById("ss-tabs").innerHTML = `<span class="ss-plus">+</span><span class="ss-plus">\u2261</span>${(W.tabs || ["Sheet1"]).slice(0, 3).map((x, i) => `<span class="ss-tab${i ? "" : " on"}">${esc(x)}</span>`).join("")}`;
+const medal = ["#F5C451", "#C9D1DC", "#E0A070"];
+const gridEl = document.getElementById("ss-grid");
+let html = `<div class="ss-letters" style="grid-template-columns:${GT}">${LET.map(l => `<span>${l}</span>`).join("")}</div>`;
+html += `<div class="ss-r ss-h" style="grid-template-columns:${GT}"><div class="ss-rn">1</div>${C.map((c, j) => `<div class="${j === 3 ? "ss-num" : ""}"><span data-fit data-slot="columns">${esc(c)}</span></div>`).join("")}</div>`;
+html += R.map((r, i) => { const c = r.color || "violet"; const rk = ranked ? `<div class="ss-rk" style="${i < 3 ? `background:${medal[i]};color:#0B1220` : ""}">${i + 1}</div>` : `<div class="ss-rk">${i + 1}</div>`;
+  return `<div class="ss-r ss-d" style="grid-template-columns:${GT}"><div class="ss-rn">${i + 2}</div><div>${rk}</div>
+  <div><div class="ss-nm"><div class="logo">${logo(r)}</div><span class="ss-name" data-fit data-slot="rows.name">${esc(r.name)}</span></div></div>
+  <div><span class="ss-ag" style="background:${tint(c)};color:${col(c)}" data-fit data-slot="rows.group">${esc(r.agent || "")}</span></div>
+  <div class="ss-num"><i class="ss-bar2" style="background:${col(c)}33;box-shadow:inset 3px 0 0 ${col(c)}" data-w="${(78 * (r.value || 0) / max).toFixed(1)}"></i><span class="ss-val" data-fit data-slot="rows.display">${esc(r.display)}</span></div>
+  <div><span class="ss-note" data-fit data-slot="rows.note">${md(r.note || "")}</span></div></div>`; }).join("");
+if (T) html += `<div class="ss-r ss-t" style="grid-template-columns:${GT}"><div class="ss-rn">${R.length + 2}</div><div></div><div style="grid-column:span 2"><span class="ss-tl" data-fit data-slot="total.label">${esc(T.label)}</span></div>
+  <div class="ss-num"><i class="ss-flash" id="flash"></i><span class="ss-tv" id="tv" data-fit data-slot="total.value">${esc(T.value)}</span></div><div><span class="ss-note" data-fit data-slot="total.note">${md(T.note || "")}</span></div></div>`;
+gridEl.innerHTML = html + `<div id="ss-sel"></div>`;
+document.getElementById("verdict").innerHTML = md(S.verdict); document.getElementById("src").innerHTML = md(S.source); document.getElementById("cta").textContent = S.cta || "";
+// lay out rows: header 46, data rows share the space (max 64), total 66, the rest of the sheet is empty rows like a real sheet
+const GH = gridEl.getBoundingClientRect().height, HH = 46, TH = T ? 66 : 0; const RH = Math.min(64, (GH - 28 - HH - TH - 40) / Math.max(1, R.length));
+const rowsEl = [...gridEl.querySelectorAll(".ss-r")]; let y = 28; const tops = [];
+rowsEl.forEach((e, k) => { const h = k === 0 ? HH : (T && k === rowsEl.length - 1) ? TH : RH; e.style.top = y + "px"; e.style.height = h + "px"; tops.push([y, h]); y += h; });
+let n = R.length + (T ? 3 : 2); const blank = []; while (y < GH) { const h = Math.min(RH, 48); blank.push(`<div class="ss-r" style="grid-template-columns:${GT};top:${y}px;height:${h}px"><div class="ss-rn">${n++}</div><div></div><div></div><div></div><div></div><div></div></div>`); y += h; }
+gridEl.insertAdjacentHTML("afterbegin", blank.join(""));
+// the D column cell box for each row (selection target)
+const g0 = gridEl.getBoundingClientRect(); const dCell = k => { const r = rowsEl[k].querySelector(".ss-num").getBoundingClientRect(); return [r.left - g0.left, r.top - g0.top, r.width, r.height]; };
+const sel = document.getElementById("ss-sel"), fv = document.getElementById("fv"), ref = document.getElementById("ref");
+const T0 = 1.0, RS = Math.min(0.42, 4.4 / Math.max(1, R.length)); const TF = T0 + R.length * RS + 0.25, TV = TF + 1.05;
+const DROWS = rowsEl.slice(1, 1 + R.length); const formula = T ? String(T.formula || "") : "";
+window.DURATION = 10;
+window.at = t => { tick(ease(t / 0.9));
+  const kw = smooth((t - 0.2) / 0.6); const ss = document.getElementById("ss"); ss.style.opacity = (0.2 + 0.8 * kw).toFixed(3); ss.style.transform = `translateY(${(16 * (1 - kw)).toFixed(2)}px)`;
+  const kh = smooth((t - 0.7) / 0.3); rowsEl[0].style.opacity = (0.2 + 0.8 * kh).toFixed(3);
+  let cur = 0; DROWS.forEach((e, i) => { const s = T0 + i * RS; [...e.children].forEach((c, j) => { if (!j) return; const k = smooth((t - s - j * 0.04) / 0.22); [...c.children].forEach(x => x.style.opacity = k.toFixed(3)); });
+    const b = e.querySelector(".ss-bar2"); const kb = smooth((t - s - 0.1) / 0.4); b.style.width = (b.dataset.w * kb).toFixed(2) + "%"; if (t >= s) cur = i + 1; });
+  const totalRow = T ? rowsEl[rowsEl.length - 1] : null;
+  if (totalRow) { [...totalRow.children].forEach((c, j) => { if (!j) return; const k = smooth((t - TF + 0.1) / 0.25); [...c.children].forEach(x => { if (x.id !== "flash" && x.id !== "tv") x.style.opacity = k.toFixed(3); }); });
+    const kv = smooth((t - TV) / 0.25); document.getElementById("tv").style.opacity = kv.toFixed(3); document.getElementById("flash").style.opacity = (0.22 * Math.max(0, 1 - Math.abs(t - TV - 0.2) / 0.35)).toFixed(3); }
+  // selection box + fx bar
+  let k = cur ? cur : 1, txt = ""; if (cur) txt = String(R[cur - 1].value != null ? R[cur - 1].value : R[cur - 1].display);
+  if (T && t >= TF) { k = rowsEl.length - 1; const n = Math.max(0, Math.min(formula.length, Math.floor((t - TF) / 0.8 * formula.length))); txt = formula.slice(0, n); if (t >= TV) txt = formula; }
+  const [x, yy, w, h] = dCell(k); sel.style.transform = `translate(${x.toFixed(1)}px, ${yy.toFixed(1)}px)`; sel.style.width = w + "px"; sel.style.height = h + "px"; sel.style.opacity = t > T0 - 0.05 ? 1 : 0;
+  ref.textContent = "D" + (k + 1); fv.innerHTML = esc(txt) + (T && t >= TF && t < TV ? "<i></i>" : "");
+};
+window.FINAL = Math.min(9.2, (T ? TV : T0 + R.length * RS) + 0.6); window.at(0);
+</script></body></html>
