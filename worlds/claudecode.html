@@ -1,7 +1,10 @@
 <!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
 <!-- CLAUDECODE: a Claude Code CLI session. Welcome box, the prompt is typed into the input box, then the transcript
      prints: ⏺ tool calls, ⎿ results, a todo list that checks itself off, a spinner while it works.
-     structures: session. motion: type-run. Glyphs (⏺ ⎿ ☐ ☒ ✻) are drawn in CSS/SVG so every machine renders them. -->
+     structures: session. motion: type-run. Glyphs (⏺ ⎿ ☐ ☒ ✻) are drawn in CSS/SVG so every machine renders them.
+     Optional "reveal": after the run the terminal scrolls down to a small before/after preview, the mouse hovers it,
+     clicks, and it opens to fill the whole terminal. before/after use real images from the post folder ("img": "before.png")
+     or, with no img, a built-in illustration (vibecoded vs designed dashboard). -->
 <style>
 #cc { position: absolute; left: 32px; right: 32px; top: 262px; height: 838px; background: #141413; border: 1px solid #2B2A27; border-radius: 18px; overflow: hidden; box-shadow: 0 26px 60px -24px rgba(11,18,32,0.55); display: flex; flex-direction: column; }
 body.dark #cc { background: #11110F; box-shadow: 0 0 0 1px #2B2A27; }
@@ -13,7 +16,39 @@ body.dark #cc { background: #11110F; box-shadow: 0 0 0 1px #2B2A27; }
 #wel { border: 1.5px solid #D77757; border-radius: 10px; padding: 12px 16px; flex: 0 0 auto; }
 #wel .w1 { display: flex; align-items: center; gap: 10px; font-size: 15.5px; font-weight: 700; color: #FFFFFF; } #wel .w1 img { width: 18px; height: 18px; }
 #wel .w2 { margin-top: 6px; font-size: 13.5px; color: #8E8B82; padding-left: 28px; white-space: nowrap; overflow: hidden; }
-#tx { flex: 1; min-height: 0; overflow: hidden; padding-top: 12px; }
+#view { flex: 1; min-height: 0; overflow: hidden; position: relative; } #sc { position: absolute; left: 0; right: 0; top: 0; }
+#tx { padding-top: 12px; }
+#pv { margin-top: 8px; } #pv .row { display: flex; align-items: flex-start; gap: 14px; margin-top: 6px; }
+#thumb { position: relative; border: 1.5px solid #4A4842; border-radius: 10px; overflow: hidden; background: #1A1917; flex: 0 0 auto; }
+#thumb.hover { border-color: #D77757; box-shadow: 0 0 0 3px rgba(215,119,87,0.25); } #thumb .inner { position: absolute; left: 0; top: 0; transform-origin: 0 0; pointer-events: none; display: flex; flex-direction: column; background: #1A1917; }
+#pv .cap { padding-top: 4px; font-size: 13.5px; color: #ECEAE4; font-weight: 700; } #pv .cap .dim { display: block; margin-top: 6px; color: #8E8B82; font-weight: 500; }
+#tip { position: absolute; font-family: "JetBrains Mono"; font-size: 12px; font-weight: 700; color: #141413; background: #ECEAE4; border-radius: 6px; padding: 4px 9px; opacity: 0; z-index: 21; white-space: nowrap; }
+#full { position: absolute; left: 0; right: 0; top: 46px; bottom: 0; background: #1E1D1A; z-index: 5; opacity: 0; } #fullc { position: absolute; inset: 0; display: flex; flex-direction: column; opacity: 0; }
+.fbar { height: 36px; flex: 0 0 36px; display: flex; align-items: center; gap: 10px; padding: 0 16px; border-bottom: 1px solid #2E2D2A; font-family: "JetBrains Mono"; font-size: 12.5px; color: #A3A097; font-weight: 600; } .fbar i { width: 9px; height: 9px; border-radius: 50%; background: #D77757; }
+.ba { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px 18px 18px; }
+.col { display: flex; flex-direction: column; min-height: 0; } .chipl { display: flex; align-items: center; gap: 10px; height: 30px; margin-bottom: 10px; white-space: nowrap; overflow: hidden; }
+.chipl .k { font-family: "JetBrains Mono"; font-size: 12px; font-weight: 800; letter-spacing: 0.12em; padding: 4px 10px; border-radius: 6px; color: #141413; } .chipl .n { font-family: "Space Grotesk"; font-size: 15px; color: #CFCBC2; font-weight: 500; overflow: hidden; }
+.frame { flex: 1; min-height: 0; border-radius: 12px; overflow: hidden; position: relative; border: 1px solid #2E2D2A; } .frame img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+.mk { position: absolute; inset: 0; font-family: "Space Grotesk"; overflow: hidden; }
+.slop { background: radial-gradient(circle at 30% 0%, #3B0764, #0B0618 62%); color: #FFFFFF; padding: 18px 16px; }
+.slop .nav { display: flex; justify-content: space-between; align-items: center; } .slop .logo { font-weight: 800; font-size: 20px; background: linear-gradient(90deg, #A855F7, #EC4899); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.slop .pill { font-size: 10px; padding: 4px 10px; border-radius: 99px; background: linear-gradient(90deg, #7C3AED, #DB2777); box-shadow: 0 0 18px #C026D3; font-weight: 800; letter-spacing: 0.08em; }
+.slop .hero { margin-top: 22px; border-radius: 22px; padding: 22px 18px; background: linear-gradient(135deg, #7C3AED, #DB2777 60%, #F97316); box-shadow: 0 0 40px rgba(192,38,211,0.6); text-align: center; }
+.slop .h1 { font-size: 27px; font-weight: 800; line-height: 1.05; text-transform: uppercase; } .slop .p { margin-top: 8px; font-size: 12.5px; opacity: 0.92; }
+.slop .btn { margin-top: 14px; display: inline-block; padding: 10px 18px; border-radius: 99px; background: #FFFFFF; color: #7C3AED; font-weight: 800; font-size: 12px; box-shadow: 0 0 24px rgba(255,255,255,0.8); }
+.slop .stats { display: flex; gap: 9px; margin-top: 20px; align-items: flex-start; } .slop .st { flex: 1; border-radius: 18px; padding: 12px 8px; background: rgba(255,255,255,0.06); border: 1px solid rgba(168,85,247,0.6); box-shadow: 0 0 22px rgba(168,85,247,0.45); text-align: center; }
+.slop .s2 { margin-top: 16px; } .slop .s3 { margin-top: 6px; flex: 1.3; } .slop .lb { font-size: 11px; font-weight: 700; } .slop .v { font-size: 21px; font-weight: 800; margin-top: 6px; background: linear-gradient(90deg, #F0ABFC, #FDBA74); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.slop .chart { margin-top: 18px; height: 150px; border-radius: 20px; background: rgba(255,255,255,0.05); border: 1px solid rgba(236,72,153,0.5); box-shadow: 0 0 30px rgba(236,72,153,0.35); display: flex; align-items: flex-end; gap: 8px; padding: 14px; } .slop .chart i { flex: 1; border-radius: 8px 8px 0 0; background: linear-gradient(180deg, #F472B6, #7C3AED); }
+.slop .feat { margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; font-size: 12.5px; font-weight: 700; } .slop .feat div { padding: 9px 10px; border-radius: 14px; background: rgba(124,58,237,0.28); } .slop .feat div:nth-child(2) { margin-left: 12px; }
+.slop .ft { margin-top: 16px; text-align: center; font-size: 11px; opacity: 0.7; }
+.clean { background: #F7F6F2; color: #1C1B19; display: grid; grid-template-columns: 112px 1fr; }
+.clean .side { border-right: 1px solid #E6E3DB; padding: 18px 12px; display: flex; flex-direction: column; gap: 4px; } .clean .mark { width: 22px; height: 22px; border-radius: 6px; background: #1F5F4F; margin: 0 0 16px 6px; position: relative; } .clean .mark::after { content: ""; position: absolute; right: -3px; top: -3px; width: 8px; height: 8px; border-radius: 50%; background: #E8763A; border: 2px solid #F7F6F2; }
+.clean .nv { display: flex; align-items: center; gap: 8px; font-size: 12px; color: #6F6B63; padding: 7px 6px; border-radius: 6px; } .clean .nv.on { background: #ECE9E1; color: #1C1B19; font-weight: 600; } .clean .ic { width: 11px; height: 11px; border: 1.5px solid currentColor; border-radius: 3px; flex: 0 0 11px; } .clean .ic.c { border-radius: 50%; } .clean .ic.l { border-width: 0 0 1.5px 1.5px; border-radius: 0; }
+.clean .main { padding: 20px 16px; min-width: 0; } .clean .h { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; } .clean .sb { font-size: 11.5px; color: #6F6B63; margin-top: 2px; }
+.clean .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 16px; } .clean .kp { background: #FFFFFF; border: 1px solid #E6E3DB; border-radius: 10px; padding: 10px; } .clean .kp .l { font-size: 10px; color: #6F6B63; font-weight: 600; } .clean .kp .v { font-size: 18px; font-weight: 700; margin-top: 4px; letter-spacing: -0.02em; } .clean .kp .d { font-size: 10px; color: #1F7A5C; margin-top: 2px; font-weight: 600; }
+.clean .ch { margin-top: 12px; background: #FFFFFF; border: 1px solid #E6E3DB; border-radius: 10px; padding: 12px; } .clean .ch .t { font-size: 11.5px; font-weight: 600; } .clean .ch svg { display: block; margin-top: 8px; width: 100%; height: 150px; }
+.clean .ls { margin-top: 12px; background: #FFFFFF; border: 1px solid #E6E3DB; border-radius: 10px; } .clean .rw { display: flex; justify-content: space-between; align-items: center; padding: 9px 12px; font-size: 11.5px; border-top: 1px solid #EFECE5; } .clean .rw:first-child { border-top: 0; } .clean .rw .chp { font-size: 10px; padding: 2px 7px; border-radius: 99px; background: #E6F0EC; color: #1F5F4F; font-weight: 600; }
+#mouse { position: absolute; left: 0; top: 0; width: 26px; height: 32px; z-index: 22; opacity: 0; pointer-events: none; }
 .ln { display: flex; align-items: center; gap: 10px; white-space: nowrap; font-size: 14.5px; }
 .ln .t { flex: 1; min-width: 0; overflow: hidden; } .ln b { color: #FFFFFF; font-weight: 800; }
 .usr { background: #2A2926; border-radius: 6px; padding: 0 10px; color: #CFCBC2; margin-bottom: 6px; } .usr .gt { color: #8E8B82; font-weight: 700; }
@@ -35,13 +70,15 @@ footer { position: absolute; left: 44px; right: 44px; top: 1262px; display: flex
 <div id="stage"><div id="orb"></div><div id="hdr"></div>
 <div id="cc"><div class="tbar"><div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div><div class="ttl" id="ttl"></div><div class="tab">claude</div></div>
  <div id="body">
+  <div id="view"><div id="sc">
   <div id="wel"><div class="w1"><img id="spark1"><span>Welcome to Claude Code!</span></div><div class="w2">/help for help, /status for your current setup</div><div class="w2" data-fit data-slot="window.cwd" id="cwd"></div></div>
-  <div id="tx"></div>
+  <div id="tx"></div><div id="pv"></div></div></div>
   <div id="spin"><img id="spark2"><span id="spt" data-fit data-slot="window.spinner"></span><span class="dim">(esc to interrupt)</span></div>
   <div id="inp"><span class="gt">&gt;</span><span id="typed"></span><span class="cur" id="icur"></span></div>
   <div id="hint"><span>? for shortcuts</span><span id="hr" data-fit data-slot="window.hint"></span></div>
- </div></div>
-<div id="proof"></div>
+ </div><div id="full"></div></div>
+<div id="proof"></div><div id="tip" data-decor>open preview</div>
+<svg id="mouse" data-decor viewBox="0 0 26 32"><path d="M3 2 L3 25 L9 19.5 L13 29 L17 27.3 L13 18 L21 18 Z" fill="#FFFFFF" stroke="#141413" stroke-width="1.8" stroke-linejoin="round"/></svg>
 <footer><div class="src" data-maxlines="2" data-slot="source" id="src"></div><div class="cta" id="cta"></div></footer></div>
 <script src="lib.js"></script>
 <script>
@@ -64,23 +101,53 @@ blocks.forEach((b, bi) => {
   if (isTodo) b.todos.slice(0, 10).forEach((s, i) => L2.push({ k: "td", block: bi, todo: i, html: `${i === 0 && !(b.lines || []).length ? '<span class="elb"></span>' : '<span class="sp"></span>'}<span class="box">${X}</span><span class="t" data-fit data-slot="blocks.todos">${md(s)}</span>` }));
 });
 if (S.result) L2.push({ k: "res", gap: true, color: WHITE, html: `<span class="t" data-fit data-slot="result">${md(S.result)}</span>` });
-const tx = document.getElementById("tx");
+const tx = document.getElementById("tx"); const R = S.reveal || null; const POST = window.POST || "";
+// before / after: a real image from the post folder, or the built-in illustration
+const MOCK = {
+  before: `<div class="mk slop"><div class="nav"><span class="logo">🚀 VibeDash</span><span class="pill">✨ AI-POWERED</span></div>
+    <div class="hero"><div class="h1">Supercharge your growth 🔥</div><div class="p">The ULTIMATE all-in-one AI platform to 10x EVERYTHING!!!</div><div class="btn">🚀 GET STARTED NOW</div></div>
+    <div class="stats"><div class="st"><div class="lb">💰 Revenue</div><div class="v">$12.4K</div></div><div class="st s2"><div class="lb">👥 Users</div><div class="v">3,204</div></div><div class="st s3"><div class="lb">📈 Growth</div><div class="v">+24%</div></div></div>
+    <div class="chart">${[40, 65, 52, 88, 70, 96, 60].map(h => `<i style="height:${h}%"></i>`).join("")}</div>
+    <div class="feat"><div>⚡ Lightning fast</div><div>🤖 AI magic</div><div>💎 Premium vibes</div><div>🎯 10x results</div></div><div class="ft">Made with 💜 and AI ✨</div></div>`,
+  after: `<div class="mk clean"><div class="side"><div class="mark"></div><div class="nv on"><span class="ic"></span>Overview</div><div class="nv"><span class="ic c"></span>Customers</div><div class="nv"><span class="ic l"></span>Reports</div><div class="nv"><span class="ic"></span>Settings</div></div>
+    <div class="main"><div class="h">Overview</div><div class="sb">Last 30 days</div>
+    <div class="kpis"><div class="kp"><div class="l">Revenue</div><div class="v">$12.4K</div><div class="d">+8% vs last month</div></div><div class="kp"><div class="l">Active users</div><div class="v">3,204</div><div class="d">+112 this week</div></div><div class="kp"><div class="l">Growth</div><div class="v">24%</div><div class="d">on track</div></div></div>
+    <div class="ch"><div class="t">Revenue</div><svg viewBox="0 0 300 150" preserveAspectRatio="none"><g stroke="#EFECE5" stroke-width="1">${[30, 70, 110].map(y => `<line x1="0" x2="300" y1="${y}" y2="${y}"/>`).join("")}</g><polyline fill="none" stroke="#1F5F4F" stroke-width="2.5" stroke-linejoin="round" points="0,120 40,104 80,110 120,84 160,88 200,62 240,58 300,34"/><circle cx="300" cy="34" r="4" fill="#E8763A"/></svg></div>
+    <div class="ls"><div class="rw"><span>Northwind</span><span class="chp">Active</span></div><div class="rw"><span>Globex</span><span class="chp">Active</span></div><div class="rw"><span>Initech</span><span class="chp">Trial</span></div></div></div></div>`
+};
+const side = (k, c) => { const d = (R && R[k]) || {}; return `<div class="col"><div class="chipl"><span class="k" style="background:${c}">${esc(d.label || k.toUpperCase())}</span><span class="n" data-fit data-slot="reveal.${k}.note">${md(d.note || "")}</span></div>
+  <div class="frame">${d.img ? `<img src="${esc(POST + d.img)}">` : MOCK[k]}</div></div>`; };
+const fullHTML = () => `<div class="fbar"><i></i><span data-fit data-slot="reveal.title">${esc((R && R.title) || "Preview · before vs after")}</span></div><div class="ba">${side("before", "#F472B6")}${side("after", "#4EBA65")}</div>`;
 const proofOn = (S.proof || []).length > 0; if (!proofOn) { document.getElementById("proof").style.display = "none"; document.getElementById("cc").style.height = "960px"; }
+const full = document.getElementById("full"); if (R) full.innerHTML = `<div id="fullc">${fullHTML()}</div>`;
 tx.innerHTML = L2.map((l, i) => `<div class="ln ${l.k}${l.k === "td" ? " td" : ""}" id="x${i}" style="${l.gap ? "margin-top:8px;" : ""}">${l.color ? `<i class="dot" style="background:${l.color}"></i>` : ""}${l.html}</div>`).join("");
-// line height: fill the space we have, never more than 30px
-const avail = tx.clientHeight - 12 - 6 - L2.filter(l => l.gap).length * 8; const LH = Math.max(20, Math.min(30, Math.floor(avail / L2.length)));
+// line height: fill the visible terminal, never more than 30px (the reveal preview sits below the fold)
+const view = document.getElementById("view"), sc = document.getElementById("sc");
+const avail = view.clientHeight - document.getElementById("wel").offsetHeight - 12 - 6 - L2.filter(l => l.gap).length * 8; const LH = Math.max(20, Math.min(30, Math.floor(avail / L2.length)));
 L2.forEach((l, i) => document.getElementById("x" + i).style.height = LH + "px"); if (LH < 23) tx.querySelectorAll(".ln").forEach(e => e.style.fontSize = "13.5px");
+// the preview block: "⏺ Before / after" + a small window (a static, shrunk copy of the full overlay)
+const cc = document.getElementById("cc"); const FW = cc.clientWidth - 2, FH = cc.clientHeight - 46 - 2; const TW = 330, K = TW / FW, TH = Math.round(FH * K);
+if (R) document.getElementById("pv").innerHTML = `<div class="ln hd" id="pvh" style="height:${LH}px"><i class="dot" style="background:${GREEN}"></i><span class="t" data-fit data-slot="reveal.say">${md(R.say || "**Before / after:** saved")}</span></div>
+  <div class="row" id="pvr"><span class="elb" style="margin-top:2px"></span><div id="thumb" style="width:${TW}px;height:${TH}px"><div class="inner" style="width:${FW}px;height:${FH}px;transform:scale(${K.toFixed(4)})">${fullHTML()}</div></div>
+  <div class="cap"><span data-fit data-slot="reveal.file">${esc(R.file || "before-after.png")}</span><span class="dim">click to open</span></div></div>`;
 document.getElementById("proof").innerHTML = (S.proof || []).slice(0, 3).map(p => `<div class="pc"><div class="big" style="color:${col(p.color)}">${md(p.big)}</div><div class="lb" data-fit data-slot="proof.label">${md(p.label)}</div></div>`).join("");
 document.getElementById("src").innerHTML = md(S.source); document.getElementById("cta").textContent = S.cta || "";
 // timeline: type the prompt, submit, then the transcript runs. Todos tick off one by one.
-const P = W.prompt || ""; const typeS = 0.55, typeE = typeS + P.length * 0.045, submit = typeE + 0.35;
+const P = W.prompt || ""; const typeS = R ? 0.45 : 0.55, typeE = typeS + P.length * (R ? 0.035 : 0.045), submit = typeE + (R ? 0.28 : 0.35);
 const T = []; const TD = []; let t = submit;
 L2.forEach((l, i) => { if (l.k === "usr") { T[i] = t; t += 0.3; return; }
   if (l.k === "td") { const prev = L2[i - 1]; if (prev.k !== "td") TD.push({ first: i, n: 0 }); TD[TD.length - 1].n++; T[i] = t; t += 0.07; const next = L2[i + 1];
     if (!next || next.k !== "td") { const g = TD[TD.length - 1]; const dur = Math.min(0.32, 2.9 / g.n); g.s = t + 0.2; g.dur = dur; t = g.s + g.n * dur + 0.15; } return; }
   T[i] = t; t += l.k === "hd" || l.k === "res" ? 0.32 : 0.12; });
-let endT = t; const LIMIT = 8.4; if (endT > LIMIT) { const k = (LIMIT - submit) / (endT - submit); T.forEach((v, i) => T[i] = submit + (v - submit) * k); TD.forEach(g => { g.s = submit + (g.s - submit) * k; g.dur *= k; }); endT = LIMIT; }
+let endT = t; const LIMIT = R ? 5.0 : 8.4; if (endT > LIMIT) { const k = (LIMIT - submit) / (endT - submit); T.forEach((v, i) => T[i] = submit + (v - submit) * k); TD.forEach(g => { g.s = submit + (g.s - submit) * k; g.dur *= k; }); endT = LIMIT; }
 const finish = T[L2.length - 1] ?? endT;
+// reveal timeline: scroll down 5.1 to 5.8, mouse in 5.9 to 6.6, hover, click 6.95, open 7.0 to 7.6, full view held to the end
+const SC0 = 5.1, SC1 = 5.8, CU0 = 5.9, CU1 = 6.6, CL = 6.95, OP0 = 7.0, OP1 = 7.6; let G = null;
+function geo() { if (!R) return null; const D = Math.max(0, sc.scrollHeight - view.clientHeight + 4);
+  sc.style.transform = `translateY(${-D}px)`; const st = document.getElementById("stage").getBoundingClientRect(), th = document.getElementById("thumb").getBoundingClientRect(), fr = full.getBoundingClientRect(); sc.style.transform = "";
+  return { D, mx: th.left - st.left + th.width * 0.55, my: th.top - st.top + th.height * 0.5, tipX: th.left - st.left + th.width * 0.55 + 22, tipY: th.top - st.top + th.height * 0.5 - 34,
+    ins: [th.top - fr.top, fr.right - th.right, fr.bottom - th.bottom, th.left - fr.left] }; }
+window.relayout = () => { G = geo(); };
 window.DURATION = 10;
 window.at = time => { tick(ease(time / 0.9)); const fade = 1 - smooth((time - 9.55) / 0.4);
   document.getElementById("wel").style.opacity = (smooth((time - 0.1) / 0.3) * fade).toFixed(3);
@@ -93,6 +160,17 @@ window.at = time => { tick(ease(time / 0.9)); const fade = 1 - smooth((time - 9.
       el.classList.toggle("done", time >= s0 + g.dur * 0.85); el.classList.toggle("now", time >= s0 && time < s0 + g.dur * 0.85); } });
   const working = time > submit + 0.2 && time < finish; const sp = document.getElementById("spin");
   sp.style.opacity = (working ? 1 : 0) * fade; document.getElementById("spark2").style.opacity = (0.55 + 0.45 * Math.sin(time * 9)).toFixed(3);
+  if (!R) return; if (!G) G = geo();
+  const s1 = smooth((time - SC0) / (SC1 - SC0)); sc.style.transform = `translateY(${(-G.D * s1).toFixed(1)}px)`;
+  const ph = smooth((time - SC0 - 0.05) / 0.2), pr = smooth((time - SC0 - 0.25) / 0.25); document.getElementById("pvh").style.opacity = ph.toFixed(3); document.getElementById("pvr").style.opacity = pr.toFixed(3);
+  const m = document.getElementById("mouse"), c = smooth((time - CU0) / (CU1 - CU0)); const x0 = 1000, y0 = 1180;
+  const x = x0 + (G.mx - x0) * c, y = y0 + (G.my - y0) * c - Math.sin(c * Math.PI) * 60; const press = time >= CL && time < CL + 0.14 ? 2 : 0;
+  m.style.transform = `translate(${x.toFixed(1)}px, ${(y + press).toFixed(1)}px)`; m.style.opacity = (smooth((time - CU0) / 0.2) * (1 - smooth((time - OP0 - 0.2) / 0.3)) * fade).toFixed(3);
+  const hov = time >= CU1 - 0.05 && time < OP1; document.getElementById("thumb").classList.toggle("hover", hov);
+  const tip = document.getElementById("tip"); tip.style.transform = `translate(${G.tipX.toFixed(1)}px, ${G.tipY.toFixed(1)}px)`; tip.style.opacity = ((hov && time < OP0 ? smooth((time - CU1 + 0.05) / 0.15) : 0) * fade).toFixed(3);
+  const o = smooth((time - OP0) / (OP1 - OP0)); const [a, b, d, e] = G.ins.map(v => (v * (1 - o)).toFixed(1));
+  full.style.clipPath = `inset(${a}px ${b}px ${d}px ${e}px round ${(10 * (1 - o)).toFixed(1)}px)`; full.style.opacity = (smooth((time - OP0) / 0.12) * fade).toFixed(3);
+  document.getElementById("fullc").style.opacity = smooth((time - OP0 - 0.18) / 0.35).toFixed(3); // the window grows, its content fades in (no scaling)
 };
-window.FINAL = Math.min(9.2, Math.max(endT + 0.5, 8.6)); window.at(0);
+window.FINAL = R ? 8.4 : Math.min(9.2, Math.max(endT + 0.5, 8.6)); window.at(0);
 </script></body></html>

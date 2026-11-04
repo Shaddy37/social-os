@@ -20,7 +20,8 @@ async function open(slots, scale) {
   const page = await browser.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: scale });
   const theme = opt("theme") || slots.theme || "light";
   if (fontFix) await page.route(/^https?:/, r => r.abort()); // local fonts given: skip the web so nothing hangs
-  await page.addInitScript(([s, th]) => { window.SLOTS = s; window.THEME = th; }, [slots, theme]);
+  const post = path.relative(path.join(ROOT, "worlds"), path.resolve(dir)).split(path.sep).join("/") + "/"; // worlds can load images from the post folder (e.g. before.png)
+  await page.addInitScript(([s, th, po]) => { window.SLOTS = s; window.THEME = th; window.POST = po; }, [slots, theme, post]);
   const tpl = path.join(ROOT, "worlds", (slots.world || slots.template) + ".html"); if (!fs.existsSync(tpl)) throw new Error("no world called " + (slots.world || slots.template));
   await page.goto(pathToFileURL(tpl).href, { waitUntil: "domcontentloaded", timeout: 60000 });
   if (fontFix) await page.addStyleTag({ content: fontFix });

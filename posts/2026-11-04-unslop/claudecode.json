@@ -76,5 +76,18 @@
     }
   ],
   "source": "**Stars read 04/11/2026** (GitHub API). Mock session: steps as the unslop README lists them.",
-  "cta": "DM me BUILD"
+  "cta": "DM me BUILD",
+  "reveal": {
+    "say": "**Before / after:** one frame from the story video",
+    "file": "before-after.png",
+    "title": "Preview · before vs after (illustration)",
+    "before": {
+      "label": "BEFORE",
+      "note": "glow, emoji, shouty copy"
+    },
+    "after": {
+      "label": "AFTER",
+      "note": "1 accent, real icons, calm copy"
+    }
+  }
 }

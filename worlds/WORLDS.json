@@ -350,7 +350,7 @@
   },
   "claudecode": {
     "label": "Claude Code session",
-    "look": "a real Claude Code CLI: orange welcome box, the prompt typed into the input box, ⏺ tool calls with ⎿ results, a todo list that checks itself off, a spinner while it works",
+    "look": "a real Claude Code CLI: orange welcome box, the prompt typed into the input box, ⏺ tool calls with ⎿ results, a todo list that checks itself off; optional reveal: it scrolls to a small before/after preview, the mouse clicks it open to full terminal",
     "inspired_by": "Shadab's own Claude Code sessions (he asked for the real CLI look, Nov 4 2026)",
     "shapes": [
       "steps",
@@ -398,7 +398,14 @@
       "proof[].big": 8,
       "proof[].label": 34,
       "source": 100,
-      "cta": 20
+      "cta": 20,
+      "reveal.say": 60,
+      "reveal.file": 28,
+      "reveal.title": 46,
+      "reveal.before.label": 10,
+      "reveal.before.note": 34,
+      "reveal.after.label": 10,
+      "reveal.after.note": 34
     }
   }
 }

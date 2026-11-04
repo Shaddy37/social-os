@@ -1,5 +1,5 @@
 {
-  "_help": "CLAUDECODE. A Claude Code CLI session. window.prompt is typed into the input box, then blocks print in order. A block is ONE of: tool+arg (green dot, e.g. Skill(unslop)), say (white dot, plain sentence), title+todos (a todo list that checks itself off). lines = the ⎿ results under it (0 to 3). Never invent file names, line counts or results: only what the source says. Copy examples/_gold/claudecode.json.",
+  "_help": "CLAUDECODE. A Claude Code CLI session. window.prompt is typed into the input box, then blocks print in order. A block is ONE of: tool+arg (green dot, e.g. Skill(unslop)), say (white dot, plain sentence), title+todos (a todo list that checks itself off). lines = the ⎿ results under it (0 to 3). Never invent file names, line counts or results: only what the source says. Copy examples/_gold/claudecode.json. OPTIONAL reveal: after the run it scrolls to a small before/after window, the mouse opens it full size. Use REAL screenshots when you have them: put before.png and after.png in the post folder and set reveal.before.img / reveal.after.img. With no img it shows a built-in illustration, so then say (illustration) in reveal.title.",
   "world": "claudecode",
   "theme": "<<FILL: from post.json>>",
   "structure": "session",
@@ -48,5 +48,20 @@
     }
   ],
   "source": "<<FILL>>",
-  "cta": "DM me BUILD"
+  "cta": "DM me BUILD",
+  "reveal": {
+    "say": "**Before / after:** <<FILL>>",
+    "file": "before-after.png",
+    "title": "Preview · before vs after",
+    "before": {
+      "label": "BEFORE",
+      "note": "<<FILL>>",
+      "img": "before.png"
+    },
+    "after": {
+      "label": "AFTER",
+      "note": "<<FILL>>",
+      "img": "after.png"
+    }
+  }
 }
