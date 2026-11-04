@@ -1,0 +1,91 @@
+{
+  "world": "pipeline",
+  "theme": "light",
+  "structure": "branch",
+  "motion": "focus-walk",
+  "headline": "What 1 Claude Skill Does\nto a [[Vibecoded UI]]",
+  "sub": {
+    "bold": "4 steps, in this order.",
+    "rest": "From audit to story video."
+  },
+  "stages": [
+    {
+      "kicker": "STEP 1 · AUDIT",
+      "title": "It names every tell",
+      "line": "Purple gradients, glows, emoji, **with where each lives**",
+      "chips": [
+        "gradients",
+        "glows",
+        "emoji labels",
+        "shouty copy",
+        "uneven spacing"
+      ],
+      "color": "pink"
+    },
+    {
+      "kicker": "STEP 2 · DIRECTION",
+      "title": "It picks a direction",
+      "line": "Taken from **your product**, not from a preset",
+      "chips": [
+        "a character",
+        "a world",
+        "1 or 2 colours",
+        "1 signature detail"
+      ],
+      "color": "violet"
+    },
+    {
+      "kicker": "STEP 3 · 9 PASSES",
+      "title": "Then 9 passes, in order",
+      "line": "**Spacing first.** Motion always goes last.",
+      "chips": [
+        "spacing",
+        "colour",
+        "icons",
+        "copy",
+        "type",
+        "layout",
+        "details",
+        "visuals",
+        "motion"
+      ],
+      "numbered": true,
+      "color": "blue"
+    },
+    {
+      "kicker": "STEP 4 · THE CALL",
+      "question": "Already good?",
+      "branch": {
+        "a": {
+          "tag": "YES",
+          "title": "It tells you so",
+          "line": "and suggests **small fixes**",
+          "color": "green"
+        },
+        "b": {
+          "tag": "NO",
+          "title": "It unslops the screen",
+          "line": "then renders a **story video**",
+          "color": "orange"
+        }
+      },
+      "color": "green"
+    }
+  ],
+  "resultLabel": "THE RESULT",
+  "result": "1 command: **/unslop this dashboard**",
+  "proof": [
+    {
+      "big": "7,690",
+      "label": "GitHub stars in **6 days**",
+      "color": "violet"
+    },
+    {
+      "big": "<10s",
+      "label": "story video, **ready**",
+      "color": "green"
+    }
+  ],
+  "source": "**Free skill by Damir Sokolovsky.** Run it before you show anyone.",
+  "cta": "DM me BUILD"
+}

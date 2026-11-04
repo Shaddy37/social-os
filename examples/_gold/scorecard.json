@@ -1,0 +1,68 @@
+{
+  "world": "scorecard",
+  "theme": "dark",
+  "structure": "tape",
+  "motion": "stamp",
+  "headline": "Claude Code vs Codex:\nThe [[Tale of the Tape]]",
+  "sub": {
+    "bold": "2 terminal agents I run daily.",
+    "rest": "Same job, 2 bets."
+  },
+  "a": {
+    "tag": "RED CORNER",
+    "name": "Claude Code",
+    "by": "by **Anthropic**",
+    "logo": "claude.svg",
+    "color": "orange"
+  },
+  "b": {
+    "tag": "BLUE CORNER",
+    "name": "Codex",
+    "by": "by **OpenAI**",
+    "logo": "openai.svg",
+    "color": "blue"
+  },
+  "rows": [
+    {
+      "label": "GITHUB STARS",
+      "a": "154k",
+      "b": "133k",
+      "win": "a"
+    },
+    {
+      "label": "FORKS",
+      "a": "25.6k",
+      "b": "21.1k",
+      "win": "a"
+    },
+    {
+      "label": "WRITTEN IN",
+      "a": "TypeScript",
+      "b": "Rust",
+      "win": "tie"
+    },
+    {
+      "label": "LICENSE",
+      "a": "proprietary",
+      "b": "Apache 2.0",
+      "win": "b"
+    },
+    {
+      "label": "LAUNCHED",
+      "a": "Feb 2025",
+      "b": "Apr 2025",
+      "win": "tie"
+    },
+    {
+      "label": "RUNS IN",
+      "a": "your terminal",
+      "b": "your terminal",
+      "win": "tie"
+    }
+  ],
+  "tally_label": "ROUNDS WON",
+  "stamp": "WINNER",
+  "verdict": "Claude Code has the crowd. **Codex has the open license.**",
+  "source": "**I run both.** Claude Code ships my 3 products, Codex reviews the diffs.",
+  "cta": "DM me BUILD"
+}

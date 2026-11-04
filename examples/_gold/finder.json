@@ -1,0 +1,178 @@
+{
+  "world": "finder",
+  "theme": "light",
+  "structure": "tree",
+  "motion": "expand",
+  "headline": "The {{12}} Repos in My\n[[~/stack]] Folder",
+  "sub": {
+    "bold": "{{1.36M}} GitHub stars between them.",
+    "rest": "Grouped the way I use them."
+  },
+  "window": {
+    "title": "stack",
+    "search": "Search",
+    "columns": [
+      "Name",
+      "★",
+      "Used in"
+    ]
+  },
+  "groups": [
+    {
+      "id": "agents",
+      "name": "Agents",
+      "color": "violet",
+      "note": "they type"
+    },
+    {
+      "id": "frontend",
+      "name": "Frontend",
+      "color": "blue"
+    },
+    {
+      "id": "backend",
+      "name": "Backend",
+      "color": "green"
+    },
+    {
+      "id": "mcp",
+      "name": "MCP",
+      "color": "orange"
+    },
+    {
+      "id": "video",
+      "name": "Video",
+      "color": "pink"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Hermes Agent",
+      "group": "agents",
+      "logo": "hermes.png",
+      "display": "260k",
+      "job": "Learns my setup as it runs",
+      "used": "daily"
+    },
+    {
+      "name": "OpenCode",
+      "group": "agents",
+      "logo": "opencode.svg",
+      "display": "224k",
+      "job": "Open source agent, any model",
+      "used": "daily"
+    },
+    {
+      "name": "Claude Code",
+      "group": "agents",
+      "logo": "claude.svg",
+      "display": "154k",
+      "job": "Reads the repo, ships it",
+      "used": "all 3 products"
+    },
+    {
+      "name": "Codex",
+      "group": "agents",
+      "logo": "openai.svg",
+      "display": "133k",
+      "job": "OpenAI's agent, built in Rust",
+      "used": "daily"
+    },
+    {
+      "name": "React",
+      "group": "frontend",
+      "logo": "react.svg",
+      "display": "252k",
+      "job": "The UI layer, React 19",
+      "used": "GoPickStack"
+    },
+    {
+      "name": "Tailwind CSS",
+      "group": "frontend",
+      "logo": "tailwind.svg",
+      "display": "98.1k",
+      "job": "Styling in the markup, v4",
+      "used": "GoPickStack"
+    },
+    {
+      "name": "TanStack Start",
+      "group": "frontend",
+      "logo": "tanstack.svg",
+      "display": "15.3k",
+      "job": "The full-stack framework",
+      "used": "GoPickStack"
+    },
+    {
+      "name": "Supabase",
+      "group": "backend",
+      "logo": "supabase.svg",
+      "display": "114k",
+      "job": "The Postgres database",
+      "used": "ApePublish"
+    },
+    {
+      "name": "Wrangler",
+      "group": "backend",
+      "logo": "workers.svg",
+      "display": "4.7k",
+      "job": "Deploys to Cloudflare Workers",
+      "used": "GoPickStack"
+    },
+    {
+      "name": "GitHub MCP",
+      "group": "mcp",
+      "logo": "github.svg",
+      "display": "34.2k",
+      "job": "Agents read all 3 of my repos",
+      "used": "all 3 repos"
+    },
+    {
+      "name": "Supabase MCP",
+      "group": "mcp",
+      "logo": "supabase.svg",
+      "display": "3.0k",
+      "job": "Agents read the DB, I OK writes",
+      "used": "ApePublish"
+    },
+    {
+      "name": "Remotion",
+      "group": "video",
+      "logo": "remotion.svg",
+      "display": "70.4k",
+      "job": "Renders my 1080x1920 reels",
+      "used": "my reels"
+    }
+  ],
+  "selected": "Claude Code",
+  "sidebar": {
+    "favoritesLabel": "FAVORITES",
+    "favorites": [
+      "stack",
+      "gopickstack",
+      "apepublish",
+      "aifloxium"
+    ],
+    "label": "TAGS",
+    "proofLabel": "SHIPPED WITH THEM",
+    "proof": [
+      {
+        "big": "224+",
+        "label": "tools tested on **gopickstack.com**",
+        "color": "blue"
+      },
+      {
+        "big": "50,000+",
+        "label": "posts generated on **apepublish.com**",
+        "color": "green"
+      },
+      {
+        "big": "1",
+        "label": "person on the team. **Agents type.**",
+        "color": "violet"
+      }
+    ]
+  },
+  "status": "12 repos · **{{1.36M}}** ★ between them · 2 SaaS shipped",
+  "source": "**Every repo here is one I actually ship with.**",
+  "cta": "DM me BUILD"
+}

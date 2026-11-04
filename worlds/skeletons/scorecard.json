@@ -1,0 +1,41 @@
+{
+  "_help": "SCORECARD. A vs B, tale of the tape. 4 to 8 rows. Each row: label (CAPS), a, b, win = \"a\", \"b\" or \"tie\". The tally and the WINNER stamp count themselves from win, never type a score. Every number in a or b must be in facts.json. Copy examples/_gold/scorecard.json.",
+  "world": "scorecard",
+  "theme": "<<FILL: from post.json>>",
+  "structure": "tape",
+  "motion": "stamp",
+  "headline": "<<FILL: line 1>>\n<<FILL: line 2 with [[accent]]>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "a": {
+    "tag": "RED CORNER",
+    "name": "<<FILL>>",
+    "by": "by **<<FILL>>**",
+    "logo": "",
+    "mono": "<<FILL: 2 letters>>",
+    "color": "orange"
+  },
+  "b": {
+    "tag": "BLUE CORNER",
+    "name": "<<FILL>>",
+    "by": "by **<<FILL>>**",
+    "logo": "",
+    "mono": "<<FILL: 2 letters>>",
+    "color": "blue"
+  },
+  "rows": [
+    {
+      "label": "<<FILL: CAPS>>",
+      "a": "<<FILL>>",
+      "b": "<<FILL>>",
+      "win": "<<FILL: a, b or tie>>"
+    }
+  ],
+  "tally_label": "ROUNDS WON",
+  "stamp": "WINNER",
+  "verdict": "<<FILL: one line, max 60 chars, with **bold**>>",
+  "source": "**<<FILL: proof or credit, said like a person. e.g. Every repo here is one I ship with. NEVER dates, stars read, GitHub API, mock, session, README>>** <<FILL: optional, or delete>>",
+  "cta": "DM me BUILD"
+}

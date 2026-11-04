@@ -1,0 +1,51 @@
+{
+  "_help": "PIPELINE. 3 to 5 stages in order. A stage is EITHER kicker + title + line (+ up to 9 chips, numbered: true to number them) OR kicker + question + branch {a, b} (each: tag, title, line). structure branch shows the 2 outcomes as cards, linear shows them as chips. Copy examples/_gold/pipeline.json.",
+  "world": "pipeline",
+  "theme": "<<FILL: from post.json>>",
+  "structure": "<<FILL: from design.md>>",
+  "motion": "focus-walk",
+  "headline": "<<FILL: line 1>>\n<<FILL: line 2 with [[accent]]>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "stages": [
+    {
+      "kicker": "STEP 1 · <<FILL>>",
+      "title": "<<FILL>>",
+      "line": "<<FILL: one line with **bold**>>",
+      "chips": [
+        "<<FILL>>"
+      ],
+      "color": "violet"
+    },
+    {
+      "kicker": "STEP 2 · <<FILL>>",
+      "question": "<<FILL: the decision>>",
+      "branch": {
+        "a": {
+          "tag": "YES",
+          "title": "<<FILL>>",
+          "line": "<<FILL>>"
+        },
+        "b": {
+          "tag": "NO",
+          "title": "<<FILL>>",
+          "line": "<<FILL>>"
+        }
+      },
+      "color": "green"
+    }
+  ],
+  "resultLabel": "THE RESULT",
+  "result": "<<FILL: the payoff, with **bold**>>",
+  "proof": [
+    {
+      "big": "<<FILL>>",
+      "label": "<<FILL>>",
+      "color": "violet"
+    }
+  ],
+  "source": "**<<FILL: proof or credit, said like a person. e.g. Every repo here is one I ship with. NEVER dates, stars read, GitHub API, mock, session, README>>** <<FILL: optional, or delete>>",
+  "cta": "DM me BUILD"
+}

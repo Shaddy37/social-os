@@ -1,0 +1,64 @@
+{
+  "_help": "FINDER. A macOS Finder list view. 2 to 5 groups (coloured tag folders), 6 to 12 rows. Each row: name, group (a group id), display (short stars), job, used. selected = the exact name of the hero row. Copy examples/_gold/finder.json.",
+  "world": "finder",
+  "theme": "<<FILL: from post.json>>",
+  "structure": "tree",
+  "motion": "expand",
+  "headline": "<<FILL: line 1>>\n<<FILL: line 2 with [[accent]]>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "window": {
+    "title": "<<FILL: folder name>>",
+    "search": "Search",
+    "columns": [
+      "Name",
+      "★",
+      "Used in"
+    ]
+  },
+  "groups": [
+    {
+      "id": "a",
+      "name": "<<FILL>>",
+      "color": "violet"
+    }
+  ],
+  "rows": [
+    {
+      "name": "<<FILL>>",
+      "group": "a",
+      "logo": "",
+      "mono": "<<FILL: 2 letters>>",
+      "display": "<<FILL>>",
+      "job": "<<FILL: max 30 chars>>",
+      "used": "<<FILL>>"
+    }
+  ],
+  "selected": "<<FILL: exact row name>>",
+  "sidebar": {
+    "favoritesLabel": "FAVORITES",
+    "favorites": [
+      "<<FILL: this folder>>",
+      "<<FILL: up to 3 more>>"
+    ],
+    "label": "TAGS",
+    "proofLabel": "SHIPPED WITH THEM",
+    "proof": [
+      {
+        "big": "224+",
+        "label": "tools tested on **gopickstack.com**",
+        "color": "blue"
+      },
+      {
+        "big": "50,000+",
+        "label": "posts generated on **apepublish.com**",
+        "color": "green"
+      }
+    ]
+  },
+  "status": "<<FILL: one line total, e.g. 12 repos · **{{1.36M}}** ★ between them>>",
+  "source": "**<<FILL: proof or credit, said like a person. e.g. Every repo here is one I ship with. NEVER dates, stars read, GitHub API, mock, session, README>>** <<FILL: optional, or delete>>",
+  "cta": "DM me BUILD"
+}
