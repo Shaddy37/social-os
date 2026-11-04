@@ -1,0 +1,28 @@
+{
+  "_what": "Every skill Antigravity installs into .agents/skills/ with: node setup/install-skills.mjs. From Charlie Hills' guide '27 Things to Install into Claude for LinkedIn' (the free ones that fit this OS). Our own skills, anti-slop and plain-words, are written by Brain and already live in .agents/skills/. Which step uses which: .agents/skills/README.md.",
+  "skills": [
+    { "name": "humanizer", "repo": "blader/humanizer", "path": "", "used_at": "/caption clean pass, after anti-slop: strips the signs of AI writing" },
+    { "name": "last30days", "repo": "mvanhorn/last30days-skill", "path": "skills/last30days", "needs": "Python 3.12 or newer", "used_at": "/idea: what real people said this month about the top 2 topics" },
+    { "name": "impeccable", "repo": "pbakaus/impeccable", "path": ".agents/skills/impeccable", "used_at": "/new-world only: polish a new world's design. Never on a post" },
+    { "name": "skill-creator", "repo": "anthropics/skills", "path": "skills/skill-creator", "used_at": "making a new skill for this OS (strong model only)" },
+    { "name": "voice-builder", "repo": "charlie947/social-media-skills", "path": "skills/voice-builder", "used_at": "/onboard and /refresh: rebuild brand/VOICE.md from his real posts in data/corpus/me" },
+    { "name": "hook-generator", "repo": "charlie947/social-media-skills", "path": "skills/hook-generator", "used_at": "/hooks: 6 extra hook drafts, then pick with brand/HOOKS.md and plain-words" },
+    { "name": "post-writer", "repo": "charlie947/social-media-skills", "path": "skills/post-writer", "used_at": "only when Shadab asks to rewrite an old post. Never instead of /caption" },
+    { "name": "post-formatter", "repo": "charlie947/social-media-skills", "path": "skills/post-formatter", "used_at": "only when Shadab pastes his own draft to format. Never instead of /caption" },
+    { "name": "post-scorer", "repo": "charlie947/social-media-skills", "path": "skills/post-scorer", "used_at": "after check.mjs says READY: a second score. Under 40 of 50, rewrite the weak part" },
+    { "name": "niche-research", "repo": "charlie947/social-media-skills", "path": "skills/niche-research", "used_at": "/idea backup, when fewer than 3 trends pass the topic test" },
+    { "name": "content-matrix", "repo": "charlie947/social-media-skills", "path": "skills/content-matrix", "used_at": "weekly planning: a table of ideas. Only ideas that pass the topic test get used" },
+    { "name": "profile-optimizer", "repo": "charlie947/social-media-skills", "path": "skills/profile-optimizer", "used_at": "once a month: LinkedIn headline, about and banner" },
+    { "name": "pinned-comment", "repo": "charlie947/social-media-skills", "path": "skills/pinned-comment", "used_at": "drafts for the optional C3 comment" }
+  ],
+  "later": {
+    "_what": "In the same repos, not installed yet. They belong to the Instagram OS and the Substack OS.",
+    "charlie947/social-media-skills": ["gemini-carousel", "gemini-infographic", "graphic-designer", "quote-post", "reels-scripting", "youtube-thumbnail", "newsletter-voice", "analytics-dashboard"]
+  },
+  "not_installed": {
+    "anti-slop, remove-ai-slop, linkedin-score, publish-check, post-strategist, trend-fit and the other AI OS skills": "Charlie's paid course only. We built our own anti-slop and plain-words, and check.mjs is our scorer",
+    "claude-in-chrome": "a Chrome extension for the Claude app, not for Antigravity",
+    "notion-mcp": "Shadab works in ClickUp, not Notion",
+    "apify-mcp": "the cloud brain (.github/workflows/brain.yml) already runs Apify with his key, only when he asks"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_what": "Brain's fingerprints (git hash-object) of every file 01-os-update.patch changes. node setup/verify.mjs 01 compares them.",
+  "files": {
+    ".agent/workflows/caption.md": "b249c37357a7b5eb84d14cc468c9bcfd706ce1e3",
+    ".agent/workflows/idea.md": "d88e6153d08e6c4e38e2c04ef7e3cec0c6b95eef",
+    ".agent/workflows/post.md": "09445429d7edaf28bb21119cded265db7e5611b2",
+    "AGENTS.md": "689876c9d5a118a6e5580c227d4d507ababfde0d",
+    "README.md": "bacf1b14ec34824cddbeb295bb0b8b84b9671eb5",
+    "brand/DESIGN.md": "8b971e9476107ea71ce27d126402069566cc7da4",
+    "brand/HOOKS.md": "6fdeedf721e990e2df97b15bdc7bbc4c8347ea30",
+    "brand/PROOF.md": "988090d75f5ad232df94f72b6ef2cfea5204d84a",
+    "brand/REJECTED.md": "e0cabcdd87c6fede97d4562f382d7e98d0d63d8e",
+    "brand/VOICE.md": "ee90cfd2e6776ee819947e366c3c973d6ea3de82",
+    "brand/WINNERS.md": "9ac9bc32d16238e894ae1c1021df57117b78c606",
+    "brand/rules.json": "00209871c05849a7d81273f992ad678dbdbaa84f",
+    "data/lanes.json": "85202523b246c05a175e5583491787c1c49dd887",
+    "examples/_gold/caption.md": "068105749555fe2b84ac029a913e1bb06a564d85",
+    "scripts/check.mjs": "a03b3eb231ec25741ebd7e0fa7667d7967958934",
+    "scripts/render.mjs": "2c8a0ee80b99cfbe933722988a2a608f315aa97e",
+    "scripts/selftest.mjs": "d0ae74db78ddfb8362eb78adf701491eeecd0d2b",
+    "scripts/trends.mjs": "470c15b1d99e6bd188bcb70f1655daabc73cb1ce",
+    "worlds/skeletons/caption.md": "d1702fb98362a213be868dbba60fcc437ef05082"
+  }
+}

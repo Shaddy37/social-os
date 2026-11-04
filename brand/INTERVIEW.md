@@ -1,0 +1,81 @@
+# INTERVIEW.md: Shadab in his own words
+
+Read this before /idea, /hooks, /caption, /onboard and /refresh. Every answer here came from Shadab himself.
+Never overwrite an answer. Add new rounds at the bottom. If another file disagrees with this one, this one wins
+and the other file gets fixed.
+
+## Why this repo exists (Nov 4)
+
+- "This repo is what I will use after 1 month when I don't have you, so I want it to be a perfect OS system... each thing proper."
+- After November, Antigravity runs the OS from these files alone. Everything the OS knows lives in the repo: this
+  file, brand/, AGENTS.md, the workflows and .agents/skills/. Never only in a chat or in Brain's memory.
+- He never runs npm, git or zips himself. Brain or Antigravity does. He types slash commands.
+- Cloud runs (GitHub + Apify) happen only when he asks: "do not go for GitHub for the run, it will be on my call." No schedule.
+
+## Round 1 (Nov 4)
+
+### Platforms
+- "The main two platforms that I use are LinkedIn and Facebook." He posts on Facebook almost daily, more than on
+  LinkedIn, and he can share LinkedIn posts to Facebook. He is also on X, Instagram and Substack.
+- This OS covers LinkedIn first, plus X and Facebook: "whenever you make a LinkedIn post you will have to make a very
+  proper X and Facebook post, their caption, and I will also give a PNG for Facebook."
+- His Facebook topics and niche are different from LinkedIn. A separate Facebook OS comes later. For now, every
+  LinkedIn post gets a proper Facebook version.
+- Instagram OS (carousels) and Substack OS come later, as separate systems.
+
+### Readers and the goal
+- "My readers should be founders and developers... I want people to learn from me and I want people to hire me."
+
+### What he sells
+- He builds SaaS for creators and shows people how to use AI: "you can call it AI consultant for now."
+- "My price is starting from thousand dollar." Builds start at $1,000.
+
+### The March and April posts (283k and 146k impressions)
+- "I actually stole those ideas from X. That Boris, I was scrolling X and I suddenly saw that post, that visual, and
+  then I said to AI, build a caption for it. So it was basically X and AI that made my post."
+- "They are using one topic again and again from other creators. I am also doing this, but we do it very badly."
+- What the OS learns from it: insider news from X (W1 in brand/WINNERS.md) is his real engine. Doing it well means
+  a simple topic, explained in plain words, with his own take on top.
+
+### Proof
+- "You have real results, that is ApePublish and GoPickStack. I do not have any client or anything else."
+
+### Off-limits
+- "The one topic I will not post about is coding too deep, machine learning, like Python, those things."
+
+## Nov 4, after the demo post (brand/REJECTED.md 15)
+
+- "This post is one of the worst posts I have ever seen. It has no topic, it has nothing great here... even the
+  visuals are not even good... I don't understand what is this resending."
+- The new rule: "Choose one of the best topics, but simple topics that can be understood by any person in the world.
+  This is not a fixed thing. There will be some topics that will be complex, so you will have to understand those
+  complex topics and explain them too."
+- Where it lives now: law 20 in AGENTS.md, the "simple" row in /idea, plain_words in brand/rules.json,
+  .agents/skills/plain-words.
+
+## How we work (Nov 4)
+
+- The skills Charlie Hills lists in "27 Things to Install into Claude for LinkedIn" (humanizer, last30days, his free
+  skills and more) get installed by Antigravity through the command line, into this repo's .agents/skills/.
+- The loop: Brain writes a mission in setup/missions/ and pushes it. Shadab pastes setup/PROMPT.md into Antigravity.
+  Antigravity pulls, does the mission, pushes. Brain checks the push.
+- "If you have any kind of confusion, you can ask me." Ask, never guess.
+
+## What he loved
+
+- The spreadsheet world and "What Every Coding Agent Costs Per Month": "very very great". It felt like a real Excel sheet.
+- Every "no", in his words: brand/REJECTED.md.
+
+## Round 2 (ask next, in one message, then wait)
+
+1. The visuals in the message-threads demo: what felt wrong? Too much text, the dark look, the layout, or the topic dragging them down?
+2. What do you post on Facebook today: which topics, which language (English, Urdu, Roman Urdu), and what got the most reactions?
+3. When do you post on LinkedIn and on Facebook (day and time)?
+4. Which creators besides Charlie Hills should the OS learn from, on LinkedIn, X and Facebook?
+5. 3 real stories from building ApePublish and GoPickStack: what broke, what you changed, the number after.
+6. Which real numbers can the OS show as proof (users, posts, visitors, revenue)? Only ones you are OK sharing.
+
+## Round 3 (later)
+
+- His voice: phrases he says, words he never uses, how he opens a chat. Then rebuild brand/VOICE.md with the
+  voice-builder skill from his real posts (data/corpus/me).
