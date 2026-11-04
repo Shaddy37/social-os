@@ -1,0 +1,2042 @@
+{
+  "generated": "2026-11-04T11:38:14.430Z",
+  "live": true,
+  "social": true,
+  "sources": [
+    "hackernews 77",
+    "github-new-repos 50",
+    "tool-releases 12",
+    "reddit skipped (HTTP 403)",
+    "news 101",
+    "watchlist 0",
+    "linkedin-search 200",
+    "x-search 3"
+  ],
+  "clusters": [
+    {
+      "score": 35.1,
+      "title": "XiaoyeCodes/code-animation-prompts: 341 种代码动画风格提示词、196 张参考静帧与离线挑选器，封装为 Claude Code / Codex Skill，支持一键导入与 HTML 视频渲染。",
+      "url": "https://github.com/XiaoyeCodes/code-animation-prompts",
+      "lane": 10,
+      "lane_words": [
+        "claude code",
+        "antigravity",
+        "codex",
+        "coding agent"
+      ],
+      "stack": [
+        "claude code",
+        "codex",
+        "antigravity",
+        "gemini",
+        "claude",
+        "mcp",
+        "skill"
+      ],
+      "newest_hours": 1,
+      "sources": [
+        "hn",
+        "github",
+        "linkedin",
+        "news"
+      ],
+      "outlets": [
+        "SiliconANGLE",
+        "R&D World",
+        "CyberSecurityNews",
+        "Cyber Press",
+        "GBHackers News",
+        "FourWeekMBA"
+      ],
+      "linkedin": "CROWDED: 20 LinkedIn posts in 72h. Needs a hands-on angle, not a summary",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "ranked",
+        "cost"
+      ],
+      "angles": [
+        "Hands-on: try it with claude code + codex today and post what really happened.",
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "Rank it: the real numbers in this story, sorted, plus your pick."
+      ],
+      "numbers": [
+        {
+          "value": "1,316",
+          "means": "Hacker News points",
+          "source": "https://news.ycombinator.com/item?id=50354960",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "447",
+          "means": "Hacker News comments",
+          "source": "https://news.ycombinator.com/item?id=50354960",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "487",
+          "means": "Hacker News points",
+          "source": "https://news.ycombinator.com/item?id=50352757",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "148",
+          "means": "Hacker News comments",
+          "source": "https://news.ycombinator.com/item?id=50352757",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "482",
+          "means": "GitHub stars, repo created 2026-10-29",
+          "source": "https://github.com/XiaoyeCodes/code-animation-prompts",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "80",
+          "means": "GitHub stars per day since launch",
+          "source": "https://github.com/XiaoyeCodes/code-animation-prompts",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "hn",
+          "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
+          "url": "https://news.ycombinator.com/item?id=50354960",
+          "link": "https://github.com/postmanlabs/postman-app-support/issues/14370",
+          "at": "2026-11-03T17:22:37Z"
+        },
+        {
+          "src": "hn",
+          "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
+          "url": "https://news.ycombinator.com/item?id=50352757",
+          "at": "2026-11-03T14:53:41Z"
+        },
+        {
+          "src": "release",
+          "title": "openai/codex 0.168.0-alpha.1",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.1",
+          "at": "2026-11-04T02:54:53Z"
+        },
+        {
+          "src": "release",
+          "title": "openai/codex 0.167.0-alpha.4",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4",
+          "at": "2026-11-03T02:24:00Z"
+        },
+        {
+          "src": "release",
+          "title": "openai/codex 0.167.0-alpha.3",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.3",
+          "at": "2026-11-01T22:26:17Z"
+        },
+        {
+          "src": "release",
+          "title": "openai/codex 0.167.0-alpha.2",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.2",
+          "at": "2026-11-01T19:00:13Z"
+        },
+        {
+          "src": "github",
+          "title": "XiaoyeCodes/code-animation-prompts: 341 种代码动画风格提示词、196 张参考静帧与离线挑选器，封装为 Claude Code / Codex Skill，支持一键导入与 HTML 视频渲染。",
+          "url": "https://github.com/XiaoyeCodes/code-animation-prompts",
+          "at": "2026-10-29T10:45:47Z"
+        },
+        {
+          "src": "linkedin",
+          "title": "Every engineer I know codes with Claude, Codex or Cursor now. Most coding interviews still ban it or worse still using Leetcode-style coding",
+          "url": "https://www.linkedin.com/posts/thetaung-dev_every-engineer-i-know-codes-with-claude-activity-7523402517221720065-DX9B",
+          "at": "2026-11-03T15:15:38.165Z",
+          "author": "Thet Aung"
+        }
+      ],
+      "id": "T1"
+    },
+    {
+      "score": 25.4,
+      "title": "AI Can Write More of the Code. We Still Have to Engineer the System",
+      "url": "https://news.ycombinator.com/item?id=50331998",
+      "lane": 10,
+      "lane_words": [
+        "claude code",
+        "coding agent",
+        "ai coding",
+        "claude"
+      ],
+      "stack": [
+        "claude code",
+        "claude",
+        "cloudflare",
+        "mcp",
+        "skill"
+      ],
+      "newest_hours": 0,
+      "sources": [
+        "x",
+        "hn",
+        "linkedin",
+        "news"
+      ],
+      "outlets": [
+        "Help Net Security",
+        "Healthcare IT News",
+        "Fierce Healthcare",
+        "Redmondmag.com"
+      ],
+      "linkedin": "CROWDED: 26 LinkedIn posts in 72h. Needs a hands-on angle, not a summary",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "ranked",
+        "catalogue"
+      ],
+      "angles": [
+        "Hands-on: try it with claude code + claude today and post what really happened.",
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "Rank it: the real numbers in this story, sorted, plus your pick."
+      ],
+      "numbers": [
+        {
+          "value": "3,363",
+          "means": "likes on @AnatoliKopadze's post on X",
+          "source": "https://x.com/AnatoliKopadze/status/2117635023092211803",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "47",
+          "means": "Hacker News points",
+          "source": "https://news.ycombinator.com/item?id=50331998",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "30",
+          "means": "Hacker News comments",
+          "source": "https://news.ycombinator.com/item?id=50331998",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "68",
+          "means": "LinkedIn reactions on Claude Code Community's post",
+          "source": "https://www.linkedin.com/posts/claude-code_claudecode-anthropic-agenticai-activity-7523594956620558336-Zh1G",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "39",
+          "means": "LinkedIn reactions on Carter Busse's post",
+          "source": "https://www.linkedin.com/posts/carterbusse_mcp-activity-7523444333233205248-fnns",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "20",
+          "means": "LinkedIn reactions on Greg Neville's post",
+          "source": "https://www.linkedin.com/posts/gregorytneville_mcp-aisecurity-ciso-activity-7523389394976804864-hxaI",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "x",
+          "title": "This is f*cking insane. The engineer who built Claude Code just dropped a 28-minute video on how to write prompts that actually work. I've s",
+          "url": "https://x.com/AnatoliKopadze/status/2117635023092211803",
+          "at": "2026-11-03T15:08:27.000Z",
+          "author": "AnatoliKopadze"
+        },
+        {
+          "src": "hn",
+          "title": "AI Can Write More of the Code. We Still Have to Engineer the System",
+          "url": "https://news.ycombinator.com/item?id=50331998",
+          "link": "https://picon.dev/en/publications/ai-assisted-engineering/",
+          "at": "2026-11-02T01:35:02Z"
+        },
+        {
+          "src": "linkedin",
+          "title": "Claude Code is changing more than how we write code. It's changing how engineering teams operate. 🚀",
+          "url": "https://www.linkedin.com/posts/claude-code_claudecode-anthropic-agenticai-activity-7523594956620558336-Zh1G",
+          "at": "2026-11-04T04:00:19.293Z",
+          "author": "Claude Code Community"
+        },
+        {
+          "src": "linkedin",
+          "title": "Next up in Josh Cramoy and I’s MCP server saving token series: Slack",
+          "url": "https://www.linkedin.com/posts/carterbusse_mcp-activity-7523444333233205248-fnns",
+          "at": "2026-11-03T18:01:47.879Z",
+          "author": "Carter Busse"
+        },
+        {
+          "src": "linkedin",
+          "title": "A new article of mine is up on CSO Online: Securing MCP servers before the AI rollout outpaces security.",
+          "url": "https://www.linkedin.com/posts/gregorytneville_mcp-aisecurity-ciso-activity-7523389394976804864-hxaI",
+          "at": "2026-11-03T14:23:29.578Z",
+          "author": "Greg Neville"
+        },
+        {
+          "src": "news",
+          "title": "AI coding agents are installing MCP servers that will never be patched",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2FQd08xVGNFN3pSdHVpc1dEbUkyUUk5MEF4emhFdTExWTItbWp1a2ROSWUtNGoySVh6T0V0X0g4OEprOGEzVUZBNDFRRkNINENIWW5SdFlYSmNuaHdDWFR4cVFyeVdBOURhZG5mVXZGRHQtdUsxNVhOZVVDOFRmZ19B?oc=5",
+          "at": "2026-11-03T05:45:53.000Z",
+          "outlet": "Help Net Security"
+        },
+        {
+          "src": "news",
+          "title": "Athenahealth launches server to connect patient records to Anthropic's Claude",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2E4a1FVbFVvRVV5V3hMbVNINGZHQkdqT1J0Slk1ZVZuU0NXYzdCS0lFZUszOHlSeGhHT1RwckVtdHFTWHNaSldUMjVuc3JfWXRlV3IwRUlxR05SYk5WUF9KUXZ6eVRwRl8yYUtCUGdhc0NkXzVRb3FoRTUxQzJRdFN2T21BV0lWX1NLRXM0cy1YNE14ZDJsYkhNZ0FxNDVCeGZWejRWbEJNMVZI?oc=5",
+          "at": "2026-11-03T15:53:20.000Z",
+          "outlet": "Healthcare IT News"
+        },
+        {
+          "src": "news",
+          "title": "Athenahealth launches tool to bring patient health records into Anthropic's Claude",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMU9mUnA3eGNRaE42VV9SdE5yWFpwUVBWazdiNFV2QmpsWFY5V1hrdV9wMEJiUFIxamVLaXNLNmNTczRGRHZkMWlDT0JWUkhhZExkc25BeWhxNDN2TThXcUszN3dVcU5VS3NCbzUySmRva0NjRmFHVmNfTXhRTWlUYWswVzNzRjRjQ3JKbk9pX2tKM2d1cHlQUWRBSDZfblZSTkV5Z2VzRnJJVTNVem05VmUwTzE3OGE1dXVZN0JJMlQydHpHUS1tVVR3?oc=5",
+          "at": "2026-11-02T14:00:00.000Z",
+          "outlet": "Fierce Healthcare"
+        }
+      ],
+      "id": "T2"
+    },
+    {
+      "score": 16,
+      "title": "Excited to release our new Cheminformatics skills for Google Antigravity!",
+      "url": "https://www.linkedin.com/posts/michael-v-levine-813206139_agentic-cheminformatics-with-google-antigravity-activity-7523431021418270720-wQ3K",
+      "lane": 10,
+      "lane_words": [
+        "antigravity",
+        "claude",
+        "harness",
+        "agentic"
+      ],
+      "stack": [
+        "antigravity",
+        "claude",
+        "skill"
+      ],
+      "newest_hours": 0,
+      "sources": [
+        "linkedin",
+        "news"
+      ],
+      "outlets": [
+        "Google DeepMind",
+        "IT Brief UK",
+        "Forkast News",
+        "Google Cloud"
+      ],
+      "linkedin": "CROWDED: 11 LinkedIn posts in 72h. Needs a hands-on angle, not a summary",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "steps",
+        "system"
+      ],
+      "angles": [
+        "Hands-on: try it with antigravity + claude today and post what really happened.",
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "262",
+          "means": "LinkedIn reactions on Michael V. LeVine's post",
+          "source": "https://www.linkedin.com/posts/michael-v-levine-813206139_agentic-cheminformatics-with-google-antigravity-activity-7523431021418270720-wQ3K",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "124",
+          "means": "LinkedIn reactions on Sukhdeep Singh's post",
+          "source": "https://www.linkedin.com/posts/sukhdeep15_continuing-our-work-on-antigravity-for-science-activity-7523438304751591425-QpT4",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "40",
+          "means": "LinkedIn reactions on Zoi Tsangalidou's post",
+          "source": "https://www.linkedin.com/posts/zoi-tsangalidou_i-am-very-excited-to-share-that-today-were-activity-7523444866509443075-oy00",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "21",
+          "means": "LinkedIn reactions on Amanda Fitch's post",
+          "source": "https://www.linkedin.com/posts/amandafitch_oct-29-2026-harnesses-the-strange-machines-activity-7523399280183885825-si3D",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "11",
+          "means": "LinkedIn reactions on Morgan Joscelyn's post",
+          "source": "https://www.linkedin.com/posts/morganjoscelyn_softwareengineering-aiecosystem-devops-activity-7523505093367914496-nnPu",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "5",
+          "means": "LinkedIn reactions on Vane Colin's post",
+          "source": "https://www.linkedin.com/posts/vanecolin_plugin-marketplace-in-antigravity-activity-7523414000941039616-ns8M",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "linkedin",
+          "title": "Excited to release our new Cheminformatics skills for Google Antigravity!",
+          "url": "https://www.linkedin.com/posts/michael-v-levine-813206139_agentic-cheminformatics-with-google-antigravity-activity-7523431021418270720-wQ3K",
+          "at": "2026-11-03T17:08:54.095Z",
+          "author": "Michael V. LeVine"
+        },
+        {
+          "src": "linkedin",
+          "title": "Continuing our work on Antigravity for Science, today we're introducing Cheminformatics Skills.",
+          "url": "https://www.linkedin.com/posts/sukhdeep15_continuing-our-work-on-antigravity-for-science-activity-7523438304751591425-QpT4",
+          "at": "2026-11-03T17:37:50.577Z",
+          "author": "Sukhdeep Singh"
+        },
+        {
+          "src": "linkedin",
+          "title": "I am very excited to share that today we're bringing Cheminformatics Skills to Google Antigravity.",
+          "url": "https://www.linkedin.com/posts/zoi-tsangalidou_i-am-very-excited-to-share-that-today-were-activity-7523444866509443075-oy00",
+          "at": "2026-11-03T18:03:55.022Z",
+          "author": "Zoi Tsangalidou"
+        },
+        {
+          "src": "news",
+          "title": "Agentic Cheminformatics with Google Antigravity",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ3RhUWRXXzlzV09IcEQ0c0Q4VXlMTUNaVGNvVXBBeHpLNmV4cmhwV1hKZ0x3YVVERUx3MTBJbUZ0eGVMTTYxdGJSTngwT1dQNTRqdl9WM0NzOVNkcFprUWQ4RDRieWVFZnZLMVREMElxU2pYdUNmVlhuejJrcFROMUJWOA?oc=5",
+          "at": "2026-11-03T17:02:35.000Z",
+          "outlet": "Google DeepMind"
+        },
+        {
+          "src": "news",
+          "title": "Google Cloud adds Claude models to Antigravity tools",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQzBxMldsOWdoa2IzNXpEMmlydzlMU1RUbWhCWUpZRmpoR1Ryamg4Ui1wR3YxWW9CYWhPUHlKNHBydFRMSUhydkdQZEVVWlFDUHVDZlRweEZRQ3NHVnhNVnZWQXF4RTc3SGhkMHBBWlN5MU1mZkE3ZDl1b2ZJcXpLRG8ySEtJdWs?oc=5",
+          "at": "2026-11-03T20:32:00.000Z",
+          "outlet": "IT Brief UK"
+        },
+        {
+          "src": "news",
+          "title": "Google Bundles Cloud Docs and Guardrails Into an Antigravity Plugin",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT0lrekFUQkdfdzFLMmVwaXdEXzRrYUx2cUVNWDRUVzdiUDdvUHJLclpJR0ZjZl9HcEpNTml5T1R5RkhfTzl0R2c0X0VEeVRnTWZPcm50OUJHbUItLVNlVHFPSUJfemVjQmFmNUpnaThtWWF6allvWDNvTnBScGhsQlNwc3cyN1ZSV3ZrYVpXTVIyalk?oc=5",
+          "at": "2026-11-03T09:52:06.000Z",
+          "outlet": "Forkast News"
+        },
+        {
+          "src": "news",
+          "title": "Google Cloud Developer plugin now available in Antigravity Marketplace",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMkUtWHRDM195amJpZlZaalpRbF9uclpBZmN6dlpUUkRGV0hieFZ3dVM5ZjZHSUQzaFJwSlRJMkZfZmJkNUlkbjZrWHNqWXh4dFZSckhrZ3pzS1NxOTQ0QWtXLUVmLVN1dFlmMXlBXzNydFh4NE1aOUg5a2FMaW8zT002QThrTFpsRWhreXVQNklXbUh0Vk43U2R5UHpGOHprQWVzYXNkQl9hbXdPRkNRWFItXzFYSVJOekhyODJiYVdvMC1NdUVhTUliNWQ?oc=5",
+          "at": "2026-11-02T22:21:47.000Z",
+          "outlet": "Google Cloud"
+        },
+        {
+          "src": "linkedin",
+          "title": "A quick vid to show you how to create a harness with Antigravity. A harness is like an avatar. When you slip an agent into a harness, it can",
+          "url": "https://www.linkedin.com/posts/amandafitch_oct-29-2026-harnesses-the-strange-machines-activity-7523399280183885825-si3D",
+          "at": "2026-11-03T15:02:46.395Z",
+          "author": "Amanda Fitch"
+        }
+      ],
+      "id": "T3"
+    },
+    {
+      "score": 15.8,
+      "title": "Friday was my last day at Anthropic. Two years ago, when Claude Code was a small internal tool, I asked it to build an RL env. I steered it ",
+      "url": "https://x.com/_catwu/status/2117731934340337676",
+      "lane": 8,
+      "lane_words": [
+        "claude code",
+        "claude",
+        "anthropic"
+      ],
+      "stack": [
+        "claude code",
+        "claude"
+      ],
+      "newest_hours": 13,
+      "sources": [
+        "x",
+        "linkedin"
+      ],
+      "outlets": [],
+      "linkedin": "warming: 1 LinkedIn post(s) in 72h",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "steps"
+      ],
+      "angles": [
+        "Hands-on: try it with claude code + claude today and post what really happened.",
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "11,677",
+          "means": "likes on @_catwu's post on X",
+          "source": "https://x.com/_catwu/status/2117731934340337676",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "498",
+          "means": "LinkedIn reactions on Katie Schwartz's post",
+          "source": "https://www.linkedin.com/posts/kirschkatie_breaking-catherine-wu-head-of-product-for-activity-7523506479098757120-SIZI",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "x",
+          "title": "Friday was my last day at Anthropic. Two years ago, when Claude Code was a small internal tool, I asked it to build an RL env. I steered it ",
+          "url": "https://x.com/_catwu/status/2117731934340337676",
+          "at": "2026-11-03T21:33:33.000Z",
+          "author": "_catwu"
+        },
+        {
+          "src": "linkedin",
+          "title": "Breaking: Catherine Wu (Head of Product for Claude Code) is leaving Anthropic. Her last day was on Friday.",
+          "url": "https://www.linkedin.com/posts/kirschkatie_breaking-catherine-wu-head-of-product-for-activity-7523506479098757120-SIZI",
+          "at": "2026-11-03T22:08:44.608Z",
+          "author": "Katie Schwartz"
+        }
+      ],
+      "id": "T4"
+    },
+    {
+      "score": 12.7,
+      "title": "Goldman Sachs just ended their vibe coding experiment.",
+      "url": "https://www.linkedin.com/posts/jamesduez_ai-banking-riskmanagement-activity-7523350591868153857-dHMt",
+      "lane": 8,
+      "lane_words": [
+        "claude code",
+        "claude",
+        "vibe cod"
+      ],
+      "stack": [
+        "claude code",
+        "claude"
+      ],
+      "newest_hours": 16,
+      "sources": [
+        "linkedin",
+        "news"
+      ],
+      "outlets": [
+        "The New Stack",
+        "PYMNTS.com"
+      ],
+      "linkedin": "warming: 2 LinkedIn post(s) in 72h",
+      "posted": null,
+      "shapes": [
+        "cost",
+        "system"
+      ],
+      "angles": [
+        "Hands-on: try it with claude code + claude today and post what really happened.",
+        "Receipt: what it costs or saves in YOUR stack, per month or per task.",
+        "System: where it sits in your setup (you + 4 agents) and what you changed."
+      ],
+      "numbers": [
+        {
+          "value": "321",
+          "means": "LinkedIn reactions on James Duez's post",
+          "source": "https://www.linkedin.com/posts/jamesduez_ai-banking-riskmanagement-activity-7523350591868153857-dHMt",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "0",
+          "means": "LinkedIn reactions on Pavithra Lamahewa's post",
+          "source": "https://www.linkedin.com/posts/pavithralamahewa_goldman-didnt-ban-vibe-coding-it-banned-activity-7523459319422607360-1_Rc",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "linkedin",
+          "title": "Goldman Sachs just ended their vibe coding experiment.",
+          "url": "https://www.linkedin.com/posts/jamesduez_ai-banking-riskmanagement-activity-7523350591868153857-dHMt",
+          "at": "2026-11-03T11:49:18.196Z",
+          "author": "James Duez"
+        },
+        {
+          "src": "news",
+          "title": "Goldman Sachs restricted Claude Code for bankers — but made one surprising exception",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VTVBkUmVHa2hCbk9saW9obndpRmhQMXQ4YVlqWkF0VVlkd21UMVN2a1dHZGVwXzhFeE9WdURsTVg3QXpRdTJLcGpPV01aOHdEOEFGdXJDWGFzMlZXdUE?oc=5",
+          "at": "2026-11-03T19:20:46.000Z",
+          "outlet": "The New Stack"
+        },
+        {
+          "src": "news",
+          "title": "Goldman Sachs Bars Bankers From Using Claude Code and GitHub",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNclZrZGl6M0NLSFpRNXhZMEItQmhQR1QyUEpudk5WeU02eXF4MjAzUS15VlllV0ZyYXZkQmdPM1BZZzZac2VTQTJvekM3VTYtOEx1aXBudmpVakw5RXNXYWExc05Od1FOdzY0T01sZkNCOU80X3lVOXJfVXFJR0FjdXVmTUJVTHgzSGFJWEFLMHRTQmRPaU5RWUdzOHFBWTJvbE5sZFp6NmVCbC1JN2RQS2Npaw?oc=5",
+          "at": "2026-11-02T18:45:22.000Z",
+          "outlet": "PYMNTS.com"
+        },
+        {
+          "src": "linkedin",
+          "title": "Goldman didn't ban vibe coding. It banned building without a reviewer.",
+          "url": "https://www.linkedin.com/posts/pavithralamahewa_goldman-didnt-ban-vibe-coding-it-banned-activity-7523459319422607360-1_Rc",
+          "at": "2026-11-03T19:01:20.865Z",
+          "author": "Pavithra Lamahewa"
+        }
+      ],
+      "id": "T5"
+    },
+    {
+      "score": 12.1,
+      "title": "RikiyaT/lm_understand-logs: Complete logs of the experiments in the blog post 'LLMs can understand and write neural network weights'",
+      "url": "https://github.com/RikiyaT/lm_understand-logs",
+      "lane": 3,
+      "lane_words": [
+        "qwen",
+        "llm"
+      ],
+      "stack": [],
+      "newest_hours": 18,
+      "sources": [
+        "hn",
+        "github"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "steps"
+      ],
+      "angles": [
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "991",
+          "means": "Hacker News points",
+          "source": "https://news.ycombinator.com/item?id=50351111",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "203",
+          "means": "Hacker News comments",
+          "source": "https://news.ycombinator.com/item?id=50351111",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "642",
+          "means": "Hacker News points",
+          "source": "https://news.ycombinator.com/item?id=50355251",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "188",
+          "means": "Hacker News comments",
+          "source": "https://news.ycombinator.com/item?id=50355251",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "144",
+          "means": "Hacker News points",
+          "source": "https://news.ycombinator.com/item?id=50344861",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "22",
+          "means": "Hacker News comments",
+          "source": "https://news.ycombinator.com/item?id=50344861",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "hn",
+          "title": "The 'Astra can read and write weights to improve Qwen' post is misleading",
+          "url": "https://news.ycombinator.com/item?id=50351111",
+          "link": "https://honnibal.dev/blog/astra-read-write-misleading",
+          "at": "2026-11-03T12:21:17Z"
+        },
+        {
+          "src": "hn",
+          "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+          "url": "https://news.ycombinator.com/item?id=50355251",
+          "link": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
+          "at": "2026-11-03T17:40:00Z"
+        },
+        {
+          "src": "hn",
+          "title": "LLMs are not superhuman at reading and writing neural network weights",
+          "url": "https://news.ycombinator.com/item?id=50344861",
+          "link": "https://www.seangoedecke.com/llms-are-not-superhuman-at-reading-and-writing-neural-network-weights/",
+          "at": "2026-11-02T22:26:53Z"
+        },
+        {
+          "src": "github",
+          "title": "RikiyaT/lm_understand-logs: Complete logs of the experiments in the blog post 'LLMs can understand and write neural network weights'",
+          "url": "https://github.com/RikiyaT/lm_understand-logs",
+          "at": "2026-10-29T04:17:30Z"
+        }
+      ],
+      "id": "T6"
+    },
+    {
+      "score": 11.9,
+      "title": "Last night an AI agent performed brain surgery on a mouse",
+      "url": "https://news.ycombinator.com/item?id=50336138",
+      "lane": 4.5,
+      "lane_words": [
+        "claude",
+        "agent",
+        "ai"
+      ],
+      "stack": [
+        "claude"
+      ],
+      "newest_hours": 3,
+      "sources": [
+        "hn",
+        "linkedin"
+      ],
+      "outlets": [],
+      "linkedin": "warming: 2 LinkedIn post(s) in 72h",
+      "posted": null,
+      "shapes": [
+        "ranked",
+        "cost"
+      ],
+      "angles": [
+        "Hands-on: try it with claude today and post what really happened.",
+        "Rank it: the real numbers in this story, sorted, plus your pick.",
+        "Receipt: what it costs or saves in YOUR stack, per month or per task."
+      ],
+      "numbers": [
+        {
+          "value": "142",
+          "means": "Hacker News points",
+          "source": "https://news.ycombinator.com/item?id=50336138",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "116",
+          "means": "Hacker News comments",
+          "source": "https://news.ycombinator.com/item?id=50336138",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "1",
+          "means": "LinkedIn reactions on Max Anstey's post",
+          "source": "https://www.linkedin.com/posts/max-anstey-7006921ba_something-odd-is-still-happening-with-claude-activity-7523670241176985601-l01Z",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "2",
+          "means": "LinkedIn reactions on Marco Cleinman's post",
+          "source": "https://www.linkedin.com/posts/marco-cleinman-422730302_claude-commercialrealestate-realestate-activity-7523552633115095040-awvD",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "hn",
+          "title": "Last night an AI agent performed brain surgery on a mouse",
+          "url": "https://news.ycombinator.com/item?id=50336138",
+          "link": "https://twitter.com/OcanaSantero/status/2115442964574908902",
+          "at": "2026-11-02T12:50:59Z"
+        },
+        {
+          "src": "linkedin",
+          "title": "Something odd is still happening with Claude, on the button last night as I hit 70% weekly usage.",
+          "url": "https://www.linkedin.com/posts/max-anstey-7006921ba_something-odd-is-still-happening-with-claude-activity-7523670241176985601-l01Z",
+          "at": "2026-11-04T08:59:28.530Z",
+          "author": "Max Anstey"
+        },
+        {
+          "src": "linkedin",
+          "title": "Had some fun experimenting with Claude last night.",
+          "url": "https://www.linkedin.com/posts/marco-cleinman-422730302_claude-commercialrealestate-realestate-activity-7523552633115095040-awvD",
+          "at": "2026-11-04T01:12:08.583Z",
+          "author": "Marco Cleinman"
+        }
+      ],
+      "id": "T7"
+    },
+    {
+      "score": 11.6,
+      "title": "October was a big month for Claude Code 🍁 We shipped mods, made the desktop app better at running lots of sessions side by side, gave you m",
+      "url": "https://x.com/ClaudeDevs/status/2117670658113155075",
+      "lane": 6.5,
+      "lane_words": [
+        "claude code",
+        "claude"
+      ],
+      "stack": [
+        "claude code",
+        "claude"
+      ],
+      "newest_hours": 18,
+      "sources": [
+        "x"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "steps"
+      ],
+      "angles": [
+        "Hands-on: try it with claude code + claude today and post what really happened.",
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "9,401",
+          "means": "likes on @ClaudeDevs's post on X",
+          "source": "https://x.com/ClaudeDevs/status/2117670658113155075",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "x",
+          "title": "October was a big month for Claude Code 🍁 We shipped mods, made the desktop app better at running lots of sessions side by side, gave you m",
+          "url": "https://x.com/ClaudeDevs/status/2117670658113155075",
+          "at": "2026-11-03T17:30:03.000Z",
+          "author": "ClaudeDevs"
+        }
+      ],
+      "id": "T8"
+    },
+    {
+      "score": 10.7,
+      "title": "I built 50 Claude Skills to help with using Claude across HR",
+      "url": "https://www.linkedin.com/posts/ramiro-roballos_i-built-50-claude-skills-to-help-with-using-activity-7523384103489097729-PQ3F",
+      "lane": 5,
+      "lane_words": [
+        "claude",
+        "skill",
+        "skills"
+      ],
+      "stack": [
+        "claude",
+        "skill"
+      ],
+      "newest_hours": 22,
+      "sources": [
+        "linkedin"
+      ],
+      "outlets": [],
+      "linkedin": "warming: 1 LinkedIn post(s) in 72h",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "steps"
+      ],
+      "angles": [
+        "Hands-on: try it with claude + skill today and post what really happened.",
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "885",
+          "means": "LinkedIn reactions on Ramiro Roballos's post",
+          "source": "https://www.linkedin.com/posts/ramiro-roballos_i-built-50-claude-skills-to-help-with-using-activity-7523384103489097729-PQ3F",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "linkedin",
+          "title": "I built 50 Claude Skills to help with using Claude across HR",
+          "url": "https://www.linkedin.com/posts/ramiro-roballos_i-built-50-claude-skills-to-help-with-using-activity-7523384103489097729-PQ3F",
+          "at": "2026-11-03T14:02:27.989Z",
+          "author": "Ramiro Roballos"
+        }
+      ],
+      "id": "T9"
+    },
+    {
+      "score": 9.1,
+      "title": "UncensoredLabs/uncensored-ai-api: Uncensored AI API and browser chat: DeepSeek and GLM models, streaming, Python and TypeScript examples, pricing and setup guides.",
+      "url": "https://github.com/UncensoredLabs/uncensored-ai-api",
+      "lane": 7,
+      "lane_words": [
+        "coding agent",
+        "agent",
+        "deepseek",
+        "ai"
+      ],
+      "stack": [],
+      "newest_hours": 2,
+      "sources": [
+        "github",
+        "news"
+      ],
+      "outlets": [
+        "Technology Org"
+      ],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "cost",
+        "steps"
+      ],
+      "angles": [
+        "Receipt: what it costs or saves in YOUR stack, per month or per task.",
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "446",
+          "means": "GitHub stars, repo created 2026-11-01",
+          "source": "https://github.com/UncensoredLabs/uncensored-ai-api",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "171",
+          "means": "GitHub stars per day since launch",
+          "source": "https://github.com/UncensoredLabs/uncensored-ai-api",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "49",
+          "means": "GitHub forks",
+          "source": "https://github.com/UncensoredLabs/uncensored-ai-api",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "github",
+          "title": "UncensoredLabs/uncensored-ai-api: Uncensored AI API and browser chat: DeepSeek and GLM models, streaming, Python and TypeScript examples, pricing and setup guides.",
+          "url": "https://github.com/UncensoredLabs/uncensored-ai-api",
+          "at": "2026-11-01T20:53:34Z"
+        },
+        {
+          "src": "news",
+          "title": "DeepSeek Open-Sources Super-Agent, a Coding Agent That Works From Team Chat",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOWRQWmRtMFZFaDVDWGpNYXg2WV9pcVlKcVItSXlrS0twTU55X3VPZU1OSFFOUGhQUmlMcXg5dkVIemtCMFYydFdxc2lDOTQzUFZYNjhZOEpBTHlzdmt2V0JRRXlqRG9DZ0xnSFI3Y0stYnNyRFZpNzg5ekh6czVoVW5vUk40WEE5ZVA1ZVNseXplX3Z3b2hGTUFiN1RvS3Vk?oc=5",
+          "at": "2026-11-04T09:57:00.000Z",
+          "outlet": "Technology Org"
+        }
+      ],
+      "id": "T10"
+    },
+    {
+      "score": 8.7,
+      "title": "Balanov/shim: Tiny local-first AI harness: any model, MCP and Agent Skills, natural-language CLI. Zero dependencies. MIT.",
+      "url": "https://github.com/Balanov/shim",
+      "lane": 8,
+      "lane_words": [
+        "mcp",
+        "harness",
+        "agent",
+        "skill"
+      ],
+      "stack": [
+        "mcp",
+        "skill"
+      ],
+      "newest_hours": 42,
+      "sources": [
+        "github"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "system"
+      ],
+      "angles": [
+        "Hands-on: try it with mcp + skill today and post what really happened.",
+        "System: where it sits in your setup (you + 4 agents) and what you changed."
+      ],
+      "numbers": [
+        {
+          "value": "449",
+          "means": "GitHub stars, repo created 2026-11-02",
+          "source": "https://github.com/Balanov/shim",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "258",
+          "means": "GitHub stars per day since launch",
+          "source": "https://github.com/Balanov/shim",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "6",
+          "means": "GitHub forks",
+          "source": "https://github.com/Balanov/shim",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "github",
+          "title": "Balanov/shim: Tiny local-first AI harness: any model, MCP and Agent Skills, natural-language CLI. Zero dependencies. MIT.",
+          "url": "https://github.com/Balanov/shim",
+          "at": "2026-11-02T17:54:29Z"
+        }
+      ],
+      "id": "T11"
+    },
+    {
+      "score": 8.3,
+      "title": "I used Claude Code to control apps that weren't built for AI, and it opens up a whole new workflow",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaHJ6dGlqZVRFay1tWkhxdnpnOTQxaUxNOFg1ZC16Z0VLLVJGV293dHFfVkdleUFXWjdLbkphZG4ydHJZc3pmeGE2ekg0VmlMZlhSSDF1M2w2QTF2dWNFYU12UFhlYTI0RnVBUGJibmg1ekVBQ21GUGJKQkNtZk9CODVOZ0ROUEtIdWs4a1dpVWhxUjFySm01ZkxWUWJfZUkyU2xUaThUNjFrbVhfWDF0OUl4LVlnNXR5QmY0?oc=5",
+      "lane": 9,
+      "lane_words": [
+        "claude code",
+        "claude",
+        "agent",
+        "agents"
+      ],
+      "stack": [
+        "claude code",
+        "claude"
+      ],
+      "newest_hours": 1,
+      "sources": [
+        "news",
+        "linkedin"
+      ],
+      "outlets": [
+        "XDA"
+      ],
+      "linkedin": "warming: 1 LinkedIn post(s) in 72h",
+      "posted": null,
+      "shapes": [
+        "steps",
+        "system"
+      ],
+      "angles": [
+        "Hands-on: try it with claude code + claude today and post what really happened.",
+        "How-to: the exact steps you ran, in order, with the one that broke.",
+        "System: where it sits in your setup (you + 4 agents) and what you changed."
+      ],
+      "numbers": [
+        {
+          "value": "5",
+          "means": "LinkedIn reactions on Rakesh Khanduja's post",
+          "source": "https://www.linkedin.com/posts/rakesh-khanduja-61567913_enterpriseai-aisecurity-agenticai-activity-7523667592448753664-0Gh1",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "news",
+          "title": "I used Claude Code to control apps that weren't built for AI, and it opens up a whole new workflow",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaHJ6dGlqZVRFay1tWkhxdnpnOTQxaUxNOFg1ZC16Z0VLLVJGV293dHFfVkdleUFXWjdLbkphZG4ydHJZc3pmeGE2ekg0VmlMZlhSSDF1M2w2QTF2dWNFYU12UFhlYTI0RnVBUGJibmg1ekVBQ21GUGJKQkNtZk9CODVOZ0ROUEtIdWs4a1dpVWhxUjFySm01ZkxWUWJfZUkyU2xUaThUNjFrbVhfWDF0OUl4LVlnNXR5QmY0?oc=5",
+          "at": "2026-11-04T11:00:20.000Z",
+          "outlet": "XDA"
+        },
+        {
+          "src": "linkedin",
+          "title": "AI agents are moving beyond demos into enterprise workflows—but visibility, security, trusted data and control will determine whether they s",
+          "url": "https://www.linkedin.com/posts/rakesh-khanduja-61567913_enterpriseai-aisecurity-agenticai-activity-7523667592448753664-0Gh1",
+          "at": "2026-11-04T08:48:57.024Z",
+          "author": "Rakesh Khanduja"
+        }
+      ],
+      "id": "T12"
+    },
+    {
+      "score": 8.1,
+      "title": "KKKKhazix/agent-autoloop: 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+      "url": "https://github.com/KKKKhazix/agent-autoloop",
+      "lane": 4.8,
+      "lane_words": [
+        "agent"
+      ],
+      "stack": [],
+      "newest_hours": 28,
+      "sources": [
+        "github"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "steps"
+      ],
+      "angles": [
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "1,912",
+          "means": "GitHub stars, repo created 2026-11-03",
+          "source": "https://github.com/KKKKhazix/agent-autoloop",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "1,663",
+          "means": "GitHub stars per day since launch",
+          "source": "https://github.com/KKKKhazix/agent-autoloop",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "386",
+          "means": "GitHub forks",
+          "source": "https://github.com/KKKKhazix/agent-autoloop",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "github",
+          "title": "KKKKhazix/agent-autoloop: 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+          "url": "https://github.com/KKKKhazix/agent-autoloop",
+          "at": "2026-11-03T08:02:11Z"
+        }
+      ],
+      "id": "T13"
+    },
+    {
+      "score": 8,
+      "title": "patch-gg/pixelfx: 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+      "url": "https://github.com/patch-gg/pixelfx",
+      "lane": 7.5,
+      "lane_words": [
+        "claude code",
+        "claude",
+        "skill"
+      ],
+      "stack": [
+        "claude code",
+        "claude",
+        "skill"
+      ],
+      "newest_hours": 125,
+      "sources": [
+        "github"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "steps"
+      ],
+      "angles": [
+        "Hands-on: try it with claude code + claude today and post what really happened.",
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "4,469",
+          "means": "GitHub stars, repo created 2026-10-30",
+          "source": "https://github.com/patch-gg/pixelfx",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "859",
+          "means": "GitHub stars per day since launch",
+          "source": "https://github.com/patch-gg/pixelfx",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "598",
+          "means": "GitHub forks",
+          "source": "https://github.com/patch-gg/pixelfx",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "github",
+          "title": "patch-gg/pixelfx: 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+          "url": "https://github.com/patch-gg/pixelfx",
+          "at": "2026-10-30T06:43:25Z"
+        }
+      ],
+      "id": "T14"
+    },
+    {
+      "score": 7.8,
+      "title": "zhanghao123vip/ai-manju-skills: 21 个题材的 AI 漫剧全流程 Skill：一句点子生成企划案、资产图提示词、分集剧本、分镜与视频提示词。可用于 Claude Code、WorkBuddy、DeepSeek",
+      "url": "https://github.com/zhanghao123vip/ai-manju-skills",
+      "lane": 10,
+      "lane_words": [
+        "claude code",
+        "claude",
+        "skill",
+        "skills"
+      ],
+      "stack": [
+        "claude code",
+        "claude",
+        "skill"
+      ],
+      "newest_hours": 104,
+      "sources": [
+        "github"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "steps"
+      ],
+      "angles": [
+        "Hands-on: try it with claude code + claude today and post what really happened.",
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "568",
+          "means": "GitHub stars, repo created 2026-10-31",
+          "source": "https://github.com/zhanghao123vip/ai-manju-skills",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "131",
+          "means": "GitHub stars per day since launch",
+          "source": "https://github.com/zhanghao123vip/ai-manju-skills",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "110",
+          "means": "GitHub forks",
+          "source": "https://github.com/zhanghao123vip/ai-manju-skills",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "github",
+          "title": "zhanghao123vip/ai-manju-skills: 21 个题材的 AI 漫剧全流程 Skill：一句点子生成企划案、资产图提示词、分集剧本、分镜与视频提示词。可用于 Claude Code、WorkBuddy、DeepSeek",
+          "url": "https://github.com/zhanghao123vip/ai-manju-skills",
+          "at": "2026-10-31T03:22:12Z"
+        }
+      ],
+      "id": "T15"
+    },
+    {
+      "score": 7.8,
+      "title": "If you’re still “prompting” Claude Code,",
+      "url": "https://www.linkedin.com/posts/dustinhauer_if-youre-still-prompting-claude-code-activity-7523387861161832448-bzdd",
+      "lane": 7.5,
+      "lane_words": [
+        "claude code",
+        "claude",
+        "prompt"
+      ],
+      "stack": [
+        "claude code",
+        "claude"
+      ],
+      "newest_hours": 21,
+      "sources": [
+        "linkedin"
+      ],
+      "outlets": [],
+      "linkedin": "warming: 1 LinkedIn post(s) in 72h",
+      "posted": null,
+      "shapes": [
+        "compare"
+      ],
+      "angles": [
+        "Hands-on: try it with claude code + claude today and post what really happened.",
+        "Before/after or A vs B: this vs what you run today. Show both sides."
+      ],
+      "numbers": [
+        {
+          "value": "238",
+          "means": "LinkedIn reactions on Dustin Hauer's post",
+          "source": "https://www.linkedin.com/posts/dustinhauer_if-youre-still-prompting-claude-code-activity-7523387861161832448-bzdd",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "linkedin",
+          "title": "If you’re still “prompting” Claude Code,",
+          "url": "https://www.linkedin.com/posts/dustinhauer_if-youre-still-prompting-claude-code-activity-7523387861161832448-bzdd",
+          "at": "2026-11-03T14:17:23.888Z",
+          "author": "Dustin Hauer"
+        }
+      ],
+      "id": "T16"
+    },
+    {
+      "score": 7.8,
+      "title": "If you’re still “prompting” Claude Code,",
+      "url": "https://www.linkedin.com/posts/dustinhauer_if-youre-still-prompting-claude-code-activity-7523387861161832448-bzdd",
+      "lane": 7.5,
+      "lane_words": [
+        "claude code",
+        "claude",
+        "prompt"
+      ],
+      "stack": [
+        "claude code",
+        "claude"
+      ],
+      "newest_hours": 21,
+      "sources": [
+        "linkedin"
+      ],
+      "outlets": [],
+      "linkedin": "warming: 1 LinkedIn post(s) in 72h",
+      "posted": null,
+      "shapes": [
+        "compare"
+      ],
+      "angles": [
+        "Hands-on: try it with claude code + claude today and post what really happened.",
+        "Before/after or A vs B: this vs what you run today. Show both sides."
+      ],
+      "numbers": [
+        {
+          "value": "238",
+          "means": "LinkedIn reactions on Dustin Hauer's post",
+          "source": "https://www.linkedin.com/posts/dustinhauer_if-youre-still-prompting-claude-code-activity-7523387861161832448-bzdd",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "linkedin",
+          "title": "If you’re still “prompting” Claude Code,",
+          "url": "https://www.linkedin.com/posts/dustinhauer_if-youre-still-prompting-claude-code-activity-7523387861161832448-bzdd",
+          "at": "2026-11-03T14:17:23.888Z",
+          "author": "Dustin Hauer"
+        }
+      ],
+      "id": "T17"
+    },
+    {
+      "score": 7.6,
+      "title": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
+      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "lane": 3.5,
+      "lane_words": [
+        "agent",
+        "deepseek",
+        "ai"
+      ],
+      "stack": [],
+      "newest_hours": 98,
+      "sources": [
+        "github"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "system"
+      ],
+      "angles": [
+        "System: where it sits in your setup (you + 4 agents) and what you changed."
+      ],
+      "numbers": [
+        {
+          "value": "18,106",
+          "means": "GitHub stars, repo created 2026-10-31",
+          "source": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "4,430",
+          "means": "GitHub stars per day since launch",
+          "source": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "1,969",
+          "means": "GitHub forks",
+          "source": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "github",
+          "title": "deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System",
+          "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+          "at": "2026-10-31T09:32:46Z"
+        }
+      ],
+      "id": "T18"
+    },
+    {
+      "score": 7.6,
+      "title": "Google reveals new Gemini 4 Carbon AI model, narrowly beating Claude Opus 5.5 — frontier AI model is also the least likely to hallucinate, benchmarks claim",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTWhTVENnM3JSMkhHSWh6bDNNcVh4Nk9PRXJsUkJKSG9rLTRmNTB4ZWRydEctZnJFWWJvVWpKOU40VkhhWkdVTTdXZHU3WmxCRmd4czZ2WDF5OE5NNXJvY0FIVl80S1BNWXh0SFBDNFpBT1FXWldXaTQ3NWM5aGN0VmR2Q3VKRWE4bHctVW9OODFxbGwtaDZ5ZFY3a21wZ1oxaHJpRDJrUW12Ykd0VkMzcy1MZmJoeFlRaHdscHhaak91SkhncnY1Z0tOVFRGWWFBMVlKSWM4TzQ1NjVMdzU4bjI2ajJ6YWY4c2tLZnZOa2ZkSmd4eWNUc2ZtQUxfZ2k0dk92eDEyLTJHU0tMRG9kVWhTOUZIYnJBLVZkZ0dyaWdWeUNVczF2SDhWWmZSSXZaMUNobE9xcmQ3cTJZdFZN?oc=5",
+      "lane": 7,
+      "lane_words": [
+        "claude",
+        "opus",
+        "gemini",
+        "benchmark"
+      ],
+      "stack": [
+        "gemini",
+        "claude"
+      ],
+      "newest_hours": 21,
+      "sources": [
+        "news"
+      ],
+      "outlets": [
+        "Tom's Hardware",
+        "shattered.io",
+        "EdTech Innovation Hub",
+        "Tech My Money"
+      ],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "ranked"
+      ],
+      "angles": [
+        "Hands-on: try it with gemini + claude today and post what really happened.",
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "Rank it: the real numbers in this story, sorted, plus your pick."
+      ],
+      "numbers": [],
+      "items": [
+        {
+          "src": "news",
+          "title": "Google reveals new Gemini 4 Carbon AI model, narrowly beating Claude Opus 5.5 — frontier AI model is also the least likely to hallucinate, benchmarks claim",
+          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTWhTVENnM3JSMkhHSWh6bDNNcVh4Nk9PRXJsUkJKSG9rLTRmNTB4ZWRydEctZnJFWWJvVWpKOU40VkhhWkdVTTdXZHU3WmxCRmd4czZ2WDF5OE5NNXJvY0FIVl80S1BNWXh0SFBDNFpBT1FXWldXaTQ3NWM5aGN0VmR2Q3VKRWE4bHctVW9OODFxbGwtaDZ5ZFY3a21wZ1oxaHJpRDJrUW12Ykd0VkMzcy1MZmJoeFlRaHdscHhaak91SkhncnY1Z0tOVFRGWWFBMVlKSWM4TzQ1NjVMdzU4bjI2ajJ6YWY4c2tLZnZOa2ZkSmd4eWNUc2ZtQUxfZ2k0dk92eDEyLTJHU0tMRG9kVWhTOUZIYnJBLVZkZ0dyaWdWeUNVczF2SDhWWmZSSXZaMUNobE9xcmQ3cTJZdFZN?oc=5",
+          "at": "2026-11-03T13:00:00.000Z",
+          "outlet": "Tom's Hardware"
+        },
+        {
+          "src": "news",
+          "title": "Gemini 4 Carbon Scores 59 vs Claude Opus 5.5 [2026]",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWkpBOVdYakNfdmRRelI5TlNMTWEzMnhmMVBrRXdJcGJnbGhtY2s0NVRfNnc1dmQzdkVuRmEweDhTQ2YzUzdPUnJnN2VrWERJY2tUaXpBTFVxbnVMcjRIU1pGVHlYbmtZQWt1eGE4TTNVYnFnTkRUN1ZQMU1YOGFoTGRKZFdNOVJS?oc=5",
+          "at": "2026-11-03T15:07:44.000Z",
+          "outlet": "shattered.io"
+        },
+        {
+          "src": "news",
+          "title": "Google introduces Gemini 4 Carbon with early access for cybersecurity defenders",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR3ZvTFhOSFZhWVgtd0gzYmF2WG9LU3ZSUkthd1VxZlhGbnh0VTRac1RCcmc5dTRhcjRXTHdsbVRhamdDdWwybXA3bURwQk9TNVBIQTVtVjFmUWhRY1ZnZVpBRE51cEdsS2s3THlpeS1fNHJGLWp1TWlMQlJIY1RSVFBUVXVLVHdlMVRhVE84RVFWanJfYkxGdlRaa0Z5LWdFaEpOWWpvTlQyc1VCWndNUXNPN2dtU3E0RDhHTA?oc=5",
+          "at": "2026-11-02T01:18:40.000Z",
+          "outlet": "EdTech Innovation Hub"
+        },
+        {
+          "src": "news",
+          "title": "Gemini 4 Carbon Is Google’s New Frontier Model, Starting With Cyber Defenders",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM3pDX0Q5T210LWlQT0xBcDFMRkpfWmJBZUtYdklVR1o0UnVaYWVpNVF4UWNsXzk1NTJRRmRFSUtwcENaenZfcVJFMnpCeFhGMy1fOGpLRTRwR1o5OU8xTTZtcjJ3RnVUU1JFdnZtamZJNWhnMHlBdHdxXzhUMlhIX2Z5c3lEdkR3VWRIQWVGZWUwSFnSAZMBQVVfeXFMTTN6Q19EOU9tdC1pUE9MQXAxTEZKX1piQWVLWHZJVUdaNFJ1WmFlaTVReFFjbF85NTUyUUZkRUlLcHBDWnp2X3FSRTJ6QnhYRjMtXzhqS0U0cEdaOTlPMU02bXIyd0Z1VFNSRXZ2bWpmSTVoZzB5QXR3cV84VDJYSF9meXN5RHZEd1VkSEFlRmVlMEhZ?oc=5",
+          "at": "2026-11-01T12:17:55.000Z",
+          "outlet": "Tech My Money"
+        }
+      ],
+      "id": "T19"
+    },
+    {
+      "score": 7.4,
+      "title": "Anthropic's internal AI use, at retail prices, now exceeds its employee pay",
+      "url": "https://news.ycombinator.com/item?id=50339494",
+      "lane": 3.5,
+      "lane_words": [
+        "anthropic",
+        "ai"
+      ],
+      "stack": [],
+      "newest_hours": 43,
+      "sources": [
+        "hn"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "cost"
+      ],
+      "angles": [
+        "Receipt: what it costs or saves in YOUR stack, per month or per task."
+      ],
+      "numbers": [
+        {
+          "value": "352",
+          "means": "Hacker News points",
+          "source": "https://news.ycombinator.com/item?id=50339494",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "269",
+          "means": "Hacker News comments",
+          "source": "https://news.ycombinator.com/item?id=50339494",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "hn",
+          "title": "Anthropic's internal AI use, at retail prices, now exceeds its employee pay",
+          "url": "https://news.ycombinator.com/item?id=50339494",
+          "link": "https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11",
+          "at": "2026-11-02T16:40:29Z"
+        }
+      ],
+      "id": "T20"
+    },
+    {
+      "score": 7.4,
+      "title": "The SEC Should Block Anthropic's IPO to Protect the Public",
+      "url": "https://news.ycombinator.com/item?id=50344919",
+      "lane": 3,
+      "lane_words": [
+        "anthropic"
+      ],
+      "stack": [],
+      "newest_hours": 37,
+      "sources": [
+        "hn"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "steps"
+      ],
+      "angles": [
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "399",
+          "means": "Hacker News points",
+          "source": "https://news.ycombinator.com/item?id=50344919",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "317",
+          "means": "Hacker News comments",
+          "source": "https://news.ycombinator.com/item?id=50344919",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "hn",
+          "title": "The SEC Should Block Anthropic's IPO to Protect the Public",
+          "url": "https://news.ycombinator.com/item?id=50344919",
+          "link": "https://www.techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public/",
+          "at": "2026-11-02T22:30:47Z"
+        }
+      ],
+      "id": "T21"
+    },
+    {
+      "score": 7.2,
+      "title": "mromidev/claude-animated-shorts: Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion",
+      "url": "https://github.com/mromidev/claude-animated-shorts",
+      "lane": 5,
+      "lane_words": [
+        "claude",
+        "skill",
+        "remotion"
+      ],
+      "stack": [
+        "claude",
+        "remotion",
+        "skill"
+      ],
+      "newest_hours": 78,
+      "sources": [
+        "github"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "steps"
+      ],
+      "angles": [
+        "Hands-on: try it with claude + remotion today and post what really happened.",
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "1,362",
+          "means": "GitHub stars, repo created 2026-11-01",
+          "source": "https://github.com/mromidev/claude-animated-shorts",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "420",
+          "means": "GitHub stars per day since launch",
+          "source": "https://github.com/mromidev/claude-animated-shorts",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "316",
+          "means": "GitHub forks",
+          "source": "https://github.com/mromidev/claude-animated-shorts",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "github",
+          "title": "mromidev/claude-animated-shorts: Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion",
+          "url": "https://github.com/mromidev/claude-animated-shorts",
+          "at": "2026-11-01T05:50:38Z"
+        }
+      ],
+      "id": "T22"
+    },
+    {
+      "score": 7.2,
+      "title": "I built the Complete Claude Code Guide for 2026.",
+      "url": "https://www.linkedin.com/posts/vikashyavansh_i-built-the-complete-claude-code-guide-for-activity-7523579827417923584-MbLe",
+      "lane": 6.5,
+      "lane_words": [
+        "claude code",
+        "claude"
+      ],
+      "stack": [
+        "claude code",
+        "claude"
+      ],
+      "newest_hours": 9,
+      "sources": [
+        "linkedin"
+      ],
+      "outlets": [],
+      "linkedin": "warming: 1 LinkedIn post(s) in 72h",
+      "posted": null,
+      "shapes": [
+        "steps",
+        "system"
+      ],
+      "angles": [
+        "Hands-on: try it with claude code + claude today and post what really happened.",
+        "How-to: the exact steps you ran, in order, with the one that broke.",
+        "System: where it sits in your setup (you + 4 agents) and what you changed."
+      ],
+      "numbers": [
+        {
+          "value": "44",
+          "means": "LinkedIn reactions on Vikash Kumar's post",
+          "source": "https://www.linkedin.com/posts/vikashyavansh_i-built-the-complete-claude-code-guide-for-activity-7523579827417923584-MbLe",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "linkedin",
+          "title": "I built the Complete Claude Code Guide for 2026.",
+          "url": "https://www.linkedin.com/posts/vikashyavansh_i-built-the-complete-claude-code-guide-for-activity-7523579827417923584-MbLe",
+          "at": "2026-11-04T03:00:12.210Z",
+          "author": "Vikash Kumar"
+        }
+      ],
+      "id": "T23"
+    },
+    {
+      "score": 7.2,
+      "title": "anthropics/FlashProve: A research prototype for zero-knowledge proofs of AI inference. Not maintained.",
+      "url": "https://github.com/anthropics/FlashProve",
+      "lane": 3.5,
+      "lane_words": [
+        "anthropic",
+        "ai"
+      ],
+      "stack": [],
+      "newest_hours": 1,
+      "sources": [
+        "github",
+        "linkedin"
+      ],
+      "outlets": [],
+      "linkedin": "warming: 1 LinkedIn post(s) in 72h",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "steps"
+      ],
+      "angles": [
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "657",
+          "means": "GitHub stars, repo created 2026-10-30",
+          "source": "https://github.com/anthropics/FlashProve",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "141",
+          "means": "GitHub stars per day since launch",
+          "source": "https://github.com/anthropics/FlashProve",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "56",
+          "means": "GitHub forks",
+          "source": "https://github.com/anthropics/FlashProve",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "0",
+          "means": "LinkedIn reactions on Otherworlds AI's post",
+          "source": "https://www.linkedin.com/posts/otherworldsai_anthropics-flashprove-a-new-breakthrough-activity-7523692707005972481-WNYp",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "github",
+          "title": "anthropics/FlashProve: A research prototype for zero-knowledge proofs of AI inference. Not maintained.",
+          "url": "https://github.com/anthropics/FlashProve",
+          "at": "2026-10-30T19:29:59Z"
+        },
+        {
+          "src": "linkedin",
+          "title": "Anthropic's FlashProve: A New Breakthrough That Could Prove Which AI Model Actually Generated Your Answer.",
+          "url": "https://www.linkedin.com/posts/otherworldsai_anthropics-flashprove-a-new-breakthrough-activity-7523692707005972481-WNYp",
+          "at": "2026-11-04T10:28:44.801Z",
+          "author": "Otherworlds AI"
+        }
+      ],
+      "id": "T24"
+    },
+    {
+      "score": 7.1,
+      "title": "elvarofficial/teardown: A Claude Code skill that turns any machine into a 3D simulator you can take apart",
+      "url": "https://github.com/elvarofficial/teardown",
+      "lane": 7.5,
+      "lane_words": [
+        "claude code",
+        "claude",
+        "skill"
+      ],
+      "stack": [
+        "claude code",
+        "claude",
+        "skill"
+      ],
+      "newest_hours": 122,
+      "sources": [
+        "github"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "steps"
+      ],
+      "angles": [
+        "Hands-on: try it with claude code + claude today and post what really happened.",
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "1,793",
+          "means": "GitHub stars, repo created 2026-10-30",
+          "source": "https://github.com/elvarofficial/teardown",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "352",
+          "means": "GitHub stars per day since launch",
+          "source": "https://github.com/elvarofficial/teardown",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "271",
+          "means": "GitHub forks",
+          "source": "https://github.com/elvarofficial/teardown",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "github",
+          "title": "elvarofficial/teardown: A Claude Code skill that turns any machine into a 3D simulator you can take apart",
+          "url": "https://github.com/elvarofficial/teardown",
+          "at": "2026-10-30T09:29:01Z"
+        }
+      ],
+      "id": "T25"
+    },
+    {
+      "score": 7.1,
+      "title": "caru-ini/stack-diagram: Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
+      "url": "https://github.com/caru-ini/stack-diagram",
+      "lane": 4.3,
+      "lane_words": [
+        "agent",
+        "skill"
+      ],
+      "stack": [
+        "skill"
+      ],
+      "newest_hours": 78,
+      "sources": [
+        "github"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "system"
+      ],
+      "angles": [
+        "Hands-on: try it with skill today and post what really happened.",
+        "System: where it sits in your setup (you + 4 agents) and what you changed."
+      ],
+      "numbers": [
+        {
+          "value": "1,686",
+          "means": "GitHub stars, repo created 2026-11-01",
+          "source": "https://github.com/caru-ini/stack-diagram",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "518",
+          "means": "GitHub stars per day since launch",
+          "source": "https://github.com/caru-ini/stack-diagram",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "73",
+          "means": "GitHub forks",
+          "source": "https://github.com/caru-ini/stack-diagram",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "github",
+          "title": "caru-ini/stack-diagram: Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
+          "url": "https://github.com/caru-ini/stack-diagram",
+          "at": "2026-11-01T05:35:12Z"
+        }
+      ],
+      "id": "T26"
+    },
+    {
+      "score": 7,
+      "title": "Claude Opus 5.5 Can Draw Permit-Level Architectural Drawings",
+      "url": "https://news.ycombinator.com/item?id=50339224",
+      "lane": 4.5,
+      "lane_words": [
+        "claude",
+        "opus"
+      ],
+      "stack": [
+        "claude"
+      ],
+      "newest_hours": 43,
+      "sources": [
+        "hn"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "system"
+      ],
+      "angles": [
+        "Hands-on: try it with claude today and post what really happened.",
+        "System: where it sits in your setup (you + 4 agents) and what you changed."
+      ],
+      "numbers": [
+        {
+          "value": "105",
+          "means": "Hacker News points",
+          "source": "https://news.ycombinator.com/item?id=50339224",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "37",
+          "means": "Hacker News comments",
+          "source": "https://news.ycombinator.com/item?id=50339224",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "hn",
+          "title": "Claude Opus 5.5 Can Draw Permit-Level Architectural Drawings",
+          "url": "https://news.ycombinator.com/item?id=50339224",
+          "link": "https://stephenjgallagher.substack.com/p/ai-can-draw-blueprints-now",
+          "at": "2026-11-02T16:25:33Z"
+        }
+      ],
+      "id": "T27"
+    },
+    {
+      "score": 7,
+      "title": "N1nEmAn/sapper-v2: Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph. 3rd Tencent Intelligent Attack-Defense online champion (634 teams · 8h unattended · 1B tokens beat 4.5B). The Nüwa Test: give AIs Create/Language/History, let a civilization grow.",
+      "url": "https://github.com/N1nEmAn/sapper-v2",
+      "lane": 3.8,
+      "lane_words": [
+        "agent",
+        "ai",
+        "token",
+        "tokens"
+      ],
+      "stack": [],
+      "newest_hours": 70,
+      "sources": [
+        "hn",
+        "github"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "system"
+      ],
+      "angles": [
+        "System: where it sits in your setup (you + 4 agents) and what you changed."
+      ],
+      "numbers": [
+        {
+          "value": "180",
+          "means": "Hacker News points",
+          "source": "https://news.ycombinator.com/item?id=50325662",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "91",
+          "means": "Hacker News comments",
+          "source": "https://news.ycombinator.com/item?id=50325662",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "688",
+          "means": "GitHub stars, repo created 2026-10-30",
+          "source": "https://github.com/N1nEmAn/sapper-v2",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "142",
+          "means": "GitHub stars per day since launch",
+          "source": "https://github.com/N1nEmAn/sapper-v2",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "535",
+          "means": "GitHub forks",
+          "source": "https://github.com/N1nEmAn/sapper-v2",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "hn",
+          "title": "AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy",
+          "url": "https://news.ycombinator.com/item?id=50325662",
+          "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agent-swarms-unleashed-in-minecraft-to-build-a-thriving-civilization-50-agent-teams-fail-after-falling-into-paralyzing-bureaucracy",
+          "at": "2026-11-01T13:47:24Z"
+        },
+        {
+          "src": "github",
+          "title": "N1nEmAn/sapper-v2: Autonomous pentest legion — AI commander + worker swarm + layered fact-intent graph. 3rd Tencent Intelligent Attack-Defense online champion (634 teams · 8h unattended · 1B tokens beat 4.5B). The Nüwa Test: give AIs Create/Language/History, let a civilization grow.",
+          "url": "https://github.com/N1nEmAn/sapper-v2",
+          "at": "2026-10-30T15:12:35Z"
+        }
+      ],
+      "id": "T28"
+    },
+    {
+      "score": 6.9,
+      "title": "Anthropic reports $17B in Q3 revenue, commitments of $895B in revised S-1",
+      "url": "https://news.ycombinator.com/item?id=50337439",
+      "lane": 3,
+      "lane_words": [
+        "anthropic"
+      ],
+      "stack": [],
+      "newest_hours": 45,
+      "sources": [
+        "hn"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "cost"
+      ],
+      "angles": [
+        "Receipt: what it costs or saves in YOUR stack, per month or per task."
+      ],
+      "numbers": [
+        {
+          "value": "237",
+          "means": "Hacker News points",
+          "source": "https://news.ycombinator.com/item?id=50337439",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "284",
+          "means": "Hacker News comments",
+          "source": "https://news.ycombinator.com/item?id=50337439",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "hn",
+          "title": "Anthropic reports $17B in Q3 revenue, commitments of $895B in revised S-1",
+          "url": "https://news.ycombinator.com/item?id=50337439",
+          "link": "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html",
+          "at": "2026-11-02T14:38:45Z"
+        }
+      ],
+      "id": "T29"
+    },
+    {
+      "score": 6.8,
+      "title": "Anthropic's growth just flattened",
+      "url": "https://news.ycombinator.com/item?id=50344958",
+      "lane": 3,
+      "lane_words": [
+        "anthropic"
+      ],
+      "stack": [],
+      "newest_hours": 37,
+      "sources": [
+        "hn"
+      ],
+      "outlets": [],
+      "linkedin": "EARLY: nobody on LinkedIn has it yet. First-mover window",
+      "posted": null,
+      "shapes": [
+        "compare",
+        "steps"
+      ],
+      "angles": [
+        "Before/after or A vs B: this vs what you run today. Show both sides.",
+        "How-to: the exact steps you ran, in order, with the one that broke."
+      ],
+      "numbers": [
+        {
+          "value": "227",
+          "means": "Hacker News points",
+          "source": "https://news.ycombinator.com/item?id=50344958",
+          "read": "2026-11-04"
+        },
+        {
+          "value": "272",
+          "means": "Hacker News comments",
+          "source": "https://news.ycombinator.com/item?id=50344958",
+          "read": "2026-11-04"
+        }
+      ],
+      "items": [
+        {
+          "src": "hn",
+          "title": "Anthropic's growth just flattened",
+          "url": "https://news.ycombinator.com/item?id=50344958",
+          "link": "https://www.regenerator1.com/p/anthropics-growth-just-flattened",
+          "at": "2026-11-02T22:33:20Z"
+        }
+      ],
+      "id": "T30"
+    }
+  ]
+}
