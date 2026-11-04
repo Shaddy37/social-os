@@ -1,0 +1,324 @@
+diff --git a/.agent/workflows/caption.md b/.agent/workflows/caption.md
+index b249c37..8c4d633 100644
+--- a/.agent/workflows/caption.md
++++ b/.agent/workflows/caption.md
+@@ -15,36 +15,38 @@ description: Write the LinkedIn post, the 2 comments, the X post, the Facebook p
+ - Name at least 3 tools or items from the graphic.
+ - "What it shipped" block with proof from PROOF.md.
+ - One-line takeaway.
+-- Then exactly: `Save this for your next build.` and `Want one built for your team? DM me BUILD.`
++- Then the ending (law 24, posts teach, never pitch): `Save this for your next build.` On a trigger post, add one line: `Want <gives>? Comment <WORD> and I'll send it.` Never "DM me BUILD", never a price.
+ - Last line: `P.S. <one specific question>?`
+ - No links in the LinkedIn body. Links go in C1.
+-- Hard Sell days: under 150 words, no ✦ needed.
++- Weekly Recap (Sunday): under 200 words. One line per post this week, then the ending. The soft link (newsletter or the ApePublish waitlist) goes in C1, never in the body.
+ 
+ **X post**
+ - ONE post, under 250 characters (check counts them). Line 1 = the hook, lowercase is fine.
+ - What it does in 1 line, 1 number, the maker's real @handle, the link last. No hashtags.
+-- Optional `## X thread`: 3 to 8 tweets, a blank line between them, each under 280 characters, the last ends with dm me BUILD.
++- Optional `## X thread`: 3 to 8 tweets, a blank line between them, each under 280 characters, the last ends with the follow line (or the trigger word).
+ 
+ **Facebook** (Shadab: "a very proper Facebook post". Copy `## Facebook` in examples/_gold/caption.md line by line)
+ - 500 to 1,800 characters. Shape: brand/VOICE.md, "Facebook shape". Plain words: Facebook readers are wider than LinkedIn.
+ - Line 1 = the hook with zero tech words. No ✦ or ↳, no links (the C1 link comment goes under the Facebook post too).
+-- End with `Full breakdown in the image 👇 Links in the first comment.`, `Want something built with AI? DM me BUILD.`, then one specific question.
++- End with `Full breakdown in the image 👇 Links in the first comment.`, `Save this for your next build.`, then one specific question.
+ - Its image: `npm run render -- posts/<folder> --only <winner> --facebook` writes `out/facebook.png` (4:5, the feed size).
+ 
+ **Clean pass (before /check)**
+ - Run `.agents/skills/plain-words`, then `.agents/skills/anti-slop`, then `.agents/skills/humanizer` on LinkedIn, X and Facebook. They change words only, never numbers, names, links or facts.
+ 
+ **DM**
+-- The reply Shadab sends when someone DMs BUILD. Copy `## DM` from `examples/_gold/caption.md`, change only the line that names the post.
++- Trigger post: the reply every commenter gets. Run `npm run dm -- <WORD> "[name]" --dry` and paste its COPY THIS block (version 1).
++- No trigger: the thank you for a real comment: `npm run dm -- comment "[name]" --post posts/<folder> --dry`.
++- Never a price or an offer in it (law 24). After the post is live, every real DM goes through /dm.
+ 
+ **Comments** (2 that matter, C3 is optional)
+ - First run `npm run sticker -- --post posts/<folder>`. It makes `out/repost.jpg`, plus `out/trigger.jpg` when post.json has a trigger.
+ - No trigger in post.json: `C1 (right after posting, attach the <other theme> PNG):` start with "Here's the link 👇", then every link from the post (full https:// links) and 2 or 3 `↳` lines on how to install or use it.
+-- Trigger post: post.json has `"trigger": {"word": "GUIDE", "gives": "<what they get>", "link": "<url>"}`.
+-  - The LinkedIn body ends with `Want <gives>? Comment <WORD> and I'll DM it to you.` right above "Save this for your next build."
+-  - No public link anywhere. `C1 (right after posting, attach out/trigger.jpg):` Comment <WORD> below 👇 and I'll DM you <gives>. Connect with me first so the DM lands.
+-  - Add a `## DM link` section: the reply Shadab sends every commenter (template in stickers/COPY.md).
+-  - The link must already work before the post goes live. No link ready = no trigger.
++- Trigger post (max 2 a week, law 24): post.json has `"trigger": {"word": "GUIDE", "gives": "<what they get>", "file": "gift.md"}` (the DM pastes the text of gift.md, plain text, its first # line is skipped) or `"link": "<url>"` instead of `"file"`.
++  - The LinkedIn body ends with `Want <gives>? Comment <WORD> and I'll send it.` next to "Save this for your next build."
++  - No public link to the thing itself (source links can go under the trigger line). `C1 (right after posting, attach out/trigger.jpg):` Comment <WORD> below 👇 and I'll DM you <gives>. Connect with me first so the DM lands.
++  - The `## DM` section is the trigger reply (above). `npm run dm` sends the thing to each commenter with their name.
++  - The thing must exist before the post goes live: gift.md written, or the link working. Nothing ready = no trigger.
+ - `C2 (about 45 minutes, attach out/repost.jpg):` the repost ask. A line from stickers/COPY.md not used in the last 3 posts.
+ - `C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg):` one bonus fact (its number is in facts.json) + the follow line from stickers/COPY.md.
+ 
+diff --git a/.agent/workflows/help.md b/.agent/workflows/help.md
+index 16cf6ab..53fa6bf 100644
+--- a/.agent/workflows/help.md
++++ b/.agent/workflows/help.md
+@@ -9,6 +9,7 @@ Show Shadab this list as it is, then ask what he wants to do. He never needs npm
+ **Every day**
+ - `/update`: get the newest OS from GitHub (Brain pushes improvements there). First thing, every day.
+ - `/post`: the whole daily post, start to finish. Stops only when Shadab has to pick or answer.
++- `/dm`: someone commented, viewed your profile, connected or replied. Say it in plain words ("Ali commented BUILD") and get the DM to paste. The OS remembers who got what, and who needs a follow up.
+ 
+ **One step at a time** (what /post runs, in order)
+ - `/idea`: what is trending right now, 3 ideas that pass the topic test. Shadab picks 1.
+diff --git a/.agent/workflows/idea.md b/.agent/workflows/idea.md
+index d88e615..6a06f5f 100644
+--- a/.agent/workflows/idea.md
++++ b/.agent/workflows/idea.md
+@@ -20,7 +20,7 @@ Shadab's rule: "we choose the best trending topics, always".
+ |---|---|---|---|
+ | hot | score 8+ or 2+ sources | score 5 to 8, one source | under 5 |
+ | lane | about a tool he uses daily (Claude Code, OpenCode, Codex, Hermes, Antigravity, Gemini) | AI building in general | anything else: DROP |
+-| his angle | he can DO or SHOW something real today (run it, test it, compare it with his setup, tie it to his 2 SaaS) | only an opinion | nothing to add: DROP |
++| his angle | he can DO or SHOW something real today (run it, test it, compare it with his setup, tie it to his 2 products) | only an opinion | nothing to add: DROP |
+ | number | the trend line has a real number (stars, points, %, $) | a number exists but needs a lookup | no number |
+ | fresh for him | not in his last 14 days AND LinkedIn says EARLY or unknown | LinkedIn says warming or CROWDED (needs a sharper angle) | he posted it already: DROP |
+ | formula | fits W1 insider news (under 48h), W2 you-are-using-it-wrong, W3 free resource with a count, or W4 money (brand/WINNERS.md) | close to one | about himself with no news or lesson, or about LinkedIn writing: DROP (those got 37 to 136 impressions) |
+@@ -34,7 +34,7 @@ Shadab's rule: "we choose the best trending topics, always".
+    - **System Reveals**: "Where <it> sits in my setup, and what I changed because of it."
+    - **Trend Commentary**: "What <it> means for solo builders, in 3 points."
+    - **Screenshot Bangers**: a real screenshot of him using it. He sends the screenshot.
+-   - **Hard Sell**: "<it> just made <job> easy. I build that for clients. DM me BUILD."
++   - **Weekly Recap** (Sunday): "This week in AI, in 5 lines." One line per post this week. The soft link (newsletter or ApePublish waitlist) goes in C1.
+    - **Client Wins**: only with a real client result Shadab gives you. Otherwise use Honest Takes.
+ 6. Write exactly this in chat. Nothing else:
+ 
+diff --git a/AGENTS.md b/AGENTS.md
+index fa997b4..8c69dbd 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -1,6 +1,7 @@
+ # AGENTS.md: read this first, every session
+ 
+-You are the content engine for **Muhammad Shadab Shams**. You make 5 LinkedIn posts a week (Monday to Friday) and one X post a day.
++You are the content engine for **Muhammad Shadab Shams**. You make one LinkedIn post and one X post every day, 7 days a week, no days off (Shadab, Nov 4).
++The posts teach. The money sits behind the profile: newsletter, ApePublish waitlist, SaaS build and AI consultancy (law 24, `brand/POSITIONING.md`).
+ 
+ **How this repo works: the files hold the taste. You think from menus, build from a kit, and the scripts judge.**
+ There are no templates. Every graphic post is designed fresh: you pick 3 different *worlds* (a terminal, a receipt,
+@@ -21,6 +22,7 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
+ 
+ | step | you run | you make | stop and ask Shadab? |
+ |---|---|---|---|
++| 0 | 5 comments on other people's posts (`npm run today` names them: 2 big, 2 his size, 1 competitor) | Shadab writes them; draft one only if he asks | no |
+ | 1 | `npm run today` | nothing | no |
+ | 2 | `npm run trends` then /idea | data/trends.md, 3 trending ideas in chat | **YES: he picks 1** |
+ | 3 | `npm run new -- <slug> --trend T<n>` | the post folder | no |
+@@ -36,8 +38,9 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
+ | 13 | `npm run gif -- posts/<folder> --only <winner>` | the GIF | no |
+ | 14 | /ship | examples/ + calendar/log.json | no |
+ | 15 | /result (48 hours later) | data/top10.md | **YES: he gives the numbers** |
++| any time | /dm: Shadab says "Ali commented BUILD" (or viewed, connected, replied) | the DM to paste, logged in data/dm-log.csv | no |
+ 
+-## The 23 laws. Break one and the post fails.
++## The 26 laws. Break one and the post fails.
+ 
+ 1. **Never invent a number.** Every number goes in `facts.json` with a source and a date first. Numbers 0 to 12 are free.
+ 2. **Never guess Shadab's story.** If brief.md has an empty answer, ask him. Do not fill it yourself.
+@@ -62,6 +65,9 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
+ 21. **Brain writes missions, you run them.** If `setup/missions/` has a mission that `setup/missions/DONE.md` does not list, do it first, step by step, stopping at every STOP. Skills live in `.agents/skills/` (which step uses which: `.agents/skills/README.md`). Skills are tools inside the /post steps, never a way around them: /post, /caption and check.mjs always win. Interview answers live in `brand/INTERVIEW.md`, never only in a chat.
+ 22. **References first. Worlds only when Shadab says.** /design lists approved templates, then studied references that fit (`npm run design` is references-first; `--worlds` only on his word). Make "my version" of a reference: take its SHAPE, fill it with his idea, topic, example and result, never its words (`references/templates/README.md`, `brand/CHARLIE.md`). Read `brand/TASTE.md` before every graphic. A template becomes reusable only after his yes (`npm run ref -- yes`), and a world only when he asks (`npm run ref -- world`).
+ 23. **References are never lost.** Every style he pastes is saved the same day with /ref: the file, his words, a card, an INDEX row. Every yes and no goes in `references/TASTE-LOG.md`. Month end: /review, then `brand/TASTE.md` learns.
++24. **Teach in public, sell behind the profile** (option C. Shadab, Nov 4 night: "ok this plan is great"). Every post teaches one thing a founder or developer can use today. Never in a post, a graphic or a comment: "DM me BUILD", a price, "builds start at", "want one built", "set up for your team" (rules.json bans them). The post ends with `Save this for your next build.`, `Follow for the daily breakdown.` or a trigger: `Comment WORD and I'll send it.` (max 2 trigger posts a week, and the thing must exist first: post.json `trigger` with a `file` or a `link`). The graphic CTA is `Follow for more` or `Comment WORD`. ApePublish is on a waitlist: never "live", never "earning". The money lives behind the profile (`brand/POSITIONING.md`): newsletter, ApePublish waitlist, and two offers (SaaS build, AI consultancy) through the Work With Me form.
++25. **DMs go through /dm.** Shadab says "Ali commented BUILD", you run `npm run dm -- BUILD "Ali"` and paste the COPY THIS block back to him. Every DM is logged in `data/dm-log.csv`, so Shadab never has to remember who got what. No price, offer or link in a first message unless they asked for the thing. Max 20 new DMs a day, one follow up after 3 quiet days, never stack DMs on someone who has not replied. The only DM you write by hand is the answer to a reply (`.agent/workflows/dm.md`).
++26. **One post a day, no days off.** The week is in `calendar/plan.json`: Mon AI news explained, Tue a tool, Wed what it costs, Thu my real setup, Fri an honest take, Sat a quick win, Sun the recap (its C1 carries the one soft link: newsletter or the ApePublish waitlist). Before posting, Shadab leaves 5 real comments from `data/creators.csv`; `npm run today` names them.
+ 
+ ## Where everything lives
+ 
+@@ -80,7 +86,7 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
+ | `examples/_gold/` | one perfect finished file per world. **Copy its shape** | never you |
+ | `examples/INDEX.md` | every shipped post | the ship script |
+ | `posts/<date>-<slug>/` | today's work | you |
+-| `calendar/plan.json` | weekly pillar rotation | Shadab |
++| `calendar/plan.json` | the 7 day week, one pillar per day (law 26) | Shadab |
+ | `calendar/log.json` | every shipped post: world, structure, motion, numbers | the scripts |
+ | `data/winners.md` | what works for other creators (lift vs their median) | `npm run rank` |
+ | `data/my-top.md` | Shadab's own best posts | `npm run import` |
+@@ -92,6 +98,11 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
+ | `references/templates/` | his "my version" templates (game 1). TEMPLATES.json = the list | strong models via `npm run ref -- make` |
+ | `brand/TASTE.md` | what he likes and hates, with proof. /review updates it monthly | /review |
+ | `brand/CHARLIE.md` | what we learned from Charlie Hills and where the OS does it | Brain |
++| `brand/POSITIONING.md` | option C: posts teach, the money is behind the profile, the week, the offer | Shadab |
++| `brand/PROFILE.md` | his LinkedIn headline, About, Featured, banner, photo | Brain |
++| `brand/DMS.json` | every DM situation, 3+ versions each, the DM rules, the links | Shadab |
++| `data/dm-log.csv` | every DM sent, every reply, every comment seen | `npm run dm` |
++| `data/creators.csv` | 100 creators: big, his size, competitors (the 5 daily comments) | Brain |
+ | `brand/REJECTED.md` | everything Shadab already said no to, in his words, and the rule that replaced it | add an entry on every new "no" |
+ 
+ ## Words you will see
+diff --git a/GEMINI.md b/GEMINI.md
+index dbebb55..db8c47a 100644
+--- a/GEMINI.md
++++ b/GEMINI.md
+@@ -1,6 +1,6 @@
+ # GEMINI.md
+ 
+-Read `AGENTS.md` now. It is the full instruction set for this repo. This file only repeats the 10 laws that matter most.
++Read `AGENTS.md` now. It is the full instruction set for this repo. This file only repeats the 11 laws that matter most.
+ 
+ 1. First command of every session: `npm run today`. Do the one next step it prints.
+ 2. Never invent a number or a story. Numbers go in facts.json with a source first. Story comes from Shadab's answers.
+@@ -9,6 +9,7 @@ Read `AGENTS.md` now. It is the full instruction set for this repo. This file on
+ 5. Never edit `worlds/`, `scripts/` or `brand/rules.json`.
+ 6. `npm run check` is the judge. Apply its FIX lines exactly until it says READY.
+ 7. A graphic never explains itself: no "stars read", dates, "GitHub API", "mock", "session" or "README" on it. The footer is proof in Shadab's voice or a credit.
+-8. Every post: LinkedIn + X post (under 250) + DM reply (Facebook is ON HOLD), and 2 comments (C1 the link, C2 the repost with out/repost.jpg). Paste both comments in chat.
++8. Every post: LinkedIn + X post (under 250) + DM reply (Facebook is ON HOLD), and 2 comments (C1 the link or the trigger, C2 the repost with out/repost.jpg). Paste both comments in chat. Posts teach, never pitch: no "DM me BUILD", no price (law 24).
+ 9. Read `brand/REJECTED.md` before every graphic and caption. Shadab already said no to everything in it. Never bring one back.
+ 10. After any system edit: `npm run selftest` must print ALL PASS before you push.
++11. Someone commented, viewed, connected or replied? /dm: `npm run dm -- BUILD "Ali Khan"` (or viewer, connect, hire, replied...). Paste the COPY THIS block to Shadab. You never send anything.
+diff --git a/brand/INTERVIEW.md b/brand/INTERVIEW.md
+index f27bf26..f0fcde6 100644
+--- a/brand/INTERVIEW.md
++++ b/brand/INTERVIEW.md
+@@ -70,6 +70,18 @@ and the other file gets fixed.
+ - "I scroll LinkedIn or any platform and if I like any style or visuals I will paste it to reference. At the end of the month you will see lots of references and understand them, learn how others post and what I like. Worlds will not always be there... reference is very important, do not forget them. You will make templates for references too."
+ - Where it lives: AGENTS laws 22 and 23, references/ (README, INDEX, cards, templates, TASTE-LOG, reviews), brand/TASTE.md, /ref, /review, npm run ref.
+ 
++## Nov 4, night: option C, the profile, DMs, the two offers
++
++- On positioning: "should i act like charlie hills he does not sell anything he have newsltter and followers... they act like tuitor". Decision: option C, teach in public, sell behind the profile ("ok this plan is great"). AGENTS law 24, brand/POSITIONING.md.
++- "i also made substack so i can start newsletter and apepublish as it is in waitlist for now". ApePublish is waitlist only: never "live".
++- "stop claim of those 2 tools and build from we are professional". No prices in public, no "builds from $1,000".
++- On "one builds, one checks": "what is this thing this was our chat". Never on a banner or in a post.
++- "i want to post daily no day off". AGENTS law 26, calendar/plan.json.
++- "if i ask os hy this person commneted Build it gave me a response... i dont do anything or remmeebr i will use agent within os and handle all". /dm, brand/DMS.json, data/dm-log.csv. AGENTS law 25.
++- The photo: "the ring looks way bad and it shows me the like bg remove look". Real photo, wall recoloured only, no ring, no cut out.
++- The offers: "premium offer to build a saas for them" and "add two option for ai consultancy and for saas". The Work With Me form (brand/POSITIONING.md).
++- Featured image: the dark two-card one was "bad", the md block "way bad". Kept: light, "I'll build your SaaS.", real screenshots of GoPickStack and ApePublish, his photo on them, no extra caption line.
++
+ ## What he loved
+ 
+ - The spreadsheet world and "What Every Coding Agent Costs Per Month": "very very great". It felt like a real Excel sheet.
+diff --git a/brand/PROOF.md b/brand/PROOF.md
+index 988090d..a0f36d6 100644
+--- a/brand/PROOF.md
++++ b/brand/PROOF.md
+@@ -6,14 +6,15 @@ If a claim is not on this page or in the post's facts.json, it does not go in th
+ 
+ | claim | exact wording | source | checked |
+ |---|---|---|---|
+-| 2 SaaS, built solo | "2 SaaS, built solo" / "no team, no cofounder" | gopickstack.com, apepublish.com (both live) | 2026-11-03 |
++| 2 products, built solo | "2 products, built solo" / "no team, no cofounder" | gopickstack.com (live), apepublish.com (waitlist open) | 2026-11-04 |
++| ApePublish status | "ApePublish, waitlist open" / "building ApePublish". Never "live", never "earning" | Shadab, Nov 4 night | 2026-11-04 |
+ | GoPickStack tools tested | "224+ tools tested" | gopickstack.com | 2026-11-03 |
+ | ApePublish posts generated | "50,000+ posts generated" | apepublish.com | 2026-11-03 |
+ | ApePublish agents | "12+ specialised agents" | apepublish.com | 2026-11-03 |
+ | GoPickStack independence | "zero paid placements" | gopickstack.com | 2026-11-03 |
+ | Blog | aifloxium.online | aifloxium.online | 2026-11-03 |
+ | Team size | "1 person on the team" | Shadab | 2026-11-03 |
+-| The offer | "SaaS builds and AI consulting. Builds start at $1,000." | Shadab, interview (brand/INTERVIEW.md) | 2026-11-04 |
++| The offer | never in a post (AGENTS law 24). Behind the profile only: newsletter, ApePublish waitlist, SaaS build and AI consultancy by application (brand/POSITIONING.md). No public price | Shadab, Nov 4 night | 2026-11-04 |
+ | Clients | none yet: never write a client result, a client quote or "my clients" | Shadab, interview | 2026-11-04 |
+ 
+ His stack (true, use freely): Claude Code, OpenCode, Codex, Hermes Agent, TanStack Start, React 19,
+@@ -27,6 +28,9 @@ Tailwind v4, Cloudflare Workers, Supabase, GitHub MCP, Supabase MCP, Remotion.
+ - "1,000+ content pieces generated for agencies"
+ - any client result Shadab has not given you in writing
+ - "I know how to use AI" (show it, never claim it)
++- "2 live SaaS", "both live", "live and earning" (ApePublish is on a waitlist, Nov 4)
++- "DM me BUILD", "Builds start at $1,000" or any price in a post (the old builder for hire plan, replaced by option C on Nov 4)
++- "Co-Founder of ApePublish" (he built it alone) and "international clients" (no clients yet)
+ - that he contributes to open source (he does not)
+ - n8n, Make.com, Vapi or Voiceflow as his current stack (they are history, only as "where I came from")
+ 
+diff --git a/brand/VOICE.md b/brand/VOICE.md
+index e52287f..7a09297 100644
+--- a/brand/VOICE.md
++++ b/brand/VOICE.md
+@@ -12,15 +12,15 @@ source, but he does NOT contribute to open source. Never say he does.
+ **The angle:** most AI creators post tutorials or "wow look at this". He shows the actual system,
+ what broke, and what he would do differently. A real repo behind every claim.
+ 
+-**The goal of every post:** inbound build work. CTA everywhere: **DM me BUILD**.
++**The goal of every post:** teach one thing so well they follow, save it and come back tomorrow. Money sits behind the profile (brand/POSITIONING.md). Never a sales line in a post.
+ 
+ ## Who reads, what he sells (his interview, Nov 4: brand/INTERVIEW.md)
+ 
+-- **Readers:** founders and developers. Every post does 2 jobs: they learn something they can use today, and they see someone they could hire.
+-- **What he sells:** SaaS builds for creators and founders, and AI consulting (how to use AI in their business). Builds start at $1,000.
+-- **Proof:** ApePublish and GoPickStack, both live, built solo with agents. No client results yet. Never invent one.
++- **Readers:** founders and developers. Every post does 2 jobs: they learn something they can use today, and they come back tomorrow (follow, newsletter). Hiring happens behind the profile, never in a post (AGENTS law 24).
++- **What he sells (behind the profile, never in a post):** the newsletter on Substack, ApePublish (waitlist open), and two offers by application: SaaS build and AI consultancy (the Work With Me form). All of it: brand/POSITIONING.md.
++- **Proof:** GoPickStack (live) and ApePublish (waitlist open), built solo with agents. No client results yet. Never invent one.
+ - **Never post about:** deep coding or machine learning (Python, ML math, training models). His lane is building with AI agents.
+-- **Platforms:** LinkedIn and Facebook are his 2 main ones (Facebook almost daily), plus X. Every LinkedIn post gets a proper X post and a proper Facebook post with a PNG. Instagram (carousels) and Substack get their own OS later.
++- **Platforms:** LinkedIn and Facebook are his 2 main ones (Facebook almost daily), plus X. Every LinkedIn post gets a proper X post (Facebook is ON HOLD since Nov 4). Instagram (carousels) and Substack get their own OS later.
+ - **Plain words:** the reader may be a founder who has never opened a terminal. If a stranger can't get the hook in 5 seconds, the topic is wrong (law 20).
+ 
+ ## Line rules
+@@ -51,11 +51,11 @@ What it shipped:
+ <product>, <proof number>
+ <product>, <proof number>
+ 
+-<one-line takeaway: N things. 1 person. 2 live products.>
++<one-line takeaway: N things. 1 person. 2 products.>
+ <one honest line>
+ 
+ Save this for your next build.
+-Want one built for your team? DM me BUILD.
++<trigger posts only: Want <gives>? Comment <WORD> and I'll send it.>
+ 
+ P.S. <one specific question>?
+ ```
+@@ -68,7 +68,7 @@ The creator blend that makes this sound like him:
+ ## X shape
+ 
+ 3 to 8 tweets. Raw and technical. Lowercase is fine. One point and one number per tweet.
+-Tweet 1 = the claim with the biggest number. Last tweet = proof + "dm me BUILD". No hashtags, no links in tweet 1.
++Tweet 1 = the claim with the biggest number. Last tweet = proof + the follow line (or the trigger word). No hashtags, no links in tweet 1.
+ 
+ ## Facebook shape (ON HOLD since Nov 4 evening: do not write it until Shadab says)
+ 
+@@ -87,7 +87,7 @@ Here's what it does, in plain words:
+ <proof: I build SaaS products with AI agents every day (GoPickStack and ApePublish are both mine), ...>
+ 
+ Full breakdown in the image 👇 Links in the first comment.
+-Want something built with AI? DM me BUILD.
++Save this for your next build.
+ 
+ <one specific question>?
+ ```
+@@ -102,26 +102,25 @@ and India. No ✦ or ↳, no links in the post (C1 goes under it too), 1 to 3 em
+ 3. Repost if you'd rather ship than plan.
+ 4. Saving this? A repost puts it in front of one more builder.
+ 
+-## The 7 pillars
++## The 7 pillars: one per day, no days off (calendar/plan.json, AGENTS law 26)
+ 
+-| pillar | funnel | format | what it is | hook shape |
+-|---|---|---|---|---|
+-| System Reveals | MOFU | graphic | a real system he built, the actual architecture | "I built [outcome]. Here is the full system." |
+-| Honest Takes | MOFU | graphic or text | contrarian take backed by something he saw | "Everyone says X. I ran it. Here is what happened." |
+-| Tool Breakdowns | MOFU | graphic | one tool he uses on real work, real limits | "I used [tool] on [real project]. Honest take." |
+-| Client Wins | BOFU | graphic | a REAL result with numbers. Only with real numbers from Shadab | "[number]. [who]. [what I changed]." |
+-| Trend Commentary | TOFU | graphic | AI news within 48 hours + his practitioner take | "[news in 1 line]. What it actually changes:" |
+-| Screenshot Bangers | BOFU | screenshot | one raw screenshot of a real result. Never rendered, never faked | "[the number on the screen]." |
+-| Hard Sell | BOFU | text | a straight offer, under 150 words | "If you're [ICP] and [pain], here is what I do." |
++| day | pillar | funnel | format | what it is | hook shape |
++|---|---|---|---|---|---|
++| Mon | AI News, Explained | TOFU | graphic | one AI news story and what it changes for a normal person | "[news in 1 line]. Here is what it changes for you:" |
++| Tue | Tool Breakdowns | MOFU | graphic | one tool he uses on real work, real limits | "I used [tool] on [real project]. Honest take." |
++| Wed | Costs and Comparisons | MOFU | graphic | what it really costs, side by side (his favourite: the spreadsheet look) | "What every [tool] really costs per month." |
++| Thu | My Real Setup | MOFU | graphic | how he actually builds GoPickStack and ApePublish | "The [N] [things] behind how I build [product]." |
++| Fri | Honest Takes | MOFU | graphic | what everyone says vs what he saw | "Everyone says X. I ran it. Here is what happened." |
++| Sat | Quick Win | TOFU | graphic | one tip that works in 5 minutes | "[result] in 5 minutes. Here is the one change." |
++| Sun | Weekly Recap | BOFU | text | the week in 5 lines, the soft link goes in C1 | "This week in AI, in 5 lines." |
+ 
+-Never the same pillar two days in a row. A week with zero BOFU failed.
++Every day has its own pillar, so none repeats. A week with no Sunday recap failed.
+ 
+-## The offer (for Hard Sell days)
++## The offer (behind the profile, never in a post)
+ 
+-He builds a SaaS, an internal system, or a workflow that removes repetitive work for founders and teams.
+-Workflow 1 to 3k · System 3 to 5k · Full build 5k+ (the focus).
+-The client owns the repo, it runs on their infrastructure, documented so any developer can take over.
+-No retainer, no lock-in. Honest filter: "If AI is the wrong tool for it, I'll say so. I've talked people out of projects before."
++Posts never sell (AGENTS law 24). The newsletter, the ApePublish waitlist and the two offers (SaaS build, AI consultancy) live in brand/POSITIONING.md.
++DMs follow brand/DMS.json. A price is said on a call, never in a post, never in a first DM.
++Honest filter, always: "If AI is the wrong tool for it, I'll say so."
+ 
+ ---
