@@ -1,0 +1,21 @@
+.b{font-family:"DM Sans",DM,sans-serif}
+.blob{position:absolute;border-radius:50%;filter:blur(70px)}
+.light .blob{background:radial-gradient(circle at 30% 40%,rgba(109,40,217,.30),rgba(192,38,211,.18) 45%,rgba(234,88,12,.10) 70%,transparent 75%)}
+.dark .blob{background:radial-gradient(circle at 30% 40%,rgba(167,139,250,.30),rgba(232,121,249,.16) 45%,rgba(255,138,80,.10) 70%,transparent 75%)}
+.main{position:absolute;left:432px;top:52px;width:600px}
+.eye{font-family:"JetBrains Mono",JB;font-weight:700;font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px}
+.eye i{width:8px;height:8px;border-radius:50%;background:linear-gradient(90deg,var(--g1),var(--g3))}
+.main h1{font-size:56px;margin-top:14px;white-space:nowrap;color:var(--ink)}
+.sub{font-size:20px;line-height:1.38;color:var(--body);margin-top:16px;font-weight:500;letter-spacing:.003em}
+.sub b{color:var(--ink);font-weight:700}
+.chips{display:flex;gap:10px;margin-top:20px}
+.chip{font-family:"JetBrains Mono",JB;font-size:14.5px;font-weight:700;padding:9px 13px;border-radius:10px;background:var(--card);border:1px solid var(--line);white-space:nowrap;color:var(--ink);display:flex;align-items:center;gap:8px}
+.chip .d{width:8px;height:8px;border-radius:50%;background:#16A34A;box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+.chip .s{color:var(--g1)}
+.win{position:absolute;border-radius:16px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.light .win{box-shadow:0 30px 60px -34px rgba(11,18,32,.45),0 2px 6px rgba(11,18,32,.05)}
+.wbar{height:38px;display:flex;align-items:center;gap:7px;padding:0 14px;border-bottom:1px solid var(--line)}
+.light .wbar{background:#F8F9FC} .dark .wbar{background:#0E1628}
+.wbar i{width:11px;height:11px;border-radius:50%} .wbar span{margin-left:10px;font-family:"JetBrains Mono",JB;font-size:13.5px;font-weight:700;color:var(--ink)}
+.tile{width:40px;height:40px;border-radius:11px;background:#fff;display:grid;place-items:center;border:1px solid rgba(11,18,32,.09)}
+.tile img{width:23px;height:23px}
