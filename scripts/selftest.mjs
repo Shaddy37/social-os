@@ -26,7 +26,7 @@ const expect = (label, out, must = [], mustNot = []) => {
 };
 // the content rules. Render, theme, repeat-guard and trend-age lines are allowed to fail on a gold copy.
 const CONTENT = [/on the graphic/, /banned word/, /banned phrase/, /BANNED CLAIM/, /has a dash/, /with no source/, /characters \(max/, /items \(need/,
-  /accent phrase/, /C1 has no link/, /link in the LinkedIn body/, /X post is/, /Facebook post is/, /hashtag on X/, /comment stack incomplete/, /<<FILL/];
+  /accent phrase/, /C1 has no link/, /link in the LinkedIn body/, /X post is/, /Facebook/, /hashtag on X/, /comment stack incomplete/, /<<FILL/, /jargon/];
 try {
   console.log("\n1. meta words (brand/rules.json banned_on_graphic). Shadab, Nov 4: \"this is slop\"");
   const DATE = /\b\d{1,2}[\/.]\d{1,2}[\/.]\d{2,4}\b/; // same test as check.mjs meta()
@@ -61,6 +61,11 @@ try {
     t = t.replace(/(## X post\n)([\s\S]*?)(\n## )/, `$1${long}\n$3`);
     t = t.replace(/(## Facebook\n)([\s\S]*?)(\n## )/, `$1${long}\n$3`);
     return t; }))), [/link in the LinkedIn body/, /C1 has no link/, /X post is/, /Facebook post is/]);
+
+  expect("jargon a stranger cannot read (REJECTED 15, law 20)", check(copy("jargon", d => { editText(d, "caption.md", t => t.replace(/(## LinkedIn\n)[^\n]*\n/, "$1Claude Code cut time to first token by 35%.\n")); editJSON(d, "receipt.json", j => { j.headline = "What Claude Code\n[[Stopped Resending]]"; }); })),
+    [/jargon above the fold: time to first token/, /jargon in the headline: resending/]);
+  expect("Facebook teaser instead of a proper post", check(copy("fbshort", d => editText(d, "caption.md", t => t.replace(/(## Facebook\n)([\s\S]*?)(\n## )/, "$1Short teaser. Link in comments.\n$3")))),
+    [/Facebook post is \d+ characters \(min/, /Facebook post has no BUILD/, /does not end with a question/]);
 
   console.log("\n4. the sticker laws (stickers/jobs.json)");
   const jobs = JSON.parse(fs.readFileSync(path.join(ROOT, "stickers/jobs.json"), "utf8"));

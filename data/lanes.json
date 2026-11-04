@@ -14,13 +14,13 @@
   "block": ["crypto", "nft", "election", "bitcoin", "porn", "casino"],
   "generic": ["ai", "claude", "code", "coding", "agent", "agents", "model", "models", "openai", "anthropic", "google", "gemini", "codex", "llm", "llms", "tool", "tools", "open", "source", "github", "release", "update", "launch", "launches", "built", "build", "app", "apps", "users", "user", "developers", "developer", "says", "report", "new", "first"],
   "hn_queries": ["claude", "codex", "anthropic", "openai", "gemini", "agent", "mcp", "llm", "opencode", "vibe coding"],
-  "news_queries": ["claude code", "openai codex", "opencode", "google antigravity", "coding agent", "anthropic claude", "gemini model release", "ai agents developers"],
+  "news_queries": ["claude code", "openai codex", "opencode", "google antigravity", "coding agent", "anthropic claude", "gemini model release", "ai agents developers", "anthropic launches", "openai launches", "chatgpt new feature", "claude new feature"],
   "reddit": ["ClaudeAI", "ClaudeCode", "ChatGPTCoding", "LocalLLaMA", "OpenAI", "vibecoding"],
   "watch_repos": ["anthropics/claude-code", "openai/codex", "anomalyco/opencode", "NousResearch/hermes-agent", "google-gemini/gemini-cli"],
   "social": {
     "queries": ["claude code", "codex", "ai agents", "antigravity", "mcp server", "vibe coding", "anthropic", "claude skills"],
     "linkedin": { "actor": "harvestapi~linkedin-post-search", "input": { "postedLimit": "24h", "sortBy": "relevance", "maxPosts": 25 }, "queries_field": "searchQueries" },
-    "x": { "actor": "apidojo~tweet-scraper", "input": { "sort": "Top", "maxItems": 160, "twitterHandles": ["AnthropicAI", "claudeai", "bcherny", "alexalbert__", "OpenAIDevs", "OfficialLoganK"] }, "queries_field": "searchTerms",
+    "x": { "actor": "apidojo~tweet-scraper", "input": { "sort": "Top", "maxItems": 160, "twitterHandles": ["AnthropicAI", "claudeai", "bcherny", "alexalbert__", "OpenAIDevs", "OfficialLoganK"] }, "queries_field": "searchTerms", "min_faves": 100,
       "_radar": "twitterHandles = the insider-news radar (brand/WINNERS.md W1): Anthropic, Claude, Boris Cherny (built Claude Code), Alex Albert (Claude relations), OpenAI Devs (Codex), Logan Kilpatrick (Gemini, Antigravity). His 2 biggest posts were this kind of news, explained within 48 hours." }
   }
 }

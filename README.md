@@ -43,6 +43,13 @@ Type **`/post`**. It walks the whole thing and stops when it needs you:
 9. makes the GIF + the other-theme PNG for comment C1
 10. after you post: `/ship`. 48 hours later: `/result` with your numbers
 
+## Missions from Brain (setup/missions)
+
+Brain (in ClickUp) writes a mission file and pushes it. You paste one prompt into Antigravity (`setup/PROMPT.md`).
+Antigravity pulls, does every step, runs the self-test, pushes, and pastes a report. Brain checks the push.
+Skills Antigravity installs live in `.agents/skills/` (which step uses which, and the licenses: `.agents/skills/README.md`).
+Your interview answers live in `brand/INTERVIEW.md`.
+
 ## Commands
 
 | command | what it does |
@@ -59,6 +66,7 @@ Type **`/post`**. It walks the whole thing and stops when it needs you:
 | `npm run render -- posts/<folder>` | PNGs at 2x + `out/sheet.png` side by side |
 | `npm run render -- posts/<folder> --only <t> --theme dark` | the other-theme copy for C1 |
 | `npm run gif -- posts/<folder> --only <winner>` | the 10 s GIF |
+| `npm run render -- posts/<folder> --only <winner> --facebook` | the PNG for the Facebook post (`out/facebook.png`) |
 | `npm run check -- posts/<folder>` | the judge: PASS/FAIL + FIX + SCORE /100 |
 | `npm run ship -- posts/<folder> <winner>` | saves to examples/, logs it, flips tomorrow's theme |
 | `npm run result -- <folder> <imp> <reactions> <comments> <reposts> [dms]` | real numbers in, `data/top10.md` out |

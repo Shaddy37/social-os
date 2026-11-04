@@ -14,6 +14,15 @@ what broke, and what he would do differently. A real repo behind every claim.
 
 **The goal of every post:** inbound build work. CTA everywhere: **DM me BUILD**.
 
+## Who reads, what he sells (his interview, Nov 4: brand/INTERVIEW.md)
+
+- **Readers:** founders and developers. Every post does 2 jobs: they learn something they can use today, and they see someone they could hire.
+- **What he sells:** SaaS builds for creators and founders, and AI consulting (how to use AI in their business). Builds start at $1,000.
+- **Proof:** ApePublish and GoPickStack, both live, built solo with agents. No client results yet. Never invent one.
+- **Never post about:** deep coding or machine learning (Python, ML math, training models). His lane is building with AI agents.
+- **Platforms:** LinkedIn and Facebook are his 2 main ones (Facebook almost daily), plus X. Every LinkedIn post gets a proper X post and a proper Facebook post with a PNG. Instagram (carousels) and Substack get their own OS later.
+- **Plain words:** the reader may be a founder who has never opened a terminal. If a stranger can't get the hook in 5 seconds, the topic is wrong (law 20).
+
 ## Line rules
 
 - 5 to 10 words per line. One idea per line.
@@ -60,6 +69,31 @@ The creator blend that makes this sound like him:
 
 3 to 8 tweets. Raw and technical. Lowercase is fine. One point and one number per tweet.
 Tweet 1 = the claim with the biggest number. Last tweet = proof + "dm me BUILD". No hashtags, no links in tweet 1.
+
+## Facebook shape (a proper post, never a teaser)
+
+```
+<the hook in plain words: a famous name, a free thing, a price or a number> <1 emoji max>
+<the twist, 1 line>
+
+<what happened, 2 or 3 short lines, everyday words>
+
+Here's what it does, in plain words:
+1. <point>
+2. <point>
+3. <point>
+
+<the honest line>
+<proof: I build SaaS products with AI agents every day (GoPickStack and ApePublish are both mine), ...>
+
+Full breakdown in the image 👇 Links in the first comment.
+Want something built with AI? DM me BUILD.
+
+<one specific question>?
+```
+
+500 to 1,800 characters. Facebook readers are wider than LinkedIn: friends, students, shop owners, many in Pakistan
+and India. No ✦ or ↳, no links in the post (C1 goes under it too), 1 to 3 emoji. The image is `out/facebook.png`.
 
 ## C2 options (the repost ask, rotate, never the same as the last 3 posts)
 

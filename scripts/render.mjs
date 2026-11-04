@@ -1,6 +1,7 @@
 // scripts/render.mjs: turns every slots file in a post folder into a PNG (and a GIF with --gif).
 // Usage: npm run render -- posts/<folder> [--only library] [--theme dark]   (--theme on the other theme writes library-dark.png for comment C1)
 //        npm run gif -- posts/<folder> --only <winner>
+//        npm run render -- posts/<folder> --only <winner> --facebook   (also writes out/facebook.png, the PNG for the Facebook post)
 // You never edit this file. If it fails, copy the error to Shadab.
 import { chromium } from "playwright";
 import fs from "fs"; import path from "path"; import { fileURLToPath, pathToFileURL } from "url"; import { execFileSync } from "child_process";
@@ -40,6 +41,7 @@ for (const f of files) {
   fs.writeFileSync(path.join(out, `${name}.report.json`), JSON.stringify({ world: slots.world || slots.template, theme, ...report }, null, 2));
   await page.screenshot({ path: path.join(out, `${name}.png`) }); await page.close();
   console.log(`made  ${path.join(out, name + ".png")}  (${theme})`); made.push(name);
+  if (flag("facebook")) { fs.copyFileSync(path.join(out, `${name}.png`), path.join(out, "facebook.png")); console.log(`made  ${path.join(out, "facebook.png")}  (Facebook image, 4:5, ${theme})`); }
   if (flag("gif")) {
     const { page: p } = await open(slots, 1); const FPS = 25, N = Math.round((await p.evaluate(() => window.DURATION || 10)) * FPS);
     const tmp = path.join(out, "_frames_" + name); fs.rmSync(tmp, { recursive: true, force: true }); fs.mkdirSync(tmp);

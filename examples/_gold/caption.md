@@ -61,11 +61,26 @@ unslop by @heydamir audits the ai tells in your vibecoded ui, picks a direction 
 github.com/heydamir/unslop
 
 ## Facebook
-1 Claude skill. 9 passes. 0 purple gradients.
+Your AI-built app has a look. People can spot it in 1 second 👀
+Purple gradients, glowing cards, emoji everywhere.
 
-unslop makes vibecoded UI look designed. It audits the AI tells, picks a direction from your product, then fixes spacing to motion. 7,690 stars in 6 days.
+There's a free Claude skill that fixes it. It's called unslop, and it got 7,690 stars on GitHub in 6 days.
 
-Link in comments. Want one built? DM me BUILD
+Here's what it does, in plain words:
+1. It checks your screen and lists every "made by AI" sign it finds, and where it is.
+2. It picks a style that fits your product, so you don't get a random template.
+3. It fixes the screen in 9 passes: spacing first, motion last, the way a designer would.
+
+The best part: if your screen already looks good, it tells you so.
+
+It works in Claude Code and Codex, and even on a live website.
+
+I build SaaS products with AI agents every day (GoPickStack and ApePublish are both mine), and the design is where AI work gives itself away first.
+
+Full breakdown in the image 👇 Link in the first comment.
+Want something built with AI? DM me BUILD.
+
+Which one do you spot first: the purple, the glow or the emoji?
 
 ## DM
 Hey [name], thanks for the BUILD.
@@ -77,7 +92,7 @@ Saw you came in from the unslop post. Quick context: I build SaaS products, inte
 2. Who uses it, and how often?
 3. When do you need it live?
 
-You own the repo, it runs on your infra, and it's documented so any developer can take it over. No retainer, no lock-in.
+Builds start at $1,000. You own the repo, it runs on your infra, and it's documented so any developer can take it over. No retainer, no lock-in.
 
 And if AI is the wrong tool for it, I'll tell you straight.
 

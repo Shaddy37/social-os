@@ -1,0 +1,83 @@
+{
+  "_what": "written by setup/install-skills.mjs. Brain checks this after a mission.",
+  "skills": [
+    {
+      "name": "content-matrix",
+      "repo": "charlie947/social-media-skills",
+      "path": "skills/content-matrix",
+      "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b"
+    },
+    {
+      "name": "hook-generator",
+      "repo": "charlie947/social-media-skills",
+      "path": "skills/hook-generator",
+      "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b"
+    },
+    {
+      "name": "humanizer",
+      "repo": "blader/humanizer",
+      "path": "",
+      "commit": "0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0"
+    },
+    {
+      "name": "impeccable",
+      "repo": "pbakaus/impeccable",
+      "path": ".agents/skills/impeccable",
+      "commit": "695cea5c6d1cbd420fc331375c7ef126a774e5f7"
+    },
+    {
+      "name": "last30days",
+      "repo": "mvanhorn/last30days-skill",
+      "path": "skills/last30days",
+      "commit": "e9c31b868ab9d284c1a988e528c3391c51ebf944"
+    },
+    {
+      "name": "niche-research",
+      "repo": "charlie947/social-media-skills",
+      "path": "skills/niche-research",
+      "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b"
+    },
+    {
+      "name": "pinned-comment",
+      "repo": "charlie947/social-media-skills",
+      "path": "skills/pinned-comment",
+      "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b"
+    },
+    {
+      "name": "post-formatter",
+      "repo": "charlie947/social-media-skills",
+      "path": "skills/post-formatter",
+      "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b"
+    },
+    {
+      "name": "post-scorer",
+      "repo": "charlie947/social-media-skills",
+      "path": "skills/post-scorer",
+      "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b"
+    },
+    {
+      "name": "post-writer",
+      "repo": "charlie947/social-media-skills",
+      "path": "skills/post-writer",
+      "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b"
+    },
+    {
+      "name": "profile-optimizer",
+      "repo": "charlie947/social-media-skills",
+      "path": "skills/profile-optimizer",
+      "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b"
+    },
+    {
+      "name": "skill-creator",
+      "repo": "anthropics/skills",
+      "path": "skills/skill-creator",
+      "commit": "ca45fc496a3436251f191354091d557da31c15b5"
+    },
+    {
+      "name": "voice-builder",
+      "repo": "charlie947/social-media-skills",
+      "path": "skills/voice-builder",
+      "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b"
+    }
+  ]
+}

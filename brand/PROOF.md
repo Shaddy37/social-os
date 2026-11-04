@@ -13,6 +13,8 @@ If a claim is not on this page or in the post's facts.json, it does not go in th
 | GoPickStack independence | "zero paid placements" | gopickstack.com | 2026-11-03 |
 | Blog | aifloxium.online | aifloxium.online | 2026-11-03 |
 | Team size | "1 person on the team" | Shadab | 2026-11-03 |
+| The offer | "SaaS builds and AI consulting. Builds start at $1,000." | Shadab, interview (brand/INTERVIEW.md) | 2026-11-04 |
+| Clients | none yet: never write a client result, a client quote or "my clients" | Shadab, interview | 2026-11-04 |
 
 His stack (true, use freely): Claude Code, OpenCode, Codex, Hermes Agent, TanStack Start, React 19,
 Tailwind v4, Cloudflare Workers, Supabase, GitHub MCP, Supabase MCP, Remotion.

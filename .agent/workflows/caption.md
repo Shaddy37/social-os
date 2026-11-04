@@ -25,8 +25,14 @@ description: Write the LinkedIn post, the 2 comments, the X post, the Facebook p
 - What it does in 1 line, 1 number, the maker's real @handle, the link last. No hashtags.
 - Optional `## X thread`: 3 to 8 tweets, a blank line between them, each under 280 characters, the last ends with dm me BUILD.
 
-**Facebook**
-- Under 250 characters. The hook, 1 or 2 lines with 1 number, then `Link in comments. Want one built? DM me BUILD`. The link comment (C1) goes under the Facebook post too.
+**Facebook** (Shadab: "a very proper Facebook post". Copy `## Facebook` in examples/_gold/caption.md line by line)
+- 500 to 1,800 characters. Shape: brand/VOICE.md, "Facebook shape". Plain words: Facebook readers are wider than LinkedIn.
+- Line 1 = the hook with zero tech words. No ✦ or ↳, no links (the C1 link comment goes under the Facebook post too).
+- End with `Full breakdown in the image 👇 Links in the first comment.`, `Want something built with AI? DM me BUILD.`, then one specific question.
+- Its image: `npm run render -- posts/<folder> --only <winner> --facebook` writes `out/facebook.png` (4:5, the feed size).
+
+**Clean pass (before /check)**
+- Run `.agents/skills/plain-words`, then `.agents/skills/anti-slop`, then `.agents/skills/humanizer` on LinkedIn, X and Facebook. They change words only, never numbers, names, links or facts.
 
 **DM**
 - The reply Shadab sends when someone DMs BUILD. Copy `## DM` from `examples/_gold/caption.md`, change only the line that names the post.

@@ -20,4 +20,5 @@ Do these in order. Each step points to its own workflow. Never skip a STOP.
 9. **STOP: graphic days: show `out/sheet.png`, ask "Which one wins: <world A>, <world B> or <world C>?"**
 10. Graphic days: run `npm run gif -- posts/<folder> --only <winner>`, then the other theme for comment C1:
     `npm run render -- posts/<folder> --only <winner> --theme <the other theme>`
-11. Hand Shadab: the GIF, the other-theme PNG, and caption.md. Run /ship once he says he posted.
+    Then the Facebook image: `npm run render -- posts/<folder> --only <winner> --facebook` (writes `out/facebook.png`).
+11. Hand Shadab: the GIF, the other-theme PNG (C1), `out/facebook.png` and caption.md. Run /ship once he says he posted.

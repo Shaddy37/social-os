@@ -65,7 +65,10 @@ function liMap(list, src) { return (list || []).map(p => { const at = p.postedAt
   return { src, title: text.split("\n").map(s => s.trim()).filter(Boolean)[0]?.slice(0, 140) || text.slice(0, 140), url: p.linkedinUrl || p.url || p.postUrl, text: text.slice(0, 600), at: d.toISOString(), author,
     heat: 3 * lg(likes + 3 * comments) - 1, nums: [{ value: fmt(likes), means: `LinkedIn reactions on ${author}'s post` }] }; }).filter(Boolean); }
 async function linkedin() { const c = L.social.linkedin; const items = FX ? FX.linkedin : await runActor(c.actor, { ...c.input, [c.queries_field]: L.social.queries }); return liMap(items, "linkedin"); }
-async function x() { const c = L.social.x; const items = FX ? FX.x : await runActor(c.actor, { ...c.input, [c.queries_field]: L.social.queries });
+async function x() { const c = L.social.x; const since = new Date(NOW - WIN * 36e5).toISOString().slice(0, 10); const { twitterHandles = [], ...input } = c.input || {};
+  // X search words: top posts per query since the window opened, plus every post from the radar handles (W1 insider news). Handles + "Top" alone returned 3 tweets (4 Nov).
+  const terms = [...L.social.queries.map(q => `${q} min_faves:${c.min_faves ?? 100} since:${since}`), ...twitterHandles.map(h => `from:${h} since:${since}`)];
+  const items = FX ? FX.x : await runActor(c.actor, { ...input, [c.queries_field]: terms });
   return (items || []).map(t => { const text = t.text || t.fullText || ""; if (!text || !t.createdAt || ageH(new Date(t.createdAt).toISOString()) > WIN) return null;
     const likes = +(t.likeCount || 0), rts = +(t.retweetCount || 0); const who = t.author?.userName || t.author?.name || "someone";
     return { src: "x", title: text.replace(/\s+/g, " ").slice(0, 140), url: t.url || t.twitterUrl, text: text.slice(0, 500), at: new Date(t.createdAt).toISOString(), author: who,

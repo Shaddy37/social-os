@@ -9,6 +9,9 @@ let pass = 0, fail = 0;
 const ok = m => { pass++; console.log("  PASS  " + m); };
 const bad = (m, fix) => { fail++; console.log("  FAIL  " + m); if (fix) console.log("        FIX  " + fix); };
 const warn = m => console.log("  WARN  " + m);
+// plain words (law 20, REJECTED 15): the lines a stranger sees first never need tech knowledge
+const PW = R.plain_words?.above_the_fold || []; const jar = t => PW.filter(w => new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^a-z0-9]|$)", "i").test(String(t || "")));
+const PWFIX = "say it so anyone in the world gets it in 5 seconds (.agents/skills/plain-words). Explain the tech lower down, in everyday words";
 const read = f => fs.existsSync(f) ? fs.readFileSync(f, "utf8") : null;
 const clean = s => String(s).replace(/\{\{|\}\}|\[\[|\]\]|\*\*/g, "");
 // ---------- numbers ----------
@@ -92,6 +95,7 @@ if (format === "graphic") {
     const hl = String(S.headline).split("\n"); if (hl.length > 2) bad(`headline has ${hl.length} lines (max 2)`, "make the headline 2 lines");
     const L = W.limits || {}; const before = fail;
     hl.forEach((l, i) => { const n = clean(l).length; if (n > (L.headline_line || 26)) bad(`headline line ${i + 1} is ${n} characters (max ${L.headline_line || 26})`, `cut headline line ${i + 1}`); });
+    { const j = jar(clean([S.headline, S.sub?.bold, S.sub?.rest, typeof S.sub === "string" ? S.sub : ""].filter(Boolean).join(" "))); if (j.length) bad(`jargon in the headline: ${j.join(", ")}`, PWFIX); }
     for (const [p, lim] of Object.entries(L)) { if (p === "headline_line") continue;
       for (const [where, v] of walk(S, p)) { if (Array.isArray(lim)) { const n = Array.isArray(v) ? v.length : 0; if (n < lim[0] || n > lim[1]) bad(`${where} has ${n} items (need ${lim[0] === lim[1] ? lim[0] : lim[0] + " to " + lim[1]})`, `change ${where} to ${lim[0] === lim[1] ? "exactly " + lim[0] : lim[0] + " to " + lim[1]} items`); }
         else if (typeof v === "string") { const n = clean(v).length; if (n > lim) bad(`${where} is ${n} characters (max ${lim})`, `cut ${where} to ${lim} characters or fewer`); } } }
@@ -116,16 +120,24 @@ else { const sec = {}; let cur = null; cap.split("\n").forEach(l => { const m = 
   li = (sec["linkedin"] || []).join("\n").trim(); const x = (sec["x thread"] || sec["x"] || []).join("\n").trim(); xpost = (sec["x post"] || []).join("\n").trim(); const fb = (sec["facebook"] || []).join("\n").trim(); const dm = [sec["dm"], sec["dm link"]].filter(Boolean).map(a => a.join("\n")).join("\n").trim(); const cmRaw = (sec["comments"] || []).join("\n").trim(); const cm = cmRaw.replace(/^(C\d)\s*\([^)]*\):?/gm, "$1:");
   xt = x.split(/\n\s*\n/).map(t => t.trim()).filter(Boolean);
   if (!li) bad("no ## LinkedIn section", "add the LinkedIn post under ## LinkedIn"); else {
-    const trailer = li.split("\n").filter(l => l.trim()).slice(0, 3).join("\n"); if (trailer.length > R.caption.trailer_max_chars) bad(`first 3 lines are ${trailer.length} characters (max ${R.caption.trailer_max_chars})`, "shorten the hook lines"); else ok(`hook fits above the fold (${trailer.length} chars)`);
+    const trailer = li.split("\n").filter(l => l.trim()).slice(0, 3).join("\n"); if (trailer.length > R.caption.trailer_max_chars) bad(`first 3 lines are ${trailer.length} characters (max ${R.caption.trailer_max_chars})`, "shorten the hook lines"); else ok(`hook fits above the fold (${trailer.length} chars)`); { const j = jar(trailer); if (j.length) bad(`jargon above the fold: ${j.join(", ")}`, PWFIX); }
     const first = li.split("\n")[0].toLowerCase(); (R.banned_openers || []).forEach(o => { if (first.startsWith(o)) bad(`hook opens with "${o}"`, "open with a number, a result or a claim"); });
     if (/https?:\/\//.test(li)) bad("link in the LinkedIn body", "move every link to comment C1");
     R.caption.must_contain.forEach(w => { if (!li.includes(w)) bad(`LinkedIn post has no "${w}"`, `end with: DM me ${w}`); });
     if (/\*\*|^#/m.test(li)) bad("markdown in the LinkedIn copy", "plain text only, no ** and no #");
     if (/hard sell/i.test(post.pillar || "")) { const wc = li.split(/\s+/).filter(Boolean).length; if (wc > 150) bad(`Hard Sell is ${wc} words (max 150)`, "cut to 150 words: who it is for, what I build, one proof, DM me BUILD"); }
     const b = fail; words(li, "LinkedIn"); numbers(li, "LinkedIn"); if (fail === b) ok("LinkedIn words, dashes and numbers clean"); }
-  if (xpost) { const xm = R.caption.x_post_max_chars || 250; if (xpost.length > xm) bad(`X post is ${xpost.length} characters (max ${xm})`, "cut words until it fits"); if (/#\w/.test(xpost)) bad("hashtag on X", "remove hashtags");
+  if (xpost) { const xm = R.caption.x_post_max_chars || 250; if (xpost.length > xm) bad(`X post is ${xpost.length} characters (max ${xm})`, "cut words until it fits"); if (/#\w/.test(xpost)) bad("hashtag on X", "remove hashtags"); { const j = jar(xpost.split("\n")[0]); if (j.length) bad(`jargon in the X hook: ${j.join(", ")}`, PWFIX); }
     const b = fail; words(xpost, "X post"); numbers(xpost, "X post"); if (fail === b) ok(`X post clean (${xpost.length} chars)`); }
-  if (fb) { const fm = R.caption.facebook_max_chars || 250; if (fb.length > fm) bad(`Facebook post is ${fb.length} characters (max ${fm})`, "cut words until it fits");
+  if (!fb) bad("no ## Facebook section", "every LinkedIn post ships a proper Facebook post too: see /caption, Facebook");
+  else { const F = R.caption.facebook || {}; const fmin = F.min_chars || 500, fmax = F.max_chars || 1800, fhook = F.hook_max_chars || 150; const fl = fb.split("\n").filter(l => l.trim());
+    if (fb.length < fmin) bad(`Facebook post is ${fb.length} characters (min ${fmin})`, "write a proper Facebook post: the hook, what changed in plain words, 3 numbered points, your proof, the question. Not a teaser");
+    if (fb.length > fmax) bad(`Facebook post is ${fb.length} characters (max ${fmax})`, "cut words until it fits");
+    if (fl.slice(0, 2).join("\n").length > fhook) bad(`Facebook first 2 lines are ${fl.slice(0, 2).join("\n").length} characters (max ${fhook})`, "shorten the hook: Facebook cuts the rest behind See more");
+    if (/https?:\/\//.test(fb)) bad("link in the Facebook post", "links go in the first comment (C1 goes under the Facebook post too)");
+    if (!/BUILD/.test(fb)) bad("Facebook post has no BUILD", "add: Want something built with AI? DM me BUILD");
+    if (!/\?\s*\S*\s*$/.test(fb.trim())) bad("Facebook post does not end with a question", "end with one specific question to the reader");
+    if (/✦|↳/.test(fb)) bad("LinkedIn badges (✦ ↳) in the Facebook post", "Facebook = plain short paragraphs and 1. 2. 3. points"); { const j = jar(fl.slice(0, 2).join(" ")); if (j.length) bad(`jargon in the Facebook hook: ${j.join(", ")}`, PWFIX); }
     const b = fail; words(fb, "Facebook"); numbers(fb, "Facebook"); if (fail === b) ok(`Facebook clean (${fb.length} chars)`); }
   if (dm) { const b = fail; words(dm, "DM"); if (fail === b) ok("DM reply clean"); }
   if (!x && !xpost) bad("no ## X post section", "add ## X post: one post under 250 characters (a ## X thread is optional)"); else if (x) { if (/#\w/.test(x)) bad("hashtag on X", "remove hashtags");
@@ -135,7 +147,7 @@ else { const sec = {}; let cur = null; cap.split("\n").forEach(l => { const m = 
 // ---------- SCORE /100 ----------
 let score = 0; const lost = [];
 if (li) { const lines = li.split("\n").map(l => l.trim()).filter(Boolean); const hook = lines[0] || "";
-  const names = new Set(); slots.forEach(x => JSON.stringify(x.S, (k, v) => { if (k === "name" && typeof v === "string" && v.length > 2 && !/shams/i.test(v)) names.add(v.toLowerCase()); return v; }));
+  const names = new Set(); slots.forEach(x => JSON.stringify(x.S, (k, v) => { if (["name", "t", "chip", "tag"].includes(k) && typeof v === "string" && v.length > 2 && !/shams/i.test(v)) names.add(v.toLowerCase()); if (k === "chips" && Array.isArray(v)) v.forEach(c => typeof c === "string" && c.length > 2 && names.add(c.toLowerCase())); return v; }));
   const named = [...names].filter(n => li.toLowerCase().includes(n)).length;
   const wl = lines.filter(l => !/^(✦|↳)/.test(l)).map(l => l.split(/\s+/).length); const avgW = wl.length ? wl.reduce((a, b) => a + b, 0) / wl.length : 99;
   [[/\d/.test(hook), "hook line 1 has no number", "put the strongest number in line 1"],

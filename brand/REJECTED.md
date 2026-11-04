@@ -90,6 +90,12 @@ then fix the post. If a script can catch it, add the check and a case to `script
 - **Rule:** every panel is packed with real detail, the way Charlie's posts are. A card has words on one side AND detail on the other (tiles with a title and a line, an install command, where it runs, a why-it-matters note, a bar). Blank space means a slot is missing: fill it with a real fact, never a bigger font. Each world's skeleton says which slots fill it.
 - **Enforced by:** item minimums in WORLDS.json limits (scorecard 5 to 8 rows and 2 to 3 judges, pipeline io + item tiles), the packed golds (scorecard, pipeline, diff, spreadsheet), "Fill EVERY slot" in every new skeleton.
 
+### 15. A post nobody outside AI dev could understand (Nov 4)
+- **He said:** "this post is one of the worst posts I have ever seen. It has no topic, it has nothing great here... even the visuals are not even good, and what is this, I don't understand what is this resending." And: "choose one of the best topics, but simple topics that can be understood by any person in the world. Some topics will be complex, so you will have to understand them and explain them too."
+- **We did:** Anthropic's message threads (a Messages API change: time to first token, 500k to 1M tokens, threads that expire after 5 idle minutes). Headlines "What Claude Code Stopped Resending" and "35% Less Wait, Same Token Bill", and a code-review diff full of API words.
+- **Rule:** the topic passes the 5-second stranger test first (idea.md row "simple" scores 1 or 2). Lines 1 to 3, the hooks and every headline use zero tech words. A technical topic leads with what changes for a normal person, in an everyday picture; if you can't say that in one plain line, drop the topic. W1 insider news must ALSO be simple: "Anthropic just dropped 13 free AI courses" (72,043) worked because anyone gets free courses.
+- **Enforced by:** check ("jargon above the fold", "jargon in the headline", the Facebook and X hooks), plain_words in rules.json, the topic test row "simple", `.agents/skills/plain-words`, selftest.
+
 ### Standing dislikes (always)
 - Generic AI-slop design: glowing purple card dashboards, emoji headers, "SUPERCHARGE" copy. That is the BEFORE pane, never our style.
 - The old positioning: "200+ workflows", "$2,000+/mo saved", "85% reduction", n8n as the headline. Banned in rules.json.

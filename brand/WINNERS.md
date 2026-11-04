@@ -75,6 +75,9 @@ can use today decide it.** 10 of the top 15 are about Claude Code or Claude.
 2. Line 1 carries the count: 13 courses, 10 tips, 3 tools, 99%, $200.
 3. Line 2 is the twist or the payoff in under 10 words: "One file.", "All certified.", "That is the mistake."
 4. Never claim a number he does not own. His old hook "After 200+ workflows" is a BANNED CLAIM now.
+5. A stranger gets line 1 in 5 seconds. His 79,217 and 72,043 hooks need zero tech knowledge ("13 free AI courses",
+   "how his team trains AI agents. One file."). The Nov 4 message-threads demo needed API words and he called it the
+   worst post he had seen (REJECTED 15).
 
 ## Keep this file honest
 

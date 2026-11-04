@@ -12,6 +12,8 @@
 | Honest assessment | [Tool] after [time] of real work: | Hermes Agent after [N] weeks of real builds: |
 | Revelation | After [N] [things], I stopped [doing X]. | After 224+ tools tested, I stopped [his answer]. |
 | Direct offer | If you're [ICP] and [pain], here's what I do. | If you're a founder doing this by hand, read on. |
+| Insider news (W1) | [famous name] just [shipped or shared X]. [twist, under 10 words]. | Anthropic just dropped 13 free AI courses. All certified. |
+| Using it wrong (W2) | Most people [common habit]. [That's the mistake.] | Most people open Claude Code and start typing. That is the mistake. |
 
 Rules: anything in [brackets] comes from Shadab's answers, never from you. The number is real (facts.json). Never open with "Are you" or "Have you ever". Never a question as line 1.
 
