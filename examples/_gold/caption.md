@@ -1,68 +1,95 @@
 ## LinkedIn
-2 SaaS. 0 cofounders. 12 repos.
-Every repo I actually ship with, and the job each one does.
-1.36M GitHub stars between them. I read every count today.
+1 Claude skill. 9 passes. 0 purple gradients.
+The purple gradient is the new Comic Sans.
+unslop kills it in Claude Code and Codex. 7,690 GitHub stars in 6 days.
 
-✦ The agents (they do the typing)
-↳ Hermes Agent, 260k stars: learns your setup the longer you run it
-↳ OpenCode, 224k: open source, plug in any model
-↳ Claude Code, 154k: reads the repo, ships the change
-↳ Codex, 133k: OpenAI's terminal agent, written in Rust
+✦ First, the audit (it names every tell)
+↳ Purple gradients and glows
+↳ Emoji labels and shouty copy
+↳ Uneven spacing, with where each one lives
 
-✦ The frontend (all of GoPickStack)
-↳ React 19, Tailwind v4, TanStack Start
+✦ Then a direction (from your product, not a preset)
+↳ A character and a world for the screen
+↳ Only 1 or 2 moments carry the colour
+↳ 1 signature detail
 
-✦ The backend
-↳ Supabase is the database behind ApePublish
-↳ Wrangler puts GoPickStack on Cloudflare Workers
+✦ Then 9 passes, in this order
+↳ Spacing, colour, icons
+↳ Copy, type, layout
+↳ Details, visuals, motion
 
-✦ The MCPs (how my agents see my work)
-↳ GitHub MCP reads all 3 of my repos
-↳ Supabase MCP reads the database. Writes need my OK.
+✦ The 2 extras
+↳ Visuals: it shows your product, not a glossy blob
+↳ Story video: under 10 seconds of your screen unslopping itself
 
-✦ Video
-↳ Remotion renders my 1080x1920 reels, in React
+✦ Install (2 lines, link in the comments)
+↳ Claude Code: copy it into your skills folder
+↳ Codex: $skill-installer, straight from the repo
+↳ Then type: /unslop this dashboard
 
-What it shipped:
-gopickstack.com, 224+ tools tested
-apepublish.com, 50,000+ posts generated
+The honest part: if your screen is already good, it says so.
 
-12 repos. 1 person. 2 live products.
-Nothing exotic on this list. Every one is a repo you can open today.
+I ship 2 SaaS with agents.
+The UI is where agent work gives itself away.
+Run this before you show anyone.
 
 Save this for your next build.
 Want one built for your team? DM me BUILD.
 
-P.S. Which repo would you add next?
-
-## X
-2 saas, 0 cofounders, 12 repos. every repo i actually ship with (1.36M github stars between them)
-
-agents: hermes-agent 260k, opencode 224k, claude-code 154k, codex 133k. they do the typing.
-
-frontend: react 252k, tailwind 98.1k, tanstack start 15.3k. that's all of gopickstack.
-
-backend: supabase 114k is the apepublish db. wrangler 4.7k puts gopickstack on workers.
-
-mcp: github-mcp-server 34.2k reads my 3 repos. supabase/mcp 3.0k reads the db, writes need my ok. remotion 70.4k renders my reels.
-
-shipped: gopickstack.com (224+ tools tested), apepublish.com (50,000+ posts generated). 1 person. dm me BUILD.
+P.S. Which tell do you spot first: the gradient, the glow or the emoji?
 
 ## Comments
-C1 (within 60 seconds, attach the dark PNG): All 12, in the order on the graphic:
-github.com/NousResearch/hermes-agent
-github.com/anomalyco/opencode
-github.com/anthropics/claude-code
-github.com/openai/codex
-github.com/react/react
-github.com/tailwindlabs/tailwindcss
-github.com/TanStack/router
-github.com/supabase/supabase
-github.com/cloudflare/workers-sdk
-github.com/github/github-mcp-server
-github.com/supabase/mcp
-github.com/remotion-dev/remotion
+C1 (right after posting, attach the dark PNG): Here's the link 👇
+unslop by Damir Sokolovsky: https://github.com/heydamir/unslop
 
-C2 (about 45 minutes): If this saves you a weekend of picking tools, a repost helps another solo builder find it ↻
+Install in 2 lines:
+↳ Claude Code: copy skills/unslop into ~/.claude/skills (or .claude/skills for one project)
+↳ Codex: run $skill-installer with the repo link
+Then type: /unslop this dashboard
 
-C3 (about 3 hours): Bonus: the oldest repo on the list is React, on GitHub since May 2013. The newest is Hermes Agent, created July 2025, and it's already the most starred of the 12 (260k).
+C2 (about 45 minutes, attach stickers/out/repost-2.jpg): If this was useful 💙 #Repost it. More AI builds, prompts and real use cases coming.
+
+C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg): Bonus: it also works on a live site when all you have is a link. "/unslop the hero of" plus your URL. 385 forks so far, 6 days in. Follow me for more real AI builds: the system, the prompts, and what broke.
+
+## X post
+1 claude skill. 9 passes. 0 purple gradients.
+
+unslop by @heydamir audits the ai tells in your vibecoded ui, picks a direction from your product, then fixes spacing to motion.
+
+7,690 github stars in 6 days.
+
+github.com/heydamir/unslop
+
+## Facebook
+1 Claude skill. 9 passes. 0 purple gradients.
+
+unslop makes vibecoded UI look designed. It audits the AI tells, picks a direction from your product, then fixes spacing to motion. 7,690 stars in 6 days.
+
+Link in comments. Want one built? DM me BUILD
+
+## DM
+Hey [name], thanks for the BUILD.
+
+Saw you came in from the unslop post. Quick context: I build SaaS products, internal systems and workflows with AI agents. GoPickStack and ApePublish are both mine, built solo this way.
+
+3 quick questions so I don't waste your time:
+1. What do you want built, or which task eats your team's week?
+2. Who uses it, and how often?
+3. When do you need it live?
+
+You own the repo, it runs on your infra, and it's documented so any developer can take it over. No retainer, no lock-in.
+
+And if AI is the wrong tool for it, I'll tell you straight.
+
+## X
+a claude skill hit 7,690 github stars in 6 days. one job: it strips the ai look out of vibecoded ui. runs in claude code and codex
+
+step 1 is an audit. it names every tell and where it lives: purple gradients, glows, emoji labels, shouty copy, uneven spacing
+
+step 2 is a direction taken from your product: a character, a world, 1 or 2 moments that carry the colour, 1 signature detail
+
+then 9 passes, in order: spacing, colour, icons, copy, type, layout, details, visuals, motion. motion always goes last
+
+2 extras: it shows your product instead of a glossy blob, and it renders a square story video, under 10 seconds, of your screen unslopping itself
+
+already good? it tells you so. install is 2 lines, then /unslop this dashboard. github.com/heydamir/unslop. i ship 2 saas with agents. dm me BUILD

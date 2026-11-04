@@ -11,7 +11,7 @@
   },
   "panel": {
     "title": "<<FILL: GitHub stars>>",
-    "note": "<<FILL: read DD/MM/YYYY>>"
+    "note": "<<FILL: short label, e.g. the 12 I ship with. Never a date>>"
   },
   "groups": [
     {

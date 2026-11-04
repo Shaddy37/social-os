@@ -12,7 +12,7 @@
   "receipt": {
     "shop": "SHADAB BUILD CO.",
     "meta": [
-      "<<FILL: e.g. STARS READ 03/11/2026>>",
+      "<<FILL: receipt header, e.g. PAID IN GITHUB STARS. Never a date>>",
       "<<FILL: e.g. ORDER: 2 SAAS, BUILT SOLO>>"
     ]
   },
@@ -56,6 +56,6 @@
       "color": "green"
     }
   ],
-  "source": "**<<FILL: source and date>>** <<FILL>>",
+  "source": "**<<FILL: proof or credit, said like a person. e.g. Every repo here is one I ship with. NEVER dates, stars read, GitHub API, mock, session, README>>** <<FILL: optional, or delete>>",
   "cta": "DM me BUILD"
 }

@@ -75,12 +75,12 @@
       "color": "green"
     }
   ],
-  "source": "**Stars read 04/11/2026** (GitHub API). Mock session: steps as the unslop README lists them.",
+  "source": "**Free skill by Damir Sokolovsky.** Run it before you show anyone.",
   "cta": "DM me BUILD",
   "reveal": {
     "say": "**Before / after:** one frame from the story video",
     "file": "before-after.png",
-    "title": "Preview · before vs after (illustration)",
+    "title": "Preview · before vs after",
     "before": {
       "label": "BEFORE",
       "note": "glow, emoji, shouty copy"

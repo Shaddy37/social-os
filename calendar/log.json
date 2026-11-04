@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "date": "2026-11-04",
+    "folder": "2026-11-04-unslop",
+    "format": "graphic",
+    "theme": "light",
+    "world": "claudecode",
+    "structure": "session",
+    "motion": "type-run",
+    "template": "claudecode",
+    "pillar": "Tool Breakdowns",
+    "funnel": "MOFU",
+    "trend": {
+      "id": "T1",
+      "title": "heydamir/unslop: A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "url": "https://github.com/heydamir/unslop"
+    },
+    "impressions": null,
+    "reactions": null,
+    "comments": null,
+    "reposts": null,
+    "dms": null
+  }
+]

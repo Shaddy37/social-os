@@ -10,14 +10,20 @@ Want one built for your team? DM me BUILD.
 
 P.S. <<FILL: one specific question>>
 
-## X
-<<FILL: tweet 1, the claim, under 240 characters, lowercase is fine>>
-
-<<FILL: tweets 2 to 6, one point and one number each. No hashtags.>>
-
 ## Comments
-C1 (within 60 seconds, attach the other theme's PNG): <<FILL: every link from the post>>
+C1 (right after posting, attach the other theme's PNG): Here's the link 👇
+<<FILL: the tool, its maker, and the full https:// link. One line per link.>>
+<<FILL: 2 or 3 ↳ lines: how to install or use it>>
 
-C2 (about 45 minutes): <<FILL: the repost ask>>
+C2 (about 45 minutes, attach out/repost.jpg): <<FILL: a repost line from stickers/COPY.md not used in the last 3 posts>>
 
-C3 (about 3 hours): <<FILL: one bonus fact that did not fit, with its number in facts.json>>
+C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg): <<FILL: one bonus fact, its number in facts.json, then the follow line from stickers/COPY.md>>
+
+## X post
+<<FILL: ONE post under 250 characters. Line 1 = the hook in lowercase. Credit the maker by @handle. Link last. No hashtags.>>
+
+## Facebook
+<<FILL: under 250 characters. The hook, 1 or 2 lines on what it does with 1 number, then: Link in comments. Want one built? DM me BUILD>>
+
+## DM
+<<FILL: the reply when someone sends BUILD. Copy ## DM from examples/_gold/caption.md and change only the line that names the post.>>

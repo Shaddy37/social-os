@@ -72,7 +72,7 @@
     "big": "1 person",
     "small": "on the team. Agents did the typing."
   },
-  "source": "**<<FILL: source and date>>** <<FILL>>",
+  "source": "**<<FILL: proof or credit, said like a person. e.g. Every repo here is one I ship with. NEVER dates, stars read, GitHub API, mock, session, README>>** <<FILL: optional, or delete>>",
   "follow": "Follow **Muhammad Shadab Shams** for the builds",
   "cta": "Repost to help a solo builder"
 }
