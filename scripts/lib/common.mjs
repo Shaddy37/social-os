@@ -17,9 +17,9 @@ export function nextTheme() { const log = readJSON(P("calendar/log.json"), []); 
 export const kit = () => { const W = readJSON(P("worlds/WORLDS.json"), {}); return Object.fromEntries(Object.entries(W).filter(([k, v]) => !k.startsWith("_") && !v.draft)); };
 export const shapes = () => readJSON(P("worlds/WORLDS.json"), {})._shapes || {};
 export function history() { return readJSON(P("calendar/log.json"), []).filter(x => (x.format || "graphic") === "graphic" && (x.world || x.template)).map(x => ({ ...x, world: x.world || x.template })); }
-export function guard() { const R = readJSON(P("brand/rules.json"), {}).freshness || {}; const n = Object.keys(kit()).length;
+export function guard(self) { const R = readJSON(P("brand/rules.json"), {}).freshness || {}; const n = Object.keys(kit()).length; // self = this post's folder name: a shipped post never blocks itself
   const ww = R.world_window === "auto" || !R.world_window ? Math.max(1, Math.min(10, Math.floor(n / 2))) : +R.world_window;
-  const h = history(); const recent = k => h.slice(-k);
+  const h = history().filter(x => !self || x.folder !== self); const recent = k => h.slice(-k);
   return { worldWindow: ww, structureWindow: R.structure_window || 2, motionWindow: R.motion_window || 1, minStructures: R.min_structures_per_post || 2,
     blockedWorlds: new Set(recent(ww).map(x => x.world)), blockedStructures: new Set(recent(R.structure_window || 2).map(x => x.structure).filter(Boolean)),
     blockedMotions: new Set(recent(R.motion_window || 1).map(x => x.motion).filter(Boolean)), last: h.slice(-5).reverse() }; }

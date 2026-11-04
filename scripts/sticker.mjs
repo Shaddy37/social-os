@@ -3,13 +3,20 @@
 //        npm run sticker -- comment-1 --keyword GUIDE      (one image, with a new comment keyword)
 //        npm run sticker -- --post posts/<folder>          (the images this post needs, into posts/<folder>/out/:
 //                                                           repost.jpg always, trigger.jpg when post.json has "trigger": {"word": ...})
+//        npm run sticker -- --lint                         (only checks jobs.json against the sticker laws, renders nothing)
 // You never edit this file. To change a card, edit stickers/jobs.json. If it fails, copy the error to Shadab.
 import { chromium } from "playwright";
 import fs from "fs"; import path from "path"; import { fileURLToPath, pathToFileURL } from "url";
+import { lintStickers, lintKeyword } from "./lib/lint-sticker.mjs";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".."); const D = path.join(ROOT, "stickers");
 const args = process.argv.slice(2); const opt = n => { const i = args.indexOf("--" + n); return i >= 0 ? args[i + 1] : null; };
 const only = args.find((a, i) => !a.startsWith("--") && !["--keyword", "--post"].includes(args[i - 1]));
 const all = JSON.parse(fs.readFileSync(path.join(D, "jobs.json"), "utf8"));
+{ // the sticker laws (references/COMMENTS.md). Nothing renders until jobs.json is clean.
+  const R = JSON.parse(fs.readFileSync(path.join(ROOT, "brand", "rules.json"), "utf8"));
+  const probs = lintStickers(all, R); if (opt("keyword")) probs.push(...lintKeyword(String(opt("keyword")).toUpperCase()));
+  if (probs.length) { probs.forEach(([m, f]) => console.log("FAIL  " + m + "\n      FIX  " + f)); console.log("\nNOT READY. Fix stickers/jobs.json, then run npm run sticker -- --lint"); process.exit(1); }
+  if (args.includes("--lint")) { console.log(`PASS  ${all.length} stickers follow the sticker laws`); process.exit(0); } }
 let jobs, out;
 const postDir = opt("post");
 if (postDir) {
@@ -17,6 +24,7 @@ if (postDir) {
   const post = JSON.parse(fs.readFileSync(pf, "utf8")); const day = Math.floor(new Date(post.date || Date.now()).getTime() / 864e5); // rotate by date
   const pick = (type, as, extra = {}) => { const list = all.filter(j => j.type === type); return { ...list[day % list.length], ...extra, out: as }; };
   jobs = [pick("repost", "repost")];
+  if (post.trigger && post.trigger.word) { const kp = lintKeyword(String(post.trigger.word).toUpperCase()); if (kp.length) { kp.forEach(([m, f]) => console.log("FAIL  post.json trigger " + m + "\n      FIX  " + f)); process.exit(1); } }
   if (post.trigger && post.trigger.word) jobs.push(pick("comment", "trigger", { keyword: String(post.trigger.word).toUpperCase() }));
   else console.log("note  no trigger in post.json, so no trigger.jpg. C1 is the link comment.");
   out = path.join(postDir, "out");

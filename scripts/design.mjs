@@ -5,7 +5,7 @@ import fs from "fs"; import path from "path"; import { readJSON, kit, shapes, gu
 const args = process.argv.slice(2); const dir = args.find(a => !a.startsWith("--") && args[args.indexOf(a) - 1] !== "--shape");
 const opt = n => { const i = args.indexOf("--" + n); return i >= 0 ? args[i + 1] : null; }; const flag = n => args.includes("--" + n);
 if (!dir || !fs.existsSync(dir)) { console.log("FAIL  usage: npm run design -- posts/<folder> --shape catalogue"); process.exit(1); }
-const K = kit(), SH = shapes(), G = guard(), ST = worldStats();
+const K = kit(), SH = shapes(), G = guard(path.basename(path.resolve(dir))), ST = worldStats();
 const existing = fs.existsSync(path.join(dir, "design.md")) ? fs.readFileSync(path.join(dir, "design.md"), "utf8") : "";
 const shape = opt("shape") || (existing.match(/^shape:\s*(\S+)/m) || [])[1];
 if (!shape || !SH[shape]) { console.log(`FAIL  pick the content shape first: --shape one of\n${Object.entries(SH).map(([k, v]) => `      ${k.padEnd(10)} ${v}`).join("\n")}`); process.exit(1); }
