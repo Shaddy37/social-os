@@ -148,27 +148,6 @@ index fa997b4..8c69dbd 100644
  | `brand/REJECTED.md` | everything Shadab already said no to, in his words, and the rule that replaced it | add an entry on every new "no" |
  
  ## Words you will see
-diff --git a/GEMINI.md b/GEMINI.md
-index dbebb55..db8c47a 100644
---- a/GEMINI.md
-+++ b/GEMINI.md
-@@ -1,6 +1,6 @@
- # GEMINI.md
- 
--Read `AGENTS.md` now. It is the full instruction set for this repo. This file only repeats the 10 laws that matter most.
-+Read `AGENTS.md` now. It is the full instruction set for this repo. This file only repeats the 11 laws that matter most.
- 
- 1. First command of every session: `npm run today`. Do the one next step it prints.
- 2. Never invent a number or a story. Numbers go in facts.json with a source first. Story comes from Shadab's answers.
-@@ -9,6 +9,7 @@ Read `AGENTS.md` now. It is the full instruction set for this repo. This file on
- 5. Never edit `worlds/`, `scripts/` or `brand/rules.json`.
- 6. `npm run check` is the judge. Apply its FIX lines exactly until it says READY.
- 7. A graphic never explains itself: no "stars read", dates, "GitHub API", "mock", "session" or "README" on it. The footer is proof in Shadab's voice or a credit.
--8. Every post: LinkedIn + X post (under 250) + DM reply (Facebook is ON HOLD), and 2 comments (C1 the link, C2 the repost with out/repost.jpg). Paste both comments in chat.
-+8. Every post: LinkedIn + X post (under 250) + DM reply (Facebook is ON HOLD), and 2 comments (C1 the link or the trigger, C2 the repost with out/repost.jpg). Paste both comments in chat. Posts teach, never pitch: no "DM me BUILD", no price (law 24).
- 9. Read `brand/REJECTED.md` before every graphic and caption. Shadab already said no to everything in it. Never bring one back.
- 10. After any system edit: `npm run selftest` must print ALL PASS before you push.
-+11. Someone commented, viewed, connected or replied? /dm: `npm run dm -- BUILD "Ali Khan"` (or viewer, connect, hire, replied...). Paste the COPY THIS block to Shadab. You never send anything.
 diff --git a/brand/INTERVIEW.md b/brand/INTERVIEW.md
 index f27bf26..f0fcde6 100644
 --- a/brand/INTERVIEW.md
@@ -322,3 +301,38 @@ index e52287f..7a09297 100644
 +Honest filter, always: "If AI is the wrong tool for it, I'll say so."
  
  ---
+ 
+diff --git a/references/templates/ref-r02-rulesfile.skeleton.json b/references/templates/ref-r02-rulesfile.skeleton.json
+index bdeb930..82dde01 100644
+--- a/references/templates/ref-r02-rulesfile.skeleton.json
++++ b/references/templates/ref-r02-rulesfile.skeleton.json
+@@ -5,7 +5,7 @@
+   "theme": "dark",
+   "name": "Muhammad Shadab Shams",
+   "source": "<<FILL>>",
+-  "cta": "DM me BUILD",
++  "cta": "Follow for more",
+   "eyebrow": "<<FILL>>",
+   "headline": "<<FILL>>",
+   "sub": {
+diff --git a/GEMINI.md b/GEMINI.md
+index dbebb55..db8c47a 100644
+--- a/GEMINI.md
++++ b/GEMINI.md
+@@ -1,6 +1,6 @@
+ # GEMINI.md
+ 
+-Read `AGENTS.md` now. It is the full instruction set for this repo. This file only repeats the 10 laws that matter most.
++Read `AGENTS.md` now. It is the full instruction set for this repo. This file only repeats the 11 laws that matter most.
+ 
+ 1. First command of every session: `npm run today`. Do the one next step it prints.
+ 2. Never invent a number or a story. Numbers go in facts.json with a source first. Story comes from Shadab's answers.
+@@ -9,6 +9,7 @@ Read `AGENTS.md` now. It is the full instruction set for this repo. This file on
+ 5. Never edit `worlds/`, `scripts/` or `brand/rules.json`.
+ 6. `npm run check` is the judge. Apply its FIX lines exactly until it says READY.
+ 7. A graphic never explains itself: no "stars read", dates, "GitHub API", "mock", "session" or "README" on it. The footer is proof in Shadab's voice or a credit.
+-8. Every post: LinkedIn + X post (under 250) + DM reply (Facebook is ON HOLD), and 2 comments (C1 the link, C2 the repost with out/repost.jpg). Paste both comments in chat.
++8. Every post: LinkedIn + X post (under 250) + DM reply (Facebook is ON HOLD), and 2 comments (C1 the link or the trigger, C2 the repost with out/repost.jpg). Paste both comments in chat. Posts teach, never pitch: no "DM me BUILD", no price (law 24).
+ 9. Read `brand/REJECTED.md` before every graphic and caption. Shadab already said no to everything in it. Never bring one back.
+ 10. After any system edit: `npm run selftest` must print ALL PASS before you push.
++11. Someone commented, viewed, connected or replied? /dm: `npm run dm -- BUILD "Ali Khan"` (or viewer, connect, hire, replied...). Paste the COPY THIS block to Shadab. You never send anything.
