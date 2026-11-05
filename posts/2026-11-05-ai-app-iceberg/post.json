@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-05",
+  "slug": "ai-app-iceberg",
+  "format": "graphic",
+  "theme": "light",
+  "trend": {
+    "id": "T1",
+    "title": "Thousands of apps built with Lovable left customer data readable without a login",
+    "url": "https://cybernews.com/security/lovable-ai-apps-expose-personal-information/",
+    "seen": "2026-11-04",
+    "numbers": [
+      {
+        "value": "7,403",
+        "means": "sites with customer emails readable without a login",
+        "source": "https://cybernews.com/security/lovable-ai-apps-expose-personal-information/",
+        "read": "2026-11-05"
+      }
+    ]
+  },
+  "pillar": "My Real Setup",
+  "funnel": "MOFU",
+  "worlds": [
+    "ref-r16-iceberg"
+  ],
+  "name": "AI App Iceberg",
+  "trigger": {
+    "word": "SAFE",
+    "gives": "the 12 checks I run before an AI-built app goes live",
+    "file": "gift.md"
+  }
+}

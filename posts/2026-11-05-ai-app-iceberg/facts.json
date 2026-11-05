@@ -1,0 +1,59 @@
+{
+  "_help": "Every number on the graphic or in the caption. value = exactly as written. No source = no number.",
+  "facts": [
+    {
+      "value": "7,403",
+      "means": "Lovable-built sites where customer email addresses were readable without a login",
+      "source": "https://cybernews.com/security/lovable-ai-apps-expose-personal-information/",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "159,041",
+      "means": "Lovable projects the researchers scanned",
+      "source": "https://cybernews.com/security/lovable-ai-apps-expose-personal-information/",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "200,000+",
+      "means": "chat messages one Lovable-built forum exposed (plus 80,000 profiles)",
+      "source": "https://cybernews.com/security/lovable-ai-apps-expose-personal-information/",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "passport numbers",
+      "means": "one provider's database exposed 1,000+ passport records",
+      "source": "https://cybernews.com/security/lovable-ai-apps-expose-personal-information/",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "the database rules were never switched on",
+      "means": "cause: missing or unconfigured Row Level Security, not a hack of Lovable",
+      "source": "https://cybernews.com/security/lovable-ai-apps-expose-personal-information/",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "47",
+      "means": "ApePublish public tables, all 47 with RLS on (agent ran a read-only check on Supabase project ctzlzpuugvbfpqoscogs; Supabase security advisor shows no open table)",
+      "source": "Supabase MCP, read only, run by Brain",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "16,326",
+      "means": "Supabase databases with tables readable from outside, out of about 300,000 domains UpGuard examined",
+      "source": "https://cybernews.com/security/lovable-ai-apps-expose-personal-information/",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "300,000",
+      "means": "domains with Supabase signs that UpGuard examined",
+      "source": "https://cybernews.com/security/lovable-ai-apps-expose-personal-information/",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "24",
+      "means": "items on the graphic: 4 above the water, 12 under, 8 in the deep (our own count)",
+      "source": "this post",
+      "date": "2026-11-05"
+    }
+  ]
+}
