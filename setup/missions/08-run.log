@@ -1,0 +1,275 @@
+MISSION 08 RUN, 2026-11-05 10:15 UTC, commit 55a485f
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 1s
+
+$ node setup/missions/08-fix.mjs
+  PASS  1. PICK read from post.json
+  PASS  1. no A, B, C menu needed when picked
+  PASS  1. 1 variant is enough when picked
+  PASS  1. one structure is fine when picked
+  PASS  3. same layout twice in a row
+  PASS  2. logo rule
+  PASS  check.mjs still parses
+  PASS  posts/2026-11-05-claude-limit-iceberg/post.json: picked ref-r21-iceberg (Shadab: "these are all great", Nov 5)
+  PASS  posts/2026-11-06-deepseek-superagent-versus/post.json: picked ref-r25-versus (Shadab: "these are all great", Nov 5)
+  PASS  posts/2026-11-07-claude-six-layers-pyramid/post.json: picked ref-r20-pyramid (Shadab: "these are all great", Nov 5)
+  PASS  posts/2026-11-05-ai-app-iceberg/post.json: spare (the Lovable iceberg, kept for later)
+  PASS  Mission 03 fingerprint of check.mjs refreshed
+
+$ node setup/verify.mjs 03
+MATCH  worlds/skeletons/terminal.json
+
+ALL 71 MATCH
+
+$ node scripts/selftest.mjs
+  PASS  sticker lint catches a dash
+  PASS  sticker lint catches a 2-word keyword
+  PASS  keyword GUIDE allowed
+
+35 passed, 0 failed
+ALL PASS. The judges still catch everything Shadab said no to.
+
+$ npx playwright install --with-deps chromium
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 120 MiB
+Chrome Headless Shell 156.0.8078.4 (playwright chromium-headless-shell v1248) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1248
+
+$ node scripts/render.mjs posts/2026-11-04-goldman-claude-code
+made  posts/2026-11-04-goldman-claude-code/out/ref-r15-tree.png  (dark)
+made  posts/2026-11-04-goldman-claude-code/out/sheet.png
+next  npm run check -- posts/2026-11-04-goldman-claude-code
+
+$ node scripts/check.mjs posts/2026-11-04-goldman-claude-code
+
+CHECK posts/2026-11-04-goldman-claude-code
+
+brief.md
+  PASS  brief answered by Shadab
+
+trend
+  PASS  trend T5: Goldman Sachs just ended their vibe coding experiment.
+
+facts.json
+  PASS  6 facts
+
+format graphic
+
+design.md
+  PASS  design brief written
+
+variants
+  PASS  3 variants
+  PASS  every variant is a different layout
+  PASS  3 different headline angles
+
+repeat guard
+  PASS  fresh: no world from the last 6 posts, no structure from the last 2
+  PASS  layout: no earlier post to compare
+
+ref-r02-rulesfile.json  (ref-r02-rulesfile · file · write)
+  WARN  ref-r02-rulesfile is Shadab's new "my version": he has not said yes to it yet. Show it to him with the sheet
+  PASS  theme dark
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  0 logos found
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+ref-r13-hub.json  (ref-r13-hub · hub · reveal)
+  WARN  ref-r13-hub is Shadab's new "my version": he has not said yes to it yet. Show it to him with the sheet
+  PASS  theme dark
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  4 logos found
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+ref-r15-tree.json  (ref-r15-tree · tree · walk)
+  WARN  ref-r15-tree is Shadab's new "my version": he has not said yes to it yet. Show it to him with the sheet
+  PASS  theme dark
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  10 logos found
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (157 chars)
+  PASS  trigger BUILD: /dm delivers my 5 agent rules, ready to paste
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (315 chars)
+  PASS  Facebook clean (971 chars)
+  PASS  DM reply clean
+  PASS  comment stack C1 C2 C3
+
+SCORE 100/100
+
+34 passed, 0 failed
+READY. Show Shadab out/sheet.png, ask which one wins. Then: npm run gif -- posts/2026-11-04-goldman-claude-code --only <winner>
+
+$ node scripts/render.mjs posts/2026-11-05-claude-limit-iceberg
+made  posts/2026-11-05-claude-limit-iceberg/out/ref-r21-iceberg.png  (light)
+next  npm run check -- posts/2026-11-05-claude-limit-iceberg
+
+$ node scripts/check.mjs posts/2026-11-05-claude-limit-iceberg
+
+CHECK posts/2026-11-05-claude-limit-iceberg
+
+brief.md
+  PASS  brief answered by Shadab
+
+trend
+  PASS  trend T1: Claude Code background agents re-read the whole chat every 30 seconds 
+
+facts.json
+  PASS  21 facts
+
+format graphic
+
+design.md
+  PASS  design brief written
+
+variants
+  PASS  Shadab picked ref-r21-iceberg up front: 1 design is enough
+  PASS  every variant is a different layout
+  PASS  3 different headline angles
+
+repeat guard
+  PASS  fresh: no world from the last 6 posts, no structure from the last 2
+  PASS  layout differs from the post before (2026-11-04-unslop)
+
+ref-r21-iceberg.json  (ref-r21-iceberg · iceberg · reveal)
+  PASS  theme light
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  4 logos found
+  PASS  logo rule: 2 real logos on the cards
+  PASS  logo rule: 3 background logos
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (124 chars)
+  PASS  trigger LIMIT: /dm delivers 10 ways to make your Claude Code limit last
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (218 chars)
+  PASS  Facebook clean (1140 chars)
+  PASS  DM reply clean
+  PASS  comment stack C1 C2 C3
+
+SCORE 100/100
+
+24 passed, 0 failed
+READY. Show Shadab out/sheet.png, ask which one wins. Then: npm run gif -- posts/2026-11-05-claude-limit-iceberg --only <winner>
+
+$ node scripts/render.mjs posts/2026-11-06-deepseek-superagent-versus
+made  posts/2026-11-06-deepseek-superagent-versus/out/ref-r25-versus.png  (light)
+next  npm run check -- posts/2026-11-06-deepseek-superagent-versus
+
+$ node scripts/check.mjs posts/2026-11-06-deepseek-superagent-versus
+
+CHECK posts/2026-11-06-deepseek-superagent-versus
+
+brief.md
+  PASS  brief answered by Shadab
+
+trend
+  PASS  trend T1: DeepSeek's Harness team open-sourced dsh-superagent, a proactive codin
+
+facts.json
+  PASS  14 facts
+
+format graphic
+
+design.md
+  PASS  design brief written
+
+variants
+  PASS  Shadab picked ref-r25-versus up front: 1 design is enough
+  PASS  every variant is a different layout
+  PASS  3 different headline angles
+
+repeat guard
+  PASS  fresh: no world from the last 6 posts, no structure from the last 2
+  PASS  layout differs from the post before (2026-11-05-claude-limit-iceberg)
+
+ref-r25-versus.json  (ref-r25-versus · versus · reveal)
+  PASS  theme light
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  8 logos found
+  PASS  logo rule: 4 real logos on the cards
+  PASS  logo rule: 4 background logos
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (158 chars)
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (230 chars)
+  PASS  Facebook clean (1098 chars)
+  PASS  comment stack C1 C2 C3
+
+SCORE 100/100
+
+22 passed, 0 failed
+READY. Show Shadab out/sheet.png, ask which one wins. Then: npm run gif -- posts/2026-11-06-deepseek-superagent-versus --only <winner>
+
+$ node scripts/render.mjs posts/2026-11-07-claude-six-layers-pyramid
+made  posts/2026-11-07-claude-six-layers-pyramid/out/ref-r20-pyramid.png  (dark)
+next  npm run check -- posts/2026-11-07-claude-six-layers-pyramid
+
+$ node scripts/check.mjs posts/2026-11-07-claude-six-layers-pyramid
+
+CHECK posts/2026-11-07-claude-six-layers-pyramid
+
+brief.md
+  PASS  brief answered by Shadab
+
+trend
+  PASS  trend T1: Claude Code 2.1.317 rewrote the hidden game rule Anthropic added for O
+
+facts.json
+  PASS  10 facts
+
+format graphic
+
+design.md
+  PASS  design brief written
+
+variants
+  PASS  Shadab picked ref-r20-pyramid up front: 1 design is enough
+  PASS  every variant is a different layout
+  PASS  3 different headline angles
+
+repeat guard
+  PASS  fresh: no world from the last 6 posts, no structure from the last 2
+  PASS  layout differs from the post before (2026-11-06-deepseek-superagent-versus)
+
+ref-r20-pyramid.json  (ref-r20-pyramid · layers · build)
+  PASS  theme dark
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  5 logos found
+  PASS  logo rule: 2 real logos on the cards
+  PASS  logo rule: 3 background logos
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (123 chars)
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (199 chars)
+  PASS  Facebook clean (1192 chars)
+  PASS  comment stack C1 C2 C3
+
+SCORE 100/100
+
+22 passed, 0 failed
+READY. Show Shadab out/sheet.png, ask which one wins. Then: npm run gif -- posts/2026-11-07-claude-six-layers-pyramid --only <winner>
+
+MISSION 08 REPORT
+selftest:  35 passed, 0 failed
+posts:     2026-11-04-goldman-claude-code: READY 34 passed, 0 failed; 2026-11-05-claude-limit-iceberg: READY 24 passed, 0 failed; 2026-11-06-deepseek-superagent-versus: READY 22 passed, 0 failed; 2026-11-07-claude-six-layers-pyramid: READY 22 passed, 0 failed;
+pushed:    15dfef5 mission 08: picked = 1 design is enough, logo rule is a check, never the same layout twice in a row
