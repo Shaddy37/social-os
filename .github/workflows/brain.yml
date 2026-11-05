@@ -9,6 +9,7 @@
 # fetch-library (Nov 5): Brain can only push text, so images come as a zip at a short-lived link in jobs/fetch.json;
 # scripts/fetch-library.sh unzips it into instagram/library/ (free, no Apify).
 # slides:<handle>:<code1,code2> (Nov 5): every slide of chosen posts -> instagram/study/<handle>/carousels/ (Apify, capped at $0.10).
+# shots:<set>:<name=host,...> (Nov 6): real website screenshots + app icons -> instagram/assets/shots/<set>/ (free, Playwright).
 # Raw scrapes: the brain-data branch (one commit, replaced every run, so the repo stays small).
 name: brain
 on:
@@ -67,6 +68,7 @@ jobs:
               history-study:*) IFS=: read -r _ tag <<< "$t"; f=$(ls data/raw/*-instagram-history-$tag.json 2>/dev/null | sort | tail -n 1); cmd="node scripts/history.mjs --raw ${f:-none} --study data/$tag/study-instagram.json --out data/$tag" ;;
               sheets:*) IFS=: read -r _ who src <<< "$t"; cmd="python3 scripts/sheets.py $who"; if [ -n "$src" ]; then cmd="$cmd --json data/$src/study-instagram-history.json"; fi ;;
               slides:*) IFS=: read -r _ who codes <<< "$t"; cmd="node scripts/slides.mjs $who $codes" ;;
+              shots:*) IFS=: read -r _ set list <<< "$t"; cmd="bash scripts/shots.sh $set $list" ;;
               spend) cmd="node scripts/spend.mjs" ;;
               rank) cmd="node scripts/rank.mjs" ;;
               fetch-library) cmd="bash scripts/fetch-library.sh" ;;
@@ -90,7 +92,7 @@ jobs:
       - name: save the results to main
         run: |
           git config user.name brain-bot; git config user.email brain-bot@users.noreply.github.com
-          for f in data/trends.md data/trends.json data/winners.md data/posts.json data/brain-log.md data/corpus data/apify-spend.md data/apify-spend.csv data/study-*.md data/study-*.json data/me instagram/study instagram/library; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in data/trends.md data/trends.json data/winners.md data/posts.json data/brain-log.md data/corpus data/apify-spend.md data/apify-spend.csv data/study-*.md data/study-*.json data/me instagram/study instagram/library instagram/assets; do if [ -e "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -qm "brain: ${{ steps.t.outputs.tasks }}"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
