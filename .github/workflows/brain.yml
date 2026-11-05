@@ -6,6 +6,8 @@
 # Results: data/trends.md, data/trends.json, data/winners.md, data/brain-log.md, data/apify-spend.*, data/study-*.* on main,
 # and instagram/study/<handle>/ (numbered image sheets of a creator's posts, from the sheets task),
 # and data/me/ (Shadab's own account: study-me:instagram, history-study:me, sheets:shadabdoai:me).
+# fetch-library (Nov 5): Brain can only push text, so images come as a zip at a short-lived link in jobs/fetch.json;
+# scripts/fetch-library.sh unzips it into instagram/library/ (free, no Apify).
 # Raw scrapes: the brain-data branch (one commit, replaced every run, so the repo stays small).
 name: brain
 on:
@@ -65,6 +67,7 @@ jobs:
               sheets:*) IFS=: read -r _ who src <<< "$t"; cmd="python3 scripts/sheets.py $who"; if [ -n "$src" ]; then cmd="$cmd --json data/$src/study-instagram-history.json"; fi ;;
               spend) cmd="node scripts/spend.mjs" ;;
               rank) cmd="node scripts/rank.mjs" ;;
+              fetch-library) cmd="bash scripts/fetch-library.sh" ;;
               *) echo "- skipped unknown task: $t" >> $LOG; continue ;;
             esac
             echo "" >> $LOG; echo "## $t" >> $LOG; echo '```' >> $LOG
@@ -85,7 +88,7 @@ jobs:
       - name: save the results to main
         run: |
           git config user.name brain-bot; git config user.email brain-bot@users.noreply.github.com
-          for f in data/trends.md data/trends.json data/winners.md data/posts.json data/brain-log.md data/corpus data/apify-spend.md data/apify-spend.csv data/study-*.md data/study-*.json data/me instagram/study; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in data/trends.md data/trends.json data/winners.md data/posts.json data/brain-log.md data/corpus data/apify-spend.md data/apify-spend.csv data/study-*.md data/study-*.json data/me instagram/study instagram/library; do if [ -e "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -qm "brain: ${{ steps.t.outputs.tasks }}"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

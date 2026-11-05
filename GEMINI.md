@@ -1,6 +1,6 @@
 # GEMINI.md
 
-Read `AGENTS.md` now. It is the full instruction set for this repo. This file only repeats the 11 laws that matter most.
+Read `AGENTS.md` now. It is the full instruction set for this repo. This file only repeats the 12 laws that matter most.
 
 1. First command of every session: `npm run today`. Do the one next step it prints.
 2. Never invent a number or a story. Numbers go in facts.json with a source first. Story comes from Shadab's answers.
@@ -13,3 +13,4 @@ Read `AGENTS.md` now. It is the full instruction set for this repo. This file on
 9. Read `brand/REJECTED.md` before every graphic and caption. Shadab already said no to everything in it. Never bring one back.
 10. After any system edit: `npm run selftest` must print ALL PASS before you push.
 11. Someone commented, viewed, connected or replied? /dm: `npm run dm -- BUILD "Ali Khan"` (or viewer, connect, hire, replied...). Paste the COPY THIS block to Shadab. You never send anything.
+12. Instagram is its own lane (law 27). Before any Instagram idea, graphic or caption: read `instagram/PLAYBOOK.md`, look at `instagram/library/posts/`, copy the caption style of `instagram/CAPTIONS.md`. White canvas, one gradient phrase, real objects and real logos. The audience is the world: never write Pakistan, desi or any local word. Workflow: /ig.
