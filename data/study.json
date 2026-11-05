@@ -1,7 +1,28 @@
 {
   "_what": "Creators Shadab wants to post like. He pastes them, Brain adds them here (handle or URL, plus why). Public profiles only, never a login.",
   "_how": "npm run scrape -- instagram study  (12 newest posts a creator, about $0.003 each), then npm run study -- instagram  (writes data/study-instagram.md). Same for linkedin and x. In the cloud: jobs/run.json tasks [\"scrape:instagram:study\", \"study:instagram\"].",
-  "instagram": [],
+  "instagram": [
+    {
+      "handle": "iampascio",
+      "why": "Shadab, Nov 5: \"this creator is one of best ... I want exactly same thing\". The main model for his Instagram: no reels, no voice, broad audience"
+    },
+    {
+      "handle": "software.engineer.tn",
+      "why": "his reference post: 3-panel cartoon \"Single / Married / Vibe Coder\""
+    },
+    {
+      "handle": "krishanu.builds",
+      "why": "his reference post: hand-drawn comic \"Me with Claude / Me with ChatGPT\", AI logos as heads"
+    },
+    {
+      "handle": "jaozolins",
+      "why": "his reference post: minimal doodle \"For speed (GPU) / For judgment (brain)\", signed ozo.art"
+    },
+    {
+      "handle": "thrivestech",
+      "why": "his reference post: \"Growth Marketing in 2026\" before/now table of real logos, Save This Post footer"
+    }
+  ],
   "linkedin": [],
   "x": []
 }

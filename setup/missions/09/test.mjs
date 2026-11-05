@@ -26,7 +26,7 @@ try {
   r.code === 0 && /on 3 instagram target\(s\), 12 newest posts each\. About \$0\.008/.test(r.out) && /nothing ran/.test(r.out) ? ok("--dry shows the plan and the price, runs nothing, needs no token") : no("--dry", r.out);
   r = node(["scripts/scrape.mjs", "linkedin", "me", "250", "--dry"], {}, false);
   /cut to 125 to stay under \$0\.25 a run/.test(r.out) ? ok("a big pull is cut to fit the per-run cap (250 posts → 125)") : no("cut to fit", r.out);
-  r = node(["scripts/scrape.mjs", "instagram", "study", "--dry"], {}, false);
+  r = node(["scripts/scrape.mjs", "x", "study", "--dry"], {}, false); // the X study list is still empty (Instagram has creators since Mission 10)
   r.code === 1 && /add the creators Shadab pasted to data\/study.json/.test(r.out) ? ok("an empty study list says what to fill") : no("empty study list", r.out);
   const rx = node(["-e", `import("./scripts/lib/apify.mjs").then(m => { const ppe = m.costOf({ pricingInfo: { pricingModel: "PAY_PER_EVENT", pricingPerEvent: { actorChargeEvents: { post: { eventTieredPricingUsd: { FREE: { tieredEventPriceUsd: 0.002 } } } } } }, chargedEventCounts: { post: 250 }, usageTotalUsd: 0.04 });
     const ppr = m.costOf({ pricingInfo: { pricingModel: "PRICE_PER_DATASET_ITEM", pricePerUnitUsd: 0.0004 } }, 100); const free = m.costOf({ pricingInfo: { pricingModel: "FREE" }, usageTotalUsd: 0.013 });

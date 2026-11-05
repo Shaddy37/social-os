@@ -23,7 +23,10 @@ function igPost(p) { const t = p.type || p.media_type || ""; const prod = p.prod
   return { date: p.timestamp || p.taken_at || null, format, slides: format === "carousel" ? (p.childPosts?.length || p.images?.length || p.carousel_media_count || null) : 1,
     text: clean(p.caption), likes: n0(p.likesCount ?? p.like_count), comments: n0(p.commentsCount ?? p.comment_count), shares: null,
     views: n0(p.videoPlayCount ?? p.videoViewCount ?? p.play_count ?? p.view_count), url: p.url || (p.shortCode ? `https://www.instagram.com/p/${p.shortCode}/` : ""),
-    pinned: !!p.isPinned, w: n0(p.dimensionsWidth), h: n0(p.dimensionsHeight), tags: (p.hashtags?.length ? p.hashtags : tagsOf(p.caption)).map(x => String(x).toLowerCase()) }; }
+    pinned: !!p.isPinned, w: n0(p.dimensionsWidth), h: n0(p.dimensionsHeight), tags: (p.hashtags?.length ? p.hashtags : tagsOf(p.caption)).map(x => String(x).toLowerCase()),
+    // what is ON the image: Instagram's own alt text (often reads the words on the slide) + the image links (they expire in a few days)
+    alt: clean(p.alt || p.accessibility_caption || ""), img: p.displayUrl || p.thumbnail_url || "", imgs: (p.childPosts || []).slice(0, 10).map(k => k.displayUrl).filter(Boolean),
+    alts: (p.childPosts || []).slice(0, 10).map(k => clean(k.alt || "")) }; }
 if (NET === "instagram") for (const it of list) {
   if (Array.isArray(it.latestPosts)) { const c = C(it.username || it.inputUrl || "unknown", {}); c.full = it.fullName || ""; c.followers = n0(it.followersCount); c.bio = clean(it.biography).split("\n")[0];
     c.posts.push(...it.latestPosts.map(igPost)); }
@@ -112,12 +115,14 @@ for (const c of [...people].sort((a, b) => (b.followers || 0) - (a.followers || 
     `- Median ${fmt(s.likes)} likes, ${fmt(s.comments)} comments${s.views ? `, ${fmt(s.views)} views` : ""}${s.er != null ? `. Engagement rate ${s.er}%` : ""}${s.likes_hidden ? ` (likes hidden on ${s.likes_hidden}%)` : ""}.`,
     `- Caption median ${fmt(s.chars)} characters, ${fmt(s.lines)} lines, hook ${fmt(s.hook_chars)} characters. ${fmt(s.hashtags)} hashtags (${s.top_tags.join(" ") || "none"}). ${fmt(s.emoji)} emoji.${s.slides ? ` Carousels: ${fmt(s.slides)} slides.` : ""}`,
     `- CTAs: ${Object.entries(s.cta).map(([k, v]) => `${k} ${v}%`).join(", ") || "none"}. Ends with a question ${s.question_end}%. Posts on ${s.days.join(", ") || "?"} around ${s.hours.map(h => String(h).padStart(2, "0") + ":00").join(", ") || "?"} PKT.`, "",
-    "| date | format | slides | likes | comments | lift | hook |", "|---|---|---|---|---|---|---|",
-    ...[...c.posts].sort((a, b) => String(b.date).localeCompare(String(a.date))).map(p => `| ${String(p.date || "").slice(0, 10)}${p.pinned ? " 📌" : ""} | ${p.format} | ${p.slides ?? ""} | ${fmt(p.likes)} | ${fmt(p.comments)} | ${p.lift} | ${esc(p.hook).slice(0, 90)} |`), "");
+    `| date | format | slides | likes | comments | lift | hook |${NET === "instagram" ? " on the image (Instagram's alt text) |" : ""}`, `|---|---|---|---|---|---|---|${NET === "instagram" ? "---|" : ""}`,
+    ...[...c.posts].sort((a, b) => String(b.date).localeCompare(String(a.date))).map(p => `| ${String(p.date || "").slice(0, 10)}${p.pinned ? " 📌" : ""} | ${p.format} | ${p.slides ?? ""} | ${fmt(p.likes)} | ${fmt(p.comments)} | ${p.lift} | ${esc(p.hook).slice(0, 90)} |${NET === "instagram" ? ` ${esc(p.alt).replace(/^(Photo|Image) (shared )?by [^.]*\. ?/i, "").slice(0, 140)} |` : ""}`), "");
   const best = [...c.posts].sort((a, b) => b.lift - a.lift)[0];
   if (best?.text) md.push(`Best post (${best.lift}x, ${best.format}) ${best.url}`, "", "```", best.text.slice(0, 900), "```", ""); }
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, `study-${NET}.md`), md.join("\n"));
-writeJSON(path.join(OUT, `study-${NET}.json`), { built: new Date().toISOString(), raw: path.basename(RAW), net: NET, creators: people.map(c => ({ name: c.name, full: c.full, followers: c.followers, stats: c.stats })),
+writeJSON(path.join(OUT, `study-${NET}.json`), { built: new Date().toISOString(), raw: path.basename(RAW), net: NET, creators: people.map(c => ({ name: c.name, full: c.full, followers: c.followers, bio: c.bio, stats: c.stats,
+    posts: c.posts.map(p => ({ date: p.date, format: p.format, slides: p.slides, likes: p.likes, comments: p.comments, views: p.views, lift: p.lift, pinned: p.pinned || undefined, url: p.url, w: p.w, h: p.h,
+      hook: p.hook, caption: p.text.slice(0, 700), alt: p.alt || undefined, img: p.img || undefined, imgs: p.imgs?.length ? p.imgs : undefined, alts: p.alts?.some(Boolean) ? p.alts : undefined })) })),
   common: common.map(s => s.replace(/\*\*/g, "").replace(/^- /, "")), top: top.map(p => ({ creator: p.creator, format: p.format, slides: p.slides, likes: p.likes, comments: p.comments, lift: p.lift, hook: p.hook, url: p.url })) });
 console.log(`studied ${N} ${label} posts from ${people.length} creator(s)\n${common.map(s => "  " + s.replace(/\*\*/g, "").replace(/^- /, "")).join("\n")}\nwrote  ${path.join(path.relative(P(), OUT) || ".", `study-${NET}.md`)} + .json`);
