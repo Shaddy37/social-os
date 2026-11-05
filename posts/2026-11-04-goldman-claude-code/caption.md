@@ -11,7 +11,7 @@ I build alone with agents, so I wrote 5 rules first.
 ✦ My 5 rules (they run on GoPickStack and ApePublish today)
 ↳ Reads yes, writes ask: agents read the database, every change waits for my yes
 ↳ Keys stay locked: every key lives in GitHub secrets, never in a chat
-↳ One builds, one checks: Antigravity writes the code, a second agent reviews it
+↳ A second agent checks: Antigravity writes the code, another agent reviews it
 ↳ Green tests or it waits: nothing goes live until every test passes
 ↳ Agents never share a desk: each one works on its own copy
 
@@ -22,23 +22,21 @@ I build alone with agents, so I wrote 5 rules first.
 
 Big bank or one person: give the tool rules before access.
 
-I ship 2 SaaS solo with agents.
+I build GoPickStack and ApePublish solo with agents.
 Every rule above runs on both of them today.
 
 Save this for your next build.
-Want this set up for your team? DM me BUILD.
+Want the 5 rules as a file you can paste? Comment BUILD and I'll send it.
 
 P.S. Which rule would you add first: read only, locked keys or a second reviewer?
 
 ## Comments
-C1 (right after posting, attach the light PNG): Here's the link 👇
+C1 (right after posting, attach out/trigger.jpg): Comment BUILD below 👇 and I'll DM you my 5 agent rules, ready to paste. Connect with me first so the DM lands.
+
+The full story, if you want it:
 Bloomberg, the Goldman news: https://www.bloomberg.com/news/articles/2026-11-02/goldman-restricts-traders-and-bankers-from-using-some-ai-tools
 Quartz, what traders lost: https://qz.com/goldman-sachs-restricts-ai-coding-tools-traders-bankers-110226
 The New Stack, why agents on work laptops worry banks: https://thenewstack.io/ai-coding-agents-security/
-
-↳ Copy the 5 rules from the graphic into CLAUDE.md (Claude Code) or AGENTS.md (Codex)
-↳ Change the tool names, keep the rules
-↳ Start with rule 1 today, add one a week
 
 C2 (about 45 minutes, attach out/repost.jpg): Know someone shipping with agents this week? Repost this for them ♻️
 
@@ -47,21 +45,26 @@ C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg): Bonus: Goldman's
 ## X post
 goldman sachs just took claude code away from its bankers. engineers kept it.
 
-my 5 rules for agents: reads yes, writes ask. keys in secrets. one builds, one checks. green tests first. own copy each.
+my 5 rules for agents: reads yes, writes ask. keys in secrets. a second agent checks. green tests first. own copy each.
 
 via @business
 bloomberg.com/news/articles/2026-11-02/goldman-restricts-traders-and-bankers-from-using-some-ai-tools
 
 ## DM
-Hey [name], thanks for the BUILD.
+(npm run dm -- BUILD "<their name>" writes this with their name, rotates the wording and logs it. This is version 1.)
 
-Saw you came in from the Goldman Claude Code post. Quick context: I build SaaS products, internal systems and workflows with AI agents. GoPickStack and ApePublish are both mine, built solo this way.
+Hey [name], thanks for the BUILD 🙌
 
-3 quick questions so I don't waste your time:
-1. What do you want built, or which task eats your team's week?
-2. Who uses it, and how often?
-3. When do you need it live?
+Here it is, my 5 agent rules, ready to paste:
 
-Builds start at $1,000. You own the repo, it runs on your infra, and it's documented so any developer can take it over. No retainer, no lock-in.
+(Paste them at the top of CLAUDE.md for Claude Code, or AGENTS.md for Codex.)
 
-And if AI is the wrong tool for it, I'll tell you straight.
+1. Reads yes, writes ask. You may read the database. Every change to real data waits for my yes. If you need to write, ask me in chat first.
+2. Keys stay locked away. Every key lives in GitHub secrets. Never paste a key in a chat, never put one in the code.
+3. A second agent checks. You write the code, a second agent reviews every change before I merge it. Never grade your own work.
+4. Green tests or it waits. Nothing goes live until every test passes. A red test gets fixed first. Batch the changes, ship once.
+5. Never share a desk. Work on your own copy of the code. Before you push, check nobody changed it. Never overwrite another agent's work.
+
+Change the tool names to your own. Start with rule 1 today, add one a week.
+
+Quick question: what are you building with AI right now?

@@ -95,14 +95,26 @@
     "mind blowing",
     "blew my mind",
     "this is huge",
-    "deep dive"
+    "deep dive",
+    "dm me build",
+    "builds start at",
+    "want one built",
+    "built for your team",
+    "set up for your team",
+    "hire me",
+    "book a call"
   ],
   "banned_claims": [
     "$2,000",
     "200+ workflows",
     "85% reduction",
     "1,000+ content pieces",
-    "i know how to use ai"
+    "i know how to use ai",
+    "2 live SaaS",
+    "both live",
+    "live and earning",
+    "co-founder of apepublish",
+    "international clients"
   ],
   "banned_characters": [
     "—",
@@ -111,19 +123,20 @@
   "free_numbers_max": 12,
   "caption": {
     "trailer_max_chars": 210,
-    "must_contain": [
-      "BUILD"
-    ],
+    "must_contain": [],
     "no_links_in_linkedin_body": true,
     "no_hashtags_on_x": true,
     "x_post_max_chars": 250,
-    "facebook": { "on_hold": true, "_hold": "Shadab, Nov 4 evening: \"keep fb on hold dont get confuse\". No Facebook post, no facebook.png, check skips it. Set false only when he says Facebook is back.",
+    "facebook": {
+      "on_hold": true,
+      "_hold": "Shadab, Nov 4 evening: \"keep fb on hold dont get confuse\". No Facebook post, no facebook.png, check skips it. Set false only when he says Facebook is back.",
       "_what": "A proper Facebook post for every LinkedIn post (Shadab, Nov 4): plain words, short paragraphs, 3 numbered points, proof, question. The PNG is out/facebook.png.",
       "min_chars": 500,
       "max_chars": 1800,
       "hook_max_chars": 150
     },
-    "facebook_max_chars": 1800
+    "facebook_max_chars": 1800,
+    "_endings": "AGENTS law 24 (option C, Nov 4 night): a post ends with Save this for your next build, Follow for the daily breakdown, or a trigger: Comment WORD. Never a pitch."
   },
   "variants_per_post": 3,
   "banned_openers": [

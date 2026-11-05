@@ -3,7 +3,7 @@
   "theme": "light",
   "structure": "tree",
   "motion": "typewriter",
-  "headline": "{{12}} Repos, 1 Terminal,\n[[2 SaaS]] Shipped",
+  "headline": "{{12}} Repos, 1 Terminal,\n[[2 Products]] Built",
   "sub": {
     "bold": "{{1.36M}} GitHub stars between them.",
     "rest": "The whole stack, as I run it."
@@ -154,7 +154,7 @@
       "job": "Renders my 1080x1920 reels"
     }
   ],
-  "result": "2 SaaS live · 1 person · 0 cofounders",
+  "result": "2 products · 1 person · 0 cofounders",
   "proof": [
     {
       "big": "224+",
@@ -173,5 +173,5 @@
     }
   ],
   "source": "**Every repo here is one I actually ship with.**",
-  "cta": "DM me BUILD"
+  "cta": "Follow for more"
 }

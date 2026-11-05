@@ -3,7 +3,7 @@
   "theme": "light",
   "structure": "tree",
   "motion": "pulse",
-  "headline": "My Agents and I Run\n[[2 SaaS]] on {{12}} Repos",
+  "headline": "My Agents and I Run\n[[2 Products]] on {{12}} Repos",
   "sub": {
     "bold": "No team. No cofounder.",
     "rest": "Every repo and the job it does."
@@ -152,5 +152,5 @@
     ]
   },
   "source": "**★ = GitHub stars.** Every repo here is one I actually ship with. Find each by its name on GitHub.",
-  "cta": "DM me BUILD"
+  "cta": "Follow for more"
 }

@@ -33,7 +33,7 @@
       "job": "<<FILL: what it does, max 34 chars>>"
     }
   ],
-  "result": "<<FILL: the payoff line, e.g. 2 SaaS live · 1 person · 0 cofounders>>",
+  "result": "<<FILL: the payoff line, e.g. 2 products · 1 person · 0 cofounders>>",
   "proof": [
     {
       "big": "224+",
@@ -52,5 +52,5 @@
     }
   ],
   "source": "**<<FILL: proof or credit, said like a person. e.g. Every repo here is one I ship with. NEVER dates, stars read, GitHub API, mock, session, README>>** <<FILL: optional, or delete>>",
-  "cta": "DM me BUILD"
+  "cta": "Follow for more"
 }

@@ -70,6 +70,18 @@ and the other file gets fixed.
 - "I scroll LinkedIn or any platform and if I like any style or visuals I will paste it to reference. At the end of the month you will see lots of references and understand them, learn how others post and what I like. Worlds will not always be there... reference is very important, do not forget them. You will make templates for references too."
 - Where it lives: AGENTS laws 22 and 23, references/ (README, INDEX, cards, templates, TASTE-LOG, reviews), brand/TASTE.md, /ref, /review, npm run ref.
 
+## Nov 4, night: option C, the profile, DMs, the two offers
+
+- On positioning: "should i act like charlie hills he does not sell anything he have newsltter and followers... they act like tuitor". Decision: option C, teach in public, sell behind the profile ("ok this plan is great"). AGENTS law 24, brand/POSITIONING.md.
+- "i also made substack so i can start newsletter and apepublish as it is in waitlist for now". ApePublish is waitlist only: never "live".
+- "stop claim of those 2 tools and build from we are professional". No prices in public, no "builds from $1,000".
+- On "one builds, one checks": "what is this thing this was our chat". Never on a banner or in a post.
+- "i want to post daily no day off". AGENTS law 26, calendar/plan.json.
+- "if i ask os hy this person commneted Build it gave me a response... i dont do anything or remmeebr i will use agent within os and handle all". /dm, brand/DMS.json, data/dm-log.csv. AGENTS law 25.
+- The photo: "the ring looks way bad and it shows me the like bg remove look". Real photo, wall recoloured only, no ring, no cut out.
+- The offers: "premium offer to build a saas for them" and "add two option for ai consultancy and for saas". The Work With Me form (brand/POSITIONING.md).
+- Featured image: the dark two-card one was "bad", the md block "way bad". Kept: light, "I'll build your SaaS.", real screenshots of GoPickStack and ApePublish, his photo on them, no extra caption line.
+
 ## What he loved
 
 - The spreadsheet world and "What Every Coding Agent Costs Per Month": "very very great". It felt like a real Excel sheet.

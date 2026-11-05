@@ -1,7 +1,7 @@
 # Brief
 
 ## 1. The idea (one sentence)
-The 12 repos I actually ship my 2 SaaS with, and the job each one does.
+The 12 repos I actually ship my 2 products with, and the job each one does.
 
 ## 2. Pillar and job
 Pillar: Tool Breakdowns   Funnel: MOFU

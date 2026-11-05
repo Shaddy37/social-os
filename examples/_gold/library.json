@@ -3,7 +3,7 @@
   "theme": "light",
   "structure": "grid",
   "motion": "cursor-tour",
-  "headline": "The {{12}} Repos Behind My\n[[2 SaaS]], Built Solo",
+  "headline": "The {{12}} Repos Behind My\n[[2 Products]], Built Solo",
   "sub": {
     "bold": "{{1.36M}} GitHub stars between them.",
     "rest": "What each does for me."

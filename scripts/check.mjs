@@ -26,7 +26,7 @@ else if (/<<ASK|\[ASK SHADAB\]/.test(brief)) bad("brief.md has questions Shadab 
 else if (brief.includes("<<FILL")) bad("brief.md still has <<FILL>>", "fill sections 1, 2, 4 and 5");
 else ok("brief answered by Shadab");
 console.log("\ntrend"); { const T = post.trend; const max = R.trend?.max_age_days ?? 4;
-  if (!T || typeof T !== "object" || !T.id) { if (/hard sell/i.test(post.pillar || "")) warn("no trend (allowed on Hard Sell days, but a trend hook still helps)");
+  if (!T || typeof T !== "object" || !T.id) { if (/hard sell|recap/i.test(post.pillar || "")) warn("no trend (allowed on Weekly Recap days, but a trend hook still helps)");
     else bad("post.json has no trend. Every post starts from something trending", "run npm run trends, then /idea, then put the picked topic in post.json (npm run new -- <slug> --trend T<n> does it for you)"); }
   else { const age = (Date.parse(post.date || new Date().toISOString().slice(0, 10)) - Date.parse(T.seen)) / 864e5;
     if (age > max) bad(`the trend is ${Math.round(age)} days old (max ${max})`, "the moment passed. Run npm run trends and pick a fresh one with /idea");
@@ -129,7 +129,14 @@ else { const sec = {}; let cur = null; cap.split("\n").forEach(l => { const m = 
     if (/https?:\/\//.test(li)) bad("link in the LinkedIn body", "move every link to comment C1");
     R.caption.must_contain.forEach(w => { if (!li.includes(w)) bad(`LinkedIn post has no "${w}"`, `end with: DM me ${w}`); });
     if (/\*\*|^#/m.test(li)) bad("markdown in the LinkedIn copy", "plain text only, no ** and no #");
-    if (/hard sell/i.test(post.pillar || "")) { const wc = li.split(/\s+/).filter(Boolean).length; if (wc > 150) bad(`Hard Sell is ${wc} words (max 150)`, "cut to 150 words: who it is for, what I build, one proof, DM me BUILD"); }
+    if (/recap/i.test(post.pillar || "")) { const wc = li.split(/\s+/).filter(Boolean).length; if (wc > 200) bad(`Weekly Recap is ${wc} words (max 200)`, "cut to 200 words: one line per post this week, then the ending. The soft link goes in C1"); }
+    { const TG = post.trigger && post.trigger.word ? String(post.trigger.word).toUpperCase() : null; const said = li.match(/\bComment ([A-Z0-9]{2,10})\b/); // law 24: a trigger needs a real thing behind it
+      if (said && !TG) bad(`the post asks people to comment ${said[1]} but post.json has no trigger`, `add "trigger": {"word": "${said[1]}", "gives": "<what they get>", "file": "gift.md"} to post.json and write gift.md, so /dm can deliver it`);
+      if (TG) { const gf = post.trigger.file ? path.join(dir, post.trigger.file) : null;
+        if (!li.includes(TG)) bad(`trigger word ${TG} is not in the LinkedIn post`, `add: Want ${post.trigger.gives || "it"}? Comment ${TG} and I'll send it.`);
+        if (gf && !fs.existsSync(gf)) bad(`trigger file ${post.trigger.file} is missing`, "write it: the exact text the DM delivers (plain text, the first # line is skipped)");
+        else if (!gf && !/^https?:\/\//.test(post.trigger.link || "")) bad("the trigger has no file and no link", 'add "file": "gift.md" (and write it) or "link": "https://..." to post.json trigger');
+        else { if (gf) { const b2 = fail; words(fs.readFileSync(gf, "utf8"), "trigger file"); if (fail === b2) ok(`trigger ${TG}: /dm delivers ${post.trigger.gives || "it"}`); } else ok(`trigger ${TG}: /dm delivers the link`); } } }
     const b = fail; words(li, "LinkedIn"); numbers(li, "LinkedIn"); if (fail === b) ok("LinkedIn words, dashes and numbers clean"); }
   if (xpost) { const xm = R.caption.x_post_max_chars || 250; if (xLen(xpost) > xm) bad(`X post is ${xLen(xpost)} characters, links count 23 (max ${xm})`, "cut words until it fits"); if (/#\w/.test(xpost)) bad("hashtag on X", "remove hashtags"); { const j = jar(xpost.split("\n")[0]); if (j.length) bad(`jargon in the X hook: ${j.join(", ")}`, PWFIX); }
     const b = fail; words(xpost, "X post"); numbers(xpost, "X post"); if (fail === b) ok(`X post clean (${xpost.length} chars)`); }
@@ -140,7 +147,6 @@ else { const sec = {}; let cur = null; cap.split("\n").forEach(l => { const m = 
     if (fb.length > fmax) bad(`Facebook post is ${fb.length} characters (max ${fmax})`, "cut words until it fits");
     if (fl.slice(0, 2).join("\n").length > fhook) bad(`Facebook first 2 lines are ${fl.slice(0, 2).join("\n").length} characters (max ${fhook})`, "shorten the hook: Facebook cuts the rest behind See more");
     if (/https?:\/\//.test(fb)) bad("link in the Facebook post", "links go in the first comment (C1 goes under the Facebook post too)");
-    if (!/BUILD/.test(fb)) bad("Facebook post has no BUILD", "add: Want something built with AI? DM me BUILD");
     if (!/\?\s*\S*\s*$/.test(fb.trim())) bad("Facebook post does not end with a question", "end with one specific question to the reader");
     if (/✦|↳/.test(fb)) bad("LinkedIn badges (✦ ↳) in the Facebook post", "Facebook = plain short paragraphs and 1. 2. 3. points"); { const j = jar(fl.slice(0, 2).join(" ")); if (j.length) bad(`jargon in the Facebook hook: ${j.join(", ")}`, PWFIX); }
     const b = fail; words(fb, "Facebook"); numbers(fb, "Facebook"); if (fail === b) ok(`Facebook clean (${fb.length} chars)`); }
@@ -163,7 +169,7 @@ if (li) { const lines = li.split("\n").map(l => l.trim()).filter(Boolean); const
    [(li.match(/↳/g) || []).length >= 3 || format === "text", "fewer than 3 ↳ sub-points", "put details under ↳ lines"],
    [format !== "graphic" || named >= 3, `only ${named} items from the graphic are named in the caption`, "name at least 3 tools/items from the graphic"],
    [/^P\.S\..*\?\s*$/m.test(li), "no P.S. question", "end with: P.S. <one specific question>?"],
-   [/DM me BUILD/.test(li), "no DM me BUILD", "add: Want one built for your team? DM me BUILD."],
+   [/(Save this for your next build|Follow for the daily breakdown|\bComment [A-Z0-9]{2,10}\b)/.test(li), "no ending line", "end with: Save this for your next build. (trigger post: Want <gives>? Comment <WORD> and I'll send it.)"],
    [(xpost && xLen(xpost) <= (R.caption.x_post_max_chars || 250)) || (xt.length >= 3 && xt.length <= 8), xpost ? "X post too long" : `X thread has ${xt.length} tweets`, "write ## X post under 250 characters"]].forEach(([p, why, fix]) => { if (p) score += 10; else lost.push(`-10  ${why}.  FIX ${fix}`); }); }
 console.log(`\nSCORE ${score}/100${lost.length ? "\n" + lost.map(l => "  " + l).join("\n") : ""}`);
 if (score < 80) { fail++; console.log("  FAIL  score under 80\n        FIX  apply the score FIX lines above"); }

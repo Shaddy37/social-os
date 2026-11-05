@@ -12,15 +12,15 @@ source, but he does NOT contribute to open source. Never say he does.
 **The angle:** most AI creators post tutorials or "wow look at this". He shows the actual system,
 what broke, and what he would do differently. A real repo behind every claim.
 
-**The goal of every post:** inbound build work. CTA everywhere: **DM me BUILD**.
+**The goal of every post:** teach one thing so well they follow, save it and come back tomorrow. Money sits behind the profile (brand/POSITIONING.md). Never a sales line in a post.
 
 ## Who reads, what he sells (his interview, Nov 4: brand/INTERVIEW.md)
 
-- **Readers:** founders and developers. Every post does 2 jobs: they learn something they can use today, and they see someone they could hire.
-- **What he sells:** SaaS builds for creators and founders, and AI consulting (how to use AI in their business). Builds start at $1,000.
-- **Proof:** ApePublish and GoPickStack, both live, built solo with agents. No client results yet. Never invent one.
+- **Readers:** founders and developers. Every post does 2 jobs: they learn something they can use today, and they come back tomorrow (follow, newsletter). Hiring happens behind the profile, never in a post (AGENTS law 24).
+- **What he sells (behind the profile, never in a post):** the newsletter on Substack, ApePublish (waitlist open), and two offers by application: SaaS build and AI consultancy (the Work With Me form). All of it: brand/POSITIONING.md.
+- **Proof:** GoPickStack (live) and ApePublish (waitlist open), built solo with agents. No client results yet. Never invent one.
 - **Never post about:** deep coding or machine learning (Python, ML math, training models). His lane is building with AI agents.
-- **Platforms:** LinkedIn and Facebook are his 2 main ones (Facebook almost daily), plus X. Every LinkedIn post gets a proper X post and a proper Facebook post with a PNG. Instagram (carousels) and Substack get their own OS later.
+- **Platforms:** LinkedIn and Facebook are his 2 main ones (Facebook almost daily), plus X. Every LinkedIn post gets a proper X post (Facebook is ON HOLD since Nov 4). Instagram (carousels) and Substack get their own OS later.
 - **Plain words:** the reader may be a founder who has never opened a terminal. If a stranger can't get the hook in 5 seconds, the topic is wrong (law 20).
 
 ## Line rules
@@ -51,11 +51,11 @@ What it shipped:
 <product>, <proof number>
 <product>, <proof number>
 
-<one-line takeaway: N things. 1 person. 2 live products.>
+<one-line takeaway: N things. 1 person. 2 products.>
 <one honest line>
 
 Save this for your next build.
-Want one built for your team? DM me BUILD.
+<trigger posts only: Want <gives>? Comment <WORD> and I'll send it.>
 
 P.S. <one specific question>?
 ```
@@ -68,7 +68,7 @@ The creator blend that makes this sound like him:
 ## X shape
 
 3 to 8 tweets. Raw and technical. Lowercase is fine. One point and one number per tweet.
-Tweet 1 = the claim with the biggest number. Last tweet = proof + "dm me BUILD". No hashtags, no links in tweet 1.
+Tweet 1 = the claim with the biggest number. Last tweet = proof + the follow line (or the trigger word). No hashtags, no links in tweet 1.
 
 ## Facebook shape (ON HOLD since Nov 4 evening: do not write it until Shadab says)
 
@@ -87,7 +87,7 @@ Here's what it does, in plain words:
 <proof: I build SaaS products with AI agents every day (GoPickStack and ApePublish are both mine), ...>
 
 Full breakdown in the image 👇 Links in the first comment.
-Want something built with AI? DM me BUILD.
+Save this for your next build.
 
 <one specific question>?
 ```
@@ -102,26 +102,25 @@ and India. No ✦ or ↳, no links in the post (C1 goes under it too), 1 to 3 em
 3. Repost if you'd rather ship than plan.
 4. Saving this? A repost puts it in front of one more builder.
 
-## The 7 pillars
+## The 7 pillars: one per day, no days off (calendar/plan.json, AGENTS law 26)
 
-| pillar | funnel | format | what it is | hook shape |
-|---|---|---|---|---|
-| System Reveals | MOFU | graphic | a real system he built, the actual architecture | "I built [outcome]. Here is the full system." |
-| Honest Takes | MOFU | graphic or text | contrarian take backed by something he saw | "Everyone says X. I ran it. Here is what happened." |
-| Tool Breakdowns | MOFU | graphic | one tool he uses on real work, real limits | "I used [tool] on [real project]. Honest take." |
-| Client Wins | BOFU | graphic | a REAL result with numbers. Only with real numbers from Shadab | "[number]. [who]. [what I changed]." |
-| Trend Commentary | TOFU | graphic | AI news within 48 hours + his practitioner take | "[news in 1 line]. What it actually changes:" |
-| Screenshot Bangers | BOFU | screenshot | one raw screenshot of a real result. Never rendered, never faked | "[the number on the screen]." |
-| Hard Sell | BOFU | text | a straight offer, under 150 words | "If you're [ICP] and [pain], here is what I do." |
+| day | pillar | funnel | format | what it is | hook shape |
+|---|---|---|---|---|---|
+| Mon | AI News, Explained | TOFU | graphic | one AI news story and what it changes for a normal person | "[news in 1 line]. Here is what it changes for you:" |
+| Tue | Tool Breakdowns | MOFU | graphic | one tool he uses on real work, real limits | "I used [tool] on [real project]. Honest take." |
+| Wed | Costs and Comparisons | MOFU | graphic | what it really costs, side by side (his favourite: the spreadsheet look) | "What every [tool] really costs per month." |
+| Thu | My Real Setup | MOFU | graphic | how he actually builds GoPickStack and ApePublish | "The [N] [things] behind how I build [product]." |
+| Fri | Honest Takes | MOFU | graphic | what everyone says vs what he saw | "Everyone says X. I ran it. Here is what happened." |
+| Sat | Quick Win | TOFU | graphic | one tip that works in 5 minutes | "[result] in 5 minutes. Here is the one change." |
+| Sun | Weekly Recap | BOFU | text | the week in 5 lines, the soft link goes in C1 | "This week in AI, in 5 lines." |
 
-Never the same pillar two days in a row. A week with zero BOFU failed.
+Every day has its own pillar, so none repeats. A week with no Sunday recap failed.
 
-## The offer (for Hard Sell days)
+## The offer (behind the profile, never in a post)
 
-He builds a SaaS, an internal system, or a workflow that removes repetitive work for founders and teams.
-Workflow 1 to 3k · System 3 to 5k · Full build 5k+ (the focus).
-The client owns the repo, it runs on their infrastructure, documented so any developer can take over.
-No retainer, no lock-in. Honest filter: "If AI is the wrong tool for it, I'll say so. I've talked people out of projects before."
+Posts never sell (AGENTS law 24). The newsletter, the ApePublish waitlist and the two offers (SaaS build, AI consultancy) live in brand/POSITIONING.md.
+DMs follow brand/DMS.json. A price is said on a call, never in a post, never in a first DM.
+Honest filter, always: "If AI is the wrong tool for it, I'll say so."
 
 ---
 

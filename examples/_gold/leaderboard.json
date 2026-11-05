@@ -3,7 +3,7 @@
   "theme": "light",
   "structure": "ranked",
   "motion": "bars-grow",
-  "headline": "The Stack Behind My\n[[2 SaaS]], Ranked by Stars",
+  "headline": "The Stack Behind My\n[[2 Products]], Ranked by Stars",
   "sub": {
     "bold": "{{1.36M}} GitHub stars, 12 repos.",
     "rest": "All of them in my stack."
@@ -160,5 +160,5 @@
     }
   ],
   "footer": "**Stars are not value.** A 4.7k-star repo runs a whole site.",
-  "cta": "DM me BUILD"
+  "cta": "Follow for more"
 }

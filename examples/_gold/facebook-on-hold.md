@@ -23,7 +23,7 @@ It works in Claude Code and Codex, and even on a live website.
 I build SaaS products with AI agents every day (GoPickStack and ApePublish are both mine), and the design is where AI work gives itself away first.
 
 Full breakdown in the image 👇 Link in the first comment.
-Want something built with AI? DM me BUILD.
+Save this for your next build.
 
 Which one do you spot first: the purple, the glow or the emoji?
 

@@ -6,7 +6,7 @@
   "theme": "dark",
   "name": "Muhammad Shadab Shams",
   "source": "Every rule here runs on GoPickStack and ApePublish today.",
-  "cta": "DM me BUILD",
+  "cta": "Follow for more",
   "eyebrow": "MY AGENT RULES · CLAUDE CODE · ANTIGRAVITY",
   "headline": "The 5 Rules That Keep\nMy [[AI Agents Safe]]",
   "sub": {
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "title": "One builds, one checks",
+      "title": "A second agent checks",
       "color": "teal",
       "lines": [
         "Antigravity writes the code.",
@@ -94,7 +94,7 @@
     "stats": [
       {
         "v": "2",
-        "l": "live SaaS, built solo"
+        "l": "products, built solo"
       },
       {
         "v": "{{224+}}",

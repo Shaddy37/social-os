@@ -6,7 +6,6 @@
 <<FILL: one-line takeaway>>
 
 Save this for your next build.
-Want one built for your team? DM me BUILD.
 
 P.S. <<FILL: one specific question>>
 
@@ -23,4 +22,4 @@ C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg): <<FILL: one bonu
 <<FILL: ONE post under 250 characters. Line 1 = the hook in lowercase. Credit the maker by @handle. Link last. No hashtags.>>
 
 ## DM
-<<FILL: the reply when someone sends BUILD. Copy ## DM from examples/_gold/caption.md and change only the line that names the post.>>
+<<FILL: trigger post: run npm run dm -- <WORD> "[name]" --dry and paste its COPY THIS block. No trigger: npm run dm -- comment "[name]" --post posts/<folder> --dry. Never a price (AGENTS law 24).>>

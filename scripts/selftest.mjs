@@ -35,7 +35,7 @@ try {
   const BAD = ["stars read 04/11/2026 via GitHub API", "Mock session", "steps as unslop README lists them", "Star count read on 3 Nov",
     "Preview (illustration)", "Data from GitHub", "as of today", "Source: GitHub", "according to the README", "placeholder numbers", "mockup of the app"];
   const GOOD = ["Free skill by Damir Sokolovsky. Run it before you show anyone.", "Every repo here is one I ship with.", "Agents read my repos",
-    "Reads the repo, ships it", "the 12 I ship with", "PAID IN GITHUB STARS", "1 person. 2 live SaaS.", "Learns my setup as it runs", "9 passes. 0 purple gradients."];
+    "Reads the repo, ships it", "the 12 I ship with", "PAID IN GITHUB STARS", "1 person. 2 products.", "Learns my setup as it runs", "9 passes. 0 purple gradients."];
   const missed = BAD.filter(s => !hits(s)); const wrong = GOOD.filter(hits);
   missed.length ? no("bad lines caught", "slipped through: " + missed.join(" | ")) : ok(`${BAD.length} meta lines caught`);
   wrong.length ? no("good lines allowed", "blocked by mistake: " + wrong.join(" | ")) : ok(`${GOOD.length} lines in Shadab's voice allowed`);
@@ -68,7 +68,23 @@ try {
   expect("a link full of digits is never a number claim (X counts it as 23)", check(copy("urlnum", d => editText(d, "caption.md", t => t.replace(/(Here's the link 👇\n)/, "$1https://www.example.com/news/2026-11-02/story-110226\n")))), [], [/number "2026"/, /number "110226"/, /number "11"/]);
   if (FBH) expect("Facebook ON HOLD: a leftover ## Facebook section never fails a post", check(copy("fbhold", d => editText(d, "caption.md", t => t.replace(/(## DM)/, "## Facebook\nShort teaser. Link in comments.\n\n$1")))), [], [/Facebook/]);
   else expect("Facebook teaser instead of a proper post", check(copy("fbshort", d => editText(d, "caption.md", t => t.replace(/(## Facebook\n)([\s\S]*?)(\n## )/, "$1Short teaser. Link in comments.\n$3")))),
-    [/Facebook post is \d+ characters \(min/, /Facebook post has no BUILD/, /does not end with a question/]);
+    [/Facebook post is \d+ characters \(min/, /does not end with a question/]);
+
+  expect("a sales pitch in a post (law 24, option C: posts teach)", check(copy("pitch", d => editText(d, "caption.md", t => t.replace("Save this for your next build.", "Save this for your next build.\nWant one built for your team? DM me BUILD. Builds start at $1,000.")))),
+    [/banned phrase "dm me build"/, /banned phrase "want one built"/, /banned phrase "builds start at"/]);
+  expect("ApePublish called live (it is on a waitlist)", check(copy("live", d => editJSON(d, "split.json", j => { j.right.caption = "1 person. **2 live SaaS.**"; }))), [/BANNED CLAIM "2 live SaaS"/]);
+  expect("a comment trigger with nothing behind it (law 24)", check(copy("trig", d => editText(d, "caption.md", t => t.replace("Save this for your next build.", "Comment GUIDE and I'll send it.\nSave this for your next build.")))), [/comment GUIDE but post.json has no trigger/]);
+  expect("a trigger with its gift file passes", check(copy("trigok", d => { editJSON(d, "post.json", j => { j.trigger = { word: "GUIDE", gives: "the guide", file: "gift.md" }; }); fs.writeFileSync(path.join(d, "gift.md"), "# the gift\nStep 1. Open the file. Step 2. Paste it."); editText(d, "caption.md", t => t.replace("Save this for your next build.", "Want the guide? Comment GUIDE and I'll send it.\nSave this for your next build.")); })), [], [/trigger/]);
+  expect("a trigger whose file is missing", check(copy("trigno", d => { editJSON(d, "post.json", j => { j.trigger = { word: "GUIDE", gives: "the guide", file: "gift.md" }; }); editText(d, "caption.md", t => t.replace("Save this for your next build.", "Want the guide? Comment GUIDE and I'll send it.\nSave this for your next build.")); })), [/trigger file gift.md is missing/]);
+
+  console.log("\n4a. the DM desk (brand/DMS.json, law 25). Shadab, Nov 4: \"if i ask os hy this person commented Build it gave me a response\"");
+  { const dm = (a, env = {}) => spawnSync(process.execPath, [path.join(ROOT, "scripts/dm.mjs"), ...a], { cwd: ROOT, encoding: "utf8", env: { ...process.env, DM_LOG: path.join(ROOT, "posts", "_test-selftest-dm.csv"), ...env } });
+    made.push(path.join(ROOT, "posts", "_test-selftest-dm.csv"));
+    const c = dm(["check"]); c.status === 0 ? ok("brand/DMS.json: every situation rotates, no pitch, no links where they do not belong") : no("brand/DMS.json is broken", (c.stdout || "").trim());
+    const v = dm(["viewer", "Test Person", "Second Person", "--dry"]); const blocks = (v.stdout.match(/COPY THIS/g) || []).length;
+    blocks === 2 && /Hey Test|Test,/.test(v.stdout) && !/FAIL/.test(v.stdout) ? ok("a DM comes out ready to paste, one per person, first names filled") : no("dm.mjs viewer did not write 2 DMs", v.stdout.slice(0, 300));
+    const vv = [...v.stdout.matchAll(/─{20,}\n([\s\S]*?)\n─{20,}/g)].map(m => m[1]); vv.length === 2 && vv[0] !== vv[1].replace(/Second/g, "Test") ? ok("2 people at once get 2 different versions") : no("2 people got the same version");
+    const u = dm(["ZZTOPX", "Test Person", "--dry"]); u.status === 1 && /no post has the trigger word ZZTOPX/.test(u.stdout) ? ok("an unknown trigger word asks which post, never guesses") : no("an unknown trigger word was not caught", u.stdout.slice(0, 200)); }
 
   console.log("\n4. the reference game (references/, law 22 and 23). Shadab, Nov 4: \"reference is very important do not forget them\"");
   { const r = spawnSync(process.execPath, [path.join(ROOT, "scripts/ref.mjs"), "check"], { cwd: ROOT, encoding: "utf8" }); r.status === 0 ? ok("references/INDEX.json, cards, files and templates agree") : no("references are out of order", (r.stdout || "").trim()); }

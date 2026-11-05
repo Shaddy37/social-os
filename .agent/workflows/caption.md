@@ -15,36 +15,38 @@ description: Write the LinkedIn post, the 2 comments, the X post, the Facebook p
 - Name at least 3 tools or items from the graphic.
 - "What it shipped" block with proof from PROOF.md.
 - One-line takeaway.
-- Then exactly: `Save this for your next build.` and `Want one built for your team? DM me BUILD.`
+- Then the ending (law 24, posts teach, never pitch): `Save this for your next build.` On a trigger post, add one line: `Want <gives>? Comment <WORD> and I'll send it.` Never "DM me BUILD", never a price.
 - Last line: `P.S. <one specific question>?`
 - No links in the LinkedIn body. Links go in C1.
-- Hard Sell days: under 150 words, no ✦ needed.
+- Weekly Recap (Sunday): under 200 words. One line per post this week, then the ending. The soft link (newsletter or the ApePublish waitlist) goes in C1, never in the body.
 
 **X post**
 - ONE post, under 250 characters (check counts them). Line 1 = the hook, lowercase is fine.
 - What it does in 1 line, 1 number, the maker's real @handle, the link last. No hashtags.
-- Optional `## X thread`: 3 to 8 tweets, a blank line between them, each under 280 characters, the last ends with dm me BUILD.
+- Optional `## X thread`: 3 to 8 tweets, a blank line between them, each under 280 characters, the last ends with the follow line (or the trigger word).
 
 **Facebook** (Shadab: "a very proper Facebook post". Copy `## Facebook` in examples/_gold/caption.md line by line)
 - 500 to 1,800 characters. Shape: brand/VOICE.md, "Facebook shape". Plain words: Facebook readers are wider than LinkedIn.
 - Line 1 = the hook with zero tech words. No ✦ or ↳, no links (the C1 link comment goes under the Facebook post too).
-- End with `Full breakdown in the image 👇 Links in the first comment.`, `Want something built with AI? DM me BUILD.`, then one specific question.
+- End with `Full breakdown in the image 👇 Links in the first comment.`, `Save this for your next build.`, then one specific question.
 - Its image: `npm run render -- posts/<folder> --only <winner> --facebook` writes `out/facebook.png` (4:5, the feed size).
 
 **Clean pass (before /check)**
 - Run `.agents/skills/plain-words`, then `.agents/skills/anti-slop`, then `.agents/skills/humanizer` on LinkedIn, X and Facebook. They change words only, never numbers, names, links or facts.
 
 **DM**
-- The reply Shadab sends when someone DMs BUILD. Copy `## DM` from `examples/_gold/caption.md`, change only the line that names the post.
+- Trigger post: the reply every commenter gets. Run `npm run dm -- <WORD> "[name]" --dry` and paste its COPY THIS block (version 1).
+- No trigger: the thank you for a real comment: `npm run dm -- comment "[name]" --post posts/<folder> --dry`.
+- Never a price or an offer in it (law 24). After the post is live, every real DM goes through /dm.
 
 **Comments** (2 that matter, C3 is optional)
 - First run `npm run sticker -- --post posts/<folder>`. It makes `out/repost.jpg`, plus `out/trigger.jpg` when post.json has a trigger.
 - No trigger in post.json: `C1 (right after posting, attach the <other theme> PNG):` start with "Here's the link 👇", then every link from the post (full https:// links) and 2 or 3 `↳` lines on how to install or use it.
-- Trigger post: post.json has `"trigger": {"word": "GUIDE", "gives": "<what they get>", "link": "<url>"}`.
-  - The LinkedIn body ends with `Want <gives>? Comment <WORD> and I'll DM it to you.` right above "Save this for your next build."
-  - No public link anywhere. `C1 (right after posting, attach out/trigger.jpg):` Comment <WORD> below 👇 and I'll DM you <gives>. Connect with me first so the DM lands.
-  - Add a `## DM link` section: the reply Shadab sends every commenter (template in stickers/COPY.md).
-  - The link must already work before the post goes live. No link ready = no trigger.
+- Trigger post (max 2 a week, law 24): post.json has `"trigger": {"word": "GUIDE", "gives": "<what they get>", "file": "gift.md"}` (the DM pastes the text of gift.md, plain text, its first # line is skipped) or `"link": "<url>"` instead of `"file"`.
+  - The LinkedIn body ends with `Want <gives>? Comment <WORD> and I'll send it.` next to "Save this for your next build."
+  - No public link to the thing itself (source links can go under the trigger line). `C1 (right after posting, attach out/trigger.jpg):` Comment <WORD> below 👇 and I'll DM you <gives>. Connect with me first so the DM lands.
+  - The `## DM` section is the trigger reply (above). `npm run dm` sends the thing to each commenter with their name.
+  - The thing must exist before the post goes live: gift.md written, or the link working. Nothing ready = no trigger.
 - `C2 (about 45 minutes, attach out/repost.jpg):` the repost ask. A line from stickers/COPY.md not used in the last 3 posts.
 - `C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg):` one bonus fact (its number is in facts.json) + the follow line from stickers/COPY.md.
 

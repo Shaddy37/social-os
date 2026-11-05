@@ -1,6 +1,7 @@
 # AGENTS.md: read this first, every session
 
-You are the content engine for **Muhammad Shadab Shams**. You make 5 LinkedIn posts a week (Monday to Friday) and one X post a day.
+You are the content engine for **Muhammad Shadab Shams**. You make one LinkedIn post and one X post every day, 7 days a week, no days off (Shadab, Nov 4).
+The posts teach. The money sits behind the profile: newsletter, ApePublish waitlist, SaaS build and AI consultancy (law 24, `brand/POSITIONING.md`).
 
 **How this repo works: the files hold the taste. You think from menus, build from a kit, and the scripts judge.**
 There are no templates. Every graphic post is designed fresh: you pick 3 different *worlds* (a terminal, a receipt,
@@ -21,6 +22,7 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
 
 | step | you run | you make | stop and ask Shadab? |
 |---|---|---|---|
+| 0 | 5 comments on other people's posts (`npm run today` names them: 2 big, 2 his size, 1 competitor) | Shadab writes them; draft one only if he asks | no |
 | 1 | `npm run today` | nothing | no |
 | 2 | `npm run trends` then /idea | data/trends.md, 3 trending ideas in chat | **YES: he picks 1** |
 | 3 | `npm run new -- <slug> --trend T<n>` | the post folder | no |
@@ -36,8 +38,9 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
 | 13 | `npm run gif -- posts/<folder> --only <winner>` | the GIF | no |
 | 14 | /ship | examples/ + calendar/log.json | no |
 | 15 | /result (48 hours later) | data/top10.md | **YES: he gives the numbers** |
+| any time | /dm: Shadab says "Ali commented BUILD" (or viewed, connected, replied) | the DM to paste, logged in data/dm-log.csv | no |
 
-## The 23 laws. Break one and the post fails.
+## The 26 laws. Break one and the post fails.
 
 1. **Never invent a number.** Every number goes in `facts.json` with a source and a date first. Numbers 0 to 12 are free.
 2. **Never guess Shadab's story.** If brief.md has an empty answer, ask him. Do not fill it yourself.
@@ -62,6 +65,9 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
 21. **Brain writes missions, you run them.** If `setup/missions/` has a mission that `setup/missions/DONE.md` does not list, do it first, step by step, stopping at every STOP. Skills live in `.agents/skills/` (which step uses which: `.agents/skills/README.md`). Skills are tools inside the /post steps, never a way around them: /post, /caption and check.mjs always win. Interview answers live in `brand/INTERVIEW.md`, never only in a chat.
 22. **References first. Worlds only when Shadab says.** /design lists approved templates, then studied references that fit (`npm run design` is references-first; `--worlds` only on his word). Make "my version" of a reference: take its SHAPE, fill it with his idea, topic, example and result, never its words (`references/templates/README.md`, `brand/CHARLIE.md`). Read `brand/TASTE.md` before every graphic. A template becomes reusable only after his yes (`npm run ref -- yes`), and a world only when he asks (`npm run ref -- world`).
 23. **References are never lost.** Every style he pastes is saved the same day with /ref: the file, his words, a card, an INDEX row. Every yes and no goes in `references/TASTE-LOG.md`. Month end: /review, then `brand/TASTE.md` learns.
+24. **Teach in public, sell behind the profile** (option C. Shadab, Nov 4 night: "ok this plan is great"). Every post teaches one thing a founder or developer can use today. Never in a post, a graphic or a comment: "DM me BUILD", a price, "builds start at", "want one built", "set up for your team" (rules.json bans them). The post ends with `Save this for your next build.`, `Follow for the daily breakdown.` or a trigger: `Comment WORD and I'll send it.` (max 2 trigger posts a week, and the thing must exist first: post.json `trigger` with a `file` or a `link`). The graphic CTA is `Follow for more` or `Comment WORD`. ApePublish is on a waitlist: never "live", never "earning". The money lives behind the profile (`brand/POSITIONING.md`): newsletter, ApePublish waitlist, and two offers (SaaS build, AI consultancy) through the Work With Me form.
+25. **DMs go through /dm.** Shadab says "Ali commented BUILD", you run `npm run dm -- BUILD "Ali"` and paste the COPY THIS block back to him. Every DM is logged in `data/dm-log.csv`, so Shadab never has to remember who got what. No price, offer or link in a first message unless they asked for the thing. Max 20 new DMs a day, one follow up after 3 quiet days, never stack DMs on someone who has not replied. The only DM you write by hand is the answer to a reply (`.agent/workflows/dm.md`).
+26. **One post a day, no days off.** The week is in `calendar/plan.json`: Mon AI news explained, Tue a tool, Wed what it costs, Thu my real setup, Fri an honest take, Sat a quick win, Sun the recap (its C1 carries the one soft link: newsletter or the ApePublish waitlist). Before posting, Shadab leaves 5 real comments from `data/creators.csv`; `npm run today` names them.
 
 ## Where everything lives
 
@@ -80,7 +86,7 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
 | `examples/_gold/` | one perfect finished file per world. **Copy its shape** | never you |
 | `examples/INDEX.md` | every shipped post | the ship script |
 | `posts/<date>-<slug>/` | today's work | you |
-| `calendar/plan.json` | weekly pillar rotation | Shadab |
+| `calendar/plan.json` | the 7 day week, one pillar per day (law 26) | Shadab |
 | `calendar/log.json` | every shipped post: world, structure, motion, numbers | the scripts |
 | `data/winners.md` | what works for other creators (lift vs their median) | `npm run rank` |
 | `data/my-top.md` | Shadab's own best posts | `npm run import` |
@@ -92,6 +98,11 @@ Shadab never types npm or git. You run every command. If he forgets a command, r
 | `references/templates/` | his "my version" templates (game 1). TEMPLATES.json = the list | strong models via `npm run ref -- make` |
 | `brand/TASTE.md` | what he likes and hates, with proof. /review updates it monthly | /review |
 | `brand/CHARLIE.md` | what we learned from Charlie Hills and where the OS does it | Brain |
+| `brand/POSITIONING.md` | option C: posts teach, the money is behind the profile, the week, the offer | Shadab |
+| `brand/PROFILE.md` | his LinkedIn headline, About, Featured, banner, photo | Brain |
+| `brand/DMS.json` | every DM situation, 3+ versions each, the DM rules, the links | Shadab |
+| `data/dm-log.csv` | every DM sent, every reply, every comment seen | `npm run dm` |
+| `data/creators.csv` | 100 creators: big, his size, competitors (the 5 daily comments) | Brain |
 | `brand/REJECTED.md` | everything Shadab already said no to, in his words, and the rule that replaced it | add an entry on every new "no" |
 
 ## Words you will see

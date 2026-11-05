@@ -29,12 +29,11 @@ unslop kills it in Claude Code and Codex. 7,690 GitHub stars in 6 days.
 
 The honest part: if your screen is already good, it says so.
 
-I ship 2 SaaS with agents.
+I build 2 products with agents.
 The UI is where agent work gives itself away.
 Run this before you show anyone.
 
 Save this for your next build.
-Want one built for your team? DM me BUILD.
 
 P.S. Which tell do you spot first: the gradient, the glow or the emoji?
 
@@ -61,18 +60,11 @@ unslop by @heydamir audits the ai tells in your vibecoded ui, picks a direction 
 github.com/heydamir/unslop
 
 ## DM
-Hey [name], thanks for the BUILD.
+(No trigger on this post. When someone leaves a real comment: npm run dm -- comment "[name]" --post posts/<folder>. This is version 1.)
 
-Saw you came in from the unslop post. Quick context: I build SaaS products, internal systems and workflows with AI agents. GoPickStack and ApePublish are both mine, built solo this way.
+Hey [name], saw your comment on my Unslop post. Really appreciate it.
 
-3 quick questions so I don't waste your time:
-1. What do you want built, or which task eats your team's week?
-2. Who uses it, and how often?
-3. When do you need it live?
-
-Builds start at $1,000. You own the repo, it runs on your infra, and it's documented so any developer can take it over. No retainer, no lock-in.
-
-And if AI is the wrong tool for it, I'll tell you straight.
+What are you building at the moment?
 
 ## X
 a claude skill hit 7,690 github stars in 6 days. one job: it strips the ai look out of vibecoded ui. runs in claude code and codex
@@ -85,4 +77,4 @@ then 9 passes, in order: spacing, colour, icons, copy, type, layout, details, vi
 
 2 extras: it shows your product instead of a glossy blob, and it renders a square story video, under 10 seconds, of your screen unslopping itself
 
-already good? it tells you so. install is 2 lines, then /unslop this dashboard. github.com/heydamir/unslop. i ship 2 saas with agents. dm me BUILD
+already good? it tells you so. install is 2 lines, then /unslop this dashboard. github.com/heydamir/unslop. i build 2 products with agents. follow for the daily breakdown

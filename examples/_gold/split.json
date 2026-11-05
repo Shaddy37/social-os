@@ -5,7 +5,7 @@
   "motion": "chaos-calm",
   "headline": "The Team You Think\nYou Need vs [[Mine]]",
   "sub": {
-    "bold": "2 SaaS shipped.",
+    "bold": "2 products shipped.",
     "rest": "Here's who did the work."
   },
   "left": {
@@ -103,9 +103,9 @@
         "logo": "remotion.svg"
       }
     ],
-    "caption": "1 person. **2 live SaaS.**"
+    "caption": "1 person. **2 products.**"
   },
   "verdict": "The right side shipped **gopickstack.com** and **apepublish.com**.",
   "source": "**Every agent on the right is one I use daily.**",
-  "cta": "DM me BUILD"
+  "cta": "Follow for more"
 }

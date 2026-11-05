@@ -3,7 +3,7 @@
   "theme": "light",
   "structure": "list",
   "motion": "print",
-  "headline": "What It Took to Ship\n[[2 SaaS]] Solo",
+  "headline": "What It Took to Build\n[[2 Products]] Solo",
   "sub": {
     "bold": "No team. No cofounder.",
     "rest": "Just these 12 repos."
@@ -12,7 +12,7 @@
     "shop": "SHADAB BUILD CO.",
     "meta": [
       "PAID IN GITHUB STARS",
-      "ORDER: 2 SAAS, BUILT SOLO"
+      "ORDER: 2 PRODUCTS, BUILT SOLO"
     ]
   },
   "groups": [
@@ -167,5 +167,5 @@
     }
   ],
   "source": "**Every repo here is one I actually ship with.**",
-  "cta": "DM me BUILD"
+  "cta": "Follow for more"
 }

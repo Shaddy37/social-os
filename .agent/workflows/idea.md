@@ -20,7 +20,7 @@ Shadab's rule: "we choose the best trending topics, always".
 |---|---|---|---|
 | hot | score 8+ or 2+ sources | score 5 to 8, one source | under 5 |
 | lane | about a tool he uses daily (Claude Code, OpenCode, Codex, Hermes, Antigravity, Gemini) | AI building in general | anything else: DROP |
-| his angle | he can DO or SHOW something real today (run it, test it, compare it with his setup, tie it to his 2 SaaS) | only an opinion | nothing to add: DROP |
+| his angle | he can DO or SHOW something real today (run it, test it, compare it with his setup, tie it to his 2 products) | only an opinion | nothing to add: DROP |
 | number | the trend line has a real number (stars, points, %, $) | a number exists but needs a lookup | no number |
 | fresh for him | not in his last 14 days AND LinkedIn says EARLY or unknown | LinkedIn says warming or CROWDED (needs a sharper angle) | he posted it already: DROP |
 | formula | fits W1 insider news (under 48h), W2 you-are-using-it-wrong, W3 free resource with a count, or W4 money (brand/WINNERS.md) | close to one | about himself with no news or lesson, or about LinkedIn writing: DROP (those got 37 to 136 impressions) |
@@ -34,7 +34,7 @@ Shadab's rule: "we choose the best trending topics, always".
    - **System Reveals**: "Where <it> sits in my setup, and what I changed because of it."
    - **Trend Commentary**: "What <it> means for solo builders, in 3 points."
    - **Screenshot Bangers**: a real screenshot of him using it. He sends the screenshot.
-   - **Hard Sell**: "<it> just made <job> easy. I build that for clients. DM me BUILD."
+   - **Weekly Recap** (Sunday): "This week in AI, in 5 lines." One line per post this week. The soft link (newsletter or ApePublish waitlist) goes in C1.
    - **Client Wins**: only with a real client result Shadab gives you. Otherwise use Honest Takes.
 6. Write exactly this in chat. Nothing else:
 

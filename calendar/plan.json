@@ -1,25 +1,25 @@
 {
-  "_what": "The weekly rotation. npm run today reads this. format: graphic = 3 variants in 3 different worlds, text = no image, screenshot = one raw screenshot (never rendered). Theme alternates light/dark on graphic posts only.",
+  "_what": "The 7 day week (AGENTS law 26: one post a day, no days off. Shadab, Nov 4). npm run today reads this. format: graphic = 3 variants in 3 different references or worlds, text = no image, screenshot = one raw screenshot (never rendered). Theme alternates light/dark on graphic posts only.",
   "week": {
     "Mon": {
-      "pillar": "System Reveals",
-      "funnel": "MOFU",
-      "format": "graphic"
-    },
-    "Tue": {
-      "pillar": "Trend Commentary",
+      "pillar": "AI News, Explained",
       "funnel": "TOFU",
       "format": "graphic"
     },
-    "Wed": {
+    "Tue": {
       "pillar": "Tool Breakdowns",
       "funnel": "MOFU",
       "format": "graphic"
     },
+    "Wed": {
+      "pillar": "Costs and Comparisons",
+      "funnel": "MOFU",
+      "format": "graphic"
+    },
     "Thu": {
-      "pillar": "Screenshot Bangers",
-      "funnel": "BOFU",
-      "format": "screenshot"
+      "pillar": "My Real Setup",
+      "funnel": "MOFU",
+      "format": "graphic"
     },
     "Fri": {
       "pillar": "Honest Takes",
@@ -27,12 +27,12 @@
       "format": "graphic"
     },
     "Sat": {
-      "pillar": "Trend Commentary",
+      "pillar": "Quick Win",
       "funnel": "TOFU",
       "format": "graphic"
     },
     "Sun": {
-      "pillar": "Hard Sell",
+      "pillar": "Weekly Recap",
       "funnel": "BOFU",
       "format": "text"
     }

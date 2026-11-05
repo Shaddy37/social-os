@@ -1,9 +1,9 @@
 // scripts/today.mjs: the first command of every session. Tells you the date, theme, pillar and the ONE next step.
 // Usage: npm run today
-import fs from "fs"; import path from "path"; import { P, readJSON, today, dayName, nextTheme } from "./lib/common.mjs";
+import fs from "fs"; import path from "path"; import { spawnSync } from "child_process"; import { P, readJSON, today, dayName, nextTheme } from "./lib/common.mjs"; import { readCSV } from "./lib/csv.mjs";
 const date = today(), day = dayName(date); const plan = readJSON(P("calendar/plan.json"), { week: {} });
 const log = readJSON(P("calendar/log.json"), []); const lastPost = log[log.length - 1];
-let slot = { ...(plan.week[day] || { pillar: "System Reveals", funnel: "MOFU", format: "graphic" }) };
+let slot = { ...(plan.week[day] || { pillar: "AI News, Explained", funnel: "TOFU", format: "graphic" }) };
 if (plan.never_twice_in_a_row && lastPost && lastPost.pillar === slot.pillar) { const alt = Object.values(plan.week).find(s => s.pillar !== lastPost.pillar && s.format === slot.format) || slot; slot = { ...alt, swapped: true }; }
 const { theme, last } = nextTheme();
 console.log(`\nTODAY  ${date} (${day})`);
@@ -11,6 +11,15 @@ console.log(`pillar ${slot.pillar}  ·  ${slot.funnel}  ·  format ${slot.format
 console.log(`theme  ${slot.format === "graphic" ? theme.toUpperCase() + `  (last graphic post was ${last ? last.theme : "none"})` : "none (no graphic today)"}`);
 const weekAgo = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10); const wk = log.filter(x => x.date >= weekAgo);
 console.log(`week   ${wk.length} shipped in the last 7 days: ${["TOFU", "MOFU", "BOFU"].map(f => f + " " + wk.filter(x => x.funnel === f).length).join(", ")}`);
+// law 26: 5 real comments before posting (2 big, 2 his size, 1 competitor). Rotates every day through data/creators.csv
+{ const C = readCSV(P("data/creators.csv")); const doy = Math.floor((Date.parse(date) - Date.parse(date.slice(0, 4) + "-01-01")) / 864e5);
+  const grp = re => C.filter(c => re.test(c.group || "")); const take = (arr, n, k) => arr.length ? Array.from({ length: n }, (_, i) => arr[(doy * n + i + k) % arr.length]) : [];
+  const pickd = [...take(grp(/^big/i), 2, 0), ...take(grp(/^peer/i), 2, 0), ...take(grp(/^competitor/i), 1, 0)];
+  if (pickd.length) { console.log(`comment before you post (5 real comments, 2 to 3 lines each, never "great post"):`); pickd.forEach(c => console.log(`  · ${c.name} (${String(c.group).split(" ")[0].toLowerCase()})  ${c.linkedin_url || "X " + c.x_handle}`)); } }
+// law 25: DMs the OS remembers so Shadab does not have to
+{ const r = spawnSync(process.execPath, [P("scripts/dm.mjs"), "due"], { cwd: P(), encoding: "utf8" }); const o = r.stdout || "";
+  const fu = +(o.match(/FOLLOW UP TODAY \((\d+)\)/) || [0, 0])[1], fans = +(o.match(/FANS TO THANK \((\d+)\)/) || [0, 0])[1];
+  if (r.status === 0) console.log(`dms    ${fu} follow up${fu === 1 ? "" : "s"} due, ${fans} fan${fans === 1 ? "" : "s"} to thank${fu || fans ? "  → /dm (npm run dm -- due)" : ""}`); }
 const pending = log.filter(x => x.impressions == null && x.date <= new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10));
 if (pending.length) console.log(`numbers ${pending.length} post(s) older than 48h with no numbers: ${pending.map(x => x.folder).join(", ")}  → run /result`);
 const TR = readJSON(P("data/trends.json")); const trAge = TR ? (Date.now() - Date.parse(TR.generated)) / 36e5 : null;

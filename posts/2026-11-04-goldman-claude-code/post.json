@@ -24,5 +24,11 @@
     "ref-r13-hub",
     "ref-r02-rulesfile",
     "ref-r15-tree"
-  ]
+  ],
+  "name": "Goldman Claude Code",
+  "trigger": {
+    "word": "BUILD",
+    "gives": "my 5 agent rules, ready to paste",
+    "file": "gift.md"
+  }
 }

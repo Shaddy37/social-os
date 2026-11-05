@@ -9,6 +9,7 @@ Show Shadab this list as it is, then ask what he wants to do. He never needs npm
 **Every day**
 - `/update`: get the newest OS from GitHub (Brain pushes improvements there). First thing, every day.
 - `/post`: the whole daily post, start to finish. Stops only when Shadab has to pick or answer.
+- `/dm`: someone commented, viewed your profile, connected or replied. Say it in plain words ("Ali commented BUILD") and get the DM to paste. The OS remembers who got what, and who needs a follow up.
 
 **One step at a time** (what /post runs, in order)
 - `/idea`: what is trending right now, 3 ideas that pass the topic test. Shadab picks 1.
