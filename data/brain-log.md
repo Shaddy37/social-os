@@ -1,40 +1,39 @@
-# brain log, 2026-11-04 11:38 UTC (push)
+# brain log, 2026-11-05 11:22 UTC (push)
 
-## trends-social
+## scrape:instagram:study
 ```
-wait  apidojo~tweet-scraper SUCCEEDED 5s   
-LIVE  365 items → 30 topics in your lane
-  hackernews 77
-  github-new-repos 50
-  tool-releases 12
-  reddit skipped (HTTP 403)
-  news 101
-  watchlist 0
-  linkedin-search 200
-  x-search 3
-
-TOP 5
-  T1   35.1  XiaoyeCodes/code-animation-prompts: 341 种代码动画风格提示词、196 张参考静帧与离线挑选器，封装为 Claude Co  (1h, hn+github+linkedin+news)
-  T2   25.4  AI Can Write More of the Code. We Still Have to Engineer the System  (<1h, x+hn+linkedin+news)
-  T3     16  Excited to release our new Cheminformatics skills for Google Antigravity!  (<1h, linkedin+news)
-  T4   15.8  Friday was my last day at Anthropic. Two years ago, when Claude Code was a small  (13h, x+linkedin)
-  T5   12.7  Goldman Sachs just ended their vibe coding experiment.  (16h, linkedin+news)
-
-wrote data/trends.md + data/trends.json
-next  /idea  (it picks from these, never from memory)
+plan  apify~instagram-profile-scraper on 5 instagram target(s), 12 newest posts each. About $0.013
+cap   this run can cost at most $0.25. Month so far $0.90 of $2
+wait  apify~instagram-profile-scraper RUNNING 5s   wait  apify~instagram-profile-scraper RUNNING 11s   wait  apify~instagram-profile-scraper RUNNING 16s   wait  apify~instagram-profile-scraper SUCCEEDED 21s   
+cost  about $0.008 for 5 items. Month about $0.91 of $2
+saved 5 items → data/raw/2026-11-05-instagram-study.json
+next  npm run study -- instagram
 ```
 
-## scrape:linkedin:me:250
+## study:instagram
 ```
-run   harvestapi~linkedin-profile-posts on 1 linkedin target(s)
-wait  harvestapi~linkedin-profile-posts RUNNING 5s   wait  harvestapi~linkedin-profile-posts RUNNING 10s   wait  harvestapi~linkedin-profile-posts RUNNING 15s   wait  harvestapi~linkedin-profile-posts RUNNING 20s   wait  harvestapi~linkedin-profile-posts SUCCEEDED 25s   
-saved 250 items → data/raw/2026-11-04-linkedin-me.json
-next  npm run rank
+studied 60 Instagram posts from 5 creator(s)
+  Formats: 63% single images, 18% carousels, 18% reels. Best median lift: single images (1.4x their normal).
+  Carousels: median 6 slides.
+  Size: 73% 4:5 portrait, 18% 9:16 tall, 7% 1:1 square.
+  Caption: median 197 characters, 24 words, 3 lines. First line (the hook) median 59 characters.
+  Hashtags: median 5 a post. Most used: #digitalmarketing (11), #metaads (9), #performancemarketing (9), #facebookads (7), #instagramads (6), #chatgpt (5), #aitools (4), #techmeme (4).
+  Emoji: median 1 a post.
+  Calls to action: follow 23%, save 20%, comment WORD 10%, share 8%, comment / tell me 5%, DM 2%. Ends with a question: 13%.
+  Rhythm: median 7 posts a week a creator. Busiest: Wed, Mon, Tue, around 16:00, 19:00, 20:00 Pakistan time.
+wrote  data/study-instagram.md + .json
 ```
 
-## rank
+## spend
 ```
-ranked 301 posts from 2 authors
-wrote  data/winners.md, data/posts.json, data/corpus/*.md
-next   /idea reads data/winners.md
+month  $0.90 used (2026-11-04 to 2026-12-03), plan FREE. OS budget $2, left $1.10
+   $0.500   1 runs   250 rows  harvestapi~linkedin-profile-posts
+   $0.400   1 runs   200 rows  harvestapi~linkedin-post-search
+   $0.008   1 runs     3 rows  apify~instagram-profile-scraper
+   $0.004   1 runs    10 rows  apidojo~tweet-scraper
+  run 2026-11-05 16:22  API       SUCCEEDED    3 rows  $0.008  apify~instagram-profile-scraper
+  run 2026-11-04 16:38  API       SUCCEEDED  250 rows  $0.500  harvestapi~linkedin-profile-posts
+  run 2026-11-04 16:38  API       SUCCEEDED   10 rows  $0.004  apidojo~tweet-scraper
+  run 2026-11-04 16:38  API       SUCCEEDED  200 rows  $0.400  harvestapi~linkedin-post-search
+wrote  data/apify-spend.md
 ```
