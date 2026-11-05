@@ -3,6 +3,13 @@
 The OS exists to keep learning him (Shadab, Nov 5: "this is what I am building this OS for: to keep improving, to keep understanding me better").
 Every agent reads this file before /idea, /design and /caption. When he teaches a new rule, add it here first: the date, his words, the rule, where it is enforced.
 
+## 2026-11-06 · No gradient on Instagram, his profile picture as the headshot, tool carousels with real screenshots
+- His words: "ok this is good forgetting the gradient and use profile image in headshot avoid these laying off images we need a lot to work on carousels make and see where laptop was holding abouts apps".
+- The rules: (1) carousels 02 "meanwhile, me:" and 03 "Bad / Good agent habits" are approved. (2) No gradient text on Instagram, ever: emphasis = a black highlight bar, an italic serif phrase, or nothing. The violet to orange gradient stays a LinkedIn and X thing. (3) His face on a brand slide = his profile picture (instagram/library/profile/profile-cartoon.png) as a round headshot. Never the leaning-back, lounging picture. (4) Many more carousels, starting with Pascio's tool-list shape: a photo cover of a hand holding a laptop with the real app icons, then one tool a slide with its real homepage screenshot.
+- First one: carousel 04 "5 tools I use to ship apps solo" (OpenRouter, Supabase, Tavily, Apify, GitHub), a draft waiting for his yes (instagram/drafts/carousels-02-03/README.md).
+- Screenshots: taken in a fresh cloud browser with popups closed and no cursor. The robot task shots: (Playwright on GitHub) was added too; its first run had not finished on Nov 6, so read data/brain-log.md before relying on it.
+- Enforced: instagram/PLAYBOOK.md sections 2 and 3b, AGENTS.md law 27, GEMINI.md law 12, /ig.
+
 ## 2026-11-05 · 3 posts a day, and carousels must reach Pascio's level
 - His words: "the firs few poats are bad and i am posting 3 times a day remmeber this and we need to wrok a lot on carousels the carousels of pascio are way better ... the single images are also way better" (with 7 Pascio posts and 3 singles).
 - The rules: 3 Instagram posts a day, about 3 hours apart (for example 17:00, 20:00, 23:00 PKT): 1 carousel + 2 singles a day. Carousels follow instagram/study/iampascio/CAROUSELS.md (all 7 pulled slide by slide, $0.019): the cover carries the whole idea, one object a slide, deadpan 3-beat lines, lots of white, the same brand slide last. Never data-card slides (our carousel 1 read like documentation).
@@ -31,7 +38,7 @@ Every agent reads this file before /idea, /design and /caption. When he teaches 
 - The rule, from the references (@iampascio, @software.engineer.tn, @krishanu.builds, @jaozolins, @thrivestech):
   1. Pure white canvas (#FFFFFF). One heavy black headline (Inter Tight 800), centered. Small plain labels under objects (Inter 500).
   2. The picture does the work: real-looking cut-out objects (photo props on white, no borders, no boxes), real app logos big, or a full cartoon comic with a character. Never a text card pretending to be a picture.
-  3. Colour comes from the logos and objects. His brand colour = the violet to magenta to orange gradient on ONE phrase, the same gradient as LinkedIn and X, so all his socials look like one person.
+  3. Colour comes from the logos and objects. (The gradient phrase from this rule was dropped for Instagram on Nov 6, see the newest entry.)
   4. Comics: the cartoon character is him (curly black hair, short beard, black t-shirt), from his real photo. Real logos go on screens or objects inside the comic.
   5. The Pascio layouts: picture sum (object + tool = result rows), this vs that, pick one, tier list, meme panels with labels on the left.
   6. The big faded background logos (rule below) stay a LinkedIn thing for now: Pascio's white look stays clean. Card and object logos stay on every Instagram post.
