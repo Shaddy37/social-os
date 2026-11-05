@@ -28,6 +28,16 @@
     "per_target": 1,
     "price_per_1k": 2.6,
     "_cost": "1 row per creator = the profile plus its 12 newest posts (type, caption, hashtags, likes, comments, slides, size). About $0.003 a creator: 10 creators = about $0.03",
-    "_deeper": "need more than 12 posts a creator? scrapegeist~instagram-profile-posts-scraper (usernames, maxPostsPerProfile) bills about $0.0019 a profile + $0.0003 a further post, but gives no likes on list rows since Oct 23. Only on Shadab's word"
+    "_deeper": "need more than 12 posts a creator? see instagram-history below. Only on Shadab's word"
+  },
+  "instagram-history": {
+    "actor": "scrapegeist~instagram-profile-posts-scraper",
+    "input": { "postDetail": "list" },
+    "handles_field": "usernames",
+    "per_target": 100,
+    "price_per_1k": 0.28,
+    "profile_price_per_1k": 1.9,
+    "_cost": "a profile row about $0.0019 (its 12 newest posts ride along) + $0.00028 a further post: 1 creator x 100 posts = about $0.027. Prices read 5 Nov 2026",
+    "_why": "Shadab, Nov 5: \"SCRAPE MORE OF HIS STYLES\". Since Oct 23 these rows carry no likes or comments (Instagram hides them from logged-out readers), so it shows WHAT a creator posts. The numbers come from the 12-newest study (instagram)"
   }
 }

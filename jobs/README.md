@@ -30,6 +30,9 @@ under `budget`. Only Shadab raises them. Each run is logged in `data/apify-spend
 | `scrape:linkedin:watch` / `:all` | the watchlist creators, 10 posts each (all = watchlist + Shadab) | about $0.20 |
 | `scrape:x:me` / `:watch` / `:all` | the same on X | about $0.01 |
 | `rank` | rebuilds data/winners.md (best posts by lift) from every raw scrape | 0 |
+| `history:iampascio:100` | a creator's older Instagram posts (here 100; the 12 newest ride along). No likes on the older ones (Instagram hides them since Oct 23): it shows the styles. `history:study:100` = the 5 study creators | about $0.027 a creator for 100 posts |
+| `history-study` | every post of that pull numbered (#1 = newest): formats by month, first lines, captions, comment-WORD asks → `data/study-instagram-history.md` | 0 |
+| `sheets:iampascio` | draws every post's image on numbered sheets → `instagram/study/<handle>/`. Run it in the same job as the pull: the image links expire in a few days | 0 |
 
 Add a number to a scrape task for more posts (`scrape:linkedin:me:50`). It is cut to fit $0.25 a run.
 His whole LinkedIn history (250 posts) was pulled once on 4 Nov. It lives on the brain-data branch: never pull it again.
