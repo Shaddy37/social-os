@@ -4,9 +4,9 @@ Each phase ends with Shadab's yes. Nothing ships from this lane before phase 5.
 
 | # | phase | what comes out | status |
 |---|---|---|---|
-| 0 | Study | RESEARCH-2026-11-05.md: @iampascio + 4 reference accounts, 60 posts, 19 images seen | done Nov 5 |
+| 0 | Study | RESEARCH-2026-11-05.md (5 accounts, 60 posts) + STYLES-iampascio.md (Pascio's 100 newest, all images seen, 13 families) | done Nov 5 |
 | 1 | Interview | INTERVIEW.md filled in his words: mix, reader, face/mascot, the ask, rhythm, colors | now |
-| 2 | References | Pascio's formats saved as Instagram reference cards (images + what makes each work), next to Charlie's 10 | after 1 |
+| 2 | References + props | the families Shadab picks saved as Instagram reference cards, and his own prop library (logos, cut-outs, UI cards like an MRR card or a usage-limit bar), made once, reused | after 1 |
 | 3 | First 3 templates | 4:5, white, real logos: the picture sum ("X + Claude Code = Y"), the pick-your-combo kit, the tool tier pyramid. Tested light, approved with his words | after 2 |
 | 4 | The flow | "make post for IG": topic from the same trend engine, a format never used twice in a row, 1 to 2 line caption, 0 hashtags, its own checks | after 3 |
 | 5 | First week | 7 real posts, posted by Shadab, numbers logged | after 4 |
@@ -14,8 +14,8 @@ Each phase ends with Shadab's yes. Nothing ships from this lane before phase 5.
 | 7 | Carousels | the rival-swap carousel ("In a world full of X..."), the tool list carousel (cover, 1 tool a slide, a quiet last slide) | after 5 |
 | later | Reels | faceless first (the graphics animated, the OS already renders MP4), voice only when he wants | on his word |
 
-Formats seen on Pascio, as candidates (phase 2 picks): picture sum, pick-your-combo kit, tool tier pyramid, hype tier
-table, chart joke ("screen size vs MRR"), then vs now ("that's progress"), 9-panel moments grid, rival-swap carousel,
-tool list carousel, desk flat-lay.
+Formats to pick from in phase 2: the 13 families in STYLES-iampascio.md (this vs that, tool list carousel, object
+collage, use-case map, ranking, UI mockup joke, text hook, chart joke, pick one, mascot story, teaching list, picture
+sum, meme character).
 
 On hold until Instagram is right: the Facebook, X and Substack lanes.

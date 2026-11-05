@@ -11,8 +11,10 @@
 
 | file | what |
 |---|---|
-| RESEARCH-2026-11-05.md | what @iampascio and the 4 reference accounts really post. Only what was counted or seen. |
+| RESEARCH-2026-11-05.md | what @iampascio and the 4 reference accounts really post (12 newest each, with likes). Only what was counted or seen. |
+| STYLES-iampascio.md | Pascio's 100 newest posts in 13 families, his prop library, covers, the ask engine, and the fit with Shadab |
+| study/iampascio/ | all 100 posts drawn on 9 numbered sheets (sheets.py), so anyone can look, nobody has to guess |
 | ROADMAP.md | the build order, phase by phase |
 | INTERVIEW.md | the questions for Shadab and his answers (his words) |
 
-Status, Nov 5: research done ($0.008 of Apify). Interview running. Nothing is posted from this lane until he signs off.
+Status, Nov 5: research done ($0.008 + $0.026 of Apify). Interview running (answer 1: all six pillars). Nothing is posted from this lane until he signs off.
