@@ -1,14 +1,15 @@
-# Look test for the fresh @shadabdoai grid (Nov 5). Drafts, NOT for posting until Shadab says yes.
+# REJECTED look test (Nov 5). Kept only as the example of what NOT to make. See brand/LEARNED.md, "Instagram look".
 
-The new look from AUDIT-shadabdoai.md: 4:5 (1080x1350), white, black, one orange accent (#FF6A1A, matches the sticker
-profile photo), real logos, one idea a stranger gets in 5 seconds, @shadabdoai on every graphic, 0 hashtags.
-Fonts: Space Grotesk (headlines), DM Sans (body), JetBrains Mono (labels). base.css here uses the sandbox font paths;
-swap them for worlds/base.css (Google fonts) when this becomes a real template.
+His words: "this is very very bad looking the posts styles are very bad ... instead of this paper and orange ... see reference and this slop".
 
-| file | Pascio family | pillar | caption (1 line) | the fact behind it |
-|---|---|---|---|---|
-| p1.html | G, UI mockup joke | humor | one word. 64,887 tokens. type /context before you blame Claude. | the 1-word "OK" reply that carried 64,887 tokens (the Nov 5 Claude limit post) |
-| p2.html | A, picture sum | teaching | Claude Code without CLAUDE.md is a senior dev you never briefed. | his own line from post #88 (Apr 22) |
-| p3.html | D, this vs that | experience | 2 agents, 1 rule: nothing merges until the tests are green. | his real rule: batch tested pushes, merge only on green |
+What was wrong: flat cards with hard black shadows, paper look, orange blocks, mono labels, fake UIs drawn from boxes,
+an emoji as the picture, half the canvas empty. Nothing like the references.
 
-No invented numbers. "47 files changed" in p3 sits on the joke side ("what people think I do").
+| file | what it tried |
+|---|---|
+| p1.html | UI mockup joke, "I typed one word" |
+| p2.html | picture sum, Claude Code + CLAUDE.md |
+| p3.html | this vs that, "what people think I do" |
+
+The replacement direction (v2): pure white, real-looking cut-out objects, real logos, one gradient phrase, or a full
+comic of him. First two: "Where your Claude limit goes" and the "*2023 / *2025 / *2026" comic.

@@ -3,6 +3,18 @@
 The OS exists to keep learning him (Shadab, Nov 5: "this is what I am building this OS for: to keep improving, to keep understanding me better").
 Every agent reads this file before /idea, /design and /caption. When he teaches a new rule, add it here first: the date, his words, the rule, where it is enforced.
 
+## 2026-11-05 · Instagram look: the references, never "paper and orange" cards
+- His words, on the first 3 Instagram look tests (instagram/drafts/look-test/): "this is very very bad looking the posts styles are very bad ... we keep that gradient feels all over my socials instead of this paper and orange ... see reference and this slop".
+- REJECTED (never again on Instagram): flat cards with hard black offset shadows, bone/paper backgrounds, big orange blocks, mono UPPERCASE labels, fake UIs drawn from boxes, emoji as the picture, empty half-canvas.
+- The rule, from the references (@iampascio, @software.engineer.tn, @krishanu.builds, @jaozolins, @thrivestech):
+  1. Pure white canvas (#FFFFFF). One heavy black headline (Inter Tight 800), centered. Small plain labels under objects (Inter 500).
+  2. The picture does the work: real-looking cut-out objects (photo props on white, no borders, no boxes), real app logos big, or a full cartoon comic with a character. Never a text card pretending to be a picture.
+  3. Colour comes from the logos and objects. His brand colour = the violet to magenta to orange gradient on ONE phrase, the same gradient as LinkedIn and X, so all his socials look like one person.
+  4. Comics: the cartoon character is him (curly black hair, short beard, black t-shirt), from his real photo. Real logos go on screens or objects inside the comic.
+  5. The Pascio layouts: picture sum (object + tool = result rows), this vs that, pick one, tier list, meme panels with labels on the left.
+  6. The big faded background logos (rule below) stay a LinkedIn thing for now: Pascio's white look stays clean. Card and object logos stay on every Instagram post.
+- First two in this look: "Where your Claude limit goes" (picture sum, 64,887 tokens / 16.4% / about 20x, do-today: claude update then /context) and the "*2023 / *2025 / *2026" comic (him sleeping while Claude Code and Codex run, "merge only on green"). Waiting for his yes.
+
 ## 2026-11-05 · Logos on every graphic (a standing rule)
 - His words: "start adding logos, logos get better understanding of posts, some bigger size logos in bg moving, for deepseek use deepseek logo", then "this is actually a rule that you have to follow again and again".
 - The rule:
