@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-07",
+  "slug": "claude-six-layers-pyramid",
+  "format": "graphic",
+  "theme": "dark",
+  "trend": {
+    "id": "T1",
+    "title": "Claude Code 2.1.317 rewrote the hidden game rule Anthropic added for Opus 5.5; the changelog doesn't mention it",
+    "url": "https://sysnote.net/news/claude-code-2-1-317-rewrites-its-game-rule-similar-mechanics-are-now-allowed-rec",
+    "seen": "2026-11-04",
+    "numbers": [
+      {
+        "value": "2 sentences",
+        "means": "what Anthropic added to Claude Code's prompt on Opus 5.5 (Addy Osmani, Oct 30)",
+        "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks",
+        "read": "2026-11-05"
+      }
+    ]
+  },
+  "pillar": "Quick Win",
+  "funnel": "TOFU",
+  "worlds": [
+    "ref-r17-pyramid"
+  ],
+  "name": "Claude Six Layers Pyramid"
+}

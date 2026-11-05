@@ -1,0 +1,65 @@
+{
+  "_help": "Every number on the graphic or in the caption. value = exactly as written. No source = no number.",
+  "facts": [
+    {
+      "value": "2 sentences",
+      "means": "Anthropic added to Claude Code's prompt on Opus 5.5 to steer it away from recreating specific games (Addy Osmani, Oct 30)",
+      "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "Late October",
+      "means": "the rule was noticed on or around Oct 27 (tengu_heron_brook)",
+      "source": "https://www.developersdigest.tech/blog/claude-code-game-recreation-rule-opus-5-5-2026",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "2.1.317",
+      "means": "the version that rewrote the rule: similar mechanics allowed, a copy gets an offer to build something similar (Osmani, Nov 4)",
+      "source": "https://sysnote.net/news/claude-code-2-1-317-rewrites-its-game-rule-similar-mechanics-are-now-allowed-rec",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "the changelog didn't mention it",
+      "means": "the release notes for 2.1.317 say nothing about the rule",
+      "source": "https://sysnote.net/news/claude-code-2-1-317-rewrites-its-game-rule-similar-mechanics-are-now-allowed-rec",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "or with similar mechanics",
+      "means": "the words added to the rule's first sentence (graphic diff)",
+      "source": "https://changelogs.core-directive.com/prompts/2.1.317",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "12 words",
+      "means": "the rewrite is +12 / -0 words",
+      "source": "https://changelogs.core-directive.com/prompts/2.1.317",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "17 of Claude Code's 21 prompts",
+      "means": "where the rewrite landed (main prompt, slash commands, compaction, system reminders)",
+      "source": "https://changelogs.core-directive.com/prompts/2.1.317",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "6 layers",
+      "means": "our own grouping: message, CLAUDE.md, skills + MCP, built-in tools, system prompt, model",
+      "source": "this post",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "3",
+      "means": "layers the user controls in our grouping (message, CLAUDE.md, skills + MCP)",
+      "source": "this post",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "Opus 5.5",
+      "means": "the model the rule was written for",
+      "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks",
+      "date": "2026-11-05"
+    }
+  ]
+}

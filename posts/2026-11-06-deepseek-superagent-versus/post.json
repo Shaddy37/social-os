@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-06",
+  "slug": "deepseek-superagent-versus",
+  "format": "graphic",
+  "theme": "light",
+  "trend": {
+    "id": "T1",
+    "title": "DeepSeek's Harness team open-sourced dsh-superagent, a proactive coding agent for GitHub and Feishu (MIT, research prototype)",
+    "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+    "seen": "2026-11-04",
+    "numbers": [
+      {
+        "value": "Oct 31",
+        "means": "the repo appeared in the deepseek-ai GitHub org, MIT license",
+        "source": "https://www.datastudios.org/post/deepseek-dsh-superagent-mit-proactive-coding-agent-github-feishu",
+        "read": "2026-11-05"
+      }
+    ]
+  },
+  "pillar": "Honest Takes",
+  "funnel": "MOFU",
+  "worlds": [
+    "ref-r18-versus"
+  ],
+  "name": "DeepSeek Super-Agent Versus"
+}

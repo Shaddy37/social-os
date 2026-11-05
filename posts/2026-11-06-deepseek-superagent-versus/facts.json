@@ -1,0 +1,89 @@
+{
+  "_help": "Every number on the graphic or in the caption. value = exactly as written. No source = no number.",
+  "facts": [
+    {
+      "value": "Oct 31",
+      "means": "the repo appeared in the official deepseek-ai org (created 09:32 UTC)",
+      "source": "https://www.datastudios.org/post/deepseek-dsh-superagent-mit-proactive-coding-agent-github-feishu",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "MIT",
+      "means": "license of dsh-superagent",
+      "source": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "Harness team",
+      "means": "DeepSeek's team that published it",
+      "source": "https://technode.com/2026/11/02/deepseek-team-open-sources-proactive-coding-agent-research-prototype/",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "GitHub and Feishu",
+      "means": "the sources it listens to (Feishu optional)",
+      "source": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "its own session and folder",
+      "means": "each work item runs in its own agent session and directory",
+      "source": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "for example with a pull request",
+      "means": "how it answers in the original conversation",
+      "source": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "observe",
+      "means": "default accept mode: inferred candidates are assessed, a positive one is recorded as 'would accept', nothing is accepted",
+      "source": "https://github.com/deepseek-ai/dsh-superagent-prototype/blob/main/docs/002-authorization.md",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "start in observe, switch to auto",
+      "means": "'Start in observe and switch to auto after reviewing the recorded Decisions.'",
+      "source": "https://github.com/deepseek-ai/dsh-superagent-prototype/blob/main/docs/002-authorization.md",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "not an official DeepSeek product",
+      "means": "README: research prototype for reference only",
+      "source": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "take as little human attention as possible, and give as much value as possible",
+      "means": "README quote (graphic)",
+      "source": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "An agent that can act for a whole team can also waste a whole team's attention",
+      "means": "README quote (caption)",
+      "source": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "Read SETUP.md in this repository and set up dsh-superagent with me.",
+      "means": "README setup line (C3, C1 card)",
+      "source": "https://github.com/deepseek-ai/dsh-superagent-prototype",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "7",
+      "means": "rows on the graphic (our own count)",
+      "source": "this post",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "002",
+      "means": "doc 002 Authorization, the doc to read first (C1 card)",
+      "source": "https://github.com/deepseek-ai/dsh-superagent-prototype/blob/main/docs/002-authorization.md",
+      "date": "2026-11-05"
+    }
+  ]
+}
