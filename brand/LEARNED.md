@@ -31,3 +31,5 @@ Every agent reads this file before /idea, /design and /caption. When he teaches 
 - Nov 5: Charlie's 10 Claude Code graphics are references r17 to r26 (cards hold the recipe). iceberg, pyramid, versus are approved templates (ref-r21-iceberg, ref-r20-pyramid, ref-r25-versus). The other 7 get built the first time a post needs their shape.
 
 - Nov 5: the judge skips deco (background logo layout is never a claim). Facebook is back ON; a (bracket) line in a caption section is a note to Shadab, not post text.
+
+- Nov 5: the judge knows his taste now: "picked" in post.json = his one design is final; the logo rule is checked (2+ card logos, 2 to 4 faded background logos); never the same layout 2 posts in a row; "spare": true posts are skipped.

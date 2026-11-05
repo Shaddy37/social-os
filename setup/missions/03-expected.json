@@ -54,7 +54,7 @@
     "references/templates/ref-r13-hub.skeleton.json": "d1ec9cfa20189168e52ebaf138dfd4cdab644229",
     "references/templates/ref-r15-tree.gold.json": "66d64db79009055474a5ecfd274934c1deec3ac9",
     "references/templates/ref-r15-tree.skeleton.json": "38ddb6465a0e26972d9cded8335326b611d5b6b4",
-    "scripts/check.mjs": "2a6b8bef0163e8cdafde2989266868742c4bed52",
+    "scripts/check.mjs": "ef9fff2839b9c8937c5fbeb5c2e20f44982e8c06",
     "scripts/dm.mjs": "8b42e3a64b198f4a7f960e5811cb977421eb440f",
     "scripts/lib/csv.mjs": "5439ca695cd0cb33237f8ea07ee8a4242d4155cd",
     "scripts/render-profile.mjs": "78f9c9b13a124d8db6264d18fc93609d1ece54de",

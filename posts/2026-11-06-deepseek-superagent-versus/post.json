@@ -22,5 +22,6 @@
   "worlds": [
     "ref-r25-versus"
   ],
-  "name": "DeepSeek Super-Agent Versus"
+  "name": "DeepSeek Super-Agent Versus",
+  "picked": "ref-r25-versus"
 }

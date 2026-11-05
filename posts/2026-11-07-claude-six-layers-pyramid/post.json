@@ -22,5 +22,6 @@
   "worlds": [
     "ref-r20-pyramid"
   ],
-  "name": "Claude Six Layers Pyramid"
+  "name": "Claude Six Layers Pyramid",
+  "picked": "ref-r20-pyramid"
 }

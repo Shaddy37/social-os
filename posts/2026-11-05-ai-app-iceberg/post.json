@@ -27,5 +27,6 @@
     "word": "SAFE",
     "gives": "the 12 checks I run before an AI-built app goes live",
     "file": "gift.md"
-  }
+  },
+  "spare": true
 }

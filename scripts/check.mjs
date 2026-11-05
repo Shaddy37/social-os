@@ -19,6 +19,7 @@ const NUM = /(\d{1,2}\/\d{1,2}\/\d{4})|(\d+x\d+)|(\d[\d,]*(?:\.\d+)?(?:[kKM](?![
 const norm = t => t.replace(/,/g, "").toLowerCase();
 const tokens = s => [...clean(s).matchAll(NUM)].map(m => m[0]);
 const post = readJSON(path.join(dir, "post.json"), {}); const format = post.format || "graphic";
+const PICK = post.picked ? String(post.picked) : null; /* Shadab picked the one design up front (post.json "picked"): 1 variant is enough (Nov 5) */
 console.log(`\nCHECK ${dir}\n\nbrief.md`);
 const brief = read(path.join(dir, "brief.md"));
 if (!brief) bad("brief.md is missing", "copy worlds/skeletons/brief.md and run /detail");
@@ -72,14 +73,15 @@ if (format === "graphic") {
   if (!design) bad("no design.md", `run: npm run design -- ${dir} --shape <shape>`);
   else { if (design.split("## Menu")[0].includes("<<FILL")) bad("design.md still has <<FILL>>", "write the one-second read, the hero and one 'why' line per concept"); else ok("design brief written");
     const todo = [...design.split("## Menu")[0].matchAll(/^([ABC]):\s*make=(\S+)/gm)]; todo.forEach(m => bad(`concept ${m[1]}: reference ${m[2]} has no template yet`, `npm run ref -- make ${m[2]} <short-name>, finish it, then write ${m[1]}: world=ref-${m[2]}-<short-name> structure=<s> motion=<m>`));
-    if (picks.length < 3 && !todo.length) bad(`design.md has ${picks.length} concepts (need A, B, C)`, `run: npm run design -- ${dir} --force`); }
+    if (picks.length < 3 && !todo.length && !PICK) bad(`design.md has ${picks.length} concepts (need A, B, C)`, `run: npm run design -- ${dir} --force`); }
   console.log("\nvariants");
-  if (slots.length < R.variants_per_post) bad(`${slots.length} variants (need ${R.variants_per_post})`, `run: npm run variants -- ${dir}`); else ok(`${slots.length} variants`);
+  if (PICK) { if (slots.some(x => x.world === PICK)) ok(`Shadab picked ${PICK} up front: 1 design is enough`); else bad(`post.json picked ${PICK} but there is no ${PICK}.json`, `write ${PICK}.json, or remove "picked" from post.json`); }
+  else if (slots.length < R.variants_per_post) bad(`${slots.length} variants (need ${R.variants_per_post})`, `run: npm run variants -- ${dir}`); else ok(`${slots.length} variants`);
   if (new Set(slots.map(x => x.world)).size < slots.length) bad("two variants use the same layout", "3 variants = 3 different templates or worlds. Change one pick in design.md, then npm run variants");
   else if (slots.length) ok("every variant is a different layout");
   const heads = slots.map(x => clean(x.S.headline || "").toLowerCase().replace(/\s+/g, " ").trim());
   if (new Set(heads).size < heads.length) bad("two variants have the same headline (tell 28: 3 variants = 3 ideas)", "give each world its own angle on the same facts"); else if (heads.length) ok("3 different headline angles");
-  const structs = new Set(slots.map(x => x.S.structure).filter(Boolean)); if (slots.length && structs.size < G.minStructures) bad(`only ${structs.size} structure across the variants`, `use at least ${G.minStructures} different structures (see the menu in design.md)`);
+  const structs = new Set(slots.map(x => x.S.structure).filter(Boolean)); if (!PICK && slots.length && structs.size < G.minStructures) bad(`only ${structs.size} structure across the variants`, `use at least ${G.minStructures} different structures (see the menu in design.md)`);
   // the repeat guard (against the last shipped posts)
   console.log("\nrepeat guard");
   const fresh = id => !G.blockedWorlds.has(id); let guardFails = 0;
@@ -87,6 +89,15 @@ if (format === "graphic") {
     if (G.blockedWorlds.has(x.world)) { if (!isRef(x.world) && fitsOpen.length >= 3) { guardFails++; bad(`world "${x.world}" was used in the last ${G.worldWindow} graphic posts`, `pick another world in design.md. Fresh options: ${fitsOpen.join(", ")}`); } else warn(`world "${x.world}" is recent, allowed because fewer than 3 fresh worlds fit`); }
     if (x.S.structure && G.blockedStructures.has(x.S.structure) && (K[x.world] || { structures: [] }).structures.some(s => !G.blockedStructures.has(s))) { guardFails++; bad(`${x.world}: structure "${x.S.structure}" was used in the last ${G.structureWindow} posts`, `use another structure of ${x.world}: ${K[x.world].structures.filter(s => !G.blockedStructures.has(s)).join(", ")}`); } }
   if (!guardFails) ok(`fresh: no world from the last ${G.worldWindow} posts, no structure from the last ${G.structureWindow}`);
+  { // Shadab, Nov 5: never the same layout 2 posts in a row (templates too, not only worlds)
+    const me = path.basename(path.resolve(dir)); if (/^\d{4}-\d{2}-\d{2}-/.test(me)) {
+      const usedBy = d => { const pj = readJSON(P("posts", d, "post.json"), {}) || {}; if (pj.spare) return null;
+        const used = pj.picked ? [String(pj.picked)] : fs.readdirSync(P("posts", d)).filter(f => f.endsWith(".json") && !["facts.json", "post.json"].includes(f)).map(f => (readJSON(P("posts", d, f), {}) || {}).world).filter(Boolean);
+        return used.length ? { d, used } : null; };
+      const prev = fs.readdirSync(P("posts")).filter(d => /^\d{4}-\d{2}-\d{2}-/.test(d) && d < me).sort().reverse().map(usedBy).find(Boolean);
+      const mine = PICK ? [PICK] : slots.map(x => x.world); const same = prev ? mine.filter(w => prev.used.includes(w)) : [];
+      if (same.length) bad(`same layout as the post before (${prev.d}): ${same.join(", ")}`, "Shadab's rule: never the same layout 2 posts in a row. Pick another template or world in design.md");
+      else ok(prev ? `layout differs from the post before (${prev.d})` : "layout: no earlier post to compare"); } }
   for (const p of picks) if (!slots.some(x => x.world === p.world)) bad(`design.md picks ${p.world} but there is no ${p.world}.json`, `run: npm run variants -- ${dir}`);
   for (const x of slots) { const W = K[x.world] || T[x.world]; const S = x.S; console.log(`\n${x.f}  (${x.world} · ${S.structure || "?"} · ${S.motion || "?"})`);
     if (!W) { bad(`unknown world or template "${x.world}"`, `templates: ${Object.keys(T).join(", ") || "none yet (npm run ref -- make)"} · worlds (only when Shadab asks): ${Object.keys(K).join(", ")}`); continue; }
@@ -108,6 +119,16 @@ if (format === "graphic") {
     if (fail === before) ok("every slot inside its limit");
     const logos = []; JSON.stringify(S, (k, v) => { if (k === "logo" && v) logos.push(v); return v; });
     const missing = logos.filter(l => !fs.existsSync(P("brand/assets/logos", l))); if (missing.length) bad(`missing logo files: ${[...new Set(missing)].join(", ")}`, `run: npm run logos -- <name>   (or remove "logo" and use "mono")`); else ok(`${logos.length} logos found`);
+    { const PD = post.date || path.basename(path.resolve(dir)).slice(0, 10); if (/^\d{4}-\d{2}-\d{2}$/.test(PD) && PD >= "2026-11-05") { // Shadab, Nov 5: logos are "a rule that you have to follow again and again"
+      const cardLogos = []; JSON.stringify({ ...S, deco: undefined }, (k, v) => { if ((k === "logo" || k === "mascot") && v) cardLogos.push(v); return v; });
+      if (cardLogos.length < 2) bad(`logo rule: ${cardLogos.length} real logo on the cards (need 2 or more)`, 'add "logo": "<file>.svg" to the cards that name a tool or company (brand/assets/logos, or npm run logos -- <name>)');
+      else ok(`logo rule: ${cardLogos.length} real logos on the cards`);
+      const tplFile = isRef(x.world) ? P("references/templates", x.world + ".html") : P("worlds", x.world + ".html");
+      const hasDeco = fs.existsSync(tplFile) && fs.readFileSync(tplFile, "utf8").includes("S.deco"); const D = Array.isArray(S.deco) ? S.deco : [];
+      if (!hasDeco) warn(`logo rule: ${x.world} has no background logo layer yet (big faded logos). Add one when it is rebuilt`);
+      else if (D.length < 2 || D.length > 4) bad(`logo rule: ${D.length} background logos (need 2 to 4)`, 'add 2 to 4 "deco" logos: big (300 to 520 px), faded, partly off the edge, the main company of the post first');
+      else if (D.some(d => !(d.o >= 0.04 && d.o <= 0.18))) bad("logo rule: a background logo is too strong or invisible", "keep every deco opacity between 0.05 and 0.16");
+      else ok(`logo rule: ${D.length} background logos`); } }
     const b2 = fail; scan(S, "", (s, w) => { words(s, w); numbers(s, w); meta(s, w); }); if (fail === b2) ok("words, dashes, numbers and meta words clean");
     const repF = path.join(dir, "out", x.name + ".report.json"); const rep = readJSON(repF);
     if (!rep) bad("not rendered yet", `run: npm run render -- ${dir}`);
