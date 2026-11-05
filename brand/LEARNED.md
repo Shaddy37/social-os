@@ -3,6 +3,14 @@
 The OS exists to keep learning him (Shadab, Nov 5: "this is what I am building this OS for: to keep improving, to keep understanding me better").
 Every agent reads this file before /idea, /design and /caption. When he teaches a new rule, add it here first: the date, his words, the rule, where it is enforced.
 
+## 2026-11-05 · Target the world: no Pakistan, no desi
+- His words: "stop please mentioing pk i want to target the world".
+- The rule: his audience is global. Never write Pakistan, Pakistani, PK, desi, Ammi, beta, load-shedding, pakhi, Peshawari, any local slang, or the flag emoji in a headline, label, caption, bio or hashtag. Use the world word: power cut, hand fan, mom, sandals, family wedding.
+- Objects can stay when a stranger anywhere gets them in 2 seconds (chai glass, steel kettle, UPS, sandals, rusks). They are never labelled as local.
+- History posts are world history: dial-up, the internet café, GitHub (2008), Stack Overflow (2008), ChatGPT (2022), Claude Code (2025).
+- PKT is only his clock for posting times (20:00 to 23:00 PKT = 10 AM to 1 PM New York, 3 to 6 PM London). It never appears in post text.
+- Enforced: posts 10, 12, 13, 16 and 17 re-made (instagram/IDEAS.md, instagram/posts-13-17/README.md), bio A rewritten (instagram/PROFILE.md). The first Pakistan-worded versions are retired, never post them.
+
 ## 2026-11-05 · Instagram look: the references, never "paper and orange" cards
 - His words, on the first 3 Instagram look tests (instagram/drafts/look-test/): "this is very very bad looking the posts styles are very bad ... we keep that gradient feels all over my socials instead of this paper and orange ... see reference and this slop".
 - REJECTED (never again on Instagram): flat cards with hard black offset shadows, bone/paper backgrounds, big orange blocks, mono UPPERCASE labels, fake UIs drawn from boxes, emoji as the picture, empty half-canvas.
