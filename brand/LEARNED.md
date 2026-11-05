@@ -3,6 +3,13 @@
 The OS exists to keep learning him (Shadab, Nov 5: "this is what I am building this OS for: to keep improving, to keep understanding me better").
 Every agent reads this file before /idea, /design and /caption. When he teaches a new rule, add it here first: the date, his words, the rule, where it is enforced.
 
+## 2026-11-05 · The approved Instagram set is the gold
+- His words: "ok this is great ... these are greats for now keep making me like this ... make sure all agents follow this".
+- The rule: the 18 posts, carousel 1 and the 2 profile pictures in instagram/library/ are the standard. Every new Instagram post must look like it belongs in that grid (instagram/PLAYBOOK.md). Captions follow instagram/CAPTIONS.md: 1 or 2 short lines + 2 hashtags.
+- Enforced for every agent: AGENTS.md law 27, GEMINI.md law 12, the /ig workflow (.agent/workflows/ig.md).
+- Delivery: ClickUp attachment links did not download in his browser ("they are not downloading in browser some kind of error"). Give him a zip and a ClickUp task with every file attached, and keep every image in the repo (instagram/library/, robot task fetch-library).
+- His part from here: he deletes the old reels and unfollows in small batches every day. Brain and the agents make the posts.
+
 ## 2026-11-05 · Target the world: no Pakistan, no desi
 - His words: "stop please mentioing pk i want to target the world".
 - The rule: his audience is global. Never write Pakistan, Pakistani, PK, desi, Ammi, beta, load-shedding, pakhi, Peshawari, any local slang, or the flag emoji in a headline, label, caption, bio or hashtag. Use the world word: power cut, hand fan, mom, sandals, family wedding.
@@ -21,7 +28,7 @@ Every agent reads this file before /idea, /design and /caption. When he teaches 
   4. Comics: the cartoon character is him (curly black hair, short beard, black t-shirt), from his real photo. Real logos go on screens or objects inside the comic.
   5. The Pascio layouts: picture sum (object + tool = result rows), this vs that, pick one, tier list, meme panels with labels on the left.
   6. The big faded background logos (rule below) stay a LinkedIn thing for now: Pascio's white look stays clean. Card and object logos stay on every Instagram post.
-- First two in this look: "Where your Claude limit goes" (picture sum, 64,887 tokens / 16.4% / about 20x, do-today: claude update then /context) and the "*2023 / *2025 / *2026" comic (him sleeping while Claude Code and Codex run, "merge only on green"). Waiting for his yes.
+- First two in this look: "Where your Claude limit goes" (picture sum, 64,887 tokens / 16.4% / about 20x, do-today: claude update then /context) and the "*2023 / *2025 / *2026" comic (him sleeping while Claude Code and Codex run, "merge only on green"). Approved Nov 5 (now day 1 and day 2 in instagram/library/posts/).
 
 ## 2026-11-05 · Logos on every graphic (a standing rule)
 - His words: "start adding logos, logos get better understanding of posts, some bigger size logos in bg moving, for deepseek use deepseek logo", then "this is actually a rule that you have to follow again and again".
@@ -45,7 +52,7 @@ Every agent reads this file before /idea, /design and /caption. When he teaches 
 ## 2026-11-05 · Instagram and Facebook are on
 - His words: "I am also upload them on the ig and facebook make caption for them too".
 - Facebook is back (it was on hold since Nov 4). Set rules.json caption.facebook.on_hold to false when Mission 03 is applied. Shape: brand/VOICE.md "Facebook shape", with option C: no "DM me BUILD", no price. Plain words, 3 numbered points, end with a question.
-- Instagram is new: `## Instagram` in caption.md. First line under 125 characters, short lines, 3 numbered points, one do-this-today step, a save line, a question, 5 hashtags at the end, no links.
+- Instagram is new: `## Instagram` in caption.md. First line under 125 characters, short lines, 3 numbered points, one do-this-today step, a save line, a question, 5 hashtags at the end, no links. (Replaced for the Instagram lane on Nov 5 by instagram/PLAYBOOK.md: 1 or 2 lines + 2 hashtags. This shape stays only for LinkedIn graphics re-shared to Instagram.)
 - Motion on Instagram and Facebook = MP4, not GIF (1080x1350, H.264, 30 fps, made from the same frames as the GIF).
 
 - Nov 5: Charlie's 10 Claude Code graphics are references r17 to r26 (cards hold the recipe). iceberg, pyramid, versus are approved templates (ref-r21-iceberg, ref-r20-pyramid, ref-r25-versus). The other 7 get built the first time a post needs their shape.
