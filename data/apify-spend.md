@@ -1,8 +1,8 @@
-# Apify spend, 2026-11-05 11:55 UTC (auto-built by npm run spend. Do not edit by hand)
+# Apify spend, 2026-11-05 12:52 UTC (auto-built by npm run spend. Do not edit by hand)
 
-- **This cycle** (2026-11-04 to 2026-12-03): **$0.94 used** of the account's $10 limit. Plan: FREE.
-- **OS budget** (data/apify.json): $2 a month, $0.25 a run. **Left: $1.06.** 
-- 5 runs this cycle, about $0.944 by the run-by-run math below (Apify's own total above is the real one).
+- **This cycle** (2026-11-04 to 2026-12-03): **$0.95 used** of the account's $10 limit. Plan: FREE.
+- **OS budget** (data/apify.json): $2 a month, $0.25 a run. **Left: $1.05.** 
+- 7 runs this cycle, about $0.972 by the run-by-run math below (Apify's own total above is the real one).
 
 ## By actor (most expensive first)
 
@@ -10,14 +10,16 @@
 |---|---|---|---|
 | harvestapi~linkedin-profile-posts | 1 | 250 | $0.500 |
 | harvestapi~linkedin-post-search | 1 | 200 | $0.400 |
-| scrapegeist~instagram-profile-posts-scraper | 1 | 101 | $0.026 |
-| apify~instagram-profile-scraper | 1 | 5 | $0.013 |
+| scrapegeist~instagram-profile-posts-scraper | 2 | 202 | $0.052 |
+| apify~instagram-profile-scraper | 2 | 6 | $0.016 |
 | apidojo~tweet-scraper | 1 | 10 | $0.004 |
 
 ## Every run (Pakistan time, newest first)
 
 | when | actor | started from | status | rows | about | billed events |
 |---|---|---|---|---|---|---|
+| 2026-11-05 17:51 | scrapegeist~instagram-profile-posts-scraper | API | SUCCEEDED | 101 | $0.025 | profile-scraped 1, post-scraped 84, grid-post-scraped 0, post-engagement-scraped 0, post-detail-scraped 0, location-scraped 0 |
+| 2026-11-05 17:51 | apify~instagram-profile-scraper | API | SUCCEEDED | 1 | $0.003 | profile 1, about-account 0 |
 | 2026-11-05 16:53 | scrapegeist~instagram-profile-posts-scraper | API | SUCCEEDED | 101 | $0.026 | profile-scraped 1, post-scraped 88, grid-post-scraped 0, post-engagement-scraped 0, post-detail-scraped 0, location-scraped 0 |
 | 2026-11-05 16:22 | apify~instagram-profile-scraper | API | SUCCEEDED | 5 | $0.013 | profile 5, about-account 0 |
 | 2026-11-04 16:38 | harvestapi~linkedin-profile-posts | API | SUCCEEDED | 250 | $0.500 | post 250, reaction 0, comment 0, no-result 0, apify-actor-start 1 |
@@ -31,10 +33,10 @@ started from: API = the OS scripts (cloud brain or a local npm run), WEB = someo
 | day | usd |
 |---|---|
 | 2026-11-04 | $0.904 |
-| 2026-11-05 | $0.040 |
+| 2026-11-05 | $0.052 |
 
 ## By service (Apify's numbers)
 
 | service | usd | quantity |
 |---|---|---|
-| PAID_ACTORS_PER_EVENT | $0.944 | 0.94364 |
+| PAID_ACTORS_PER_EVENT | $0.956 | 0.9557 |
