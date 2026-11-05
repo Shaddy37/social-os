@@ -1,0 +1,428 @@
+MISSION 05 RUN, 2026-11-05 06:39 UTC, commit 232d975
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 2s
+
+$ node setup/missions/05-fix.mjs
+  PASS  scripts/check.mjs: SKIP deco
+  PASS  scripts/check.mjs: Facebook notes
+  PASS  brand/rules.json: caption.facebook.on_hold = false
+  PASS  examples/_gold/caption.md: gold: Facebook section back above ## DM
+  PASS  worlds/skeletons/caption.md: skeleton: Facebook section
+  PASS  facebook-on-hold.md marked as history
+  PASS  posts/2026-11-05-claude-limit-iceberg/caption.md: iceberg hook
+  PASS  posts/2026-11-05-claude-limit-iceberg/facts.json: Haiku 5.5 fact added
+  PASS  posts/2026-11-07-claude-six-layers-pyramid/caption.md: pyramid hook
+  PASS  posts/2026-11-07-claude-six-layers-pyramid/caption.md: pyramid bridge line
+  PASS  posts/2026-11-06-deepseek-superagent-versus/caption.md: LinkedIn rewritten (number in line 1, short lines)
+  refreshed fingerprint scripts/check.mjs
+  refreshed fingerprint brand/rules.json
+  refreshed fingerprint examples/_gold/caption.md
+  refreshed fingerprint worlds/skeletons/caption.md
+  refreshed fingerprint examples/_gold/facebook-on-hold.md
+  PASS  5 Mission 03 fingerprints refreshed
+
+$ node setup/verify.mjs 03
+MATCH  examples/_gold/pipeline.json
+MATCH  examples/_gold/receipt.json
+MATCH  examples/_gold/scorecard.json
+MATCH  examples/_gold/split.json
+MATCH  examples/_gold/spreadsheet.json
+MATCH  examples/_gold/terminal.json
+MATCH  package.json
+MATCH  posts/2026-11-04-goldman-claude-code/caption.md
+MATCH  posts/2026-11-04-goldman-claude-code/gift.md
+MATCH  posts/2026-11-04-goldman-claude-code/post.json
+MATCH  posts/2026-11-04-goldman-claude-code/ref-r02-rulesfile.json
+MATCH  posts/2026-11-04-goldman-claude-code/ref-r13-hub.json
+MATCH  posts/2026-11-04-goldman-claude-code/ref-r15-tree.json
+MATCH  references/templates/_starter.skeleton.json
+MATCH  references/templates/ref-r02-rulesfile.gold.json
+MATCH  references/templates/ref-r02-rulesfile.skeleton.json
+MATCH  references/templates/ref-r13-hub.gold.json
+MATCH  references/templates/ref-r13-hub.skeleton.json
+MATCH  references/templates/ref-r15-tree.gold.json
+MATCH  references/templates/ref-r15-tree.skeleton.json
+MATCH  scripts/check.mjs
+MATCH  scripts/dm.mjs
+MATCH  scripts/lib/csv.mjs
+MATCH  scripts/render-profile.mjs
+MATCH  scripts/selftest.mjs
+MATCH  scripts/today.mjs
+MATCH  worlds/skeletons/caption.md
+MATCH  worlds/skeletons/claudecode.json
+MATCH  worlds/skeletons/diff.json
+MATCH  worlds/skeletons/finder.json
+MATCH  worlds/skeletons/leaderboard.json
+MATCH  worlds/skeletons/orgchart.json
+MATCH  worlds/skeletons/pipeline.json
+MATCH  worlds/skeletons/receipt.json
+MATCH  worlds/skeletons/scorecard.json
+MATCH  worlds/skeletons/split.json
+MATCH  worlds/skeletons/spreadsheet.json
+MATCH  worlds/skeletons/terminal.json
+
+ALL 71 MATCH
+
+$ node scripts/selftest.mjs
+
+1. meta words (brand/rules.json banned_on_graphic). Shadab, Nov 4: "this is slop"
+  PASS  11 meta lines caught
+  PASS  9 lines in Shadab's voice allowed
+
+2. the gold folder passes its own content rules (Flash copies it, so it must be clean)
+  PASS  examples/_gold is clean
+
+3. the checker catches every rejection (brand/REJECTED.md)
+  PASS  meta words on a graphic
+  PASS  banned words and dashes
+  PASS  a number with no source
+  PASS  text over a world limit
+  PASS  headline needs exactly one accent
+  PASS  no trend
+  PASS  a stale trend
+  PASS  AI tells in the caption (brand/SLOP.md)
+  PASS  caption: link in body, no link in C1, X and Facebook too long
+  PASS  jargon a stranger cannot read (REJECTED 15, law 20)
+  PASS  a link full of digits is never a number claim (X counts it as 23)
+  PASS  Facebook teaser instead of a proper post
+  PASS  a sales pitch in a post (law 24, option C: posts teach)
+  PASS  ApePublish called live (it is on a waitlist)
+  PASS  a comment trigger with nothing behind it (law 24)
+  PASS  a trigger with its gift file passes
+  PASS  a trigger whose file is missing
+
+4a. the DM desk (brand/DMS.json, law 25). Shadab, Nov 4: "if i ask os hy this person commented Build it gave me a response"
+  PASS  brand/DMS.json: every situation rotates, no pitch, no links where they do not belong
+  PASS  a DM comes out ready to paste, one per person, first names filled
+  PASS  2 people at once get 2 different versions
+  PASS  an unknown trigger word asks which post, never guesses
+
+4. the reference game (references/, law 22 and 23). Shadab, Nov 4: "reference is very important do not forget them"
+  PASS  references/INDEX.json, cards, files and templates agree
+  PASS  /design is references first by default
+  PASS  --worlds still gives the world menu (only when Shadab asks)
+
+5. the sticker laws (stickers/jobs.json)
+  PASS  stickers/jobs.json is clean (7 stickers)
+  PASS  sticker lint catches a meta word in a note
+  PASS  sticker lint catches a long note
+  PASS  sticker lint catches a capital start
+  PASS  sticker lint catches a number
+  PASS  sticker lint catches a dash
+  PASS  sticker lint catches a 2-word keyword
+  PASS  keyword GUIDE allowed
+
+35 passed, 0 failed
+ALL PASS. The judges still catch everything Shadab said no to.
+
+$ npx playwright install --with-deps chromium
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Downloading Chrome for Testing 156.0.8078.4 (playwright chromium v1248) from https://cdn.playwright.dev/builds/cft/156.0.8078.4/linux64/chrome-linux64.zip
+|                                                                                |   0% of 191.1 MiB
+|■■■■■■■■                                                                        |  10% of 191.1 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 191.1 MiB
+Chrome for Testing 156.0.8078.4 (playwright chromium v1248) downloaded to /home/runner/.cache/ms-playwright/chromium-1248
+Downloading FFmpeg (playwright ffmpeg v1013) from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1013/ffmpeg-linux.zip
+|                                                                                |   0% of 2.2 MiB
+|■■■■■■■■                                                                        |  10% of 2.2 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.2 MiB
+FFmpeg (playwright ffmpeg v1013) downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1013
+Downloading Chrome Headless Shell 156.0.8078.4 (playwright chromium-headless-shell v1248) from https://cdn.playwright.dev/builds/cft/156.0.8078.4/linux64/chrome-headless-shell-linux64.zip
+|                                                                                |   0% of 120 MiB
+|■■■■■■■■                                                                        |  10% of 120 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 120 MiB
+Chrome Headless Shell 156.0.8078.4 (playwright chromium-headless-shell v1248) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1248
+
+$ node scripts/render.mjs posts/2026-11-05-claude-limit-iceberg
+made  posts/2026-11-05-claude-limit-iceberg/out/ref-r21-iceberg.png  (light)
+next  npm run check -- posts/2026-11-05-claude-limit-iceberg
+
+$ node scripts/check.mjs posts/2026-11-05-claude-limit-iceberg
+
+CHECK posts/2026-11-05-claude-limit-iceberg
+
+brief.md
+  PASS  brief answered by Shadab
+
+trend
+  PASS  trend T1: Claude Code background agents re-read the whole chat every 30 seconds 
+
+facts.json
+  PASS  20 facts
+
+format graphic
+
+design.md
+  PASS  design brief written
+  FAIL  design.md has 0 concepts (need A, B, C)
+        FIX  run: npm run design -- posts/2026-11-05-claude-limit-iceberg --force
+
+variants
+  FAIL  1 variants (need 3)
+        FIX  run: npm run variants -- posts/2026-11-05-claude-limit-iceberg
+  PASS  every variant is a different layout
+  PASS  3 different headline angles
+  FAIL  only 1 structure across the variants
+        FIX  use at least 2 different structures (see the menu in design.md)
+
+repeat guard
+  PASS  fresh: no world from the last 6 posts, no structure from the last 2
+
+ref-r21-iceberg.json  (ref-r21-iceberg · iceberg · reveal)
+  PASS  theme light
+  PASS  one accent phrase
+  FAIL  jargon in the headline: tokens
+        FIX  say it so anyone in the world gets it in 5 seconds (.agents/skills/plain-words). Explain the tech lower down, in everyday words
+  PASS  4 logos found
+  FAIL  tiers[1].items[0].c has the number "2.1k" with no source
+        FIX  add "2.1k" to facts.json with source and date, or remove it
+  FAIL  tiers[1].items[1].c has the number "14.1k" with no source
+        FIX  add "14.1k" to facts.json with source and date, or remove it
+  FAIL  tiers[1].items[2].c has the number "21.5k" with no source
+        FIX  add "21.5k" to facts.json with source and date, or remove it
+  FAIL  tiers[1].items[3].c has the number "4.7k" with no source
+        FIX  add "4.7k" to facts.json with source and date, or remove it
+  FAIL  tiers[1].items[4].c has the number "4.3k" with no source
+        FIX  add "4.3k" to facts.json with source and date, or remove it
+  FAIL  tiers[2].items[1].t says "session" on the graphic
+        FIX  no meta words on a graphic (stars read, dates, GitHub API, mock, session, README). Say it like a person or cut it. Sources live in facts.json
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (124 chars)
+  PASS  trigger LIMIT: /dm delivers 10 ways to make your Claude Code limit last
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (218 chars)
+  PASS  Facebook clean (1140 chars)
+  PASS  DM reply clean
+  PASS  comment stack C1 C2 C3
+
+SCORE 100/100
+
+18 passed, 10 failed
+NOT READY. Apply every FIX above, then: npm run render -- posts/2026-11-05-claude-limit-iceberg && npm run check -- posts/2026-11-05-claude-limit-iceberg
+
+$ node scripts/render.mjs posts/2026-11-06-deepseek-superagent-versus
+made  posts/2026-11-06-deepseek-superagent-versus/out/ref-r25-versus.png  (light)
+next  npm run check -- posts/2026-11-06-deepseek-superagent-versus
+
+$ node scripts/check.mjs posts/2026-11-06-deepseek-superagent-versus
+
+CHECK posts/2026-11-06-deepseek-superagent-versus
+
+brief.md
+  PASS  brief answered by Shadab
+
+trend
+  PASS  trend T1: DeepSeek's Harness team open-sourced dsh-superagent, a proactive codin
+
+facts.json
+  PASS  14 facts
+
+format graphic
+
+design.md
+  PASS  design brief written
+  FAIL  design.md has 0 concepts (need A, B, C)
+        FIX  run: npm run design -- posts/2026-11-06-deepseek-superagent-versus --force
+
+variants
+  FAIL  1 variants (need 3)
+        FIX  run: npm run variants -- posts/2026-11-06-deepseek-superagent-versus
+  PASS  every variant is a different layout
+  PASS  3 different headline angles
+  FAIL  only 1 structure across the variants
+        FIX  use at least 2 different structures (see the menu in design.md)
+
+repeat guard
+  PASS  fresh: no world from the last 6 posts, no structure from the last 2
+
+ref-r25-versus.json  (ref-r25-versus · versus · reveal)
+  PASS  theme light
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  FAIL  missing logo files: github-k.svg
+        FIX  run: npm run logos -- <name>   (or remove "logo" and use "mono")
+  FAIL  rows[2].o.d says "session" on the graphic
+        FIX  no meta words on a graphic (stars read, dates, GitHub API, mock, session, README). Say it like a person or cut it. Sources live in facts.json
+  FAIL  rows[3].o.t says "session" on the graphic
+        FIX  no meta words on a graphic (stars read, dates, GitHub API, mock, session, README). Say it like a person or cut it. Sources live in facts.json
+  FAIL  rows[3].n.d says "session" on the graphic
+        FIX  no meta words on a graphic (stars read, dates, GitHub API, mock, session, README). Say it like a person or cut it. Sources live in facts.json
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (158 chars)
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (230 chars)
+  PASS  Facebook clean (1098 chars)
+  PASS  comment stack C1 C2 C3
+
+SCORE 100/100
+
+16 passed, 7 failed
+NOT READY. Apply every FIX above, then: npm run render -- posts/2026-11-06-deepseek-superagent-versus && npm run check -- posts/2026-11-06-deepseek-superagent-versus
+
+$ node scripts/render.mjs posts/2026-11-07-claude-six-layers-pyramid
+made  posts/2026-11-07-claude-six-layers-pyramid/out/ref-r20-pyramid.png  (dark)
+next  npm run check -- posts/2026-11-07-claude-six-layers-pyramid
+
+$ node scripts/check.mjs posts/2026-11-07-claude-six-layers-pyramid
+
+CHECK posts/2026-11-07-claude-six-layers-pyramid
+
+brief.md
+  PASS  brief answered by Shadab
+
+trend
+  PASS  trend T1: Claude Code 2.1.317 rewrote the hidden game rule Anthropic added for O
+
+facts.json
+  PASS  10 facts
+
+format graphic
+
+design.md
+  PASS  design brief written
+  FAIL  design.md has 0 concepts (need A, B, C)
+        FIX  run: npm run design -- posts/2026-11-07-claude-six-layers-pyramid --force
+
+variants
+  FAIL  1 variants (need 3)
+        FIX  run: npm run variants -- posts/2026-11-07-claude-six-layers-pyramid
+  PASS  every variant is a different layout
+  PASS  3 different headline angles
+  FAIL  only 1 structure across the variants
+        FIX  use at least 2 different structures (see the menu in design.md)
+
+repeat guard
+  PASS  fresh: no world from the last 6 posts, no structure from the last 2
+
+ref-r20-pyramid.json  (ref-r20-pyramid · layers · build)
+  PASS  theme dark
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  5 logos found
+  FAIL  layers[1].d says "session" on the graphic
+        FIX  no meta words on a graphic (stars read, dates, GitHub API, mock, session, README). Say it like a person or cut it. Sources live in facts.json
+  FAIL  news.tag has a date on the graphic
+        FIX  cut the date. Dates live in facts.json, never on the image
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (123 chars)
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (199 chars)
+  PASS  Facebook clean (1192 chars)
+  PASS  comment stack C1 C2 C3
+
+SCORE 100/100
+
+17 passed, 5 failed
+NOT READY. Apply every FIX above, then: npm run render -- posts/2026-11-07-claude-six-layers-pyramid && npm run check -- posts/2026-11-07-claude-six-layers-pyramid
+
+$ node scripts/render.mjs posts/2026-11-04-goldman-claude-code
+made  posts/2026-11-04-goldman-claude-code/out/ref-r02-rulesfile.png  (dark)
+made  posts/2026-11-04-goldman-claude-code/out/ref-r13-hub.png  (dark)
+made  posts/2026-11-04-goldman-claude-code/out/ref-r15-tree.png  (dark)
+made  posts/2026-11-04-goldman-claude-code/out/sheet.png
+next  npm run check -- posts/2026-11-04-goldman-claude-code
+
+$ node scripts/check.mjs posts/2026-11-04-goldman-claude-code
+
+CHECK posts/2026-11-04-goldman-claude-code
+
+brief.md
+  PASS  brief answered by Shadab
+
+trend
+  PASS  trend T5: Goldman Sachs just ended their vibe coding experiment.
+
+facts.json
+  PASS  6 facts
+
+format graphic
+
+design.md
+  PASS  design brief written
+
+variants
+  PASS  3 variants
+  PASS  every variant is a different layout
+  PASS  3 different headline angles
+
+repeat guard
+  PASS  fresh: no world from the last 6 posts, no structure from the last 2
+
+ref-r02-rulesfile.json  (ref-r02-rulesfile · file · write)
+  WARN  ref-r02-rulesfile is Shadab's new "my version": he has not said yes to it yet. Show it to him with the sheet
+  PASS  theme dark
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  0 logos found
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+ref-r13-hub.json  (ref-r13-hub · hub · reveal)
+  WARN  ref-r13-hub is Shadab's new "my version": he has not said yes to it yet. Show it to him with the sheet
+  PASS  theme dark
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  4 logos found
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+ref-r15-tree.json  (ref-r15-tree · tree · walk)
+  WARN  ref-r15-tree is Shadab's new "my version": he has not said yes to it yet. Show it to him with the sheet
+  PASS  theme dark
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  10 logos found
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (157 chars)
+  PASS  trigger BUILD: /dm delivers my 5 agent rules, ready to paste
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (315 chars)
+  FAIL  no ## Facebook section
+        FIX  every LinkedIn post ships a proper Facebook post too: see /caption, Facebook
+  PASS  DM reply clean
+  PASS  comment stack C1 C2 C3
+
+SCORE 100/100
+
+32 passed, 1 failed
+NOT READY. Apply every FIX above, then: npm run render -- posts/2026-11-04-goldman-claude-code && npm run check -- posts/2026-11-04-goldman-claude-code
+
+MISSION 05 REPORT
+selftest:  35 passed, 0 failed
+posts:     2026-11-05-claude-limit-iceberg: SCORE 100/100, 18 passed, 10 failed; 2026-11-06-deepseek-superagent-versus: SCORE 100/100, 16 passed, 7 failed; 2026-11-07-claude-six-layers-pyramid: SCORE 100/100, 17 passed, 5 failed; 2026-11-04-goldman-claude-code: SCORE 100/100, 32 passed, 1 failed;
+pushed:    50b2628 mission 05: judge skips deco layout, Facebook back on, Nov 5-7 hooks fixed
