@@ -1,0 +1,1484 @@
+{
+  "built": "2026-11-05T12:58:58.770Z",
+  "raw": "2026-11-05-instagram-history-me.json",
+  "creators": [
+    {
+      "name": "shadabdoai",
+      "full": "ShadabDoAI",
+      "followers": 67,
+      "bio": "AI Automation Expert | Helping Businesses Eliminate Manual Work with Automations | 200+ Workflows Deployed | Building Smarter Businesses",
+      "stats": {
+        "posts": 100,
+        "from": "2025-10-13",
+        "to": "2026-11-05",
+        "per_week": 1.8,
+        "formats": {
+          "image": 48,
+          "carousel": 36,
+          "reel": 16
+        },
+        "months": {
+          "2026-11": {
+            "posts": 2,
+            "image": 1,
+            "carousel": 0,
+            "reel": 1
+          },
+          "2026-10": {
+            "posts": 10,
+            "image": 9,
+            "carousel": 0,
+            "reel": 1
+          },
+          "2026-09": {
+            "posts": 9,
+            "image": 3,
+            "carousel": 3,
+            "reel": 3
+          },
+          "2026-08": {
+            "posts": 21,
+            "image": 8,
+            "carousel": 5,
+            "reel": 8
+          },
+          "2026-07": {
+            "posts": 17,
+            "image": 8,
+            "carousel": 9,
+            "reel": 0
+          },
+          "2026-06": {
+            "posts": 14,
+            "image": 6,
+            "carousel": 8,
+            "reel": 0
+          },
+          "2026-05": {
+            "posts": 11,
+            "image": 5,
+            "carousel": 6,
+            "reel": 0
+          },
+          "2026-04": {
+            "posts": 11,
+            "image": 7,
+            "carousel": 4,
+            "reel": 0
+          },
+          "2025-10": {
+            "posts": 5,
+            "image": 1,
+            "carousel": 1,
+            "reel": 3
+          }
+        },
+        "chars": 893.5,
+        "lines": 12,
+        "hashtags": 5,
+        "no_hashtags": 17,
+        "emoji": 0,
+        "question_end": 2,
+        "asks": {
+          "LIMIT": 1,
+          "LAYERS": 2,
+          "SKILLS": 7,
+          "AGENTS": 1,
+          "POWER": 1,
+          "AGENT": 2,
+          "STACK": 1,
+          "SHORTCUT": 1,
+          "MAPS": 2,
+          "RESEARCH": 1,
+          "WEBSITE": 1,
+          "CLAUDE": 2,
+          "SOL": 1,
+          "FREE": 2,
+          "PROMPT": 1,
+          "CHEAT": 1,
+          "SAAS": 1,
+          "CODE": 1,
+          "SEO": 1,
+          "MODELS": 1,
+          "CODEX": 1,
+          "ECOM": 1,
+          "SEND": 1,
+          "RICHEI": 1
+        },
+        "with_counts": 12
+      },
+      "posts": [
+        {
+          "n": 1,
+          "date": "2026-11-05T09:53:53.990Z",
+          "format": "image",
+          "hook": "",
+          "caption": "",
+          "url": "https://www.instagram.com/p/DfWwX22iw3V/",
+          "img": "https://scontent-lhr6-2.cdninstagram.com/v/t51.82787-15/890716683_17910625341561314_6433765917910646438_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sDg5NlfMve4Q7kNvwGZ8Dzm&_nc_oc=AdrApkxzxWz4ec4FpkV2ojMN-slC_06d4Tpelydb16iki8TVYyWwd5TYRBfRCwRYu_M&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_gid=mijfk7vMcwrFL0XTSW5Lxw&_nc_ss=70689&oh=00_AQRClhhQp55bmpEs02GHZu8EJKxISxb8CcgU8nmBfEkhKQ&oe=6AF2619A",
+          "likes": 1,
+          "comments": 0,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 2,
+          "date": "2026-11-05T06:00:53.436Z",
+          "format": "reel",
+          "hook": "You typed 1 line. Claude read all this 👇",
+          "caption": "You typed 1 line. Claude read all this 👇\n\nOne dev asked Claude Code to reply \"OK\".\nThat 1-word reply carried 64,887 tokens.\n\nWhat eats your limit:\n1. What rides along with every message: hidden rules, the tool list, your CLAUDE.md, your whole chat\n2. What runs while you wait: status labels every 30 seconds, chat titles, next-message suggestions\n3. Cache misses: about 20x the cost of a hit\n\nOne team lost 16.4% of a week's spend to those status labels. Anthropic just made them about 99% cheaper.\n\nDo this today:\n→ run claude update\n→ type /context and cut the biggest block\n\nComment LIMIT and I'l",
+          "url": "https://www.instagram.com/p/DfWVtPxiMQC/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.71878-15/887604190_2731577677279033_4330431611833041545_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=5MkSGV22or0Q7kNvwGaKEQA&_nc_oc=Adq2vP-ZDw0Fh7DDvpTNiE8wPbDJHAl9-TadEZqZBvzL6QwG5P04KwFLbNRDb3F488c&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=mijfk7vMcwrFL0XTSW5Lxw&_nc_ss=70689&oh=00_AQTz7_2SxGHYXNhyidlOIc8oF-bWK4yI00L1NVKplONqZA&oe=6AF247D8",
+          "likes": 0,
+          "comments": 0,
+          "plays": 4,
+          "asks": [
+            "LIMIT"
+          ]
+        },
+        {
+          "n": 3,
+          "date": "2026-10-12T07:53:29.230Z",
+          "format": "reel",
+          "hook": "They really just gave away the entire farm for $0... burning $20 to $50 every month on AI subscriptions when flagship models are sitting right here for free is ",
+          "caption": "They really just gave away the entire farm for $0... burning $20 to $50 every month on AI subscriptions when flagship models are sitting right here for free is certified madness.\n\nAbsolute insanity. Claude Haiku 5.5 and Sonnet 4.5 just dropped across three new free portals, and StepFun’s massive Step 5 Preview is live right now with an imminent cutoff date.\n\nHere is the exact breakdown (nearest deadline first—grab these before they disappear):\n\n→ 1. OpenCode Zen (Closes ~Oct 15): Running StepFun Step 5 Preview with a massive 1M context window, vision support, and strict zero data retention. Yo",
+          "url": "https://www.instagram.com/p/DeYvg7az0Xc/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/840332793_17906409102561314_7597309323053345458_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0OCXIJ0RMjsQ7kNvwFn3_Ui&_nc_oc=AdqUSbxqdWvLIt1uiLtTKpNjff-JaWrhV-_F90ihtUgHL-c0EOQ4W6Md6P-UP890ibo&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=mijfk7vMcwrFL0XTSW5Lxw&_nc_ss=70689&oh=00_AQSXBLSzDuY7UV9JzWWgiB0Tu3xXRh9ExU3McFjQWtmYJQ&oe=6AF26779",
+          "likes": 0,
+          "comments": 0,
+          "plays": 7,
+          "asks": []
+        },
+        {
+          "n": 4,
+          "date": "2026-10-09T10:05:53.928Z",
+          "format": "image",
+          "hook": "6 layers of building with AI in 2026. Save this before starting your next build. 📌",
+          "caption": "6 layers of building with AI in 2026. Save this before starting your next build. 📌\n\nHere is the truth: writing prompts is only 15% of building with AI. If you want software that actually works and doesn't break every release, you need the complete stack:\n\n1. Foundation Engine: Match fast models (Gemini 2.5 Flash, Llama 4) to small tasks, and heavy reasoning models (Claude 4 Sonnet, GPT-5, DeepSeek R1) to difficult logic.\n2. Context Rules: Write clear AGENTS.md rule files so the model knows your stack, style, and boundaries from day one.\n3. Live Environment: Connect Model Context Protocol (MCP",
+          "url": "https://www.instagram.com/p/DeRQSHXgrsA/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/843299401_17905943460561314_252367388878737177_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0eP6Wb1WhSwQ7kNvwFPMIMD&_nc_oc=AdrJDDqL1bcX_H0Fp-F65GU5o4F5uamGsnC6gyrf9RiHBSUJ4dZASVhr9EWC4KDQJ1U&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=mijfk7vMcwrFL0XTSW5Lxw&_nc_ss=70689&oh=00_AQQRKOaEkc2gMkxEhQ9cQooKuMtwCc4fCHXd2-pxvgZFpQ&oe=6AF25588",
+          "likes": 0,
+          "comments": 0,
+          "plays": null,
+          "asks": [
+            "LAYERS"
+          ]
+        },
+        {
+          "n": 5,
+          "date": "2026-10-08T05:38:51.387Z",
+          "format": "image",
+          "hook": "You don't need a $2,000 ghostwriter to grow on LinkedIn.",
+          "caption": "You don't need a $2,000 ghostwriter to grow on LinkedIn.\n\nYou just need Claude loaded with the right skill files.\n\nHere are the 12 free skills you can add right now:\n\n• /post-writer: 20 proven hook formulas\n• /comment-drafter: High-value comments in seconds\n• /reply-handler: Never let hot conversations go cold\n• /humanizer: Removes AI tells and robotic phrases\n• /hook-extractor: Reverse-engineers any viral post\n• /content-planner: Complete 7-day content plan\n• /post-audit: Catches algorithm traps before you post\n• /profile-optimizer: Turns visitors into inbound leads\n• /repurposer: Turns short",
+          "url": "https://www.instagram.com/p/DeOM7XRAv_7/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/836458504_17905785042561314_7157556946920691857_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=j6aPzSnhSX4Q7kNvwEDqZQe&_nc_oc=AdrNcbT3pLF5NnkJ85ao9NtD3i7LTgA1hGN2HFWTMjOmfBoS2ivuNwPZ5jmEVc4mYPc&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=mijfk7vMcwrFL0XTSW5Lxw&_nc_ss=70689&oh=00_AQR_j5wJSDctbjP-sfoXjEd96T0TamUlPgxkdAt6Rlkqnw&oe=6AF236E5",
+          "likes": 0,
+          "comments": 0,
+          "plays": null,
+          "asks": [
+            "SKILLS"
+          ]
+        },
+        {
+          "n": 6,
+          "date": "2026-10-07T13:48:33.175Z",
+          "format": "image",
+          "hook": "Why 90% of AI setups fail: you are only using the top layer. 🎯",
+          "caption": "Why 90% of AI setups fail: you are only using the top layer. 🎯\n\nMost people open a chat window, type a prompt, get generic results, and quit.\n\nThey think the AI is broken.\n\nIn reality, chat is just Layer 3.\n\nTo make AI actually save you 15+ hours a week, you need all 3 layers:\n\n1️⃣ The Core: Business Logic & Data\nClean data, standard operating steps, clear output definitions, and human sign-off rules. Without this, no prompt works.\n\n2️⃣ The Bridge: Tool Integration & Context\nMCP connectors, project rule files (.md), API webhooks, local memory, and guardrails. This gives AI real access to your",
+          "url": "https://www.instagram.com/p/DeMgLIfAj0i/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/839044218_17905691061561314_2367345077341103119_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Dh-6zSz0-SgQ7kNvwHsKk6M&_nc_oc=Adqs1MCgeQ9RVQl2Pin4WfTAjhRaRAukwd7rbwmVLrFAxmEeLFGoDVoTLM08LjO6UOE&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=mijfk7vMcwrFL0XTSW5Lxw&_nc_ss=70689&oh=00_AQQ1_LrVncQgdOlSWAoP3IMd1jIWujZmko39LrOofEdYLQ&oe=6AF23711",
+          "likes": 0,
+          "comments": 0,
+          "plays": null,
+          "asks": [
+            "LAYERS"
+          ]
+        },
+        {
+          "n": 7,
+          "date": "2026-10-06T13:52:11.324Z",
+          "format": "image",
+          "hook": "I used to waste at least an hour every single day being a human copy-paste machine.",
+          "caption": "I used to waste at least an hour every single day being a human copy-paste machine.\n\nI would copy my code, switch browser tabs, paste it into Claude, copy my database tables, paste that in, and then repeat the whole cycle whenever something broke.\n\nIf you use Claude Desktop, you don't have to do that anymore.\n\nAnthropic built something called MCP (Model Context Protocol). All it does is give Claude direct access to your local folders, GitHub, and database.\n\nYou don't need 30 tools. Just starting with your local files and GitHub completely changes how you work.\n\nI put together a simple 5-step v",
+          "url": "https://www.instagram.com/p/DeJ7y4xkzYO/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/836195972_17905523853561314_4948104925720324000_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LwLE4L7IqrkQ7kNvwGE0WxU&_nc_oc=AdrSpkbcNHypyNs8ZX2F4BXGvJxeksX3_u-JpiktloF8M5AuBsPFt9efFIMmp1z7HhE&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=mijfk7vMcwrFL0XTSW5Lxw&_nc_ss=70689&oh=00_AQR7SHJJb_3W789N5T8EMatx0l5BPPHdBeKJmr8T2ryMxQ&oe=6AF2405B",
+          "likes": 0,
+          "comments": 0,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 8,
+          "date": "2026-10-06T08:03:38.733Z",
+          "format": "image",
+          "hook": "I used to hoard AI bookmark threads like crazy.",
+          "caption": "I used to hoard AI bookmark threads like crazy.\n\nEvery day: \"10 tools that will change your life.\"\nI saved hundreds of them. Felt productive.\n\nHonestly? I wasn't building a single thing. Just overwhelmed by noise.\n\nThe turning point for me was unfollowing all the hype accounts and sticking to just 8 real builders who explain how things actually work, without the confusing tech jargon.\n\nI made this visual wheel so you don't have to waste months sifting through the fluff like I did.\n\nSave the picture, pick 1 or 2 of these builders, and try their stuff on your daily work.\n\nWho is the one person o",
+          "url": "https://www.instagram.com/p/DeJT6FKE5Qw/",
+          "img": "https://scontent-lhr6-2.cdninstagram.com/v/t51.82787-15/833935812_17905520772561314_6408795414178166712_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=liMWDLpFeRkQ7kNvwGCxdM3&_nc_oc=AdrbzuAiqphHvP0g02HJqjG43-sNf91biIpZyN4Rss66WRMzXWWoMK1k48KjRb9kyao&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_gid=mijfk7vMcwrFL0XTSW5Lxw&_nc_ss=70689&oh=00_AQSd4HyUX9oLsezZW8KQ2tOxN_RXQkZKD0zlpPTwaF50GQ&oe=6AF254D2",
+          "likes": 0,
+          "comments": 0,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 9,
+          "date": "2026-10-04T07:03:33.970Z",
+          "format": "image",
+          "hook": "Prompt engineering gets you a toy. Agent architecture gets you a business. ⚡️",
+          "caption": "Prompt engineering gets you a toy. Agent architecture gets you a business. ⚡️\n\nHere are the 20 production terms you need to know to build AI agents that actually work in the real world:\n\n1. Context Caching (cuts API bills by 90%)\n2. Model Cascading (routes easy tasks to cheap models)\n3. Subagent Fanout (parallel worker orchestration)\n4. MCP Transport (the open standard for AI tools)\n5. ReAct Trajectory (Reason + Act + Observe loops)\n6. Tool Backpressure (stopping runaway error loops)\n7. Deterministic Guardrails (hardcoded safety checks)\n8. Dual Agent Memory (semantic facts vs episodic history)",
+          "url": "https://www.instagram.com/p/DeEDcS8goHV/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/830695246_17905220343561314_8652654458678609024_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4xwmCm8jAIwQ7kNvwE9s9f9&_nc_oc=Adq7y_spf2KL08025816dyhZzKh8kAKfSYjctz4D4bjL7THhUePID-jlfKw-brOQt4Y&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=mijfk7vMcwrFL0XTSW5Lxw&_nc_ss=70689&oh=00_AQRm8bUctjqDucO21MYKYJmuT6hfYMj4y8ra3ea9B_SqIA&oe=6AF259D6",
+          "likes": 1,
+          "comments": 0,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 10,
+          "date": "2026-10-04T05:32:24.743Z",
+          "format": "image",
+          "hook": "Most people use Claude for 6 months and never make it past Day 1 👇",
+          "caption": "Most people use Claude for 6 months and never make it past Day 1 👇\n\nThey open a blank chat, ask a question, and close the tab.\n\nIf I had to learn Claude from scratch today, this is the 7-day concentric roadmap I would follow:\n\n✦ Day 1: Basics (Chat, ask questions, brainstorm)\n✦ Day 2: Prompts (Role, constraints, 2 examples, format)\n✦ Day 3: Context (File uploads, document cross-referencing)\n✦ Day 4: Projects (Custom instructions, persistent memory)\n✦ Day 5: Create (Artifacts, code, interactive prototypes)\n✦ Day 6: Research (Deep synthesis, citations, task breakdown)\n✦ Day 7: Systems (Custom S",
+          "url": "https://www.instagram.com/p/DeD5AqnAsL1/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/830434154_17905208466561314_6999764495236550739_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1qykbrDoX2wQ7kNvwHDkb7M&_nc_oc=AdpW2LJpM4Lg_YTTyMsWfWtBWlFoJo8jeDoANPoWYN9d5so6rjaEgnqELxUE44-E6RQ&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=mijfk7vMcwrFL0XTSW5Lxw&_nc_ss=70689&oh=00_AQS0nPiuMpGcGZ6b3Nhl3Fi2j9dNkXd2Bf0fA01_Rd5eDw&oe=6AF2351A",
+          "likes": 0,
+          "comments": 0,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 11,
+          "date": "2026-10-03T07:04:03.946Z",
+          "format": "image",
+          "hook": "Most people treat Claude like a glorified Google search.",
+          "caption": "Most people treat Claude like a glorified Google search.\n\nThey type a prompt.\nRead the answer in 3 seconds.\nClose the tab.\n\nThat is Level 1. And it uses maybe 5% of what Claude can actually do.\n\nThe real leverage happens when you move from user to systems architect:\n\n✦ Level 1: The Amateur (Quick search & one-off answers)\n✦ Level 2: The Regular (Projects + master role memory)\n✦ Level 3: The Integrator (Live MCP connectors to Gmail, Drive, Slack, Notion)\n✦ Level 4: The Operator (Automating repeating multi-step workflows)\n✦ Level 5: The Builder (Claude Code in terminal shipping internal tools)\n✦",
+          "url": "https://www.instagram.com/p/DeBetFIgo7V/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/829122919_17905062186561314_8774565369806107097_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=llt-jcRObukQ7kNvwGH-txO&_nc_oc=AdrhLsIE5ewWvZKqdvy7strwXX71hnxviokEl6j689U9Dk36uUCSOntDjlAGEEDcV0w&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=mijfk7vMcwrFL0XTSW5Lxw&_nc_ss=70689&oh=00_AQQ-hoq-XVvn3ye1EMeIeG26hzUoOCQV1Fzu_-hY_H8VyA&oe=6AF2378E",
+          "likes": 1,
+          "comments": 0,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 12,
+          "date": "2026-10-03T05:39:16.725Z",
+          "format": "image",
+          "hook": "14 High-Income AI Services To Sell in 2026.",
+          "caption": "14 High-Income AI Services To Sell in 2026.\n\nMost people use AI like a toy for basic search questions.\n\nMeanwhile, solo founders and freelancers are using the exact same tools to run high-margin businesses:\n\n 01. AI Writing Services: ChatGPT, Claude, Jasper\n 02. Paid Ads Management: Google Ads, Meta, AdCreative.ai\n 03. AI App Prototyping: Lovable, Bolt.new, Cursor\n 04. AI Web Design: Framer AI, Webflow, Wix Studio\n 05. Sales Automation: HubSpot, Salesforce, Clay\n 06. Digital Asset Creation: Midjourney, Adobe Firefly, Canva\n 07. AI Photo Retouching: Photoshop, Canva Magic, Luminar Neo\n 08. AI D",
+          "url": "https://www.instagram.com/p/DeBVAFOAj15/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/831958722_17905053534561314_4278907261440448030_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Hj0ll5yzVbQQ7kNvwGzIwqC&_nc_oc=AdrzM1U5g-6rUvH7nH9WM_QjN78PsTbk5lVUr1mm8hfo4NBOy01MC9kkJ1YXKkNp-aU&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=mijfk7vMcwrFL0XTSW5Lxw&_nc_ss=70689&oh=00_AQTGvOvKUoYLHCe3jLJeGFJc_m7ORPhcA75uNDCzYUrPaQ&oe=6AF24452",
+          "likes": 0,
+          "comments": 0,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 13,
+          "date": "2026-09-28T10:43:58.031Z",
+          "format": "reel",
+          "hook": "Typing \"build me a modern, clean website\" into Claude or Opus and expecting elite UI in 2026 is certified madness.",
+          "caption": "Typing \"build me a modern, clean website\" into Claude or Opus and expecting elite UI in 2026 is certified madness.\n\nHOLY SHIT. Even the smartest models like Opus 5.5 can't read your mind. If you feed AI vague, zero-context prompts, you get 2018 corporate slop with boring cards and ugly spacing. But the second you feed your agent elite visual and motion references, it codes like a $200k design engineer.\n\nHere are 4 insane reference vaults you need to feed your AI before you build:\n\n→ 1. Modulify (modulify.ai/templates): Production-ready component layouts and structured UI blocks you can feed st",
+          "url": "https://www.instagram.com/p/Dd0_5T7TL4h/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/825323195_17904321954561314_948505962138799878_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=yayW6Rh0E2wQ7kNvwFZtx8D&_nc_oc=AdpE7XHBbSjOaT_nba2JAjpqhIkelTFq09vYIglCd48pFexFFeVOz8LUyA0GCeOqUp0&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=6ZTuhEsFSpnvwRcmZpV29A&_nc_ss=70689&oh=00_AQR1S9kvWaRTXI7toqCoAC_U--QCVkDzH-K13xj9a2j_yg&oe=6AF2338C",
+          "likes": null,
+          "comments": null,
+          "plays": 4,
+          "asks": []
+        },
+        {
+          "n": 14,
+          "date": "2026-09-28T08:35:03.662Z",
+          "format": "image",
+          "hook": "120 ChatGPT prompts to make m0ney with AI.",
+          "caption": "120 ChatGPT prompts to make m0ney with AI.\n\nMost people use AI like a toy. \nThe top 1% use it to build automated income streams, digital products, and B2B services.\n\nI spent months curating 120 battle-tested prompts across 5 monetization categories:\n1. High-Ticket AI Client Services & Consulting\n2. Digital Assets & Micro-Product Creation\n3. Inbound Signal Prospecting & Lead Gen\n4. Programmatic Content & Distribution Engines\n5. Operations & Workflow Optimization\n\nComment \"120\" and my automation will send you the complete Notion database directly to your DMs! 🚀\n\n.\n.\n#chatgpt #ai #artificialinte",
+          "url": "https://www.instagram.com/p/Dd0xJLKgmbg/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/825323190_17904311046561314_2753064108685075526_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=oCE66e_IfL0Q7kNvwGI5BAe&_nc_oc=Adqflubt9z0IPnELH6e_Mfd1WMn9wtNEBAozvehcXAOfn-uMYbKJuTquM_X1Vq7RXkI&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=6ZTuhEsFSpnvwRcmZpV29A&_nc_ss=70689&oh=00_AQQwPD2jms2II5Ti1EBChH6ARedg9UyEVMWNnKnEet5AbA&oe=6AF23662",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 15,
+          "date": "2026-09-27T06:25:02.464Z",
+          "format": "reel",
+          "hook": "15 seconds to answer a lead vs 8 hours.",
+          "caption": "15 seconds to answer a lead vs 8 hours.\n\nThat single gap decides who wins your market in 2026.\n\nLook at the master blue gear in the center of this infographic:\n\nMost CEOs still think scaling revenue requires adding layers of payroll:\nMore coordinators.\nMore middle managers.\nMore administrative burn.\n\nMeanwhile, their margins shrink, their calendar fills with internal updates, and their response times slow down.\n\nThe most profitable companies are taking the opposite path.\n\nThey deploy autonomous AI agents across 4 core operational engines:\n\n✦ 1. THE REVENUE MACHINE: 24/7 lead capture, 15-second",
+          "url": "https://www.instagram.com/p/Ddx9eATiEMP/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.71878-15/825276706_1047290238303691_6602468247419897767_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=jYmq2Pmf3Z8Q7kNvwFKdPyD&_nc_oc=AdogCDwL48Zsxp07s_oAoxA12alDxix6ZF56oU9MYvkexdq4MTkBjuK5McqNTwq6wOQ&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=6ZTuhEsFSpnvwRcmZpV29A&_nc_ss=70689&oh=00_AQTL4ghyQBg7MQWHgCCp4_6fnoto-JxUVJHwPfxMpAebZw&oe=6AF23918",
+          "likes": null,
+          "comments": null,
+          "plays": 17,
+          "asks": [
+            "AGENTS"
+          ]
+        },
+        {
+          "n": 16,
+          "date": "2026-09-14T06:59:49.901Z",
+          "format": "image",
+          "hook": "Do not blame Claude for lazy code.",
+          "caption": "Do not blame Claude for lazy code.\nBlame how you structure the prompt:\n\nSame Claude Sonnet 5 (or frontier Claude Fable 5.1).\nSame codebase.\nThe only variable was structure.\n\nEven with Claude Fable 5.1 now live, 80% of engineers still treat frontier models like search bars, then wonder why they hallucinate imports or emit lazy diffs.\n\nClaude behaves like an optimizing compiler. It takes natural language, active context, and hard constraints to produce deterministic code.\n\nWhen you structure inputs the way Anthropic trained Claude to parse them, first-run accuracy jumps immediately.\n\nHere is the",
+          "url": "https://www.instagram.com/p/DdQjHcaCBan/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/806366161_17902187904561314_7081145079214214390_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ChfNIJQ6X0YQ7kNvwEu0_ib&_nc_oc=AdrcSEp9YXyCfu4JE6Atph31aSej7SofPxKcPHh6tNJcT18INp6iZsifpFZkABUtmg8&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=6ZTuhEsFSpnvwRcmZpV29A&_nc_ss=70689&oh=00_AQSphPWm41bLFRaAQl64eqBIs-QrwTRNzerxq5b6LBF3CQ&oe=6AF23A68",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 17,
+          "date": "2026-09-10T06:07:22.750Z",
+          "format": "image",
+          "hook": "Stop letting Claude Code write code on an empty prompt.",
+          "caption": "Stop letting Claude Code write code on an empty prompt.\n\nThe #1 reason AI coding agents generate 1,000 lines of spaghetti isn't model failure. It's letting the agent write code before scoping the project.\n\nHere are the 3 open-source Claude skills I run before touching a single line:\n\n1. Matt Pocock's /skills (@mattpocock)\nRun: /grill-me\nForces Claude into ruthless interrogation mode. It fires 5+ hard questions about scope, state boundaries, and trade-offs before generating your project CONTEXT.md.\n\n2. Andrej Karpathy's CLAUDE.md (@karpathy)\nZero install needed. A single Markdown file enforcing",
+          "url": "https://www.instagram.com/p/DdGJ7xSiyT7/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/803050047_17901566409561314_1310186550278145137_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZV3XYy2NQyYQ7kNvwHkHxTF&_nc_oc=AdqKG1VhwGxtH-Ug9O46BhHjoM33bRq1czUuV7CTrFpPJy4ozqYsmdpcGIjdYDHSZgE&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=6ZTuhEsFSpnvwRcmZpV29A&_nc_ss=70689&oh=00_AQREg4-sy23OIsoY13iRL67hYraAI5vhWyU7LaVnt79uSw&oe=6AF23643",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "SKILLS"
+          ]
+        },
+        {
+          "n": 18,
+          "date": "2026-09-05T07:36:48.665Z",
+          "format": "reel",
+          "hook": "HOLY SHIT... if you build or run AI agents, Nous Research just handed you the ultimate cheat code.",
+          "caption": "HOLY SHIT... if you build or run AI agents, Nous Research just handed you the ultimate cheat code.\n\nWTF. Writing custom tools and manual function-calling schemas for autonomous agents in 2026 is officially a waste of time.\n\nNous Research just made the Hermes Agent Skills Hub 100% free and publicly accessible—and it is an absolute goldmine.\n\n→ 90,000+ Community Skills: A massive catalog of battle-tested agent actions and workflows ready to plug directly into your agent setup\n\n→ 50+ Built-in Native Skills: Instant out-of-the-box execution for terminal control, web scraping, code interpreters, an",
+          "url": "https://www.instagram.com/p/Dc5cMagTPbM/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/794327933_17900806782561314_7443126481173499162_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HGxCAv9pIKsQ7kNvwGPpvol&_nc_oc=AdqqwrgWPZozvEGzg0E-RFynZ70wUeBDPLKJRrh-5-UVevKB-cuwG6pWpIXknVwcWPI&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=6ZTuhEsFSpnvwRcmZpV29A&_nc_ss=70689&oh=00_AQQ5RRkQIWwlNeQmziD4e9a7UpmzHsxzMr0dbwRcTUA4tg&oe=6AF237F8",
+          "likes": null,
+          "comments": null,
+          "plays": 6,
+          "asks": []
+        },
+        {
+          "n": 19,
+          "date": "2026-09-04T09:56:42.241Z",
+          "format": "carousel",
+          "hook": "Have you ever felt someone playing politics on you at work?",
+          "caption": "Have you ever felt someone playing politics on you at work?\n\nMost people think Robert Greene's books (The 48 Laws of Power, The 33 Strategies of War, The Laws of Human Nature) are about manipulation.\n\nThey are not.\nThey are about self-defense.\n\nIn any business, you aren't just dealing with code, spreadsheets, or logic. You are dealing with human ego, territory, and hidden incentives. If you don't know the rules of the room, you become collateral damage.\n\nSo I spent the weekend turning all of Robert Greene's masterworks into a free Claude skill called /greene.\n\nWhenever you face a tense situati",
+          "url": "https://www.instagram.com/p/Dc3HaJUAqxr/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/793141641_17900668668561314_892221023285352068_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=MDOfSpHNGfAQ7kNvwFROhoq&_nc_oc=AdpHpmRXr0o2V1JyMO9yemNtgx4Q9RMg3_gTPiniBbXsNqavzrBCxxKs1VOlJiqxMnA&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=6ZTuhEsFSpnvwRcmZpV29A&_nc_ss=70689&oh=00_AQSHXZ6OhL7KXsQ0nRm1-sw29-jH8g5plgCOJ7SSR9J3SQ&oe=6AF23B8F",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "POWER"
+          ]
+        },
+        {
+          "n": 20,
+          "date": "2026-09-02T11:43:22.270Z",
+          "format": "carousel",
+          "hook": "Most companies still use AI as a single-prompt chatbot.",
+          "caption": "Most companies still use AI as a single-prompt chatbot.\n\nThe top 1% of engineers are building autonomous multi-agent operating systems that replace 40-hour human workflows.\n\nHere is the exact 5-layer architecture powering 2026 production agent teams:\n\n↳ Layer 1: The Multi-Model Routing Brain\nNever rely on one LLM. Dynamic routers send multi-file code tasks to Claude 4.5 Sonnet, theorem planning to GPT-5.6, 500k-line context to Gemini 3 Pro, and parallel search to DeepSeek R3.\n\n↳ Layer 2: The MCP Mesh (Model Context Protocol)\nHardcoded custom API wrappers are dead. MCP provides an open standard",
+          "url": "https://www.instagram.com/p/DcyKBpigo_i/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/791096354_17900390340561314_4225244771910779014_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=bFlGeot6rKAQ7kNvwEgZOLb&_nc_oc=AdoTKC-WC9yw2ayew4jpeUzzIXIaTFz94YJgRTsWoCatS3kyEymUWgme0dfDim6x8Ks&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=6ZTuhEsFSpnvwRcmZpV29A&_nc_ss=70689&oh=00_AQRTz6QGhsPfuoRZ-ryfsDy7ngZwlBLi15uCsEVlR1p09A&oe=6AF25EA3",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "AGENT"
+          ]
+        },
+        {
+          "n": 21,
+          "date": "2026-09-01T12:17:03.444Z",
+          "format": "carousel",
+          "hook": "Most businesses spend $10,000+ every single month paying humans to do manual tasks that AI can handle in 4 seconds for pennies.",
+          "caption": "Most businesses spend $10,000+ every single month paying humans to do manual tasks that AI can handle in 4 seconds for pennies.\n\nHere are the 4 autonomous AI systems that run 24/7 in the background so your business grows while you sleep:\n\n1. Second Brain OS\n• Replaces: Scattered notes, lost context, and forgotten tasks\n• How it works: Ingests all team chats, client docs, and meeting transcripts into a persistent vector memory graph\n• The outcome: Your AI agent remembers every past interaction and acts on exact historical data\n\n2. AI Cold Calling Agent\n• Replaces: Manual dialing, repetitive out",
+          "url": "https://www.instagram.com/p/DcvpFf9ggqq/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/791974241_17900258208561314_8776699143556453332_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=asN-b04vEfoQ7kNvwFtwB0n&_nc_oc=AdqdklUduuppxl0cRzqsIN0-emLbZc2Civ9iS_ISXsMr3djgnSrS0-fgI_xY2OxxZHI&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=6ZTuhEsFSpnvwRcmZpV29A&_nc_ss=70689&oh=00_AQTHUsAce12PN3p-Rj6QBFwDdRSMRhnAhTChepLlyHS-6Q&oe=6AF267DB",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 22,
+          "date": "2026-08-31T10:52:26.046Z",
+          "format": "carousel",
+          "hook": "I tested 100+ AI tools over the last 3 years.",
+          "caption": "I tested 100+ AI tools over the last 3 years.\n\nMost are toy wrappers that break under real workloads.\n\nHere are the 16 exact tools I rely on every single day to run my business, engineer autonomous agents, and publish content on autopilot:\n\n1. THE ENGINE (Execution)\n• Claude Code: Terminal agentic engineering and autonomous systems\n• n8n: Complex logic flows, self-hosted webhooks, and background syncs\n• Cursor: Full-stack codebase context and rapid shipping\n• Lovable: Idea-to-app prototyping and instant landing pages\n\n2. CONTENT (Media & Production)\n• Claude 3.7: Architecture blueprints, deep ",
+          "url": "https://www.instagram.com/p/Dcs6m0ygnUz/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/791820047_17900104962561314_1142799740618591856_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=g59_jXp65L8Q7kNvwEz5Pst&_nc_oc=AdoUYbqNazVLphy9sGBKRyl12t-3YhpqgmTjKiPCHtGzv_SdKIQbs-bmUKRDXpxwfLg&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=6ZTuhEsFSpnvwRcmZpV29A&_nc_ss=70689&oh=00_AQQEDGO_cKh7aAI7FUQkzoVBpnmxbABlIBdveXAr1L9d0Q&oe=6AF25E7D",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STACK"
+          ]
+        },
+        {
+          "n": 23,
+          "date": "2026-08-30T06:31:50.109Z",
+          "format": "image",
+          "hook": "Claude has six levels. Most people only ever touch two.",
+          "caption": "Claude has six levels. Most people only ever touch two.\n\nSave this before your next session 📌\n\n✦ 01. WHERE YOU OPEN IT\n\nBrowser at claude.ai, nothing to install\n\nChrome, reads the tab you are on\n\nMobile, same account and chats\n\nDesktop, the only door that reaches your real files\n\n✦ 02. WHICH BRAIN YOU PICK\n\nHaiku, fast and light\n\nSonnet, the daily driver\n\nOpus 5, judgment and messy tasks\n\nFable 5, genuinely difficult work\n\nMythos, select organisations only\n\n✦ 03. HOW HARD IT THINKS\n\nLow for cleanup, medium for drafting, high is the default, max when the task deserves the wait\n\nThe trap: more ",
+          "url": "https://www.instagram.com/p/Dcp3_RCCGN-/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/788684738_17899922247561314_5422808650525797924_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8oNQ-uilVnUQ7kNvwHAU9bD&_nc_oc=AdpwL-Kgd6bBj0UpzC_koEeRCRW0c7yjJpri3xILcVdckg_qFvD-d3oJql6_gggezVU&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=6ZTuhEsFSpnvwRcmZpV29A&_nc_ss=70689&oh=00_AQQfJhL8K4BhdwblDcoouuY3bVA65Jd-ueukjjUVSaXF0g&oe=6AF239A5",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 24,
+          "date": "2026-08-29T12:46:53.747Z",
+          "format": "reel",
+          "hook": "This is getting completely out of hand... someone just cloned Grok Bot and made the entire autonomous desktop engine 100% FREE.",
+          "caption": "This is getting completely out of hand... someone just cloned Grok Bot and made the entire autonomous desktop engine 100% FREE.\n\nCopilotKit just open-sourced OpenBot—a full-scale autonomous computer-use agent framework that browses the web, controls your desktop, and executes complex tasks directly on your machine.\n\n→ 100% free, open-source alternative to Grok Bot and proprietary computer-use tools without the $30/month paywall\n\n→ Autonomous OS & browser control: clicks UI elements, navigates live web pages, edits files, and runs terminal commands\n\n→ Native Model Context Protocol (MCP) integra",
+          "url": "https://www.instagram.com/p/Dcn-HatCL7N/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.71878-15/787935339_1972467036765745_5074136082152943494_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=j-n9m1zV6u8Q7kNvwHC6TqJ&_nc_oc=AdoHyuBE2esCoyVivjAb3kHyKwU9z4Z44d1xiWcGrrD3Cth3UVKNhXs_go_-9FIqxKg&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=6ZTuhEsFSpnvwRcmZpV29A&_nc_ss=70689&oh=00_AQSXq8IgjeUt3ri3q8NfBoisNF7JXI6CrkCDLi9uqCQLhw&oe=6AF23956",
+          "likes": null,
+          "comments": null,
+          "plays": 22,
+          "asks": []
+        },
+        {
+          "n": 25,
+          "date": "2026-08-27T10:30:33.600Z",
+          "format": "reel",
+          "hook": "Holy shit... developers have literally pooled over 940,000+ GitHub stars just to help you stop paying for software subscriptions.",
+          "caption": "Holy shit... developers have literally pooled over 940,000+ GitHub stars just to help you stop paying for software subscriptions.\n\nHere are 5 legendary open-source master repositories that will save you thousands of dollars every single year:\n\n→ 1. public-apis (470k ⭐): Stop paying for weather, geocoding, currency, and AI image APIs—curates hundreds of free public endpoints with zero credit cards required\n\n→ 2. awesome-selfhosted (315k ⭐): Stop renting proprietary SaaS tools—a massive catalog of self-hosted alternatives you can deploy on your own server for free\n\n→ 3. free-for-dev (135k ⭐): St",
+          "url": "https://www.instagram.com/p/Dcik7HTiVJ-/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.71878-15/787567274_2590609164703326_2025407342590638139_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=cwzZDvceN4UQ7kNvwE-QBZD&_nc_oc=AdoM1-sL-R1QLh6L7auN4HSah3kQLa0avFPA-VxdYqb4xWvA1Xln9x6f3pcefQlQ1iU&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=F87sICxTEqaSok_wl_Z4qg&_nc_ss=70689&oh=00_AQQWnz_Q_FzY50iZJzFucvLWc9twcFwRFwESw_lu5eYwgQ&oe=6AF2420D",
+          "likes": null,
+          "comments": null,
+          "plays": 25,
+          "asks": []
+        },
+        {
+          "n": 26,
+          "date": "2026-08-26T09:11:09.615Z",
+          "format": "reel",
+          "hook": "Stop typing conversational essays to Claude. 🛑",
+          "caption": "Stop typing conversational essays to Claude. 🛑\n\nIf you want senior engineer quality outputs, you need to use execution shortcuts.\n\nHere are 5 of the most powerful shortcuts from the 29-shortcut cheat sheet:\n\n1. /CHAIN OF THOUGHT — Triggers deep step-by-step reasoning scratchpad.\n2. /DEV MODE — Forces defensive, modular, senior staff engineering logic.\n3. /FORMAT AS [JSON] — Locks deterministic data output with zero AI conversational filler.\n4. /REFLECTIVE MODE — Forces Claude to critique its own code before responding.\n5. /FIRST PRINCIPLES — Deconstructs complex problems to ground axioms.\n\nSa",
+          "url": "https://www.instagram.com/p/Dcf3CsrCL9v/",
+          "img": "https://scontent-lhr6-2.cdninstagram.com/v/t51.71878-15/785943955_1084269754099218_8876476780122702760_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=vOXCtaloTAEQ7kNvwGiQPrV&_nc_oc=AdoW1-re0_wZXd5GIdPghbhZxQ9XrN1S93ddu0lcz_cGLp2CwVJHopmHQBVzZG-HDO4&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_gid=F87sICxTEqaSok_wl_Z4qg&_nc_ss=70689&oh=00_AQTHmcxr7RcVl-c18MJrEQsFkBIxURxnXMlwvSJViDZjJw&oe=6AF256B4",
+          "likes": null,
+          "comments": null,
+          "plays": 26,
+          "asks": [
+            "SHORTCUT"
+          ]
+        },
+        {
+          "n": 27,
+          "date": "2026-08-23T08:56:56.671Z",
+          "format": "carousel",
+          "hook": "Most people spend 4 hours a day manually Googling businesses and sending cold emails that get deleted in 3 seconds.",
+          "caption": "Most people spend 4 hours a day manually Googling businesses and sending cold emails that get deleted in 3 seconds.\n\nI do it in 90 seconds using Claude + Google Maps.\n\nHere is the exact 3-stage loop that books $1,500/mo AI clients:\n\n📍 STAGE 1: Automated Google Maps Extraction\nInstead of browsing manually, extract 50 local businesses (dentists, roofers, MedSpas) with their website, review count, and phone in 45 seconds.\n\n🔍 STAGE 2: The Claude 60-Second Conversion Audit\nFeed their homepage into Claude. Claude instantly diagnoses 3 glaring leaks:\n↳ Missed after-hours inquiries (no instant AI SM",
+          "url": "https://www.instagram.com/p/DcYHB9DAnSf/",
+          "img": "https://scontent-lhr6-2.cdninstagram.com/v/t51.82787-15/783948036_17898911295561314_1122174067509659170_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hpir8F6IypEQ7kNvwHS9Zem&_nc_oc=Adq5FAg6qZ_zeiYS0uCg4dsN5gBqszbvgY6bWAIiUllEh7YHiV_iMDbfohmOqPyyseY&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_gid=F87sICxTEqaSok_wl_Z4qg&_nc_ss=70689&oh=00_AQTYarS9FWuJY42bGT99DmxmiaNG4jydGidzxm-nWRQZkg&oe=6AF2621E",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "MAPS"
+          ]
+        },
+        {
+          "n": 28,
+          "date": "2026-08-21T10:49:11.435Z",
+          "format": "reel",
+          "hook": "Bro ain't no way... someone turned a single Claude Code subscription into an entire 24/7 autonomous office team.",
+          "caption": "Bro ain't no way... someone turned a single Claude Code subscription into an entire 24/7 autonomous office team.\n\nChaitanya Giri just open-sourced munder-difflin—a multi-agent framework that wraps Claude Code into an autonomous 2D virtual office of AI clones instead of paying for extra seats.\n\n→ Turns 1 single Claude Code subscription into a full 24/7 team of AI agents working around the clock\n\n→ Each AI agent gets its own virtual desk, dedicated mailbox, and shared memory to hand off complex tasks seamlessly\n\n→ Built-in orchestrator agent (\"Michael\") runs the entire office floor, delegating t",
+          "url": "https://www.instagram.com/p/DcTKSUZC39P/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.71878-15/778794168_1097139892984240_1068413836622179769_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=24-eGzcI_RIQ7kNvwFjuEeu&_nc_oc=AdpAVM0NJx7VCKLBShQWKo1hSZKQFEQjIJc5WaohSRqYkomtDETfb9T_79vl285dk4U&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=F87sICxTEqaSok_wl_Z4qg&_nc_ss=70689&oh=00_AQTAOLpHc_AMHgXQIvNuuCU5DX4uQm_zPq5EJPfH1qu_8w&oe=6AF24B8E",
+          "likes": null,
+          "comments": null,
+          "plays": 12,
+          "asks": []
+        },
+        {
+          "n": 29,
+          "date": "2026-08-20T09:50:32.799Z",
+          "format": "reel",
+          "hook": "Stop guessing what content to create next.",
+          "caption": "Stop guessing what content to create next.\n\nHere is the exact 6-step system I use to find high-demand topics across 13 platforms using Claude Code:\n\n1. Install the skill: npx skills add mvanhorn/last30days-skill -g\n2. Query 13 platforms in parallel (Reddit, X, YouTube, HN, GitHub)\n3. Fill authenticated news gaps with Apify\n4. Calculate your personal engagement baseline\n5. Filter through 2 validation gates (kill repeats, kill sub-median topics)\n6. Build only the top 2 shortlisted angles\n\nComment \"RESEARCH\" below and I will DM you the complete GitHub repository and setup blueprint.\n\nSave this po",
+          "url": "https://www.instagram.com/p/DcQex7DCoVA/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.71878-15/778048543_2340458136693195_2611073345349407554_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=PZoDyzE20fcQ7kNvwHAHy3I&_nc_oc=Adpba66lO0hlYbwdjEkqNI2zsHc4YqohRjnboMJaSL1r-wvJKQh9yWvFRHgTxCSxmKE&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=F87sICxTEqaSok_wl_Z4qg&_nc_ss=70689&oh=00_AQR271UaEVeinzJFs1WL26UFu-tKq-5miw95TZALwCFV5A&oe=6AF23362",
+          "likes": null,
+          "comments": null,
+          "plays": 15,
+          "asks": [
+            "RESEARCH"
+          ]
+        },
+        {
+          "n": 30,
+          "date": "2026-08-20T08:20:15.622Z",
+          "format": "carousel",
+          "hook": "",
+          "caption": "",
+          "url": "https://www.instagram.com/p/DcQUcpWgnta/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/779624496_17898477006561314_3761075520821599643_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7P0yZ-gsx2wQ7kNvwHfrZpD&_nc_oc=Adqyzt2qPjFyZd1MfaKFCJjNY7p3Gb7U9twbjCGnOdbKFAQVOKrT-e_BUx8iMvU41cY&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=F87sICxTEqaSok_wl_Z4qg&_nc_ss=70689&oh=00_AQRaS1QdUA36SjyaE_3_8U1WwTcLvNKAbcH-GxmYxuktIQ&oe=6AF257A3",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 31,
+          "date": "2026-08-18T19:49:03.310Z",
+          "format": "reel",
+          "hook": "Bro ain't no way... someone just open-sourced a full AI video engine that generates complete YouTube Shorts and TikToks in one click.",
+          "caption": "Bro ain't no way... someone just open-sourced a full AI video engine that generates complete YouTube Shorts and TikToks in one click.\n\nharry0703 just dropped MoneyPrinterTurbo—an end-to-end automated video creation framework that turns simple topics into fully edited, high-definition short videos.\n\n→ One-click automated pipeline: handles AI scriptwriting, voice synthesis, video material sourcing, BGM mixing, and dynamic subtitle generation\n\n→ Connects with multiple LLMs (DeepSeek, Claude, OpenAI, Ollama, Gemini) to craft high-retention video scripts\n\n→ Integrates hyper-realistic TTS engines (E",
+          "url": "https://www.instagram.com/p/DcMZrx6zuvu/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.71878-15/775493062_2307870860036154_5456846983670391519_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MuP2mnGVDEcQ7kNvwE2k9zD&_nc_oc=Adpl4mSLvc5PUG1S0YO3GUiZAbUtfXavSO4sX032Ch-jYn41OPIeamuCcElYkwJ5Yd8&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=F87sICxTEqaSok_wl_Z4qg&_nc_ss=70689&oh=00_AQSMIn4Oc5Y4EnuU_pnBMGWyHtBDrueniSMQK8vPqYecog&oe=6AF23C59",
+          "likes": null,
+          "comments": null,
+          "plays": 24,
+          "asks": []
+        },
+        {
+          "n": 32,
+          "date": "2026-08-18T08:27:38.558Z",
+          "format": "image",
+          "hook": "Stop typing 50-line prompts into Claude from scratch. 🛑",
+          "caption": "Stop typing 50-line prompts into Claude from scratch. 🛑\n\nThe top 1% of AI builders aren't prompting — they're deploying Claude Skills.\n\nA skill is a persistent, reusable workflow that lives in your workspace and fires instantly when you type a single /command.\n\nHere are my top 5 Claude Skills:\n✦ 01. /grill-me — Stress-tests your system architecture before coding.\n✦ 02. /frontend-design — Kills generic AI UI templates with bespoke design tokens.\n✦ 03. /agent-browser — Persistent multi-step web automation with session continuity.\n✦ 04. /skill-creator — Interviews you and builds new custom skill",
+          "url": "https://www.instagram.com/p/DcLLs9yieLF/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/768408895_17898064722561314_3287029590739496895_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HLIyKO-ECmYQ7kNvwFy86zx&_nc_oc=AdonPUgejdAch6doqejLBSe0qpSEsDC91gt0aj1UOf9I5xpiMlLtsp3fl-dH-NjkPaE&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=F87sICxTEqaSok_wl_Z4qg&_nc_ss=70689&oh=00_AQSwMzD0FSNng8Wi_rBA2QIFjSpl72pW5eUUz-QI-RsvxQ&oe=6AF2619E",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "SKILLS"
+          ]
+        },
+        {
+          "n": 33,
+          "date": "2026-08-18T05:59:22.657Z",
+          "format": "carousel",
+          "hook": "The 2026 AI shift has already started and most people haven't noticed.",
+          "caption": "The 2026 AI shift has already started and most people haven't noticed.\n\nHere is how I build and deploy my top 5 claude skills to automate anything to run 24/7 on autopilot.\n\nTools used in this system:\n•  Claude Code (Reasoning Brain)\n• n8n / Make (Workflow Automation)\n• Supabase / Vector Memory (Context Retention)\n• ManyChat (Automated DM Delivery)\n\nHere's the playbook:\n1. Trigger: Ingests unstructured inputs & client inquiries\n2. Reasoning: Claude evaluates intent & formats parameters\n3. Execution: Dispatches APIs, updates CRM & generates output\n4. Delivery: Sends instant notifications with z",
+          "url": "https://www.instagram.com/p/DcK6vCkAkiT/",
+          "img": "https://scontent-lhr6-2.cdninstagram.com/v/t51.82787-15/777046518_17898049179561314_8891564453862342291_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=n8sqn4HfTC4Q7kNvwGntNcu&_nc_oc=AdpYQaQU7Z5n5W7LfUdu3tRcsTNBRL2r5TN0xvjOnHERA5N0GdTPwHgkCJyLGPoyXjw&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_gid=F87sICxTEqaSok_wl_Z4qg&_nc_ss=70689&oh=00_AQTruUXoZRsElMwj9_9qepp2O_0Q8y3K0MyELrTmgmH84g&oe=6AF23A87",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "SKILLS"
+          ]
+        },
+        {
+          "n": 34,
+          "date": "2026-08-17T08:05:38.708Z",
+          "format": "image",
+          "hook": "Most people use Claude like a search bar. Five features turn it into a system that already knows you.",
+          "caption": "Most people use Claude like a search bar. Five features turn it into a system that already knows you.\n\nMemory: remembers your context across chats, so you stop re-explaining yourself.\n\nProjects: a saved workspace where it knows your files and rules before you type.\n\nSkills: teaches it to do one task the same way every time.\n\nMCP: 375+ connectors that pull live data from your other apps.\n\nArtifacts: a side panel where it builds real working things, not just text.\n\nOne feature is a chatbot. Five is leverage.\n\nWhich have you never turned on?\n\n#claudeai #anthropic #aitools #aiautomation #prompteng",
+          "url": "https://www.instagram.com/p/DcIkY-diItP/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/765324791_17897894661561314_6180359325805519571_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RC8wW9BTSYsQ7kNvwHbRTO6&_nc_oc=Adr8Q60xjbuSJfdvxiyRLCBIt8srH35mXD4T3BKv6RbUTp26Jg88fMMYi2RbHYnCjR8&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=F87sICxTEqaSok_wl_Z4qg&_nc_ss=70689&oh=00_AQQ7Cb3-7ybasXLEWR_pj2ctK5QdWDqzRVt7uxKZUudGog&oe=6AF2635E",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 35,
+          "date": "2026-08-14T08:49:53.820Z",
+          "format": "image",
+          "hook": "Most people use 10% of Claude and hit a wall. Here is the whole map.",
+          "caption": "Most people use 10% of Claude and hit a wall. Here is the whole map.\n\nPick the model on purpose. Haiku, Sonnet and Opus are not the same tool.\n\nSkills are for tasks you repeat. Plugins are super-skills from Claude's own team.\n\nProjects hold one context in one place.\n\nArtifacts are mini-apps you prompt into existence.\n\nSave tokens: fewer, longer prompts beat many short ones.\n\nClaude Code is the best agentic coding tool I have used.\n\nAnd the honest part: it is a tool. Outsource all your thinking to it and you are just another Claude.\n\n20 steps in the image. Which one are you stuck on?\n\n#claudeai",
+          "url": "https://www.instagram.com/p/DcA7Edhi97K/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/768648909_17897272878561314_7342807581292969956_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Go9M6cBIPREQ7kNvwGo6kMr&_nc_oc=AdrSc-KLthVdn8NG0AhR2495S2ZM_PZTEvzKKhZjTpO56m8nP-05kw0NXe3N0h4slMo&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=F87sICxTEqaSok_wl_Z4qg&_nc_ss=70689&oh=00_AQQfYg3o-uHEpeiZkRncSGsQpQ8lfDBHRRq4w9L10pNL5A&oe=6AF237B3",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 36,
+          "date": "2026-08-13T11:56:34.831Z",
+          "format": "image",
+          "hook": "You are not hitting Claude's limit because you use it too much. You are hitting it because most of what you send is waste.",
+          "caption": "You are not hitting Claude's limit because you use it too much. You are hitting it because most of what you send is waste.\n\nNever upload a raw PDF. Paste into a Doc, save as .md.\n\nNew topic, new chat. Five topics in one thread is the most expensive habit there is.\n\nEdit your own message instead of correcting it.\n\nRestart from your last good message. Do not argue.\n\nHaiku for cleanup, Sonnet for work, Opus only when Sonnet fails.\n\nThe big one: the window rolls, it does not reset at midnight. Spread it across the day.\n\n21 fixes in the image. Which one were you doing wrong?\n\n#claudeai #aitools #an",
+          "url": "https://www.instagram.com/p/Db-ro5bCTLO/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/771814758_17897084442561314_8343817573245810733_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=oDymqJ0T9rcQ7kNvwEHvVZL&_nc_oc=AdpzB5N4AOwMZdg71cadiGn1YfrVQm4KG3GK6Dw-rJqLlcm16tmFCgFdbx9QH-OLmJM&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=F87sICxTEqaSok_wl_Z4qg&_nc_ss=70689&oh=00_AQSK8u_nVOD5Wx6R-zaQZXI4X-NYCN8eYowmnDeN8POaUw&oe=6AF24ABA",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 37,
+          "date": "2026-08-12T08:09:20.833Z",
+          "format": "image",
+          "hook": "Everyone calls Kimi K3 the cheap open model. It scores higher than Claude Opus 4.8 on SWE-bench and costs 40% less.",
+          "caption": "Everyone calls Kimi K3 the cheap open model. It scores higher than Claude Opus 4.8 on SWE-bench and costs 40% less.\n\nThe surface: 2.8T parameters, first open 3T-class model ever shipped, 1.56 TB of weights you can actually download.\n\nThe coding line: 93.4% on SWE-bench Verified. Opus 4.8 gets 88.6%. #1 on WebDev Arena at 1,682 Elo.\n\nThe money layer: $3 in, $15 out. Cached input drops to $0.30. Flat across the full 1M context.\n\nHonest caveat: it falls to 67% on tasks over four hours. Closed models still own long-horizon work.\n\nAre you routing any client work through open weights yet?\n\n#kimik3 #",
+          "url": "https://www.instagram.com/p/Db7s1t0CWes/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/771808935_17896884852561314_1653607871608744883_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=w5norTJzK6sQ7kNvwHlZOpL&_nc_oc=AdrnoWNt4UlPDZAFH9DNAyVXTYEqkgzHhT2Kz58rDWgm7rLKh3nCiedZ-5Mx-80zAfo&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=yJ36PdolB6pOp40mfYnKbw&_nc_ss=70689&oh=00_AQQr2WNSI6FMyGUxyIQKikTN_OyEYUvlTDNekg2zhaGx_Q&oe=6AF24A02",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 38,
+          "date": "2026-08-11T11:21:32.480Z",
+          "format": "image",
+          "hook": "",
+          "caption": "",
+          "url": "https://www.instagram.com/p/Db5eCgziggm/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/771820715_17896753740561314_4310245625297920839_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XDfHnsTRqygQ7kNvwFq1dUr&_nc_oc=AdpshRIvMS31jIqHzFwMmB_ghMAM9ZCPXQQBrviYnprA73m1azaxegLoYFaJG_o32po&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=yJ36PdolB6pOp40mfYnKbw&_nc_ss=70689&oh=00_AQRdWjoAlBBmz3sTcq82PYTvufZ7ezhJArZySLCy3P-arQ&oe=6AF26188",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 39,
+          "date": "2026-08-10T10:55:57.876Z",
+          "format": "image",
+          "hook": "Stop paying $200/mo for 6 different AI tools 🛑",
+          "caption": "Stop paying $200/mo for 6 different AI tools 🛑\n\nMost people are using the wrong AI model for the wrong task — and wasting hundreds of dollars every month.\n\nHere is your 2026 AI Model Decision Cheat Sheet: 🧠👇\n\n⚡ CLAUDE → Best for Writing & Deep Reasoning\n↳ 1M context window, Extended Thinking, and creates real .docx, .xlsx, & .pdf files.\n\n⚡ GROK → Best for Real-Time News & X Data\n↳ Direct pipeline into live X conversations, trend tracking, and real-time sentiment.\n\n⚡ CHATGPT → Best for Image Generation & Canvas\n↳ Native 4K image creation, crisp text rendering in visuals, and side-by-side edi",
+          "url": "https://www.instagram.com/p/Db22UTtgttd/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/771855427_17896600197561314_3200310349963419044_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Ry0tJs68PLsQ7kNvwEPxMnm&_nc_oc=AdruC48KP2-pZ8SgulUAfjW-fSMORi2SeIxwSMtBvS9gFZF-Qb2Cnj2qV-QKoGA54-s&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=yJ36PdolB6pOp40mfYnKbw&_nc_ss=70689&oh=00_AQSD40EGvDHI8rnjyk-d5qqwl1zDKgIMaoOKFvuYmvNxeA&oe=6AF241ED",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 40,
+          "date": "2026-08-07T07:18:19.755Z",
+          "format": "reel",
+          "hook": "Stop manually coding AI graph topology from scratch.",
+          "caption": "Stop manually coding AI graph topology from scratch.\n\nThis single prompt turns Claude Code into an interactive graph architect that audits your workflow, maps parallel subagent workers, and deploys self-healing nodes.\n\nCopy the prompt below 👇\n#graphengineering #claudecode #aiagents",
+          "url": "https://www.instagram.com/p/DbuvBrJC45b/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.71878-15/767783667_1347757980888398_2698200847429802209_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=jzjPFGYGdqoQ7kNvwEqzaG_&_nc_oc=Adpnr7bXNzJ9TmKJdwPuT6X7Nd7s_OCTI8kpIBY9NIwdyYBB6Zv0al5gwBcyKrNz4rA&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=yJ36PdolB6pOp40mfYnKbw&_nc_ss=70689&oh=00_AQRH4NTvIZ-5wMNWMfDSHqZIQX8kDkDfBM6nTQLDHqC0Gw&oe=6AF254E7",
+          "likes": null,
+          "comments": null,
+          "plays": 14,
+          "asks": []
+        },
+        {
+          "n": 41,
+          "date": "2026-08-06T12:24:11.424Z",
+          "format": "carousel",
+          "hook": "Stop cold calling random email lists. 🛑",
+          "caption": "Stop cold calling random email lists. 🛑\n\nLocal business owners on Google Maps have 5-star reviews but websites from 2012. You can build & sell them a custom $10k site with Claude in 8 minutes (actually).\n\nHere is the 4-step Google Maps client hunting system:\n\n✦ STEP 1 (GOOGLE MAPS HUNT) → Search local niches (roofers, plumbers, dentists). Filter for businesses with broken or missing site links.\n✦ STEP 2 (REFERENCE TRICK) → Feed Claude an award-winning site URL. It extracts hero video layouts, spatial grids & local SEO schema.\n✦ STEP 3 (NETLIFY PREVIEW) → Push live in 30 seconds with free SSL.",
+          "url": "https://www.instagram.com/p/DbstO_jgv_v/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/760032156_17895950565561314_219251857801979100_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tzTyc4l1K-8Q7kNvwHrOSG9&_nc_oc=AdqHXyiHGq7dDItY_Zi9hoifzzKgZHxOh7dDXxrl8rF0fN3HW96KcwcyFL2E1YaCSmQ&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=yJ36PdolB6pOp40mfYnKbw&_nc_ss=70689&oh=00_AQQpQAnmwucesm9b5uhOWuyuXVJexU1fPngU-1v7JEwhsQ&oe=6AF25D39",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "WEBSITE"
+          ]
+        },
+        {
+          "n": 42,
+          "date": "2026-08-06T06:04:27.912Z",
+          "format": "reel",
+          "hook": "Stop treating Claude Code like a simple chatbot. 🛑",
+          "caption": "Stop treating Claude Code like a simple chatbot. 🛑\n\nIf you repeat the exact same instructions every session, you are missing 80% of what the CLI can actually do (actually).\n\nHere is the 3-layer framework to automate your workspace:\n\n✦ CLAUDE.md → Onboarding rules loaded every session\n✦ settings.json → Hard walls & permission guardrails\n✦ skills/ → Repeated workflows triggered with /name\n✦ agents/ → Read-only subagents for PR code reviews\n✦ MEMORY.md → Auto-updates notes so you set up nothing\n\nOne evening of setup = staff your dev environment by Friday. ⚡\n\n💬 Comment \"CLAUDE\" and I’ll send you",
+          "url": "https://www.instagram.com/p/DbsBxzXq2bD/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.71878-15/767674144_1903614193928916_697555279602031273_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=HOm8pySAqC4Q7kNvwH4Nj-_&_nc_oc=Adp63bjMXvtNT1ZQW6p9GjY72SqHruLcnyfxZ0RDEXTkz-lS92bC5E99-owkkA1p9Zs&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=yJ36PdolB6pOp40mfYnKbw&_nc_ss=70689&oh=00_AQR59hGWcWZjqmXot6K-pzM8erAGUCL_u37yE5UHWLggdw&oe=6AF26200",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "CLAUDE"
+          ]
+        },
+        {
+          "n": 43,
+          "date": "2026-07-25T08:45:30.363Z",
+          "format": "carousel",
+          "hook": "",
+          "caption": "",
+          "url": "https://www.instagram.com/p/DbNaqzRAt3e/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/755693036_17893903551561314_1525362629841975547_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=29P_yfnghY0Q7kNvwGaK2RJ&_nc_oc=AdqvLEbUyUZ8Zzol2q1XCllSLWNB0gRz2yujLu7KGO_cBfWvlacuC8hzfgfd1A-TTsM&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=yJ36PdolB6pOp40mfYnKbw&_nc_ss=70689&oh=00_AQRBFKPrihmDh5MgRQtHXpa2iirW9hAjrh1Bs24Kv6mwjA&oe=6AF265F0",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 44,
+          "date": "2026-07-17T11:06:33.148Z",
+          "format": "carousel",
+          "hook": "Are you still vibe coding or are you building actual agentic harnesses?",
+          "caption": "Are you still vibe coding or are you building actual agentic harnesses?\n\nClaude Code is changing how we build software, but you need a structured layout to scale without hitting context limits.\n\nI compiled all 32 tricks - from memory rules and bash hooks to Git work trees, agent teams, and Context 7 MCP - to level up your development loop. Get the full list in the bio. 📁\n\n#claudecode #agenticai #vibecoding #explorepage✨ #ai",
+          "url": "https://www.instagram.com/p/Da5Ec2xgnb_/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/750273983_17892571218561314_4846208757750015069_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5C5sJLJ_yZMQ7kNvwFoH8Fp&_nc_oc=Adod2b2RvgS9NktmpOJHg0eOVA8tNfbbTjsGyZy43GbykC0CkLlhWjbC1kndbqgD3XU&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=yJ36PdolB6pOp40mfYnKbw&_nc_ss=70689&oh=00_AQSH1ATpn3SsSjzPB4HG9dwurNza59rHGLlOioiBah1onw&oe=6AF25D8C",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 45,
+          "date": "2026-07-16T08:24:08.058Z",
+          "format": "image",
+          "hook": "",
+          "caption": "",
+          "url": "https://www.instagram.com/p/Da2NEZQi0_i/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/748396876_17892372822561314_6472516967535261643_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hvyy6GXdoP0Q7kNvwFWuj0H&_nc_oc=AdrC0JzvHz9I1WthRMtOnKJPde8FPNE4FRq9nKyj1cXEunA-Hpwm47HQw1kJCoIME3o&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=yJ36PdolB6pOp40mfYnKbw&_nc_ss=70689&oh=00_AQRM77AxB4l6mo1cajr8D4tPUZDLyDRBeMYov6gBb9lPNA&oe=6AF23E68",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 46,
+          "date": "2026-07-16T08:21:54.752Z",
+          "format": "carousel",
+          "hook": "𝗦𝘁𝗼𝗽 𝗽𝗮𝘆𝗶𝗻𝗴 𝗳𝗼𝗿 𝟭𝟬 𝗱𝗶𝗳𝗳𝗲𝗿𝗲𝗻𝘁 𝗔𝗜 𝘀𝘂𝗯𝘀𝗰𝗿𝗶𝗽𝘁𝗶𝗼𝗻𝘀. 🤖💻",
+          "caption": "𝗦𝘁𝗼𝗽 𝗽𝗮𝘆𝗶𝗻𝗴 𝗳𝗼𝗿 𝟭𝟬 𝗱𝗶𝗳𝗳𝗲𝗿𝗲𝗻𝘁 𝗔𝗜 𝘀𝘂𝗯𝘀𝗰𝗿𝗶𝗽𝘁𝗶𝗼𝗻𝘀. 🤖💻\n\nMost businesses are burning hundreds of dollars monthly on tools they don't need, or wasting hours trying to find free alternatives that actually work.\n\nI spent the last week mapping out the ultimate directory of 422 real AI tools, organized into 10 categories, classified by Free, Freemium, and Paid.\n\nHere is the breakdown of what's inside:\n\n1️⃣ Coding & Development (44 Tools)\n2️⃣ Productivity & Automation (43 Tools)\n3️⃣ Chatbots & Writing (44 Tools)\n4️⃣ Image & Video Generation (86 Tools)\n5️⃣ Voice, Au",
+          "url": "https://www.instagram.com/p/Da2M0HzgvLh/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/746616540_17892372567561314_5756916900103654195_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=UcBUiNQviyUQ7kNvwG61zcy&_nc_oc=Adqdc5Nol_bMvZ7vhScvy-VXE-PBaD0HWkT1W5AWigRhWe-DbpqylKplQpTPM9UkTHo&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=yJ36PdolB6pOp40mfYnKbw&_nc_ss=70689&oh=00_AQQO_8hauPbI6OnLQfXBFdA_RX7y5ySxL1EAsUiYlkVtBw&oe=6AF25625",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 47,
+          "date": "2026-07-14T08:51:07.147Z",
+          "format": "carousel",
+          "hook": "𝗖𝗹𝗮𝘂𝗱𝗲 𝗖𝗼𝗱𝗲 𝗷𝘂𝘀𝘁 𝗺𝗮𝗱𝗲 𝗷𝘂𝗻𝗶𝗼𝗿 𝗱𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿𝘀 𝗼𝗯𝘀𝗼𝗹𝗲𝘁𝗲.",
+          "caption": "𝗖𝗹𝗮𝘂𝗱𝗲 𝗖𝗼𝗱𝗲 𝗷𝘂𝘀𝘁 𝗺𝗮𝗱𝗲 𝗷𝘂𝗻𝗶𝗼𝗿 𝗱𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿𝘀 𝗼𝗯𝘀𝗼𝗹𝗲𝘁𝗲.\n \nIf you've been using Claude Code CLI without custom skills, you are only using 5% of its power.\n \nHere are the custom skills you need to automate your entire business:\n \n→ Web Scraping & Data Extraction: Automate lead generation and price monitoring with `[⚙️ Web Scraper]`.\n \n→ Data Agents & Analytics: Query databases and build reports automatically with `[📊 Data Agent]`.\n \n→ Development & CI/CD: Test, audit, and deploy code automatically using `[🤖 Dev Helper]`.\n \nYou don't need to write these tools",
+          "url": "https://www.instagram.com/p/DaxGkSZAnOL/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/743763186_17892019875561314_1789351677245635069_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=l6G48_np6BEQ7kNvwF_wiJy&_nc_oc=Adr6lI-y-SJVPXe_t9AJR0MD7dcOwuRfUyLb9thuf5Gn7fm7qJyoJpRzMQ8Thaeax3w&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=yJ36PdolB6pOp40mfYnKbw&_nc_ss=70689&oh=00_AQRNWVhc89g2prlgjHbdDaIPYTwp7st5gIYN_TJLPbb0ng&oe=6AF25CC0",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "SKILLS"
+          ]
+        },
+        {
+          "n": 48,
+          "date": "2026-07-13T10:22:49.614Z",
+          "format": "image",
+          "hook": "Stop treating \"Agentic AI\" like it is just \"Generative AI\" with a new name. ❌",
+          "caption": "Stop treating \"Agentic AI\" like it is just \"Generative AI\" with a new name. ❌\n\nGenerative AI predicts sequences (like text or code). Agentic AI runs distributed multi-agent systems with long-term planning, safety guardrails, and self-healing protocols. \n\nHere is how the 5 layers break down:\n1️⃣ AI & Machine Learning\n2️⃣ Deep Neural Networks\n3️⃣ Generative AI\n4️⃣ AI Agents\n5️⃣ Agentic AI\n\nSlide left to view the complete taxonomy infographic! 📊\n\nWhat layer is your team currently building in? Drop a comment below. 👇\n\nFor more tech insights, follow @aifloxium.\n\n#AgenticAI #AIAgents #GenerativeAI",
+          "url": "https://www.instagram.com/p/DausRGaght7/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/746156083_17891871774561314_98299265457504597_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iQiGpaJTrLEQ7kNvwG9eBuW&_nc_oc=Adp8T_wgImmZ9GpMwEMQy0gf0vjCZxp_qfmJuLxFull4tx9xUJfJS7THbOd21tFtsbE&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=yJ36PdolB6pOp40mfYnKbw&_nc_ss=70689&oh=00_AQQsCgvimyU7_KxzCyV9cEwSW4VI61CgvvNqS51vu9vV8Q&oe=6AF2593C",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 49,
+          "date": "2026-07-10T09:24:32.282Z",
+          "format": "image",
+          "hook": "OpenAI launched GPT-5.6 yesterday. If you are just swapping model names in your env file without changing your API parameters, you are throwing money away.",
+          "caption": "OpenAI launched GPT-5.6 yesterday. If you are just swapping model names in your env file without changing your API parameters, you are throwing money away.\n\nThe update splits the models into three distinct tiers. Route them wrong and your API bill will spike.\n\nSwipe left to see the complete guide on Sol vs Terra!\n\nSol (gpt-5.6-sol) is the flagship. It is built for heavy reasoning and architecture. At $5.00 input and $30.00 output per million tokens, it is expensive. Use the new reasoning_effort parameter here to throttle how deep the model thinks, trading speed for depth.\n\nTerra (gpt-5.6-terra",
+          "url": "https://www.instagram.com/p/Dam3Njggtfz/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/742102288_17891318037561314_686324580813651410_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=TBy7lzfZ0OwQ7kNvwGjHgd5&_nc_oc=Adr1Lrq--r1RciSm7hO6MLUujthA0xcogp6mAuofvQkxKoq19NDgcl8nsfxAwjBzAok&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_4F5ZJm2v24HFVj05ttXLw&_nc_ss=70689&oh=00_AQQp-MroLAOxhUJjocOnd2UcrNcJdEtizXmGGkfEbqtPbQ&oe=6AF23473",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "SOL"
+          ]
+        },
+        {
+          "n": 50,
+          "date": "2026-07-10T08:14:37.664Z",
+          "format": "carousel",
+          "hook": "Stop paying for Claude Code. Try these 5 Chinese alternatives. 🚀",
+          "caption": "Stop paying for Claude Code. Try these 5 Chinese alternatives. 🚀\n\nClaude Code is powerful, but at scale, the token costs will drain your wallet fast.\n\nHere is the exact technical anatomy of the 5 free/local alternatives I use to deploy agentic coding workflows:\n\n1. MiMo Code (Local-First Agent)\n→ Setup: curl -fSSL https://mimo.xiaomi.com/install | bash\n→ Runs completely offline using free local models.\n\n2. ZCode (GLM-5.2 Powered)\n→ Fast, vibe-ready agent optimized for multi-file edits.\n→ Generous free daily GLM-5.2 cloud credits.\n\n3. MiniMax Code (Autonomous Developer Assistant)\n→ Long-contex",
+          "url": "https://www.instagram.com/p/DamvNhDgsZ5/",
+          "img": "https://scontent-lhr6-2.cdninstagram.com/v/t51.82787-15/731697940_17891310159561314_4061770728675676735_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ko9tJEfWREEQ7kNvwGDmBNT&_nc_oc=Adpn-mFp4wNUuG0bfZYJ5GrrNzxMVHIvGAcAtEZT8_IsETlqZsla1ozMmQBvt_pUgBU&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_gid=_4F5ZJm2v24HFVj05ttXLw&_nc_ss=70689&oh=00_AQTpryIIwyVHNn5kxdWiDNwWSkTqEJ61taquXnSVnPS6ug&oe=6AF26A02",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "CLAUDE"
+          ]
+        },
+        {
+          "n": 51,
+          "date": "2026-07-09T04:38:45.441Z",
+          "format": "image",
+          "hook": "\"Vibe Coding\" is officially dead.",
+          "caption": "\"Vibe Coding\" is officially dead. \n\nAt Sequoia Ascent, Andrej Karpathy mapped out the next developer paradigm shift: 𝗔𝗴𝗲𝗻𝘁𝗶𝗰 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴.\n\nVibe coding (2025) was prompting Claude to build throwaway MVPs. High speed, but high technical debt and zero architecture.\n\nAgentic Engineering (2026) is orchestrating autonomous agents to edit production codebases. It requires structured rules, testing loops, and developer Taste.\n\n\"You can outsource your thinking to AI agents, but you can NEVER outsource your understanding.\"\n\nStop vibing. Start engineering.\n\nDouble tap if you're ready fo",
+          "url": "https://www.instagram.com/p/Dajxtj0CKz_/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/734094376_17891101176561314_260772962277169766_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=W1ttYFq01v8Q7kNvwE3waLz&_nc_oc=AdpESkcCh51gGWkRYWCaJqysVcGu6BGQulfi4wZwIHoU1HxPQcEDh4XWz0ojI4458Os&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_4F5ZJm2v24HFVj05ttXLw&_nc_ss=70689&oh=00_AQQXzw39cpekUwrvdw5OnDJkeKo1kkQSM7L6Hz-5Z7sOCA&oe=6AF25519",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 52,
+          "date": "2026-07-08T06:24:22.201Z",
+          "format": "carousel",
+          "hook": "Stop copy-pasting code and prompts into a browser.",
+          "caption": "Stop copy-pasting code and prompts into a browser. \n\nIf you want to build real AI automation, you need to connect Claude directly to your operating system and tools. \n\nModel Context Protocol (MCP) allows Claude to read, write, and execute tasks across your apps.\n\nHere are the 7 MCP servers I use every single day:\n\n1. Google Stitch MCP (UI/UX prototyping)\n2. Magic MCP (build premium UI components)\n3. Instantly MCP (manage cold outreach campaigns)\n4. Higgsfield MCP (generate vertical video assets)\n5. Composio MCP (connect to 100+ tools like Slack/GitHub)\n6. N8N MCP (orchestrate complex visual ba",
+          "url": "https://www.instagram.com/p/DahZANwAiO-/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/733557631_17890947954561314_3531128232396284581_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SY9gQn_H8-MQ7kNvwFwdfX6&_nc_oc=Adpzo2DeSmQ_TvaP-57aTF362WGeGfnRM2jyx7PY2SwSxE51k5cZNtC2852r-UyEh_U&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_4F5ZJm2v24HFVj05ttXLw&_nc_ss=70689&oh=00_AQQm5TzB8kTzQP5WcXKvxcySosMA7c7jDldNHVw-xy1yRQ&oe=6AF2699A",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "FREE"
+          ]
+        },
+        {
+          "n": 53,
+          "date": "2026-07-07T12:48:45.664Z",
+          "format": "image",
+          "hook": "Stop paying premium API fees just to test prompts and run agent experiments.",
+          "caption": "Stop paying premium API fees just to test prompts and run agent experiments.\n\n  Here is a list of 136+ LLM models you can access for FREE right now:\n → Minimax M3 (for stellar voice & text)\n → Kimi K2.6 (long-context agentic reasoning)\n → GLM 5.1 (multimodal open powerhouse)\n → DeepSeek V4 Pro (state-of-the-art coding)\n → Mistral (open-weights champion)\n\n  You just need to generate your free keys and connect them directly to your local setups (Hermes,\n OpenClaw, Codex, etc.).\n\n  Want the links?\n 💬 Comment \"FREE\" below and my automation will DM you the direct access links instantly.\n\n  #ai #ai",
+          "url": "https://www.instagram.com/p/DafgMtDiPgM/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/731736242_17890835139561314_4175023263851428315_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yU2zRZqVz4IQ7kNvwEeyBxI&_nc_oc=AdqCj-O68cpJdAlTwro2w5okiIr5Y6fkFLbhn1srKtu1KvYTrsXcSfjuw7a1ZYSplU8&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=_4F5ZJm2v24HFVj05ttXLw&_nc_ss=70689&oh=00_AQRHQF5KSeLdez0O1eAohTqymTC9dHezXt0PgYOXpOfpIA&oe=6AF2531E",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "FREE"
+          ]
+        },
+        {
+          "n": 54,
+          "date": "2026-07-07T10:08:07.409Z",
+          "format": "image",
+          "hook": "Most people write one-line prompts and wonder why the AI output feels flat.",
+          "caption": "Most people write one-line prompts and wonder why the AI output feels flat.\n\nThey treat Claude like a basic search box instead of a senior developer.\n\nThis 8-part prompt anatomy changes everything. From setting the exact role and uploading raw context files to defining negative constraints and few-shot examples.\n\nComment PROMPT below to get the full template straight in your DMs 🔥",
+          "url": "https://www.instagram.com/p/DafN0KMAm_u/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/740053400_17890815804561314_9207228159395806270_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=WMbq0LD_GfoQ7kNvwH0Nvnf&_nc_oc=AdrQPuYy8nPDa4iGsDwBA3b8vXyLqJcFcMZZ7q1kZsXFofr-XPtUOR6NGffyOyrQjtQ&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_4F5ZJm2v24HFVj05ttXLw&_nc_ss=70689&oh=00_AQRmGfunWppKwlR33bVzwJ8TurDStQYD4N6Sq4B-gCBKjA&oe=6AF23A80",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "PROMPT"
+          ]
+        },
+        {
+          "n": 55,
+          "date": "2026-07-06T11:28:18.769Z",
+          "format": "image",
+          "hook": "90% of ChatGPT prompt failures have nothing to do with logic. They fail because of structure. 💻👇",
+          "caption": "90% of ChatGPT prompt failures have nothing to do with logic. They fail because of structure. 💻👇\n\nMost people write prompts like they are texting a friend. But if you want a reasoning engine to act predictably, you must structure your input like a compiler.\n\nI mapped my team's prompting system, model routing, and core frameworks into a single visual cheat sheet:\n📐 The 40/30/20/10 Prompt Structure Rule\n🤖 o3-mini STEM reasoning & Deep Research agentic search\n⚡ Core frameworks (ERA, RISE, COAST)\n🧠 MoE & Chain-of-Thought architecture breakdown\n\nSwipe through the slides to inspect the complete",
+          "url": "https://www.instagram.com/p/DacyMm8AmrY/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/736107775_17890665183561314_3928122911228605790_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GKDmQjJpeLcQ7kNvwGgAsBu&_nc_oc=Ado_Hi0_FYm8_wOGDJxRq6BmuVFSc-Zg4qfPTowPGE3gudqzmd3hL5uKXvYAUXtAj1w&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=_4F5ZJm2v24HFVj05ttXLw&_nc_ss=70689&oh=00_AQTuAiaLtxrS-1OSnJDfiG5XGCVWJs_4hQKubpQuBx7mbQ&oe=6AF24C37",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "CHEAT"
+          ]
+        },
+        {
+          "n": 56,
+          "date": "2026-07-05T11:24:39.881Z",
+          "format": "image",
+          "hook": "Most developers write a single prompt and call it an \"AI Agent.\" It’s not. That’s just Layer 1.",
+          "caption": "Most developers write a single prompt and call it an \"AI Agent.\" It’s not. That’s just Layer 1.\n\nIf you want to build systems that actually solve business processes autonomously, you need a full loop.\n\nFrom Prompt to Loop Engineering, these 4 layers manage context, tool calling, and verification. Swipe left to see the breakdown of how the loop runs the machine.\n\nThe LLM is just a commodity. The loop is the real engineering. 🧠\n\nComment \"AGENT\" and I’ll DM you my n8n blueprints to build this yourself! 👇\n\n#AIAutomation #n8n #AgenticAI #SystemsArchitecture #ClaudeCode #TechGuides",
+          "url": "https://www.instagram.com/p/DaaM_A4Ajzg/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/735206183_17890493067561314_434746828239341359_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tXu6cSC_h60Q7kNvwFcvO8R&_nc_oc=AdqjZXHeZpn0l3qU2mrrtu5QhhRuaUmePHqEolJr7PXfO2TAMXGZsF8djC7d-Jdv4BQ&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_4F5ZJm2v24HFVj05ttXLw&_nc_ss=70689&oh=00_AQQndWcRFWvlIPJNFM_6aLYvsSxl2ToaIqGOCn0IjRSUBg&oe=6AF25B56",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "AGENT"
+          ]
+        },
+        {
+          "n": 57,
+          "date": "2026-07-04T11:31:23.385Z",
+          "format": "carousel",
+          "hook": "",
+          "caption": "",
+          "url": "https://www.instagram.com/p/DaXo9ZQAjmO/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/729603383_17890325319561314_394829949839611888_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jBkerts16gcQ7kNvwHMuKG9&_nc_oc=AdpVeCbAHKm56ShsoCXr4Kdn_hFwQ5H9dcKgJFUNWMdkPFwBFRWEAJI0Bde3Fc8mSA8&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_4F5ZJm2v24HFVj05ttXLw&_nc_ss=70689&oh=00_AQTdFK0vqRhmAhtRfNqkAHqTIKsRLmXRDm58lbf8ZqnTug&oe=6AF25EB5",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 58,
+          "date": "2026-07-04T09:13:20.562Z",
+          "format": "carousel",
+          "hook": "Stop using AI as a chatbot. Start building autonomous agentic teams. 🤖",
+          "caption": "Stop using AI as a chatbot. Start building autonomous agentic teams. 🤖\n\nIf you are still copy-pasting prompts in ChatGPT, you are vibe coding. The industry is moving to agentic engineering: Claude Code, Hermes Agent, sub-agents, and self-healing loops.\n\nYou don't need a $10,000 bootcamp to master this. The best developers are sharing their production-grade workflows for free on YouTube.\nHere are the 10 YouTube courses that will teach you more than a 4-year computer science degree:\n\n1️⃣ \"My COMPLETE Agentic Coding Workflow to Build Anything\" — Cole Medin\nHow to set up Anthropic’s CLI agent to ",
+          "url": "https://www.instagram.com/p/DaXZKTsgoCz/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/731111390_17890312581561314_2564167689508403114_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iHESZOovwBcQ7kNvwF5Jwea&_nc_oc=AdoLZ36MvW6n8_Yzztmof4bi8RHqfIUOgH5Bw4T2PgtWGC-LzNuaKVyGaHhGKvHuEUo&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_4F5ZJm2v24HFVj05ttXLw&_nc_ss=70689&oh=00_AQSuYCEbZSigHj7s-3-H7sSAZVNGereSvHdfU-CGsM5oqg&oe=6AF24B60",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 59,
+          "date": "2026-07-01T06:04:15.921Z",
+          "format": "carousel",
+          "hook": "the 7-day saas launch stack. 🚀",
+          "caption": "the 7-day saas launch stack. 🚀\n\n90% of solo founders spend 2 months building authentication, payments, and database configurations.\n\nThe best ones do it in 20 minutes.\n\nIf you are still writing commodity code from scratch, you aren't building a SaaS—you're building a chore list.\n\nSwipe through the slides to see the exact 7-day timeline and tools top indie hackers use to go from idea to paying customers in 168 hours.\n\nHere's the stack:\n🛠️ ShipFast (Boilerplate)\n🎨 Lovable.dev (UI Prototyping)\n🤖 Cursor / Claude Code (AI Dev)\n⚡ Supabase (Database & Auth)\n💳 Stripe & Resend (Billing & Mail)\n☁️ ",
+          "url": "https://www.instagram.com/p/DaPVI1sAi-_/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/728888333_17889826443561314_5122583803940959637_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QceiPIS1c5EQ7kNvwEy4Dkp&_nc_oc=AdqlhsqF0mea4nlZIzKuYq3H-9i0QZl9gad9SlPI-9zyuTS3qbgS4tE7E6n8NIdT6co&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_4F5ZJm2v24HFVj05ttXLw&_nc_ss=70689&oh=00_AQRK-i0gdj89Yc2vzagTttXvzPOoe6A15p2KQkPn6AxpWw&oe=6AF251C7",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "SAAS"
+          ]
+        },
+        {
+          "n": 60,
+          "date": "2026-06-25T09:03:49.684Z",
+          "format": "carousel",
+          "hook": "199,000 stars on GitHub and most people still don't know this exists. Hermes Agent by Nous Research — self-hosted, MIT licensed, learns from every task and neve",
+          "caption": "199,000 stars on GitHub and most people still don't know this exists. Hermes Agent by Nous Research — self-hosted, MIT licensed, learns from every task and never forgets a session.\n\n NVIDIA's reference runtime. \n\nComment \"hermes\" for the full guide.\n\n #HermesAgent #AIAgents #NousResearch #OpenSource #AIAutomation",
+          "url": "https://www.instagram.com/p/DaAM6vtgn1x/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/728152183_17888683758561314_7590625181616147443_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qBzIwJjF23MQ7kNvwFnR7d7&_nc_oc=AdpmWi4CHQEDPwBBirHStbNH8jiIIWWX4dmOJk4BiIy7x0ZwsrWoKhzNW_U6aHPsNkA&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_4F5ZJm2v24HFVj05ttXLw&_nc_ss=70689&oh=00_AQQfmpXhuxULCZ4jtNGrCPT96pTrlXmfsbSmNvcjL3yVIw&oe=6AF23E50",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 61,
+          "date": "2026-06-23T07:01:31.621Z",
+          "format": "image",
+          "hook": "Everyone is talking about AI tools.",
+          "caption": "Everyone is talking about AI tools.\n\nWhat gets overlooked is how much leverage comes from connecting them together.\n\nResearch, automation, development, content, websites, voice agents, and operations no longer need to exist in separate silos.\n\nWhen these systems work together, one person can accomplish what previously required an entire team.\n\nThe future isn't about collecting more tools.\n\nIt's about building better systems.\n\nThat's where the real advantage is being created.\n\nWhat tool has become a permanent part of your workflow?\n\n#ai #artificialintelligence #automation #n8n #aiagents #busine",
+          "url": "https://www.instagram.com/p/DZ61VPGAreo/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/729797711_17888350752561314_8343154376758131159_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Qk8kuPfy5EoQ7kNvwE1peXX&_nc_oc=AdoswZcJhtUHDAnlS8YIoJfw8PQ-fUwq7CFMzY051ohcmPBVAFJXAmAvsTTbtd98XKI&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=ZZ5Bf0VWIdyQwbzgzr23rg&_nc_ss=70689&oh=00_AQQaZeoZKC7m0zjb6KHRJwfwqjRdfwRRhzjqPnynz4rKiw&oe=6AF25D82",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 62,
+          "date": "2026-06-22T15:55:58.858Z",
+          "format": "image",
+          "hook": "People see the AI agent.",
+          "caption": "People see the AI agent.\n\nThey don't see the system behind it.\n\nProcess mapping.\n\nWorkflow logic.\n\nIntegrations.\n\nKnowledge bases.\n\nTesting.\n\nOptimization.\n\nThe result is visible.\n\nThe work that creates the result usually isn't.\n\nThe strongest automation systems are built long before the first workflow goes live.\n\nTools are everywhere.\n\nSystems are the difference.\n\n#AIFLOXIUM #Automation #AIAgents #WorkflowAutomation #n8n #BusinessAutomation",
+          "url": "https://www.instagram.com/p/DZ5Ns0YglOK/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/727117069_17888258508561314_686277252562260806_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FcDJzPp4bAAQ7kNvwFpGLjD&_nc_oc=AdpWj7HtX2Kquea-h769PkKmev-7fJXdHEjjiAegO9saD0X2q_PAbIwJfNYfy_LK-2w&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=ZZ5Bf0VWIdyQwbzgzr23rg&_nc_ss=70689&oh=00_AQTVwXJQRHbQ9C4sj55GegR3OsFp_t-O6oLA8psnXuJBCQ&oe=6AF244A4",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 63,
+          "date": "2026-06-22T08:14:42.200Z",
+          "format": "carousel",
+          "hook": "Most Claude Code setups stop at code generation. MCP servers are what turn it into something that actually ships.",
+          "caption": "Most Claude Code setups stop at code generation. MCP servers are what turn it into something that actually ships.\n\n50+ tested. Here are the only ones worth installing.\n\nGitHub MCP for repo and PR management.\n\n Context7 for live version-pinned docs so Claude stops hallucinating old APIs. \n\nPlaywright for automated browser QA. Supabase if you work with databases.\n\nOne thing most posts skip: 66% of scanned MCP servers had security findings. Stick to vendor-maintained servers only.\n\nFull guide linked in bio. Starter stacks by role. Security checklist included.\n\n#ClaudeCode #MCP #ModelContextProtoc",
+          "url": "https://www.instagram.com/p/DZ4Y6UfglM4/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/726860287_17888205093561314_5024577747946460058_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HmpCrbXeGiMQ7kNvwGizxsm&_nc_oc=AdoeXBByxSE_KeZq7A2drpAmx6ccZ9r5vIWSocn01Z3Bc6f6F4yNhTdfXhHw5XDyH6w&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=ZZ5Bf0VWIdyQwbzgzr23rg&_nc_ss=70689&oh=00_AQRQVtb-7g9tFIxU45wwTLSd9RjsOLMcA0Emr9Ay3jrekw&oe=6AF237B9",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 64,
+          "date": "2026-06-21T07:29:26.626Z",
+          "format": "image",
+          "hook": "HE WANTED TO SCALE.",
+          "caption": "HE WANTED TO SCALE.\n\nHE BECAME THE BOTTLENECK.\n\nAt first, being involved in everything feels like leadership.\n\nYou know every client.\n\nEvery project.\n\nEvery decision.\n\nEvery moving part.\n\nThen the business grows.\n\nAnd suddenly your calendar is full.\n\nYour team is waiting.\n\nYour inbox never ends.\n\nYour days become a series of approvals, follow-ups, and operational decisions.\n\nThe business isn't slowing down because demand is missing.\n\nIt's slowing down because everything still depends on one person.\n\nScale happens when systems take over what people should never have been doing manually.\n\nThe go",
+          "url": "https://www.instagram.com/p/DZ1u79Egia3/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/726564443_17888015808561314_9033671897639267808_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8H7-MvckJNAQ7kNvwFciRyn&_nc_oc=AdrJD7H9znbAySxZVnNjSVHGuGrS6xfmGbtheH6RVLWZ5yX9-NuWNWsFR1uq8mvoNuk&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=ZZ5Bf0VWIdyQwbzgzr23rg&_nc_ss=70689&oh=00_AQQSjZJ7JVH25jkHmT96dbF8kBJyh1zKxdSIn9fXHrL7Bw&oe=6AF261B4",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 65,
+          "date": "2026-06-19T06:40:30.237Z",
+          "format": "carousel",
+          "hook": "I've watched dozens of developers adopt Claude Code, myself included.",
+          "caption": "I've watched dozens of developers adopt Claude Code, myself included. \n\nThe same mistakes happen every time.\nNo CLAUDE.md file. An over-specified one. Skipping Plan Mode. Kitchen sink sessions that mix unrelated tasks. Correcting the same mistake three times instead of starting fresh. Vague prompts that leave Claude guessing. Asking for too much in one message. Trusting \"looks done\" without ever verifying it.\n\nSwipe through for all 8, with the before, the after, and the exact fix for each.\n\nSave slide 9, that one alone fixes the mistake that costs people the most time.\n\nComment CODE and I'll s",
+          "url": "https://www.instagram.com/p/DZwfvwiAi0o/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/723190786_17887681872561314_6135050410609575000_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jyDNn1ui8s0Q7kNvwFuXn5M&_nc_oc=Adp_q96AB34QGVSgusW97bOYZtEY199IfOWCEUbx2ouj0CWL-Mc9MyLnUCpQaseLFDA&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=ZZ5Bf0VWIdyQwbzgzr23rg&_nc_ss=70689&oh=00_AQTH0XiZz-uvTFM16Tb1-fVNBPj1iWRyiSVi7InpO6uRhw&oe=6AF268F7",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "CODE"
+          ]
+        },
+        {
+          "n": 66,
+          "date": "2026-06-17T08:15:17.925Z",
+          "format": "image",
+          "hook": "MANUAL WORK DOESN'T SCALE.",
+          "caption": "MANUAL WORK DOESN'T SCALE.\n\nAt first, manual processes feel manageable.\n\nThen the business grows.\n\nMore clients.\nMore data.\nMore requests.\nMore moving parts.\n\nWhat once took minutes starts taking hours.\n\nSoon, your team is spending more time managing work than doing meaningful work.\n\nThat is where most businesses get stuck.\n\nNot because they lack talent.\n\nNot because they lack ambition.\n\nBecause their systems were never built to scale.\n\nThe future belongs to businesses that create leverage.\n\nBusinesses that automate repetitive tasks.\n\nBusinesses that build intelligent systems.\n\nBusinesses that",
+          "url": "https://www.instagram.com/p/DZrhATmAu0K/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/724072978_17887365087561314_4168814541697074332_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jTBlVN2frc4Q7kNvwGbkQfw&_nc_oc=AdpnqvmrORb3yj31jgQjReNDOngcMcUnL4no5xAHPTafqRIHqummVbGEPBXHEWaClbI&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=ZZ5Bf0VWIdyQwbzgzr23rg&_nc_ss=70689&oh=00_AQRx_7JtyLDJCXQWfRs4bH_CTmp2mPdDYigkt1A3OxHM8w&oe=6AF2571B",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 67,
+          "date": "2026-06-11T12:04:40.679Z",
+          "format": "carousel",
+          "hook": "",
+          "caption": "",
+          "url": "https://www.instagram.com/p/DZcefFHAsdC/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/720760871_17886467682561314_5606735354262530311_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SxN-WVNLoCsQ7kNvwHOhQOQ&_nc_oc=AdohvfhlWFK7z6HKrEV2j_fqoE4vVM03PEmTi8WdATjMfs6lHwvvKS5y1lTJoL89eEA&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=ZZ5Bf0VWIdyQwbzgzr23rg&_nc_ss=70689&oh=00_AQS0xsaZ8a58ygQNZN41tuUo_VlGBxuKv44W21XXLpD61Q&oe=6AF23750",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 68,
+          "date": "2026-06-09T07:14:37.007Z",
+          "format": "image",
+          "hook": "SEO agencies charge $5,000 for audits Claude Code now runs in minutes.",
+          "caption": "SEO agencies charge $5,000 for audits Claude Code now runs in minutes.\n6 parallel specialist agents. Technical, content, schema, performance, sitemap, visual all firing at once. Every finding requires evidence before it gets logged. Outputs a scored report with a prioritized action plan.\n\n630 stars. MIT license. One install command.\n\nComment SEO and I'll send you the skill.\n#ClaudeCode #SEO #AIAutomation #AIFLOXIUM #AgenticAI #AITools #TechnicalSEO #ClaudeCodeSkills #BuildWithAI #SEOTools",
+          "url": "https://www.instagram.com/p/DZWzs27Aofz/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/720248915_17886094605561314_1063458139930382795_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=zqPlffr7IqIQ7kNvwFWIqpR&_nc_oc=Adru7tSV-5z-kfC8F9zokBo7vDUPnqQKsVZiUY9ZCFc2-bDoQI85cmbKY1_631y38oc&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=ZZ5Bf0VWIdyQwbzgzr23rg&_nc_ss=70689&oh=00_AQRnKZN6JgV8SdsTVCfP5jWKkUKddkmeoOu_z0h7W59oNw&oe=6AF24FF2",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "SEO"
+          ]
+        },
+        {
+          "n": 69,
+          "date": "2026-06-08T13:42:11.109Z",
+          "format": "carousel",
+          "hook": "",
+          "caption": "",
+          "url": "https://www.instagram.com/p/DZU7QnmAjRv/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/719223627_17885984952561314_6875908878712986888_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Jy-fj-SiK84Q7kNvwFkPGj0&_nc_oc=AdoUrMMnzrRo_Adr_f5Rr3JJtVbLx3tu6gSz720bv4YYlapi4750IK_Hp7SRVyctsJU&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=ZZ5Bf0VWIdyQwbzgzr23rg&_nc_ss=70689&oh=00_AQQRYO92xi2LC1yBBvaJqs5-wlBNT9oCN9806MrOKJ4j4Q&oe=6AF26507",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 70,
+          "date": "2026-06-07T13:41:35.552Z",
+          "format": "carousel",
+          "hook": "11 Claude things that actually changed how I work. Not surface level tips. The stuff that took too long to figure out.",
+          "caption": "11 Claude things that actually changed how I work. Not surface level tips. The stuff that took too long to figure out.\n\nProjects kills context pasting. \nCustom Styles change output quality overnight. \nCLAUDE.md does more than your prompts. Subagents handle parallel work.\nArtifacts can call the API now.\n Sonnet 4.6 for most things. \nHaiku for batch. Voice mode for thinking out loud on walks.\n\nThe full list is in the caption above. Save it.\nWhat is on your \"took me way too long\" list? Drop it below.\n\n#ClaudeCode #AIAutomation #AIFLOXIUM #AITools #ClaudeCodeTips BuildWithAI AgenticAI AIWorkflow P",
+          "url": "https://www.instagram.com/p/DZSWZZzgq97/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/717582438_17885826648561314_7122205644508955416_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=se_83sZzZVIQ7kNvwGooV63&_nc_oc=AdosxmZdtIroFZPYDqywgXvIbGQeqf0iLlzI4nI7YWkXAD9XafmR_rLEvelaJeETwt4&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=ZZ5Bf0VWIdyQwbzgzr23rg&_nc_ss=70689&oh=00_AQTVjGAH5qbzkqk1_sNDsTZf3m2IseZZ0B1YK1O_cJMxLg&oe=6AF238C8",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 71,
+          "date": "2026-06-05T08:02:31.620Z",
+          "format": "image",
+          "hook": "Most people use Claude like a search engine. Type a prompt, get an answer, start from scratch next time.",
+          "caption": "Most people use Claude like a search engine. Type a prompt, get an answer, start from scratch next time.\n\nSkills changes that completely.\nOne SKILL.md file per task. Claude auto-loads your role, your tone, your rules. No briefing. No repetition. Under 5 minutes for a task that used to take 45.\n\nFive types to build first: Voice, Format, Research, Review, Workflow. The businesses building these now will be operating at a different speed to everyone else within 12 months.\n\nWhich one are you building first?\n#ClaudeCode #ClaudeSkills #AIAutomation #AIFLOXIUM #AITools #BuildWithAI #AgenticAI #Claude",
+          "url": "https://www.instagram.com/p/DZMmAQ1gudh/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/716130449_17885474205561314_8549559994781989712_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7PSZCnSP3OcQ7kNvwE8kecw&_nc_oc=Adqm0CJImlg09gCJb7iOVhD4-nrdBEFXFHzcNaHIFQyBPk5B9acjRcgubri-L7Oq4Wg&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=ZZ5Bf0VWIdyQwbzgzr23rg&_nc_ss=70689&oh=00_AQQ6bGZ5rV1BaZiCD2XGUfBQLIugd94EnBPdTxZ16S978Q&oe=6AF2426A",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 72,
+          "date": "2026-06-04T06:10:57.849Z",
+          "format": "carousel",
+          "hook": "Open source AI caught up to closed source in June 2026. Not gradually. All at once.",
+          "caption": "Open source AI caught up to closed source in June 2026. Not gradually. All at once.\n\nFive models. Real benchmarks. One of them cut a production automation bill from $340 to $11 per month. One fooled the entire AI community into thinking it was DeepSeek. One is larger than any model OpenAI has ever publicly released.\n\nSwipe through for every number and the exact deployment stack running at AIFLOXIUM right now.\n\nComment MODELS and I'll send you the full guide with benchmark tables, VRAM requirements, and Ollama commands.\n\n#OpenSourceAI #DeepSeek #AIAutomation #AIFLOXIUM #LLM LocalAI AITools Mini",
+          "url": "https://www.instagram.com/p/DZJ0cRwAjWu/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/712159791_17885309307561314_2356761744577547086_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ivrVSx9ZuysQ7kNvwHdgJ4t&_nc_oc=AdpxZluSPnfMfgA6WWMXr48ozwyNGMnN-Fhc7ck7HQa08Knv7I-GQyLm0QKGH_3JK5w&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=ZZ5Bf0VWIdyQwbzgzr23rg&_nc_ss=70689&oh=00_AQSEC8NNmx6hEr632avht1YnY_6iixaDdv5Bjw19xuZXkg&oe=6AF25BC7",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "MODELS"
+          ]
+        },
+        {
+          "n": 73,
+          "date": "2026-06-03T11:29:04.663Z",
+          "format": "carousel",
+          "hook": "Telling solopreneurs to learn to code in 2026 is the wrong advice. Not because coding is useless. Because it is no longer the bottleneck.",
+          "caption": "Telling solopreneurs to learn to code in 2026 is the wrong advice. Not because coding is useless. Because it is no longer the bottleneck.\n\n41% of global code is AI-generated. One solo founder built Base44 to $3.5M ARR, got acquired for $80M, and never hired a single employee.\n\nThe three skills that actually move the needle are on slide 6. Save that one.\n\n#Solopreneur #AgenticEngineering #AIAutomation #AIFLOXIUM #MicroSaaS BuildWithAI NoCode SoloFounder ClaudeCode VibeCoding",
+          "url": "https://www.instagram.com/p/DZH0DVfAhIh/",
+          "img": "https://scontent-lhr6-2.cdninstagram.com/v/t51.82787-15/711289962_17885183025561314_1562994527279590349_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kgUDLJTI39sQ7kNvwFSh7kz&_nc_oc=AdrNmaA7btgMYoCyLG7NUQtbCFmdYuG03FSV_H_3wQDrSIl5_h61qgnLipF0aNSVik4&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_gid=RUUCMrhgfGdXWmOVQ5Sa7g&_nc_ss=70689&oh=00_AQQ8Swbs7QnzOQ2g0n9xjAJ1Ep0DTtvpwKrKnhHoN5XC7Q&oe=6AF26211",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 74,
+          "date": "2026-05-25T08:58:49.030Z",
+          "format": "carousel",
+          "hook": "Claude Code without plugins is very expensive autocomplete.",
+          "caption": "Claude Code without plugins is very expensive autocomplete.\n\nThe default setup answers questions. Plugins give it hands, eyes, memory, and live context. That's when it stops being a chat tool and starts being something else entirely.\n\nHere are the 9 that change the most in real workflows.\n\nWhich of these are you not running yet?\n#ClaudeCode #AIAutomation #AIFLOXIUM #MCPServers #AgenticAI",
+          "url": "https://www.instagram.com/p/DYwXs62gk5Y/",
+          "img": "https://scontent-lhr6-2.cdninstagram.com/v/t51.82787-15/707360170_17883637662561314_8466910905509468488_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=b2KXclXTBWMQ7kNvwGze314&_nc_oc=Adq1bpcgw0dNyLZZaTPHONH8cTd4SlZ-AG5JathkejeVb2XgYfl7ms5vH-PYN3PAsi4&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_gid=RUUCMrhgfGdXWmOVQ5Sa7g&_nc_ss=70689&oh=00_AQTIcWtNwtS7IPlJ7bg44K4CIoXePsesG6doatiI1PZarA&oe=6AF25FA4",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 75,
+          "date": "2026-05-21T11:25:13.895Z",
+          "format": "carousel",
+          "hook": "Codex isn't a chat tool. It's an agent with full hands on your machine.",
+          "caption": "Codex isn't a chat tool. It's an agent with full hands on your machine.\n\nSix things most people don't know it can do.\n\nSwipe through and save slide 5. That one shows exactly how skills compound into a workflow Codex knows by heart.\n\nComment CODEX and I'll send you the full free guide. Zero to deployed app in one hour.\n\n#OpenAICodex #AIAutomation #ClaudeCode #AIFLOXIUM #AITools AgenticAI CodingAgent DevTools AIWorkflow BuildWithAI",
+          "url": "https://www.instagram.com/p/DYmVRynAiqO/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/705350576_17882982861561314_6949297020622789466_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XvpQkbyQ2rgQ7kNvwFH4x2V&_nc_oc=AdoNBb3na1V6hVL3adMfYX-Qn9943XRKDULyvc2thdOBVSGd0mj0f7TdZ-i_oC0CMP0&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=RUUCMrhgfGdXWmOVQ5Sa7g&_nc_ss=70689&oh=00_AQTW9zqHZv7tqJypdzJ-iC6FqcCDnDhWxckX724vX0LMAA&oe=6AF249FB",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "CODEX"
+          ]
+        },
+        {
+          "n": 76,
+          "date": "2026-05-19T16:56:19.639Z",
+          "format": "carousel",
+          "hook": "Claude Code has a skill marketplace. Almost no content creators know it exists.",
+          "caption": "Claude Code has a skill marketplace. Almost no content creators know it exists.\n\nHere are the five that change how you work:\n\nCharlie Hills Social Media OS 17 skills in one install. The actual system behind 350K followers. Voice, reels, hooks, carousels, scoring. Start here.\n\nHook Generator Five proven hook frameworks built in. PAS, AIDA, BAB, STAR, SLAY. Solves the scroll-stop problem before you write anything else.\n\nHumanizer Removes every AI writing tell. Em dashes, uniform paragraphs, flat sentence rhythm. The output reads like a person wrote it.\n\nVoice Builder Install this before the rest",
+          "url": "https://www.instagram.com/p/DYhxlDvApTb/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/674585748_17882689185561314_2162084716757852458_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tRqkshKfMAAQ7kNvwHOgL5l&_nc_oc=AdqgUNXEUp58eNn0iRnWWK1gEu7hrTu3CG-dp_zNKP_xETB21Uw8poalxj1dUQx3WB0&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=RUUCMrhgfGdXWmOVQ5Sa7g&_nc_ss=70689&oh=00_AQTG94KzXzd8BtuSKd9e-GjJPDuuRlJcvXejedKfvskwLg&oe=6AF25E75",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 77,
+          "date": "2026-05-19T06:23:19.201Z",
+          "format": "carousel",
+          "hook": "5 Claude Code front-end skills running in every client build I ship.",
+          "caption": "5 Claude Code front-end skills running in every client build I ship.\n\nNot hype. These are the actual installs behind 200+ production workflows and $2k+ saved per client per month.\n\nSwipe through. Save slide 6. That one pairs two of them into a full design QA pipeline.\n\nComment SKILLS and I'll send you the full setup guide.\n\n#ClaudeCode #AIAutomation #FrontEnd #AITools #AIFLOXIUM ClaudeCodeSkills WebDevelopment AIWorkflow NoCode Automation",
+          "url": "https://www.instagram.com/p/DYgpIxkAgti/",
+          "img": "https://scontent-lhr6-2.cdninstagram.com/v/t51.82787-15/704057091_17882611938561314_3186106094721844098_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8s26p_4_FgoQ7kNvwHKS7Q7&_nc_oc=AdqYrang0-dv9gBKRFtbj29AYHwX1pQx7DiIk8WH1fXA5fRdP3BjzZ29oOEdZ456Lmg&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_gid=RUUCMrhgfGdXWmOVQ5Sa7g&_nc_ss=70689&oh=00_AQRe9T_reMm0hMFZ834iAI8Chyq-D1bg1gGuu5YQbfA1gQ&oe=6AF233D9",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "SKILLS"
+          ]
+        },
+        {
+          "n": 78,
+          "date": "2026-05-18T11:43:19.749Z",
+          "format": "carousel",
+          "hook": "You have been prompting Claude wrong this whole time.",
+          "caption": "You have been prompting Claude wrong this whole time.\n\nThe output has been telling you that every single session.\n\nSeven habits fix it. \n\nOpus 4.7 with Extended Thinking turned on before you type anything. \n\nOne voice.md file instead of a prompt library that never gets used. \n\nAskUserQuestion tool so Claude asks what it needs before writing. \n\nA don't list that defines your taste better than any positive description ever will.\n\n Global Instructions set once and running forever. \n\nThree folders that contain exactly what Claude needs and nothing it does not.\n\n Connectors added in 30 seconds so C",
+          "url": "https://www.instagram.com/p/DYeo9t2Arvz/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/687631502_17882483250561314_1531649475752653821_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6fPQThGPwxsQ7kNvwHvi-fF&_nc_oc=Ado8HdK2H38p3rouNTBn396yaxd5Y177Mo1_duOO9bDwAnSsRlLKbti7jF91fN4I5W0&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=RUUCMrhgfGdXWmOVQ5Sa7g&_nc_ss=70689&oh=00_AQTn25bUgjPIShQJ2H6LSJAWGNxtRYywr7EkwuYtoG3Mww&oe=6AF2428B",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 79,
+          "date": "2026-05-15T07:30:15.816Z",
+          "format": "image",
+          "hook": "One thing I noticed working with ecom brands:",
+          "caption": "One thing I noticed working with ecom brands:\n\nMost stores do not have a traffic problem.\nThey have an operations problem.\n\nAbandoned carts never followed up.\nSupport tickets answered manually.\nNo win-back flow.\nInventory decisions based on guesses.\nSEO outsourced for thousands every month.\n\nSo I put together a free guide with the exact automation systems I would build today if I were running an ecom brand from scratch.\n\nIncludes:\n• AI customer support setup\n• Cart recovery systems\n• Inventory forecasting\n• SEO automation workflows\n• Post-purchase retention flows\n\nComment ECOM and I’ll send it",
+          "url": "https://www.instagram.com/p/DYWdnlXgujd/",
+          "img": "https://scontent-lhr6-2.cdninstagram.com/v/t51.82787-15/696637498_17881962270561314_2164143007632933200_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gqmrs43kcCQQ7kNvwEP6dSw&_nc_oc=AdqTV5nmQaGewu3jTmyHE1Hcz21MRq7rrpVNRwCEdHN94WkoooHOyC8hjX4grjMkVZY&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_gid=RUUCMrhgfGdXWmOVQ5Sa7g&_nc_ss=70689&oh=00_AQRvHPjA49GeKh1c3weikvrf8eMrsy7EH7EmiodF5TTSfQ&oe=6AF25C27",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "ECOM"
+          ]
+        },
+        {
+          "n": 80,
+          "date": "2026-05-09T05:02:32.771Z",
+          "format": "image",
+          "hook": "You will never waste an hour searching for Claude Code skills again.",
+          "caption": "You will never waste an hour searching for Claude Code skills again.\nI found the 50 best ones, so you don't have to.\nDirect links. Sorted by niche.\n\nI packaged them all into one doc.\n\nHere is what's inside:\n\n→ The #1 most installed community skill (725K installs). Forces Claude to plan, test, and review like a senior engineer before touching code\n→ The social media OS behind 350K followers and 100M views/year. 17 skills for voice, posts, reels, thumbnails, carousels, and post scoring\n→ A deep research engine that beats OpenAI Deep Research on quality benchmarks. 8-phase pipeline with source cr",
+          "url": "https://www.instagram.com/p/DYGv8a1AkHv/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/686523059_17880948444561314_3855566849588188720_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=bZwvBbsSTMcQ7kNvwGRHcl4&_nc_oc=AdpbsM2set4j-6dE8Du7BMJvXgZgDkV9BRMUzG683m2gqKk5Lv8YA7Ex9d_Q2l92exo&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=RUUCMrhgfGdXWmOVQ5Sa7g&_nc_ss=70689&oh=00_AQQ7uFhiBf_NQW46WhfuUaX0Em3UjN-hTs93ID4Mkt_tnQ&oe=6AF26821",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "SEND"
+          ]
+        },
+        {
+          "n": 81,
+          "date": "2026-05-07T11:07:37.889Z",
+          "format": "image",
+          "hook": "Everyone debates Claude Code vs Codex vs Gemini.",
+          "caption": "Everyone debates Claude Code vs Codex vs Gemini. \nI spent 200+ builds asking the wrong question too. \nStop asking which is better. Start asking which fits this task.\n\n#xodex #claudecode #gemini #ai",
+          "url": "https://www.instagram.com/p/DYCQIokAiuA/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/685792185_17880660297561314_7079686955473462220_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yub8yNUwbLsQ7kNvwGOurCo&_nc_oc=Adqe7YXYgldLWTNlMO9MV6v5YWNGXNqbGg0tmMN11h9ek2JN0aZJPY3wyN_wcGaKiUY&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=RUUCMrhgfGdXWmOVQ5Sa7g&_nc_ss=70689&oh=00_AQTc6gf87_Hmb3dW-PY4oq0QaTxK7EpJ7BsSFLGehTVF-w&oe=6AF2538A",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 82,
+          "date": "2026-05-06T06:39:45.585Z",
+          "format": "carousel",
+          "hook": "Shipping 12 tools a week sounds impossible.",
+          "caption": "Shipping 12 tools a week sounds impossible.\nUntil you stop writing code and start managing agents.\n\nThe WAT Framework is three stages. Write your objective in plain English. Claude maps the context across your codebase automatically. Act means Claude executes, creates files, installs packages, runs shell commands directly in your terminal. Test means the agent runs the code, catches errors, and iterates until tests pass. You only review the final product.\n\nWhat used to take 2 months now takes days.\n\nThe shift from Builder to Orchestrator is the only move that matters right now. The CLI is your",
+          "url": "https://www.instagram.com/p/DX_MrzsAhnT/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/684669310_17880469560561314_1560027435636907133_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=bnt--LIwjQ4Q7kNvwHV6O4m&_nc_oc=AdqmVLaEye9S2pOx2fGbvChTHQomMVPbYAOchgbPTGhYLnH-WrwlLoq0Zc_dgqxmte0&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=RUUCMrhgfGdXWmOVQ5Sa7g&_nc_ss=70689&oh=00_AQTThYIddtjIRbhdREh-q-sDvmA-pMAlz1VYhg2wPwW64Q&oe=6AF237F9",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 83,
+          "date": "2026-05-02T07:21:08.947Z",
+          "format": "image",
+          "hook": "I do not have a morning routine. I do not journal. I do not meditate.",
+          "caption": "I do not have a morning routine. I do not journal. I do not meditate.\nI open Claude Code, and I build.\nHere is what a real week looks like for a one-person AI operation.\n\nMonday started with a client brief. Restaurant business. They wanted a voice agent to handle reservations, answer FAQs, and qualify leads before a human ever picked up.\n\nI opened Claude Code, wrote the brief before the first prompt, entered plan mode, and had a working prototype by end of day. The kind of thing a dev agency would quote 3 weeks for.\n\nTuesday, I switched to apepublish.com. Hit a Next.js error I had not seen bef",
+          "url": "https://www.instagram.com/p/DX0-Pc9Asnq/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/682704061_17879809914561314_1604723012782990555_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Cd_0gFX4_hgQ7kNvwGRNU6q&_nc_oc=Adqa52lp21i9HHSwwUkfbyRHin7EmVPnJINr3ih6pRJ9vK2XgpwXm510CKygvvNRHek&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=RUUCMrhgfGdXWmOVQ5Sa7g&_nc_ss=70689&oh=00_AQQBc-ssfn2QUnVS35eT9jVW5knMqZvM53GnRlIME1yLtg&oe=6AF2363E",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 84,
+          "date": "2026-05-01T10:12:28.814Z",
+          "format": "image",
+          "hook": "One developer tracked his Claude token usage.",
+          "caption": "One developer tracked his Claude token usage.\n\n88.5% went to re-reading old messages. Only 1.2% went to the actual answer.\n\nThat is not a Claude problem. That is a session management problem.\n\n17 habits that fix it: convert PDFs to .md before uploading, plan in Chat and build in Cowork, batch tasks into one message instead of three, edit your message instead of sending a new one, restart instead of following up, keep your folder clean, turn off features you do not need per session, use Projects for recurring files, and stop using Claude for tasks it was never built to do.\n\nThe one that surpris",
+          "url": "https://www.instagram.com/p/DXytDcagn9u/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/683874375_17879641827561314_899036087051051680_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=xwaU5-1N_oIQ7kNvwFsGb9U&_nc_oc=AdryO3clpQpCC53ghuLJhMiFxWa1GopVaUDzy5Sl6NF3UBZ8GhFDm6TK76fszFU44Po&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=RUUCMrhgfGdXWmOVQ5Sa7g&_nc_ss=70689&oh=00_AQQFo7F14eMG38AVdL18VbdkwmpCBoEDV1bUvKNLlH9huQ&oe=6AF26154",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 85,
+          "date": "2026-04-30T06:44:43.045Z",
+          "format": "image",
+          "hook": "Claude Code is not the best coding agent for everyone right now.",
+          "caption": "Claude Code is not the best coding agent for everyone right now.\n\nI switched to Antigravity plus Codex last month. Still using Opus 4.6 through Antigravity for heavy reasoning and architecture work. Using Codex 5.5 for the execution layer.\n\nThe token burn on Claude Code for daily production builds was unsustainable. Hitting limits mid-project, mid-workflow. \n\nCodex at $20 a month changed the math entirely.\n\nOutput quality on Codex 5.5 surprised me. Not theoretical. Actual production workflows running cleanly.\n\nIs it worth switching? Depends entirely on how you build. Drop a comment with your c",
+          "url": "https://www.instagram.com/p/DXvwe3mAodH/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/683875608_17879440779561314_1949126127449457081_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5gOzEUh-gGEQ7kNvwFVsXCD&_nc_oc=AdomMALGg2Bk0BQTwxWuBdz-bz2ZUy5J6tu2YFoYKanPrMa3Bus1P4LsgZ3W2miyLtU&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_OLEeHxTpeeqvKlVLad4mA&_nc_ss=70689&oh=00_AQTdnfn0-RUJVnmljQDQ6MiUL6xsYy-FAZL21OKLPSrt_g&oe=6AF25D90",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 86,
+          "date": "2026-04-28T07:08:57.301Z",
+          "format": "image",
+          "hook": "AI agencies are not the future of AI automation.",
+          "caption": "AI agencies are not the future of AI automation.\nThey are the most expensive way to get it wrong.\nHere is what actually works.\n\nYou sign a contract. A salesperson hands you to a project manager. The project manager briefs a strategist. The strategist briefs the person who actually builds the thing. That person opens Claude, Make, or n8n and gets to work.\n\nFour people. One builder. You paid for all four.\n\nThe builder is not the problem. The structure is.\n\nI have been on both sides of this. I know what the actual build work looks like. And I know what the markup looks like on top of it.\n\nWhat a ",
+          "url": "https://www.instagram.com/p/DXqpqo-AiJu/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/683451492_17879088159561314_3096340971772895922_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4XsrHf9WnGgQ7kNvwEi6QL0&_nc_oc=AdpTlNmuLB7LojA1q64uodTWZG3lDFtMXrttKly4KB2i2IyqVKRlzosZZRubPUDEANs&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_OLEeHxTpeeqvKlVLad4mA&_nc_ss=70689&oh=00_AQQ6pC8N9-msDx5lkWZ4UX4pNURtsagNNYYbFF9aaaR3hQ&oe=6AF2659A",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 87,
+          "date": "2026-04-23T16:58:07.624Z",
+          "format": "carousel",
+          "hook": "One file changes how Claude Code works forever.",
+          "caption": "One file changes how Claude Code works forever.\n\nIt is called CLAUDE.md and it sits at the root of your project.\n\nWithout it Claude starts from zero every session. With it Claude knows your entire project before you type a single word.\n\nWhat goes in it: your tech stack, naming conventions, folder structure, decisions already made, and code style preferences.\n\nThe one rule: keep it under 2,000 words. Too long and Claude stops reading carefully and starts summarising loosely. Tight and specific beats long and vague every time.\n\nCLAUDE.md loads every session. Skills load on demand. Keep CLAUDE.md",
+          "url": "https://www.instagram.com/p/DXe1HfXkxKU/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/671170486_17878310607561314_5974569354645139527_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZSFnbExEh4sQ7kNvwH3ELY4&_nc_oc=AdqLgrtEPYOy19eMQ7yzDMxy4_r_X3uB9wzjyoe-PzvRR8Nj9vBd_t9UxHr-szYKycQ&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_OLEeHxTpeeqvKlVLad4mA&_nc_ss=70689&oh=00_AQQCu1uqcdOoLfZybXq1ULg2uhJKDMc9g5S58sdcjpEyAQ&oe=6AF24EE0",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 88,
+          "date": "2026-04-22T11:47:19.320Z",
+          "format": "image",
+          "hook": "Claude Code without CLAUDE.md is like hiring a senior developer and never giving them a brief.",
+          "caption": "Claude Code without CLAUDE.md is like hiring a senior developer and never giving them a brief.\n\nThen expecting consistent output.\n\nMost people reset context every session and call it an AI problem.\n\nIt is not.\n\nIt is a setup problem.\n\nOne file defines your stack, your product, your constraints.\n\nAfter that, everything changes.\n\nConsistency improves. Output gets sharper. Iteration becomes faster.\n\nYou would not do this to a real developer.\n\nStop doing it to your system.\n\n#ClaudeCode #AIWorkflow #DeveloperTools #BuildInPublic #AIAutomation",
+          "url": "https://www.instagram.com/p/DXbswNfkxk_/",
+          "img": "https://scontent-lhr6-2.cdninstagram.com/v/t51.82787-15/673874028_17878091253561314_1068130243437325677_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=AsZfVxDYcXcQ7kNvwGvXvzK&_nc_oc=Adp1d-B1Prqx70wKmWUMu4p-UFQpaXu-29849J-KHUAnx6ogK9isG54welPy-Yvg5Nk&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_gid=_OLEeHxTpeeqvKlVLad4mA&_nc_ss=70689&oh=00_AQQ1yZFuC6vdrv9ZIJGKtF76170jicY3QUgvsFKSz0m8Pg&oe=6AF252A0",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 89,
+          "date": "2026-04-21T11:45:10.047Z",
+          "format": "image",
+          "hook": "Most Claude Code users are running on 3 of these 12 features.",
+          "caption": "Most Claude Code users are running on 3 of these 12 features.\n\nThe other 9 are sitting there doing nothing.\nCLAUDE.md loads your project memory every session automatically. \n\nPlan Mode drafts the full plan before writing a single line. \n\nSkills load on demand instead of bloating every session. \n\nHooks fire shell scripts on specific events.\n\n MCP connects Claude to any database or API without custom code. \n\nSubagents run in parallel so hours become minutes. \n\nRewind steps back to any checkpoint cleanly.\n\n12 features. Most people use 3.\n\nSave this post. Come back to it every time you open Claude",
+          "url": "https://www.instagram.com/p/DXZHtjjAsc0/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/671150327_17877929076561314_8117122068388829742_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uGPvpC3-PCEQ7kNvwGoR7t9&_nc_oc=AdruzZlMCm07tgml3cK1MQ5mOxUp53AofkB5vTZyutcsEP4wrxeAIsgaL3w3FpVMRRw&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=_OLEeHxTpeeqvKlVLad4mA&_nc_ss=70689&oh=00_AQQZ9FozHiGKseC9V1rcC6S8-kHqwPaSvUZPRKD5XSg3LA&oe=6AF247D7",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 90,
+          "date": "2026-04-20T05:39:59.365Z",
+          "format": "carousel",
+          "hook": "Someone went from 0 to 22K followers in 30 days.",
+          "caption": "Someone went from 0 to 22K followers in 30 days.\n\nNot by posting more. Not by going viral once.\n\nBy installing 7 Claude Code skills that handle the entire content system automatically.\n\n/brand-voice builds your voice profile first so every other skill sounds like you not a chatbot.\n\n/spy monitors competitors, pulls their top hooks, and tells you exactly what is working in your niche right now.\n\n/script turns any topic into a record-ready script written in your exact speaking style.\n\n/viral generates 10 video ideas grounded in your real perspective. Research as fuel, not as the final word.\n\n/co",
+          "url": "https://www.instagram.com/p/DXV5ICWAtri/",
+          "img": "https://scontent-lhr6-2.cdninstagram.com/v/t51.82787-15/670351156_17877712980561314_4629338307312197643_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LYvJnuGtYoQQ7kNvwFzEtH8&_nc_oc=AdqnSPWYUc_tAu11Z8LyIqRIsF47rGH8gHWoOIu5lAFmYAZaunfCerA0NwfXrtfNDmY&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&_nc_gid=_OLEeHxTpeeqvKlVLad4mA&_nc_ss=70689&oh=00_AQTQ_fX2Rhc_QdCxB-WLo5sVRUwKPT0xbxvU7blJdrKv6A&oe=6AF25F5A",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "SKILLS"
+          ]
+        },
+        {
+          "n": 91,
+          "date": "2026-04-19T05:54:15.501Z",
+          "format": "image",
+          "hook": "Most AI agents are trapped inside their own walls.",
+          "caption": "Most AI agents are trapped inside their own walls.\n\nMCP is the protocol that connects them to the outside world.\n\nBefore MCP every agent built its own integration for every tool. Custom Slack connection. Custom GitHub client. Custom Google Drive API. Every time. For every agent. From scratch.\n\nAfter MCP one protocol connects everything. One layer. Every tool accessible through the same standardised interface.\n\nThe flow: user sends query, MCP Client routes it, LLM decides which tool to call, MCP Server makes the external API call, response comes back, LLM generates the answer, user gets the res",
+          "url": "https://www.instagram.com/p/DXTV9q6Ag43/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/670783849_17877542208561314_9141570214026138378_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4tNFRSXU10UQ7kNvwG5v5ls&_nc_oc=AdqBaAqRXltDt4vR4axfUe_4peOuAKwkFs6rVqPUWzO9R92piASgO5_HC-BDR_kttiU&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_OLEeHxTpeeqvKlVLad4mA&_nc_ss=70689&oh=00_AQS1XiUwgcp0B-qnl8Hh76DcTgv6qDjU61M_ZONscpZW9g&oe=6AF25A72",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 92,
+          "date": "2026-04-04T06:42:17.257Z",
+          "format": "carousel",
+          "hook": "Most people re-explain themselves to Claude at the start of every single session.",
+          "caption": "Most people re-explain themselves to Claude at the start of every single session.\nSame role. Same tone. Same rules. Every time.\n\nI stopped doing that months ago. The answer is Claude Skills.\n\nHere is the exact setup. Open Cowork. Select Opus 4.6 with Extended Thinking on. Type: \"Use the skill-creator to help me build a skill for [your task].\" Answer the interview extensively. Review the SKILL.md. Install it.\nDone. Claude auto-loads that skill whenever the task matches. No invoking. No setup. Zero re-explaining.\n\nThe three Skills worth building first: a LinkedIn post Skill that locks in your fo",
+          "url": "https://www.instagram.com/p/DWsziUoAsId/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/658063025_17875113135561314_9164886049422140100_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6SkphqzoOm0Q7kNvwHvUXU_&_nc_oc=AdrumS56mXB2VLiC4uO8-mOgighljQpNa3UgTbD-jwoQKGm74XnUtFxD_nkaoWH8c-8&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_OLEeHxTpeeqvKlVLad4mA&_nc_ss=70689&oh=00_AQR1wO40muQfKAVLcevCNMDd6ZzFc0UiT3Ryw1J2-zqkhw&oe=6AF24D88",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 93,
+          "date": "2026-04-02T05:26:32.438Z",
+          "format": "image",
+          "hook": "I was scrolling Reddit last night and a developer said he typed \"hello\" and it consumed 2% of his weekly Claude token limit.",
+          "caption": "I was scrolling Reddit last night and a developer said he typed \"hello\" and it consumed 2% of his weekly Claude token limit.\n\nHere is what I changed to stop burning tokens on nothing.\n\nStop writing long filler prompts. \nStop asking Claude to restate the question. \nStop pasting full files when you only need one section. \nTell Claude the format upfront: \"reply in 3 bullets\" or \"under 150 words.\" \nUse smaller models for smaller tasks. Haiku handles classification, tagging, and formatting just as well as Sonnet at a fraction of the cost.\nRight-sizing your model alone can cut costs by 5 to 20 times",
+          "url": "https://www.instagram.com/p/DWnhRyOgob_/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/659818519_17874709152561314_7113970683875486448_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gJvjJplfzDAQ7kNvwGsuxRc&_nc_oc=AdqeDjLZfhdmrDH78q5vpfJXGHHNsHaREDHapI_Az1o5cXmbqrJ2qKp0_C0KKsu_Fmw&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_OLEeHxTpeeqvKlVLad4mA&_nc_ss=70689&oh=00_AQTj9QAA_eke8LA2svhG_ZY0CGgI9ffceHTmLRSkkhXe1g&oe=6AF267F8",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 94,
+          "date": "2026-04-01T12:40:16.956Z",
+          "format": "image",
+          "hook": "Most people open Claude Code and immediately start prompting.",
+          "caption": "Most people open Claude Code and immediately start prompting.\n\nThat is the single biggest mistake I see.\nI have built 200+ AI automation workflows. The ones that ship fast all follow the same system.\n\nStart in plan mode. Write the goal clearly. Let Claude map every step before touching a single file. Review the plan. Then switch to auto-accept and let it execute end to end.\n\nThe three features that change everything: \nMCP connects Claude to your actual tools. \nSkills are reusable instruction packs that auto-load when relevant. CLAUDE.md gives Claude permanent memory about your project.\n\nMost p",
+          "url": "https://www.instagram.com/p/DWluHuxgp-0/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/658998533_17874593028561314_8311334247187064739_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JzQvwApiVj0Q7kNvwHk8ZA7&_nc_oc=Adqux9hThdPV-rNgUg5yqJ79OZILG39O-nkHfsP7yAb8HdlU4IxMQ39llb9lckZgKbo&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_OLEeHxTpeeqvKlVLad4mA&_nc_ss=70689&oh=00_AQTDwAtBj7VI6fx9-WV1LbskUFejsv6E12gC8h1c0DWifg&oe=6AF2650A",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 95,
+          "date": "2026-04-01T06:04:17.639Z",
+          "format": "carousel",
+          "hook": "Full list with descriptions:",
+          "caption": "Full list with descriptions:\n\nAwesome Claude Code — 35K stars\nEverything Claude Code\nClaude Code Best Practice\nContinue — 20K stars\nOpen Interpreter — 58K stars\nAutoGen — 54K stars\nLangChain — 126K stars\nFlowise — 49K stars\nSupabase CLI — 13K stars\nPrompt Engineering Guide — 54K stars\nSkill Creator (Anthropic official)\nGet Sh*t Done\nBolt.new clone\nObsidian — 58K stars\n\nStar every one. Come back to the right one when you need it.\n\nWhich one did you not know existed?\n\n#ClaudeCode #AIAutomation #OpenSource #BuildWithAI #AIFLOXIUM",
+          "url": "https://www.instagram.com/p/DWlAzbHAuTe/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/657698240_17874543948561314_7821448645519702639_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kx9XPXMF5S4Q7kNvwHWZl_t&_nc_oc=AdqS5QsFnHRreV_FPUP8V-OVnL5qc4laOCgKuhHnmdjiBbMFoSpqSMW8TuI1ZCX0qvo&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_OLEeHxTpeeqvKlVLad4mA&_nc_ss=70689&oh=00_AQTp75rJVvb8hIXZ77MH6AbdtSwnPOKhiHRnAXO4eeCH_A&oe=6AF2669B",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 96,
+          "date": "2025-10-27T14:20:52.545Z",
+          "format": "reel",
+          "hook": "Hiring? Stop reading resumes manually.",
+          "caption": "Hiring? Stop reading resumes manually.\n\nThis n8n workflow does it automatically with AI.\n\nHow it works:\n→ Candidates email resume or fill form\n→ AI extracts name, email, phone\n→ Analyzes education, job history, skills\n→ Scores candidate fit (1-10) for the role\n→ Saves everything to Google Sheets\n\nWhat you get:\n✓ Instant candidate evaluation\n✓ Organized spreadsheet with all details\n✓ AI justification for each score\n✓ 100 resumes screened in 10 minutes\n✓ No manual data entry\n\nBuilt with n8n + OpenAI GPT-4o. Works 24/7.\n\nPerfect for recruiters, HR teams, or anyone hiring at scale.\n\nWant this for ",
+          "url": "https://www.instagram.com/p/DQUNn_0AlGe/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.71878-15/572160647_696003119729436_619776244730268140_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=w7Ib9SNNlP8Q7kNvwFneo4l&_nc_oc=AdoF1aueZmQ_IaWupGs1f2Mpl6zLbVqEv74oYF_ivrS-1WpYAHMqXjTBra5siTUxZ3I&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=_OLEeHxTpeeqvKlVLad4mA&_nc_ss=70689&oh=00_AQSs2GKqGcC2ZgIdr5C8UWgB94o8trfa4DgGn0iFdjZYiQ&oe=6AF26421",
+          "likes": null,
+          "comments": null,
+          "plays": 21,
+          "asks": []
+        },
+        {
+          "n": 97,
+          "date": "2025-10-27T07:06:22.457Z",
+          "format": "reel",
+          "hook": "Spending 2+ hours daily managing email? This n8n workflow does it automatically.",
+          "caption": "Spending 2+ hours daily managing email? This n8n workflow does it automatically.\n\nAI reads every incoming email and sorts it into the right category - Priority, Business, Personal, Newsletters, Notifications, Administrative, or Spam.\n\nHow it works:\n→ Gmail trigger checks every 15 minutes\n→ AI analyzes subject, content, and sender\n→ Auto-applies correct label\n→ Even sorts your old emails (one-time cleanup)\n\nWhat this means:\n✓ Zero Inbox chaos\n✓ Important emails never buried\n✓ Spam filtered automatically\n✓ 2 hours saved daily\n✓ Works 24/7 without you\n\nBuilt with n8n + OpenAI GPT-4o-mini. Runs co",
+          "url": "https://www.instagram.com/p/DQTb5nQApf4/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.71878-15/573320339_807174911910451_5476874513822693454_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=E6VLbEgH3eQQ7kNvwGmrnzz&_nc_oc=Adqj3OmXZmtzY_HB8wz0AJcPcWtw_AnGOGmqJbUf513p7X5I25aP-hDoxcW6m0pGOcM&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=mPTrCqDpNSZiP1nzQJShwA&_nc_ss=70689&oh=00_AQTryWAFu1En-Qc7ma0WwNqVUoE-CwEfWtCFk5s8gMms7Q&oe=6AF258C5",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 98,
+          "date": "2025-10-24T06:53:45.616Z",
+          "format": "carousel",
+          "hook": "The Complete n8n Learning Roadmap: Zero to AI Agent Builder 🚀",
+          "caption": "The Complete n8n Learning Roadmap: Zero to AI Agent Builder 🚀\n\nSwipe through the 5 phases that take you from beginner to building production-ready AI automation systems →\nAfter building 50+ workflows, this is the exact learning path I wish I had when starting.\nThe Reality:\n\nMost people get stuck in Phase 1, building simple automations forever. The magic happens when you reach Phase 2-4, combining AI + automation + interfaces.\n\nTime Investment:\n\n→ Part-time (10 hrs/week): 5 months\n→ Full-time (40 hrs/week): 6 weeks\n→ Intensive (60+ hrs/week): 1 month\n\nWhat You'll Be Able to Build:\n\n✓ AI chatbo",
+          "url": "https://www.instagram.com/p/DQLsEmbgrmS/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/570391160_17852927811561314_511510007676280733_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZfX_sJbrdY4Q7kNvwEM5My5&_nc_oc=AdoH7lxzOOjKNnUJkRjDU6xbxQBVAFV_wJi2BLAtsiuScsD2tX-tVZqFxJjTBz6grgI&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=mPTrCqDpNSZiP1nzQJShwA&_nc_ss=70689&oh=00_AQR5GarddB7tY-TItk08_xUIEZO_9NxdsCYXyXeDc51LZg&oe=6AF26519",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 99,
+          "date": "2025-10-17T15:47:39.814Z",
+          "format": "reel",
+          "hook": "🤖 Meet Richei: The AI chatbot that books my agency consultations automatically",
+          "caption": "🤖 Meet Richei: The AI chatbot that books my agency consultations automatically\n\nSpent the last week building an intelligent customer assistant for Aifloxium, and the results are insane.\n\nWhat Richei does:\n✓ Answers every service question accurately (trained on complete knowledge base)\n✓ Provides real pricing information and case studies\n✓ Qualifies leads with smart questions\n✓ Books consultations through Calendly integration\n✓ Captures leads via Make.com automation\n✓ Sends instant email notifications\n✓ Works 24/7 without human supervision\n\nThe tech behind it:\n→ Voiceflow for AI conversation d",
+          "url": "https://www.instagram.com/p/DP6nm5mgj-T/",
+          "img": "https://scontent-lhr6-1.cdninstagram.com/v/t51.71878-15/566445218_1185919440255175_6309057462824367766_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=NdprPqf_vakQ7kNvwHcA9FN&_nc_oc=AdrFAijn7u8eZ3gEKov4w4CgOltNkK2x9GgwOkoGwCRDLDDPHr4r2lMDtjfE2uCs-78&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=mPTrCqDpNSZiP1nzQJShwA&_nc_ss=70689&oh=00_AQTGwpGEJk9atXlMlBnW_NDt5aVleIMtxtm24NU0x09Z2w&oe=6AF25D46",
+          "likes": null,
+          "comments": null,
+          "plays": 8,
+          "asks": [
+            "RICHEI"
+          ]
+        },
+        {
+          "n": 100,
+          "date": "2025-10-13T03:25:21.314Z",
+          "format": "image",
+          "hook": "💼 Lead generation in 60 seconds vs 5 hours manually",
+          "caption": "💼 Lead generation in 60 seconds vs 5 hours manually\n\nJust built an AI agent that scrapes Google Maps for qualified business leads automatically.\n\nSales teams waste entire afternoons copying contact information from Google Maps into spreadsheets. I automated it completely.\n\nHow it works:\n1️⃣ Tell AI what you're looking for (e.g., \"real estate agencies in London\")\n2️⃣ AI searches Google Maps automatically\n3️⃣ Extracts name, address, phone, website, hours, ratings\n4️⃣ Saves everything to Google Sheets\n5️⃣ Clean, structured data ready for outreach\n\nReal example: 50 qualified real estate contacts ",
+          "url": "https://www.instagram.com/p/DPu_ekkgjil/",
+          "img": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/563358417_17851609824561314_1032517456636744791_n.webp?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=g8id2ZlF6foQ7kNvwFTvvYy&_nc_oc=AdoG2YCm-rUsX_S5VgJCoTOVJmoCSfhuJZoxY3N1DNR6NeDhkj4eTa36EIE3kTpznKE&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=mPTrCqDpNSZiP1nzQJShwA&_nc_ss=70689&oh=00_AQT1_E0cJlsME-Ws2RoZMBrSQnfNYeGqrj8uaDAlQh-eSQ&oe=6AF240F8",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "MAPS"
+          ]
+        }
+      ]
+    }
+  ]
+}

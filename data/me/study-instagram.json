@@ -1,0 +1,302 @@
+{
+  "built": "2026-11-05T12:58:58.722Z",
+  "raw": "2026-11-05-instagram-me.json",
+  "net": "instagram",
+  "creators": [
+    {
+      "name": "shadabdoai",
+      "full": "ShadabDoAI",
+      "followers": 67,
+      "bio": "AI Automation Expert | Helping Businesses Eliminate Manual Work with Automations | 200+ Workflows Deployed | Building Smarter Businesses",
+      "stats": {
+        "posts": 12,
+        "per_week": 2.3,
+        "span_days": 33,
+        "formats": {
+          "image": 83,
+          "reel": 17
+        },
+        "lift_by_format": {
+          "image": 0,
+          "reel": 0
+        },
+        "slides": null,
+        "chars": 1051.5,
+        "words": 154,
+        "lines": 15,
+        "hook_chars": 59.5,
+        "hashtags": 4.5,
+        "emoji": 0.5,
+        "question_end": 17,
+        "cta": {
+          "save": 67,
+          "comment WORD": 33,
+          "comment / tell me": 33,
+          "follow": 25
+        },
+        "likes": 0,
+        "comments": 0,
+        "views": null,
+        "likes_hidden": 0,
+        "er": 0,
+        "aspect": {
+          "4:5 portrait": 11,
+          "9:16 tall": 1
+        },
+        "top_tags": [
+          "#buildinpublic",
+          "#claudecode",
+          "#softwareengineering",
+          "#solopreneur",
+          "#artificialintelligence",
+          "#claudeai"
+        ],
+        "hours": [
+          10,
+          12,
+          18
+        ],
+        "days": [
+          "Thu",
+          "Tue",
+          "Sun"
+        ]
+      },
+      "posts": [
+        {
+          "date": "2026-11-05T09:54:09.000Z",
+          "format": "image",
+          "slides": 1,
+          "likes": 1,
+          "comments": 0,
+          "views": null,
+          "lift": 1,
+          "url": "https://www.instagram.com/p/DfWwX22iw3V/",
+          "w": 1440,
+          "h": 1800,
+          "hook": "(no caption)",
+          "caption": "",
+          "alt": "Photo by ShadabDoAI on November 05, 2026. May be a Twitter screenshot of text.",
+          "img": "https://instagram.fsyd11-1.fna.fbcdn.net/v/t51.82787-15/890716683_17910625341561314_6433765917910646438_n.webp?_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAyMzYxNjA2Mjc3OTc1NTk4OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=sDg5NlfMve4Q7kNvwGSJhZ5&_nc_oc=Ado7dpVMsPe683u-VcLdZUlRP_ojoglMykO50ISjjneWvozhFUPv0ZkLxqgQdIuBjuM&_nc_zt=23&_nc_ht=instagram.fsyd11-1.fna&_nc_gid=LaCzNz3-KURFhL_VPW4mwA&_nc_ss=70689&oh=00_AQQ_y4lvu8PaBVcZurxUJ6sOO4FFNK8CioBUTyvYfv44zA&oe=6AF2619A"
+        },
+        {
+          "date": "2026-11-05T06:01:32.000Z",
+          "format": "reel",
+          "slides": 1,
+          "likes": 0,
+          "comments": 0,
+          "views": null,
+          "lift": 0,
+          "url": "https://www.instagram.com/p/DfWVtPxiMQC/",
+          "w": 640,
+          "h": 800,
+          "hook": "You typed 1 line. Claude read all this 👇",
+          "caption": "You typed 1 line. Claude read all this 👇\n\nOne dev asked Claude Code to reply \"OK\".\nThat 1-word reply carried 64,887 tokens.\n\nWhat eats your limit:\n1. What rides along with every message: hidden rules, the tool list, your CLAUDE.md, your whole chat\n2. What runs while you wait: status labels every 30 seconds, chat titles, next-message suggestions\n3. Cache misses: about 20x the cost of a hit\n\nOne team lost 16.4% of a week's spend to those status labels. Anthropic just made them about 99% cheaper.\n\nDo this today:\n→ run claude update\n→ type /context and cut the biggest block\n\nComment LIMIT and I'll DM you 10 ways to make your limit last.\nSave this for your next build.\n\nWhat's the biggest block i",
+          "alt": "Video by ShadabDoAI on November 04, 2026. May be a graphic of text.",
+          "img": "https://instagram.fsyd11-1.fna.fbcdn.net/v/t51.71878-15/887316352_1469078255151412_8170499321892413732_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAyMzQ5ODc4NTM5MjQ3NzE4Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=9dgD7cBPKCAQ7kNvwHILLoX&_nc_oc=AdoQee4un6pnHuhvLYG0qN6FK7datMXrjYzALgMZe7k3kD5_acDv178jvw_NiAnnMjQ&_nc_zt=23&_nc_ht=instagram.fsyd11-1.fna&_nc_gid=LaCzNz3-KURFhL_VPW4mwA&_nc_ss=70689&oh=00_AQQQLRmh5JfxbV18C2VJ367aigI6FGOtn4wFyCOQRmn-Hg&oe=6AF2445F"
+        },
+        {
+          "date": "2026-10-12T07:54:21.000Z",
+          "format": "reel",
+          "slides": 1,
+          "likes": 0,
+          "comments": 0,
+          "views": null,
+          "lift": 0,
+          "url": "https://www.instagram.com/p/DeYvg7az0Xc/",
+          "w": 2160,
+          "h": 3840,
+          "hook": "They really just gave away the entire farm for $0... burning $20 to $50 every month on AI subscriptions when flagship models are sitting right here for free is ",
+          "caption": "They really just gave away the entire farm for $0... burning $20 to $50 every month on AI subscriptions when flagship models are sitting right here for free is certified madness.\n\nAbsolute insanity. Claude Haiku 5.5 and Sonnet 4.5 just dropped across three new free portals, and StepFun’s massive Step 5 Preview is live right now with an imminent cutoff date.\n\nHere is the exact breakdown (nearest deadline first—grab these before they disappear):\n\n→ 1. OpenCode Zen (Closes ~Oct 15): Running StepFun Step 5 Preview with a massive 1M context window, vision support, and strict zero data retention. You have about a week left before this door shuts. (opencode.ai/zen)\n\n→ 2. Token Harbor: Claude Haiku ",
+          "alt": "Video by ShadabDoAI on October 12, 2026. May be a Twitter screenshot of text.",
+          "img": "https://instagram.fsyd11-2.fna.fbcdn.net/v/t51.82787-15/840332793_17906409102561314_7597309323053345458_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAwNjE2MDgzOTU1NTg5MjcwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjIxNjAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=0OCXIJ0RMjsQ7kNvwHvcStR&_nc_oc=Adogym_1dLxBgWnCcPI9bkrxpDiqNSOSBYKKBUAQlIqTvqvDN3kEapv5oSuXFDmplLQ&_nc_zt=23&_nc_ht=instagram.fsyd11-2.fna&_nc_gid=LaCzNz3-KURFhL_VPW4mwA&_nc_ss=70689&oh=00_AQSp_N0hVv4MG5cVC9OyTs4ZfxlEMi_QSCLm8-xDgCC60A&oe=6AF26779"
+        },
+        {
+          "date": "2026-10-09T10:05:53.000Z",
+          "format": "image",
+          "slides": 1,
+          "likes": 0,
+          "comments": 0,
+          "views": null,
+          "lift": 0,
+          "url": "https://www.instagram.com/p/DeRQSHXgrsA/",
+          "w": 2400,
+          "h": 3000,
+          "hook": "6 layers of building with AI in 2026. Save this before starting your next build. 📌",
+          "caption": "6 layers of building with AI in 2026. Save this before starting your next build. 📌\n\nHere is the truth: writing prompts is only 15% of building with AI. If you want software that actually works and doesn't break every release, you need the complete stack:\n\n1. Foundation Engine: Match fast models (Gemini 2.5 Flash, Llama 4) to small tasks, and heavy reasoning models (Claude 4 Sonnet, GPT-5, DeepSeek R1) to difficult logic.\n2. Context Rules: Write clear AGENTS.md rule files so the model knows your stack, style, and boundaries from day one.\n3. Live Environment: Connect Model Context Protocol (MCP) servers, terminal commands, and database reads so AI can inspect real files.\n4. Automated Checks: ",
+          "alt": "Photo by ShadabDoAI on October 09, 2026. May be a Twitter screenshot of text.",
+          "img": "https://instagram.fsyd11-1.fna.fbcdn.net/v/t51.82787-15/843299401_17905943460561314_252367388878737177_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAwNDA1MzE1NzMxNDQ3NjgwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjQwMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=0eP6Wb1WhSwQ7kNvwHLo71p&_nc_oc=AdoI5XoN0hTYwnIF3VI-LHCx2y_-qnZUtXhy-8o6yTKjHn_Ap-HOa2-BFki2dXoqosU&_nc_zt=23&_nc_ht=instagram.fsyd11-1.fna&_nc_gid=LaCzNz3-KURFhL_VPW4mwA&_nc_ss=70689&oh=00_AQT_SWS5ri7Fvap1f12mssapK5VfN0CGbg0-T_1IpgpAfg&oe=6AF25588"
+        },
+        {
+          "date": "2026-10-08T05:38:51.000Z",
+          "format": "image",
+          "slides": 1,
+          "likes": 0,
+          "comments": 0,
+          "views": null,
+          "lift": 0,
+          "url": "https://www.instagram.com/p/DeOM7XRAv_7/",
+          "w": 2400,
+          "h": 3000,
+          "hook": "You don't need a $2,000 ghostwriter to grow on LinkedIn.",
+          "caption": "You don't need a $2,000 ghostwriter to grow on LinkedIn.\n\nYou just need Claude loaded with the right skill files.\n\nHere are the 12 free skills you can add right now:\n\n• /post-writer: 20 proven hook formulas\n• /comment-drafter: High-value comments in seconds\n• /reply-handler: Never let hot conversations go cold\n• /humanizer: Removes AI tells and robotic phrases\n• /hook-extractor: Reverse-engineers any viral post\n• /content-planner: Complete 7-day content plan\n• /post-audit: Catches algorithm traps before you post\n• /profile-optimizer: Turns visitors into inbound leads\n• /repurposer: Turns short videos and tweets into posts\n• /thread-monitor: Finds high-value buyers in discussions\n• /team-advo",
+          "alt": "Photo by ShadabDoAI on October 07, 2026. May be a graphic of poster and text.",
+          "img": "https://instagram.fsyd11-1.fna.fbcdn.net/v/t51.82787-15/836458504_17905785042561314_7157556946920691857_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMzE5Mzk3NDc2NzY4MTUzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjQwMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=j6aPzSnhSX4Q7kNvwG5OSB3&_nc_oc=AdpsLBksYjKQheymZlpc53hG_x9RhwCbyFSGNSOThZ6yygRgeXqoqNsO-Ce2mNOvtQQ&_nc_zt=23&_nc_ht=instagram.fsyd11-1.fna&_nc_gid=LaCzNz3-KURFhL_VPW4mwA&_nc_ss=70689&oh=00_AQQ8QWhA4zMbroIr7L1qJj7LKlTSkSsrubmKIxMYY_uuGg&oe=6AF236E5"
+        },
+        {
+          "date": "2026-10-07T13:48:33.000Z",
+          "format": "image",
+          "slides": 1,
+          "likes": 0,
+          "comments": 0,
+          "views": null,
+          "lift": 0,
+          "url": "https://www.instagram.com/p/DeMgLIfAj0i/",
+          "w": 2400,
+          "h": 3000,
+          "hook": "Why 90% of AI setups fail: you are only using the top layer. 🎯",
+          "caption": "Why 90% of AI setups fail: you are only using the top layer. 🎯\n\nMost people open a chat window, type a prompt, get generic results, and quit.\n\nThey think the AI is broken.\n\nIn reality, chat is just Layer 3.\n\nTo make AI actually save you 15+ hours a week, you need all 3 layers:\n\n1️⃣ The Core: Business Logic & Data\nClean data, standard operating steps, clear output definitions, and human sign-off rules. Without this, no prompt works.\n\n2️⃣ The Bridge: Tool Integration & Context\nMCP connectors, project rule files (.md), API webhooks, local memory, and guardrails. This gives AI real access to your files and apps.\n\n3️⃣ The Interface: Daily Execution\nChat prompts, voice notes, slash commands, and ",
+          "alt": "Photo by ShadabDoAI on October 07, 2026. May be an image of text.",
+          "img": "https://instagram.fsyd11-1.fna.fbcdn.net/v/t51.82787-15/839044218_17905691061561314_2367345077341103119_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMjcxNTY3MTMzODMwMjc1NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjQwMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=Dh-6zSz0-SgQ7kNvwFS0uZY&_nc_oc=Adr-TRxz0-CdVKIGRDR001jMInVpv4_288Lh4NAMOEbJON6KiSiOsNYmedqK2q8kVww&_nc_zt=23&_nc_ht=instagram.fsyd11-1.fna&_nc_gid=LaCzNz3-KURFhL_VPW4mwA&_nc_ss=70689&oh=00_AQSENR7iBKvZTMn0A3jYCy2epJlktw_NcDYvk0U9n58djg&oe=6AF23711"
+        },
+        {
+          "date": "2026-10-06T13:52:02.000Z",
+          "format": "image",
+          "slides": 1,
+          "likes": 0,
+          "comments": 0,
+          "views": null,
+          "lift": 0,
+          "url": "https://www.instagram.com/p/DeJ7y4xkzYO/",
+          "w": 2400,
+          "h": 3000,
+          "hook": "I used to waste at least an hour every single day being a human copy-paste machine.",
+          "caption": "I used to waste at least an hour every single day being a human copy-paste machine.\n\nI would copy my code, switch browser tabs, paste it into Claude, copy my database tables, paste that in, and then repeat the whole cycle whenever something broke.\n\nIf you use Claude Desktop, you don't have to do that anymore.\n\nAnthropic built something called MCP (Model Context Protocol). All it does is give Claude direct access to your local folders, GitHub, and database.\n\nYou don't need 30 tools. Just starting with your local files and GitHub completely changes how you work.\n\nI put together a simple 5-step visual guide on how to set it up (see image below).\n\nHope this saves you some time today! Let me know",
+          "alt": "Photo by ShadabDoAI on October 06, 2026. May be a graphic of magazine, poster, crossword puzzle and text.",
+          "img": "https://instagram.fsyd11-2.fna.fbcdn.net/v/t51.82787-15/836195972_17905523853561314_4948104925720324000_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMTk5MjcyNTU3NDY2MTY0Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjQwMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=LwLE4L7IqrkQ7kNvwFWSlJP&_nc_oc=AdrbII6xKKUQ-7JJKL9O-tO2g46HgO9HQ1Wjbg2VOVaGn3JxzUd9g-Tp64aR-AZo4xw&_nc_zt=23&_nc_ht=instagram.fsyd11-2.fna&_nc_gid=LaCzNz3-KURFhL_VPW4mwA&_nc_ss=70689&oh=00_AQQN9xl1n_77DZNoAWyoaY0eooJ8RELn1fHgIR4e_qC50A&oe=6AF2405B"
+        },
+        {
+          "date": "2026-10-06T08:03:38.000Z",
+          "format": "image",
+          "slides": 1,
+          "likes": 0,
+          "comments": 0,
+          "views": null,
+          "lift": 0,
+          "url": "https://www.instagram.com/p/DeJT6FKE5Qw/",
+          "w": 2400,
+          "h": 3000,
+          "hook": "I used to hoard AI bookmark threads like crazy.",
+          "caption": "I used to hoard AI bookmark threads like crazy.\n\nEvery day: \"10 tools that will change your life.\"\nI saved hundreds of them. Felt productive.\n\nHonestly? I wasn't building a single thing. Just overwhelmed by noise.\n\nThe turning point for me was unfollowing all the hype accounts and sticking to just 8 real builders who explain how things actually work, without the confusing tech jargon.\n\nI made this visual wheel so you don't have to waste months sifting through the fluff like I did.\n\nSave the picture, pick 1 or 2 of these builders, and try their stuff on your daily work.\n\nWho is the one person online who actually helped you understand AI the most? Tell me below!",
+          "alt": "Photo by ShadabDoAI on October 06, 2026. May be a graphic of map, poster, crossword puzzle and text.",
+          "img": "https://instagram.fsyd11-1.fna.fbcdn.net/v/t51.82787-15/833935812_17905520772561314_6408795414178166712_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMTgxNzI5ODA0NjUyMjQxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjQwMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=liMWDLpFeRkQ7kNvwEODkNe&_nc_oc=AdpBwM1TuD6_ql2nEUGRxHaPxj-keBCcg-RehV48r55YsXcY9vgNPgmYNJjnAyjM8uo&_nc_zt=23&_nc_ht=instagram.fsyd11-1.fna&_nc_gid=LaCzNz3-KURFhL_VPW4mwA&_nc_ss=70689&oh=00_AQT5DaCwtlntAc9BGVFC2RFWtB6C78-kxfYAJX4xsfrwkg&oe=6AF254D2"
+        },
+        {
+          "date": "2026-10-04T07:03:34.000Z",
+          "format": "image",
+          "slides": 1,
+          "likes": 1,
+          "comments": 0,
+          "views": null,
+          "lift": 1,
+          "url": "https://www.instagram.com/p/DeEDcS8goHV/",
+          "w": 2400,
+          "h": 3000,
+          "hook": "Prompt engineering gets you a toy. Agent architecture gets you a business. ⚡️",
+          "caption": "Prompt engineering gets you a toy. Agent architecture gets you a business. ⚡️\n\nHere are the 20 production terms you need to know to build AI agents that actually work in the real world:\n\n1. Context Caching (cuts API bills by 90%)\n2. Model Cascading (routes easy tasks to cheap models)\n3. Subagent Fanout (parallel worker orchestration)\n4. MCP Transport (the open standard for AI tools)\n5. ReAct Trajectory (Reason + Act + Observe loops)\n6. Tool Backpressure (stopping runaway error loops)\n7. Deterministic Guardrails (hardcoded safety checks)\n8. Dual Agent Memory (semantic facts vs episodic history)\n9. Structured Outputs (enforcing unbreakable JSON schemas)\n10. Context Window Drift (preventing mid",
+          "alt": "Photo by ShadabDoAI on October 04, 2026. May be a graphic of poster, magazine and text.",
+          "img": "https://instagram.fsyd11-2.fna.fbcdn.net/v/t51.82787-15/830695246_17905220343561314_8652654458678609024_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMDMzNzUwNzYzOTI2MzcwMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjQwMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=4xwmCm8jAIwQ7kNvwEZ6IOm&_nc_oc=AdrpoMVVnmkxFq1GvHXOCPm2mkplxlhxTW4_4XqzKKgBmGeB7OBVp0IoLI2OKhTIRXA&_nc_zt=23&_nc_ht=instagram.fsyd11-2.fna&_nc_gid=LaCzNz3-KURFhL_VPW4mwA&_nc_ss=70689&oh=00_AQS3ecXy9S-TAe1ChhFWyLWRKNusZIapP95ynDmyH6kdjQ&oe=6AF259D6"
+        },
+        {
+          "date": "2026-10-04T05:32:24.000Z",
+          "format": "image",
+          "slides": 1,
+          "likes": 0,
+          "comments": 0,
+          "views": null,
+          "lift": 0,
+          "url": "https://www.instagram.com/p/DeD5AqnAsL1/",
+          "w": 2400,
+          "h": 3000,
+          "hook": "Most people use Claude for 6 months and never make it past Day 1 👇",
+          "caption": "Most people use Claude for 6 months and never make it past Day 1 👇\n\nThey open a blank chat, ask a question, and close the tab.\n\nIf I had to learn Claude from scratch today, this is the 7-day concentric roadmap I would follow:\n\n✦ Day 1: Basics (Chat, ask questions, brainstorm)\n✦ Day 2: Prompts (Role, constraints, 2 examples, format)\n✦ Day 3: Context (File uploads, document cross-referencing)\n✦ Day 4: Projects (Custom instructions, persistent memory)\n✦ Day 5: Create (Artifacts, code, interactive prototypes)\n✦ Day 6: Research (Deep synthesis, citations, task breakdown)\n✦ Day 7: Systems (Custom Skills, MCP connectors, Claude Code)\n\nThe turning point isn't prompt engineering.\nIt is Day 4, when C",
+          "alt": "Photo by ShadabDoAI on October 03, 2026. May be a graphic of poster and text.",
+          "img": "https://instagram.fsyd11-2.fna.fbcdn.net/v/t51.82787-15/830434154_17905208466561314_6999764495236550739_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMDI5MTYyODQzNzkxNDM1Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjQwMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=1qykbrDoX2wQ7kNvwGLh4CN&_nc_oc=AdqeBvEpt09aCJVnjNhTBAExPkMx-fsSCk5X3Ez7wraDBVEbW3_tBlk7azCu3z3g1D8&_nc_zt=23&_nc_ht=instagram.fsyd11-2.fna&_nc_gid=LaCzNz3-KURFhL_VPW4mwA&_nc_ss=70689&oh=00_AQTpTpcnjrIZnJ7g0Wh3htl3eImkLalz-xwwGi11Hzvl-g&oe=6AF2351A"
+        },
+        {
+          "date": "2026-10-03T07:04:03.000Z",
+          "format": "image",
+          "slides": 1,
+          "likes": 1,
+          "comments": 0,
+          "views": null,
+          "lift": 1,
+          "url": "https://www.instagram.com/p/DeBetFIgo7V/",
+          "w": 2400,
+          "h": 3000,
+          "hook": "Most people treat Claude like a glorified Google search.",
+          "caption": "Most people treat Claude like a glorified Google search.\n\nThey type a prompt.\nRead the answer in 3 seconds.\nClose the tab.\n\nThat is Level 1. And it uses maybe 5% of what Claude can actually do.\n\nThe real leverage happens when you move from user to systems architect:\n\n✦ Level 1: The Amateur (Quick search & one-off answers)\n✦ Level 2: The Regular (Projects + master role memory)\n✦ Level 3: The Integrator (Live MCP connectors to Gmail, Drive, Slack, Notion)\n✦ Level 4: The Operator (Automating repeating multi-step workflows)\n✦ Level 5: The Builder (Claude Code in terminal shipping internal tools)\n✦ Level 6: The Architect (Autonomous multi-agent swarms running 24/7)\n\nSave this infographic to audit",
+          "alt": "Photo by ShadabDoAI on October 03, 2026. May be a graphic of crossword puzzle, poster, calendar and text.",
+          "img": "https://instagram.fsyd11-1.fna.fbcdn.net/v/t51.82787-15/829122919_17905062186561314_8774565369806107097_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5OTYxMjk4MzM2NDk4MDQzNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjQwMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=llt-jcRObukQ7kNvwEzC9cB&_nc_oc=AdodMVmpTeBPaBSPDflCGa2eiEe2kX4TFJRX0j3xli_QY8p1dYtSYsu-OI0SANS7TeI&_nc_zt=23&_nc_ht=instagram.fsyd11-1.fna&_nc_gid=LaCzNz3-KURFhL_VPW4mwA&_nc_ss=70689&oh=00_AQSLyLUdrzRm6jVk04FKcP_FXLsgtLLy8j24kwP8sVjCAQ&oe=6AF2378E"
+        },
+        {
+          "date": "2026-10-03T05:39:16.000Z",
+          "format": "image",
+          "slides": 1,
+          "likes": 0,
+          "comments": 0,
+          "views": null,
+          "lift": 0,
+          "url": "https://www.instagram.com/p/DeBVAFOAj15/",
+          "w": 2400,
+          "h": 3000,
+          "hook": "14 High-Income AI Services To Sell in 2026.",
+          "caption": "14 High-Income AI Services To Sell in 2026.\n\nMost people use AI like a toy for basic search questions.\n\nMeanwhile, solo founders and freelancers are using the exact same tools to run high-margin businesses:\n\n 01. AI Writing Services: ChatGPT, Claude, Jasper\n 02. Paid Ads Management: Google Ads, Meta, AdCreative.ai\n 03. AI App Prototyping: Lovable, Bolt.new, Cursor\n 04. AI Web Design: Framer AI, Webflow, Wix Studio\n 05. Sales Automation: HubSpot, Salesforce, Clay\n 06. Digital Asset Creation: Midjourney, Adobe Firefly, Canva\n 07. AI Photo Retouching: Photoshop, Canva Magic, Luminar Neo\n 08. AI Data Consulting: Julius AI, Hex, DataRobot\n 09. Software Affiliate Sites: KoalaWriter, Affilimate, Su",
+          "alt": "Photo by ShadabDoAI on October 02, 2026. May be an image of calendar, crossword puzzle, poster and text.",
+          "img": "https://instagram.fsyd11-1.fna.fbcdn.net/v/t51.82787-15/831958722_17905053534561314_4278907261440448030_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5OTU3MDMwODY2MjE4MTI0MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjQwMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=Hj0ll5yzVbQQ7kNvwHHIa_L&_nc_oc=AdpAi-yCFbLkVp6UDRYs8VbRzYqqaXeTpVMeqxgKZpDOEE9ztOaRt-S-NQBdkBFRrlg&_nc_zt=23&_nc_ht=instagram.fsyd11-1.fna&_nc_gid=LaCzNz3-KURFhL_VPW4mwA&_nc_ss=70689&oh=00_AQRssdKtmMqDWO5KgApga2UtvDUcH3EzzrzTLdO88rUa-w&oe=6AF24452"
+        }
+      ]
+    }
+  ],
+  "common": [
+    "Formats: 83% single images, 17% reels. Best median lift: single images (0x their normal).",
+    "Size: 92% 4:5 portrait, 8% 9:16 tall.",
+    "Caption: median 1,052 characters, 154 words, 15 lines. First line (the hook) median 60 characters.",
+    "Hashtags: median 5 a post. Most used: #buildinpublic (5), #claudecode (3), #softwareengineering (3), #solopreneur (3), #artificialintelligence (3), #claudeai (2), #anthropic (2), #webdev (2).",
+    "Emoji: median 1 a post.",
+    "Calls to action: save 67%, comment WORD 33%, comment / tell me 33%, follow 25%. Ends with a question: 17%.",
+    "Rhythm: median 2 posts a week a creator. Busiest: Thu, Tue, Sun, around 10:00, 12:00, 18:00 Pakistan time."
+  ],
+  "top": [
+    {
+      "creator": "shadabdoai",
+      "format": "image",
+      "slides": 1,
+      "likes": 1,
+      "comments": 0,
+      "lift": 1,
+      "hook": "(no caption)",
+      "url": "https://www.instagram.com/p/DfWwX22iw3V/"
+    },
+    {
+      "creator": "shadabdoai",
+      "format": "image",
+      "slides": 1,
+      "likes": 1,
+      "comments": 0,
+      "lift": 1,
+      "hook": "Prompt engineering gets you a toy. Agent architecture gets you a business. ⚡️",
+      "url": "https://www.instagram.com/p/DeEDcS8goHV/"
+    },
+    {
+      "creator": "shadabdoai",
+      "format": "image",
+      "slides": 1,
+      "likes": 1,
+      "comments": 0,
+      "lift": 1,
+      "hook": "Most people treat Claude like a glorified Google search.",
+      "url": "https://www.instagram.com/p/DeBetFIgo7V/"
+    }
+  ]
+}
