@@ -1,0 +1,31 @@
+# Brain's mission runner (Shadab, Nov 5: "i dont trust antigravity ... do things from yourself").
+# Runs a mission's script on GitHub's computers. No AI model runs here: git apply plus the OS's own judges.
+# It commits only when every proof passes, and always commits setup/missions/<NN>-run.log.
+# Trigger: Brain pushes jobs/mission.json, for example {"mission": "03"}. Or press Run workflow on GitHub.
+name: mission
+on:
+  push:
+    branches: [main]
+    paths: ["jobs/mission.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mission
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: run the mission
+        run: |
+          M=$(node -p 'require("./jobs/mission.json").mission')
+          echo "mission $M"
+          bash "setup/missions/$M-run.sh"
