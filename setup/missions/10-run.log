@@ -1,0 +1,47 @@
+MISSION 10 RUN, 2026-11-05 11:20 UTC, commit ce21ea9
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 2s
+
+$ node setup/missions/10-fix.mjs
+PASS scripts/study.mjs: 3 swap(s)
+PASS setup/missions/09/test.mjs: 1 swap(s)
+PASS data/study.json: 5 Instagram creators
+
+$ node setup/missions/09/test.mjs
+  PASS  instagram: formats, hooks, captions, calls to action, rhythm, top posts, a card per creator
+  PASS  linkedin: formats, hooks, captions, calls to action, rhythm, top posts, a card per creator
+  PASS  x: formats, hooks, captions, calls to action, rhythm, top posts, a card per creator
+  PASS  instagram: comment-WORD triggers, carousel slides and hidden likes are counted
+  PASS  an unknown network is refused
+
+16 passed, 0 failed
+MISSION 09 TEST: ALL PASS
+
+$ node scripts/study.mjs instagram --raw /tmp/tmp.oGYqXt2wmk/ig.json --out /tmp/tmp.oGYqXt2wmk
+  Rhythm: median 3 posts a week a creator. Busiest: Thu, Mon, Wed, around 00:00, 18:00, 14:00 Pakistan time.
+  Counts: likes hidden on 13% of posts (Instagram hides some counts from logged-out readers since Oct 23), so lift leans on comments there.
+wrote  ../../../../../tmp/tmp.oGYqXt2wmk/study-instagram.md + .json
+
+$ node -e const j=require(process.argv[1]);const p=j.creators.flatMap(c=>c.posts);const car=p.find(x=>x.format==="carousel");
+  if(!p.every(x=>x.img&&x.alt)||!car||!car.imgs||car.imgs.length!==car.slides||!car.alts)throw new Error("image links or alt text missing");
+  const md=require("fs").readFileSync(process.argv[2],"utf8"); if(!/on the image \(Instagram.s alt text\)/.test(md)||!/CLAUDE LIMITS/.test(md))throw new Error("alt text column missing");
+  console.log("PASS every post keeps its alt text and image links, carousels keep every slide ("+car.imgs.length+")") /tmp/tmp.oGYqXt2wmk/study-instagram.json /tmp/tmp.oGYqXt2wmk/study-instagram.md
+PASS every post keeps its alt text and image links, carousels keep every slide (9)
+
+$ node setup/verify.mjs 03
+MATCH  worlds/skeletons/terminal.json
+
+ALL 71 MATCH
+
+$ node scripts/selftest.mjs
+  PASS  keyword GUIDE allowed
+
+35 passed, 0 failed
+ALL PASS. The judges still catch everything Shadab said no to.
+
+MISSION 10 REPORT
+proofs:    16 passed, 0 failed
+selftest:  35 passed, 0 failed
+pushed:    4e20bb1 mission 10: study keeps alt text + image links; @iampascio and 4 reference accounts to study
