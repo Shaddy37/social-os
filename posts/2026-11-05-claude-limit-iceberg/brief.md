@@ -15,4 +15,4 @@ Pillar: My Real Setup   Funnel: MOFU   Trigger: LIMIT (10 ways to make the limit
 W1 insider news (under 48h) + W3 free resource with a count (brand/WINNERS.md)
 
 ## 5. Worlds
-none: references first. Charlie Hills' /iceberg (Shadab picked it Nov 5), second use. My version: ref-r16-iceberg (design/limit-iceberg.html) with drifting real logos (Shadab, Nov 5: "bigger size logos in bg moving").
+none: references first. Charlie Hills' /iceberg (Shadab picked it Nov 5), second use. My version: ref-r21-iceberg (design/limit-iceberg.html) with drifting real logos (Shadab, Nov 5: "bigger size logos in bg moving").

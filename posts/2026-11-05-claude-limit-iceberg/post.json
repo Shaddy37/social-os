@@ -20,7 +20,7 @@
   "pillar": "My Real Setup",
   "funnel": "MOFU",
   "worlds": [
-    "ref-r16-iceberg"
+    "ref-r21-iceberg"
   ],
   "name": "Claude Limit Iceberg",
   "trigger": {

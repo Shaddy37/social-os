@@ -15,4 +15,4 @@ Pillar: Quick Win   Funnel: TOFU   Trigger: none (2 trigger posts this week alre
 W1 insider news (under 48h) + a 10-second action (/context)
 
 ## 5. Worlds
-none: references first. Charlie Hills' /pyramid (from the 10 graphics GIF Shadab pasted Nov 5; he asked for a different design per post). My version: ref-r17-pyramid (design/pyramid.html).
+none: references first. Charlie Hills' /pyramid (from the 10 graphics GIF Shadab pasted Nov 5; he asked for a different design per post). My version: ref-r20-pyramid (design/pyramid.html).

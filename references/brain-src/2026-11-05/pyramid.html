@@ -1,0 +1,176 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- ref-r20-pyramid: "what sits on what". Reference: Charlie Hills /pyramid (10 Claude Code graphics GIF, Nov 5).
+     Kept the shape: one pyramid, layers stacked from a wide base to a narrow tip, one split line. Changed the rest:
+     topic, brand gradient, fonts, real logos (logos/), real proof (the prompt diff). ?theme=dark|light, window.at(t) for the GIF. -->
+<style>
+@font-face{font-family:SG;src:url(file:///opt/sd-google-fonts/spacegrotesk/SpaceGrotesk[wght].ttf);font-weight:300 700}
+@font-face{font-family:DM;src:url(file:///opt/sd-google-fonts/dmsans/DMSans[opsz,wght].ttf);font-weight:100 1000}
+@font-face{font-family:JB;src:url(file:///opt/sd-google-fonts/jetbrainsmono/JetBrainsMono[wght].ttf);font-weight:100 800}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888;width:1080px}
+.b{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:DM,sans-serif}
+.dark{--bg:#0B1220;--bg2:#0E1729;--ink:#EEF2F9;--body:#C9D3E4;--muted:#93A0B8;--card:#111A2E;--inset:#080E1A;--line:#1E2B45;--gl:rgba(238,242,249,.035);
+ --g1:#A78BFA;--g2:#E879F9;--g3:#FF8A50;--you:#A78BFA;--youF:#191433;--youS:rgba(167,139,250,.55);--an:#E8957A;--anF:#22150F;--anS:rgba(217,119,87,.55);--ok:#4ADE80;--bad:#F87171}
+.light{--bg:#F7F8FC;--bg2:#EEF1F8;--ink:#0B1220;--body:#343D52;--muted:#5F6880;--card:#FFFFFF;--inset:#0B1220;--line:#DCE0EA;--gl:rgba(11,18,32,.045);
+ --g1:#6D28D9;--g2:#C026D3;--g3:#EA580C;--you:#6D28D9;--youF:#F1EBFF;--youS:rgba(109,40,217,.45);--an:#B4532F;--anF:#FBEEE8;--anS:rgba(180,83,47,.45);--ok:#15803D;--bad:#B91C1C}
+.bg{position:absolute;inset:0;background:linear-gradient(180deg,var(--bg) 0,var(--bg2) 1350px)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:30px 30px}
+.deco{position:absolute;inset:0;pointer-events:none;overflow:hidden}.dl{position:absolute;will-change:transform}
+.hd{position:absolute;left:52px;right:52px;top:40px}
+.eye{font-family:JB;font-weight:700;font-size:13px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.eye i{width:8px;height:8px;border-radius:50%;background:linear-gradient(90deg,var(--g1),var(--g3))}
+h1{font-family:SG;font-weight:700;font-size:62px;line-height:1.02;letter-spacing:-.035em;color:var(--ink);margin-top:12px}
+.grad{background:linear-gradient(90deg,var(--g1),var(--g2) 55%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:2px}
+.sub{display:flex;align-items:center;justify-content:space-between;margin-top:14px;gap:20px}
+.sub p{font-size:19px;line-height:1.38;color:var(--body);font-weight:500;max-width:650px}
+.sub p b{color:var(--ink);font-weight:700}
+.by{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--ink);white-space:nowrap}
+.by img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--g2)}
+svg.py{position:absolute;left:0;top:0}
+.ly{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.ly .r1{display:flex;align-items:center;gap:10px}
+.ly .nm{font-family:SG;font-weight:700;font-size:25px;letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
+.ly .ds{font-size:15px;font-weight:500;color:var(--body);margin-top:5px;white-space:nowrap}
+.ly .ds b{color:var(--ink);font-weight:700}
+.ly .ds.tipd,.ly .ds.tipd b{color:#fff}
+.tag{font-family:JB;font-weight:800;font-size:11px;letter-spacing:.1em;padding:4px 8px;border-radius:6px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.tag.you{color:#fff;background:linear-gradient(90deg,#6D28D9,#C026D3)}
+.tag.an{color:var(--an);background:var(--anF);border:1px solid var(--anS)}
+.tag.an img{width:13px;height:13px}
+.tag.new{color:#1A0E06;background:var(--g3)}
+.light .tag.new{color:#fff}
+.news .top .tag.new{color:#1A0E06;font-size:12px}.light .news .top .tag.new{color:#fff}
+.lno{font-family:JB;font-weight:800;font-size:12px;color:var(--muted);letter-spacing:.06em}
+.split{position:absolute;left:52px;right:52px;height:30px;display:flex;align-items:center;justify-content:space-between}
+.split .t{font-family:JB;font-weight:800;font-size:12px;letter-spacing:.12em;padding:6px 11px;border-radius:999px;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.split .t.u{color:var(--you);background:var(--card);border:1px solid var(--youS)}
+.split .t.a{color:var(--an);background:var(--card);border:1px solid var(--anS)}
+.split .t.a img{width:14px}
+.news{position:absolute;left:52px;right:52px;border-radius:16px;background:var(--card);border:1px solid var(--line);padding:16px 20px 16px}
+.light .news{box-shadow:0 14px 30px -20px rgba(11,18,32,.35)}
+.news .top{display:flex;align-items:center;gap:12px}
+.news .top span{font-family:JB;font-weight:700;font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+.diff{margin-top:12px;border-radius:10px;background:var(--inset);padding:10px 14px;font-family:JB;font-size:13.5px;line-height:1.6;white-space:nowrap;overflow:hidden}
+.diff .m{color:#F87171}.diff .p{color:#4ADE80}.diff .p b{background:rgba(74,222,128,.18);color:#86EFAC;font-weight:800;padding:0 3px;border-radius:3px}
+.news .say{margin-top:12px;font-size:16.5px;color:var(--body);font-weight:500;line-height:1.4}
+.news .say b{color:var(--ink);font-weight:700}
+.do{position:absolute;left:52px;right:52px;height:62px;border-radius:14px;display:flex;align-items:center;gap:14px;padding:0 18px;background:var(--inset);border:1px solid #2A3B60}
+.do .k{font-family:JB;font-weight:800;font-size:12px;letter-spacing:.14em;padding:5px 9px;border-radius:7px}
+.do .k.d{background:rgba(232,121,249,.16);color:#F0ABFC}.do .k.c{background:rgba(74,222,128,.14);color:#4ADE80;margin-left:14px}
+.do code{font-family:JB;font-weight:800;font-size:22px;color:#EEF2F9}
+.do .v{font-size:16.5px;color:#C9D3E4;font-weight:600}
+.do .lg{margin-left:auto;width:30px}
+.ft{position:absolute;left:52px;right:52px;bottom:34px;display:flex;align-items:center;justify-content:space-between}
+.ft .s{color:var(--body);font-size:16px;font-weight:600}.ft .s b{color:var(--ink);font-weight:800}
+.cta{font-family:JB;font-weight:800;font-size:15px;color:#fff;padding:11px 18px;border-radius:999px;background:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);white-space:nowrap}
+[data-a]{will-change:transform,opacity}
+</style></head>
+<body>
+<div class="b dark" id="B">
+ <div class="bg"></div><div class="grid"></div><div class="deco" id="deco"></div>
+ <div class="hd" data-a="0">
+  <div class="eye"><i></i><span id="eyebrow"></span></div>
+  <h1 id="h1"></h1>
+  <div class="sub"><p id="sub"></p><div class="by"><img src="headc.png"><span id="name"></span></div></div>
+ </div>
+ <svg class="py" id="py" width="1080" height="1350" viewBox="0 0 1080 1350"></svg>
+ <div id="layers"></div>
+ <div class="news" id="news" data-a="7.4"><div class="top"><span class="tag new" id="ntag"></span><span id="nnote"></span></div>
+  <div class="diff" id="diff"></div><div class="say" id="nsay"></div></div>
+ <div class="do" id="do" data-a="8.2"><span class="k d">DO</span><code id="docmd"></code><span class="k c">CHECK</span><span class="v" id="check"></span><img class="lg" src="logos/claudecode.svg"></div>
+ <div class="ft" data-a="8.8"><span class="s" id="foot"></span><span class="cta" id="cta"></span></div>
+</div>
+<script src="deco.js"></script>
+<script>
+const S = window.SLOTS || {
+ eyebrow: "Claude Code · who writes what it reads",
+ h1: ["Claude Follows 6 Layers.", "[[You Control 3.]]"],
+ sub: "<b>Anthropic rewrote a hidden rule this week.</b> The changelog didn't mention it. Here's who writes each layer.",
+ name: "Muhammad Shadab Shams",
+ // top of the pyramid first. who: "you" | "an"
+ layers: [
+  { nm: "Your message", ds: "<b>You write it.</b> New every time", who: "you", tag: "YOU" },
+  { nm: "Your CLAUDE.md", ds: "<b>You write it.</b> Read every session", who: "you", tag: "YOU" },
+  { nm: "Skills + MCP servers", ds: "<b>You pick them.</b> Add or remove any time", who: "you", tag: "YOU PICK" },
+  { nm: "Built-in tools", ds: "Read, Edit, Bash, Grep and more", who: "an", tag: "ANTHROPIC" },
+  { nm: "Hidden system prompt", ds: "Not shown to you. <b>Changes with updates</b>", who: "an", tag: "ANTHROPIC", flag: "CHANGED THIS WEEK" },
+  { nm: "The model itself", ds: "Opus 5.5's training. Baked in before you start", who: "an", tag: "ANTHROPIC" } ],
+ splitAfter: 3, splitU: "YOU CONTROL ↑", splitA: "ANTHROPIC CONTROLS ↓",
+ news: { tag: "LAYER 2 · NEW IN 2.1.317", note: "not in the changelog",
+  minus: "- Do build original games, games in a genre, and games from the user's own designs and assets.",
+  plus: "+ Do build original games, games in a genre <b>or with similar mechanics</b>, and games from the user's own …",
+  say: "<b>Name a game to describe how it plays:</b> Claude builds an original. <b>Ask for a copy:</b> it offers something similar." },
+ doCmd: "/context", check: "every layer and how much space it takes",
+ foot: "<b>Save this</b> for your next build.", cta: "Follow for more",
+ deco: {
+  dark: [
+   { src: "logos/claude.svg", x: 720, y: 250, w: 520, o: .09, rot: 10, ph: 0 },
+   { src: "logos/claudecode.svg", x: -40, y: 236, w: 330, o: .10, rot: -6, ph: 2.2 },
+   { src: "logos/anthropic-w.svg", x: 840, y: 1110, w: 300, o: .045, rot: 6, ph: 4.1 } ],
+  light: [
+   { src: "logos/claude.svg", x: 720, y: 250, w: 520, o: .12, rot: 10, ph: 0 },
+   { src: "logos/claudecode.svg", x: -40, y: 236, w: 330, o: .12, rot: -6, ph: 2.2 },
+   { src: "logos/anthropic-k.svg", x: 840, y: 1110, w: 300, o: .045, rot: 6, ph: 4.1 } ] }
+};
+const THEME = window.THEME || new URLSearchParams(location.search).get("theme") || "dark";
+document.getElementById("B").className = "b " + THEME;
+const $ = id => document.getElementById(id);
+const acc = s => s.replace(/\[\[(.+?)\]\]/g, '<span class="grad">$1</span>');
+$("eyebrow").textContent = S.eyebrow; $("h1").innerHTML = S.h1.map(acc).join("<br>"); $("sub").innerHTML = S.sub; $("name").textContent = S.name;
+$("ntag").textContent = S.news.tag; $("nnote").textContent = S.news.note;
+$("diff").innerHTML = `<div class="m">${S.news.minus}</div><div class="p">${S.news.plus}</div>`; $("nsay").innerHTML = S.news.say;
+$("docmd").textContent = S.doCmd; $("check").textContent = S.check; $("foot").innerHTML = S.foot; $("cta").textContent = S.cta;
+
+// geometry: the pyramid, derived from constants (never hand-placed)
+const L = { top: 292, h: 94, gap: 10, splitGap: 44, cx: 540, hwTop: 150, hwBase: 488, news: 978, do: 1172 };
+const n = S.layers.length;
+const total = n * L.h + (n - 1) * L.gap + (L.splitGap - L.gap);
+const k = (L.hwBase - L.hwTop) / total;
+const hw = y => L.hwTop + (y - L.top) * k;
+const dark = THEME === "dark";
+let svg = `<defs>
+ <linearGradient id="gy" x1="0" x2="1"><stop offset="0" stop-color="${dark ? "#2A1F55" : "#EDE4FF"}"/><stop offset="1" stop-color="${dark ? "#3A1A4A" : "#FBE6FA"}"/></linearGradient>
+ <linearGradient id="ga" x1="0" x2="1"><stop offset="0" stop-color="${dark ? "#2A1810" : "#FCEEE7"}"/><stop offset="1" stop-color="${dark ? "#1E130E" : "#F8E4DA"}"/></linearGradient>
+ <linearGradient id="gtip" x1="0" x2="1"><stop offset="0" stop-color="#6D28D9"/><stop offset=".6" stop-color="#C026D3"/><stop offset="1" stop-color="#EA580C"/></linearGradient></defs>`;
+let y = L.top; const box = $("layers"); let splitY = 0;
+S.layers.forEach((it, i) => {
+ const y0 = y, y1 = y + L.h, a0 = hw(y0), a1 = hw(y1);
+ const tip = i === 0;
+ const fill = tip ? "url(#gtip)" : it.who === "you" ? "url(#gy)" : "url(#ga)";
+ const stroke = it.who === "you" ? (dark ? "rgba(167,139,250,.6)" : "rgba(109,40,217,.35)") : (dark ? "rgba(217,119,87,.55)" : "rgba(180,83,47,.35)");
+ const a = 1 + (n - 1 - i) * 1.0; // build from the base up
+ svg += `<g data-a="${a}"><polygon points="${L.cx - a0},${y0} ${L.cx + a0},${y0} ${L.cx + a1},${y1} ${L.cx - a1},${y1}" fill="${fill}" stroke="${tip ? "none" : stroke}" stroke-width="1.5" stroke-linejoin="round"/></g>`;
+ const e = document.createElement("div"); e.className = "ly"; e.dataset.a = a;
+ Object.assign(e.style, { left: (L.cx - a0) + "px", top: y0 + "px", width: (2 * a0) + "px", height: L.h + "px" });
+ const logo = it.who === "an" ? `<img src="logos/${dark ? "anthropic-w" : "anthropic-k"}.svg" style="filter:none">` : "";
+ const tagHtml = `<span class="tag ${it.who}">${it.who === "an" ? `<img src="logos/anthropic-clay-${dark ? "d" : "l"}.svg">` : ""}${it.tag}</span>`;
+ const flag = it.flag ? `<span class="tag new">${it.flag}</span>` : "";
+ e.innerHTML = `<div class="r1"><span class="lno">${String(n - i).padStart(2, "0")}</span><span class="nm"${tip ? ' style="color:#fff"' : ""}>${it.nm}</span></div><div class="ds${tip ? " tipd" : ""}">${it.ds}</div><div class="r1" style="margin-top:8px">${tip ? `<span class="tag" style="background:rgba(255,255,255,.18);color:#fff">YOU</span>` : tagHtml}${flag}</div>`;
+ if (tip) e.querySelector(".lno").style.color = "rgba(255,255,255,.8)";
+ box.appendChild(e);
+ y = y1 + (i + 1 === S.splitAfter ? L.splitGap : L.gap);
+ if (i + 1 === S.splitAfter) splitY = y1 + L.splitGap / 2;
+});
+$("py").innerHTML = svg + `<line data-a="4.4" x1="52" x2="1028" y1="${splitY}" y2="${splitY}" stroke="${dark ? "#2A3B60" : "#C8CFDD"}" stroke-width="1.5" stroke-dasharray="6 6"/>`;
+const sp = document.createElement("div"); sp.className = "split"; sp.dataset.a = 4.4; sp.style.top = (splitY - 15) + "px";
+sp.innerHTML = `<span class="t u">${S.splitU}</span><span class="t a"><img src="logos/${dark ? "anthropic-w" : "anthropic-k"}.svg">${S.splitA}</span>`;
+box.appendChild(sp);
+$("news").style.top = L.news + "px"; $("do").style.top = L.do + "px";
+
+window.DURATION = 10; window.FINAL = 9.6; window.LOOP = 10;
+DECO(S.deco[THEME] || []);
+window.at = t => { document.querySelectorAll("[data-a]").forEach(e => { const s = +e.dataset.a * 0.72 + .2; const p = Math.max(0, Math.min(1, (t - s) / .6)); const q = 1 - Math.pow(1 - p, 3);
+  e.style.opacity = q; e.style.transform = `translateY(${(1 - q) * 16}px)`; }); decoAt(t); };
+window.check = () => { const bad = [];
+ document.querySelectorAll(".ly").forEach(l => { const r = l.getBoundingClientRect(); l.querySelectorAll(".nm,.ds,.r1").forEach(c => { const q = c.getBoundingClientRect(); if (q.left < r.left + 14 || q.right > r.right - 14) bad.push("layer text too wide: " + c.textContent.slice(0, 30)); }); });
+ const h = document.querySelector(".hd").getBoundingClientRect(); if (h.bottom > L.top - 14) bad.push("header hits pyramid " + Math.round(h.bottom));
+ const nw = $("news").getBoundingClientRect(), d = $("do").getBoundingClientRect(), f = document.querySelector(".ft").getBoundingClientRect();
+ if (y > L.news - 12) bad.push("pyramid hits news " + Math.round(y));
+ if (nw.bottom > d.top - 12) bad.push("news hits do " + Math.round(nw.bottom));
+ if (d.bottom > f.top - 12) bad.push("do hits footer");
+ const df = $("diff"); if (df.scrollWidth > df.clientWidth + 1) bad.push("diff cut");
+ bad.push(`gaps: pyr->news ${Math.round(L.news - y)} news->do ${Math.round(d.top - nw.bottom)} do->ft ${Math.round(f.top - d.bottom)}`);
+ return bad; };
+</script>
+</body></html>

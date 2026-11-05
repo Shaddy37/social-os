@@ -1,0 +1,131 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../worlds/base.css">
+<!-- ref-r21-iceberg: "what's under the waterline". From r21 (Charlie Hills, /iceberg, the 10 Claude Code graphics, Nov 5).
+     Kept the SHAPE: one iceberg, 3 depth tiers (a few cards above, a dense grid under, the deep at the bottom), numbered
+     cards, a waterline callout, deeper = darker, a mascot on the tip. Everything else is Shadab's: tokens, accent, fonts,
+     headshot, real logos (big faded ones drift in the background: Shadab, Nov 5, "bigger size logos in bg moving").
+     Tiers size themselves from the item counts. Proof strip + footer line + CTA at the bottom. -->
+<style>
+#sea { position: absolute; inset: 0; }
+#berg { position: absolute; left: 0; top: 0; }
+.deco { position: absolute; inset: 0; pointer-events: none; overflow: hidden; } .deco img { position: absolute; will-change: transform; }
+.tl { position: absolute; left: 44px; display: flex; align-items: center; gap: 10px; }
+.tl .k { font-family: "JetBrains Mono", monospace; font-weight: 800; font-size: 12.5px; letter-spacing: 0.14em; padding: 6px 10px; border-radius: 8px; color: #fff; white-space: nowrap; }
+.tl .n { font-family: "JetBrains Mono", monospace; font-weight: 700; font-size: 12.5px; letter-spacing: 0.04em; color: var(--muted); white-space: nowrap; }
+.tl.deep .n { color: #DDE6F5; }
+.c { position: absolute; display: flex; align-items: center; gap: 11px; border-radius: 12px; padding: 0 14px; }
+.c .num { flex: none; width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; font-family: "JetBrains Mono", monospace; font-weight: 800; font-size: 12px; }
+.c .tx { min-width: 0; flex: 1; }
+.c .t { font-weight: 700; font-size: 18px; letter-spacing: -0.015em; white-space: nowrap; overflow: hidden; line-height: 1.2; }
+.c .d { font-size: 14.5px; margin-top: 2px; white-space: nowrap; font-weight: 500; overflow: hidden; line-height: 1.25; }
+.c .chip { flex: none; font-family: "JetBrains Mono", monospace; font-weight: 700; font-size: 11px; letter-spacing: 0.03em; padding: 4px 8px; border-radius: 6px; white-space: nowrap; }
+.c .chip.n { font-size: 13px; letter-spacing: 0; padding: 4px 6px; }
+.c.mid .t { font-size: 17px; } .c.mid { gap: 10px; padding: 0 12px; }
+.c.up, .c.mid { background: var(--card); border: 1px solid var(--line); }
+.c.up .t, .c.mid .t { color: var(--ink); } .c.up .d, .c.mid .d { color: var(--body); }
+body:not(.dark) .c.up { box-shadow: 0 10px 24px -16px rgba(11,18,32,.35); }
+body:not(.dark) .c.mid { box-shadow: 0 8px 18px -14px rgba(20,40,90,.45); border-color: rgba(37,99,235,.14); }
+.c.deep { background: rgba(13,21,40,.88); border: 1px solid #2A3B60; }
+body.dark .c.deep { background: rgba(9,15,30,.92); border-color: #22314F; }
+.c.deep .t { color: #EEF2F9; } .c.deep .d { color: #C9D3E4; }
+.win { position: absolute; left: 406px; top: 312px; width: 268px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); overflow: hidden; }
+body:not(.dark) .win { box-shadow: 0 18px 30px -18px rgba(11,18,32,.45); }
+.win .bar { height: 26px; display: flex; align-items: center; gap: 5px; padding: 0 10px; border-bottom: 1px solid var(--line); background: var(--side); }
+.win .bar i { width: 8px; height: 8px; border-radius: 50%; } .win .bar span { margin-left: 6px; font-family: "JetBrains Mono", monospace; font-size: 11px; font-weight: 700; color: var(--muted); }
+.win .bd { padding: 10px 12px 12px; }
+.win .ln1 { font-family: "JetBrains Mono", monospace; font-size: 14px; font-weight: 700; color: var(--ink); white-space: nowrap; overflow: hidden; }
+.win .ln1 b { color: var(--g2); }
+.win .ln2 { font-family: "JetBrains Mono", monospace; font-size: 13px; color: var(--body); margin-top: 8px; white-space: nowrap; overflow: hidden; }
+.win .rule { height: 6px; border-radius: 3px; background: var(--line); margin-top: 8px; width: 80%; }
+.win .row { display: flex; align-items: center; justify-content: space-between; margin-top: 10px; gap: 8px; }
+.win .you { font-family: "JetBrains Mono", monospace; font-weight: 700; font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; }
+.win .sent { font-family: "JetBrains Mono", monospace; font-weight: 800; font-size: 11.5px; color: #fff; padding: 5px 9px; border-radius: 7px; background: linear-gradient(90deg, var(--g1), var(--g2) 60%, var(--g3)); white-space: nowrap; overflow: hidden; }
+.mascot { position: absolute; left: 500px; top: 248px; width: 80px; }
+.wtag { position: absolute; top: 460px; font-family: "JetBrains Mono", monospace; font-weight: 800; font-size: 12px; letter-spacing: 0.1em; padding: 5px 10px; border-radius: 999px; white-space: nowrap; }
+.wtag.l { left: 44px; background: var(--card); border: 1px solid var(--line); }
+.wtag.r { right: 44px; color: #fff; background: var(--g3); } body.dark .wtag.r { color: #1A0E06; }
+.proof { position: absolute; left: 44px; right: 44px; border-radius: 14px; display: flex; align-items: center; gap: 14px; padding: 0 18px; background: rgba(6,40,30,.62); border: 1px solid rgba(74,222,128,.38); }
+.proof .lg { width: 32px; height: 32px; border-radius: 8px; background: #fff; display: grid; place-items: center; flex: none; } .proof .lg img { width: 20px; height: 20px; }
+.proof .pt { flex: 1; color: #EEF2F9; font-size: 17px; font-weight: 600; white-space: nowrap; overflow: hidden; } .proof .pt b { color: #fff; font-weight: 800; }
+.proof .big { font-family: "JetBrains Mono", monospace; font-weight: 800; font-size: 27px; color: #4ADE80; white-space: nowrap; }
+.proof .small { font-family: "JetBrains Mono", monospace; font-size: 11.5px; color: #C9D3E4; font-weight: 700; letter-spacing: 0.06em; white-space: nowrap; }
+footer { position: absolute; left: 44px; right: 44px; bottom: 30px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+#verdict { color: #C9D3E4; font-size: 16px; font-weight: 500; white-space: nowrap; overflow: hidden; } #verdict b { color: #EEF2F9; font-weight: 700; }
+</style></head><body>
+<div id="stage"><svg id="sea" width="1080" height="1350" viewBox="0 0 1080 1350"></svg><div class="deco" id="deco" data-decor></div><div id="orb"></div>
+<svg id="berg" width="1080" height="1350" viewBox="0 0 1080 1350"></svg>
+<div id="hdr"></div><div id="board"></div>
+<footer><div id="verdict" data-fit data-slot="verdict"></div><div class="cta" id="cta"></div></footer></div>
+<script>window.ASSETS = "../../brand/assets/";</script><script src="../../worlds/lib.js"></script>
+<script>
+const { S, esc, md, header, tick, ease, smooth, col, tint, dark, A } = L;
+document.getElementById("hdr").outerHTML = header();
+const $ = id => document.getElementById(id), B = $("board");
+const X0 = 44, X1 = 1036, W = X1 - X0, CX = 540;
+const T = (S.tiers || []).slice(0, 3); const up = (T[0] || { items: [] }), mid = (T[1] || { items: [] }), deep = (T[2] || { items: [] });
+const many = mid.items.length > 9;
+const G = { t1: 270, top1: 312, top2: 380, water: 482, t2: 512, mid: 548, midH: many ? 66 : 80, midG: many ? 10 : 12, deepH: many ? 60 : 76, deepG: many ? 9 : 12, proofH: many ? 64 : 72 };
+const midRows = Math.ceil(mid.items.length / 3), deepRows = Math.ceil(deep.items.length / 2);
+G.t3 = G.mid + midRows * G.midH + (midRows - 1) * G.midG + 36; G.deep = G.t3 + 36; G.proof = G.deep + deepRows * G.deepH + (deepRows - 1) * G.deepG + 24;
+
+// the sea and the iceberg (drawn from G, never hand placed)
+const w = dark ? ["#10203D", "#0E1C36", "#0C1730", "#091226", "#070D1A"] : ["#E4EDFC", "#BBD0F4", "#284690", "#14244A", "#0B1220"];
+const sky = dark ? ["#0B1220", "#0E1729"] : ["#F7F8FC", "#EEF1F8"];
+$("sea").innerHTML = `<defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1350" gradientUnits="userSpaceOnUse"><stop offset="${G.water}" stop-color="${w[0]}" stop-opacity="0"/>` +
+  `<stop offset="${G.water + 1}" stop-color="${w[0]}"/><stop offset="${G.water + 180}" stop-color="${w[1]}"/><stop offset="845" stop-color="${w[2]}"/><stop offset="1060" stop-color="${w[3]}"/><stop offset="1350" stop-color="${w[4]}"/></linearGradient></defs>` +
+  `<rect x="0" y="${G.water}" width="1080" height="${1350 - G.water}" fill="url(#sg)"/>`;
+$("sea").querySelectorAll("stop").forEach(s => s.setAttribute("offset", (+s.getAttribute("offset") / 1350).toFixed(4)));
+const Pg = (pts, fill, op = 1) => `<polygon points="${pts.map(p => p.join(",")).join(" ")}" fill="${fill}" opacity="${op}"/>`;
+const ice = dark ? ["#3A4D74", "#2C3D60", "#22314F"] : ["#FFFFFF", "#E3EBF8", "#C9D7EF"], sub = dark ? ["#16264A", "#122041", "#0E1A36"] : ["#C8D9F6", "#AFC6EF", "#93B1E6"];
+let g = Pg([[540, 270], [612, 340], [740, 482], [340, 482], [468, 346]], ice[1]) + Pg([[540, 270], [612, 340], [670, 420], [562, 482], [540, 364]], ice[0]) +
+  Pg([[540, 270], [468, 346], [340, 482], [452, 482], [520, 382]], ice[2]) + Pg([[612, 340], [740, 482], [642, 482], [670, 420]], ice[2]);
+g += `<g opacity="${dark ? .95 : .7}">` + Pg([[340, 482], [740, 482], [925, 640], [1045, 860], [965, 1120], [760, 1300], [330, 1300], [110, 1110], [35, 860], [165, 640]], sub[1]) +
+  Pg([[340, 482], [540, 482], [470, 700], [165, 640]], sub[0]) + Pg([[540, 482], [740, 482], [925, 640], [640, 720]], sub[2]) + Pg([[165, 640], [470, 700], [300, 900], [35, 860]], sub[2]) +
+  Pg([[640, 720], [925, 640], [1045, 860], [800, 930]], sub[0]) + `</g>`;
+let wave = "M0 " + (G.water); for (let x = 0; x < 1080; x += 30) wave += ` Q ${x + 15} ${G.water + ((x / 30) % 2 ? -8 : 8)} ${x + 30} ${G.water}`;
+$("berg").innerHTML = `<defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${w[4]}" stop-opacity="0"/><stop offset="1" stop-color="${w[4]}"/></linearGradient></defs>` + g +
+  `<rect x="0" y="860" width="1080" height="490" fill="url(#fade)"/><path d="${wave}" fill="none" stroke="${col("blue")}" stroke-width="2.5" opacity=".55"/>`;
+
+// big faded real logos (data-decor), drifting slowly. dark uses logo_dark when given.
+$("deco").innerHTML = (S.deco || []).map((d, i) => `<img data-i="${i}" src="${A}logos/${esc(dark && d.logo_dark ? d.logo_dark : d.logo)}" style="left:${d.x}px;top:${d.y}px;width:${d.w}px;opacity:${dark && d.o_dark != null ? d.o_dark : d.o}">`).join("");
+
+let n = 0, html = "";
+const card = (cls, x, y, w2, h, it, a) => { n++; const chip = it.c ? `<span class="chip${/^[\d.,]+k?$/.test(it.c) ? " n" : ""}" data-fit data-slot="tiers.items.c">${md(it.c)}</span>` : "";
+  return `<div class="c ${cls}" data-a="${a}" style="left:${x}px;top:${y}px;width:${w2}px;height:${h}px"><span class="num">${String(n).padStart(2, "0")}</span>` +
+    `<span class="tx"><div class="t" data-fit data-slot="tiers.items.t">${md(it.t)}</div><div class="d" data-fit data-slot="tiers.items.d">${md(it.d)}</div></span>${chip}</div>`; };
+const label = (cls, y, o, c, a) => `<div class="tl ${cls}" data-a="${a}" style="top:${y}px"><span class="k" data-fit data-slot="tiers.k" style="background:${col(c)}${c === "teal" ? ";color:#06201C" : ""}">${md(o.k)}</span><span class="n" data-fit data-slot="tiers.n">${md(o.n)}</span></div>`;
+const cU = up.color || "violet", cM = mid.color || "blue", cD = deep.color || "teal";
+html += label("", G.t1, up, cU, 1);
+const tw = 300, th = 60, pos = [[X0, G.top1], [X0, G.top2], [X1 - tw, G.top1], [X1 - tw, G.top2]];
+up.items.slice(0, 4).forEach((it, i) => html += card("up", pos[i][0], pos[i][1], tw, th, it, 1));
+const tp = S.tip || {};
+html += `<div class="win" data-a="1.2"><div class="bar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><span data-fit data-slot="tip.bar">${md(tp.bar)}</span></div>` +
+  `<div class="bd"><div class="ln1" data-fit data-slot="tip.line"><b>&gt;</b> ${md(tp.line)}</div><div class="ln2" data-fit data-slot="tip.reply">${md(tp.reply)}</div><div class="rule"></div>` +
+  `<div class="row"><span class="you" data-fit data-slot="tip.left">${md(tp.left)}</span><span class="sent" data-fit data-slot="tip.right">${md(tp.right)}</span></div></div></div>`;
+if (S.mascot) html += `<img class="mascot" id="mascot" data-a="1.2" src="${A}logos/${esc(S.mascot)}">`;
+const wl = S.waterline || {};
+html += `<div class="wtag l" data-a="2" style="color:${col("blue")}" data-fit data-slot="waterline.left">${md(wl.left)}</div><div class="wtag r" data-a="2" data-fit data-slot="waterline.right">${md(wl.right)}</div>`;
+html += label("", G.t2, mid, cM, 3);
+const cw = (W - 24) / 3; mid.items.forEach((it, i) => html += card("mid", X0 + (i % 3) * (cw + 12), G.mid + Math.floor(i / 3) * (G.midH + G.midG), cw, G.midH, it, 3 + Math.floor(i / 3) * .3));
+html += label("deep", G.t3, deep, cD, 4.6);
+const dw = (W - 12) / 2; deep.items.forEach((it, i) => html += card("deep", X0 + (i % 2) * (dw + 12), G.deep + Math.floor(i / 2) * (G.deepH + G.deepG), dw, G.deepH, it, 4.6 + Math.floor(i / 2) * .3));
+const pr = S.proof || {};
+html += `<div class="proof" data-a="6" style="top:${G.proof}px;height:${G.proofH}px">${pr.logo ? `<span class="lg"><img src="${A}logos/${esc(pr.logo)}"></span>` : ""}<span class="pt" data-fit data-slot="proof.text">${md(pr.text)}</span>` +
+  `<span class="big" data-fit data-slot="proof.big">${md(pr.big)}</span><span class="small" data-fit data-slot="proof.small">${md(pr.small)}</span></div>`;
+B.innerHTML = html;
+// chip colours per tier
+document.querySelectorAll(".c.up .num").forEach(e => { e.style.background = tint(cU); e.style.color = col(cU); });
+document.querySelectorAll(".c.up .chip").forEach(e => { e.style.background = tint("green"); e.style.color = col("green"); });
+document.querySelectorAll(".c.mid .num,.c.mid .chip").forEach(e => { e.style.background = tint(cM); e.style.color = col(cM); });
+document.querySelectorAll(".c.deep .num,.c.deep .chip").forEach(e => { e.style.background = "rgba(45,212,191,.14)"; e.style.color = "#5EEAD4"; });
+$("verdict").innerHTML = md(S.verdict); $("cta").textContent = S.cta || "";
+document.querySelector("footer").dataset.a = 6;
+
+window.DURATION = 10;
+const R = [...document.querySelectorAll("[data-a]")], D = [...document.querySelectorAll("#deco img")], M = $("mascot");
+// calm reveal from the tip down to the deep. Translate and opacity only. Logos drift on a 10 s loop (seamless GIF).
+window.at = t => { tick(ease((t - 4) / 1.2));
+  R.forEach(e => { const k = smooth((t - (+e.dataset.a * 0.9 + 0.2)) / 0.7); e.style.opacity = k.toFixed(3); e.style.transform = `translateY(${((1 - k) * 14).toFixed(1)}px)`; });
+  D.forEach(e => { const d = S.deco[+e.dataset.i], a = 2 * Math.PI * t / 10 + (d.ph || 0); e.style.transform = `translate(${(16 * Math.sin(a)).toFixed(1)}px,${(12 * Math.cos(a)).toFixed(1)}px) rotate(${((d.rot || 0) + 4 * Math.sin(a + 1)).toFixed(1)}deg)`; });
+  if (M && t > 1.6) M.style.transform = `translateY(${(-4 * Math.abs(Math.sin(2 * Math.PI * t / 2.5))).toFixed(1)}px)`; };
+window.FINAL = 7.6; window.at(0);
+</script></body></html>

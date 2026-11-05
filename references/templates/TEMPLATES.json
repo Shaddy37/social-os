@@ -144,5 +144,156 @@
     "inspired_by": "r15 Charlie Hills: 42 Things to Install in Claude",
     "status": "made",
     "made": "2026-11-04"
+  },
+  "ref-r20-pyramid": {
+    "label": "Who controls each layer",
+    "look": "one pyramid from a wide base to an accent tip, a dashed line between you and them, a news box with a real diff, a DO + CHECK bar",
+    "shapes": [
+      "system",
+      "ranked"
+    ],
+    "structures": [
+      "layers"
+    ],
+    "motions": [
+      "build"
+    ],
+    "limits": {
+      "headline_line": 26,
+      "sub.bold": 36,
+      "sub.rest": 26,
+      "them.name": 14,
+      "layers": [
+        4,
+        7
+      ],
+      "layers[].t": 22,
+      "layers[].d": 50,
+      "layers[].tag": 12,
+      "layers[].flag": 20,
+      "split.you": 20,
+      "split.them": 26,
+      "news.tag": 28,
+      "news.note": 30,
+      "news.minus": 100,
+      "news.plus": 110,
+      "news.say": 130,
+      "do.cmd": 14,
+      "do.check": 48,
+      "verdict": 56,
+      "source": 90,
+      "cta": 20
+    },
+    "from": "r20",
+    "inspired_by": "r20 Charlie Hills: /pyramid: Set Up Claude Code in This Order",
+    "status": "approved",
+    "made": "2026-11-05",
+    "approved": "2026-11-05",
+    "his_words": "ok these are all great. our poster grades for now they are great looking (Nov 5)"
+  },
+  "ref-r21-iceberg": {
+    "label": "Iceberg, 3 depths",
+    "look": "a terminal on the iceberg tip, 4 cards above the water, a dense grid under it, dark cards in the deep, a green proof strip",
+    "shapes": [
+      "system",
+      "catalogue"
+    ],
+    "structures": [
+      "iceberg"
+    ],
+    "motions": [
+      "reveal"
+    ],
+    "limits": {
+      "headline_line": 26,
+      "sub.bold": 40,
+      "sub.rest": 26,
+      "tip.bar": 16,
+      "tip.line": 18,
+      "tip.reply": 18,
+      "tip.left": 14,
+      "tip.right": 22,
+      "waterline.left": 18,
+      "waterline.right": 24,
+      "tiers": [
+        3,
+        3
+      ],
+      "tiers[].k": 26,
+      "tiers[].n": 64,
+      "tiers[].items": [
+        4,
+        12
+      ],
+      "tiers[].items[].t": 20,
+      "tiers[].items[].d": 32,
+      "tiers[].items[].c": 14,
+      "proof.text": 80,
+      "proof.big": 7,
+      "proof.small": 20,
+      "verdict": 56,
+      "source": 90,
+      "cta": 20
+    },
+    "from": "r21",
+    "inspired_by": "r21 Charlie Hills: /iceberg: 20 Moves Under Claude Code",
+    "status": "approved",
+    "made": "2026-11-05",
+    "approved": "2026-11-05",
+    "his_words": "ok these are all great. our poster grades for now they are great looking (Nov 5)"
+  },
+  "ref-r25-versus": {
+    "label": "Old way vs new way",
+    "look": "two contender cards with real logos and a round vs, 7 measured rows old | label | new, a quote strip, MY TAKE bar",
+    "shapes": [
+      "compare"
+    ],
+    "structures": [
+      "versus"
+    ],
+    "motions": [
+      "reveal"
+    ],
+    "limits": {
+      "headline_line": 28,
+      "sub.bold": 42,
+      "sub.rest": 20,
+      "old.k": 24,
+      "old.t": 24,
+      "old.d": 32,
+      "old.logos": [
+        1,
+        3
+      ],
+      "new.k": 24,
+      "new.t": 24,
+      "new.d": 32,
+      "new.logos": [
+        1,
+        3
+      ],
+      "rows": [
+        4,
+        8
+      ],
+      "rows[].l": 16,
+      "rows[].o.t": 26,
+      "rows[].o.d": 40,
+      "rows[].n.t": 26,
+      "rows[].n.d": 40,
+      "quote.text": 130,
+      "take.k": 10,
+      "take.text": 52,
+      "take.side": 60,
+      "verdict": 56,
+      "source": 90,
+      "cta": 20
+    },
+    "from": "r25",
+    "inspired_by": "r25 Charlie Hills: /versus: Design 2025 vs Design 2026",
+    "status": "approved",
+    "made": "2026-11-05",
+    "approved": "2026-11-05",
+    "his_words": "ok these are all great. our poster grades for now they are great looking (Nov 5)"
   }
 }

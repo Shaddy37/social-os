@@ -27,3 +27,5 @@ Every agent reads this file before /idea, /design and /caption. When he teaches 
 - Facebook is back (it was on hold since Nov 4). Set rules.json caption.facebook.on_hold to false when Mission 03 is applied. Shape: brand/VOICE.md "Facebook shape", with option C: no "DM me BUILD", no price. Plain words, 3 numbered points, end with a question.
 - Instagram is new: `## Instagram` in caption.md. First line under 125 characters, short lines, 3 numbered points, one do-this-today step, a save line, a question, 5 hashtags at the end, no links.
 - Motion on Instagram and Facebook = MP4, not GIF (1080x1350, H.264, 30 fps, made from the same frames as the GIF).
+
+- Nov 5: Charlie's 10 Claude Code graphics are references r17 to r26 (cards hold the recipe). iceberg, pyramid, versus are approved templates (ref-r21-iceberg, ref-r20-pyramid, ref-r25-versus). The other 7 get built the first time a post needs their shape.

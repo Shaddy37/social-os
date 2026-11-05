@@ -1,0 +1,110 @@
+{
+  "world": "ref-r20-pyramid",
+  "structure": "layers",
+  "motion": "build",
+  "theme": "dark",
+  "name": "Muhammad Shadab Shams",
+  "headline": "<<FILL>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "them": {
+    "name": "ANTHROPIC",
+    "color": "orange",
+    "logo": "anthropic-clay-l.svg",
+    "logo_dark": "anthropic-clay-d.svg"
+  },
+  "layers": [
+    {
+      "t": "<<FILL>>",
+      "d": "<<FILL>>",
+      "who": "you",
+      "tag": "<<FILL>>"
+    },
+    {
+      "t": "<<FILL>>",
+      "d": "<<FILL>>",
+      "who": "you",
+      "tag": "<<FILL>>"
+    },
+    {
+      "t": "<<FILL>>",
+      "d": "<<FILL>>",
+      "who": "you",
+      "tag": "<<FILL>>"
+    },
+    {
+      "t": "<<FILL>>",
+      "d": "<<FILL>>",
+      "who": "them",
+      "tag": "<<FILL>>"
+    },
+    {
+      "t": "<<FILL>>",
+      "d": "<<FILL>>",
+      "who": "them",
+      "tag": "<<FILL>>",
+      "flag": "<<FILL>>"
+    },
+    {
+      "t": "<<FILL>>",
+      "d": "<<FILL>>",
+      "who": "them",
+      "tag": "<<FILL>>"
+    }
+  ],
+  "split_after": 3,
+  "split": {
+    "you": "<<FILL>>",
+    "them": "<<FILL>>"
+  },
+  "news": {
+    "tag": "<<FILL>>",
+    "note": "<<FILL>>",
+    "minus": "<<FILL>>",
+    "plus": "<<FILL>>",
+    "say": "<<FILL>>"
+  },
+  "do": {
+    "cmd": "<<FILL>>",
+    "check": "<<FILL>>",
+    "logo": "claudecode.svg"
+  },
+  "verdict": "<<FILL>>",
+  "source": "",
+  "cta": "Follow for more",
+  "deco": [
+    {
+      "logo": "claude.svg",
+      "x": 720,
+      "y": 250,
+      "w": 520,
+      "o": 0.12,
+      "o_dark": 0.09,
+      "rot": 10,
+      "ph": 0
+    },
+    {
+      "logo": "claudecode.svg",
+      "x": -40,
+      "y": 236,
+      "w": 330,
+      "o": 0.08,
+      "o_dark": 0.1,
+      "rot": -6,
+      "ph": 2.2
+    },
+    {
+      "logo": "anthropic-k.svg",
+      "logo_dark": "anthropic-w.svg",
+      "x": 840,
+      "y": 1110,
+      "w": 300,
+      "o": 0.045,
+      "o_dark": 0.045,
+      "rot": 6,
+      "ph": 4.1
+    }
+  ]
+}

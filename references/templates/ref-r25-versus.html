@@ -1,0 +1,93 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../worlds/base.css">
+<!-- ref-r25-versus: "old way vs new way". From r25 (Charlie Hills, /versus, the 10 Claude Code graphics, Nov 5).
+     Kept the SHAPE: two contender cards on top with a round "vs" between them, measured rows (old | label | new),
+     one verdict bar at the bottom. Everything else is Shadab's: real logos on both cards, the new side in its own
+     colour, a quote strip from the source, "MY TAKE" + his rule, big faded real logos drifting in the background.
+     Rows size themselves from the count (4 to 8). -->
+<style>
+.deco { position: absolute; inset: 0; pointer-events: none; overflow: hidden; } .deco img { position: absolute; will-change: transform; }
+.ct { position: absolute; border-radius: 16px; display: flex; align-items: center; gap: 16px; padding: 0 20px; }
+.ct.o { background: var(--card); border: 1px solid var(--line); }
+body:not(.dark) .ct { box-shadow: 0 14px 28px -20px rgba(11,18,32,.35); }
+.ct .lgs { display: flex; gap: 8px; flex: none; }
+.ct .lgs span { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; background: var(--card); border: 1px solid var(--line); }
+.ct .lgs img { width: 32px; height: 32px; }
+.ct.n .lgs span { width: 64px; height: 64px; } .ct.n .lgs img { width: 42px; height: 42px; }
+.ct .tx { min-width: 0; flex: 1; }
+.ct .k { font-family: "JetBrains Mono", monospace; font-weight: 800; font-size: 11.5px; letter-spacing: 0.14em; color: var(--muted); white-space: nowrap; overflow: hidden; }
+.ct .nm { font-weight: 700; font-size: 25px; letter-spacing: -0.02em; color: var(--ink); margin-top: 3px; white-space: nowrap; overflow: hidden; line-height: 1.2; }
+.ct .s { font-size: 14.5px; color: var(--body); font-weight: 500; margin-top: 2px; white-space: nowrap; overflow: hidden; }
+.vs { position: absolute; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 19px; color: #fff; background: linear-gradient(135deg, #6D28D9, #C026D3 60%, #EA580C); box-shadow: 0 0 0 6px var(--canvas); }
+.rw { position: absolute; left: 44px; right: 44px; display: grid; grid-template-columns: 1fr 150px 1fr; gap: 10px; align-items: stretch; }
+.cell { border-radius: 13px; padding: 0 18px; display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+.cell.o { background: var(--card); border: 1px solid var(--line); }
+.cell .t { font-weight: 700; font-size: 18px; color: var(--ink); white-space: nowrap; overflow: hidden; letter-spacing: -0.005em; line-height: 1.25; }
+.cell .d { font-size: 14.5px; color: var(--body); font-weight: 500; margin-top: 3px; white-space: nowrap; overflow: hidden; line-height: 1.3; }
+.cell.o .t { color: var(--body); }
+.rl { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; min-width: 0; }
+.rl .n { font-family: "JetBrains Mono", monospace; font-weight: 800; font-size: 11px; color: var(--muted); letter-spacing: 0.06em; }
+.rl .l { font-family: "JetBrains Mono", monospace; font-weight: 800; font-size: 12px; letter-spacing: 0.1em; color: var(--ink); margin-top: 3px; line-height: 1.3; max-width: 150px; }
+.qt { position: absolute; left: 44px; right: 44px; border-radius: 14px; display: flex; align-items: center; gap: 16px; padding: 0 20px; }
+.qt img { width: 34px; flex: none; }
+.qt p { font-size: 17px; color: var(--body); font-weight: 500; line-height: 1.35; flex: 1; min-width: 0; }
+.vd { position: absolute; left: 44px; right: 44px; border-radius: 16px; display: flex; align-items: center; gap: 16px; padding: 0 22px; background: #0B1220; border: 1px solid #2A3B60; }
+body.dark .vd { background: #080E1A; }
+.vd .k { font-family: "JetBrains Mono", monospace; font-weight: 800; font-size: 12px; letter-spacing: 0.14em; color: #1A0E06; background: #FF8A50; padding: 6px 10px; border-radius: 8px; flex: none; white-space: nowrap; }
+.vd .v { font-weight: 700; font-size: 25px; color: #EEF2F9; letter-spacing: -0.01em; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; }
+.vd .v b { color: #FF8A50; font-weight: 700; }
+.vd .r { font-family: "JetBrains Mono", monospace; font-size: 12.5px; font-weight: 700; color: #93A0B8; text-align: right; line-height: 1.45; white-space: nowrap; overflow: hidden; flex: none; max-width: 330px; }
+footer { position: absolute; left: 44px; right: 44px; bottom: 30px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+#verdict { color: var(--body); font-size: 16px; font-weight: 600; white-space: nowrap; overflow: hidden; } #verdict b { font-weight: 800; }
+</style></head><body>
+<div id="stage"><div class="deco" id="deco" data-decor></div>
+<div id="hdr"></div><div id="board"></div>
+<footer><div id="verdict" data-fit data-slot="verdict"></div><div class="cta" id="cta"></div></footer></div>
+<script>window.ASSETS = "../../brand/assets/";</script><script src="../../worlds/lib.js"></script>
+<script>
+const { S, esc, md, header, smooth, col, tint, dark, A } = L;
+document.getElementById("hdr").outerHTML = header();
+const $ = id => document.getElementById(id), B = $("board");
+const X0 = 44, X1 = 1036, rows = (S.rows || []).slice(0, 8), n = rows.length;
+const old = S.old || {}, neu = S.new || {}, nc = neu.color || "blue";
+const nC = col(nc), nF = dark ? "#121C3D" : tint(nc), nS = nC + (dark ? "73" : "4D");
+// G: the layout. Cards under the header, rows fill down to the quote, verdict, footer. Row height comes from the count.
+const G = { ct: 280, ctH: 110, rows: 410, end: 1044, gap: 8, qtH: 66, vdH: 80 };
+G.rowH = Math.min(100, (G.end - G.rows - (n - 1) * G.gap) / Math.max(n, 1));
+const rowsEnd = G.rows + n * (G.rowH + G.gap) - G.gap; G.qt = rowsEnd + 16; G.vd = G.qt + G.qtH + 12;
+const lg = l => `${A}logos/${esc(dark && l.logo_dark ? l.logo_dark : l.logo)}`;
+
+$("deco").innerHTML = (S.deco || []).map((d, i) => `<img data-i="${i}" src="${lg(d)}" style="left:${d.x}px;top:${d.y}px;width:${d.w}px;opacity:${dark && d.o_dark != null ? d.o_dark : d.o}">`).join("");
+
+const cw = (X1 - X0 - 150 - 20) / 2 + 75;
+const card = (cls, x, c, a, style) => `<div class="ct ${cls}" data-a="${a}" style="left:${x}px;top:${G.ct}px;width:${cw}px;height:${G.ctH}px;${style || ""}">` +
+  `<span class="lgs">${(c.logos || []).slice(0, 3).map(l => `<span${cls === "n" ? ` style="border-color:${nS}"` : ""}><img src="${lg(l)}"></span>`).join("")}</span>` +
+  `<span class="tx"><div class="k" data-fit data-slot="${cls === "o" ? "old" : "new"}.k"${cls === "n" ? ` style="color:${nC}"` : ""}>${md(c.k)}</div>` +
+  `<div class="nm" data-fit data-slot="${cls === "o" ? "old" : "new"}.t">${md(c.t)}</div><div class="s" data-fit data-slot="${cls === "o" ? "old" : "new"}.d">${md(c.d)}</div></span></div>`;
+let html = card("o", X0, old, 1) + card("n", X1 - cw, neu, 1.5, `background:${nF};border:1.5px solid ${nS}`);
+html += `<div class="vs" data-a="1.3" style="left:${540 - 29}px;top:${G.ct + G.ctH / 2 - 29}px">vs</div>`;
+rows.forEach((r, i) => {
+  const o = r.o || {}, w = r.n || {};
+  html += `<div class="rw" data-a="${2.2 + i * 0.85}" style="top:${G.rows + i * (G.rowH + G.gap)}px;height:${G.rowH}px">` +
+    `<div class="cell o"><div class="t" data-fit data-slot="rows.o.t">${md(o.t)}</div><div class="d" data-fit data-slot="rows.o.d">${md(o.d)}</div></div>` +
+    `<div class="rl"><span class="n">${String(i + 1).padStart(2, "0")}</span><span class="l" data-maxlines="2" data-slot="rows.l">${md(r.l)}</span></div>` +
+    `<div class="cell n" style="background:${nF};border:1px solid ${nS}"><div class="t" data-fit data-slot="rows.n.t">${md(w.t)}</div><div class="d" data-fit data-slot="rows.n.d">${md(w.d)}</div></div></div>`;
+});
+const q = S.quote || {}, tk = S.take || {};
+html += `<div class="qt" data-a="${2.2 + n * 0.85 + 0.4}" style="top:${G.qt}px;height:${G.qtH}px;background:${nF};border:1px dashed ${nS}">${q.logo ? `<img src="${lg(q)}">` : ""}` +
+  `<p data-maxlines="2" data-slot="quote.text">${md(q.text)}</p></div>`;
+html += `<div class="vd" data-a="${2.2 + n * 0.85 + 1.2}" style="top:${G.vd}px;height:${G.vdH}px"><span class="k">${md(tk.k || "MY TAKE")}</span>` +
+  `<span class="v" data-fit data-slot="take.text">${md(tk.text)}</span><span class="r" data-fit data-slot="take.side">${md(tk.side).replace(/\n/g, "<br>")}</span></div>`;
+B.innerHTML = html;
+$("verdict").innerHTML = md(S.verdict); $("cta").textContent = S.cta || "";
+document.querySelector("footer").dataset.a = 2.2 + n * 0.85 + 1.9;
+document.querySelector("header").dataset.a = 0;
+
+window.DURATION = 10;
+const R = [...document.querySelectorAll("[data-a]")], D = [...document.querySelectorAll("#deco img")];
+// cards, then the rows one by one, then the quote, the take, the footer. Translate and opacity only.
+// Logos drift on a 10 s loop so the GIF loops with no jump.
+window.at = t => {
+  R.forEach(e => { const k = smooth((t - (+e.dataset.a * 0.62 + 0.2)) / 0.55); e.style.opacity = k.toFixed(3); e.style.transform = `translateY(${((1 - k) * 14).toFixed(1)}px)`; });
+  D.forEach(e => { const d = S.deco[+e.dataset.i], a = 2 * Math.PI * t / 10 + (d.ph || 0); e.style.transform = `translate(${(16 * Math.sin(a)).toFixed(1)}px,${(12 * Math.cos(a)).toFixed(1)}px) rotate(${((d.rot || 0) + 4 * Math.sin(a + 1)).toFixed(1)}deg)`; }); };
+window.FINAL = Math.min(9.2, (2.2 + n * 0.85 + 1.9) * 0.62 + 1); window.at(0);
+</script></body></html>

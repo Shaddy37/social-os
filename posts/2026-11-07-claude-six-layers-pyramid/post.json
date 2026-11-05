@@ -20,7 +20,7 @@
   "pillar": "Quick Win",
   "funnel": "TOFU",
   "worlds": [
-    "ref-r17-pyramid"
+    "ref-r20-pyramid"
   ],
   "name": "Claude Six Layers Pyramid"
 }

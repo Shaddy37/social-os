@@ -15,4 +15,4 @@ Pillar: Honest Takes   Funnel: MOFU   Trigger: none
 Comparison hook + honest assessment (brand/HOOKS.md)
 
 ## 5. Worlds
-none: references first. Charlie Hills' /versus (from the 10 graphics GIF Shadab pasted Nov 5). My version: ref-r18-versus (design/versus.html), with the real DeepSeek logo big in the background (Shadab: "for deepseek use deepseek logo").
+none: references first. Charlie Hills' /versus (from the 10 graphics GIF Shadab pasted Nov 5). My version: ref-r25-versus (design/versus.html), with the real DeepSeek logo big in the background (Shadab: "for deepseek use deepseek logo").

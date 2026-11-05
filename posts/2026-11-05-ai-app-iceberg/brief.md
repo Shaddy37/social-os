@@ -15,4 +15,4 @@ Pillar: My Real Setup   Funnel: MOFU   Trigger: SAFE (the 12 checks, gift.md)
 W1 insider news (under 48h) + W3 free resource with a count (brand/WINNERS.md)
 
 ## 5. Worlds
-none: references first. Shadab picked Charlie Hills' /iceberg ("icceberg is veyr good", Nov 5). My version: ref-r16-iceberg (design/iceberg.html). The OS template port comes with the reference work after this post.
+none: references first. Shadab picked Charlie Hills' /iceberg ("icceberg is veyr good", Nov 5). My version: ref-r21-iceberg (design/iceberg.html). The OS template port comes with the reference work after this post.

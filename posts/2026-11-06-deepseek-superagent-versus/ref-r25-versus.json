@@ -1,0 +1,170 @@
+{
+  "world": "ref-r25-versus",
+  "structure": "versus",
+  "motion": "reveal",
+  "theme": "light",
+  "name": "Muhammad Shadab Shams",
+  "headline": "Your Agent Waits for You.\n[[DeepSeek's Joins the Chat.]]",
+  "sub": {
+    "bold": "DeepSeek open-sourced a team-chat agent.",
+    "rest": "How it differs:"
+  },
+  "old": {
+    "k": "THE ONE YOU USE NOW",
+    "t": "Claude Code, Codex",
+    "d": "Lives in your terminal",
+    "logos": [
+      {
+        "logo": "claudecode.svg"
+      },
+      {
+        "logo": "codex.svg"
+      }
+    ]
+  },
+  "new": {
+    "k": "THE NEW ONE",
+    "t": "DeepSeek Super-Agent",
+    "d": "Lives in GitHub and Feishu",
+    "color": "blue",
+    "logos": [
+      {
+        "logo": "deepseek.svg"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "l": "WHO STARTS IT",
+      "o": {
+        "t": "You type a prompt",
+        "d": "Nothing happens until you ask"
+      },
+      "n": {
+        "t": "A teammate @mentions it",
+        "d": "Or a rule your team wrote"
+      }
+    },
+    {
+      "l": "WHERE IT LIVES",
+      "o": {
+        "t": "Your terminal",
+        "d": "One laptop, one person"
+      },
+      "n": {
+        "t": "GitHub + Feishu chats",
+        "d": "Issues, PRs, CI, team chats"
+      }
+    },
+    {
+      "l": "WHAT IT SEES",
+      "o": {
+        "t": "Your repo and your chat",
+        "d": "Nothing outside your session"
+      },
+      "n": {
+        "t": "The whole thread",
+        "d": "Every message on its job"
+      }
+    },
+    {
+      "l": "HOW WORK RUNS",
+      "o": {
+        "t": "You open each session",
+        "d": "You decide what runs"
+      },
+      "n": {
+        "t": "One ticket per job",
+        "d": "Own session, own folder each"
+      }
+    },
+    {
+      "l": "WHAT YOU GET",
+      "o": {
+        "t": "Code in your terminal",
+        "d": "You review, you push"
+      },
+      "n": {
+        "t": "A reply in the thread",
+        "d": "Often a pull request"
+      }
+    },
+    {
+      "l": "SAFE MODE",
+      "o": {
+        "t": "Asks before risky steps",
+        "d": "Permission prompts"
+      },
+      "n": {
+        "t": "Proactive mode: \"observe\"",
+        "d": "Logs what it would take. Takes nothing"
+      }
+    },
+    {
+      "l": "STATUS",
+      "o": {
+        "t": "Products you pay for",
+        "d": "Plans or API"
+      },
+      "n": {
+        "t": "Research prototype",
+        "d": "MIT license, not an official product"
+      }
+    }
+  ],
+  "quote": {
+    "logo": "deepseek.svg",
+    "text": "**DeepSeek's own rule for it:** \"take as little human attention as possible, and give as much value as possible.\""
+  },
+  "take": {
+    "k": "MY TAKE",
+    "text": "Let it watch first. **Never let it merge alone.**",
+    "side": "MY RULE 1:\nAGENTS READ, EVERY WRITE WAITS FOR ME"
+  },
+  "verdict": "**Follow** for the daily breakdown.",
+  "source": "",
+  "cta": "Follow for more",
+  "deco": [
+    {
+      "logo": "deepseek.svg",
+      "x": 780,
+      "y": -30,
+      "w": 360,
+      "o": 0.13,
+      "o_dark": 0.16,
+      "rot": -6,
+      "ph": 0
+    },
+    {
+      "logo": "claude.svg",
+      "x": -120,
+      "y": 1140,
+      "w": 330,
+      "o": 0.12,
+      "o_dark": 0.12,
+      "rot": 10,
+      "ph": 2.1
+    },
+    {
+      "logo": "deepseek.svg",
+      "x": 820,
+      "y": 1180,
+      "w": 300,
+      "o": 0.1,
+      "o_dark": 0.12,
+      "rot": 8,
+      "ph": 3.6
+    },
+    {
+      "logo": "github-k.svg",
+      "logo_dark": "github-w.svg",
+      "x": 560,
+      "y": 1230,
+      "w": 170,
+      "o": 0.05,
+      "o_dark": 0.05,
+      "rot": -4,
+      "ph": 5
+    }
+  ]
+}

@@ -265,6 +265,181 @@
       ],
       "template": null,
       "world": "circuit"
+    },
+    {
+      "id": "r17",
+      "title": "/cheatsheet: 24 Claude Code Moves to Learn First",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie-hills/r17.png",
+      "card": "references/cards/r17.md",
+      "why": "these all designs are best, add all of them into os. /iceberg is very good (Nov 5)",
+      "added": "2026-11-05",
+      "status": "studied",
+      "shapes": [
+        "catalogue"
+      ],
+      "template": null,
+      "world": null
+    },
+    {
+      "id": "r18",
+      "title": "/roadmap: 24 Claude Code Moves, in Order",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie-hills/r18.png",
+      "card": "references/cards/r18.md",
+      "why": "these all designs are best, add all of them into os. /iceberg is very good (Nov 5)",
+      "added": "2026-11-05",
+      "status": "studied",
+      "shapes": [
+        "steps"
+      ],
+      "template": null,
+      "world": null
+    },
+    {
+      "id": "r19",
+      "title": "/steps: Put Claude Code on Autopilot",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie-hills/r19.png",
+      "card": "references/cards/r19.md",
+      "why": "these all designs are best, add all of them into os. /iceberg is very good (Nov 5)",
+      "added": "2026-11-05",
+      "status": "studied",
+      "shapes": [
+        "steps",
+        "system"
+      ],
+      "template": null,
+      "world": null
+    },
+    {
+      "id": "r20",
+      "title": "/pyramid: Set Up Claude Code in This Order",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie-hills/r20.png",
+      "card": "references/cards/r20.md",
+      "why": "these all designs are best, add all of them into os. /iceberg is very good (Nov 5)",
+      "added": "2026-11-05",
+      "status": "approved",
+      "shapes": [
+        "system",
+        "ranked"
+      ],
+      "template": "ref-r20-pyramid",
+      "world": null
+    },
+    {
+      "id": "r21",
+      "title": "/iceberg: 20 Moves Under Claude Code",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie-hills/r21.png",
+      "card": "references/cards/r21.md",
+      "why": "these all designs are best, add all of them into os. /iceberg is very good (Nov 5)",
+      "added": "2026-11-05",
+      "status": "approved",
+      "shapes": [
+        "system",
+        "catalogue"
+      ],
+      "template": "ref-r21-iceberg",
+      "world": null
+    },
+    {
+      "id": "r22",
+      "title": "/bento: The System Behind My Claude Code",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie-hills/r22.png",
+      "card": "references/cards/r22.md",
+      "why": "these all designs are best, add all of them into os. /iceberg is very good (Nov 5)",
+      "added": "2026-11-05",
+      "status": "studied",
+      "shapes": [
+        "system",
+        "catalogue"
+      ],
+      "template": null,
+      "world": null
+    },
+    {
+      "id": "r23",
+      "title": "/orgchart: The Claude Code Org Chart",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie-hills/r23.png",
+      "card": "references/cards/r23.md",
+      "why": "these all designs are best, add all of them into os. /iceberg is very good (Nov 5)",
+      "added": "2026-11-05",
+      "status": "studied",
+      "shapes": [
+        "system"
+      ],
+      "template": null,
+      "world": null
+    },
+    {
+      "id": "r24",
+      "title": "/toolkit: 36 Tools I Run in Claude Code",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie-hills/r24.png",
+      "card": "references/cards/r24.md",
+      "why": "these all designs are best, add all of them into os. /iceberg is very good (Nov 5)",
+      "added": "2026-11-05",
+      "status": "studied",
+      "shapes": [
+        "catalogue"
+      ],
+      "template": null,
+      "world": null
+    },
+    {
+      "id": "r25",
+      "title": "/versus: Design 2025 vs Design 2026",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie-hills/r25.png",
+      "card": "references/cards/r25.md",
+      "why": "these all designs are best, add all of them into os. /iceberg is very good (Nov 5)",
+      "added": "2026-11-05",
+      "status": "approved",
+      "shapes": [
+        "compare"
+      ],
+      "template": "ref-r25-versus",
+      "world": null
+    },
+    {
+      "id": "r26",
+      "title": "/decision: Which Claude Code Feature?",
+      "creator": "Charlie Hills",
+      "platform": "linkedin",
+      "url": "",
+      "file": "references/charlie-hills/r26.png",
+      "card": "references/cards/r26.md",
+      "why": "these all designs are best, add all of them into os. /iceberg is very good (Nov 5)",
+      "added": "2026-11-05",
+      "status": "studied",
+      "shapes": [
+        "steps",
+        "compare"
+      ],
+      "template": null,
+      "world": null
     }
   ]
 }

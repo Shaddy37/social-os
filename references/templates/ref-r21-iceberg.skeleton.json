@@ -1,0 +1,173 @@
+{
+  "world": "ref-r21-iceberg",
+  "structure": "iceberg",
+  "motion": "reveal",
+  "theme": "light",
+  "name": "Muhammad Shadab Shams",
+  "headline": "<<FILL>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "tip": {
+    "bar": "<<FILL>>",
+    "line": "<<FILL>>",
+    "reply": "<<FILL>>",
+    "left": "<<FILL>>",
+    "right": "<<FILL>>"
+  },
+  "mascot": "claudecode.svg",
+  "waterline": {
+    "left": "<<FILL>>",
+    "right": "<<FILL>>"
+  },
+  "tiers": [
+    {
+      "k": "<<FILL>>",
+      "n": "<<FILL>>",
+      "color": "violet",
+      "items": [
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>",
+          "c": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>"
+        }
+      ]
+    },
+    {
+      "k": "<<FILL>>",
+      "n": "<<FILL>>",
+      "color": "blue",
+      "items": [
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>",
+          "c": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>",
+          "c": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>",
+          "c": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>",
+          "c": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>",
+          "c": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>",
+          "c": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>"
+        }
+      ]
+    },
+    {
+      "k": "<<FILL>>",
+      "n": "<<FILL>>",
+      "color": "teal",
+      "items": [
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>",
+          "c": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>"
+        },
+        {
+          "t": "<<FILL>>",
+          "d": "<<FILL>>",
+          "c": "<<FILL>>"
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "logo": "claudecode.svg",
+    "text": "<<FILL>>",
+    "big": "<<FILL>>",
+    "small": "<<FILL>>"
+  },
+  "verdict": "<<FILL>>",
+  "source": "",
+  "cta": "Follow for more",
+  "deco": [
+    {
+      "logo": "claude.svg",
+      "x": 770,
+      "y": -96,
+      "w": 400,
+      "o": 0.13,
+      "o_dark": 0.16,
+      "rot": 8,
+      "ph": 0
+    },
+    {
+      "logo": "claude.svg",
+      "x": -110,
+      "y": 1130,
+      "w": 330,
+      "o": 0.14,
+      "o_dark": 0.12,
+      "rot": -10,
+      "ph": 2.1
+    },
+    {
+      "logo": "anthropic-w.svg",
+      "x": 730,
+      "y": 1150,
+      "w": 330,
+      "o": 0.08,
+      "o_dark": 0.07,
+      "rot": 4,
+      "ph": 4.2
+    }
+  ]
+}

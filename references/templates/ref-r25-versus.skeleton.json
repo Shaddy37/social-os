@@ -1,0 +1,170 @@
+{
+  "world": "ref-r25-versus",
+  "structure": "versus",
+  "motion": "reveal",
+  "theme": "light",
+  "name": "Muhammad Shadab Shams",
+  "headline": "<<FILL>>",
+  "sub": {
+    "bold": "<<FILL>>",
+    "rest": "<<FILL>>"
+  },
+  "old": {
+    "k": "<<FILL>>",
+    "t": "<<FILL>>",
+    "d": "<<FILL>>",
+    "logos": [
+      {
+        "logo": "claudecode.svg"
+      },
+      {
+        "logo": "codex.svg"
+      }
+    ]
+  },
+  "new": {
+    "k": "<<FILL>>",
+    "t": "<<FILL>>",
+    "d": "<<FILL>>",
+    "color": "blue",
+    "logos": [
+      {
+        "logo": "deepseek.svg"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "l": "<<FILL>>",
+      "o": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      },
+      "n": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      }
+    },
+    {
+      "l": "<<FILL>>",
+      "o": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      },
+      "n": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      }
+    },
+    {
+      "l": "<<FILL>>",
+      "o": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      },
+      "n": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      }
+    },
+    {
+      "l": "<<FILL>>",
+      "o": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      },
+      "n": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      }
+    },
+    {
+      "l": "<<FILL>>",
+      "o": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      },
+      "n": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      }
+    },
+    {
+      "l": "<<FILL>>",
+      "o": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      },
+      "n": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      }
+    },
+    {
+      "l": "<<FILL>>",
+      "o": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      },
+      "n": {
+        "t": "<<FILL>>",
+        "d": "<<FILL>>"
+      }
+    }
+  ],
+  "quote": {
+    "logo": "deepseek.svg",
+    "text": "<<FILL>>"
+  },
+  "take": {
+    "k": "<<FILL>>",
+    "text": "<<FILL>>",
+    "side": "<<FILL>>"
+  },
+  "verdict": "<<FILL>>",
+  "source": "",
+  "cta": "Follow for more",
+  "deco": [
+    {
+      "logo": "deepseek.svg",
+      "x": 780,
+      "y": -30,
+      "w": 360,
+      "o": 0.13,
+      "o_dark": 0.16,
+      "rot": -6,
+      "ph": 0
+    },
+    {
+      "logo": "claude.svg",
+      "x": -120,
+      "y": 1140,
+      "w": 330,
+      "o": 0.12,
+      "o_dark": 0.12,
+      "rot": 10,
+      "ph": 2.1
+    },
+    {
+      "logo": "deepseek.svg",
+      "x": 820,
+      "y": 1180,
+      "w": 300,
+      "o": 0.1,
+      "o_dark": 0.12,
+      "rot": 8,
+      "ph": 3.6
+    },
+    {
+      "logo": "github-k.svg",
+      "logo_dark": "github-w.svg",
+      "x": 560,
+      "y": 1230,
+      "w": 170,
+      "o": 0.05,
+      "o_dark": 0.05,
+      "rot": -4,
+      "ph": 5
+    }
+  ]
+}

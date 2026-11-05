@@ -5,5 +5,5 @@ Kept the SHAPE: one iceberg, 3 depth tiers (4 above, 9 under, 6 in the deep), nu
 Changed everything else: the topic (where a Claude Code limit goes), his gradient and fonts, his photo, real logos (Claude, Claude Code, Anthropic) drifting big and faded in the background, token sizes as right-aligned chips.
 
 Files in references/brain-src/2026-11-05/: limit-iceberg.html (light and dark via ?theme=, window.at(t) for the GIF, tiers sized from the item counts), limit-cards.html (limit-trigger.jpg, limit-repost.jpg), deco.js (the drifting logo layer).
-Paths inside assume Brain's render folder (logos/, headc.png, fonts in /opt). The OS template port (references/templates/ref-r16-iceberg) fixes the paths.
+Paths inside assume Brain's render folder (logos/, headc.png, fonts in /opt). The OS template port (references/templates/ref-r21-iceberg) fixes the paths.
 Rendered by Brain on Nov 5: light (the pick), dark, a 10 s GIF of light, limit-trigger.jpg, limit-repost.jpg. Images are in the chat with Brain.

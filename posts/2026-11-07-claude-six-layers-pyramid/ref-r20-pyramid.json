@@ -1,0 +1,110 @@
+{
+  "world": "ref-r20-pyramid",
+  "structure": "layers",
+  "motion": "build",
+  "theme": "dark",
+  "name": "Muhammad Shadab Shams",
+  "headline": "Claude Follows 6 Layers.\n[[You Control 3.]]",
+  "sub": {
+    "bold": "Anthropic rewrote a hidden rule.",
+    "rest": "Who writes each layer:"
+  },
+  "them": {
+    "name": "ANTHROPIC",
+    "color": "orange",
+    "logo": "anthropic-clay-l.svg",
+    "logo_dark": "anthropic-clay-d.svg"
+  },
+  "layers": [
+    {
+      "t": "Your message",
+      "d": "**You write it.** New every time",
+      "who": "you",
+      "tag": "YOU"
+    },
+    {
+      "t": "Your CLAUDE.md",
+      "d": "**You write it.** Read every session",
+      "who": "you",
+      "tag": "YOU"
+    },
+    {
+      "t": "Skills + MCP servers",
+      "d": "**You pick them.** Add or remove any time",
+      "who": "you",
+      "tag": "YOU PICK"
+    },
+    {
+      "t": "Built-in tools",
+      "d": "Read, Edit, Bash, Grep and more",
+      "who": "them",
+      "tag": "ANTHROPIC"
+    },
+    {
+      "t": "Hidden system prompt",
+      "d": "Not shown to you. **Changes with updates**",
+      "who": "them",
+      "tag": "ANTHROPIC",
+      "flag": "CHANGED THIS WEEK"
+    },
+    {
+      "t": "The model itself",
+      "d": "Opus 5.5's training. Baked in before you start",
+      "who": "them",
+      "tag": "ANTHROPIC"
+    }
+  ],
+  "split_after": 3,
+  "split": {
+    "you": "YOU CONTROL ↑",
+    "them": "ANTHROPIC CONTROLS ↓"
+  },
+  "news": {
+    "tag": "LAYER 2 · NEW IN 2.1.317",
+    "note": "not in the changelog",
+    "minus": "Do build original games, games in a genre, and games from the user's own designs and assets.",
+    "plus": "Do build original games, games in a genre **or with similar mechanics**, and games from the user's own …",
+    "say": "**Name a game to describe how it plays:** Claude builds an original. **Ask for a copy:** it offers something similar."
+  },
+  "do": {
+    "cmd": "/context",
+    "check": "every layer and how much space it takes",
+    "logo": "claudecode.svg"
+  },
+  "verdict": "**Save this** for your next build.",
+  "source": "",
+  "cta": "Follow for more",
+  "deco": [
+    {
+      "logo": "claude.svg",
+      "x": 720,
+      "y": 250,
+      "w": 520,
+      "o": 0.12,
+      "o_dark": 0.09,
+      "rot": 10,
+      "ph": 0
+    },
+    {
+      "logo": "claudecode.svg",
+      "x": -40,
+      "y": 236,
+      "w": 330,
+      "o": 0.08,
+      "o_dark": 0.1,
+      "rot": -6,
+      "ph": 2.2
+    },
+    {
+      "logo": "anthropic-k.svg",
+      "logo_dark": "anthropic-w.svg",
+      "x": 840,
+      "y": 1110,
+      "w": 300,
+      "o": 0.045,
+      "o_dark": 0.045,
+      "rot": 6,
+      "ph": 4.1
+    }
+  ]
+}

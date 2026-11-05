@@ -3,3 +3,4 @@
 02 · 2026-11-04 · references first + Facebook on hold + Goldman post rendered
 
 03 · 2026-11-05 · teach first, DM desk, one post a day, two offers (run by Brain on GitHub, no Antigravity)
+04 · 2026-11-05 · Charlie's 10 graphics as r17 to r26, 3 approved templates (run by Brain on GitHub)

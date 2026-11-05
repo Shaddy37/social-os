@@ -1,0 +1,230 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:SG;src:url(file:///opt/sd-google-fonts/spacegrotesk/SpaceGrotesk[wght].ttf);font-weight:300 700}
+@font-face{font-family:DM;src:url(file:///opt/sd-google-fonts/dmsans/DMSans[opsz,wght].ttf);font-weight:100 1000}
+@font-face{font-family:JB;src:url(file:///opt/sd-google-fonts/jetbrainsmono/JetBrainsMono[wght].ttf);font-weight:100 800}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888;width:1080px}
+.b{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:DM,sans-serif}
+.light{--sky1:#F7F8FC;--sky2:#EEF1F8;--ink:#0B1220;--body:#343D52;--muted:#5F6880;--card:#FFFFFF;--line:#DCE0EA;
+ --g1:#6D28D9;--g2:#C026D3;--g3:#EA580C;--t1:#6D28D9;--t2:#2563EB;--t3:#0F9F8C;
+ --w1:#E4EDFC;--w2:#BBD0F4;--w3:#284690;--w4:#14244A;--w5:#0B1220}
+.dark{--sky1:#0B1220;--sky2:#0E1729;--ink:#EEF2F9;--body:#C9D3E4;--muted:#93A0B8;--card:#111A2E;--line:#1E2B45;
+ --g1:#A78BFA;--g2:#E879F9;--g3:#FF8A50;--t1:#A78BFA;--t2:#5B9DFF;--t3:#2DD4BF;
+ --w1:#10203D;--w2:#0E1C36;--w3:#0C1730;--w4:#091226;--w5:#070D1A}
+.bg{position:absolute;inset:0;background:linear-gradient(180deg,var(--sky1) 0,var(--sky2) 470px,var(--w1) 482px,var(--w2) 660px,var(--w3) 845px,var(--w4) 1060px,var(--w5) 1350px)}
+.grid{position:absolute;left:0;right:0;top:0;height:482px;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:30px 30px}
+.light .grid{--gl:rgba(11,18,32,.045)} .dark .grid{--gl:rgba(238,242,249,.035)}
+svg.berg{position:absolute;left:0;top:0}
+.hd{position:absolute;left:52px;right:52px;top:40px}
+.eye{font-family:JB;font-weight:700;font-size:13px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.eye i{width:8px;height:8px;border-radius:50%;background:linear-gradient(90deg,var(--g1),var(--g3))}
+h1{font-family:SG;font-weight:700;font-size:58px;line-height:1.02;letter-spacing:-.035em;color:var(--ink);margin-top:12px}
+.grad{background:linear-gradient(90deg,var(--g1),var(--g2) 55%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:2px}
+.sub{display:flex;align-items:center;justify-content:space-between;margin-top:14px;gap:20px}
+.sub p{font-size:19px;line-height:1.35;color:var(--body);font-weight:500;max-width:640px}
+.sub p b{color:var(--ink);font-weight:700}
+.by{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--ink);white-space:nowrap}
+.by img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--g2)}
+.tl{position:absolute;left:52px;display:flex;align-items:center;gap:10px}
+.tl .k{font-family:JB;font-weight:800;font-size:12.5px;letter-spacing:.14em;padding:6px 10px;border-radius:8px;color:#fff}
+.tl .n{font-family:JB;font-weight:700;font-size:12.5px;letter-spacing:.06em}
+.tl.t1 .k{background:var(--t1)} .tl.t2 .k{background:var(--t2)} .tl.t3 .k{background:var(--t3);color:#06201C}
+.light .tl.t1 .n,.light .tl.t2 .n{color:var(--muted)} .tl.t3 .n{color:#DDE6F5}
+.dark .tl .n{color:var(--muted)}
+.c{position:absolute;display:flex;align-items:center;gap:11px;border-radius:12px;padding:0 13px}
+.c .num{flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-family:JB;font-weight:800;font-size:12px}
+.c .tx{min-width:0;flex:1}
+.c .t{font-weight:700;font-size:16.5px;letter-spacing:-.005em;white-space:nowrap;overflow:hidden}
+.c .d{font-size:14px;margin-top:2px;white-space:nowrap;font-weight:500;overflow:hidden}
+.c .chip{flex:none;font-family:JB;font-weight:700;font-size:10.5px;letter-spacing:.04em;padding:4px 7px;border-radius:6px;white-space:nowrap}
+.c1,.c2{background:var(--card);border:1px solid var(--line)}
+.light .c1{box-shadow:0 10px 24px -16px rgba(11,18,32,.35)}
+.light .c2{box-shadow:0 8px 18px -14px rgba(20,40,90,.45);border-color:rgba(37,99,235,.14)}
+.c1 .t,.c2 .t{color:var(--ink)} .c1 .d,.c2 .d{color:var(--body)}
+.c1 .num{background:rgba(109,40,217,.12);color:var(--t1)} .dark .c1 .num{background:rgba(167,139,250,.16)}
+.c2 .num{background:rgba(37,99,235,.11);color:var(--t2)} .dark .c2 .num{background:rgba(91,157,255,.15)}
+.c2 .chip{background:rgba(37,99,235,.08);color:var(--t2)} .dark .c2 .chip{background:rgba(91,157,255,.12)}
+.c3{background:rgba(13,21,40,.86);border:1px solid #2A3B60}
+.dark .c3{background:rgba(9,15,30,.9);border-color:#22314F}
+.c3 .t{color:#EEF2F9} .c3 .d{color:#C9D3E4}
+.c3 .num{background:rgba(45,212,191,.14);color:#2DD4BF}
+.c3 .chip{background:rgba(45,212,191,.12);color:#5EEAD4}
+.win{position:absolute;left:406px;top:312px;width:268px;border-radius:12px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.light .win{box-shadow:0 18px 30px -18px rgba(11,18,32,.45)}
+.win .bar{height:26px;display:flex;align-items:center;gap:5px;padding:0 10px;border-bottom:1px solid var(--line)}
+.light .win .bar{background:#F4F6FB} .dark .win .bar{background:#0E1628}
+.win .bar i{width:8px;height:8px;border-radius:50%} .win .bar span{margin-left:6px;font-family:JB;font-size:11px;font-weight:700;color:var(--muted)}
+.win .bd{padding:10px 12px 12px}
+.win .h{font-family:SG;font-weight:700;font-size:15px;color:var(--ink)}
+.win .ln{height:6px;border-radius:3px;background:var(--line);margin-top:7px}
+.win .row{display:flex;align-items:center;justify-content:space-between;margin-top:10px}
+.win .btn{font-weight:800;font-size:11.5px;color:#fff;padding:6px 10px;border-radius:7px;background:linear-gradient(90deg,var(--g1),var(--g2))}
+.win .ok{font-family:JB;font-weight:800;font-size:11px;color:#16A34A} .dark .win .ok{color:#4ADE80}
+.wl{position:absolute;left:0;right:0;top:470px;height:24px}
+.wtag{position:absolute;top:460px;font-family:JB;font-weight:800;font-size:12px;letter-spacing:.1em;padding:5px 10px;border-radius:999px}
+.wtag.l{left:52px;color:var(--t2);background:var(--card);border:1px solid var(--line)}
+.wtag.r{right:52px;color:#fff;background:var(--g3)}
+.dark .wtag.r{color:#1A0E06}
+.proof{position:absolute;left:52px;right:52px;height:64px;border-radius:14px;display:flex;align-items:center;gap:14px;padding:0 18px;background:rgba(6,40,30,.6);border:1px solid rgba(74,222,128,.38)}
+.proof .lg{width:30px;height:30px;border-radius:8px;background:#fff;display:grid;place-items:center;flex:none}
+.proof .lg img{width:18px;height:18px}
+.proof .pt{flex:1;color:#EEF2F9;font-size:16px;font-weight:600}
+.proof .pt b{font-weight:800}
+.proof .big{font-family:JB;font-weight:800;font-size:26px;color:#4ADE80;letter-spacing:-.01em;white-space:nowrap}
+.proof .big small{font-size:12px;color:#C9D3E4;font-weight:700;margin-left:8px;letter-spacing:.06em}
+.ft{position:absolute;left:52px;right:52px;bottom:30px;display:flex;align-items:center;justify-content:space-between}
+.ft .s{color:#C9D3E4;font-size:14.5px;font-weight:500} .ft .s b{color:#EEF2F9;font-weight:700}
+.cta{font-family:JB;font-weight:800;font-size:15px;color:#fff;padding:10px 16px;border-radius:999px;background:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);white-space:nowrap}
+[data-a]{will-change:transform,opacity}
+.deco{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.dl{position:absolute;will-change:transform}
+.mascot{position:absolute;left:500px;top:248px;width:80px}
+.win .h.mono{font-family:JB;font-size:14px;font-weight:700}
+.win .h.mono b{color:var(--g2)}
+.win .rp{font-family:JB;font-size:13px;color:var(--body);margin-top:8px}
+.win .sent{font-family:JB;font-weight:800;font-size:11.5px;color:#fff;padding:5px 9px;border-radius:7px;background:linear-gradient(90deg,var(--g1),var(--g2) 60%,var(--g3))}
+.win .you{font-family:JB;font-weight:700;font-size:11px;color:var(--muted);white-space:nowrap}
+.win .sent{white-space:nowrap}
+.c1 .chip{background:rgba(22,163,74,.1);color:#15803D} .dark .c1 .chip{background:rgba(74,222,128,.12);color:#4ADE80}
+.c .chip.n{font-size:14px;padding:4px 8px;letter-spacing:0}
+
+</style></head>
+<body>
+<div class="b light" id="B">
+ <div class="bg"></div><div class="grid"></div><div class="deco" id="deco"></div>
+ <svg class="berg" id="berg" width="1080" height="1350" viewBox="0 0 1080 1350"></svg>
+ <div class="hd" data-a="0">
+  <div class="eye"><i></i><span id="eyebrow"></span></div>
+  <h1 id="h1"></h1>
+  <div class="sub"><p id="sub"></p><div class="by"><img src="headc.png"><span id="name"></span></div></div>
+ </div>
+ <div class="win" id="win" data-a="1"><div class="bar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><span id="url"></span></div>
+  <div class="bd"><div class="h mono" id="apph"></div><div class="rp" id="apprp"></div><div class="ln" style="width:80%"></div>
+  <div class="row"><span class="you" id="appbtn"></span><span class="sent" id="appok"></span></div></div></div>
+ <img class="mascot" id="mascot" src="logos/claudecode.svg" data-a="1">
+ <svg class="wl" viewBox="0 0 1080 24" preserveAspectRatio="none"><path id="wave" fill="none" stroke-width="2.5"/></svg>
+ <div class="wtag l" id="wl" data-a="2"></div><div class="wtag r" id="wr" data-a="2"></div>
+ <div id="cards"></div>
+ <div class="proof" id="proof" data-a="6"><span class="lg"><img id="plogo" src="logos/claudecode.svg"></span><span class="pt" id="ptext"></span><span class="big" id="pbig"></span></div>
+ <div class="ft" data-a="6"><span class="s" id="foot"></span><span class="cta" id="cta"></span></div>
+</div>
+<script src="deco.js"></script>
+<script>
+const S = window.SLOTS || {
+ eyebrow: "Claude Code · where your limit really goes",
+ h1: ["You Typed 1 Line.", "[[Claude Read All This.]]"],
+ sub: "<b>One developer's 1-word reply carried 64,887 tokens.</b> Here's what rode along, and what runs while you wait.",
+ name: "Muhammad Shadab Shams",
+ app: { url: "claude code", h: '<b>&gt;</b> reply "OK"', rp: "OK", btn: "you: 1 line", ok: "sent: 64,887 tokens" },
+ t1: { k: "WHAT YOU SEE", n: "4 things above the water" },
+ top: [
+  { t: "Your message", d: "The line you typed" },
+  { t: "Claude's reply", d: "The answer you read" },
+  { t: "The status line", d: "Runs on your laptop", c: "0 tokens" },
+  { t: "The usage bar", d: "Shows the total, not why" } ],
+ wl: "YOU SEE THIS ↑", wr: "YOUR LIMIT GOES HERE ↓",
+ t2: { k: "WHAT RIDES ALONG", n: "9 things sent with every message (sizes from one heavy setup)" },
+ mid: [
+  { t: "Hidden system prompt", d: "Anthropic's base rules", c: "2.1k", n: 1 },
+  { t: "Built-in tools", d: "Read, Edit, Bash, more", c: "14.1k", n: 1 },
+  { t: "CLAUDE.md + memory", d: "Your rules, every time", c: "21.5k", n: 1 },
+  { t: "Skills list", d: "Every skill's name", c: "4.7k", n: 1 },
+  { t: "MCP servers", d: "20 servers, names only", c: "4.3k", n: 1 },
+  { t: "Your whole chat", d: "Every message, again", c: "grows" },
+  { t: "Files it opened", d: "Whole files, not 1 line" },
+  { t: "Command output", d: "Logs, tests, errors" },
+  { t: "Pasted screenshots", d: "Images count too" } ],
+ t3: { k: "WHAT RUNS WHILE YOU WAIT", n: "6 side calls in the deep" },
+ deep: [
+  { t: "Agent status labels", d: "Re-read the chat every 30s", c: "FIXED: UPDATE" },
+  { t: "Session titles", d: "A side call names your chat" },
+  { t: "Prompt suggestions", d: "Guesses your next message" },
+  { t: "Recap after a break", d: "Sums up when you come back" },
+  { t: "Idle compaction", d: "Squashes chat after an hour away" },
+  { t: "Cache misses", d: "A miss costs about 20x", c: "20x" } ],
+ proof: { logo: "logos/claudecode.svg", text: "<b>One team measured it:</b> status labels ate 16.4% of a week's Claude Code spend.", big: "16.4%", small: "ONE TEAM, ONE WEEK" },
+ foot: "<b>Type /context to see your own iceberg.</b>",
+ cta: "Comment LIMIT ↓",
+ deco: {
+  light: [
+   { src: "logos/claude.svg", x: 770, y: -96, w: 400, o: .13, rot: 8, ph: 0 },
+   { src: "logos/claude.svg", x: -110, y: 1130, w: 330, o: .14, rot: -10, ph: 2.1 },
+   { src: "logos/anthropic-w.svg", x: 730, y: 1150, w: 330, o: .08, rot: 4, ph: 4.2 } ],
+  dark: [
+   { src: "logos/claude.svg", x: 770, y: -96, w: 400, o: .16, rot: 8, ph: 0 },
+   { src: "logos/claude.svg", x: -110, y: 1130, w: 330, o: .12, rot: -10, ph: 2.1 },
+   { src: "logos/anthropic-w.svg", x: 730, y: 1150, w: 330, o: .07, rot: 4, ph: 4.2 } ] }
+};
+const THEME = window.THEME || new URLSearchParams(location.search).get("theme") || "light";
+document.getElementById("B").className = "b " + THEME;
+const $ = id => document.getElementById(id);
+const acc = s => s.replace(/\[\[(.+?)\]\]/g, '<span class="grad">$1</span>');
+$("eyebrow").textContent = S.eyebrow; $("h1").innerHTML = S.h1.map(acc).join("<br>"); $("sub").innerHTML = S.sub; $("name").textContent = S.name;
+$("url").textContent = S.app.url; $("apph").innerHTML = S.app.h; $("apprp").textContent = S.app.rp || ""; $("appbtn").textContent = S.app.btn; $("appok").textContent = S.app.ok;
+$("wl").textContent = S.wl; $("wr").textContent = S.wr;
+if (S.proof.logo) $("plogo").src = S.proof.logo; $("ptext").innerHTML = S.proof.text; $("pbig").innerHTML = S.proof.big + "<small>" + S.proof.small + "</small>"; $("foot").innerHTML = S.foot; $("cta").textContent = S.cta;
+
+const X0 = 52, X1 = 1028, W = X1 - X0;
+const L = { t1: 270, top1: 312, top2: 380, t2: 512, mid: 548, midH: 64, midG: 10, deepH: 60, deepG: 9, proofH: 64, ...(window.LAYOUT || {}) };
+const midRows = Math.ceil(S.mid.length / 3), deepRows = Math.ceil(S.deep.length / 2);
+if (S.mid.length <= 9) { L.midH = 80; L.midG = 12; L.deepH = 76; L.deepG = 12; L.proofH = 72; }
+L.t3 = L.mid + midRows * L.midH + (midRows - 1) * L.midG + 36; L.deep = L.t3 + 36;
+L.proof = L.deep + deepRows * L.deepH + (deepRows - 1) * L.deepG + 24;
+const cards = $("cards"); let n = 0;
+function card(cls, x, y, w, h, it, a) { n++; const e = document.createElement("div"); e.className = "c " + cls; e.dataset.a = a;
+ Object.assign(e.style, { left: x + "px", top: y + "px", width: w + "px", height: h + "px" });
+ e.innerHTML = `<span class="num">${String(n).padStart(2, "0")}</span><span class="tx"><div class="t">${it.t}</div><div class="d">${it.d}</div></span>${it.c ? `<span class="chip${it.n ? " n" : ""}">${it.c}</span>` : ""}`;
+ cards.appendChild(e); return e; }
+function label(cls, y, o, a) { const e = document.createElement("div"); e.className = "tl " + cls; e.style.top = y + "px"; e.dataset.a = a; e.innerHTML = `<span class="k">${o.k}</span><span class="n">${o.n}</span>`; cards.appendChild(e); }
+label("t1", L.t1, S.t1, 1);
+const tw = 300, th = 60;
+card("c1", X0, L.top1, tw, th, S.top[0], 1); card("c1", X0, L.top2, tw, th, S.top[1], 1);
+card("c1", X1 - tw, L.top1, tw, th, S.top[2], 1); card("c1", X1 - tw, L.top2, tw, th, S.top[3], 1);
+label("t2", L.t2, S.t2, 3);
+const cw = (W - 2 * 12) / 3;
+S.mid.forEach((it, i) => card("c2", X0 + (i % 3) * (cw + 12), L.mid + Math.floor(i / 3) * (L.midH + L.midG), cw, L.midH, it, 3 + Math.floor(i / 3) * .25));
+label("t3", L.t3, S.t3, 4.6);
+const dw = (W - 12) / 2;
+S.deep.forEach((it, i) => card("c3", X0 + (i % 2) * (dw + 12), L.deep + Math.floor(i / 2) * (L.deepH + L.deepG), dw, L.deepH, it, 4.6 + Math.floor(i / 2) * .25));
+$("proof").style.top = L.proof + "px"; $("proof").style.height = L.proofH + "px";
+
+const dark = THEME === "dark";
+const Pg = (pts, fill, op = 1) => `<polygon points="${pts.map(p => p.join(",")).join(" ")}" fill="${fill}" opacity="${op}"/>`;
+const ice = dark ? ["#3A4D74", "#2C3D60", "#22314F"] : ["#FFFFFF", "#E3EBF8", "#C9D7EF"];
+const sub = dark ? ["#16264A", "#122041", "#0E1A36"] : ["#C8D9F6", "#AFC6EF", "#93B1E6"];
+let g = "";
+g += Pg([[540, 270], [612, 340], [740, 482], [340, 482], [468, 346]], ice[1]);
+g += Pg([[540, 270], [612, 340], [670, 420], [562, 482], [540, 364]], ice[0]);
+g += Pg([[540, 270], [468, 346], [340, 482], [452, 482], [520, 382]], ice[2]);
+g += Pg([[612, 340], [740, 482], [642, 482], [670, 420]], ice[2]);
+const mo = dark ? .95 : .7;
+g += `<g opacity="${mo}">` +
+ Pg([[340, 482], [740, 482], [925, 640], [1045, 860], [965, 1120], [760, 1300], [330, 1300], [110, 1110], [35, 860], [165, 640]], sub[1]) +
+ Pg([[340, 482], [540, 482], [470, 700], [165, 640]], sub[0]) +
+ Pg([[540, 482], [740, 482], [925, 640], [640, 720]], sub[2]) +
+ Pg([[165, 640], [470, 700], [300, 900], [35, 860]], sub[2]) +
+ Pg([[640, 720], [925, 640], [1045, 860], [800, 930]], sub[0]) + `</g>`;
+$("berg").innerHTML = `<defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${dark ? "#070D1A" : "#0B1220"}" stop-opacity="0"/><stop offset="1" stop-color="${dark ? "#070D1A" : "#0B1220"}" stop-opacity="1"/></linearGradient></defs>` + g +
+ `<rect x="0" y="860" width="1080" height="490" fill="url(#fade)"/>`;
+let d = "M0 12"; for (let x = 0; x < 1080; x += 30) d += ` Q ${x + 15} ${(x / 30) % 2 ? 4 : 20} ${x + 30} 12`; $("wave").setAttribute("d", d);
+$("wave").setAttribute("stroke", dark ? "#5B9DFF" : "#2563EB"); $("wave").setAttribute("opacity", ".55");
+
+// motion: calm reveal, top to bottom. FINAL = the whole readable graphic
+window.DURATION = 10; window.FINAL = 7.2; window.LOOP = 10;
+DECO(S.deco[THEME] || []);
+window.at = t => { document.querySelectorAll("[data-a]").forEach(e => { const s = +e.dataset.a * 0.9 + .2; const p = Math.max(0, Math.min(1, (t - s) / .7)); const k = 1 - Math.pow(1 - p, 3);
+  e.style.opacity = k; e.style.transform = `translateY(${(1 - k) * 14}px)`; });
+  const m = $("mascot"); if (m && t > 1.6) m.style.transform = `translateY(${(-4 * Math.abs(Math.sin(2 * Math.PI * t / 2.5))).toFixed(2)}px)`;
+  decoAt(t); };
+window.check = () => { const bad = [];
+ document.querySelectorAll(".c").forEach(c => { const r = c.getBoundingClientRect();
+  c.querySelectorAll(".t,.d").forEach(e => { if (e.scrollWidth > e.clientWidth + 1) bad.push("cut: " + e.textContent); });
+  const ch = c.querySelector(".chip"); if (ch && ch.getBoundingClientRect().right > r.right - 6) bad.push("chip: " + c.textContent.slice(0, 40)); });
+ const h = document.querySelector(".hd").getBoundingClientRect(); if (h.bottom > 262) bad.push("header too tall " + Math.round(h.bottom));
+ const f = document.querySelector(".ft").getBoundingClientRect(), p = $("proof").getBoundingClientRect(); if (p.bottom > f.top - 10) bad.push("proof hits footer"); bad.push("gap proof->footer " + Math.round(f.top - p.bottom));
+ const lastDeep = [...document.querySelectorAll(".c3")].pop().getBoundingClientRect(); if (lastDeep.bottom > p.top - 8) bad.push("deep hits proof " + Math.round(lastDeep.bottom));
+ return bad; };
+</script>
+</body></html>
