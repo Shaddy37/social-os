@@ -8,6 +8,7 @@
 # and data/me/ (Shadab's own account: study-me:instagram, history-study:me, sheets:shadabdoai:me).
 # fetch-library (Nov 5): Brain can only push text, so images come as a zip at a short-lived link in jobs/fetch.json;
 # scripts/fetch-library.sh unzips it into instagram/library/ (free, no Apify).
+# slides:<handle>:<code1,code2> (Nov 5): every slide of chosen posts -> instagram/study/<handle>/carousels/ (Apify, capped at $0.10).
 # Raw scrapes: the brain-data branch (one commit, replaced every run, so the repo stays small).
 name: brain
 on:
@@ -65,6 +66,7 @@ jobs:
               study-me:*) IFS=: read -r _ net <<< "$t"; mkdir -p data/me; f=$(ls data/raw/*-$net-me.json 2>/dev/null | sort | tail -n 1); cmd="node scripts/study.mjs $net --raw ${f:-none} --out data/me" ;;
               history-study:*) IFS=: read -r _ tag <<< "$t"; f=$(ls data/raw/*-instagram-history-$tag.json 2>/dev/null | sort | tail -n 1); cmd="node scripts/history.mjs --raw ${f:-none} --study data/$tag/study-instagram.json --out data/$tag" ;;
               sheets:*) IFS=: read -r _ who src <<< "$t"; cmd="python3 scripts/sheets.py $who"; if [ -n "$src" ]; then cmd="$cmd --json data/$src/study-instagram-history.json"; fi ;;
+              slides:*) IFS=: read -r _ who codes <<< "$t"; cmd="node scripts/slides.mjs $who $codes" ;;
               spend) cmd="node scripts/spend.mjs" ;;
               rank) cmd="node scripts/rank.mjs" ;;
               fetch-library) cmd="bash scripts/fetch-library.sh" ;;
