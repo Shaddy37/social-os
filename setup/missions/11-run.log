@@ -1,6 +1,51 @@
-MISSION 11 RUN, 2026-11-05 11:49 UTC, commit b941ef5
+MISSION 11 RUN, 2026-11-05 11:50 UTC, commit fc4bb58
 same    scripts/scrape.mjs
 same    data/apify.json
 same    jobs/README.md
 
-MISSION 11: STOPPED at syntax of scripts/history.mjs. Nothing was changed except this log.
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 2s
+
+$ node setup/missions/11/test.mjs
+  PASS  the run goes to the history actor with the bill cap ($0.25) and a row cap
+  PASS  actor input: the handle, 30 posts, list rows (the cheap level)
+  PASS  saved as data/raw/2026-11-05-instagram-history-study.json
+  PASS  the run is written to the spend log
+
+2. the history study (scripts/history.mjs)
+  PASS  posts, dates and rhythm counted (15 posts, 3.8 a week)
+  PASS  formats read from both shapes (image, carousel, carousel_container, 8, video, clips)
+  PASS  comment-WORD asks and question endings counted
+  PASS  #1 = newest, likes joined from the 12-newest study, every post keeps its image link
+  PASS  every post in the table, the hidden likes said out loud
+  PASS  no raw file: it says what to run first
+
+3. the image sheets (scripts/sheets.py)
+  PASS  15 posts → 2 numbered sheets + SHEETS.md
+  PASS  an expired link becomes a grey tile, the index says so
+  PASS  an unknown handle is refused, with who is in there
+
+16 passed, 0 failed
+MISSION 11 TEST: ALL PASS
+
+$ node setup/missions/09/test.mjs
+
+16 passed, 0 failed
+MISSION 09 TEST: ALL PASS
+
+$ node setup/verify.mjs 03
+MATCH  worlds/skeletons/terminal.json
+
+ALL 71 MATCH
+
+$ node scripts/selftest.mjs
+
+35 passed, 0 failed
+ALL PASS. The judges still catch everything Shadab said no to.
+
+MISSION 11 REPORT
+11 proofs: 16 passed, 0 failed
+09 proofs: 16 passed, 0 failed
+selftest:  35 passed, 0 failed
+pushed:    157c2ef mission 11: Instagram history pull, history study, numbered image sheets
