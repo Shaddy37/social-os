@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-05",
+  "slug": "claude-limit-iceberg",
+  "format": "graphic",
+  "theme": "light",
+  "trend": {
+    "id": "T1",
+    "title": "Claude Code background agents re-read the whole chat every 30 seconds for a 3 to 5 word label; Anthropic moved it to Haiku 5.5 on Nov 4",
+    "url": "https://sysnote.net/news/claude-code-now-uses-haiku-5-5-for-background-subagent-status-lines-cutting-thei",
+    "seen": "2026-11-04",
+    "numbers": [
+      {
+        "value": "16.4%",
+        "means": "share of one organisation's weekly Claude Code spend that went to agent_summary (Flamerix AI)",
+        "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+        "read": "2026-11-05"
+      }
+    ]
+  },
+  "pillar": "My Real Setup",
+  "funnel": "MOFU",
+  "worlds": [
+    "ref-r16-iceberg"
+  ],
+  "name": "Claude Limit Iceberg",
+  "trigger": {
+    "word": "LIMIT",
+    "gives": "10 ways to make your Claude Code limit last",
+    "file": "gift.md"
+  }
+}

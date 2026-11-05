@@ -1,0 +1,119 @@
+{
+  "_help": "Every number on the graphic or in the caption. value = exactly as written. No source = no number.",
+  "facts": [
+    {
+      "value": "30 seconds",
+      "means": "how often agent_summary runs for each working background agent",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "3 to 5 word",
+      "means": "length of the agent_summary label",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "64,887",
+      "means": "context tokens in a one-word reply, full setup in the Stackness repo, Claude Code 2.1.316 (Nov 1)",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "14,120",
+      "means": "tokens of built-in tool definitions in 2.1.316 (graphic: 14.1k)",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "21,493",
+      "means": "tokens the Stackness CLAUDE.md and project memory add (graphic: 21.5k)",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "2,102",
+      "means": "tokens with no tools and no customisations, the base system prompt (graphic: 2.1k)",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "4,700",
+      "means": "tokens for the skills listing, about (graphic: 4.7k)",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "4,250",
+      "means": "tokens for 20 MCP servers, tool definitions deferred, about (graphic: 4.3k, '20 servers')",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "0 tokens",
+      "means": "the status line script runs locally and does not consume API tokens (statusline docs)",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "20x",
+      "means": "a cache miss pays the uncached rate, about 20 times a cache read ($4 vs $0.20 per million on Opus 5.5)",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "16.4%",
+      "means": "share of one organisation's weekly Claude Code spend that went to agent_summary (Flamerix AI)",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "about 2%",
+      "means": "Anthropic's average share of cost across telemetry users",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "about 99% less",
+      "means": "cost per status-line update after Haiku 5.5 writes it from short notes (ClaudeDevs, Nov 4)",
+      "source": "https://sysnote.net/news/claude-code-now-uses-haiku-5-5-for-background-subagent-status-lines-cutting-thei",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "about 6% more prompts",
+      "means": "for sessions with background subagents on the same limit (ClaudeDevs, Nov 4)",
+      "source": "https://sysnote.net/news/claude-code-now-uses-haiku-5-5-for-background-subagent-status-lines-cutting-thei",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "2.1.316",
+      "means": "minimum version for the Haiku status-line change",
+      "source": "https://sysnote.net/news/claude-code-now-uses-haiku-5-5-for-background-subagent-status-lines-cutting-thei",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "9,000 to 1",
+      "means": "input to output tokens for agent_summary in Flamerix's data",
+      "source": "https://www.buildmvpfast.com/blog/claude-code-background-agent-tokens-agent-summary-2026",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "an hour away",
+      "means": "idle compaction runs after an hour away",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "19",
+      "means": "items on the graphic: 4 above, 9 under, 6 in the deep (our own count)",
+      "source": "this post",
+      "date": "2026-11-05"
+    },
+    {
+      "value": "10",
+      "means": "items in the LIMIT gift (our own count)",
+      "source": "gift.md",
+      "date": "2026-11-05"
+    }
+  ]
+}
