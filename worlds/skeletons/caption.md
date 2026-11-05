@@ -21,5 +21,8 @@ C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg): <<FILL: one bonu
 ## X post
 <<FILL: ONE post under 250 characters. Line 1 = the hook in lowercase. Credit the maker by @handle. Link last. No hashtags.>>
 
+## Facebook
+<<FILL: the Facebook post. 500 to 1,800 characters. First 2 lines under 150. Plain words, 3 numbered points, your proof, 1 to 3 emoji, no links (C1 goes under it too), no ✦ or ↳, end with one question>>
+
 ## DM
 <<FILL: trigger post: run npm run dm -- <WORD> "[name]" --dry and paste its COPY THIS block. No trigger: npm run dm -- comment "[name]" --post posts/<folder> --dry. Never a price (AGENTS law 24).>>

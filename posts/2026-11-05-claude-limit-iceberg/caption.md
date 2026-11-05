@@ -1,5 +1,6 @@
 ## LinkedIn
-Claude Code was re-reading whole chats every 30 seconds. To write a 3 to 5 word label.
+Claude Code re-read your whole chat every 30 seconds.
+Just to write a 3 to 5 word label.
 Anthropic fixed that one this week.
 Most of what eats your limit is still under the water.
 

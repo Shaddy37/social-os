@@ -1,3 +1,5 @@
+> Facebook is back ON since Nov 5 (Shadab posts on Facebook and Instagram). This file is history now.
+
 # Facebook: ON HOLD (Shadab, Nov 4 evening: "keep fb on hold dont get confuse")
 
 Do not write a Facebook post and do not render out/facebook.png until Shadab says Facebook is back.

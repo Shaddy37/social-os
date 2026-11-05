@@ -114,6 +114,11 @@
       "means": "items in the LIMIT gift (our own count)",
       "source": "gift.md",
       "date": "2026-11-05"
+    },
+    {
+      "value": "Haiku 5.5 now writes the background agent status labels",
+      "source": "https://sysnote.net/news/claude-code-now-uses-haiku-5-5-for-background-subagent-status-lines-cutting-thei",
+      "date": "2026-11-04"
     }
   ]
 }

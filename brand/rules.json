@@ -128,7 +128,7 @@
     "no_hashtags_on_x": true,
     "x_post_max_chars": 250,
     "facebook": {
-      "on_hold": true,
+      "on_hold": false,
       "_hold": "Shadab, Nov 4 evening: \"keep fb on hold dont get confuse\". No Facebook post, no facebook.png, check skips it. Set false only when he says Facebook is back.",
       "_what": "A proper Facebook post for every LinkedIn post (Shadab, Nov 4): plain words, short paragraphs, 3 numbered points, proof, question. The PNG is out/facebook.png.",
       "min_chars": 500,

@@ -36,7 +36,7 @@ if (!factsRaw) bad("facts.json is missing", "create facts.json: every number you
 else { const F = JSON.parse(factsRaw).facts || [];
   F.forEach((f, i) => { if (!f.value || !f.source || !f.date || /<<FILL/.test(JSON.stringify(f))) bad(`facts[${i}] needs value, source and date`, `fill facts[${i}] or delete it`); tokens(f.value || "").forEach(t => allowed.add(norm(t))); });
   if (F.length) ok(`${F.length} facts`); }
-const SKIP = ["world", "template", "theme", "structure", "motion", "logo", "color", "shelf", "group", "id", "mono", "_help"];
+const SKIP = ["world", "template", "theme", "structure", "motion", "logo", "color", "shelf", "group", "id", "mono", "_help", "deco", "logo_dark"]; /* deco = the big background logos layout (x, y, size, opacity, phase): layout, never a claim (Nov 5) */
 const scan = (obj, where, cb) => { if (obj == null) return; if (typeof obj === "string" || typeof obj === "number") return cb(String(obj), where);
   if (Array.isArray(obj)) return obj.forEach((v, i) => scan(v, `${where}[${i}]`, cb));
   for (const [k, v] of Object.entries(obj)) { if (k.startsWith("_") || SKIP.includes(k)) continue; scan(v, where ? `${where}.${k}` : k, cb); } };
@@ -121,7 +121,7 @@ console.log("\ncaption.md"); const cap = read(path.join(dir, "caption.md")); let
 if (!cap) bad("caption.md is missing", "write caption.md with ## LinkedIn, ## X and ## Comments sections");
 else if (cap.includes("<<FILL")) bad("caption.md still has <<FILL>> placeholders", "run /caption: replace every <<FILL ...>> with real lines");
 else { const sec = {}; let cur = null; cap.split("\n").forEach(l => { const m = l.match(/^##\s+(.+)/); if (m) { cur = m[1].trim().toLowerCase(); sec[cur] = []; } else if (cur) sec[cur].push(l); });
-  li = (sec["linkedin"] || []).join("\n").trim(); const x = (sec["x thread"] || sec["x"] || []).join("\n").trim(); xpost = (sec["x post"] || []).join("\n").trim(); const fb = (sec["facebook"] || []).join("\n").trim(); const dm = [sec["dm"], sec["dm link"]].filter(Boolean).map(a => a.join("\n")).join("\n").trim(); const cmRaw = (sec["comments"] || []).join("\n").trim(); const cm = cmRaw.replace(/^(C\d)\s*\([^)]*\):?/gm, "$1:");
+  li = (sec["linkedin"] || []).join("\n").trim(); const x = (sec["x thread"] || sec["x"] || []).join("\n").trim(); xpost = (sec["x post"] || []).join("\n").trim(); const fb = (sec["facebook"] || []).filter(l => !/^\(.*\)$/.test(l.trim())).join("\n").trim(); /* a line in (brackets) is a note to Shadab, not post text (Nov 5) */ const dm = [sec["dm"], sec["dm link"]].filter(Boolean).map(a => a.join("\n")).join("\n").trim(); const cmRaw = (sec["comments"] || []).join("\n").trim(); const cm = cmRaw.replace(/^(C\d)\s*\([^)]*\):?/gm, "$1:");
   xt = x.split(/\n\s*\n/).map(t => t.trim()).filter(Boolean);
   if (!li) bad("no ## LinkedIn section", "add the LinkedIn post under ## LinkedIn"); else {
     const trailer = li.split("\n").filter(l => l.trim()).slice(0, 3).join("\n"); if (trailer.length > R.caption.trailer_max_chars) bad(`first 3 lines are ${trailer.length} characters (max ${R.caption.trailer_max_chars})`, "shorten the hook lines"); else ok(`hook fits above the fold (${trailer.length} chars)`); { const j = jar(trailer); if (j.length) bad(`jargon above the fold: ${j.join(", ")}`, PWFIX); }

@@ -1,7 +1,7 @@
 ## LinkedIn
-Claude Code's hidden rules changed this week.
+Claude follows 6 layers of rules. You control 3.
+One of the hidden ones changed this week.
 The changelog didn't mention it.
-Here's who actually writes what Claude follows.
 
 Late October, people noticed Claude Code saying no to some game projects.
 The reason sat in a layer you never see: Anthropic had added 2 sentences to the hidden prompt for Opus 5.5.
@@ -14,7 +14,7 @@ Name a game to describe how it plays: Claude builds an original.
 Ask for a copy: it offers to build something similar.
 The release notes said nothing.
 
-That's the part most people miss. Claude follows 6 layers, and you only control 3 👇
+That's the part most people miss. Here's who writes each layer 👇
 
 ✦ Yours
 ↳ 06 Your message: you write it, new every time

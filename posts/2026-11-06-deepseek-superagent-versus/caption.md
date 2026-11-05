@@ -1,10 +1,13 @@
 ## LinkedIn
-Your coding agent waits for you to type.
-DeepSeek just open-sourced one that sits in your team's chat.
+On Oct 31, DeepSeek open-sourced a team-chat agent.
+Your coding agent waits for you. This one sits in the chat.
 I read the docs. Here's the honest difference.
 
-It's called dsh-superagent. DeepSeek's Harness team put it on GitHub on Oct 31, MIT license.
-It listens to GitHub and Feishu. A teammate @mentions it, it opens a ticket, works in its own folder, and answers in the thread, for example with a pull request.
+It's called dsh-superagent. MIT license.
+It listens to GitHub and Feishu.
+A teammate @mentions it. It opens a ticket.
+It works in its own folder.
+Then it answers in the thread, often with a pull request.
 
 Here's how it stacks up against Claude Code and Codex 👇
 
@@ -19,14 +22,19 @@ Here's how it stacks up against Claude Code and Codex 👇
 ↳ One ticket per job, each with its own session and folder
 
 The part I like most is the default.
-Proactive work starts in "observe" mode. It logs what it would have taken on, and takes nothing.
-DeepSeek's own docs say: start in observe, switch to auto after you review what it logged.
+Proactive work starts in "observe" mode.
+It logs what it would have taken on. It takes nothing.
+DeepSeek's docs: start in observe, switch to auto later.
+Only after you review what it logged.
 
-The part I'd watch: it's a research prototype, and DeepSeek says plainly it's not an official product.
-"An agent that can act for a whole team can also waste a whole team's attention." Their words, not mine.
+The part I'd watch: it's a research prototype.
+DeepSeek says plainly it's not an official product.
+"An agent that can act for a whole team can also waste a whole team's attention."
+Their words, not mine.
 
 My take: let it watch first. Never let it merge alone.
-That's the rule I run with my own agents. Agents read, every write waits for me.
+That's the rule I run with my own agents.
+Agents read, every write waits for me.
 
 Follow for the daily breakdown.
 
