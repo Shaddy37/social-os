@@ -1,0 +1,82 @@
+MISSION 09 RUN, 2026-11-05 11:11 UTC, commit 81119b6
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 2s
+
+$ bash -c cd setup/missions/09/files && find . -type f | sort
+./.agent/workflows/study.md
+./data/apify.json
+./data/study.json
+./jobs/README.md
+./scripts/lib/apify.mjs
+./scripts/scrape.mjs
+./scripts/spend.mjs
+./scripts/study.mjs
+
+$ node setup/missions/09/make-fixtures.mjs
+PASS wrote scripts/fixtures/study-{instagram,linkedin,x}-sample.json (2 profiles, 16 LinkedIn posts, 10 X posts)
+
+$ node setup/missions/09-fix.mjs
+PASS data/lanes.json: "sortBy": "relevance", "maxPosts": 25 } -> "sortBy": "relevance", "maxPosts": 5 }
+PASS data/lanes.json: "sort": "Top", "maxItems": 160, -> "sort": "Top", "maxItems": 60,
+PASS data/lanes.json still parses
+PASS package.json: 0.8.0, + spend, + study
+package.json: 9018e541 -> 75021a55
+PASS 1 fingerprints refreshed
+
+$ node setup/missions/09/test.mjs
+
+1. the budget guard (scripts/lib/apify.mjs). Shadab, Nov 5: "in 2 days 1 dollars it is too much"
+  PASS  over the monthly cap: no run is started
+  PASS  Apify cannot be asked: no run (fails closed)
+  PASS  every run carries a bill cap: what is left of the month ($0.10) and the row count
+  PASS  an Instagram list of handles and URLs runs and saves as a study
+  PASS  the run is written to the spend log
+  PASS  a normal month: the cap is the per-run limit ($0.25)
+  PASS  --dry shows the plan and the price, runs nothing, needs no token
+  PASS  a big pull is cut to fit the per-run cap (250 posts → 125)
+  PASS  an empty study list says what to fill
+  PASS  cost math: per event, per result, platform usage only when billed
+
+2. the spend report (scripts/spend.mjs)
+  PASS  this cycle's runs, by actor and by run, older runs left out, what is left
+
+3. the creator study (scripts/study.mjs). Shadab, Nov 5: "see their posts how they post"
+  PASS  instagram: formats, hooks, captions, calls to action, rhythm, top posts, a card per creator
+  PASS  linkedin: formats, hooks, captions, calls to action, rhythm, top posts, a card per creator
+  PASS  x: formats, hooks, captions, calls to action, rhythm, top posts, a card per creator
+  PASS  instagram: comment-WORD triggers, carousel slides and hidden likes are counted
+  PASS  an unknown network is refused
+
+16 passed, 0 failed
+MISSION 09 TEST: ALL PASS
+
+$ node setup/verify.mjs 03
+MATCH  worlds/skeletons/terminal.json
+
+ALL 71 MATCH
+
+$ node scripts/selftest.mjs
+  PASS  sticker lint catches a dash
+  PASS  sticker lint catches a 2-word keyword
+  PASS  keyword GUIDE allowed
+
+35 passed, 0 failed
+ALL PASS. The judges still catch everything Shadab said no to.
+
+$ node scripts/spend.mjs
+month  $0.90 used (2026-11-04 to 2026-12-03), plan FREE. OS budget $2, left $1.10
+   $0.500   1 runs   250 rows  harvestapi~linkedin-profile-posts
+   $0.400   1 runs   200 rows  harvestapi~linkedin-post-search
+   $0.004   1 runs    10 rows  apidojo~tweet-scraper
+  run 2026-11-04 16:38  API       SUCCEEDED  250 rows  $0.500  harvestapi~linkedin-profile-posts
+  run 2026-11-04 16:38  API       SUCCEEDED   10 rows  $0.004  apidojo~tweet-scraper
+  run 2026-11-04 16:38  API       SUCCEEDED  200 rows  $0.400  harvestapi~linkedin-post-search
+wrote  data/apify-spend.md
+
+MISSION 09 REPORT
+proofs:    16 passed, 0 failed
+selftest:  35 passed, 0 failed
+spend:     month  $0.90 used (2026-11-04 to 2026-12-03), plan FREE. OS budget $2, left $1.10
+pushed:    16aeccc mission 09: Apify budget guard, spend report, cheap Instagram creator pulls, creator study
