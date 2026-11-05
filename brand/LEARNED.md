@@ -3,6 +3,13 @@
 The OS exists to keep learning him (Shadab, Nov 5: "this is what I am building this OS for: to keep improving, to keep understanding me better").
 Every agent reads this file before /idea, /design and /caption. When he teaches a new rule, add it here first: the date, his words, the rule, where it is enforced.
 
+## 2026-11-05 · 3 posts a day, and carousels must reach Pascio's level
+- His words: "the firs few poats are bad and i am posting 3 times a day remmeber this and we need to wrok a lot on carousels the carousels of pascio are way better ... the single images are also way better" (with 7 Pascio posts and 3 singles).
+- The rules: 3 Instagram posts a day, about 3 hours apart (for example 17:00, 20:00, 23:00 PKT): 1 carousel + 2 singles a day. Carousels follow instagram/study/iampascio/CAROUSELS.md (all 7 pulled slide by slide, $0.019): the cover carries the whole idea, one object a slide, deadpan 3-beat lines, lots of white, the same brand slide last. Never data-card slides (our carousel 1 read like documentation).
+- Singles: lead with a feeling (ambition, money, identity, self-roast), big objects, few words, UI that looks 100% real.
+- "The first few posts are bad": which ones = waiting for his answer. Day 9 ("In a world full of chatbots") is too close to Pascio's De9wE6GFoFr carousel: never post it.
+- Enforced: instagram/PLAYBOOK.md sections 1, 3, 3b, 6. Drafts: instagram/drafts/carousels-02-03/.
+
 ## 2026-11-05 · The approved Instagram set is the gold
 - His words: "ok this is great ... these are greats for now keep making me like this ... make sure all agents follow this".
 - The rule: the 18 posts, carousel 1 and the 2 profile pictures in instagram/library/ are the standard. Every new Instagram post must look like it belongs in that grid (instagram/PLAYBOOK.md). Captions follow instagram/CAPTIONS.md: 1 or 2 short lines + 2 hashtags.
@@ -15,7 +22,7 @@ Every agent reads this file before /idea, /design and /caption. When he teaches 
 - The rule: his audience is global. Never write Pakistan, Pakistani, PK, desi, Ammi, beta, load-shedding, pakhi, Peshawari, any local slang, or the flag emoji in a headline, label, caption, bio or hashtag. Use the world word: power cut, hand fan, mom, sandals, family wedding.
 - Objects can stay when a stranger anywhere gets them in 2 seconds (chai glass, steel kettle, UPS, sandals, rusks). They are never labelled as local.
 - History posts are world history: dial-up, the internet café, GitHub (2008), Stack Overflow (2008), ChatGPT (2022), Claude Code (2025).
-- PKT is only his clock for posting times (20:00 to 23:00 PKT = 10 AM to 1 PM New York, 3 to 6 PM London). It never appears in post text.
+- PKT is only his clock for posting times. It never appears in post text.
 - Enforced: posts 10, 12, 13, 16 and 17 re-made (instagram/IDEAS.md, instagram/posts-13-17/README.md), bio A rewritten (instagram/PROFILE.md). The first Pakistan-worded versions are retired, never post them.
 
 ## 2026-11-05 · Instagram look: the references, never "paper and orange" cards
@@ -61,4 +68,4 @@ Every agent reads this file before /idea, /design and /caption. When he teaches 
 
 - Nov 5: the judge knows his taste now: "picked" in post.json = his one design is final; the logo rule is checked (2+ card logos, 2 to 4 faded background logos); never the same layout 2 posts in a row; "spare": true posts are skipped.
 
-- Nov 5: Apify on a budget. His words: "apify is costing me too much in 2 days 1 dollars it is too much try going for less". The guard reads the real month from Apify before every paid run: $2 a month, $0.25 a run, big pulls cut to fit. Cheapest actor per job (Instagram: 12 posts a creator for about $0.003). His history pull (250 posts) is done once, never again. npm run spend shows where it went. Creators he wants to post like go in data/study.json, then npm run study.
+- Nov 5: Apify on a budget. His words: "apify is costing me too much in 2 days 1 dollars it is too much try going for less". The guard reads the real month from Apify before every paid run: $2 a month, $0.25 a run, big pulls cut to fit. Cheapest actor per job (Instagram: 12 posts a creator for about $0.003). His history pull (250 posts) is done once, never again. npm run spend shows where it went. Creators he wants to post like go in data/study.json, then npm run study. Nov 5: slides:<handle>:<codes> pulls every slide of chosen posts (7 posts = $0.019).
