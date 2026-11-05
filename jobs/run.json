@@ -1,9 +1,1 @@
-{
-  "tasks": [
-    "trends-social",
-    "scrape:linkedin:me:250",
-    "rank"
-  ],
-  "why": "Shadab's call, 4 Nov 4:40 PM: the demo post. Trends with the insider-news radar, then his full LinkedIn history for the voice corpus",
-  "at": "2026-11-04T16:40:00+05:00"
-}
+{ "tasks": ["scrape:instagram:study", "study:instagram", "spend"], "why": "Shadab, Nov 5: scrape @iampascio and the 4 accounts behind his reference posts, see how they post. 5 creators x 12 posts, about $0.013", "at": "2026-11-05T16:27:00+05:00" }
