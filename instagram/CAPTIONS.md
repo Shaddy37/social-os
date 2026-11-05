@@ -1,8 +1,10 @@
-# Instagram captions, @shadabdoai fresh start (Nov 5, 2026)
+# Instagram captions, @shadabdoai fresh start (Nov 5 to 6, 2026)
 
-The gold for every new caption (PLAYBOOK.md section 5). Files: `instagram/library/posts/`.
-One a day, 20:00 to 23:00 PKT. Day 10 is a carousel: all 6 slides in order, in ONE post. Recount the stars that day.
+The gold for every new caption (PLAYBOOK.md section 5). Files: `instagram/library/posts/` and `instagram/library/carousels/`.
+3 posts a day now: 1 carousel + 2 singles, about 3 hours apart (PLAYBOOK.md section 6). A carousel = all its slides in
+order, in ONE post. Day 10 (carousel 1): recount the stars that day.
 
+## Singles + carousel 1
 | day | file | caption |
 |---|---|---|
 | 1 | day-01-claude-limit.png | a 1-word reply cost 64,887 tokens.<br>run claude update, then /context, before you blame Claude.<br>#claudecode #aicoding |
@@ -13,7 +15,7 @@ One a day, 20:00 to 23:00 PKT. Day 10 is a carousel: all 6 slides in order, in O
 | 6 | day-06-dev-combo.png | drop your combo below. mine is A1X.<br>#aiagents #vibecoding |
 | 7 | day-07-agent-tier-list.png | which one has your agent said this week?<br>S tier ruins my whole night.<br>#aiagents #claudecode |
 | 8 | day-08-quick-fix-comic.png | it's never 5 minutes.<br>#developerlife #vibecoding |
-| 9 | day-09-chatbots-terminal.png | chatbots answer. agents ship.<br>I still open the terminal every day.<br>#claudecode #aiagents |
+| 9 | day-09-chatbots-terminal.png | RETIRED, never post (too close to a Pascio carousel) |
 | 10 | day-10-carousel-agents-by-stars/ (6 slides) | ranked by real GitHub stars. #1 isn't Claude Code.<br>I run all 4 every day. save this for your next build.<br>#claudecode #opencode #aicoding |
 | 11 | day-11-power-goes-out.png | if you know, you know.<br>#developerlife #aiagents |
 | 12 | day-12-heart-rate.png | the last one hurts every time.<br>#claudecode #developerlife |
@@ -24,4 +26,11 @@ One a day, 20:00 to 23:00 PKT. Day 10 is a carousel: all 6 slides in order, in O
 | 17 | day-17-dev-history.png | what did I miss?<br>#developerlife #coding |
 | 18 | day-18-mom-was-right.png | she's never wrong.<br>#developerlife #techhumor |
 
-The same captions as plain text for copy-paste: Shadab's zip (CAPTIONS.txt).
+## Carousels (approved Nov 6, final gradient versions)
+| carousel | folder in library/carousels/ | caption |
+|---|---|---|
+| 02 "meanwhile, me:" (6 slides) | 02-meanwhile-me/ | the agent works. I have other responsibilities.<br>which slide is you?<br>#vibecoding #aiagents |
+| 03 "Bad / Good agent habits" (3 slides) | 03-agent-habits/ | save this before your next session.<br>which one are you still doing?<br>#claudecode #vibecoding |
+| 04 "5 tools I use to ship apps solo" (7 slides) | 04-5-tools/ | the boring stack behind everything I ship.<br>save this for your next build.<br>#buildinpublic #aitools |
+
+The same captions as plain text for copy-paste: Shadab's zips (CAPTIONS.txt, and carousels/CAPTIONS.txt).

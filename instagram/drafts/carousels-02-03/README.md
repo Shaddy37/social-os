@@ -1,48 +1,19 @@
-# Carousels 02, 03 (approved Nov 6) and 04 (draft)
+# Carousels 02, 03 and 04: MOVED, all approved and final
 
-Shadab, Nov 6: "ok this is good forgetting the gradient and use profile image in headshot avoid these laying off images".
-So 02 and 03 were re-rendered: no gradient on the cover, and the last slide uses his profile picture as the headshot
-(the leaning-back picture is gone). Both are in his posting task in ClickUp. Next push of images: move them into
-instagram/library/posts/ with the render files.
+The final versions (his gradient on every slide, Nov 6) live in `instagram/library/carousels/`:
+02-meanwhile-me, 03-agent-habits, 04-5-tools. Render files: `instagram/library/source/car2`, `car3`, `car4`.
+Captions: `instagram/CAPTIONS.md`. Rules: `instagram/PLAYBOOK.md` section 3b.
 
-## Carousel 02: "meanwhile, me:" (cover = the whole list, then one object a slide), 6 slides. APPROVED
-| slide | what | file |
-|---|---|---|
-| 1 | dark terminal chip "agent working... 47 files", black headline "meanwhile, me:", 4 objects: make chai number 4, scroll other people's launches, "review" the diff, plan my early retirement | https://t9018822343.p.clickup-attachments.com/t9018822343/65b5e906-6223-5c4a-8e86-574e19a35ce9/carousel-02-slide-1-cover.png |
-| 2 | kettle. "Make chai number 4": Boil the water slower than the build / Watch the kettle, not the logs / Forget it on the stove. Again. | https://t9018822343.p.clickup-attachments.com/t9018822343/b7d5ab74-9755-511c-a66d-20c2790d1f78/carousel-02-slide-2-make-chai.png?view=open |
-| 3 | phone. "Scroll other people's launches": Everyone shipped today / Somehow it's 3 AM / Close the app. Open the app. | https://t9018822343.p.clickup-attachments.com/t9018822343/e5dd277b-c1c0-52df-9906-3812fc59803d/carousel-02-slide-3-scroll-launches.png?view=open |
-| 4 | laptop with "LGTM" on screen. "Review" the diff: Scroll straight to the bottom / Type LGTM / Trust the vibes | https://t9018822343.p.clickup-attachments.com/t9018822343/6919e1c7-2b18-5e71-bc10-fe73672ef946/carousel-02-slide-4-review-the-diff.png?view=open |
-| 5 | hammock. "Plan my early retirement": The agent does all the work / I lie here forever / The agent has a question | https://t9018822343.p.clickup-attachments.com/t9018822343/f6446f8e-5aa2-5c33-973b-6f3e4d591f06/carousel-02-slide-5-early-retirement.png?view=open |
-| 6 | brand slide: profile-picture headshot, "Every week I send free notes on: what I built, what broke, what I'd use again ... (link in bio)", sign-off | https://t9018822343.p.clickup-attachments.com/t9018822343/816b0a6a-b08d-5a55-832a-2ea3918a4d4a/carousel-02-slide-6-notes.png |
+Shadab, Nov 6: "impascio use black and i use gradient like in single images we made earlier so we should do that for
+carousels too ... this carousels is great just add logo to macbook".
 
-Caption: the agent works. I have other responsibilities. / which slide is you? / #vibecoding #aiagents
+The files this page used to link (the no-gradient versions) are retired. Never post them.
 
-## Carousel 03: "Bad agent habits / Good agent habits" (panorama), 3 slides. APPROVED
-One 2160x1350 picture cut in half: every line starts on slide 1 and ends on slide 2.
-| slide | file |
+Final files in ClickUp (also on his posting task, names start with final-):
+| carousel | slides |
 |---|---|
-| 1 bad habits | https://t9018822343.p.clickup-attachments.com/t9018822343/aa90cc1d-e41d-5259-a743-953ad0ea1190/carousel-03-slide-1-bad-habits.png?view=open |
-| 2 good habits | https://t9018822343.p.clickup-attachments.com/t9018822343/716ffe56-a69f-5bb9-b21d-d398c3f7d4ef/carousel-03-slide-2-good-habits.png?view=open |
-| 3 brand slide (headshot) | https://t9018822343.p.clickup-attachments.com/t9018822343/568601ad-74e8-558d-8ac2-f99b4518a75c/carousel-03-slide-3-notes.png?view=open |
+| 02 "meanwhile, me:" | https://t9018822343.p.clickup-attachments.com/t9018822343/64b09fa6-0baf-54c9-84b5-07bfc56fb7c3/final-c02-s1.png?view=open https://t9018822343.p.clickup-attachments.com/t9018822343/2e3c694d-4e3c-56d5-b7a6-aa02a4f6d01c/final-c02-s2.png?view=open https://t9018822343.p.clickup-attachments.com/t9018822343/f0ec5153-bde2-50a9-8247-01ca1f671e72/final-c02-s3.png?view=open https://t9018822343.p.clickup-attachments.com/t9018822343/79cec148-93ba-59dd-a8f8-a51187497a35/final-c02-s4.png?view=open https://t9018822343.p.clickup-attachments.com/t9018822343/74725b3a-6747-557a-8e95-86a76970ad0a/final-c02-s5.png?view=open https://t9018822343.p.clickup-attachments.com/t9018822343/aa3e5293-8498-5751-9f07-c9c0e87cb16d/final-c02-s6.png?view=open |
+| 03 "Bad / Good agent habits" | https://t9018822343.p.clickup-attachments.com/t9018822343/510b581f-0fc5-5960-8c44-10858101556f/final-c03-s1.png?view=open https://t9018822343.p.clickup-attachments.com/t9018822343/76794ca4-bd94-564b-b87d-57cd34671db8/final-c03-s2.png?view=open https://t9018822343.p.clickup-attachments.com/t9018822343/7112e585-cfdf-5680-a1c9-adedf59ec1b5/final-c03-s3.png?view=open |
+| 04 "5 tools I use to ship apps solo" | https://t9018822343.p.clickup-attachments.com/t9018822343/7ef1c9a0-c7d8-55ed-a58c-fd8ecf4b0370/final-c04-s1.png?view=open https://t9018822343.p.clickup-attachments.com/t9018822343/4180c47b-6cbb-5ffc-902c-ab0ddd8fa1d4/final-c04-s2.png?view=open https://t9018822343.p.clickup-attachments.com/t9018822343/e15da231-e104-5015-a34b-85b564b9be2b/final-c04-s3.png?view=open https://t9018822343.p.clickup-attachments.com/t9018822343/466f007e-1a4a-531f-be60-677e07f32da3/final-c04-s4.png?view=open https://t9018822343.p.clickup-attachments.com/t9018822343/871efc4a-3735-5653-87bd-7153bf30de93/final-c04-s5.png?view=open https://t9018822343.p.clickup-attachments.com/t9018822343/2e14d462-48da-5fe0-a56d-494f72640472/final-c04-s6.png?view=open https://t9018822343.p.clickup-attachments.com/t9018822343/159980a6-6965-5ff9-8bb1-5ed2216c3dcb/final-c04-s7.png?view=open |
 
-Caption: save this before your next session. / which one are you still doing? / #claudecode #vibecoding
-
-## Carousel 04: "5 tools I use to ship apps solo" (tool list with real screenshots), 7 slides. DRAFT, waiting for his yes
-Cover: a photo of his hand holding a closed laptop on a dark desk (AI photo made by Brain, hand matched to his skin
-tone), white headline, the 5 real app icons in a glass dock with a cursor. Slides 2 to 6: icon, name, the real homepage
-screenshot (taken Nov 6 in a fresh browser, popups closed), what it does, how he uses it. Slide 7: brand slide.
-| slide | tool | line 1 (what it is) | line 2 (how he uses it) | file |
-|---|---|---|---|---|
-| 1 | cover | 5 tools I use to ship apps solo | | https://t9018822343.p.clickup-attachments.com/t9018822343/da474471-8327-5322-b848-77346d051995/carousel-04-slide-1-cover.png |
-| 2 | OpenRouter | One API key for 600+ AI models. (homepage: "600+ Models") | Runs the writing agents on my review site. | https://t9018822343.p.clickup-attachments.com/t9018822343/9703fba9-ad8a-55eb-a072-eb2364ce6e17/carousel-04-slide-2-openrouter.png?view=open |
-| 3 | Supabase | A database and user logins, ready in minutes. | The database behind ApePublish. | https://t9018822343.p.clickup-attachments.com/t9018822343/1f5b4853-3d7c-56b6-a845-6c0abe32201e/carousel-04-slide-3-supabase.png?view=open |
-| 4 | Tavily | Live web search made for AI agents. | My review-site agents research with it. | https://t9018822343.p.clickup-attachments.com/t9018822343/94902ad1-18bd-5fef-a43e-153451a8c367/carousel-04-slide-4-tavily.png?view=open |
-| 5 | Apify | 111,181 ready-made scrapers and tools. (homepage count, Nov 6) | Pulls the posts I study, capped at $2 a month. | https://t9018822343.p.clickup-attachments.com/t9018822343/1a6caf93-257e-5e3b-a274-2407a18ebc22/carousel-04-slide-5-apify.png |
-| 6 | GitHub | Where every one of my apps lives. | Push the code, the site deploys itself. | https://t9018822343.p.clickup-attachments.com/t9018822343/dd216881-8f04-5111-8b4a-054e964c108c/carousel-04-slide-6-github.png?view=open |
-| 7 | brand slide | | | https://t9018822343.p.clickup-attachments.com/t9018822343/2792db40-d278-54b6-b905-c18de622dbcd/carousel-04-slide-7-notes.png?view=open |
-
-Caption draft: the boring stack behind everything I ship. / save this for your next build. / #buildinpublic #aitools
-Vercel was planned but its site blocked the screenshot browser, so GitHub took the slot.
-Logos: OpenRouter and Tavily from lobe-icons, Supabase and GitHub from simple-icons, Apify from apify.com's own logo file.
-
-All three carousels as one zip: https://t9018822343.p.clickup-attachments.com/t9018822343/72e1cd51-d537-5897-b035-7287a7d155fe/carousels-02-03-04.zip?view=open
+All three as one zip: https://t9018822343.p.clickup-attachments.com/t9018822343/aea385f0-61d2-508c-afda-598218763b0f/carousels-02-03-04-FINAL.zip?view=open
