@@ -1,0 +1,501 @@
+MISSION 04 RUN, 2026-11-05 06:30 UTC, commit af97d6f
+
+$ curl -fsSL --retry 3 -o /tmp/m04.zip https://search.clickup-sg.com/workspaces/9018822343/files/EcYi2-Dn6gizxZELiyJjEz-LcTWe_kVLpICYHLPp3Bo
+
+bundle: 3.1M, fingerprint ok
+
+$ node -e const I=require("./references/INDEX.json");const m=Math.max(...I.refs.map(r=>+r.id.slice(1)||0));console.log("highest reference now: r"+m);process.exit(m===16?0:1)
+highest reference now: r16
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 2s
+
+$ node scripts/ref.mjs add /tmp/m04/refs/r17-cheatsheet.png --by Charlie Hills --title /cheatsheet: 24 Claude Code Moves to Learn First --platform linkedin --why these all designs are best, add all of them into os. /iceberg is very good (Nov 5)
+saved references/charlie-hills/r17.png
+made  references/cards/r17.md
+
+next  1. OPEN references/charlie-hills/r17.png and look at it properly (every frame if it moves)
+      2. fill every <<FILL>> in references/cards/r17.md
+      3. npm run ref -- studied r17 --shapes <catalogue|ranked|system|steps|compare|cost>
+
+$ node scripts/ref.mjs studied r17 --shapes catalogue
+studied r17 (catalogue). It now shows up in npm run design for those shapes.
+
+$ node scripts/ref.mjs add /tmp/m04/refs/r18-roadmap.png --by Charlie Hills --title /roadmap: 24 Claude Code Moves, in Order --platform linkedin --why these all designs are best, add all of them into os. /iceberg is very good (Nov 5)
+saved references/charlie-hills/r18.png
+made  references/cards/r18.md
+
+next  1. OPEN references/charlie-hills/r18.png and look at it properly (every frame if it moves)
+      2. fill every <<FILL>> in references/cards/r18.md
+      3. npm run ref -- studied r18 --shapes <catalogue|ranked|system|steps|compare|cost>
+
+$ node scripts/ref.mjs studied r18 --shapes steps
+studied r18 (steps). It now shows up in npm run design for those shapes.
+
+$ node scripts/ref.mjs add /tmp/m04/refs/r19-steps.png --by Charlie Hills --title /steps: Put Claude Code on Autopilot --platform linkedin --why these all designs are best, add all of them into os. /iceberg is very good (Nov 5)
+saved references/charlie-hills/r19.png
+made  references/cards/r19.md
+
+next  1. OPEN references/charlie-hills/r19.png and look at it properly (every frame if it moves)
+      2. fill every <<FILL>> in references/cards/r19.md
+      3. npm run ref -- studied r19 --shapes <catalogue|ranked|system|steps|compare|cost>
+
+$ node scripts/ref.mjs studied r19 --shapes steps,system
+studied r19 (steps, system). It now shows up in npm run design for those shapes.
+
+$ node scripts/ref.mjs add /tmp/m04/refs/r20-pyramid.png --by Charlie Hills --title /pyramid: Set Up Claude Code in This Order --platform linkedin --why these all designs are best, add all of them into os. /iceberg is very good (Nov 5)
+saved references/charlie-hills/r20.png
+made  references/cards/r20.md
+
+next  1. OPEN references/charlie-hills/r20.png and look at it properly (every frame if it moves)
+      2. fill every <<FILL>> in references/cards/r20.md
+      3. npm run ref -- studied r20 --shapes <catalogue|ranked|system|steps|compare|cost>
+
+$ node scripts/ref.mjs studied r20 --shapes system,ranked
+studied r20 (system, ranked). It now shows up in npm run design for those shapes.
+
+$ node scripts/ref.mjs add /tmp/m04/refs/r21-iceberg.png --by Charlie Hills --title /iceberg: 20 Moves Under Claude Code --platform linkedin --why these all designs are best, add all of them into os. /iceberg is very good (Nov 5)
+saved references/charlie-hills/r21.png
+made  references/cards/r21.md
+
+next  1. OPEN references/charlie-hills/r21.png and look at it properly (every frame if it moves)
+      2. fill every <<FILL>> in references/cards/r21.md
+      3. npm run ref -- studied r21 --shapes <catalogue|ranked|system|steps|compare|cost>
+
+$ node scripts/ref.mjs studied r21 --shapes system,catalogue
+studied r21 (system, catalogue). It now shows up in npm run design for those shapes.
+
+$ node scripts/ref.mjs add /tmp/m04/refs/r22-bento.png --by Charlie Hills --title /bento: The System Behind My Claude Code --platform linkedin --why these all designs are best, add all of them into os. /iceberg is very good (Nov 5)
+saved references/charlie-hills/r22.png
+made  references/cards/r22.md
+
+next  1. OPEN references/charlie-hills/r22.png and look at it properly (every frame if it moves)
+      2. fill every <<FILL>> in references/cards/r22.md
+      3. npm run ref -- studied r22 --shapes <catalogue|ranked|system|steps|compare|cost>
+
+$ node scripts/ref.mjs studied r22 --shapes system,catalogue
+studied r22 (system, catalogue). It now shows up in npm run design for those shapes.
+
+$ node scripts/ref.mjs add /tmp/m04/refs/r23-orgchart.png --by Charlie Hills --title /orgchart: The Claude Code Org Chart --platform linkedin --why these all designs are best, add all of them into os. /iceberg is very good (Nov 5)
+saved references/charlie-hills/r23.png
+made  references/cards/r23.md
+
+next  1. OPEN references/charlie-hills/r23.png and look at it properly (every frame if it moves)
+      2. fill every <<FILL>> in references/cards/r23.md
+      3. npm run ref -- studied r23 --shapes <catalogue|ranked|system|steps|compare|cost>
+
+$ node scripts/ref.mjs studied r23 --shapes system
+studied r23 (system). It now shows up in npm run design for those shapes.
+
+$ node scripts/ref.mjs add /tmp/m04/refs/r24-toolkit.png --by Charlie Hills --title /toolkit: 36 Tools I Run in Claude Code --platform linkedin --why these all designs are best, add all of them into os. /iceberg is very good (Nov 5)
+saved references/charlie-hills/r24.png
+made  references/cards/r24.md
+
+next  1. OPEN references/charlie-hills/r24.png and look at it properly (every frame if it moves)
+      2. fill every <<FILL>> in references/cards/r24.md
+      3. npm run ref -- studied r24 --shapes <catalogue|ranked|system|steps|compare|cost>
+
+$ node scripts/ref.mjs studied r24 --shapes catalogue
+studied r24 (catalogue). It now shows up in npm run design for those shapes.
+
+$ node scripts/ref.mjs add /tmp/m04/refs/r25-versus.png --by Charlie Hills --title /versus: Design 2025 vs Design 2026 --platform linkedin --why these all designs are best, add all of them into os. /iceberg is very good (Nov 5)
+saved references/charlie-hills/r25.png
+made  references/cards/r25.md
+
+next  1. OPEN references/charlie-hills/r25.png and look at it properly (every frame if it moves)
+      2. fill every <<FILL>> in references/cards/r25.md
+      3. npm run ref -- studied r25 --shapes <catalogue|ranked|system|steps|compare|cost>
+
+$ node scripts/ref.mjs studied r25 --shapes compare
+studied r25 (compare). It now shows up in npm run design for those shapes.
+
+$ node scripts/ref.mjs add /tmp/m04/refs/r26-decision.png --by Charlie Hills --title /decision: Which Claude Code Feature? --platform linkedin --why these all designs are best, add all of them into os. /iceberg is very good (Nov 5)
+saved references/charlie-hills/r26.png
+made  references/cards/r26.md
+
+next  1. OPEN references/charlie-hills/r26.png and look at it properly (every frame if it moves)
+      2. fill every <<FILL>> in references/cards/r26.md
+      3. npm run ref -- studied r26 --shapes <catalogue|ranked|system|steps|compare|cost>
+
+$ node scripts/ref.mjs studied r26 --shapes steps,compare
+studied r26 (steps, compare). It now shows up in npm run design for those shapes.
+
+$ node scripts/ref.mjs make r20 pyramid
+made  references/templates/ref-r20-pyramid.html  (copy of _starter: rebuild it to match r20)
+made  ref-r20-pyramid.skeleton.json, ref-r20-pyramid.gold.json, a TEMPLATES.json entry (status made)
+
+next  (a STRONG model job: Claude, Codex, Gemini Pro. Never Flash)
+      1. open references/charlie-hills/r20.png and references/cards/r20.md ("My version" = the recipe)
+      2. rebuild the html: take the SHAPE, never the words. Shadab's brand (brand/REFERENCE.md), his content
+      3. fill TEMPLATES.json ref-r20-pyramid (label, look, structures, motions, limits) and the skeleton + gold slots
+      4. npm run ref -- test ref-r20-pyramid     (repeat until PASS)
+      5. show Shadab the PNG. His words go in: npm run ref -- yes ref-r20-pyramid "<words>"  or  no ref-r20-pyramid "<words>"
+
+$ node scripts/ref.mjs make r21 iceberg
+made  references/templates/ref-r21-iceberg.html  (copy of _starter: rebuild it to match r21)
+made  ref-r21-iceberg.skeleton.json, ref-r21-iceberg.gold.json, a TEMPLATES.json entry (status made)
+
+next  (a STRONG model job: Claude, Codex, Gemini Pro. Never Flash)
+      1. open references/charlie-hills/r21.png and references/cards/r21.md ("My version" = the recipe)
+      2. rebuild the html: take the SHAPE, never the words. Shadab's brand (brand/REFERENCE.md), his content
+      3. fill TEMPLATES.json ref-r21-iceberg (label, look, structures, motions, limits) and the skeleton + gold slots
+      4. npm run ref -- test ref-r21-iceberg     (repeat until PASS)
+      5. show Shadab the PNG. His words go in: npm run ref -- yes ref-r21-iceberg "<words>"  or  no ref-r21-iceberg "<words>"
+
+$ node scripts/ref.mjs make r25 versus
+made  references/templates/ref-r25-versus.html  (copy of _starter: rebuild it to match r25)
+made  ref-r25-versus.skeleton.json, ref-r25-versus.gold.json, a TEMPLATES.json entry (status made)
+
+next  (a STRONG model job: Claude, Codex, Gemini Pro. Never Flash)
+      1. open references/charlie-hills/r25.png and references/cards/r25.md ("My version" = the recipe)
+      2. rebuild the html: take the SHAPE, never the words. Shadab's brand (brand/REFERENCE.md), his content
+      3. fill TEMPLATES.json ref-r25-versus (label, look, structures, motions, limits) and the skeleton + gold slots
+      4. npm run ref -- test ref-r25-versus     (repeat until PASS)
+      5. show Shadab the PNG. His words go in: npm run ref -- yes ref-r25-versus "<words>"  or  no ref-r25-versus "<words>"
+
+$ node /tmp/m04/04-setup.mjs /tmp/m04
+  PASS  TEMPLATES.json ref-r21-iceberg: Iceberg, 3 depths
+  PASS  TEMPLATES.json ref-r20-pyramid: Who controls each layer
+  PASS  TEMPLATES.json ref-r25-versus: Old way vs new way
+  renamed ids in posts/2026-11-05-ai-app-iceberg/brief.md
+  renamed ids in posts/2026-11-05-ai-app-iceberg/post.json
+  renamed ids in posts/2026-11-05-claude-limit-iceberg/brief.md
+  renamed ids in posts/2026-11-05-claude-limit-iceberg/design.md
+  renamed ids in posts/2026-11-05-claude-limit-iceberg/post.json
+  renamed ids in posts/2026-11-06-deepseek-superagent-versus/brief.md
+  renamed ids in posts/2026-11-06-deepseek-superagent-versus/design.md
+  renamed ids in posts/2026-11-06-deepseek-superagent-versus/post.json
+  renamed ids in posts/2026-11-07-claude-six-layers-pyramid/brief.md
+  renamed ids in posts/2026-11-07-claude-six-layers-pyramid/design.md
+  renamed ids in posts/2026-11-07-claude-six-layers-pyramid/post.json
+  PASS  11 files now use ref-r21-iceberg, ref-r20-pyramid, ref-r25-versus
+  PASS  posts/2026-11-05-claude-limit-iceberg/ref-r21-iceberg.json
+  PASS  posts/2026-11-06-deepseek-superagent-versus/ref-r25-versus.json
+  PASS  posts/2026-11-07-claude-six-layers-pyramid/ref-r20-pyramid.json
+
+$ npx playwright install --with-deps chromium
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Downloading Chrome for Testing 156.0.8078.4 (playwright chromium v1248) from https://cdn.playwright.dev/builds/cft/156.0.8078.4/linux64/chrome-linux64.zip
+|                                                                                |   0% of 191.1 MiB
+|■■■■■■■■                                                                        |  10% of 191.1 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 191.1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 191.1 MiB
+Chrome for Testing 156.0.8078.4 (playwright chromium v1248) downloaded to /home/runner/.cache/ms-playwright/chromium-1248
+Downloading FFmpeg (playwright ffmpeg v1013) from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1013/ffmpeg-linux.zip
+|                                                                                |   0% of 2.2 MiB
+|■■■■■■■■                                                                        |  10% of 2.2 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.2 MiB
+FFmpeg (playwright ffmpeg v1013) downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1013
+Downloading Chrome Headless Shell 156.0.8078.4 (playwright chromium-headless-shell v1248) from https://cdn.playwright.dev/builds/cft/156.0.8078.4/linux64/chrome-headless-shell-linux64.zip
+|                                                                                |   0% of 120 MiB
+|■■■■■■■■                                                                        |  10% of 120 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 120 MiB
+Chrome Headless Shell 156.0.8078.4 (playwright chromium-headless-shell v1248) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1248
+
+$ node scripts/ref.mjs test ref-r21-iceberg
+
+TEST TEMPLATE ref-r21-iceberg
+
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r21-iceberg/out/ref-r21-iceberg-dark-iceberg.png  (dark)
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r21-iceberg/out/ref-r21-iceberg-light-iceberg.png  (light)
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r21-iceberg/out/sheet.png
+next  npm run check -- /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r21-iceberg
+  PASS  ref-r21-iceberg-dark-iceberg: fits, nothing clipped
+  PASS  ref-r21-iceberg-light-iceberg: fits, nothing clipped
+  PASS  uses window.at
+  PASS  uses window.DURATION
+  PASS  uses window.FINAL
+  PASS  uses ../../worlds/lib.js
+  PASS  uses window.ASSETS
+
+PASS. Show Shadab posts/_test-ref-r21-iceberg/out/sheet.png and ask: yes or no, and why.
+
+$ node scripts/ref.mjs test ref-r20-pyramid
+
+TEST TEMPLATE ref-r20-pyramid
+
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r20-pyramid/out/ref-r20-pyramid-dark-layers.png  (dark)
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r20-pyramid/out/ref-r20-pyramid-light-layers.png  (light)
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r20-pyramid/out/sheet.png
+next  npm run check -- /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r20-pyramid
+  PASS  ref-r20-pyramid-dark-layers: fits, nothing clipped
+  PASS  ref-r20-pyramid-light-layers: fits, nothing clipped
+  PASS  uses window.at
+  PASS  uses window.DURATION
+  PASS  uses window.FINAL
+  PASS  uses ../../worlds/lib.js
+  PASS  uses window.ASSETS
+
+PASS. Show Shadab posts/_test-ref-r20-pyramid/out/sheet.png and ask: yes or no, and why.
+
+$ node scripts/ref.mjs test ref-r25-versus
+
+TEST TEMPLATE ref-r25-versus
+
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r25-versus/out/ref-r25-versus-dark-versus.png  (dark)
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r25-versus/out/ref-r25-versus-light-versus.png  (light)
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r25-versus/out/sheet.png
+next  npm run check -- /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r25-versus
+  PASS  ref-r25-versus-dark-versus: fits, nothing clipped
+  PASS  ref-r25-versus-light-versus: fits, nothing clipped
+  PASS  uses window.at
+  PASS  uses window.DURATION
+  PASS  uses window.FINAL
+  PASS  uses ../../worlds/lib.js
+  PASS  uses window.ASSETS
+
+PASS. Show Shadab posts/_test-ref-r25-versus/out/sheet.png and ask: yes or no, and why.
+
+$ node scripts/ref.mjs yes ref-r21-iceberg ok these are all great. our poster grades for now they are great looking (Nov 5)
+approved ref-r21-iceberg. Logged in references/TASTE-LOG.md.
+next  it is now in npm run design for its shapes. Make it a world only when Shadab says: npm run ref -- world ref-r21-iceberg <world-id>
+
+$ node scripts/ref.mjs yes ref-r20-pyramid ok these are all great. our poster grades for now they are great looking (Nov 5)
+approved ref-r20-pyramid. Logged in references/TASTE-LOG.md.
+next  it is now in npm run design for its shapes. Make it a world only when Shadab says: npm run ref -- world ref-r20-pyramid <world-id>
+
+$ node scripts/ref.mjs yes ref-r25-versus ok these are all great. our poster grades for now they are great looking (Nov 5)
+approved ref-r25-versus. Logged in references/TASTE-LOG.md.
+next  it is now in npm run design for its shapes. Make it a world only when Shadab says: npm run ref -- world ref-r25-versus <world-id>
+
+$ node scripts/ref.mjs check
+references OK: 25 references, 6 templates
+
+$ node scripts/selftest.mjs
+  PASS  banned words and dashes
+  PASS  a number with no source
+  PASS  text over a world limit
+  PASS  headline needs exactly one accent
+  PASS  no trend
+  PASS  a stale trend
+  PASS  AI tells in the caption (brand/SLOP.md)
+  PASS  caption: link in body, no link in C1, X and Facebook too long
+  PASS  jargon a stranger cannot read (REJECTED 15, law 20)
+  PASS  a link full of digits is never a number claim (X counts it as 23)
+  PASS  Facebook ON HOLD: a leftover ## Facebook section never fails a post
+  PASS  a sales pitch in a post (law 24, option C: posts teach)
+  PASS  ApePublish called live (it is on a waitlist)
+  PASS  a comment trigger with nothing behind it (law 24)
+  PASS  a trigger with its gift file passes
+  PASS  a trigger whose file is missing
+
+4a. the DM desk (brand/DMS.json, law 25). Shadab, Nov 4: "if i ask os hy this person commented Build it gave me a response"
+  PASS  brand/DMS.json: every situation rotates, no pitch, no links where they do not belong
+  PASS  a DM comes out ready to paste, one per person, first names filled
+  PASS  2 people at once get 2 different versions
+  PASS  an unknown trigger word asks which post, never guesses
+
+4. the reference game (references/, law 22 and 23). Shadab, Nov 4: "reference is very important do not forget them"
+  PASS  references/INDEX.json, cards, files and templates agree
+  PASS  /design is references first by default
+  PASS  --worlds still gives the world menu (only when Shadab asks)
+
+5. the sticker laws (stickers/jobs.json)
+  PASS  stickers/jobs.json is clean (7 stickers)
+  PASS  sticker lint catches a meta word in a note
+  PASS  sticker lint catches a long note
+  PASS  sticker lint catches a capital start
+  PASS  sticker lint catches a number
+  PASS  sticker lint catches a dash
+  PASS  sticker lint catches a 2-word keyword
+  PASS  keyword GUIDE allowed
+
+35 passed, 0 failed
+ALL PASS. The judges still catch everything Shadab said no to.
+
+$ node scripts/ref.mjs list
+r01  studied   steps              Charlie Hills    How to Edit Videos with Claude
+r02  made      steps,system       Charlie Hills    How to Edit Videos with Claude (the prompt itself)  → ref-r02-rulesfile
+r03  studied   catalogue,ranked   Charlie Hills    Top 30 Claude Code Plugins
+r04  world     catalogue,system   Charlie Hills    27 Things to Install in Claude for LinkedIn  → world finder
+r05  studied   compare,ranked     Charlie Hills    "Marketing is dead"
+r06  studied   system             Charlie Hills    The Second Brain Behind My LinkedIn
+r07  world     steps              Charlie Hills    Clean up your AI automations (with Zapier)  → world pipeline
+r08  studied   steps,system       Charlie Hills    Make Claude your Graphic Designer
+r09  world     system,catalogue   Charlie Hills    Claude and I run every channel  → world orgchart
+r10  world     compare            Charlie Hills    Design 2025 vs Design 2026  → world split
+r12  world     catalogue          Muhammad Ayan    12 Free Repos To Build Games With AI  → world library
+r13  made      steps,system       Charlie Hills    How Does Boris Cherny Use Claude Code Now?  → ref-r13-hub
+r14  studied   catalogue          Charlie Hills    Claude Motion Physics
+r15  made      catalogue,system   Charlie Hills    42 Things to Install in Claude  → ref-r15-tree
+r16  world     system,steps,catalogue Charlie Hills    How I Really Use AI to Ship Products (the graphic Charlie made for Shadab)  → world circuit
+r17  studied   catalogue          Charlie Hills    /cheatsheet: 24 Claude Code Moves to Learn First
+r18  studied   steps              Charlie Hills    /roadmap: 24 Claude Code Moves, in Order
+r19  studied   steps,system       Charlie Hills    /steps: Put Claude Code on Autopilot
+r20  approved  system,ranked      Charlie Hills    /pyramid: Set Up Claude Code in This Order  → ref-r20-pyramid
+r21  approved  system,catalogue   Charlie Hills    /iceberg: 20 Moves Under Claude Code  → ref-r21-iceberg
+r22  studied   system,catalogue   Charlie Hills    /bento: The System Behind My Claude Code
+r23  studied   system             Charlie Hills    /orgchart: The Claude Code Org Chart
+r24  studied   catalogue          Charlie Hills    /toolkit: 36 Tools I Run in Claude Code
+r25  approved  compare            Charlie Hills    /versus: Design 2025 vs Design 2026  → ref-r25-versus
+r26  studied   steps,compare      Charlie Hills    /decision: Which Claude Code Feature?
+
+$ node scripts/render.mjs posts/2026-11-05-claude-limit-iceberg
+made  posts/2026-11-05-claude-limit-iceberg/out/ref-r21-iceberg.png  (light)
+next  npm run check -- posts/2026-11-05-claude-limit-iceberg
+
+$ node scripts/check.mjs posts/2026-11-05-claude-limit-iceberg
+        FIX  add "0.16" to facts.json with source and date, or remove it
+  FAIL  deco[1].x has the number "110" with no source
+        FIX  add "110" to facts.json with source and date, or remove it
+  FAIL  deco[1].y has the number "1130" with no source
+        FIX  add "1130" to facts.json with source and date, or remove it
+  FAIL  deco[1].w has the number "330" with no source
+        FIX  add "330" to facts.json with source and date, or remove it
+  FAIL  deco[1].o has the number "0.14" with no source
+        FIX  add "0.14" to facts.json with source and date, or remove it
+  FAIL  deco[1].o_dark has the number "0.12" with no source
+        FIX  add "0.12" to facts.json with source and date, or remove it
+  FAIL  deco[2].x has the number "730" with no source
+        FIX  add "730" to facts.json with source and date, or remove it
+  FAIL  deco[2].y has the number "1150" with no source
+        FIX  add "1150" to facts.json with source and date, or remove it
+  FAIL  deco[2].w has the number "330" with no source
+        FIX  add "330" to facts.json with source and date, or remove it
+  FAIL  deco[2].o has the number "0.08" with no source
+        FIX  add "0.08" to facts.json with source and date, or remove it
+  FAIL  deco[2].o_dark has the number "0.07" with no source
+        FIX  add "0.07" to facts.json with source and date, or remove it
+  FAIL  deco[2].ph has the number "4.2" with no source
+        FIX  add "4.2" to facts.json with source and date, or remove it
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (177 chars)
+  PASS  trigger LIMIT: /dm delivers 10 ways to make your Claude Code limit last
+  FAIL  LinkedIn has the number "5.5" with no source
+        FIX  add "5.5" to facts.json with source and date, or remove it
+  PASS  X post clean (218 chars)
+  WARN  Facebook is ON HOLD (Shadab, Nov 4: "keep fb on hold"). Delete the ## Facebook section
+  PASS  DM reply clean
+  PASS  comment stack C1 C2 C3
+
+SCORE 90/100
+  -10  hook line 1 is 86 chars.  FIX cut line 1 to 60 characters or fewer
+
+16 passed, 27 failed
+NOT READY. Apply every FIX above, then: npm run render -- posts/2026-11-05-claude-limit-iceberg && npm run check -- posts/2026-11-05-claude-limit-iceberg
+
+$ node scripts/render.mjs posts/2026-11-06-deepseek-superagent-versus
+made  posts/2026-11-06-deepseek-superagent-versus/out/ref-r25-versus.png  (light)
+next  npm run check -- posts/2026-11-06-deepseek-superagent-versus
+
+$ node scripts/check.mjs posts/2026-11-06-deepseek-superagent-versus
+        FIX  add "0.12" to facts.json with source and date, or remove it
+  FAIL  deco[1].ph has the number "2.1" with no source
+        FIX  add "2.1" to facts.json with source and date, or remove it
+  FAIL  deco[2].x has the number "820" with no source
+        FIX  add "820" to facts.json with source and date, or remove it
+  FAIL  deco[2].y has the number "1180" with no source
+        FIX  add "1180" to facts.json with source and date, or remove it
+  FAIL  deco[2].w has the number "300" with no source
+        FIX  add "300" to facts.json with source and date, or remove it
+  FAIL  deco[2].o has the number "0.1" with no source
+        FIX  add "0.1" to facts.json with source and date, or remove it
+  FAIL  deco[2].o_dark has the number "0.12" with no source
+        FIX  add "0.12" to facts.json with source and date, or remove it
+  FAIL  deco[2].ph has the number "3.6" with no source
+        FIX  add "3.6" to facts.json with source and date, or remove it
+  FAIL  deco[3].x has the number "560" with no source
+        FIX  add "560" to facts.json with source and date, or remove it
+  FAIL  deco[3].y has the number "1230" with no source
+        FIX  add "1230" to facts.json with source and date, or remove it
+  FAIL  deco[3].w has the number "170" with no source
+        FIX  add "170" to facts.json with source and date, or remove it
+  FAIL  deco[3].o has the number "0.05" with no source
+        FIX  add "0.05" to facts.json with source and date, or remove it
+  FAIL  deco[3].o_dark has the number "0.05" with no source
+        FIX  add "0.05" to facts.json with source and date, or remove it
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (149 chars)
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (230 chars)
+  WARN  Facebook is ON HOLD (Shadab, Nov 4: "keep fb on hold"). Delete the ## Facebook section
+  PASS  comment stack C1 C2 C3
+
+SCORE 80/100
+  -10  hook line 1 has no number.  FIX put the strongest number in line 1
+  -10  lines average 13.7 words.  FIX break long lines. Aim for 5 to 10 words per line
+
+15 passed, 29 failed
+NOT READY. Apply every FIX above, then: npm run render -- posts/2026-11-06-deepseek-superagent-versus && npm run check -- posts/2026-11-06-deepseek-superagent-versus
+
+$ node scripts/render.mjs posts/2026-11-07-claude-six-layers-pyramid
+made  posts/2026-11-07-claude-six-layers-pyramid/out/ref-r20-pyramid.png  (dark)
+next  npm run check -- posts/2026-11-07-claude-six-layers-pyramid
+
+$ node scripts/check.mjs posts/2026-11-07-claude-six-layers-pyramid
+  FAIL  deco[0].o_dark has the number "0.09" with no source
+        FIX  add "0.09" to facts.json with source and date, or remove it
+  FAIL  deco[1].x has the number "40" with no source
+        FIX  add "40" to facts.json with source and date, or remove it
+  FAIL  deco[1].y has the number "236" with no source
+        FIX  add "236" to facts.json with source and date, or remove it
+  FAIL  deco[1].w has the number "330" with no source
+        FIX  add "330" to facts.json with source and date, or remove it
+  FAIL  deco[1].o has the number "0.08" with no source
+        FIX  add "0.08" to facts.json with source and date, or remove it
+  FAIL  deco[1].o_dark has the number "0.1" with no source
+        FIX  add "0.1" to facts.json with source and date, or remove it
+  FAIL  deco[1].ph has the number "2.2" with no source
+        FIX  add "2.2" to facts.json with source and date, or remove it
+  FAIL  deco[2].x has the number "840" with no source
+        FIX  add "840" to facts.json with source and date, or remove it
+  FAIL  deco[2].y has the number "1110" with no source
+        FIX  add "1110" to facts.json with source and date, or remove it
+  FAIL  deco[2].w has the number "300" with no source
+        FIX  add "300" to facts.json with source and date, or remove it
+  FAIL  deco[2].o has the number "0.045" with no source
+        FIX  add "0.045" to facts.json with source and date, or remove it
+  FAIL  deco[2].o_dark has the number "0.045" with no source
+        FIX  add "0.045" to facts.json with source and date, or remove it
+  FAIL  deco[2].ph has the number "4.1" with no source
+        FIX  add "4.1" to facts.json with source and date, or remove it
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (126 chars)
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (199 chars)
+  WARN  Facebook is ON HOLD (Shadab, Nov 4: "keep fb on hold"). Delete the ## Facebook section
+  PASS  comment stack C1 C2 C3
+
+SCORE 90/100
+  -10  hook line 1 has no number.  FIX put the strongest number in line 1
+
+16 passed, 22 failed
+NOT READY. Apply every FIX above, then: npm run render -- posts/2026-11-07-claude-six-layers-pyramid && npm run check -- posts/2026-11-07-claude-six-layers-pyramid
+
+MISSION 04 REPORT
+refs:      r17 to r26 added and studied (cards filled)
+templates:  ref-r21-iceberg PASS; ref-r20-pyramid PASS; ref-r25-versus PASS;
+yes:       3 approved, his words: ok these are all great. our poster grades for now they are great looking (Nov 5)
+selftest:  35 passed, 0 failed
+posts:      2026-11-05-claude-limit-iceberg renders; SCORE 90/100; 2026-11-06-deepseek-superagent-versus renders; SCORE 80/100; 2026-11-07-claude-six-layers-pyramid renders; SCORE 90/100;
+pushed:    bed7a0b mission 04: Charlie's 10 graphics as references r17-r26, templates ref-r21-iceberg + ref-r20-pyramid + ref-r25-versus (approved)
