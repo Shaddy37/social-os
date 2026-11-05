@@ -48,6 +48,7 @@ R_DM="PASS 10 situations, BUILD dry run ok"
 
 # Step 7. Render and check the Goldman post
 run npx playwright install --with-deps chromium || stop "step 7 (chromium)"
+run bash -c 'command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null); ffmpeg -version | head -n 1' || stop "step 7 (ffmpeg)"
 G=posts/2026-11-04-goldman-claude-code
 run npm run render -- $G || stop "step 7 (render)"
 run npm run sticker -- --post $G || stop "step 7 (sticker)"
