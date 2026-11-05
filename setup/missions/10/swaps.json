@@ -1,0 +1,28 @@
+[
+{
+"file": "scripts/study.mjs",
+"swaps": [
+[
+"    pinned: !!p.isPinned, w: n0(p.dimensionsWidth), h: n0(p.dimensionsHeight), tags: (p.hashtags?.length ? p.hashtags : tagsOf(p.caption)).map(x => String(x).toLowerCase()) }; }",
+"    pinned: !!p.isPinned, w: n0(p.dimensionsWidth), h: n0(p.dimensionsHeight), tags: (p.hashtags?.length ? p.hashtags : tagsOf(p.caption)).map(x => String(x).toLowerCase()),\n    // what is ON the image: Instagram's own alt text (often reads the words on the slide) + the image links (they expire in a few days)\n    alt: clean(p.alt || p.accessibility_caption || \"\"), img: p.displayUrl || p.thumbnail_url || \"\", imgs: (p.childPosts || []).slice(0, 10).map(k => k.displayUrl).filter(Boolean),\n    alts: (p.childPosts || []).slice(0, 10).map(k => clean(k.alt || \"\")) }; }"
+],
+[
+"    \"| date | format | slides | likes | comments | lift | hook |\", \"|---|---|---|---|---|---|---|\",\n    ...[...c.posts].sort((a, b) => String(b.date).localeCompare(String(a.date))).map(p => `| ${String(p.date || \"\").slice(0, 10)}${p.pinned ? \" 📌\" : \"\"} | ${p.format} | ${p.slides ?? \"\"} | ${fmt(p.likes)} | ${fmt(p.comments)} | ${p.lift} | ${esc(p.hook).slice(0, 90)} |`), \"\");",
+"    `| date | format | slides | likes | comments | lift | hook |${NET === \"instagram\" ? \" on the image (Instagram's alt text) |\" : \"\"}`, `|---|---|---|---|---|---|---|${NET === \"instagram\" ? \"---|\" : \"\"}`,\n    ...[...c.posts].sort((a, b) => String(b.date).localeCompare(String(a.date))).map(p => `| ${String(p.date || \"\").slice(0, 10)}${p.pinned ? \" 📌\" : \"\"} | ${p.format} | ${p.slides ?? \"\"} | ${fmt(p.likes)} | ${fmt(p.comments)} | ${p.lift} | ${esc(p.hook).slice(0, 90)} |${NET === \"instagram\" ? ` ${esc(p.alt).replace(/^(Photo|Image) (shared )?by [^.]*\\. ?/i, \"\").slice(0, 140)} |` : \"\"}`), \"\");"
+],
+[
+"creators: people.map(c => ({ name: c.name, full: c.full, followers: c.followers, stats: c.stats })),",
+"creators: people.map(c => ({ name: c.name, full: c.full, followers: c.followers, bio: c.bio, stats: c.stats,\n    posts: c.posts.map(p => ({ date: p.date, format: p.format, slides: p.slides, likes: p.likes, comments: p.comments, views: p.views, lift: p.lift, pinned: p.pinned || undefined, url: p.url, w: p.w, h: p.h,\n      hook: p.hook, caption: p.text.slice(0, 700), alt: p.alt || undefined, img: p.img || undefined, imgs: p.imgs?.length ? p.imgs : undefined, alts: p.alts?.some(Boolean) ? p.alts : undefined })) })),"
+]
+]
+},
+{
+"file": "setup/missions/09/test.mjs",
+"swaps": [
+[
+"r = node([\"scripts/scrape.mjs\", \"instagram\", \"study\", \"--dry\"], {}, false);",
+"r = node([\"scripts/scrape.mjs\", \"x\", \"study\", \"--dry\"], {}, false); // the X study list is still empty (Instagram has creators since Mission 10)"
+]
+]
+}
+]
