@@ -1,7 +1,7 @@
 {
   "_what": "Every DM the OS writes for Shadab. scripts/dm.mjs picks a version, fills it, logs it in data/dm-log.csv. Shadab pastes and sends. The OS never sends anything (AGENTS law 12). Decided Nov 4 night with option C: teach in public, sell behind the profile (brand/POSITIONING.md).",
   "links": {
-    "newsletter": null,
+    "newsletter": "https://shadabdoai.substack.com/",
     "_newsletter": "Shadab's Substack. ASK HIM for the link, then put it here. Until then dm.mjs refuses newsletter messages.",
     "waitlist": "https://apepublish.com",
     "blog": "https://aifloxium.online",

@@ -18,7 +18,7 @@ Read this before /idea, /hooks, /caption and /dm. If a post breaks it, the post 
 
 | # | what | where | status |
 |---|---|---|---|
-| 1 | Newsletter on Substack (the long versions) | `brand/DMS.json` → links.newsletter | **ASK SHADAB for the link and the name** |
+| 1 | Newsletter on Substack (the long versions) | https://shadabdoai.substack.com (also `brand/DMS.json` → links.newsletter) | live since Nov 5. Ask Shadab for the newsletter's name |
 | 2 | ApePublish | https://apepublish.com | waitlist open. Never "live", never "earning" |
 | 3 | **SaaS build**: he builds their SaaS with AI agents, from idea to live. They own the repo and the servers, documented so any developer can take over. No retainer, no lock in | the "Work With Me" form | live since Nov 4 |
 | 4 | **AI consultancy**: he sets up AI inside their business (agents, rules, workflows) and trains the team to run it | the same form | live since Nov 4 |

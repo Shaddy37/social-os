@@ -57,7 +57,7 @@ Founders and developers who want to actually build with AI.
 If you can't use my post the same day, I haven't done my job.
 
 ✦ Where to go next
-↳ Newsletter, the deep dives: [his Substack link]
+↳ Newsletter, the deep dives: shadabdoai.substack.com
 ↳ ApePublish waitlist: apepublish.com
 ↳ Building something serious with AI? I take on a small number of builds by application. Hit "Apply now" in my Featured section.
 ```
@@ -68,7 +68,7 @@ If you can't use my post the same day, I haven't done my job.
    - Title: Work with me: SaaS build or AI consultancy
    - Description: Pick one. SaaS build: I build your SaaS with AI agents, from idea to live, and you own the repo and the servers. AI consultancy: I set up AI inside your business and train your team to run it. 2 minute application, I reply personally.
    - Image: light, "I'll build your SaaS." in the brand gradient, "Apply now", "Also for teams: AI set up in your business", real screenshots of apepublish.com (waitlist open) and gopickstack.com (live), his photo on the GoPickStack shot with his name. No md file window, no extra caption line.
-2. Newsletter on Substack (once he shares the link).
+2. Newsletter on Substack: https://shadabdoai.substack.com/ (live since Nov 5).
 3. ApePublish waitlist: apepublish.com
 4. His best post ("What every coding agent costs per month").
 
