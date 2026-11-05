@@ -6,7 +6,7 @@
   "name": "Muhammad Shadab Shams",
   "headline": "You Typed 1 Line.\n[[Claude Read All This.]]",
   "sub": {
-    "bold": "A 1-word reply carried 64,887 tokens.",
+    "bold": "A 1-word reply carried a hidden pile.",
     "rest": "Here's what rode along."
   },
   "tip": {
@@ -106,7 +106,7 @@
           "c": "FIXED: UPDATE"
         },
         {
-          "t": "Session titles",
+          "t": "Chat titles",
           "d": "A side call names your chat"
         },
         {

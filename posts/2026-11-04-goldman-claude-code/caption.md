@@ -50,6 +50,27 @@ my 5 rules for agents: reads yes, writes ask. keys in secrets. a second agent ch
 via @business
 bloomberg.com/news/articles/2026-11-02/goldman-restricts-traders-and-bankers-from-using-some-ai-tools
 
+## Facebook
+(attach the poster PNG; C1 goes under the Facebook post too)
+Goldman Sachs just took Claude Code away from its bankers and traders 🏦
+Its 12,000 engineers kept it.
+
+Claude Code is an AI helper that writes and runs code for you. Goldman's bankers and traders used it to follow client trades, test market moves and draft visuals. In October the bank changed the rule: only engineers and a small team called strats keep it.
+
+A tool this strong needs rules before it gets access. I build my products alone with AI agents, so I wrote 5 rules first:
+1. Agents can read, but every change to real data waits for my yes.
+2. Passwords and keys stay locked away, never typed into a chat.
+3. A second agent checks the work before anything goes live.
+4. Nothing ships until every test passes.
+5. Each agent works on its own copy, so nobody overwrites anybody.
+
+They run on GoPickStack and ApePublish today.
+
+Full breakdown in the image 👇
+Want the 5 rules as a file you can paste? Comment BUILD and I'll send it.
+
+Which rule would you add first?
+
 ## DM
 (npm run dm -- BUILD "<their name>" writes this with their name, rotates the wording and logs it. This is version 1.)
 

@@ -24,7 +24,7 @@
     },
     {
       "t": "Your CLAUDE.md",
-      "d": "**You write it.** Read every session",
+      "d": "**You write it.** Read at every start",
       "who": "you",
       "tag": "YOU"
     },
@@ -60,7 +60,7 @@
     "them": "ANTHROPIC CONTROLS ↓"
   },
   "news": {
-    "tag": "LAYER 2 · NEW IN 2.1.317",
+    "tag": "LAYER 2 · THE NEW VERSION",
     "note": "not in the changelog",
     "minus": "Do build original games, games in a genre, and games from the user's own designs and assets.",
     "plus": "Do build original games, games in a genre **or with similar mechanics**, and games from the user's own …",

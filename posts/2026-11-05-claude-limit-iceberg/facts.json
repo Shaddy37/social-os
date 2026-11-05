@@ -119,6 +119,12 @@
       "value": "Haiku 5.5 now writes the background agent status labels",
       "source": "https://sysnote.net/news/claude-code-now-uses-haiku-5-5-for-background-subagent-status-lines-cutting-thei",
       "date": "2026-11-04"
+    },
+    {
+      "value": "2.1k, 14.1k, 21.5k, 4.7k, 4.3k (the card chips, rounded)",
+      "means": "tokens per part in one heavy setup: hidden system prompt 2,102, built-in tools 14,120, CLAUDE.md + memory 21,493, skills about 4,700, 20 MCP servers about 4,250",
+      "source": "https://stackness.dev/blog/claude-code-status-line-token-usage-agent-summary-and-startup-overhead",
+      "date": "2026-11-01"
     }
   ]
 }

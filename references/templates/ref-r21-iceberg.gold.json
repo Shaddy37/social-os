@@ -6,41 +6,169 @@
   "theme": "light",
   "name": "Muhammad Shadab Shams",
   "headline": "You Typed 1 Line.\n[[Claude Read All This.]]",
-  "sub": { "bold": "A 1-word reply carried 64,887 tokens.", "rest": "Here's what rode along." },
-  "tip": { "bar": "claude code", "line": "reply \"OK\"", "reply": "OK", "left": "you: 1 line", "right": "sent: 64,887 tokens" },
+  "sub": {
+    "bold": "A 1-word reply carried a hidden pile.",
+    "rest": "Here's what rode along."
+  },
+  "tip": {
+    "bar": "claude code",
+    "line": "reply \"OK\"",
+    "reply": "OK",
+    "left": "you: 1 line",
+    "right": "sent: 64,887 tokens"
+  },
   "mascot": "claudecode.svg",
-  "waterline": { "left": "YOU SEE THIS ↑", "right": "YOUR LIMIT GOES HERE ↓" },
+  "waterline": {
+    "left": "YOU SEE THIS ↑",
+    "right": "YOUR LIMIT GOES HERE ↓"
+  },
   "tiers": [
-    { "k": "WHAT YOU SEE", "n": "4 things above the water", "color": "violet", "items": [
-      { "t": "Your message", "d": "The line you typed" },
-      { "t": "Claude's reply", "d": "The answer you read" },
-      { "t": "The status line", "d": "Runs on your laptop", "c": "0 tokens" },
-      { "t": "The usage bar", "d": "Shows the total, not why" } ] },
-    { "k": "WHAT RIDES ALONG", "n": "9 things sent with every message (sizes from one heavy setup)", "color": "blue", "items": [
-      { "t": "Hidden system prompt", "d": "Anthropic's base rules", "c": "2.1k" },
-      { "t": "Built-in tools", "d": "Read, Edit, Bash, more", "c": "14.1k" },
-      { "t": "CLAUDE.md + memory", "d": "Your rules, every time", "c": "21.5k" },
-      { "t": "Skills list", "d": "Every skill's name", "c": "4.7k" },
-      { "t": "MCP servers", "d": "20 servers, names only", "c": "4.3k" },
-      { "t": "Your whole chat", "d": "Every message, again", "c": "grows" },
-      { "t": "Files it opened", "d": "Whole files, not 1 line" },
-      { "t": "Command output", "d": "Logs, tests, errors" },
-      { "t": "Pasted screenshots", "d": "Images count too" } ] },
-    { "k": "WHAT RUNS WHILE YOU WAIT", "n": "6 side calls in the deep", "color": "teal", "items": [
-      { "t": "Agent status labels", "d": "Re-read the chat every 30s", "c": "FIXED: UPDATE" },
-      { "t": "Session titles", "d": "A side call names your chat" },
-      { "t": "Prompt suggestions", "d": "Guesses your next message" },
-      { "t": "Recap after a break", "d": "Sums up when you come back" },
-      { "t": "Idle compaction", "d": "Squashes chat after an hour away" },
-      { "t": "Cache misses", "d": "A miss costs about 20x", "c": "20x" } ] }
+    {
+      "k": "WHAT YOU SEE",
+      "n": "4 things above the water",
+      "color": "violet",
+      "items": [
+        {
+          "t": "Your message",
+          "d": "The line you typed"
+        },
+        {
+          "t": "Claude's reply",
+          "d": "The answer you read"
+        },
+        {
+          "t": "The status line",
+          "d": "Runs on your laptop",
+          "c": "0 tokens"
+        },
+        {
+          "t": "The usage bar",
+          "d": "Shows the total, not why"
+        }
+      ]
+    },
+    {
+      "k": "WHAT RIDES ALONG",
+      "n": "9 things sent with every message (sizes from one heavy setup)",
+      "color": "blue",
+      "items": [
+        {
+          "t": "Hidden system prompt",
+          "d": "Anthropic's base rules",
+          "c": "2.1k"
+        },
+        {
+          "t": "Built-in tools",
+          "d": "Read, Edit, Bash, more",
+          "c": "14.1k"
+        },
+        {
+          "t": "CLAUDE.md + memory",
+          "d": "Your rules, every time",
+          "c": "21.5k"
+        },
+        {
+          "t": "Skills list",
+          "d": "Every skill's name",
+          "c": "4.7k"
+        },
+        {
+          "t": "MCP servers",
+          "d": "20 servers, names only",
+          "c": "4.3k"
+        },
+        {
+          "t": "Your whole chat",
+          "d": "Every message, again",
+          "c": "grows"
+        },
+        {
+          "t": "Files it opened",
+          "d": "Whole files, not 1 line"
+        },
+        {
+          "t": "Command output",
+          "d": "Logs, tests, errors"
+        },
+        {
+          "t": "Pasted screenshots",
+          "d": "Images count too"
+        }
+      ]
+    },
+    {
+      "k": "WHAT RUNS WHILE YOU WAIT",
+      "n": "6 side calls in the deep",
+      "color": "teal",
+      "items": [
+        {
+          "t": "Agent status labels",
+          "d": "Re-read the chat every 30s",
+          "c": "FIXED: UPDATE"
+        },
+        {
+          "t": "Chat titles",
+          "d": "A side call names your chat"
+        },
+        {
+          "t": "Prompt suggestions",
+          "d": "Guesses your next message"
+        },
+        {
+          "t": "Recap after a break",
+          "d": "Sums up when you come back"
+        },
+        {
+          "t": "Idle compaction",
+          "d": "Squashes chat after an hour away"
+        },
+        {
+          "t": "Cache misses",
+          "d": "A miss costs about 20x",
+          "c": "20x"
+        }
+      ]
+    }
   ],
-  "proof": { "logo": "claudecode.svg", "text": "**One team measured it:** status labels ate 16.4% of a week's spend.", "big": "16.4%", "small": "ONE TEAM, ONE WEEK" },
+  "proof": {
+    "logo": "claudecode.svg",
+    "text": "**One team measured it:** status labels ate 16.4% of a week's spend.",
+    "big": "16.4%",
+    "small": "ONE TEAM, ONE WEEK"
+  },
   "verdict": "**Type /context** to see your own iceberg.",
   "source": "",
   "cta": "Comment LIMIT ↓",
   "deco": [
-    { "logo": "claude.svg", "x": 770, "y": -96, "w": 400, "o": 0.13, "o_dark": 0.16, "rot": 8, "ph": 0 },
-    { "logo": "claude.svg", "x": -110, "y": 1130, "w": 330, "o": 0.14, "o_dark": 0.12, "rot": -10, "ph": 2.1 },
-    { "logo": "anthropic-w.svg", "x": 730, "y": 1150, "w": 330, "o": 0.08, "o_dark": 0.07, "rot": 4, "ph": 4.2 }
+    {
+      "logo": "claude.svg",
+      "x": 770,
+      "y": -96,
+      "w": 400,
+      "o": 0.13,
+      "o_dark": 0.16,
+      "rot": 8,
+      "ph": 0
+    },
+    {
+      "logo": "claude.svg",
+      "x": -110,
+      "y": 1130,
+      "w": 330,
+      "o": 0.14,
+      "o_dark": 0.12,
+      "rot": -10,
+      "ph": 2.1
+    },
+    {
+      "logo": "anthropic-w.svg",
+      "x": 730,
+      "y": 1150,
+      "w": 330,
+      "o": 0.08,
+      "o_dark": 0.07,
+      "rot": 4,
+      "ph": 4.2
+    }
   ]
 }

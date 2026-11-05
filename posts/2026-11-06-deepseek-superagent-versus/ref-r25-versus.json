@@ -60,7 +60,7 @@
       "l": "WHAT IT SEES",
       "o": {
         "t": "Your repo and your chat",
-        "d": "Nothing outside your session"
+        "d": "Nothing outside your chat"
       },
       "n": {
         "t": "The whole thread",
@@ -70,12 +70,12 @@
     {
       "l": "HOW WORK RUNS",
       "o": {
-        "t": "You open each session",
+        "t": "You open each chat",
         "d": "You decide what runs"
       },
       "n": {
         "t": "One ticket per job",
-        "d": "Own session, own folder each"
+        "d": "Own chat, own folder each"
       }
     },
     {
@@ -156,7 +156,7 @@
       "ph": 3.6
     },
     {
-      "logo": "github-k.svg",
+      "logo": "github.svg",
       "logo_dark": "github-w.svg",
       "x": 560,
       "y": 1230,
