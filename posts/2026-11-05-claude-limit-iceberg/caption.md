@@ -54,6 +54,52 @@ claude code was re-reading whole chats every 30s to write 3 to 5 word status lab
 
 fixed now. run claude update, then type /context to see what else rides along with every message.
 
+## Facebook
+(attach the poster PNG or limit-light-ig.mp4; C1 goes under the Facebook post too)
+Your Claude limit runs out fast. Here's where it really goes 👇
+You typed 1 line. Claude read a whole pile of other stuff with it.
+
+One developer asked Claude Code to reply with just "OK". That tiny reply carried 64,887 tokens of extra context. And until this week, Claude Code re-read whole chats every 30 seconds just to write a 3 to 5 word status label.
+
+Here's what eats your limit, in plain words:
+1. Stuff sent with every message: Anthropic's hidden rules, the tool list, your CLAUDE.md file and your whole chat so far.
+2. Side jobs running while you wait: status labels, chat titles, suggestions for your next message.
+3. Cache misses: when Claude has to reload everything, it costs about 20 times more.
+
+One team found those status labels alone took 16.4% of a week's spending. Anthropic says the average is closer to 2%, and this week they made the labels about 99% cheaper.
+
+The fix takes 10 seconds: run claude update, then type /context to see your own list.
+
+Full breakdown in the image. Links in the first comment.
+Want 10 ways to make the limit last? Comment LIMIT and I'll send them.
+
+What uses up your Claude limit fastest?
+
+## Instagram
+(attach limit-light-ig.mp4 for motion or the poster PNG; no links, they don't click on Instagram)
+You typed 1 line. Claude read all this 👇
+
+One dev asked Claude Code to reply "OK".
+That 1-word reply carried 64,887 tokens.
+
+What eats your limit:
+1. What rides along with every message: hidden rules, the tool list, your CLAUDE.md, your whole chat
+2. What runs while you wait: status labels every 30 seconds, chat titles, next-message suggestions
+3. Cache misses: about 20x the cost of a hit
+
+One team lost 16.4% of a week's spend to those status labels. Anthropic just made them about 99% cheaper.
+
+Do this today:
+→ run claude update
+→ type /context and cut the biggest block
+
+Comment LIMIT and I'll DM you 10 ways to make your limit last.
+Save this for your next build.
+
+What's the biggest block in your /context?
+
+#claudecode #claudeai #aicoding #vibecoding #anthropic
+
 ## DM
 (npm run dm -- LIMIT "<their name>" writes this with their name, rotates the wording and logs it. This is version 1.)
 

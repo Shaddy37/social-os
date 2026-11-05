@@ -46,3 +46,47 @@ C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg): Bonus: even the 
 deepseek open-sourced a coding agent that lives in your team chat, not your terminal. github + feishu, one ticket per job, replies with a PR.
 
 best part: proactive mode starts in observe. it logs what it would take, takes nothing.
+
+## Facebook
+(attach the poster PNG or versus-light-ig.mp4; C1 goes under the Facebook post too)
+DeepSeek just gave away a free AI helper that joins your team's group chat 🐳
+Most AI tools wait for you to type. This one sits in the chat.
+
+It's called Super-Agent. DeepSeek put the code online for free on Oct 31. It reads team chats on GitHub and Feishu. When a teammate tags it, it takes the job, works on it in its own space, and replies in the same chat, for example with finished code ready to review.
+
+Here's how it's different, in plain words:
+1. You don't open it. A teammate tags it in the chat, or a rule the team wrote lets it start.
+2. Every job gets its own ticket and its own workspace, so jobs don't get mixed up.
+3. When it's allowed to act on its own, it starts in "observe" mode. It only writes down what it would have done, and does nothing.
+
+The honest part: DeepSeek says it's a research prototype, not an official product.
+
+My take: let it watch first. Never let it merge code alone. I run my own agents the same way: they read, and every change waits for me.
+
+Full breakdown in the image 👇 Links in the first comment.
+
+Would you let an AI pick up work from your team chat?
+
+## Instagram
+(attach versus-light-ig.mp4 for motion or the poster PNG; no links, they don't click on Instagram)
+Your AI agent waits for you. DeepSeek's joins the team chat 🐳
+
+DeepSeek open-sourced Super-Agent on Oct 31. Free, MIT license.
+
+How it works:
+1. A teammate tags it in GitHub or Feishu
+2. It opens a ticket and works in its own folder
+3. It replies in the thread, for example with a pull request
+
+The best part: proactive mode starts in "observe". It logs what it would do and does nothing.
+
+The catch: it's a research prototype, not an official DeepSeek product.
+
+My take: let it watch first. Never let it merge alone.
+
+Save this for your next build.
+Follow for the daily breakdown.
+
+Would you let an agent pick up work from your team chat?
+
+#deepseek #aiagents #claudecode #opensource #aicoding

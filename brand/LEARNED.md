@@ -1,0 +1,29 @@
+# What Shadab taught the OS (newest first)
+
+The OS exists to keep learning him (Shadab, Nov 5: "this is what I am building this OS for: to keep improving, to keep understanding me better").
+Every agent reads this file before /idea, /design and /caption. When he teaches a new rule, add it here first: the date, his words, the rule, where it is enforced.
+
+## 2026-11-05 · Logos on every graphic (a standing rule)
+- His words: "start adding logos, logos get better understanding of posts, some bigger size logos in bg moving, for deepseek use deepseek logo", then "this is actually a rule that you have to follow again and again".
+- The rule:
+  1. Every tool, model or company the graphic names gets its REAL logo: crisp, full colour, on its card, chip or header.
+  2. Every graphic also carries 2 to 4 BIG faded logos in the background (opacity 0.05 to 0.16, 300 to 520 px, partly off the edge, never behind body text). In the GIF and the MP4 they drift slowly: references/brain-src/2026-11-05/deco.js, DECO() + decoAt(t), one loop = the clip length.
+  3. The post's main company leads: the DeepSeek post gets the DeepSeek whale, a Claude post gets the Claude starburst and the Claude Code mascot.
+  4. Real files only, from brand/assets/logos/. Missing one? Take it from github.com/lobehub/lobe-icons (packages/static-svg/icons, MIT) and add it there. Never draw or AI-generate a logo. Dark canvas: the -w (white) file. Light canvas: the -k file or the colour file.
+- Enforced: the 3 Nov 5 posts. To wire in: every template in references/templates, brand/DESIGN.md and check.mjs (with Mission 03).
+
+## 2026-11-05 · A different layout per post, the best fit for the topic
+- His words: "please choose different design for them that suits best".
+- Charlie Hills' 10 layouts: cheatsheet, roadmap, steps, pyramid, iceberg, bento, orgchart, toolkit, versus, decision. Pick by the topic's shape: what's hidden under = iceberg, who controls which layer = pyramid, old way vs new way = versus. Never the same layout 2 posts in a row.
+- First 3: posts/2026-11-05-claude-limit-iceberg, posts/2026-11-06-deepseek-superagent-versus, posts/2026-11-07-claude-six-layers-pyramid. He called all 3 "great looking".
+
+## 2026-11-05 · Topics he loves
+- His words: "you understand my preferences for the topic, what kind of topics I like".
+- Simple AI-tool news under 4 days old with a step the reader can do today: where your Claude limit goes (claude update, /context), Claude's hidden rules (2.1.317), DeepSeek's agent that joins the team chat (observe mode).
+- The pattern: a famous AI name + a surprising number or a quiet change + one 10-second action. A real source for every number (facts.json).
+
+## 2026-11-05 · Instagram and Facebook are on
+- His words: "I am also upload them on the ig and facebook make caption for them too".
+- Facebook is back (it was on hold since Nov 4). Set rules.json caption.facebook.on_hold to false when Mission 03 is applied. Shape: brand/VOICE.md "Facebook shape", with option C: no "DM me BUILD", no price. Plain words, 3 numbered points, end with a question.
+- Instagram is new: `## Instagram` in caption.md. First line under 125 characters, short lines, 3 numbered points, one do-this-today step, a save line, a question, 5 hashtags at the end, no links.
+- Motion on Instagram and Facebook = MP4, not GIF (1080x1350, H.264, 30 fps, made from the same frames as the GIF).

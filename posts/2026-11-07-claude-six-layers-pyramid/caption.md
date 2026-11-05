@@ -51,3 +51,49 @@ C3 (optional, about 3 hours, attach stickers/out/follow-1.jpg): Bonus: the 2.1.3
 claude code's hidden prompt changed in 2.1.317. the game rule now allows "similar mechanics". the changelog said nothing.
 
 claude follows 6 layers. you write 2, pick 1. type /context to see them all.
+
+## Facebook
+(attach the poster PNG or pyramid-dark-ig.mp4; C1 goes under the Facebook post too)
+Claude has secret rules you never see. One of them changed this week 🤫
+And nobody announced it.
+
+Late October, people noticed Claude saying no to some game projects. The reason was a short rule Anthropic added to Claude's hidden instructions: don't copy existing games. But it also blocked people who just named a game to explain the kind of game they wanted.
+
+This week Anthropic rewrote it. Now you can name a game to describe how it plays, and Claude builds an original one. Ask for an exact copy, and it offers to build something similar instead. The update notes didn't mention it.
+
+Here's who gives Claude its orders, in plain words:
+1. You control 3 layers: your message, your CLAUDE.md rules file, and the extra tools you add.
+2. Anthropic controls 3 layers: the built-in tools, the hidden instructions, and the model's training.
+3. The hidden instructions can change with any update, without a word.
+
+So if Claude gives you a strange no, check the hidden layer before you rewrite your message.
+
+Try it in 10 seconds: type /context in Claude Code to see every layer.
+
+Full breakdown in the image 👇 Links in the first comment.
+
+Has Claude ever refused something that made zero sense?
+
+## Instagram
+(attach pyramid-dark-ig.mp4 for motion or the poster PNG; no links, they don't click on Instagram)
+Claude follows 6 layers of rules. You control 3 🤫
+
+This week Anthropic quietly rewrote one of the hidden ones. The changelog didn't say a word.
+
+The layers, top to bottom:
+06 Your message (you)
+05 Your CLAUDE.md (you)
+04 Skills + MCP servers (you pick)
+03 Built-in tools (Anthropic)
+02 The hidden system prompt (Anthropic, changed this week)
+01 The model itself (Anthropic)
+
+The change: name a game to describe how it plays, Claude builds an original. Ask for a copy, it offers something similar.
+
+Do this today: type /context in Claude Code to see every layer and its size.
+
+Save this for your next build.
+
+Has Claude ever given you a "no" that made zero sense?
+
+#claudecode #claudeai #anthropic #aicoding #vibecoding
