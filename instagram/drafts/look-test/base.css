@@ -1,0 +1,13 @@
+@font-face{font-family:"SG";src:url(file:///opt/sd-google-fonts/spacegrotesk/SpaceGrotesk[wght].ttf);font-weight:300 700}
+@font-face{font-family:"JB";src:url(file:///opt/sd-google-fonts/jetbrainsmono/JetBrainsMono[wght].ttf);font-weight:100 800}
+@font-face{font-family:"DM";src:url(file:///opt/sd-google-fonts/dmsans/DMSans[opsz,wght].ttf);font-weight:100 1000}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#fff}
+body{font-family:"DM",sans-serif;color:#0B0B0B;-webkit-font-smoothing:antialiased}
+.st{position:relative;width:1080px;height:1350px;background:#fff;overflow:hidden}
+.h{font-family:"SG";font-weight:700;letter-spacing:-0.035em;line-height:1.0}
+.o{color:#FF6A1A}
+.mono{font-family:"JB";font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.hand{position:absolute;left:0;right:0;bottom:44px;text-align:center;font-family:"JB";font-weight:600;font-size:22px;color:#8A8A8A;letter-spacing:.02em}
+.card{background:#fff;border:2px solid #0B0B0B;border-radius:28px;box-shadow:10px 10px 0 #0B0B0B}
+svg{display:block}
