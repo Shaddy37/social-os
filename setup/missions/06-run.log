@@ -1,0 +1,378 @@
+MISSION 06 RUN, 2026-11-05 06:45 UTC, commit 746b726
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 2s
+
+$ node setup/missions/06-fix.mjs
+  PASS  posts/2026-11-05-claude-limit-iceberg/ref-r21-iceberg.json: sub.bold -> "A 1-word reply carried a hidden pile."
+  PASS  posts/2026-11-05-claude-limit-iceberg/ref-r21-iceberg.json: tiers.2.items.1.t -> "Chat titles"
+  PASS  references/templates/ref-r21-iceberg.gold.json: sub.bold -> "A 1-word reply carried a hidden pile."
+  PASS  references/templates/ref-r21-iceberg.gold.json: tiers.2.items.1.t -> "Chat titles"
+  PASS  posts/2026-11-05-claude-limit-iceberg/facts.json: chip sizes sourced
+  PASS  posts/2026-11-06-deepseek-superagent-versus/ref-r25-versus.json: rows.2.o.d -> "Nothing outside your chat"
+  PASS  posts/2026-11-06-deepseek-superagent-versus/ref-r25-versus.json: rows.3.o.t -> "You open each chat"
+  PASS  posts/2026-11-06-deepseek-superagent-versus/ref-r25-versus.json: rows.3.n.d -> "Own chat, own folder each"
+  PASS  posts/2026-11-06-deepseek-superagent-versus/ref-r25-versus.json: deco.3.logo -> "github.svg"
+  PASS  references/templates/ref-r25-versus.gold.json: rows.2.o.d -> "Nothing outside your chat"
+  PASS  references/templates/ref-r25-versus.gold.json: rows.3.o.t -> "You open each chat"
+  PASS  references/templates/ref-r25-versus.gold.json: rows.3.n.d -> "Own chat, own folder each"
+  PASS  references/templates/ref-r25-versus.gold.json: deco.3.logo -> "github.svg"
+  PASS  posts/2026-11-07-claude-six-layers-pyramid/ref-r20-pyramid.json: layers.1.d -> "**You write it.** Read at every start"
+  PASS  posts/2026-11-07-claude-six-layers-pyramid/ref-r20-pyramid.json: news.tag -> "LAYER 2 · THE NEW VERSION"
+  PASS  references/templates/ref-r20-pyramid.gold.json: layers.1.d -> "**You write it.** Read at every start"
+  PASS  references/templates/ref-r20-pyramid.gold.json: news.tag -> "LAYER 2 · THE NEW VERSION"
+  PASS  posts/2026-11-04-goldman-claude-code/caption.md: Facebook post added
+  refreshed fingerprint posts/2026-11-04-goldman-claude-code/caption.md
+  PASS  1 Mission 03 fingerprints refreshed
+
+$ node setup/verify.mjs 03
+MATCH  examples/_gold/pipeline.json
+MATCH  examples/_gold/receipt.json
+MATCH  examples/_gold/scorecard.json
+MATCH  examples/_gold/split.json
+MATCH  examples/_gold/spreadsheet.json
+MATCH  examples/_gold/terminal.json
+MATCH  package.json
+MATCH  posts/2026-11-04-goldman-claude-code/caption.md
+MATCH  posts/2026-11-04-goldman-claude-code/gift.md
+MATCH  posts/2026-11-04-goldman-claude-code/post.json
+MATCH  posts/2026-11-04-goldman-claude-code/ref-r02-rulesfile.json
+MATCH  posts/2026-11-04-goldman-claude-code/ref-r13-hub.json
+MATCH  posts/2026-11-04-goldman-claude-code/ref-r15-tree.json
+MATCH  references/templates/_starter.skeleton.json
+MATCH  references/templates/ref-r02-rulesfile.gold.json
+MATCH  references/templates/ref-r02-rulesfile.skeleton.json
+MATCH  references/templates/ref-r13-hub.gold.json
+MATCH  references/templates/ref-r13-hub.skeleton.json
+MATCH  references/templates/ref-r15-tree.gold.json
+MATCH  references/templates/ref-r15-tree.skeleton.json
+MATCH  scripts/check.mjs
+MATCH  scripts/dm.mjs
+MATCH  scripts/lib/csv.mjs
+MATCH  scripts/render-profile.mjs
+MATCH  scripts/selftest.mjs
+MATCH  scripts/today.mjs
+MATCH  worlds/skeletons/caption.md
+MATCH  worlds/skeletons/claudecode.json
+MATCH  worlds/skeletons/diff.json
+MATCH  worlds/skeletons/finder.json
+MATCH  worlds/skeletons/leaderboard.json
+MATCH  worlds/skeletons/orgchart.json
+MATCH  worlds/skeletons/pipeline.json
+MATCH  worlds/skeletons/receipt.json
+MATCH  worlds/skeletons/scorecard.json
+MATCH  worlds/skeletons/split.json
+MATCH  worlds/skeletons/spreadsheet.json
+MATCH  worlds/skeletons/terminal.json
+
+ALL 71 MATCH
+
+$ node scripts/selftest.mjs
+  PASS  sticker lint catches a capital start
+  PASS  sticker lint catches a number
+  PASS  sticker lint catches a dash
+  PASS  sticker lint catches a 2-word keyword
+  PASS  keyword GUIDE allowed
+
+35 passed, 0 failed
+ALL PASS. The judges still catch everything Shadab said no to.
+
+$ npx playwright install --with-deps chromium
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 120 MiB
+Chrome Headless Shell 156.0.8078.4 (playwright chromium-headless-shell v1248) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1248
+
+$ node scripts/ref.mjs test ref-r21-iceberg
+
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r21-iceberg/out/ref-r21-iceberg-dark-iceberg.png  (dark)
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r21-iceberg/out/ref-r21-iceberg-light-iceberg.png  (light)
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r21-iceberg/out/sheet.png
+next  npm run check -- /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r21-iceberg
+  PASS  ref-r21-iceberg-dark-iceberg: fits, nothing clipped
+  PASS  ref-r21-iceberg-light-iceberg: fits, nothing clipped
+  PASS  uses window.at
+  PASS  uses window.DURATION
+  PASS  uses window.FINAL
+  PASS  uses ../../worlds/lib.js
+  PASS  uses window.ASSETS
+
+PASS. Show Shadab posts/_test-ref-r21-iceberg/out/sheet.png and ask: yes or no, and why.
+
+$ node scripts/ref.mjs test ref-r20-pyramid
+
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r20-pyramid/out/ref-r20-pyramid-dark-layers.png  (dark)
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r20-pyramid/out/ref-r20-pyramid-light-layers.png  (light)
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r20-pyramid/out/sheet.png
+next  npm run check -- /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r20-pyramid
+  PASS  ref-r20-pyramid-dark-layers: fits, nothing clipped
+  PASS  ref-r20-pyramid-light-layers: fits, nothing clipped
+  PASS  uses window.at
+  PASS  uses window.DURATION
+  PASS  uses window.FINAL
+  PASS  uses ../../worlds/lib.js
+  PASS  uses window.ASSETS
+
+PASS. Show Shadab posts/_test-ref-r20-pyramid/out/sheet.png and ask: yes or no, and why.
+
+$ node scripts/ref.mjs test ref-r25-versus
+
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r25-versus/out/ref-r25-versus-dark-versus.png  (dark)
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r25-versus/out/ref-r25-versus-light-versus.png  (light)
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r25-versus/out/sheet.png
+next  npm run check -- /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r25-versus
+  PASS  ref-r25-versus-dark-versus: fits, nothing clipped
+  PASS  ref-r25-versus-light-versus: fits, nothing clipped
+  PASS  uses window.at
+  PASS  uses window.DURATION
+  PASS  uses window.FINAL
+  PASS  uses ../../worlds/lib.js
+  PASS  uses window.ASSETS
+
+PASS. Show Shadab posts/_test-ref-r25-versus/out/sheet.png and ask: yes or no, and why.
+
+$ node scripts/render.mjs posts/2026-11-05-claude-limit-iceberg
+made  posts/2026-11-05-claude-limit-iceberg/out/ref-r21-iceberg.png  (light)
+next  npm run check -- posts/2026-11-05-claude-limit-iceberg
+
+$ node scripts/check.mjs posts/2026-11-05-claude-limit-iceberg
+
+CHECK posts/2026-11-05-claude-limit-iceberg
+
+brief.md
+  PASS  brief answered by Shadab
+
+trend
+  PASS  trend T1: Claude Code background agents re-read the whole chat every 30 seconds 
+
+facts.json
+  PASS  21 facts
+
+format graphic
+
+design.md
+  PASS  design brief written
+  FAIL  design.md has 0 concepts (need A, B, C)
+        FIX  run: npm run design -- posts/2026-11-05-claude-limit-iceberg --force
+
+variants
+  FAIL  1 variants (need 3)
+        FIX  run: npm run variants -- posts/2026-11-05-claude-limit-iceberg
+  PASS  every variant is a different layout
+  PASS  3 different headline angles
+  FAIL  only 1 structure across the variants
+        FIX  use at least 2 different structures (see the menu in design.md)
+
+repeat guard
+  PASS  fresh: no world from the last 6 posts, no structure from the last 2
+
+ref-r21-iceberg.json  (ref-r21-iceberg · iceberg · reveal)
+  PASS  theme light
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  4 logos found
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (124 chars)
+  PASS  trigger LIMIT: /dm delivers 10 ways to make your Claude Code limit last
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (218 chars)
+  PASS  Facebook clean (1140 chars)
+  PASS  DM reply clean
+  PASS  comment stack C1 C2 C3
+
+SCORE 100/100
+
+20 passed, 3 failed
+NOT READY. Apply every FIX above, then: npm run render -- posts/2026-11-05-claude-limit-iceberg && npm run check -- posts/2026-11-05-claude-limit-iceberg
+
+$ node scripts/render.mjs posts/2026-11-06-deepseek-superagent-versus
+made  posts/2026-11-06-deepseek-superagent-versus/out/ref-r25-versus.png  (light)
+next  npm run check -- posts/2026-11-06-deepseek-superagent-versus
+
+$ node scripts/check.mjs posts/2026-11-06-deepseek-superagent-versus
+
+CHECK posts/2026-11-06-deepseek-superagent-versus
+
+brief.md
+  PASS  brief answered by Shadab
+
+trend
+  PASS  trend T1: DeepSeek's Harness team open-sourced dsh-superagent, a proactive codin
+
+facts.json
+  PASS  14 facts
+
+format graphic
+
+design.md
+  PASS  design brief written
+  FAIL  design.md has 0 concepts (need A, B, C)
+        FIX  run: npm run design -- posts/2026-11-06-deepseek-superagent-versus --force
+
+variants
+  FAIL  1 variants (need 3)
+        FIX  run: npm run variants -- posts/2026-11-06-deepseek-superagent-versus
+  PASS  every variant is a different layout
+  PASS  3 different headline angles
+  FAIL  only 1 structure across the variants
+        FIX  use at least 2 different structures (see the menu in design.md)
+
+repeat guard
+  PASS  fresh: no world from the last 6 posts, no structure from the last 2
+
+ref-r25-versus.json  (ref-r25-versus · versus · reveal)
+  PASS  theme light
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  8 logos found
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (158 chars)
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (230 chars)
+  PASS  Facebook clean (1098 chars)
+  PASS  comment stack C1 C2 C3
+
+SCORE 100/100
+
+18 passed, 3 failed
+NOT READY. Apply every FIX above, then: npm run render -- posts/2026-11-06-deepseek-superagent-versus && npm run check -- posts/2026-11-06-deepseek-superagent-versus
+
+$ node scripts/render.mjs posts/2026-11-07-claude-six-layers-pyramid
+made  posts/2026-11-07-claude-six-layers-pyramid/out/ref-r20-pyramid.png  (dark)
+next  npm run check -- posts/2026-11-07-claude-six-layers-pyramid
+
+$ node scripts/check.mjs posts/2026-11-07-claude-six-layers-pyramid
+
+CHECK posts/2026-11-07-claude-six-layers-pyramid
+
+brief.md
+  PASS  brief answered by Shadab
+
+trend
+  PASS  trend T1: Claude Code 2.1.317 rewrote the hidden game rule Anthropic added for O
+
+facts.json
+  PASS  10 facts
+
+format graphic
+
+design.md
+  PASS  design brief written
+  FAIL  design.md has 0 concepts (need A, B, C)
+        FIX  run: npm run design -- posts/2026-11-07-claude-six-layers-pyramid --force
+
+variants
+  FAIL  1 variants (need 3)
+        FIX  run: npm run variants -- posts/2026-11-07-claude-six-layers-pyramid
+  PASS  every variant is a different layout
+  PASS  3 different headline angles
+  FAIL  only 1 structure across the variants
+        FIX  use at least 2 different structures (see the menu in design.md)
+
+repeat guard
+  PASS  fresh: no world from the last 6 posts, no structure from the last 2
+
+ref-r20-pyramid.json  (ref-r20-pyramid · layers · build)
+  PASS  theme dark
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  5 logos found
+  FAIL  layers[1].d says "read at" on the graphic
+        FIX  no meta words on a graphic (stars read, dates, GitHub API, mock, session, README). Say it like a person or cut it. Sources live in facts.json
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (123 chars)
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (199 chars)
+  PASS  Facebook clean (1192 chars)
+  PASS  comment stack C1 C2 C3
+
+SCORE 100/100
+
+17 passed, 4 failed
+NOT READY. Apply every FIX above, then: npm run render -- posts/2026-11-07-claude-six-layers-pyramid && npm run check -- posts/2026-11-07-claude-six-layers-pyramid
+
+$ node scripts/render.mjs posts/2026-11-04-goldman-claude-code
+made  posts/2026-11-04-goldman-claude-code/out/ref-r13-hub.png  (dark)
+made  posts/2026-11-04-goldman-claude-code/out/ref-r15-tree.png  (dark)
+made  posts/2026-11-04-goldman-claude-code/out/sheet.png
+next  npm run check -- posts/2026-11-04-goldman-claude-code
+
+$ node scripts/check.mjs posts/2026-11-04-goldman-claude-code
+
+CHECK posts/2026-11-04-goldman-claude-code
+
+brief.md
+  PASS  brief answered by Shadab
+
+trend
+  PASS  trend T5: Goldman Sachs just ended their vibe coding experiment.
+
+facts.json
+  PASS  6 facts
+
+format graphic
+
+design.md
+  PASS  design brief written
+
+variants
+  PASS  3 variants
+  PASS  every variant is a different layout
+  PASS  3 different headline angles
+
+repeat guard
+  PASS  fresh: no world from the last 6 posts, no structure from the last 2
+
+ref-r02-rulesfile.json  (ref-r02-rulesfile · file · write)
+  WARN  ref-r02-rulesfile is Shadab's new "my version": he has not said yes to it yet. Show it to him with the sheet
+  PASS  theme dark
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  0 logos found
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+ref-r13-hub.json  (ref-r13-hub · hub · reveal)
+  WARN  ref-r13-hub is Shadab's new "my version": he has not said yes to it yet. Show it to him with the sheet
+  PASS  theme dark
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  4 logos found
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+ref-r15-tree.json  (ref-r15-tree · tree · walk)
+  WARN  ref-r15-tree is Shadab's new "my version": he has not said yes to it yet. Show it to him with the sheet
+  PASS  theme dark
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  10 logos found
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (157 chars)
+  PASS  trigger BUILD: /dm delivers my 5 agent rules, ready to paste
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (315 chars)
+  PASS  Facebook clean (971 chars)
+  PASS  DM reply clean
+  PASS  comment stack C1 C2 C3
+
+SCORE 100/100
+
+33 passed, 0 failed
+READY. Show Shadab out/sheet.png, ask which one wins. Then: npm run gif -- posts/2026-11-04-goldman-claude-code --only <winner>
+
+MISSION 06 REPORT
+selftest:  35 passed, 0 failed
+posts:     2026-11-05-claude-limit-iceberg: SCORE 100/100, 20 passed, 3 failed; 2026-11-06-deepseek-superagent-versus: SCORE 100/100, 18 passed, 3 failed; 2026-11-07-claude-six-layers-pyramid: SCORE 100/100, 17 passed, 4 failed; 2026-11-04-goldman-claude-code: SCORE 100/100, 33 passed, 0 failed;
+pushed:    1b768dd mission 06: no meta words on the Nov 5-7 graphics, chip sources, github logo, Goldman Facebook post
