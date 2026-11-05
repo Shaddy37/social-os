@@ -24,7 +24,7 @@
     },
     {
       "t": "Your CLAUDE.md",
-      "d": "**You write it.** Read at every start",
+      "d": "**You write it.** Loaded every time",
       "who": "you",
       "tag": "YOU"
     },
