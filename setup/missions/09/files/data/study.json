@@ -1,0 +1,7 @@
+{
+  "_what": "Creators Shadab wants to post like. He pastes them, Brain adds them here (handle or URL, plus why). Public profiles only, never a login.",
+  "_how": "npm run scrape -- instagram study  (12 newest posts a creator, about $0.003 each), then npm run study -- instagram  (writes data/study-instagram.md). Same for linkedin and x. In the cloud: jobs/run.json tasks [\"scrape:instagram:study\", \"study:instagram\"].",
+  "instagram": [],
+  "linkedin": [],
+  "x": []
+}

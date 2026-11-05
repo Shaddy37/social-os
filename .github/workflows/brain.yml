@@ -2,7 +2,8 @@
 # so nothing waits on Shadab's PC or on the Antigravity model.
 # It runs ONLY when Shadab asks (his rule, 4 Nov): Brain pushes jobs/run.json with a "tasks" list (see jobs/README.md),
 # or Shadab presses Run workflow on GitHub. No schedule.
-# Results: data/trends.md, data/trends.json, data/winners.md, data/brain-log.md on main.
+# Every paid Apify run goes through the budget guard (scripts/lib/apify.mjs, data/apify.json "budget"): $2 a month, $0.25 a run (Shadab, 5 Nov).
+# Results: data/trends.md, data/trends.json, data/winners.md, data/brain-log.md, data/apify-spend.*, data/study-*.* on main.
 # Raw scrapes: the brain-data branch (one commit, replaced every run, so the repo stays small).
 name: brain
 on:
@@ -53,11 +54,13 @@ jobs:
               trends) cmd="node scripts/trends.mjs" ;;
               trends-social) if [ -n "$APIFY_TOKEN" ]; then cmd="node scripts/trends.mjs --social"; else cmd="node scripts/trends.mjs"; fi ;;
               scrape:*) IFS=: read -r _ net who max <<< "$t"; cmd="node scripts/scrape.mjs $net $who $max" ;;
+              study:*) IFS=: read -r _ net <<< "$t"; cmd="node scripts/study.mjs $net" ;;
+              spend) cmd="node scripts/spend.mjs" ;;
               rank) cmd="node scripts/rank.mjs" ;;
               *) echo "- skipped unknown task: $t" >> $LOG; continue ;;
             esac
             echo "" >> $LOG; echo "## $t" >> $LOG; echo '```' >> $LOG
-            if out=$($cmd 2>&1); then echo "$out" | tail -n 20 >> $LOG; else echo "FAILED"; echo "FAILED" >> $LOG; echo "$out" | tail -n 20 >> $LOG; fi
+            if out=$($cmd 2>&1); then echo "$out" | tail -n 30 >> $LOG; else echo "FAILED"; echo "FAILED" >> $LOG; echo "$out" | tail -n 30 >> $LOG; fi
             echo '```' >> $LOG
           done
           cat $LOG
@@ -74,7 +77,7 @@ jobs:
       - name: save the results to main
         run: |
           git config user.name brain-bot; git config user.email brain-bot@users.noreply.github.com
-          for f in data/trends.md data/trends.json data/winners.md data/posts.json data/brain-log.md data/corpus; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in data/trends.md data/trends.json data/winners.md data/posts.json data/brain-log.md data/corpus data/apify-spend.md data/apify-spend.csv data/study-*.md data/study-*.json; do if [ -e "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -qm "brain: ${{ steps.t.outputs.tasks }}"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

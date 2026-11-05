@@ -2,6 +2,8 @@
 # Runs a mission's script on GitHub's computers. No AI model runs here: git apply plus the OS's own judges.
 # It commits only when every proof passes, and always commits setup/missions/<NN>-run.log.
 # Trigger: Brain pushes jobs/mission.json, for example {"mission": "03"}. Or press Run workflow on GitHub.
+# APIFY_TOKEN is here only so a mission can READ the Apify spend (npm run spend, free). A mission never starts a paid run:
+# its proofs use the fake Apify in setup/missions/09/mock-apify.mjs. Paid runs belong to brain.yml, on Shadab's call.
 name: mission
 on:
   push:
@@ -17,6 +19,8 @@ jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
