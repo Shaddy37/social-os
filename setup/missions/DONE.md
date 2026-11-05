@@ -8,3 +8,4 @@
 06 · 2026-11-05 · graphic words, chip sources, github logo, Goldman Facebook post (run by Brain on GitHub)
 07 · 2026-11-05 · pyramid: Loaded every time (run by Brain on GitHub)
 08 · 2026-11-05 · picked = 1 design, logo rule checked, no layout twice in a row (run by Brain on GitHub)
+09 · 2026-11-05 · Apify budget guard ($2 a month, $0.25 a run), npm run spend, cheap Instagram creator pulls, npm run study (run by Brain on GitHub)
