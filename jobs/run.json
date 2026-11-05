@@ -1,3 +1,1 @@
-{
-  "tasks": ["shots:tools5:openrouter=openrouter.ai,supabase=supabase.com,vercel=vercel.com,tavily=tavily.com,apify=apify.com"]
-}
+{"tasks":["fetch-library"]}
