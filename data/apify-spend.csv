@@ -3,3 +3,4 @@ when_utc,actor,label,items,cap_usd,about_usd,month_usd
 2026-11-05T11:54,scrapegeist~instagram-profile-posts-scraper,"scrape instagram-history study",101,0.25,0.0254,0.94
 2026-11-05T12:51,apify~instagram-profile-scraper,"scrape instagram me",1,0.25,0.0026,0.95
 2026-11-05T12:52,scrapegeist~instagram-profile-posts-scraper,"scrape instagram-history me",101,0.25,0.0254,0.97
+2026-11-05T18:45,apify~instagram-scraper,"slides iampascio 7",7,0.1,0.0162,0.99
