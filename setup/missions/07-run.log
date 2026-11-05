@@ -1,0 +1,98 @@
+MISSION 07 RUN, 2026-11-05 06:48 UTC, commit 6b1e52a
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 2s
+
+$ node -e 
+const fs=require("fs");let n=0;
+for (const f of ["posts/2026-11-07-claude-six-layers-pyramid/ref-r20-pyramid.json","references/templates/ref-r20-pyramid.gold.json"]) {
+  const j=JSON.parse(fs.readFileSync(f,"utf8")); const a="**You write it.** Read at every start", b="**You write it.** Loaded every time";
+  if (j.layers[1].d!==a) { console.log("FAIL "+f+": layers[1].d is "+j.layers[1].d); process.exit(1); }
+  j.layers[1].d=b; fs.writeFileSync(f, JSON.stringify(j,null,2)+"\n"); console.log("PASS "+f); n++; }
+PASS posts/2026-11-07-claude-six-layers-pyramid/ref-r20-pyramid.json
+PASS references/templates/ref-r20-pyramid.gold.json
+
+$ node scripts/selftest.mjs
+  PASS  keyword GUIDE allowed
+
+35 passed, 0 failed
+ALL PASS. The judges still catch everything Shadab said no to.
+
+$ npx playwright install --with-deps chromium
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 120 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 120 MiB
+Chrome Headless Shell 156.0.8078.4 (playwright chromium-headless-shell v1248) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1248
+
+$ node scripts/ref.mjs test ref-r20-pyramid
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r20-pyramid/out/ref-r20-pyramid-light-layers.png  (light)
+made  /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r20-pyramid/out/sheet.png
+next  npm run check -- /home/runner/work/linkedin-os/linkedin-os/posts/_test-ref-r20-pyramid
+  PASS  ref-r20-pyramid-dark-layers: fits, nothing clipped
+  PASS  ref-r20-pyramid-light-layers: fits, nothing clipped
+  PASS  uses window.at
+  PASS  uses window.DURATION
+  PASS  uses window.FINAL
+  PASS  uses ../../worlds/lib.js
+  PASS  uses window.ASSETS
+
+PASS. Show Shadab posts/_test-ref-r20-pyramid/out/sheet.png and ask: yes or no, and why.
+
+$ node scripts/render.mjs posts/2026-11-07-claude-six-layers-pyramid
+made  posts/2026-11-07-claude-six-layers-pyramid/out/ref-r20-pyramid.png  (dark)
+next  npm run check -- posts/2026-11-07-claude-six-layers-pyramid
+
+$ node scripts/check.mjs posts/2026-11-07-claude-six-layers-pyramid
+
+CHECK posts/2026-11-07-claude-six-layers-pyramid
+
+brief.md
+  PASS  brief answered by Shadab
+
+trend
+  PASS  trend T1: Claude Code 2.1.317 rewrote the hidden game rule Anthropic added for O
+
+facts.json
+  PASS  10 facts
+
+format graphic
+
+design.md
+  PASS  design brief written
+  FAIL  design.md has 0 concepts (need A, B, C)
+        FIX  run: npm run design -- posts/2026-11-07-claude-six-layers-pyramid --force
+
+variants
+  FAIL  1 variants (need 3)
+        FIX  run: npm run variants -- posts/2026-11-07-claude-six-layers-pyramid
+  PASS  every variant is a different layout
+  PASS  3 different headline angles
+  FAIL  only 1 structure across the variants
+        FIX  use at least 2 different structures (see the menu in design.md)
+
+repeat guard
+  PASS  fresh: no world from the last 6 posts, no structure from the last 2
+
+ref-r20-pyramid.json  (ref-r20-pyramid · layers · build)
+  PASS  theme dark
+  PASS  one accent phrase
+  PASS  every slot inside its limit
+  PASS  5 logos found
+  PASS  words, dashes, numbers and meta words clean
+  PASS  render: everything fits, nothing clipped
+
+caption.md
+  PASS  hook fits above the fold (123 chars)
+  PASS  LinkedIn words, dashes and numbers clean
+  PASS  X post clean (199 chars)
+  PASS  Facebook clean (1192 chars)
+  PASS  comment stack C1 C2 C3
+
+SCORE 100/100
+
+18 passed, 3 failed
+NOT READY. Apply every FIX above, then: npm run render -- posts/2026-11-07-claude-six-layers-pyramid && npm run check -- posts/2026-11-07-claude-six-layers-pyramid
+
+MISSION 07 REPORT
+pyramid:   18 passed, 3 failed
+pushed:    c7071ba mission 07: pyramid layer 05 says Loaded every time
