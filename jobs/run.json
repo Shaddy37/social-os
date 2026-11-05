@@ -1,1 +1,1 @@
-{ "tasks": ["scrape:instagram:me", "history:me:100", "spend"], "why": "Shadab, Nov 5: audit my Instagram, my posts get 0 views. His profile + 12 newest with numbers, plus his older posts (under $0.01 if he has few)", "at": "2026-11-05T17:52:00+05:00" }
+{ "tasks": ["study-me:instagram", "history-study:me", "sheets:shadabdoai:me"], "why": "Shadab, Nov 5: audit my Instagram (0 views). His 12 newest with numbers, his 100 posts numbered and drawn. Free, no Apify", "at": "2026-11-05T18:05:00+05:00" }
