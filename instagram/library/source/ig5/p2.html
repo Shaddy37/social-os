@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.h1{position:absolute;top:96px;left:90px;font-size:96px;text-align:left}
+.watch{position:absolute;right:80px;top:56px;height:230px}
+svg.ecg{position:absolute;left:0;top:0}
+.lb{position:absolute;display:flex;flex-direction:column;align-items:center;text-align:center}
+.lb .t{font-size:24px;font-weight:600;color:#222;line-height:1.15;margin-top:10px}
+.chip{background:#fff;border:1.5px solid #E3E3E3;border-radius:16px;padding:10px 14px;box-shadow:0 12px 26px -16px rgba(0,0,0,.35);display:flex;align-items:center;gap:10px;font-size:20px;font-weight:600}
+.chip img{width:28px;height:28px}
+.lim{background:#141414;color:#EDEDED;border-radius:16px;padding:14px 16px;width:260px;box-shadow:0 16px 30px -16px rgba(0,0,0,.5)}
+.lim .r{display:flex;align-items:center;gap:8px;font-size:18px;color:#BDBDBD}.lim .r img{width:22px;height:22px}
+.lim b{display:block;font-size:22px;margin:6px 0 8px;color:#fff}
+.lim .tr{height:10px;border-radius:5px;background:#E5484D}
+.flat{position:absolute;left:60px;top:1105px;font-size:24px;font-weight:600;color:#8A8A8A}
+</style></head><body>
+<div class="h1">My heart rate<br>this <span class="gr">week</span></div>
+<img class="watch" src="props/watch.png">
+<svg class="ecg" width="1080" height="1350"><polyline fill="none" stroke="#E5484D" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"
+points="40,1080 170,1080 195,1080 215,1010 235,1110 255,1080 360,1080 385,1080 410,900 440,1130 465,1080 560,1080 585,1080 615,760 650,1150 680,1080 770,1080 795,1080 830,470 875,1170 905,1080 1040,1080"/></svg>
+<div class="flat">reading docs</div>
+<div class="lb" style="left:150px;top:880px;width:150px"><div class="chip">✅ tests</div><div class="t">tests<br>passed</div></div>
+<div class="lb" style="left:320px;top:700px;width:190px"><div class="chip"><img src="github.svg">⭐ +1</div><div class="t">a stranger<br>starred my repo</div></div>
+<div class="lb" style="left:520px;top:560px;width:200px"><div class="chip"><img src="vercel.svg">Deploying…</div><div class="t">deploying<br>on a Friday</div></div>
+<div class="lb" style="left:700px;top:300px;width:270px"><div class="lim"><div class="r"><img src="claude.svg">Claude</div><b>You've hit your limit</b><div class="tr"></div></div><div class="t">mid-task</div></div>
+<div class="hd">@shadabdoai</div>
+</body></html>

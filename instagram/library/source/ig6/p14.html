@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.t{position:absolute;left:0;right:0;text-align:center;font-family:IT;font-weight:800;font-size:84px;letter-spacing:-.02em}
+.t i{font-family:"Times New Roman",serif;font-weight:400;font-style:italic;letter-spacing:0}
+.row{position:absolute;left:50px;right:50px;display:grid;grid-template-columns:repeat(3,1fr);align-items:end;justify-items:center}
+.it{display:flex;flex-direction:column;align-items:center;text-align:center}
+.it .v{height:230px;display:flex;align-items:center;justify-content:center}
+.it .l{font-size:26px;font-weight:600;color:#333;margin-top:14px;line-height:1.15}
+.card{background:#fff;border:1.5px solid #D0D7DE;border-radius:18px;padding:20px 22px;width:310px;box-shadow:0 16px 30px -20px rgba(0,0,0,.4);text-align:left}
+.card .r{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:700;line-height:1.15}
+.card .r img{width:28px;height:28px}
+.card .s{font-size:21px;color:#57606A;margin-top:8px}
+.ok{width:30px;height:30px;border-radius:50%;background:#1F883D;color:#fff;display:grid;place-items:center;font-size:18px}
+.red{width:30px;height:30px;border-radius:50%;background:#CF222E;color:#fff;display:grid;place-items:center;font-size:18px}
+.mono{font-family:JB;font-size:20px;color:#CF222E;margin-top:8px;line-height:1.35}
+.dark{background:#141414;color:#EDEDED;border:none}
+.dark .s{color:#BDBDBD}
+.bar{height:10px;border-radius:5px;background:#E5484D;margin-top:10px}
+.ph{position:relative}.ph .n{position:absolute;left:-30px;top:-30px;background:rgba(255,255,255,.96);border-radius:16px;padding:10px 14px;font-size:19px;box-shadow:0 10px 24px -12px rgba(0,0,0,.45);width:220px;text-align:left}
+.ph .n b{display:block;font-size:20px}
+.sep{position:absolute;left:120px;right:120px;top:672px;border-top:2px solid #EAEAEA}
+</style></head><body>
+<div class="t" style="top:60px">Energy <i>givers</i></div>
+<div class="row" style="top:200px">
+<div class="it"><div class="v"><img src="props/chai2.png" style="height:200px"></div><div class="l">fresh chai</div></div>
+<div class="it"><div class="v"><div class="card"><div class="r"><span class="ok">✓</span>All checks have passed</div><div class="s">12 successful checks</div></div></div><div class="l">green CI</div></div>
+<div class="it"><div class="v"><div class="card"><div class="r"><img src="vercel.svg">Ready</div><div class="s">Production · deployed, no errors</div></div></div><div class="l">a clean deploy</div></div></div>
+<div class="sep"></div>
+<div class="t" style="top:700px">Energy <i>takers</i></div>
+<div class="row" style="top:840px">
+<div class="it"><div class="v"><div class="ph"><img src="props/phone.png" style="height:150px"><div class="n"><b>Unknown number</b>quick call?</div></div></div><div class="l">"quick call?"</div></div>
+<div class="it"><div class="v"><div class="card"><div class="r"><span class="red">✕</span>Merge conflict</div><div class="mono">CONFLICT (content):<br>src/app.tsx</div></div></div><div class="l">at 2 AM</div></div>
+<div class="it"><div class="v"><div class="card dark"><div class="r"><img src="claude.svg">Claude</div><div class="s" style="color:#fff;font-weight:700;font-size:21px">You've hit your limit</div><div class="bar"></div></div></div><div class="l">mid-task</div></div></div>
+<div class="hd">@shadabdoai</div>
+</body></html>
