@@ -2,7 +2,7 @@
 
 | # | question | his answer |
 |---|---|---|
-| 1 | The mix: builder humor + tool rankings (Pascio), mostly teaching, or half and half? | |
+| 1 | The mix: builder humor + tool rankings (Pascio), mostly teaching, or half and half? | Nov 5: "HUMOR AND TOOL RANKING AND MEMES AND EDUCATIONAL AND AUTHORITY AND EXPERIENCE ALL OF THESE". So all 6 pillars: humor, tool rankings, memes, teaching, authority, experience. Also: "SCRAPE MORE OF HIS STYLES" (done: the history pull, instagram/study/iampascio/) |
 | 2 | His Instagram account: handle, followers today, a fresh start or keep the old posts? | |
 | 3 | Who reads it: builders and devs (Pascio's crowd) or founders and non-tech people? | |
 | 4 | A face for the account: a doodle mascot of him (Pascio has one), a signature, or nothing? | |
