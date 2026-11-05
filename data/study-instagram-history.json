@@ -1,0 +1,1429 @@
+{
+  "built": "2026-11-05T11:54:15.950Z",
+  "raw": "2026-11-05-instagram-history-study.json",
+  "creators": [
+    {
+      "name": "iampascio",
+      "full": "Pascio",
+      "followers": 79900,
+      "bio": "$1M+ solo business. I click buttons for a living + chase internet rabbit holes until money appears. Sharing my experiments & sidequests in public👇",
+      "stats": {
+        "posts": 100,
+        "from": "2026-07-25",
+        "to": "2026-11-04",
+        "per_week": 6.8,
+        "formats": {
+          "image": 47,
+          "carousel": 53,
+          "reel": 0
+        },
+        "months": {
+          "2026-11": {
+            "posts": 4,
+            "image": 2,
+            "carousel": 2,
+            "reel": 0
+          },
+          "2026-10": {
+            "posts": 31,
+            "image": 15,
+            "carousel": 16,
+            "reel": 0
+          },
+          "2026-09": {
+            "posts": 27,
+            "image": 11,
+            "carousel": 16,
+            "reel": 0
+          },
+          "2026-08": {
+            "posts": 31,
+            "image": 15,
+            "carousel": 16,
+            "reel": 0
+          },
+          "2026-07": {
+            "posts": 7,
+            "image": 4,
+            "carousel": 3,
+            "reel": 0
+          }
+        },
+        "chars": 152.5,
+        "lines": 2,
+        "hashtags": 0,
+        "no_hashtags": 98,
+        "emoji": 0,
+        "question_end": 19,
+        "asks": {
+          "STANLEY": 22,
+          "QUESTS": 4,
+          "SPONSOR": 1,
+          "AGI": 1,
+          "LAZY": 1
+        },
+        "with_counts": 12
+      },
+      "posts": [
+        {
+          "n": 1,
+          "date": "2026-11-04T18:12:08.716Z",
+          "format": "carousel",
+          "hook": "You probably spend more time at your desk than anywhere else.",
+          "caption": "You probably spend more time at your desk than anywhere else.\n\nMight as well make it a place you actually enjoy being.",
+          "url": "https://www.instagram.com/p/DfVEmPZlvWl/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/890716408_18094391957693544_107563725335633196_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=WgSoTIWyo7QQ7kNvwH3G9UX&_nc_oc=AdqR-lxnI51-5gmxiQA0g0-m-Br1tgAcC2lXpnGxIM2vEHYxHbJAojeyyNilDR6BzpqYLmzqYX_eQvgrOUf41YeC&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=kLu2yPe_9h_y_rxnZliL-g&_nc_ss=70689&oh=00_AQQEx_8OnVO23Uimu-PUflMY5FTfw0Lgd1-oustVl0tjuQ&oe=6AF238B6",
+          "likes": 887,
+          "comments": 2,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 2,
+          "date": "2026-11-03T19:17:38.519Z",
+          "format": "image",
+          "hook": "Me spending time with my side piece at 3am (it’s Claude)",
+          "caption": "Me spending time with my side piece at 3am (it’s Claude)",
+          "url": "https://www.instagram.com/p/DfSnTE_KyjS/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/888583820_18094264862693544_205454801507509083_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ESZK_4-o7sgQ7kNvwG0teyG&_nc_oc=AdqayLV5RmyL7Bw-vP1HO9YDoY3fCuLRlaAu5A0petsRPB4kAEKzirmSFhVs_esVFQtPYUDilNWy1Tc_WU5kpIOG&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=kLu2yPe_9h_y_rxnZliL-g&_nc_ss=70689&oh=00_AQR0jk1yj9FEUZoyH2wBu-h1i0O66oHC_8uVCoBBHVvw3A&oe=6AF22EB4",
+          "likes": 609,
+          "comments": 1,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 3,
+          "date": "2026-11-02T17:20:55.039Z",
+          "format": "carousel",
+          "hook": "Found 5 Mac apps that actually deserve a spot in your dock.",
+          "caption": "Found 5 Mac apps that actually deserve a spot in your dock.\n\nFrom cleaning up your Mac to having an AI assistant living inside iMessage, these are worth trying.\n\nHave you tried any of these before?",
+          "url": "https://www.instagram.com/p/DfP1JSTFnwW/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/883814861_18094075700693544_7145526745016043092_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JyZ9Hu3TWtIQ7kNvwG___1v&_nc_oc=AdqOFALKqExOQTdyX2Cb0EC8F3HCZEOgn1GUTJAYCL5M7QXrItTNniijuMuXqI6laJJv3C0y6JIaOywr_fAr094a&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=kLu2yPe_9h_y_rxnZliL-g&_nc_ss=70689&oh=00_AQQou-7A6Hi5jUkzcjlkl6FjUGck66kS31Gesh7dQ41zOg&oe=6AF2380A",
+          "likes": 559,
+          "comments": 44,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 4,
+          "date": "2026-11-01T09:31:56.653Z",
+          "format": "image",
+          "hook": "I’m going with A3!. What’s your combo? 👀",
+          "caption": "I’m going with A3!. What’s your combo? 👀",
+          "url": "https://www.instagram.com/p/DfMarjKKoYX/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/882772886_18093878204693544_9014886939433214182_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=R2VD-p77cI0Q7kNvwEjBnyQ&_nc_oc=AdpQRvkCPmHBzZcJ5-7jfzxGybQAojaV8c_QHZchfWRjKutAQkahP4jgEo6SouE1-Ur-UeWNnnu5yhXDupCUi0hW&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=kLu2yPe_9h_y_rxnZliL-g&_nc_ss=70689&oh=00_AQTrVF8SONA_Nu9Z4bLaWIjngN5rWEzllIhGqnswMIJVgA&oe=6AF233C7",
+          "likes": 2317,
+          "comments": 339,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 5,
+          "date": "2026-10-31T15:34:52.550Z",
+          "format": "image",
+          "hook": "I’m about to get personally attacked by 17 AI founders with $200 MRR 😂",
+          "caption": "I’m about to get personally attacked by 17 AI founders with $200 MRR 😂\n\nBtw…if you want the tool that’s helping me go viral over and over, comment “STANLEY” and I’ll send you the link.",
+          "url": "https://www.instagram.com/p/DfKfa3WqZnc/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/878749949_18093743408693544_7255737543286499425_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=r8rzVj0pQCUQ7kNvwGIio51&_nc_oc=Adq12d4EoO6igHVpKMclc_H6NG0reE4pPmf8xYu5WrN21yBZ9EfqkzxRhioivWn_IHLKIRKh_9Y7As_3Eh0vBCYV&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=kLu2yPe_9h_y_rxnZliL-g&_nc_ss=70689&oh=00_AQQ9I-s3j3ndrabaPUnoCWg6bK2EhG_ZFlzl8oRYKVpZnA&oe=6AF252E5",
+          "likes": 443,
+          "comments": 17,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 6,
+          "date": "2026-10-30T15:34:56.091Z",
+          "format": "carousel",
+          "hook": "5 tools worth adding to your stack if you’re building something:",
+          "caption": "5 tools worth adding to your stack if you’re building something:\n\nStanley: Grow your audience by turning your content into a system that helps you reach more people.\n\nClaude Code: Build apps, automate workflows, and ship projects directly from your terminal.\n\nHiggsfield: Create high-quality AI visuals and videos without expensive production equipment.\n\nPoke: Manage emails, automate everyday tasks, and get things done through a personal AI assistant.\n\nFramer: Design and launch beautiful, professional websites without writing.\n\nWhat else would you add?",
+          "url": "https://www.instagram.com/p/DfH6obBFoTf/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/875029041_18093556601693544_5441905871383092649_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gYF5E2sjUAEQ7kNvwFZtJ-p&_nc_oc=Adq4c7WidXZ7_GkhjNGm3xxB5qDWsGfXhCAg-5v4EEztcbkD4VbpPLPLrjysPtFC_2aWB3Kb12I4yqK7FBujyot8&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=kLu2yPe_9h_y_rxnZliL-g&_nc_ss=70689&oh=00_AQS55Wv-vzCaLFYqx83-LU5EndDUqTLt_zp5VgJpYI7RSA&oe=6AF25D0B",
+          "likes": 331,
+          "comments": 19,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 7,
+          "date": "2026-10-29T18:13:34.902Z",
+          "format": "image",
+          "hook": "Revenue up ∞%. Unused domains up 5.9%. At this growth rate I break even on my Claude bill around August 2028, assuming I stop buying domains, which I won’t.",
+          "caption": "Revenue up ∞%. Unused domains up 5.9%. At this growth rate I break even on my Claude bill around August 2028, assuming I stop buying domains, which I won’t.",
+          "url": "https://www.instagram.com/p/DfFn_guqtS7/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/870767757_18093434303693544_8002710968745438559_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=MERn4ltq7esQ7kNvwExd3dd&_nc_oc=Adr65q6rA-xF2YjfUW2n_LYcrT_R2_DTjgUwALPQXgo-KJrahvPeTouQQ9qBK5X_SFbPTpz2X2SkMlF7vPnJTkzE&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=kLu2yPe_9h_y_rxnZliL-g&_nc_ss=70689&oh=00_AQRgxBm7BzqNDdozdnG49KQC9RZumzVk--ZeQg6QgoqPqQ&oe=6AF23727",
+          "likes": 304,
+          "comments": 1,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 8,
+          "date": "2026-10-28T18:12:00.952Z",
+          "format": "image",
+          "hook": "Btw…if you want the tool that runs my content on autopilot, comment “STANLEY” and I’ll DM you the link.",
+          "caption": "Btw…if you want the tool that runs my content on autopilot, comment “STANLEY” and I’ll DM you the link.",
+          "url": "https://www.instagram.com/p/DfDDBKvqnCc/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/869443590_18093250562693544_4881188797733657236_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=cy7Za5whyy4Q7kNvwH1zgfy&_nc_oc=AdpHMzDXYlIx69lqb-ohWNf6avA4jd8Ccxoh5QLr6zY4PLWMQ-KAFkvNN0fKRvLRveoNOsaE4JRIwmh8AbL9nH-j&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=kLu2yPe_9h_y_rxnZliL-g&_nc_ss=70689&oh=00_AQS_rQkpZfbco6_IgFT6H1T6h7_I0my82BHwMFEb_hfuNQ&oe=6AF25719",
+          "likes": 3572,
+          "comments": 125,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 9,
+          "date": "2026-10-26T16:50:17.957Z",
+          "format": "carousel",
+          "hook": "I only cheat on Claude when I hit the usage limit.",
+          "caption": "I only cheat on Claude when I hit the usage limit.\n\nAnd even then, I spend the entire time telling the other models how Claude would’ve done it.\n\nThis is probably the most toxic relationship in my codebase 😭",
+          "url": "https://www.instagram.com/p/De9wE6GFoFr/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/866565576_18092788739693544_3075279200225054579_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3a4XYRCUH9cQ7kNvwGihDcT&_nc_oc=AdpgIF27BMIV0CEWJgffwLXC19tEOZa3A-E1JT6vSU4RaGjClZeqmKU3-m_oSKhLO4sUNByNkDaF72Ku23iqnxvI&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=kLu2yPe_9h_y_rxnZliL-g&_nc_ss=70689&oh=00_AQRh0ZEBXumFjbM10b5N16mJLnDodGiiNL1Zvi0HM8u5cA&oe=6AF24CEC",
+          "likes": 3294,
+          "comments": 58,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 10,
+          "date": "2026-10-25T15:06:36.730Z",
+          "format": "image",
+          "hook": "At this point, the only thing Claude Code can’t fix is my sleep schedule💀",
+          "caption": "At this point, the only thing Claude Code can’t fix is my sleep schedule💀",
+          "url": "https://www.instagram.com/p/De6_amwtdH5/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/865412869_18092679020693544_2493678077317271324_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uej-cd1N_rsQ7kNvwFe66ef&_nc_oc=AdoODdbgkESaFiMcrDp-EXDe5m7HfQi-zvC4iOnfb9hI6JdPh1qygnrDPZnOL4E_EQrJ4iCQLA9r0Ml0OWMV0wCL&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=kLu2yPe_9h_y_rxnZliL-g&_nc_ss=70689&oh=00_AQSxfCB5wrBOaiGuXeAV-C_RxB8pCgL8mT5UdW7uaJ-vTg&oe=6AF24EA8",
+          "likes": 2857,
+          "comments": 14,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 11,
+          "date": "2026-10-23T15:10:11.065Z",
+          "format": "carousel",
+          "hook": "5 apps that make you wonder how they’re free:",
+          "caption": "5 apps that make you wonder how they’re free:\n\nCapgo: Ship mobile app fixes without waiting for App Store reviews.\n\ntiiny.host: Turn HTML files into live websites in seconds.\n\nLingue: Turn boring screenshots into beautiful, localized app visuals.\n\nAgentsKit: Give Claude Code an entire engineering and marketing team.\n\nStanley: Your personal content coach, right on your phone (comment STANLEY if you want to take him for a spin)\n\nThe internet is full of insanely useful tools hiding in plain sight.\n\nWhich one are you trying first?",
+          "url": "https://www.instagram.com/p/De12PBQFkO_/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/861205239_18092189048693544_168522239404674569_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4Uh1-jh4-x8Q7kNvwEolcy-&_nc_oc=AdqgiAaOrREZmD8ac9HNXBN6sF_YztSyOUjmLcMrJWD5CuSGsY_VMrduue9ZCh1oPMqZMBINAiN_awh_h_-kU4Yi&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=UAlpNkawU4T5u_IYkNeexQ&_nc_ss=70689&oh=00_AQQdPQF6XWVsTaG65XQUYlf_77p6BfAxzoDJ-Za3Gig83A&oe=6AF24B66",
+          "likes": 581,
+          "comments": 12,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 12,
+          "date": "2026-10-22T18:30:01.525Z",
+          "format": "image",
+          "hook": "6 monitors. 14 Claude Code agents. 37 MCP servers. $0 MRR.",
+          "caption": "6 monitors. 14 Claude Code agents. 37 MCP servers. $0 MRR.\n\nBro has automated everything except getting a customer.\n\nMeanwhile, some guy on a 2019 MacBook Air with 86 Chrome tabs is doing $100k/month.\n\n“Just need to optimize my workflow first.” 💀",
+          "url": "https://www.instagram.com/p/DezoT0uKbA1/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/860336165_18092190068693544_2337807661301437154_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=xbgx6I9FBj0Q7kNvwE9b-X1&_nc_oc=Adrj6On2MnjCnR4Fqji4C3zSFAE0gitMppanQRZR6tmD7vDWY2gOnNVKZi5ozMSlkDwK3iJF-roQ8u8PzG7SWiah&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=kLu2yPe_9h_y_rxnZliL-g&_nc_ss=70689&oh=00_AQQ8aAH192eoQdBw_51ux19EARWtC9dN15rhXb7RrhSWWw&oe=6AF2566E",
+          "likes": 1476,
+          "comments": 19,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 13,
+          "date": "2026-10-21T13:30:55.763Z",
+          "format": "carousel",
+          "hook": "We might need a whole new language pack for vibecoders 😭",
+          "caption": "We might need a whole new language pack for vibecoders 😭",
+          "url": "https://www.instagram.com/p/DewhSTdFmSQ/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/856840619_18091792166693544_2579858146009516614_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=itt1M3dBSTAQ7kNvwGdKhuh&_nc_oc=Ado4RCJ7bi9DxTR_F6suryQW1Nvipv6awUJ2Tju3HPaM-RQPc-OimdB7XEZzo-QL0CfLzyc_ADskJmasS_qZ980C&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=UAlpNkawU4T5u_IYkNeexQ&_nc_ss=70689&oh=00_AQSaccCxIdv9Tdivk9ZaOSSm3ZG_0rkzno1yS-pxE5nlKg&oe=6AF230BD",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 14,
+          "date": "2026-10-20T04:11:02.297Z",
+          "format": "image",
+          "hook": "Comment “STANLEY” below and I’ll send you access to the exact tool I’m using to go viral over and over",
+          "caption": "Comment “STANLEY” below and I’ll send you access to the exact tool I’m using to go viral over and over",
+          "url": "https://www.instagram.com/p/Des8aqgKqr1/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/855923667_18091792505693544_2070839708516767948_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZSFSaNzLcJIQ7kNvwEpRBvE&_nc_oc=Ado3dlPuPYTZ0J1XjvCyO0cTFxpeQYQGKC8idqXTFE4hjHZmzhoY7QSMRKFJhKMbZg71cnrSz_hlJ4vzBDySBQIh&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=UAlpNkawU4T5u_IYkNeexQ&_nc_ss=70689&oh=00_AQTZ522rwjtomqP2Dy8QeO-xUS-VxBr09IOximw1bTtsWg&oe=6AF256FD",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 15,
+          "date": "2026-10-20T03:45:45.316Z",
+          "format": "image",
+          "hook": "As a kid, a band-aid fixed everything.",
+          "caption": "As a kid, a band-aid fixed everything.\n\nAs an adult, it’s a MacBook with 37 tabs open, a gym membership you use to debug your mental health, $200 in Claude credits, and a SaaS with 0 users that’s definitely about to take off.\n\nThe pain is still there, but the landing page looks insane. 🩹",
+          "url": "https://www.instagram.com/p/Des5hfFq8GW/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/856180817_18091789145693544_6377835412899256316_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Jt1ug3LmJ30Q7kNvwFcKElE&_nc_oc=AdrKAwqwWEn6ganE2eejRmFnvvPa6EgbwEzMede9of2RovFDqQ-TSTDfuxjnU7MBhF67zPlKlonqeGKNubMDpSnF&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=UAlpNkawU4T5u_IYkNeexQ&_nc_ss=70689&oh=00_AQRmyI9K3XHIE-usCxyHjQB8Z3glyG9D986ieWcjyoEOXw&oe=6AF23E9E",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 16,
+          "date": "2026-10-19T17:26:10.713Z",
+          "format": "carousel",
+          "hook": "Your iPhone can do so much more than help you rot your brain for 3 hours straight.",
+          "caption": "Your iPhone can do so much more than help you rot your brain for 3 hours straight.\n\nHere are 6 iOS apps that make screen time actually worth it:\n\n1. Kinnu\nLearn something new every day with bite-sized lessons on psychology, science, history, and pretty much anything you’re curious about.\n\n2. Are.na\nExplore interesting ideas, images, and creative rabbit holes. Like Pinterest for curious minds, without the endless algorithm.\n\n3. Matter\nSave interesting articles, newsletters, and essays in one place. Finally get around to reading all those tabs you’ve had open for months.\n\n4. NYT Games\nGive your ",
+          "url": "https://www.instagram.com/p/DerynkgH_Ry/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/856693123_18091723463693544_3094283339348036614_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hHS0i6JHe5cQ7kNvwF3OZBT&_nc_oc=AdqnK4kBWL2nKQGVMRAl2HaAAhtVujvu9pMRvI23Us29Dz0z1jBQCH74nMEeNd4n37ufI1dMuTYk1CMv2LDJDK_L&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=UAlpNkawU4T5u_IYkNeexQ&_nc_ss=70689&oh=00_AQT5emcrytu7e8S8boZXyKYhbwuMBUePVrXVVcHaqrYnXQ&oe=6AF24A7C",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "QUESTS"
+          ]
+        },
+        {
+          "n": 17,
+          "date": "2026-10-18T09:50:39.124Z",
+          "format": "carousel",
+          "hook": "I’ve tried way too many AI agents, and most of them are just expensive ways to do things I could already do.",
+          "caption": "I’ve tried way too many AI agents, and most of them are just expensive ways to do things I could already do.\n\nSo I ranked 6 popular AI agents based on how useful they actually are.\n\nAnd there’s only ONE I’d happily pay for 😉",
+          "url": "https://www.instagram.com/p/DeoZsUdllVz/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/850269460_18091171094693544_5848704241933996399_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FGhfXV9VI8MQ7kNvwEwMoeB&_nc_oc=Adoq-vbA-m0uSoXmkuo7EZyYYMoGN5Pyb8iDP96mdAyx9HRho8xbu97wv7VJ_mzdTg93zm8_vFMvd_tRBf7XRqaq&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=UAlpNkawU4T5u_IYkNeexQ&_nc_ss=70689&oh=00_AQTY04SJmc5S4CTeK0t9wgdybBPTykNu6ED9DaNtujI6aw&oe=6AF22657",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 18,
+          "date": "2026-10-16T15:15:32.297Z",
+          "format": "carousel",
+          "hook": "we’re all out here paying $20/month for apps that solve problems the yellow Notes app solved 10 years ago lol",
+          "caption": "we’re all out here paying $20/month for apps that solve problems the yellow Notes app solved 10 years ago lol\n\nnow don’t get me wrong, I LOVE discovering new tools.\n\nbut some of the most underrated apps are the ones you already have.",
+          "url": "https://www.instagram.com/p/Dej1SG4FqDi/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/848570139_18091167215693544_1702439824970272421_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DATk8LlqcKkQ7kNvwFRzn6f&_nc_oc=AdqY9_c4PvIaXwQwubs4_RB7L_elJ96Rc2jRybULRC_hOeVJrCnxnei0LCK6CHDh-_auajOSuM5dxYAUUon_A7zh&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=UAlpNkawU4T5u_IYkNeexQ&_nc_ss=70689&oh=00_AQQ1IUHte4oAJHLyExvFowZbLZNIKMJ06xtlR-jU55uPZA&oe=6AF25772",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 19,
+          "date": "2026-10-16T11:28:13.229Z",
+          "format": "image",
+          "hook": "Bro got a stripe notification and almost cried. Turns out it was his Claude subscription 🥲",
+          "caption": "Bro got a stripe notification and almost cried. Turns out it was his Claude subscription 🥲",
+          "url": "https://www.instagram.com/p/DejbRLqKJf0/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/849697551_18091171514693544_4167894782551241464_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Mm7MZ5i7oh0Q7kNvwFwoAE_&_nc_oc=AdrDsMAuadXbdMkG6dH2zJpdsnpxGUzHRxssQ0KYCwo-RlBGofVxhjciWdpSDKIH15gwqAIUzwnWo5lCZBC1ilHe&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=UAlpNkawU4T5u_IYkNeexQ&_nc_ss=70689&oh=00_AQRzR4D0H1VbyU29YtAG5hC9c0LSRORRds31NGPEPvUrBQ&oe=6AF25176",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 20,
+          "date": "2026-10-15T19:29:01.515Z",
+          "format": "image",
+          "hook": "the only thing recurring right now is my Claude subscription 😂",
+          "caption": "the only thing recurring right now is my Claude subscription 😂",
+          "url": "https://www.instagram.com/p/Dehtf05KPCJ/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/847952973_18091080122693544_4190390478390015569_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HdlFxSm0uKsQ7kNvwF9x5ra&_nc_oc=AdrOLHcFvFePim2x1BlMTSYWneyTibA0czWcwFEUYKWwmHRRhZTwlfENgSs-8l_S679JD-x_O9f-6JAbumCtWTVC&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=UAlpNkawU4T5u_IYkNeexQ&_nc_ss=70689&oh=00_AQS5W03V3QiWVWDNgUZxptaHwolBjijsYo6iXZjoPEmSHA&oe=6AF249FA",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 21,
+          "date": "2026-10-14T19:00:33.839Z",
+          "format": "image",
+          "hook": "humanity spent 4.5 billion years evolving just so we could ask Claude to fix one more bug at 3am 😭",
+          "caption": "humanity spent 4.5 billion years evolving just so we could ask Claude to fix one more bug at 3am 😭",
+          "url": "https://www.instagram.com/p/DefFcfrKbA5/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/847679780_18090926120693544_6049844275087673650_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-GO9lOyazJ4Q7kNvwHkgWJ5&_nc_oc=AdoRNghoyjiyR0ZVISeK5NucFDJCZgdpHuGnn7iHksEpr22nvXFuI5Zt7OHp-PhFLmPuvSiTYLIUs5qW15QIwyi0&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=UAlpNkawU4T5u_IYkNeexQ&_nc_ss=70689&oh=00_AQThwupqAsQDYVI5D7QeH7NPbxsdMnV1xVeMOoVMcdvycw&oe=6AF23AA0",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 22,
+          "date": "2026-10-13T18:33:07.997Z",
+          "format": "carousel",
+          "hook": "I think we’ve gotten way too comfortable with having our brains stimulated 24/7 lol.",
+          "caption": "I think we’ve gotten way too comfortable with having our brains stimulated 24/7 lol.\n\nFirst thing in the morning? Check the phone.\n\nWorking on something? 17 tabs open, Twitter in the background, YouTube playing while I wait for Claude to finish thinking.\n\nGoing for a walk? Better put on a podcast so I’m not wasting those 20 minutes.\n\nIt’s funny because half the time I don’t even want to consume any of this stuff. It’s just become the default.\n\nI’ve been trying to get better at catching myself doing this lately.\n\nLeaving my phone alone for the first 30 minutes of the day. Going outside without ",
+          "url": "https://www.instagram.com/p/DecdgtiFqs3/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/846754442_18090773714693544_8034261386696287708_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=O_obAagUlYwQ7kNvwFw1xzt&_nc_oc=AdpcoKEW1yjqOld_NG-mFFcMxk__ZLmHYaRS-r_tybxM2M25HJ0iVOkw06BZmSQQ9YvYb7-1N7NqLi-MdTY9b6_L&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=UAlpNkawU4T5u_IYkNeexQ&_nc_ss=70689&oh=00_AQSTv4gc4qkydZA1UC9qZYbDBvB0jA6i46ws0ISv8ftPpg&oe=6AF25230",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "QUESTS"
+          ]
+        },
+        {
+          "n": 23,
+          "date": "2026-10-12T10:20:26.345Z",
+          "format": "carousel",
+          "hook": "It really be like that 😂",
+          "caption": "It really be like that 😂",
+          "url": "https://www.instagram.com/p/DeZAVPIFvnG/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/843974272_18090553922693544_1840979241294576486_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fTNv7M6BRn4Q7kNvwG6SC24&_nc_oc=AdqBehW-u4YWB5tMKWD4xwGgB5MAb4HgunUQBN_sOHWJrVM3rPDBUQrzdnlcRKbMKgQGMp-4DjvasPwEs-U_HeGd&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=UAlpNkawU4T5u_IYkNeexQ&_nc_ss=70689&oh=00_AQQzPUhgDX5ZzLZg2lQ9Vv1cBjeBBFw9GyNGdC8SXajqzg&oe=6AF24DA2",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 24,
+          "date": "2026-10-11T17:19:42.669Z",
+          "format": "image",
+          "hook": "asked Cursor to move a button 2px and now the entire app is broken 💀",
+          "caption": "asked Cursor to move a button 2px and now the entire app is broken 💀",
+          "url": "https://www.instagram.com/p/DeXLhM6KLi9/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/844758094_18090461207693544_6537846410092639744_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=MjSQPY8r0RkQ7kNvwEuxel3&_nc_oc=AdrIUOb9wtmQ3hId389wR00iSXbFt9IwQ-njjok9c3vc77R1La1xdfBL5-2Xq6x0iljiC1JFafE-wkBa2yOYPumx&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=FFK6yCuhPdKSfs-QNNwjBA&_nc_ss=70580&oh=00_AQSAZa42iOaPen0bTSON9NxsjoMdtLzoqrGUHqij57crTw&oe=6AF23D63",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 25,
+          "date": "2026-10-10T19:22:17.240Z",
+          "format": "carousel",
+          "hook": "I swear finding a genuinely good app these days feels harder than it should be lol.",
+          "caption": "I swear finding a genuinely good app these days feels harder than it should be lol.\n\nMost of them either want you to spend more time on your phone or pay $9.99/month for something you’ll forget about in a week.\n\nBut every now and then I come across something that’s actually worth keeping around.\n\nSo I put together 5 apps I’ve been liking lately.\n\nSome are useful, some are just really well made, and one literally makes listening to music feel 10x better.\n\nCurious, what’s one underrated app you think more people should know about?",
+          "url": "https://www.instagram.com/p/DeU0wGfloys/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/843299826_18090316331693544_3855285647490035816_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vS-g1NLrk90Q7kNvwHfFe3f&_nc_oc=AdotJMOE7T_f5d6C-MpkzmSYqFUlDGsxPdgrhEI5BoUuTljiJORo3Wz71CnGDTDypmqOfsjOU3_I1A2vbzxNete-&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=FFK6yCuhPdKSfs-QNNwjBA&_nc_ss=70580&oh=00_AQRK-HVXM9ywXBx9OqWSu8dOwrHjRYEDtQTfL0S3QFhjZg&oe=6AF247BE",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 26,
+          "date": "2026-10-09T14:07:52.139Z",
+          "format": "image",
+          "hook": "The red pill is fun until you realize your boss is now yourself and he has absolutely no respect for working hours lol.",
+          "caption": "The red pill is fun until you realize your boss is now yourself and he has absolutely no respect for working hours lol.\n\nStill choosing red every single time.\n\nWhich pill are you taking? 💊\n\nP.S. Comment “STANLEY” and I’ll send you the last tool.",
+          "url": "https://www.instagram.com/p/DeRr-W5Kvtv/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/840600376_18090125360693544_7049857365481163343_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=c3NLHBpVj1kQ7kNvwHxCQwM&_nc_oc=Adq40_E7G_FkoAdKlwXMDTW563JRuy9Y5nVSWInNpxC_wFBHAIgqhD5xftkevukh-MvOwxasbKcDh_DFgJbk8JUA&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=FFK6yCuhPdKSfs-QNNwjBA&_nc_ss=70580&oh=00_AQSaMFSLtpgufMLVQ43zupRQsZ6DZ4CFDc2CZ2_RpLmj4g&oe=6AF23662",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 27,
+          "date": "2026-10-08T15:18:20.619Z",
+          "format": "carousel",
+          "hook": "I have way too many apps on my Mac for someone who’s supposedly trying to simplify his life lol.",
+          "caption": "I have way too many apps on my Mac for someone who’s supposedly trying to simplify his life lol.\n\nBut these are the ones I keep coming back to.\n\nSome help me build stuff, some keep the business running, and a few are probably responsible for half my screen time.\n\nCurious what everyone else is using though.\n\nWhat’s one app on your Mac you genuinely couldn’t live without?",
+          "url": "https://www.instagram.com/p/DePPPp5FgMh/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/841736079_18089983838693544_4582975253691895220_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GrX_RTaqRNUQ7kNvwEBkZOP&_nc_oc=AdrDHeBucBv5Ub-Xtlkx0HbRU_9MZHlkYz84qls8Z5Asvur7WKmsYeXUmOjJREAYM4cRWn8XsWugZe4bHoQ0af36&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=FFK6yCuhPdKSfs-QNNwjBA&_nc_ss=70580&oh=00_AQTLWoUt-ZPII5aH4-1bTfLOEExVyn4J1FHYQfpE-elRcQ&oe=6AF24167",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 28,
+          "date": "2026-10-07T21:35:14.396Z",
+          "format": "image",
+          "hook": "which one are you picking?",
+          "caption": "which one are you picking?",
+          "url": "https://www.instagram.com/p/DeNVlQBqKah/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/840287473_18089891438693544_8984444098991340359_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=s0e0QY13GzwQ7kNvwGcAjzo&_nc_oc=AdqTwVnZ5-VFdgngxNrnLTXEF3OUOWsfmY_RG5ZpRW-zn7O5qcLueWyEnnW15A2sAMIBFj1WggLixd6tmdhdanpt&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=FFK6yCuhPdKSfs-QNNwjBA&_nc_ss=70580&oh=00_AQRT2e5BDrBusTDrUOnK9c6aQPGAEFwgLQyv4zf2g8409Q&oe=6AF253F6",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 29,
+          "date": "2026-10-06T15:35:21.325Z",
+          "format": "carousel",
+          "hook": "I’ve been trying to simplify the way I run my life lately.",
+          "caption": "I’ve been trying to simplify the way I run my life lately.\n\nMostly because whenever I don’t have a few basic rules to fall back on, everything gets weirdly chaotic.\n\nI’ll spend too much time online, overthink what to work on, forget to train, consume more than I create, then somehow feel busy the entire day lol.\n\nSo I made this.\n\nA tiny operating system for the stuff I actually care about.\n\nWhat I should do every day.\n\nWhat only needs attention once a week.\n\nAnd what I should check once a month so I don’t wake up six months later wondering why nothing moved.\n\nFeel free to steal whatever is use",
+          "url": "https://www.instagram.com/p/DeKHmgKFkj4/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/838804403_18089651612693544_2782021896656937706_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fVkqWuNg1kIQ7kNvwGfnZW7&_nc_oc=AdrC2BW5cD7SHNc4kNA1_N6sYSq18MFESubBkYKDrTqmyl8GFW0hNfuTyPnNhZg12xB40O9_jkQKzvzOiKKZnUXP&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=FFK6yCuhPdKSfs-QNNwjBA&_nc_ss=70580&oh=00_AQTbULtWAPBxViZLG_-GZ-9-H_FGN2baFuWjMtF_1Wnm1A&oe=6AF23D3C",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "QUESTS"
+          ]
+        },
+        {
+          "n": 30,
+          "date": "2026-10-05T18:19:43.043Z",
+          "format": "carousel",
+          "hook": "Half the battle with tools is just knowing which one to open when your brain is fried lol.",
+          "caption": "Half the battle with tools is just knowing which one to open when your brain is fried lol.\n\nSave this for the next time you have 14 apps open and somehow still don’t know where to start.\n\nWhat’s the one tool here you use every day?",
+          "url": "https://www.instagram.com/p/DeH1nc1FpxM/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/839125882_18089590331693544_4721889834054647226_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=B190mSDW4q8Q7kNvwFg_5Ap&_nc_oc=AdrdkYtenTmZQzh80tlfGZA7s8aJkG6KIpPQuSi2GlzP8aogtN3RnjjnYVFda_-rvMKi_ZMmXBTJndZPDNMyqU7w&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=FFK6yCuhPdKSfs-QNNwjBA&_nc_ss=70580&oh=00_AQSHm7XlIjKH6wk04jGTSJOzrFvieExUolKtNtijxYm-fg&oe=6AF23683",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 31,
+          "date": "2026-10-04T15:05:09.000Z",
+          "format": "carousel",
+          "hook": "If your business doubles, does your life get better too?",
+          "caption": "If your business doubles, does your life get better too?\n\nBecause a lot of business models look great when they’re small.\n\nA few clients, some decent revenue, content doing numbers.\n\nThen you grow and suddenly there’s more custom work, more things to manage, more pressure to keep feeding the machine and somehow less freedom than before.\n\nThat’s the part I care about now.\n\nI want to build in a way where growth actually makes the business easier to own. Where revenue repeats. Where the audience is mine. Where the offer doesn’t need to be rebuilt every time someone buys. Where the work I do this ",
+          "url": "https://www.instagram.com/p/DeE6jhXlseq/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/833868852_18089374073693544_3414873013933461680_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=xzS-SgNQXvMQ7kNvwHg8LPC&_nc_oc=AdogUt8Qfd50cR-zv-4zXmtvXAGEvHdc59hWCG3UT0bAK3aoT2g-5UKWTC-OPvvXG2Fi_qHoD0RjtPeBpBOcnzM9&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=FFK6yCuhPdKSfs-QNNwjBA&_nc_ss=70580&oh=00_AQTuE5yZHCDWCpO1TmWUgS5Xe7bEk323SUyuj23sMnmMCw&oe=6AF23372",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 32,
+          "date": "2026-10-03T18:33:33.179Z",
+          "format": "carousel",
+          "hook": "I swear half the reason my brain feels cooked sometimes is just because I’ve been online for way too long without even realizing it.",
+          "caption": "I swear half the reason my brain feels cooked sometimes is just because I’ve been online for way too long without even realizing it.\n\nI’ll open my laptop to work, somehow end up with 20 tabs open, check Twitter while something loads, reply to a few messages, watch a reel someone sent me, go back to work, forget what I was doing, then repeat that for the next three hours and wonder why I can’t focus anymore lol.\n\nAt that point I usually just need to get off the internet for a bit.\n\nHow do you know when your brain is officially cooked?",
+          "url": "https://www.instagram.com/p/DeCtnCRFqKd/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/831905919_18089292800693544_5122018030269600774_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=pGy1S8bN9nwQ7kNvwEhAf5o&_nc_oc=Adrs3mJSapmNu2sNmzWrHg-vqjhwJOqScj6PcnR7UOybaOGHjyCoMJLUtxsb6kaNSZqCmzVugey4EM-1D0CkBYw6&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=FFK6yCuhPdKSfs-QNNwjBA&_nc_ss=70580&oh=00_AQQyukZ2W13-1mA-5OOOF_2yxNIvqk-xy-1XkafUj3B9Zw&oe=6AF24219",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 33,
+          "date": "2026-10-02T17:56:50.271Z",
+          "format": "image",
+          "hook": "me asking Claude to fix the bug Claude created while fixing the bug Claude created 😭",
+          "caption": "me asking Claude to fix the bug Claude created while fixing the bug Claude created 😭",
+          "url": "https://www.instagram.com/p/DeAEnQDKw-2/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/832589350_18089138567693544_4652596497832596497_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GehniNtz4tYQ7kNvwETzk1e&_nc_oc=AdoJuVUdzA86PDyr3nmbYJfpPtG0l_wJG83UaIAbetw3deJat-FKcCFB4AaZe9RYzm1aH12EirjtLo6fM7SksD7Y&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=FFK6yCuhPdKSfs-QNNwjBA&_nc_ss=70580&oh=00_AQSb3wqLEYYIKnCewYFSuG6b6zmMF9hj896-cdd8Rc1IoQ&oe=6AF224F2",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 34,
+          "date": "2026-10-02T01:45:13.292Z",
+          "format": "carousel",
+          "hook": "I think one of the easiest traps in building online is spending your best hours on things that make you feel like a founder.",
+          "caption": "I think one of the easiest traps in building online is spending your best hours on things that make you feel like a founder.\n\nA new domain feels official. A cleaner logo makes the whole thing look more serious. Finding a better AI tool gives you the feeling that you’ve upgraded the business.\n\nNone of that is automatically bad. It just becomes a problem when it keeps pushing the real work to tomorrow.\n\nAt some point you have to put something in front of people, let them react to it, then decide what deserves your attention next.\n\nThat’s the kind of stuff I share in Side Quests every week.\n\n30,0",
+          "url": "https://www.instagram.com/p/Dd-Va65ljjN/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/829686718_18088962770693544_3605378343903481589_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=UlF7YvC-vX0Q7kNvwEZNg2M&_nc_oc=Ado2CzLcZu7uxBOL8x-emp-0YWwUjvZU9oVwI3V5GQ6fvtBywT5SQFlWS3gWbC1zeFsdZaG4LRBcerCwBIefBaCA&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=FFK6yCuhPdKSfs-QNNwjBA&_nc_ss=70580&oh=00_AQTyvMoS6ZbjIj-ORvMQB3TU8RS0ELxOOLbLyhR20N9g5A&oe=6AF23A61",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 35,
+          "date": "2026-10-01T13:55:21.654Z",
+          "format": "image",
+          "hook": "Meet the team behind every “we’ll get back to you shortly.”",
+          "caption": "Meet the team behind every “we’ll get back to you shortly.”",
+          "url": "https://www.instagram.com/p/Dd9ELvuqIEF/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/831154675_18088961603693544_8309603216994599962_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=tDpyJ6O2T4oQ7kNvwGkxNMW&_nc_oc=AdoNHj6B6pFu7p0xG3oyQNzWF8VmjaUAgqYfjnAlGTKG0Ht22jJQ_FfmXdQ7rs9Nmj7H41njU20FXXBJ25W0SNdV&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=FFK6yCuhPdKSfs-QNNwjBA&_nc_ss=70580&oh=00_AQQgUHICkYww_gOL0AenWZa5uIDzOXB8B8bkH1Mnisz3IQ&oe=6AF24A4B",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 36,
+          "date": "2026-09-29T18:25:12.846Z",
+          "format": "carousel",
+          "hook": "I already spend half my life finding random apps on the internet and posting the ones I think are cool, so I figured I should probably make this official lol",
+          "caption": "I already spend half my life finding random apps on the internet and posting the ones I think are cool, so I figured I should probably make this official lol\n\nI’m opening a few sponsor spots for apps, tools and products that actually make sense for this account.\n\nIf you’re building something you genuinely think I’d use, or something my audience would have way too much fun with, comment SPONSOR and I’ll send you the details.\n\nAnd please don’t make me promote the 847th AI meeting notes app 😭",
+          "url": "https://www.instagram.com/p/Dd4ZedaluGc/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/827208397_18088722236693544_1598524718737061702_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OjPYFWl2MZMQ7kNvwH1bIU-&_nc_oc=Adpv1ZbtzCSIB4eTVeBDE-edHYsdSw2QD7hT3GDBOX9B-fZ-K7rtUi22GRvIlz8pn_P4Gz1v5Y3X6sKHX1g8E4zY&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=98-Q5p4vQoxpv6c_ploJCw&_nc_ss=70580&oh=00_AQSGFq2nsiW0V28aYEKj4UEqANtqG5FEN0mJstup_ZSWEA&oe=6AF23C14",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "SPONSOR"
+          ]
+        },
+        {
+          "n": 37,
+          "date": "2026-09-27T17:35:39.996Z",
+          "format": "carousel",
+          "hook": "I’ve realised a lot of my life gets better or worse based on what I keep around me.",
+          "caption": "I’ve realised a lot of my life gets better or worse based on what I keep around me.\n\nNot in some dramatic “delete every app and wake up at 5am” way. More like noticing which things leave me feeling better an hour later, and which ones somehow make the rest of the day harder.\n\nSome purchases save me time. Others are just dopamine with a receipt.\n\nSome apps help me think. Others make me forget what I was supposed to be doing.\n\nSame goes for food, sleep, habits, even the people I talk to.\n\nI think the useful question is just:\n\nAfter this, am I better off than I was before?\n\nBecause most of the st",
+          "url": "https://www.instagram.com/p/DdzKN0Bn_hw/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/828924728_18088401932693544_41940136572797126_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DnqKfiCS2ToQ7kNvwHA5MTO&_nc_oc=AdqP99XJO-tebTdqIxehmBmwlAv3nrjNJ08169ZvBFExsaVAh71F03g7posfIl6PYsLKx2YhxGce7mUunOl4TYro&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=98-Q5p4vQoxpv6c_ploJCw&_nc_ss=70580&oh=00_AQTSZ6AmFhk0B7xPlhUh933d9yGgYX4if9HZ3CfwPAwbQA&oe=6AF25882",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 38,
+          "date": "2026-09-26T19:11:33.537Z",
+          "format": "image",
+          "hook": "One day Forbes will call and I’ll miss it because I’m fixing some random shit.",
+          "caption": "One day Forbes will call and I’ll miss it because I’m fixing some random shit.\n\nUntil then, I’m documenting all the random shit that happens on the way there.\n\nComment QUESTS and I’ll send you the weekly notes from the chaos.",
+          "url": "https://www.instagram.com/p/DdwwZRkTnqU/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/825323469_18088293137693544_7631470820935370363_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=jWYV2xWju64Q7kNvwHxzkyJ&_nc_oc=AdppOjHczUs-mrf_0qui0c9a8RcX0Sz9xA4pOew-G1EY9-nds5VTkuXQGA4yWPtrk9BwhlhoSyhsiQfQVgoFCxOh&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=98-Q5p4vQoxpv6c_ploJCw&_nc_ss=70580&oh=00_AQRcaykhxsgoMHRnLucUyb03o5KOcXUSQBX1ZPlCDMY5QQ&oe=6AF238B5",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "QUESTS"
+          ]
+        },
+        {
+          "n": 39,
+          "date": "2026-09-25T19:11:02.426Z",
+          "format": "carousel",
+          "hook": "My plans are actually pretty simple.",
+          "caption": "My plans are actually pretty simple.\n\nI want to build things I’m proud of, drink way too much coffee, make enough money to fund increasingly stupid ideas, and lift heavy enough that sitting at a laptop all day doesn’t completely ruin me.\n\nThat’s pretty much the operating system right now.\n\nI don’t really have some perfectly mapped out 10 year plan. Most of the time I just follow whatever feels interesting enough to obsess over for a while and see where it takes me.\n\nSometimes that ends up becoming a product. Other times I’ll spend an embarrassing amount of time tweaking something nobody else w",
+          "url": "https://www.instagram.com/p/DduLimglgf7/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/825276570_18088138592693544_4575883341239704890_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Qa3pd1OJYVUQ7kNvwGFg7nM&_nc_oc=AdqJjsCrA4ek3YXYLG-HutvGNgui5p7ZHYiBW6onPXmvIwplXggujhnIxMJ6s8uw92zopNy8OJV52bw8Lcv9icDN&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=98-Q5p4vQoxpv6c_ploJCw&_nc_ss=70580&oh=00_AQRkWyZwgXcS_hsy_dkmHVIn7sgcpMO2F7mElT4SjmG8Ww&oe=6AF245EC",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 40,
+          "date": "2026-09-24T19:37:42.378Z",
+          "format": "image",
+          "hook": "I laughed at the iPhone Duo price, then remembered my Anthropic bill 😭",
+          "caption": "I laughed at the iPhone Duo price, then remembered my Anthropic bill 😭",
+          "url": "https://www.instagram.com/p/DdrpzCIq0nu/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/820076546_18087991373693544_995090915326208939_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ELaqej0SCDgQ7kNvwERIyAK&_nc_oc=AdpCMbIuw-4dSJZAFDWGpoWu9597sUBoEzYpB2l_WNquYTaBaWm4kTRK8QqA-BC0tGW56lmHX8OBHVk_5UJuYvqM&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=98-Q5p4vQoxpv6c_ploJCw&_nc_ss=70580&oh=00_AQSRTQquN6syTshUZRa7MvfkQi18yASfhtnScQAL5hCLug&oe=6AF25729",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 41,
+          "date": "2026-09-23T19:01:20.274Z",
+          "format": "carousel",
+          "hook": "At some point in your twenties, you start noticing that everyone seems to be playing a different game.",
+          "caption": "At some point in your twenties, you start noticing that everyone seems to be playing a different game.\n\nFriends start talking about mortgages, weddings, kids, promotions and pensions.\n\nMeanwhile, I can spend an embarrassing amount of time thinking about a landing page, a product idea, or whether changing three words in a headline will make more strangers click a button.\n\nThat is one of the strangest parts about building things online.\n\nYour milestones start to look different.\n\nYou remember your first customer, the first month something made money without much input, the idea you almost ignored",
+          "url": "https://www.instagram.com/p/DdpA1yclgzO/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/820409214_18087837959693544_1985761681881798369_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_5yEldBTUncQ7kNvwH_QZUc&_nc_oc=AdrOP7TqKpFvX6y1ftwlUH2IUlflRvevG4G4lYlQjD3n0RgIPJeu4a62qza6WY8ff2BpKSi3Lyv9hjfaR5bRcyfs&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=98-Q5p4vQoxpv6c_ploJCw&_nc_ss=70580&oh=00_AQQ_q7bCm8kGvJuuP0BXjVDrkvRzIzfJ0aW9KHHwXfcA2Q&oe=6AF25478",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 42,
+          "date": "2026-09-22T19:58:24.877Z",
+          "format": "carousel",
+          "hook": "Would you rather fail at something you chose, or succeed at something you never wanted?",
+          "caption": "Would you rather fail at something you chose, or succeed at something you never wanted?",
+          "url": "https://www.instagram.com/p/Ddmik9KFjIq/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/818583957_18087704786693544_5471064541464487401_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gYEaSVaU0hoQ7kNvwGQDejG&_nc_oc=AdrhC71sRoxdYEIXCdlfGJ37Z9Z-C_TDF15RDUC2AI8tlRTA8a85omeKMczO9OwY-la9s0DSoAvYE071Uo-NuLrO&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=98-Q5p4vQoxpv6c_ploJCw&_nc_ss=70580&oh=00_AQTW6alHgqzS5X5bopnxTDaeUuG-6sGqe8jIpNxXLR9g_A&oe=6AF23EDD",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 43,
+          "date": "2026-09-21T17:20:14.397Z",
+          "format": "carousel",
+          "hook": "Are you building or just researching how to build?",
+          "caption": "Are you building or just researching how to build?",
+          "url": "https://www.instagram.com/p/DdjrrkyFvmh/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/800935149_18087545363693544_8530234475369655812_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JrQfG3Zs_rEQ7kNvwGyT0wy&_nc_oc=AdrU1dz8tH6xDoEHf5tAOEsSqDdOGp4jGK6Br0ptkqNZXZHs506zLHGw9Dfi_zRdqC-hHWTkFUwet1sCs7rm22gI&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=98-Q5p4vQoxpv6c_ploJCw&_nc_ss=70580&oh=00_AQTvJySto0rp1JX1lmPxaVvK-p3-qLzqOvQvN-Rj9qX_1Q&oe=6AF22D45",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 44,
+          "date": "2026-09-20T16:46:20.735Z",
+          "format": "carousel",
+          "hook": "So…blue pill or red pill? Drop your choice in the comments 👇",
+          "caption": "So…blue pill or red pill? Drop your choice in the comments 👇",
+          "url": "https://www.instagram.com/p/DdhDAczFgcD/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/809226222_18087400922693544_4109190748520850558_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=K4Nfg7lqWokQ7kNvwFvPM-y&_nc_oc=AdqYHqdDVXuDaPZwDldjswKW4qXjAwzJK6DdKfRmzqFY-d553jpWw6gAWSJFrAcTFhs_LSVjqrGRO9vGwRH_F9gj&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=98-Q5p4vQoxpv6c_ploJCw&_nc_ss=70580&oh=00_AQQpky0-TT3MF9kjQ63WMQWe0J9et7CY47sHDJ2Rpbiabg&oe=6AF230A2",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 45,
+          "date": "2026-09-19T17:30:01.922Z",
+          "format": "carousel",
+          "hook": "These are 7 tools I actually use every single day:",
+          "caption": "These are 7 tools I actually use every single day:\n\nClaude Code: helps me build, debug, and ship faster without doing every part manually\n\nNotion: keeps my notes, docs, projects, and systems in one place\n\nChatGPT: my go-to for research, ideas, writing, and thinking through problems\n\nHiggsfield: where I make cinematic AI visuals, images, and clips\n\nStanley: an AI head of content that helps with ideas, writing, and what to post next\n\nSuperDevPro: gives me 50+ browser tools for inspecting, testing, and editing websites\n\nGymLab: builds my workouts and guides each session based on my goals\n\nWhich o",
+          "url": "https://www.instagram.com/p/DdejNi0lu4H/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/817651150_18087237704693544_9008931550016070746_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=twNDAJdU26IQ7kNvwFkYU54&_nc_oc=AdpqltW1xvnU7YZOqfKu-7aJKpCXgkyfj9ESf3eMj2DhReuQbIzU20aD3PMJNaem6u5ImiDvBtFqedoFaPlhi5LJ&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=98-Q5p4vQoxpv6c_ploJCw&_nc_ss=70580&oh=00_AQQO2rC7tTnSOi-u7yC9QICWYdZbi6JjJBr0IyS7-oRmrA&oe=6AF24A05",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 46,
+          "date": "2026-09-18T18:03:41.656Z",
+          "format": "image",
+          "hook": "Imagine needing a 4-step funnel just to leave the bed ☠️",
+          "caption": "Imagine needing a 4-step funnel just to leave the bed ☠️",
+          "url": "https://www.instagram.com/p/DdcCRN_q_we/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/817390797_18087106274693544_5496052225326981931_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=dxO73uvOScMQ7kNvwEWUybD&_nc_oc=AdquBWnEXSiN2jCYvfoSk5NIbjXKDgkEj5rnFOz6-WA_YKv5tIrUfMuZKljo02q5QjVfnzrXbuJlbg8s7K6gWUBy&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=98-Q5p4vQoxpv6c_ploJCw&_nc_ss=70580&oh=00_AQSyeMm0x4dAsgoY-N5rG8bSFVUZRjfdMNfHI7xhl8WmDA&oe=6AF2486A",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 47,
+          "date": "2026-09-17T17:31:54.831Z",
+          "format": "image",
+          "hook": "A simple day as a solo builder.",
+          "caption": "A simple day as a solo builder.",
+          "url": "https://www.instagram.com/p/DdZZ1k7Kmgr/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/813939641_18086952740693544_3106435826941349812_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=EwYn8cfE5sUQ7kNvwG2fkXd&_nc_oc=AdoeGWpeB_K0yKJ8m0Cixp1bLExM7YZODilyMXiIZgRdQ8cqZOEzk4AYAuDQRpumz6APykoJzHK_oXvhx2_d61NN&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=98-Q5p4vQoxpv6c_ploJCw&_nc_ss=70580&oh=00_AQQprlqk6CI9zyFJQXKu_EVfHT5XPPUiBbFJSumaAzz6Ng&oe=6AF2260D",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 48,
+          "date": "2026-09-16T18:04:39.212Z",
+          "format": "image",
+          "hook": "men will experience love, success, marriage, children, and still say “you don’t understand bro, Claude Code changed my life”",
+          "caption": "men will experience love, success, marriage, children, and still say “you don’t understand bro, Claude Code changed my life”",
+          "url": "https://www.instagram.com/p/DdW4yfpqIo6/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/812991251_18086812709693544_4277143467145947806_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6Xxdw94lheAQ7kNvwFkPuuw&_nc_oc=Adpd4mbendKuvOxrFavLZXoQ_Loq65baDUfe-LYPoWQlYE1i8CN_9QaRVAzWUwhNTWpoetxOi3FFq-pgobDskI6w&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=gEiug6RZ51SpS5fUQSpXeQ&_nc_ss=70689&oh=00_AQQ7K7iuhxmonc0iHnLuBQOv5KwSZHyICqj8RVvXBeNejw&oe=6AF231C0",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 49,
+          "date": "2026-09-15T18:51:29.629Z",
+          "format": "carousel",
+          "hook": "Paid ads are the most expensive way to find out nobody wants your product.",
+          "caption": "Paid ads are the most expensive way to find out nobody wants your product.\n\nHere are 4 free places to launch and get your first customers:\n\nibuildinpublic. Share your progress with other founders before you have anything to sell.\n\nMicro Launch. Your launch stays live for a full month, so a small product gets time to pick up votes and sales.\n\nJust Hunt. Built for indie hackers, and every listing gets a dofollow backlink.\n\nStartupbase. Your product keeps showing up in rankings and the newsletter long after launch day.\n\nSave this for your next launch and send it to a founder who’s about to throw ",
+          "url": "https://www.instagram.com/p/DdUZWsCFmWm/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/811616509_18086672333693544_7383649128168338557_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=s5yULT3r3GgQ7kNvwECllNw&_nc_oc=Adoges69puLpsa7Uoe-s_fZQ9ESmaBZUhW0ufeZ9yKjWmR3gVoGvDoJ_0AQlZcD0OjpX3InVLjXUWdHjHX7-DYBY&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=gEiug6RZ51SpS5fUQSpXeQ&_nc_ss=70689&oh=00_AQSDQ9-y1qV1eUVJ20DBtwx_VqsfcT-WA_whFVW0d4i2hg&oe=6AF25900",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 50,
+          "date": "2026-09-14T17:24:20.990Z",
+          "format": "image",
+          "hook": "Founder cosplay starter pack ☠️",
+          "caption": "Founder cosplay starter pack ☠️",
+          "url": "https://www.instagram.com/p/DdRqljSq0Jp/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/810962174_18086517407693544_63352141922159862_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=O3Y7LLW7WfwQ7kNvwG0gkp7&_nc_oc=AdpIoZr_lMk0FPdKBR700fJDQCWuf7s5ID1GZ04eUTMhH51JYvYPBt293bGM_wZUVwTDswPiTiHeUQ0cw0u5AKKC&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=gEiug6RZ51SpS5fUQSpXeQ&_nc_ss=70689&oh=00_AQQujbzHTMUOk08WJZH1c7e0HTDbNjwo59HGT8UgS8fydg&oe=6AF23D9B",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 51,
+          "date": "2026-09-13T17:36:02.228Z",
+          "format": "carousel",
+          "hook": "Comment “AGI” and I’ll DM you the link to the full essay for free.",
+          "caption": "Comment “AGI” and I’ll DM you the link to the full essay for free.",
+          "url": "https://www.instagram.com/p/DdPHIRtluoJ/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/809209103_18086362379693544_7039522378031966608_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Szijog9h0_wQ7kNvwG-zgGv&_nc_oc=AdqKKKP74gwOEE0uiHZDq1-FQe9h0zbwuq19TQVKNfG_0xuZbj3mzq5oA5fJBK-BSbq6vZU4kvZcc6Pr7_kPcsEM&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=gEiug6RZ51SpS5fUQSpXeQ&_nc_ss=70689&oh=00_AQQLnZyHk-odR56DHGE3h2Rj5wW2fiPJd9wLVSFlb9FEag&oe=6AF250E8",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "AGI"
+          ]
+        },
+        {
+          "n": 52,
+          "date": "2026-09-12T16:30:20.954Z",
+          "format": "carousel",
+          "hook": "Ship something.",
+          "caption": "Ship something.\nPost something.\nLet the internet do its thing.\nDrink an unreasonable amount of coffee.\nRepeat.\n\nWhat would you put in your cup?",
+          "url": "https://www.instagram.com/p/DdMa0SgljQq/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/806415652_18086197763693544_2217436354738758965_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BPWuvrFjZ0EQ7kNvwGRvuGJ&_nc_oc=AdpZe4r_-fOWU3Z7kjaUCtV1gM7zvtbR1GgEhJ9M3z3NkGJTPzRpSAyumR7CPTlKWtt6byfdn1AcJkVV5r2gFy58&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=gEiug6RZ51SpS5fUQSpXeQ&_nc_ss=70689&oh=00_AQSLx1lur0A_1G35Md9uh2GOIOOuSl5TrPIYFaAVW16Jjg&oe=6AF2422E",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 53,
+          "date": "2026-09-11T18:15:15.426Z",
+          "format": "image",
+          "hook": "Which mode are you playing life on right now?",
+          "caption": "Which mode are you playing life on right now?",
+          "url": "https://www.instagram.com/p/DdKCByEqLql/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/806271278_18086067296693544_2437269655876039650_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NpHHVp005p4Q7kNvwFRn2dL&_nc_oc=AdpFftM2N99kbOnEAFqONN1BeKUiyM0NAufThsGAoI3wy21Tre-jXvFYNZdcQMntXlxpb2kSaIonRG58kdUrwEAg&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=gEiug6RZ51SpS5fUQSpXeQ&_nc_ss=70689&oh=00_AQT7FmOmykLraLUWXbRaKrr6XrPQxI5gGMx0Eh9cM0Yj3g&oe=6AF24931",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 54,
+          "date": "2026-09-10T18:45:49.758Z",
+          "format": "carousel",
+          "hook": "Reply “QUESTS” below and I’ll DM you the link to subscribe for free.",
+          "caption": "Reply “QUESTS” below and I’ll DM you the link to subscribe for free.",
+          "url": "https://www.instagram.com/p/DdHgu0ylpVC/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/803826004_18085898975693544_2117990733092652142_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BedGGaCX5SUQ7kNvwEzgzFQ&_nc_oc=AdryJH1VTTaXfWS3JrNGKXiLRKmv2sSlhD3YdvPY1l6DzmtjBOu1dgPDqEuF_lEU5QYKhSbleEl4Ob4Vb7WU_Su3&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=kLu2yPe_9h_y_rxnZliL-g&_nc_ss=70689&oh=00_AQTilmK9cj1jay11A34xp27Pu_B56pGav4LvfFzhcYbSmg&oe=6AF22E28",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 55,
+          "date": "2026-09-09T18:01:17.750Z",
+          "format": "image",
+          "hook": "Claude helps me think.",
+          "caption": "Claude helps me think.\nNotion keeps the operation together.\nStanley runs content.\nCodex handles engineering.\nFigma covers design.\nManychat runs DMs.\nHiggsfield helps create.\nWisprflow handles the boring typing.\nStripe makes sure everyone gets paid.\n\nThe crazy part is that a few years ago, building something with this much leverage would’ve required an actual team of 10+ people.\n\nNow you can start with a laptop, a handful of good tools, and enough taste to know what should be delegated.\n\nAnd btw if you want to hire my AI Head of Content, comment “STANLEY” and I’ll send you the link.\n\n#aitools #",
+          "url": "https://www.instagram.com/p/DdE21xuq46b/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/802307885_18085750739693544_5740601970194256211_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=dShA2nioUHUQ7kNvwEXqXIT&_nc_oc=AdqhvZU3WTRoCNSR4sGizf78psc3orGVh13-bF8YehsJWq2KA7n3HCgeuAZFF19VX6_HiSGG2Rn4rytKQC5UC0C9&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=gEiug6RZ51SpS5fUQSpXeQ&_nc_ss=70689&oh=00_AQTRO-fANS2w09QlA9WRAKqGJV13wTUzH-2CrxkUcHzF0A&oe=6AF22785",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 56,
+          "date": "2026-09-08T14:50:50.640Z",
+          "format": "carousel",
+          "hook": "AI is making it possible to build businesses with a ridiculous amount of leverage.",
+          "caption": "AI is making it possible to build businesses with a ridiculous amount of leverage.\n\nYou can create something once, distribute it continuously, let people discover it at any hour, move them through a system, fulfil what they bought and collect the payment without being present for most of the journey.\n\nThe tools will keep changing.\n\nI think the real skill is learning how to connect them into something that keeps producing an outcome long after you’ve stopped working for the day.\n\nBtw if you want to try the first app from the carousel, comment “STANLEY” and I’ll shoot you the link.",
+          "url": "https://www.instagram.com/p/DdB8P_blvFV/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/800258679_18085539185693544_9028497899791036830_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=UhT8YAAaltcQ7kNvwHXcVCX&_nc_oc=AdrsnYhl6iXvsrKp7JgVEstJDUSDBYy6u2pS-nFuJfQ6FZbByBvGPlhBMU1z6IPnORopEtDA4tTVM-g7F8yIJkxK&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=gEiug6RZ51SpS5fUQSpXeQ&_nc_ss=70689&oh=00_AQQAn0fraqKrxlOVshglIOV8MDvpQvGtB7g9TJQBg6Z3ew&oe=6AF24954",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 57,
+          "date": "2026-09-07T17:46:20.145Z",
+          "format": "image",
+          "hook": "If you could only keep one AI tool from each category, what are you picking?",
+          "caption": "If you could only keep one AI tool from each category, what are you picking? \n\nDrop them below 👇",
+          "url": "https://www.instagram.com/p/Dc_ridMNezy/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/799754793_18085473866693544_6846954906321799260_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ypxlwU-6kOMQ7kNvwE6hFdF&_nc_oc=Ado24WGrFdMgJvok_U7UK6M-OOEEXkIrlGYHoWE0BP4FsL6F9_DTMJw-CmE5niqmvJ87ba8vfgoxFsapbSuNyCHr&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=gEiug6RZ51SpS5fUQSpXeQ&_nc_ss=70689&oh=00_AQT65QCfiP6GqKIOC5nlwgTFbTgcSjYJlbnqdMrCQkT9SA&oe=6AF24281",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 58,
+          "date": "2026-09-05T16:03:34.749Z",
+          "format": "image",
+          "hook": "Shipping gives you data.",
+          "caption": "Shipping gives you data.\n\nTalking to customers gives you context.\n\nRecurring revenue gives you room to plan with more confidence.\n\nAutomation gives you back attention.\n\nWriting helps you clarify what you think before the day fills up with other people’s inputs.\n\nTraining, sunlight, and hydration support the person making every one of those decisions.\n\nDo enough of this consistently, and you’ll be surprised how far ahead you can get.",
+          "url": "https://www.instagram.com/p/Dc6WMGCK5C2/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/796439053_18085152818693544_3158049768400063724_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3fJco0b1fvQQ7kNvwFfGHjC&_nc_oc=AdpJL0SMjIpKuHGhMi-Gxy5bXQ4SIT1xoaxGl-Y-91SU9kWKtnR0Ub5LhgemXqnThyVQwIjFz-XSPm8Vcc9epv8U&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=gEiug6RZ51SpS5fUQSpXeQ&_nc_ss=70689&oh=00_AQSy8c4pDHZ9Z-rS40n_Kk3Guo_bINLA21c7PfKc1inRRg&oe=6AF24C99",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 59,
+          "date": "2026-09-04T18:09:45.677Z",
+          "format": "carousel",
+          "hook": "6 beautifully designed iPhone apps that are actually useful:",
+          "caption": "6 beautifully designed iPhone apps that are actually useful:\n\nEndel:\nCreates personalized soundscapes for focus, relaxation and sleep based on things like your environment, time of day and activity.\n\nFocus Flight:\nTurns your focus sessions into a flight. The longer you stay focused, the further your plane travels, which makes staying off your phone feel a lot more rewarding.\n\nFlighty:\nOne of the cleanest flight tracking apps out there. It gives you live flight updates, delay alerts, gate changes and a much better overview of your trips.\n\nOne Sec:\nAdds a small pause before you open distracting ",
+          "url": "https://www.instagram.com/p/Dc3_1Z6FuwJ/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/796439054_18085015652693544_8853806413763193528_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=kPKknOLYkZwQ7kNvwEd38AV&_nc_oc=AdrOW0l12EYuJG2o27f8dhLZL2mvMAucthsmmekDAc9W2CvSptOFv7KwVnWg2QKCh1WMvXqLy0XuHM_UvPVDjJJc&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=gEiug6RZ51SpS5fUQSpXeQ&_nc_ss=70689&oh=00_AQT8LvlYmpM3hzaSnhgI5D9dytdDIr4MXcZ_0cxbL_nR1g&oe=6AF23B0A",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 60,
+          "date": "2026-09-03T10:11:10.614Z",
+          "format": "image",
+          "hook": "We didn’t stop gaming.",
+          "caption": "We didn’t stop gaming.\nWe just changed the game.",
+          "url": "https://www.instagram.com/p/Dc0kRReqAMF/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/792069861_18084810686693544_88716281408579402_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Q3Spb3LjlnUQ7kNvwEHqZ0B&_nc_oc=AdqaKwyD-xg8XFECcMU94_BYnEChvPoiINK0kgmhgFvV26w-Jgzl4uHtwgdYTNXyKjZR4iBgIti6FMjjOQOSjoLL&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=gEiug6RZ51SpS5fUQSpXeQ&_nc_ss=70689&oh=00_AQQG2uyvjUhWScLn3t1cguBFM6CfA3HiFd6ELAyL9kvtZg&oe=6AF2306F",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 61,
+          "date": "2026-09-02T18:42:18.534Z",
+          "format": "carousel",
+          "hook": "Everyone’s racing to make money with AI.",
+          "caption": "Everyone’s racing to make money with AI.\n\nBut the smarter opportunity might be making money for AI companies.\n\nStanley is a good example.\n\nInstead of burning money on ads, they built an affiliate engine where users create content, talk about the product, and get paid when they drive customers.\n\nSome affiliates are apparently making thousands per month just by posting.\n\nThat’s the shift I think more people are going to notice:\n\nYou don’t always need to build the next AI startup.\n\nSometimes you can make serious money by becoming the distribution layer for one that’s already working.\n\nFind a prod",
+          "url": "https://www.instagram.com/p/Dcy5-CmlvMT/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/792069872_18084740408693544_6985927179081015089_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=RgnpbwTDkX8Q7kNvwFV1Ib-&_nc_oc=AdqH8uaKixS3p3OVmKNs5z_sLDn0rRBFsRrB91u73ktXoWBEpsUPbPWrPi-WXEd4ovsfSTPkz3V_eEPg5sTbo8EZ&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=7HxaPMebmjcEg1oihEYuAg&_nc_ss=70689&oh=00_AQTL8GsfBVp_SBA2dfLMmgguknDr0T7VWPIBvqwYC9U_pQ&oe=6AF2460D",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "LAZY"
+          ]
+        },
+        {
+          "n": 62,
+          "date": "2026-09-01T18:27:03.921Z",
+          "format": "carousel",
+          "hook": "The internet is getting rebuilt in real time.",
+          "caption": "The internet is getting rebuilt in real time.\n\nHiring a developer? Claude Code exists.\nHiring a CMO? Stanley exists.\nTyping everything yourself? Wispr Flow exists.\nOpening PowerPoint? Gamma exists.\nUsing Photoshop for every visual? GPT Image exists.\nGoing to Fiverr for every small task? OpenClaw exists.\nSearching Google the old way? Perplexity exists.\n\nA lot of things that used to require a specialist, a complicated workflow, or 12 different tabs can now start with a prompt.\n\nAnd we’re still early.\n\nThe advantage isn’t knowing that these tools exist.\n\nIt’s knowing which tool to reach for, when",
+          "url": "https://www.instagram.com/p/DcwTbhMFlPU/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/791388352_18084601982693544_6586871865308180005_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=rW9w8Kgd930Q7kNvwFB8k8J&_nc_oc=Adrh22jO51tYKpt8Afs7Zd1nowi6V5Ft6oL5h5N73N0YTKazpafcTzWQtTyfdK-OcTETWWLuDuMwgO3w-SjQuOpw&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=7HxaPMebmjcEg1oihEYuAg&_nc_ss=70689&oh=00_AQRUTglHa6eD_mvxbLD_FkcPCnBOZcyZ_2R1aGnO6SRMjg&oe=6AF24218",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 63,
+          "date": "2026-08-31T18:05:19.477Z",
+          "format": "carousel",
+          "hook": "If I had to build a startup from zero in 2026, this is roughly the stack I’d use.",
+          "caption": "If I had to build a startup from zero in 2026, this is roughly the stack I’d use.\n\nStart with Product Hunt to see what people are launching, what categories are getting attention, and where there might still be room to build something better.\n\nUse Perplexity to research the market, understand the competition, find patterns, and pressure-test whether the idea is actually worth pursuing.\n\nThen move into Claude Code and start building.\n\nOnce the product works, Netlify + Supabase can handle a huge chunk of what you need to get it live without turning deployment into a separate project.\n\nStripe han",
+          "url": "https://www.instagram.com/p/DctsJaOFk7q/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/789633458_18084395180693544_18326726446327048_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GOZKq_1lbHwQ7kNvwFTKGO-&_nc_oc=AdoHKUpklF5ow-JiMFPo6K1cDe15zvXXsBMP3V2EYko0Srbp5AQ4LDqGfK5sBnWSLrK5vqESdeeOmEYMNRtfocTo&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=7HxaPMebmjcEg1oihEYuAg&_nc_ss=70689&oh=00_AQStxO9NxHyoFjUaxhxekx59sJNCQViczf4oJnJBvfe-xQ&oe=6AF24FAE",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 64,
+          "date": "2026-08-30T08:39:12.353Z",
+          "format": "image",
+          "hook": "Every founder has at least 3 of these.",
+          "caption": "Every founder has at least 3 of these. \n\nWhich ones are yours?",
+          "url": "https://www.instagram.com/p/DcqGkKEKqmo/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/788849257_18084225770693544_6221839144698929813_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=zGQNoNr8HIQQ7kNvwGphEIk&_nc_oc=AdqXXr5HlAsMoI3b783st8twhIyzYt6mEHmWyJfZmgrLfEKxXzWYrdhuRRXkxY1p7xgCqLVvHhRYG2p6kivCaT6v&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=7HxaPMebmjcEg1oihEYuAg&_nc_ss=70689&oh=00_AQScey43VXhm048cAmQ9MBOekCHXnrsd4l0bZJ6SjuEPEw&oe=6AF22548",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 65,
+          "date": "2026-08-29T17:23:53.673Z",
+          "format": "carousel",
+          "hook": "5 useful apps you’ve probably never heard of:",
+          "caption": "5 useful apps you’ve probably never heard of:\n\nActionClip:\nLets you highlight text anywhere on your Mac, copy it, translate it, rewrite it, or send it straight to AI without constantly switching tabs.\n\nMicroLaunch:\nA launch platform for makers that helps you put your product in front of early users, collect feedback, and get your first wave of attention without needing a massive audience.\n\nStanley:\nMy personal AI Head of Content. It helps turn ideas into content, creates posts, and basically takes a huge chunk of social media execution off your plate.\n\nLeft:\nA simple mortality/time-awareness a",
+          "url": "https://www.instagram.com/p/Dcod0N4FmeG/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/788839016_18084139025693544_8818644103220769659_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=T3Ti6V3gS9IQ7kNvwFYOiHd&_nc_oc=AdoWWeQ3Yzq1YqfSKqnI5Z8FH4OwW_d0Cmr_wIGExmLHbe3IQIxDpPI7Q0yy_Kglqp4QT5VNAoNYTE8FhWr2kEW1&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=7HxaPMebmjcEg1oihEYuAg&_nc_ss=70689&oh=00_AQSH3Xkf2W6Qp2dPiLUYmZ0-Ojmfy1cgTx8S1wYWRzL5Eg&oe=6AF22D7F",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 66,
+          "date": "2026-08-28T10:04:24.295Z",
+          "format": "image",
+          "hook": "Our parents at 25 were buying houses, cars and raising families.",
+          "caption": "Our parents at 25 were buying houses, cars and raising families.\n\nWe’re buying domains, SaaS subscriptions, caffeine and Uber Eats while telling everyone the MVP is “releasing soon.”\n\nPeak generational progress 😭",
+          "url": "https://www.instagram.com/p/DclGubHKtyW/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/786060321_18083935835693544_2449436126583290704_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=U8uxVh63tgAQ7kNvwHlGV4C&_nc_oc=AdqS0IccoMmFdOgURmu6ZWAM5tZLnrRLiqFL60J6HhJRyvaB39tTS2-lQgHgN9EshllK28lENuSFcPLOKQpljCBw&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=7HxaPMebmjcEg1oihEYuAg&_nc_ss=70689&oh=00_AQROx7Kt_gmD9ZyEfJsVSXkPb4qX5VHiVr6CxpOZ0zb9WA&oe=6AF22EEE",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 67,
+          "date": "2026-08-27T17:54:53.020Z",
+          "format": "carousel",
+          "hook": "My best employees don’t sleep, complain, or ask for a raise.",
+          "caption": "My best employees don’t sleep, complain, or ask for a raise.",
+          "url": "https://www.instagram.com/p/DcjXxcBlq-8/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/788528371_18083828495693544_2320455165892373492_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LW1UNWuhNW4Q7kNvwHNz1hl&_nc_oc=AdoTWdk0mO2Pm4CRWhE96s9EkT_dU5XHoSsNymsv_-1UnpvY_8MkTvWAGSXqEh7IbRQrGHFajAC5Lye8AN4v2j6Q&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=7HxaPMebmjcEg1oihEYuAg&_nc_ss=70689&oh=00_AQT2oJjOt7W9Uvz7pMd0zqs4-sBIyZCKqYmUEng58vDX0A&oe=6AF2267A",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 68,
+          "date": "2026-08-26T18:08:27.249Z",
+          "format": "image",
+          "hook": "From grinding XP",
+          "caption": "From grinding XP\nto grinding followers\nto grinding MRR.\n\nPeak character development.",
+          "url": "https://www.instagram.com/p/Dcg0h9MKJEY/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/783286247_18083691458693544_6849473376868380832_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=UU2L8yeuJWcQ7kNvwElT5w5&_nc_oc=AdrqEJtmKZFnlHcJbMQELdKuKvz9oiwcXrFYkrKx4qAqP9uxzSzr7dVoUC1lrxKajMQuue-2mXkG10Q-jtPNUxY3&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=7HxaPMebmjcEg1oihEYuAg&_nc_ss=70689&oh=00_AQSIOmHPCaLtFCHJocbquxhyaDcrRvOf4YYtHUGrmAds4Q&oe=6AF236AF",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 69,
+          "date": "2026-08-25T18:00:44.453Z",
+          "format": "carousel",
+          "hook": "Save this before you open 17 tabs looking for “the best tool for ___.”",
+          "caption": "Save this before you open 17 tabs looking for “the best tool for ___.”\n\nBtw, you could hire a Head of Content for $250K/yr.\n\nOr you could try Stanley.\n\nComment “STANLEY” if you want to take him for a spin.",
+          "url": "https://www.instagram.com/p/DceO2lmFnnv/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/786993276_18083538116693544_3045710052384707269_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_84TDh0cgx8Q7kNvwEgBwU0&_nc_oc=Adp1MaKKrazo20D6JsmUQFa0KZu-W_dgCrsYbqtwpE9kDNQqdQJuJxB2xRZ7ybbkmX6rtDV9kx2u1k-ClhcHNe55&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=7HxaPMebmjcEg1oihEYuAg&_nc_ss=70689&oh=00_AQSVeHiHCUFFysEGIbPUz6G_YI2APjMHQSTfLapu3FRlxA&oe=6AF240C6",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 70,
+          "date": "2026-08-24T17:04:34.319Z",
+          "format": "image",
+          "hook": "My team has never asked for equity.",
+          "caption": "My team has never asked for equity.\n\nBtw, Stanley is my AI Head of Content helping me grow across my socials. If you want to take him for a spin, comment STANLEY and I’ll send you the link.",
+          "url": "https://www.instagram.com/p/DcbjoUbKrVe/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/785979002_18083400323693544_7330531510824014102_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XMZv9P21etIQ7kNvwF2PKi5&_nc_oc=AdrYLVQdfakC2IyfVaVLGgzd5AnI0FcILPfgj_YsyHvpHeykLDmR3Jes_oY1Je4GFNPpyqO7Nw7G5Ltb_PITkMUO&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=7HxaPMebmjcEg1oihEYuAg&_nc_ss=70689&oh=00_AQQgeAM65fNvDTJ457zmeTLEvsbji6ld2aVggaHV2b62ow&oe=6AF24E8A",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 71,
+          "date": "2026-08-23T17:15:04.123Z",
+          "format": "carousel",
+          "hook": "What’s your 10/10 productivity purchase?",
+          "caption": "What’s your 10/10 productivity purchase?",
+          "url": "https://www.instagram.com/p/DcZACUxFvvK/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/784075430_18083198096693544_7079821851418534778_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=i7_9pPpU1UwQ7kNvwHxL8Li&_nc_oc=Ado3_l3WFpXgunM__i3E1Nj_raLx9oJJ42yfhRw2sDRlV3HMCCeumtnmT9XI6Zr5WPPkGHecpf84trwRTheDZeDW&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=7HxaPMebmjcEg1oihEYuAg&_nc_ss=70689&oh=00_AQSTBvfG8ftHtOXUtZ3AIAO2ZmlxhqCRUkn6dqG8OIgIFA&oe=6AF24DB6",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 72,
+          "date": "2026-08-22T10:10:13.600Z",
+          "format": "image",
+          "hook": "Bare minimum, really.",
+          "caption": "Bare minimum, really.",
+          "url": "https://www.instagram.com/p/DcVqn0Dqzc4/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/783589108_18083056559693544_1665675907333566362_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fLh9ApodLzUQ7kNvwGH_gRj&_nc_oc=AdofXiE7g2G0jSbFosvxHUX0l1S6KSqgJ9gbVhu2CQmX7W3QdURqONaR3f47QG3aqP7Xgaoa_Qc1gtHJ3VBwN9uX&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=7HxaPMebmjcEg1oihEYuAg&_nc_ss=70689&oh=00_AQTlspVlt3hBWvhBfLG-tutTt8CXME6iSUb2OdQ5fyq1VA&oe=6AF2598D",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 73,
+          "date": "2026-08-21T18:35:01.176Z",
+          "format": "carousel",
+          "hook": "7 apps you’ve probably never heard of:",
+          "caption": "7 apps you’ve probably never heard of:\n\nSoloContentStudio:\nLearns your voice once, then uses 10 AI writing specialists to draft your newsletters, posts and carousels\n\nDistribb:\nFinds the searches closest to a sale, then writes and publishes SEO articles targeting them for you\n\nPagePulse:\nShows you what people actually do on your website with simple analytics, heatmaps and AI insights without the GA4 headache\n\nTroopers:\nYou give it a task, and AI agents use your actual tools to get the work done like a real team\n\nNagMeLater:\nA WhatsApp contact you send reminders to in plain English, then it kee",
+          "url": "https://www.instagram.com/p/DcT_mJvlklM/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/780949590_18082973984693544_3035618322504159967_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9czVs0lt-VgQ7kNvwErqovI&_nc_oc=AdoTvgTYebU5ONuhj2b1Su8wn05Aue_QZrCAE5eYDQXPL_etEjrs_YjhGLdapVhIyuyuLNng_ZV1S2Euv2yJt0z2&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=olSIyAWgtt1Z6If35_Yjng&_nc_ss=70689&oh=00_AQTd-_3m3audMGRejc3k6k8etZ9-aKNxIFi5BaYEaik5lg&oe=6AF24921",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 74,
+          "date": "2026-08-20T18:06:50.306Z",
+          "format": "image",
+          "hook": "i think about this way too often.",
+          "caption": "i think about this way too often.",
+          "url": "https://www.instagram.com/p/DcRXk30qtyp/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/780157256_18082833131693544_3791467001698779552_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9tOyol3pkKMQ7kNvwHsj90R&_nc_oc=AdrIQAtQosezJf8wWlr5V_XH1jm6JQ3dIb3HcBS0zKvocbetQP90ZBkPOFGwBdiPM7C04qiIO33kzPDR-cnxsT8F&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=olSIyAWgtt1Z6If35_Yjng&_nc_ss=70689&oh=00_AQRFLzriH-bMAhEKh_Ag2IA2cvWBS2Ev9TiZEpMrgehocg&oe=6AF24EA4",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 75,
+          "date": "2026-08-19T18:20:30.906Z",
+          "format": "carousel",
+          "hook": "Save this for the next time you’re choosing your stack.",
+          "caption": "Save this for the next time you’re choosing your stack.",
+          "url": "https://www.instagram.com/p/DcO0WKwlrim/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/779221959_18082689179693544_4529248497089181947_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_5Hx7x2hLroQ7kNvwGliwwx&_nc_oc=Adrx--ZrrPL3em2s7fDzK7gvQVUTRvlq0FDSF5pXVAmxED-kioy63-weDO9NzJ1Wfgj9xShX89qwmMyBeOdkmIpi&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=olSIyAWgtt1Z6If35_Yjng&_nc_ss=70689&oh=00_AQTWF9qobwYvG_0s-r19sPnBYMFYSs-7rGQWuAaq6rMg-Q&oe=6AF252BC",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 76,
+          "date": "2026-08-18T15:48:08.932Z",
+          "format": "image",
+          "hook": "The best reset is usually boring.",
+          "caption": "The best reset is usually boring.\n\nThat’s why it works.\n\nBtw…if you want the tool that runs my content on autopilot, comment “STANLEY” and I’ll DM you the link.",
+          "url": "https://www.instagram.com/p/DcL-HVFqJHp/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/778156727_18082483949693544_5776298979892603483_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Q7lw2ZkJ90cQ7kNvwF6H61V&_nc_oc=AdpFqxIMNVNSQuq1dcgv8LJ5BAWEtknHAnkAVSDtf0qmn6kCCrlp-4AX1uG11uhz2i9WZuiVK6YicvYedTmL1wgu&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=olSIyAWgtt1Z6If35_Yjng&_nc_ss=70689&oh=00_AQTFMUdwPCUZ3m4ATYtwGLkztDfSTNz1FMVo8AhCn5T0_w&oe=6AF24B9A",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 77,
+          "date": "2026-08-17T13:18:27.924Z",
+          "format": "image",
+          "hook": "The first step rarely changes your life.",
+          "caption": "The first step rarely changes your life.\n\nBut it changes your direction.\n\nAnd if you stay in that direction long enough…\n\nOne random Tuesday becomes the reason your entire life looks different.\n\nStart before you feel ready.",
+          "url": "https://www.instagram.com/p/DcJIMI9q4LX/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/774018840_18082294055693544_1375278301464095618_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Ly4PSYUHk78Q7kNvwEHYmNw&_nc_oc=AdrrzKKZ-kvYp7m4pbinhsh2XFA_k3SmyvUszJRiPntdXnnFIVFt4eN64tIj7YDmoveXGkDyHe2pomZbH_RgodeT&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=olSIyAWgtt1Z6If35_Yjng&_nc_ss=70689&oh=00_AQQ5AgZ-8syh3K39rxmvaCn9tAAfKfRz7OJnwpYSknWauw&oe=6AF24A25",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 78,
+          "date": "2026-08-16T17:55:40.394Z",
+          "format": "image",
+          "hook": "The ability to focus is becoming rare.",
+          "caption": "The ability to focus is becoming rare.\n\nWhich means the person who can sit down, shut everything out, and finish the damn thing has an unfair advantage.",
+          "url": "https://www.instagram.com/p/DcHDHmIq9EA/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/777478220_18082171835693544_8785525832831545649_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SdPdDc-N5wgQ7kNvwHhwN3I&_nc_oc=AdpcmwqPWkcdXtbdjp_qLX-qLHaGp28fZ7eTW0Q-okxteiPsqB0tEwURgJXOstei_PK339Fcx57SA4uOYco7r8QY&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=olSIyAWgtt1Z6If35_Yjng&_nc_ss=70689&oh=00_AQQBDOEUhURCR3NvqkrRYUBge4n4FLRh_-_t_aJPO_INVg&oe=6AF249CE",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 79,
+          "date": "2026-08-15T17:25:34.427Z",
+          "format": "carousel",
+          "hook": "Your bank statement is basically a list of priorities with prices next to them.",
+          "caption": "Your bank statement is basically a list of priorities with prices next to them.\n\nChoose better ones.",
+          "url": "https://www.instagram.com/p/DcEa4RBFnc8/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/775307280_18081912587693544_5464482637972795719_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-2b8O1yJYLUQ7kNvwFppPUx&_nc_oc=AdoFY8_Tbwr_oCKmV4CHJO1C0md1UdGm4F24JreZc2udqZneoU0PMElNf41gfd_Yxcw00DnyNMgykahxtUDG7ITt&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=olSIyAWgtt1Z6If35_Yjng&_nc_ss=70689&oh=00_AQS-a1I8j9XS1Hq_0xdghZfbQN1WXCEGkDwnAXwKvT26iQ&oe=6AF22E7D",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 80,
+          "date": "2026-08-14T06:48:15.009Z",
+          "format": "image",
+          "hook": "My screen time report looks like a P&L 😂",
+          "caption": "My screen time report looks like a P&L 😂\n\nDo you play this game too? Let me know below 👇",
+          "url": "https://www.instagram.com/p/DcAtJfkJfBx/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/772154585_18081735317693544_8446879125017032715_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9ikCV4qRzwsQ7kNvwEz8n_H&_nc_oc=AdqLHVLCUouddyS2_-6-FFCUI1hLcIllI0EcqCYsKbhDq3pgV6AqvY4ApcZYduLJck9GBEEFl9k5s5vgQrOeMCrD&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=olSIyAWgtt1Z6If35_Yjng&_nc_ss=70689&oh=00_AQSxKOFIz_rH7-TNaF3nqw8RZ_L3E-dfBGRWf6pjyQdbrA&oe=6AF22B02",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 81,
+          "date": "2026-08-13T17:25:29.621Z",
+          "format": "carousel",
+          "hook": "Protect what compounds:",
+          "caption": "Protect what compounds:\n\nYour attention.\nYour energy.\nYour sleep.\nYour time.\nYour focus.\n\nNot everything that feels good gives something back.\n\nWhich one are you guilty of? \nI’ll go first -> 3rd slide 😶",
+          "url": "https://www.instagram.com/p/Db_RR7eCbUR/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/772933572_18081635489693544_8084398070333273486_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZEXYWhWDzaAQ7kNvwGD2PAB&_nc_oc=AdqveMEpfmSYx3BIpRkJuotKSQb6o3jMKMczu9r5Gfc4wsS3fUs8P7Xbjp7dKN-7RnQVHTigJxbBT7pUOrAqOVSg&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=olSIyAWgtt1Z6If35_Yjng&_nc_ss=70689&oh=00_AQQ-vW7u2bipSbH9xDdCFewlySNyPxRzh-7MLo4BZ04KOw&oe=6AF247F4",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 82,
+          "date": "2026-08-12T19:52:50.638Z",
+          "format": "carousel",
+          "hook": "How many of these are already on your iPad? Let me know below!",
+          "caption": "How many of these are already on your iPad? Let me know below!\n\nbtw the one on slide two is not really an app you have to download. Stanley is your personal Head of Content who ideates, creates and runs your entire social media for you, and lives inside iMessage so you just text him like anyone else.\n\nIf you wanna take him for a spin, just comment the word “STANLEY” and I’ll send you the link.",
+          "url": "https://www.instagram.com/p/Db89WR6lhSI/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/769716258_18081510023693544_1803931294622911237_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=WBLtMdMUPNcQ7kNvwG88zJ-&_nc_oc=Adouv7x8klLA_Yzv9rGJdLhq-2qOMgYS439wdDQmFrydgTrlXSE-6cTMj_5OWyM-2Ywj6zcIbJ6_IGONGRXgTqkw&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=olSIyAWgtt1Z6If35_Yjng&_nc_ss=70689&oh=00_AQRvUU-rwYmVTSlFWuxtsNjbt5g9SPPcxuy279gxrcRQcw&oe=6AF258F6",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 83,
+          "date": "2026-08-11T18:46:30.979Z",
+          "format": "carousel",
+          "hook": "Happiness turned out to be mostly logistics.",
+          "caption": "Happiness turned out to be mostly logistics.\n\nSleep, water, training, and my AI head of content Stanley writing most of my social media content so I don’t have to be online all day.\n\nComment STANLEY and if you want to hire him.",
+          "url": "https://www.instagram.com/p/Db6Q9m1Fipx/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/767130272_18081348335693544_1190336416844742457_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4-HisSQTP38Q7kNvwGLKOOH&_nc_oc=Adq4ntWqf3YO_0T_jsJ4Scd7vT0S0k78KNpoJfM1OUBMUkdQxlRYpz3pLXTbRIR121R01S-rNUbgD_W1ekuZd5IU&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=olSIyAWgtt1Z6If35_Yjng&_nc_ss=70689&oh=00_AQTb7iA0IPRqcqD2LBTaT1pEvjrWhIodM3TZiDoLsYBZtg&oe=6AF24E89",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 84,
+          "date": "2026-08-10T15:24:12.515Z",
+          "format": "image",
+          "hook": "Which one do you have open right now while disagreeing with this xD?",
+          "caption": "Which one do you have open right now while disagreeing with this xD?",
+          "url": "https://www.instagram.com/p/Db3VA_FKeFM/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/769907310_18081181841693544_3964340487455190903_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=4a2k8dJUNS8Q7kNvwEAkkJC&_nc_oc=AdoLVKdSynKSeC33yrrYa2_vyFz4PyrbSlnjWG2dh8rOovY06Lxjp3JVdKNsT6pRoArFQYXJKSxOskEcSHdZ5LzI&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=olSIyAWgtt1Z6If35_Yjng&_nc_ss=70689&oh=00_AQRrtxwcFa-qx-d0-PqJ8csgJlj8T9RNt1QJO8hJMwtGmw&oe=6AF22CE3",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 85,
+          "date": "2026-08-09T18:50:16.206Z",
+          "format": "carousel",
+          "hook": "The dream is doing a lot without doing much, and these apps are apparently the price.",
+          "caption": "The dream is doing a lot without doing much, and these apps are apparently the price.\n\nBtw…if you want to hire my AI Head of Content, comment STANLEY and I’ll send you the link.",
+          "url": "https://www.instagram.com/p/Db1HzWalivj/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/764862420_18081041849693544_4077991502414677759_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=a3pDyMfZlCUQ7kNvwFBgFAa&_nc_oc=AdpWX8MlAiQLcZFrdeipAr4PtB0gLs6EsyyvIavjN1NS0T7fzFxxJRHkKzrMkZFrLy66ExirbuPhlzfEWurzwKDk&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=Pwo819Oo20rSXF0uXWfmJg&_nc_ss=70689&oh=00_AQTLbD6nP2QnCzlSFDrCz0ny7o9VcYt_d1mnD43Pef0DbQ&oe=6AF23247",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 86,
+          "date": "2026-08-08T17:36:57.220Z",
+          "format": "carousel",
+          "hook": "I went looking for what’s genuinely usable on a free plan right now instead of the ones that give you three runs a week and call it a trial, and these seven kep",
+          "caption": "I went looking for what’s genuinely usable on a free plan right now instead of the ones that give you three runs a week and call it a trial, and these seven kept coming back up.\n\nWhat are other generous AI tools I should know about? Let me know below 👇",
+          "url": "https://www.instagram.com/p/DbyanfVlsl1/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/769412420_18080861840693544_5488844314388969581_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-Fvh9RDoQtUQ7kNvwH5CjnV&_nc_oc=AdoJ46vKKMK9LkachJNDFT_lIzlq8wQz9hi1NJguXXPMUwkg1mcem_hrjuMJGJOAFYv5mtGqh4BQKGVD9OWFLvnD&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=Pwo819Oo20rSXF0uXWfmJg&_nc_ss=70689&oh=00_AQQMhvGwPKmNFUdtGIrYhrXC_VCUavGCMWTj_09DKANIZQ&oe=6AF24000",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 87,
+          "date": "2026-08-07T17:37:11.959Z",
+          "format": "image",
+          "hook": "Nothing on this grid is clever and that’s sort of the point.",
+          "caption": "Nothing on this grid is clever and that’s sort of the point. \n\nIt’s the unglamorous stuff you keep doing after the launch buzz wears off, like sending the email nobody’s waiting for or shipping the small update, and it only really compounds if you don’t quit around month four.\n\nSo which one on here have you been avoiding? Let me know below 👇",
+          "url": "https://www.instagram.com/p/Dbv12afKvwP/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/764216352_18080706695693544_4024605189694652584_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VW6pV-R4IUMQ7kNvwHC6o5T&_nc_oc=Adq2SY5Cs3A3RYYPDycIG8CjKeB2vTgyvKr5MyZmYBDW2nzb3pnA_HBl4VSwCRTgtxCxTK__XbmYlW6YfSUlR67w&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=Pwo819Oo20rSXF0uXWfmJg&_nc_ss=70689&oh=00_AQSmAcbxH8YjqKUqHlTDSc1lC8hjaf8GNG1a5Ml8CR-x1A&oe=6AF24AFC",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 88,
+          "date": "2026-08-06T18:05:13.200Z",
+          "format": "carousel",
+          "hook": "Stripe is the only app that has permission for notifications on my phone 😂",
+          "caption": "Stripe is the only app that has permission for notifications on my phone 😂\n\nIs it just me? Let me know below 👇",
+          "url": "https://www.instagram.com/p/DbtUQxLlm6W/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/766465127_18080545085693544_7688079798261536258_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=guXcVN0t5IoQ7kNvwEoDeZR&_nc_oc=Adpfb6Y5ddStIlqy0RDKBZmn5JuNGJOvBN4ZUo7-gnv9J-6XeNWmAmaLZt8I6mmd2d0mNbFPB3pMMbxKdVxIbD-_&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=Pwo819Oo20rSXF0uXWfmJg&_nc_ss=70689&oh=00_AQSw5BSz31k7WvIMkHpzN0NPtcM5VQYX7HYIbuUCbdMhog&oe=6AF23A62",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 89,
+          "date": "2026-08-05T18:38:02.530Z",
+          "format": "image",
+          "hook": "You can tell a lot about someone from their essentials.",
+          "caption": "You can tell a lot about someone from their essentials.\n\nAnd I forgot to mention another essential - Stanley, which is basically my AI head of content who grows my following on autopilot.\n\nIf you want limited access to the exact tool I’m using to go viral comment STANLEY and I’ll send you the link.",
+          "url": "https://www.instagram.com/p/DbqzOSkqtJi/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/765519453_18080415722693544_6693380070977669473_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=n0YxaK9D8bgQ7kNvwFTGtL0&_nc_oc=Adpj3RbRg8wn456FJvv5sb_ChAOf0ap0hzjd6QuKnGkn4LyN3aIOJ4N6qe7_n5zSf_ojyz3yYpeWd5j4PV2NH26G&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=Pwo819Oo20rSXF0uXWfmJg&_nc_ss=70689&oh=00_AQS507TLKwMXviE449m-c0WeJmTRRqOojY9AxDMFKlBkOw&oe=6AF23118",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 90,
+          "date": "2026-08-04T21:29:56.879Z",
+          "format": "carousel",
+          "hook": "My microwave runs 90 seconds and I still can’t make it to the beep without checking something.",
+          "caption": "My microwave runs 90 seconds and I still can’t make it to the beep without checking something. \n\nWhat’s the shortest wait you’ve ever lost to the scroll?",
+          "url": "https://www.instagram.com/p/DboiGfbFt0T/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/765916992_18080257781693544_2634836773582338316_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-X6dYrcB8aoQ7kNvwHOt5xD&_nc_oc=Adr3w_Yif8LkicAJHdxiFHQHg-EzeHWKWIIi9o6H7S74R_xSBlAQVEzkyLomj5RSwBJH4Bztq-L0fDb8wL5XvKZQ&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=Pwo819Oo20rSXF0uXWfmJg&_nc_ss=70689&oh=00_AQRoRlRqQiPY_LhaI75fyuV3dXTaTC0UBOThCTgovZ_Y3Q&oe=6AF227A1",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 91,
+          "date": "2026-08-03T18:08:40.321Z",
+          "format": "carousel",
+          "hook": "Had to create this after seeing the same five AI side hustles recommended everywhere.",
+          "caption": "Had to create this after seeing the same five AI side hustles recommended everywhere.\n\nWhat would you change? Let me know below 👇",
+          "url": "https://www.instagram.com/p/DblmRbUFl6-/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/762666908_18080089979693544_4639715820582529002_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ZnwiOHLJINUQ7kNvwHMkyNh&_nc_oc=Ado4-tTSm4H0K1ha1XmySfY2z0aGZ3ci40ET5dz0RthWvD-20OL9ub8og-u3X3qNVe3-mm_ydX-W8VJW7dxcxZVQ&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=Pwo819Oo20rSXF0uXWfmJg&_nc_ss=70689&oh=00_AQSNzswrf_liZ3iXtdK8fwyC9lee4cS_mQq5qBKjnIgdZA&oe=6AF229B6",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 92,
+          "date": "2026-08-02T17:47:46.841Z",
+          "format": "image",
+          "hook": "Claude, creator, Stripe for me. Drop your 3 below.",
+          "caption": "Claude, creator, Stripe for me. Drop your 3 below.",
+          "url": "https://www.instagram.com/p/Dbi_FigKZZb/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/757754015_18079937318693544_997838028253371226_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=TIV2Gq-F5VYQ7kNvwHEAKmY&_nc_oc=AdqNtGDk0Dd04SrM6imdWqSlfHNRk7dni5K3d-nrrHvEpWpc6gkRM2Z1MIj2FQ8lWgRgIM-tnMTvUEFSv65lXG3i&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=Pwo819Oo20rSXF0uXWfmJg&_nc_ss=70689&oh=00_AQRaCqHEtX-pghlvcu92FoEovYTR_9OEjieNua3NtU8-wQ&oe=6AF24B72",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 93,
+          "date": "2026-08-01T12:39:22.493Z",
+          "format": "image",
+          "hook": "Be honest, which one has seen your situationship 😂?",
+          "caption": "Be honest, which one has seen your situationship 😂?",
+          "url": "https://www.instagram.com/p/Dbf2_1SKs1C/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/760211326_18079707602693544_3449434094443536733_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5VkqvWBytTMQ7kNvwHzPARX&_nc_oc=Adr_3fpcKgrJ2LuvauECztxOsR1XOe7_yUa9NAGJcVV1QQfQT8p1tB-h9uWOo8esEsCHdLJ7EtWmK322lnNonCje&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=Pwo819Oo20rSXF0uXWfmJg&_nc_ss=70689&oh=00_AQSUsCTcEaLy9abk379mABk-ZTKxCcuCdGn6mtFvZn6ajg&oe=6AF242F8",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 94,
+          "date": "2026-07-31T15:23:31.241Z",
+          "format": "carousel",
+          "hook": "These are the six I open without really thinking about it, and the rest of my phone is mostly there because deleting apps takes effort.",
+          "caption": "These are the six I open without really thinking about it, and the rest of my phone is mostly there because deleting apps takes effort.\n\nAnd if you want to try Stanley from the list, comment “STANLEY” and I’ll DM you the link.",
+          "url": "https://www.instagram.com/p/Dbdk_MoFmYq/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/762738249_18079564784693544_8494551447507512689_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ALqz5ag5jWAQ7kNvwGhGS-i&_nc_oc=AdpQou12KwxMBrhIYcgggLftXNQEC_SM3BYcV5iTijqMoixVjoJlImVEkxen58xq_tImOBqYYPRIiTmn0GkCNo0Z&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=Pwo819Oo20rSXF0uXWfmJg&_nc_ss=70689&oh=00_AQQCUNQg8jwxX_0_xGWRdop_6jtHBrxUXG2lun-rKjraAw&oe=6AF22BCD",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 95,
+          "date": "2026-07-30T18:46:30.405Z",
+          "format": "carousel",
+          "hook": "TL;DR there’s always a solution.",
+          "caption": "TL;DR there’s always a solution.\n\nAnd btw…if you want to hire my AI Head of Content from the second slide, comment “STANLEY” and I’ll DM you the link.",
+          "url": "https://www.instagram.com/p/DbbXbCWFnJl/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/759010330_18079436063693544_6983244429410865587_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IKg8RNo9ffIQ7kNvwFQeKjq&_nc_oc=AdrGkV9TgUW5SH-86t-d6WZEnMPL4pjDpz9VXequH7GrMVd_dAaBConmXRqwLHc8vXdUolCsy-BW1TXbbo3vKj_i&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=Pwo819Oo20rSXF0uXWfmJg&_nc_ss=70689&oh=00_AQSuM6J0WkneDmkg_DK3Ajj2-7H0drGu7GHT0s8zmjFQaQ&oe=6AF24C58",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 96,
+          "date": "2026-07-29T17:53:32.228Z",
+          "format": "image",
+          "hook": "Deficiency symptoms include refreshing Stripe and staring at a wall.",
+          "caption": "Deficiency symptoms include refreshing Stripe and staring at a wall.",
+          "url": "https://www.instagram.com/p/DbYskM1quys/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/756435072_18079285130693544_183198322720334230_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=-rvcOnpntCAQ7kNvwFFWS49&_nc_oc=AdoOYjEGuXoDCv9U4MFsJRSaMyhIPGrvbsYUvG9qBQzYXCulawZ-Ghsv6XdLMJI9aCOBD4A4CwKXtxtpEt74cdn9&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=Pwo819Oo20rSXF0uXWfmJg&_nc_ss=70689&oh=00_AQQswU5hFbIYoKmdU057IY4JyvuxTiwxvQEhkxiT9LVftA&oe=6AF22B4A",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 97,
+          "date": "2026-07-28T17:25:33.719Z",
+          "format": "carousel",
+          "hook": "I’ve made peace with the Espresso bill (just saying😉)",
+          "caption": "I’ve made peace with the Espresso bill (just saying😉)\n\nand btw if you wanna try Stanley just comment “STANLEY” and I’ll DM you the link.",
+          "url": "https://www.instagram.com/p/DbWEkbfFsMG/",
+          "img": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/754323335_18079125545693544_6860813275314651450_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=fejtEyiLao0Q7kNvwHaMKAn&_nc_oc=AdqVhveZocQHDADty6wiTKgpdiOP_ROt3NR547JVe6mKIixVS07cWNqDX0kiKAoVWIPeCYeiI9ejGlCx8VmsDrtE&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=UTrR0UeQOOLQkfEKMbiWdA&_nc_ss=70689&oh=00_AQQojY0O0KlrTstF3HWWT-EGHM8pquQd7nwDGxmFFut0XQ&oe=6AF2509F",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        },
+        {
+          "n": 98,
+          "date": "2026-07-27T14:47:00.845Z",
+          "format": "image",
+          "hook": "What did you buy first, the domain or the hoodie?",
+          "caption": "What did you buy first, the domain or the hoodie?",
+          "url": "https://www.instagram.com/p/DbTNoUKKp1D/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/755373437_18078967151693544_4850028470173570037_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gOTRYYOfapsQ7kNvwGFIufv&_nc_oc=AdqOUNk-AVytLMlSOvFg17myD-c9qZZXrl0CRdyu45dlkZxti8_ZzlEciXVPF9w0e2ACyHkgHDTYJMMpKAFkPqKX&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=UTrR0UeQOOLQkfEKMbiWdA&_nc_ss=70689&oh=00_AQTcPxBCCt8hgg0UXuOFOWAYUzKQ8_2dyM4psC3fNBlRNw&oe=6AF22758",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 99,
+          "date": "2026-07-26T12:07:43.051Z",
+          "format": "image",
+          "hook": "Be honest, how many unread messages do you have right now? 🤣",
+          "caption": "Be honest, how many unread messages do you have right now? 🤣",
+          "url": "https://www.instagram.com/p/DbQWmt5KJa9/",
+          "img": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/755220958_18078801668693544_2085581317892653970_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3SXAs-RJ354Q7kNvwEOrb0u&_nc_oc=AdqupQZ5E6j_z9RiBMMWPIEqcAqIFtK4WtBm_Q1S-w5-A1TVxjKumJUMyiAvSE__-7s6k-pgJQyPtV5Lz2pMvmF6&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=UTrR0UeQOOLQkfEKMbiWdA&_nc_ss=70689&oh=00_AQSiP1IqW59VylQO0jDRfYFvyzaOouY4wb2ejGca0xm_5A&oe=6AF2516B",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": []
+        },
+        {
+          "n": 100,
+          "date": "2026-07-25T12:24:50.033Z",
+          "format": "image",
+          "hook": "Which tier are you actually on?",
+          "caption": "Which tier are you actually on?\n\nBtw….if you want to try Stanley, comment STANLEY and I’ll send you the link.",
+          "url": "https://www.instagram.com/p/DbNzxNMKliY/",
+          "img": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/753445415_18078650462693544_905293013956883436_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=VsdpQ-3Q7EgQ7kNvwEK7uWY&_nc_oc=AdoHgwaWNOykytmL5wcneEGv5RZ4-gyOJfHAZruN0FVObkKpAf3R8Ot-Dn7cJjQawoGQQ1sfL-lcPlJb_H04pyG9&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=UTrR0UeQOOLQkfEKMbiWdA&_nc_ss=70689&oh=00_AQR2flkw4R6rTdwGs_Yocf31kjB-2D6Y8CxYOfZIlnXQxw&oe=6AF23577",
+          "likes": null,
+          "comments": null,
+          "plays": null,
+          "asks": [
+            "STANLEY"
+          ]
+        }
+      ]
+    }
+  ]
+}

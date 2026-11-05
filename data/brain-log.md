@@ -1,37 +1,37 @@
-# brain log, 2026-11-05 11:22 UTC (push)
+# brain log, 2026-11-05 11:53 UTC (push)
 
-## scrape:instagram:study
+## history:iampascio:100
 ```
-plan  apify~instagram-profile-scraper on 5 instagram target(s), 12 newest posts each. About $0.013
-cap   this run can cost at most $0.25. Month so far $0.90 of $2
-wait  apify~instagram-profile-scraper RUNNING 5s   wait  apify~instagram-profile-scraper RUNNING 11s   wait  apify~instagram-profile-scraper RUNNING 16s   wait  apify~instagram-profile-scraper SUCCEEDED 21s   
-cost  about $0.008 for 5 items. Month about $0.91 of $2
-saved 5 items → data/raw/2026-11-05-instagram-study.json
-next  npm run study -- instagram
+plan  scrapegeist~instagram-profile-posts-scraper on 1 instagram-history target(s), 100 posts each (the 12 newest ride along with the profile). About $0.027
+cap   this run can cost at most $0.25. Month so far $0.92 of $2
+wait  scrapegeist~instagram-profile-posts-scraper RUNNING 5s   wait  scrapegeist~instagram-profile-posts-scraper RUNNING 10s   wait  scrapegeist~instagram-profile-posts-scraper RUNNING 16s   wait  scrapegeist~instagram-profile-posts-scraper RUNNING 21s   wait  scrapegeist~instagram-profile-posts-scraper RUNNING 26s   wait  scrapegeist~instagram-profile-posts-scraper RUNNING 31s   wait  scrapegeist~instagram-profile-posts-scraper SUCCEEDED 36s   
+cost  about $0.025 for 101 items. Month about $0.94 of $2
+saved 101 items → data/raw/2026-11-05-instagram-history-study.json
+next  node scripts/history.mjs, then python3 scripts/sheets.py <handle>
 ```
 
-## study:instagram
+## history-study
 ```
-studied 60 Instagram posts from 5 creator(s)
-  Formats: 63% single images, 18% carousels, 18% reels. Best median lift: single images (1.4x their normal).
-  Carousels: median 6 slides.
-  Size: 73% 4:5 portrait, 18% 9:16 tall, 7% 1:1 square.
-  Caption: median 197 characters, 24 words, 3 lines. First line (the hook) median 59 characters.
-  Hashtags: median 5 a post. Most used: #digitalmarketing (11), #metaads (9), #performancemarketing (9), #facebookads (7), #instagramads (6), #chatgpt (5), #aitools (4), #techmeme (4).
-  Emoji: median 1 a post.
-  Calls to action: follow 23%, save 20%, comment WORD 10%, share 8%, comment / tell me 5%, DM 2%. Ends with a question: 13%.
-  Rhythm: median 7 posts a week a creator. Busiest: Wed, Mon, Tue, around 16:00, 19:00, 20:00 Pakistan time.
-wrote  data/study-instagram.md + .json
+studied @iampascio: 100 posts, 2026-07-25 to 2026-11-04, 6.8 a week. 47% images, 53% carousels, 0% reels. Asks: STANLEY, QUESTS, SPONSOR, AGI, LAZY
+wrote data/study-instagram-history.md + .json
+next  python3 scripts/sheets.py <handle> (draws every post's image, numbered)
+```
+
+## sheets:iampascio
+```
+drew  @iampascio: 100 posts on 9 sheets (100 images, 0 missing) → instagram/study/iampascio/
 ```
 
 ## spend
 ```
-month  $0.90 used (2026-11-04 to 2026-12-03), plan FREE. OS budget $2, left $1.10
+month  $0.94 used (2026-11-04 to 2026-12-03), plan FREE. OS budget $2, left $1.06
    $0.500   1 runs   250 rows  harvestapi~linkedin-profile-posts
    $0.400   1 runs   200 rows  harvestapi~linkedin-post-search
-   $0.008   1 runs     3 rows  apify~instagram-profile-scraper
+   $0.026   1 runs   101 rows  scrapegeist~instagram-profile-posts-scraper
+   $0.013   1 runs     5 rows  apify~instagram-profile-scraper
    $0.004   1 runs    10 rows  apidojo~tweet-scraper
-  run 2026-11-05 16:22  API       SUCCEEDED    3 rows  $0.008  apify~instagram-profile-scraper
+  run 2026-11-05 16:53  API       SUCCEEDED  101 rows  $0.026  scrapegeist~instagram-profile-posts-scraper
+  run 2026-11-05 16:22  API       SUCCEEDED    5 rows  $0.013  apify~instagram-profile-scraper
   run 2026-11-04 16:38  API       SUCCEEDED  250 rows  $0.500  harvestapi~linkedin-profile-posts
   run 2026-11-04 16:38  API       SUCCEEDED   10 rows  $0.004  apidojo~tweet-scraper
   run 2026-11-04 16:38  API       SUCCEEDED  200 rows  $0.400  harvestapi~linkedin-post-search
