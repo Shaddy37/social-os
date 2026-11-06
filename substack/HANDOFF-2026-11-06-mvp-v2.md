@@ -48,6 +48,14 @@ Riso is used for this draft's layout only. Shadab has not picked a permanent ser
 4. Test the Substack paste, direct image uploads, mobile preview and test email.
 5. Shadab publishes; agents do not publish.
 
-## Repository sync
+## Repository sync: completed and verified
 
-At packaging time, the local files are ready but no remote commit or media-import job has been executed. The import must be approved once with its exact file count, then verified from the remote files. Keep this state honest when the job runs.
+The approved bundle was imported to `main` on November 6, 2026 at 11:08 UTC. The import log confirms the archive checksum and byte verification of all 75 imported files. The existing initial Substack handoff was preserved, so the folder contained 76 files after import.
+
+Verified import commit: https://github.com/Shaddy37/linkedin-os/commit/b044e4cfc8929cd5ba68193d5c5caec9daa0bc62
+
+`brand/LEARNED.md` now includes the three newer learning sections, the correct continuation point, and Shadab's standing rule: the OS compounds preferences, corrections, approved examples, sources, assets, render source and actual QA. Existing learning sections were preserved. This sync does not mean the account-level walkthrough or publication checks passed.
+
+## Sunday topic: recorded, not drafted or scheduled
+
+Shadab wants the Sunday post to explain this OS and how he makes the LinkedIn graphics. Use the real workflow, files, approved graphics, corrections and quality checks. Do not invent a process, results or personal history. He asked to save everything now, not start writing that piece. No Sunday calendar date has been assumed.
