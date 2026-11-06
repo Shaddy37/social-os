@@ -8,6 +8,8 @@ Nov 6, on carousels 02 and 03: "use profile image in headshot avoid these laying
 carousels make and see where laptop was holding abouts apps".
 Nov 6, later: "impascio use black and i use gradient like in single images we made earlier so we should do that for
 carousels too ... why not use own style like you were doing in 18 single images". So: ONE gradient phrase, everywhere.
+Nov 6, noon: "hashtags are not important any more ... we need to add keywords in the caption as this is my growing
+account ... caption should be soo soo much optimized for seo keywords". So: captions are written for search (section 5).
 
 **Open `instagram/library/posts/` and `instagram/library/carousels/` first and look at every image,** then
 `instagram/study/iampascio/CAROUSELS.md`. The bar is Pascio's level. Copy the feel and the shape, never a post, and
@@ -101,11 +103,32 @@ it, never re-render it away.
 - Real numbers only, with a source, checked the same day (GitHub stars, homepage counts move daily). Joke numbers live
   only inside obvious jokes (47 files, 11% battery).
 
-## 5. Captions (`instagram/CAPTIONS.md` is the gold)
-- 1 or 2 short lines, lowercase is fine. Line 1 is the punchline or the hook. Line 2 is optional: a question or a
-  save line. Then 2 hashtags (never more than 3).
+## 5. Captions: written for search (`instagram/CAPTIONS.md` is the gold)
+Why (Nov 6): he is a growing account with few followers, so new people must find him through search. Instagram search
+matches the words people type against usernames, profile names, captions and hashtags. Hashtags help search but
+"don't increase your reach" (Adam Mosseri, Dec 18, 2025), and Instagram caps them at 5 per post since then.
+1. **Line 1 (under 125 characters, it shows before "more"):** the topic in plain search words plus the hook. Name the
+   main keyword in words ("AI coding agent", "vibe coding", "tech stack", "Claude Code", "developer"). Never a joke
+   or an emoji alone.
+2. **Body:** name everything in the picture in words: every tool, object, label and number. 2 to 10 short lines.
+   Carousels with a list get the full list, one item a line.
+3. **One context line** with 2 or 3 more keywords: who it is for (solo developers, indie hackers, vibe coders,
+   software developers, AI engineers) or what it teaches.
+4. **The save line or one question** (humor posts: a tag or send line is fine).
+5. **3 to 5 specific hashtags at the end, never more than 5:** 1 broad topic tag + 2 to 4 that describe this exact
+   post. Never #explore, #reels, #fyp or anything unrelated. No numbers-only tags (write "Number 1", not "#1").
+6. **Alt text for every image** (one per slide on a carousel): one plain sentence of what is on it, with the keywords.
+   He pastes it in Advanced settings, Accessibility, Write alt text.
+- Keep his voice: the punchline stays, the keywords sit around it. Natural sentences, no keyword stuffing, never the
+  same phrase three times.
+- Keyword bank (his lane): AI agents, AI coding, AI coding agent, vibe coding, Claude Code, Codex, OpenCode, ChatGPT,
+  AI tools, tech stack, build apps with AI, ship apps solo, solo developer, indie hacker, software developer,
+  programmer, developer life, programmer humor, side project, SaaS, GitHub.
 - No links, no pitch, no price, no "DM me". "Comment WORD" at most 2 a week, and only when the thing exists.
 - No long or medium dashes. No banned words from brand/rules.json. No "What do you think?".
+- Delivery: one .txt per post (blank lines carry U+2800 so Instagram keeps the spacing) + one ALT-TEXT .txt, on his
+  ClickUp posting task. Never ask him to copy a caption out of a chat.
+- The profile name field is searchable too: keep keywords in it (instagram/PROFILE.md).
 
 ## 6. Rhythm
 - **3 posts a day** (Shadab, Nov 5: "i am posting 3 times a day remember this"), about 3 hours apart, for example
@@ -125,4 +148,5 @@ it, never re-render it away.
    simple-icons, or the logo file the tool's own site serves).
 5. Show him the PNG. Only his yes makes it final. He posts, agents never post.
 6. Save singles in `library/posts/` with the next day number and carousels in `library/carousels/<nn-name>/`, add the
-   caption to CAPTIONS.md, add a row to `library/README.md`, and write anything he says about it in brand/LEARNED.md.
+   caption (section 5 shape) and the alt text to CAPTIONS.md, add a row to `library/README.md`, and write anything he
+   says about it in brand/LEARNED.md.
