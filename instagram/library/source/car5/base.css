@@ -1,0 +1,15 @@
+@font-face{font-family:IT;src:url(file:///opt/sd-google-fonts/intertight/InterTight[wght].ttf);font-weight:100 900}
+@font-face{font-family:IN;src:url(file:///opt/sd-google-fonts/inter/Inter[opsz,wght].ttf);font-weight:100 900}
+@font-face{font-family:JB;src:url(file:///opt/sd-google-fonts/jetbrainsmono/JetBrainsMono[wght].ttf);font-weight:100 800}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1350px;background:#fff;overflow:hidden}
+body{font-family:IN;color:#0A0A0A;-webkit-font-smoothing:antialiased;position:relative}
+.h1{font-family:IT;font-weight:800;letter-spacing:-.015em;word-spacing:.05em;line-height:1.04;text-align:center}
+.gr{background:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hd{position:absolute;bottom:38px;left:0;right:0;text-align:center;font-size:22px;color:#9A9A9A;font-weight:500}
+img{display:block}
+@font-face{font-family:CV;src:url(file:///opt/sd-google-fonts/caveat/Caveat[wght].ttf);font-weight:400 700}
+.ob{mix-blend-mode:multiply}
+.t2{font-family:IT;font-weight:800;letter-spacing:-.025em;line-height:1.06;text-align:center;font-size:76px}
+.bl{list-style:none;margin:0 auto;width:max-content;font-size:31px;line-height:1.62;color:#1a1a1a;font-weight:500}
+.bl li::before{content:"\2022";margin-right:16px;color:#1a1a1a}
+.arrow{position:absolute;right:70px;bottom:110px;font-size:46px;color:#9A9A9A}
