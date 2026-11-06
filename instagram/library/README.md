@@ -3,7 +3,7 @@
 Shadab: "these are greats for now keep making me like this and push all things to os with images too".
 The images arrive through the brain robot (task `fetch-library`, scripts/fetch-library.sh), because Brain can only push
 text to GitHub. Rules for using them: instagram/PLAYBOOK.md. Captions: instagram/CAPTIONS.md.
-Where we stopped: instagram/HANDOFF-2026-11-06.md.
+Where we stopped: instagram/HANDOFF-2026-11-06.md. Before making anything new: instagram/USED.md (no repeats).
 
 ## profile/
 - profile-cartoon.png: his cartoon on the brand gradient (the OLD profile picture; now only his comic character)
@@ -37,9 +37,9 @@ Where we stopped: instagram/HANDOFF-2026-11-06.md.
 | 02-meanwhile-me/ | 6 | cover = the whole list as objects, then one object a slide | car2/s1.html to s6.html | approved Nov 6 |
 | 03-agent-habits/ | 3 | panorama (one 2160x1350 picture cut in half) + brand slide | car3/pano.html + end.html | approved Nov 6 |
 | 04-5-tools/ | 7 | tool list with real homepage screenshots, photo cover with the Apple logo on the lid | car4/s1.html to s7.html | posted Nov 6 |
-| 05-shipping-solo/ | 7 | cover = all 5 truths as real UI cards + objects, then one truth a slide (card or object, headline, 3 bullets) | car5/s1.html to s7.html | made Nov 6, waiting for his OK |
-| 06-one-more-prompt/ | 6 | same template, swap one thing: the clock time and the object change, the headline stays | car6/s1.html to s6.html | made Nov 6, waiting for his OK |
-| 07-free-claude-courses/ | 7 | course list with real Claude Academy page screenshots, one course a slide | car7/s1.html to s7.html | made Nov 6, waiting for his OK |
+| 05-shipping-solo/ | 7 | cover = all 5 truths as real-looking UI cards, then one truth a slide (card, headline, 3 bullets) | car5/s1.html to s7.html | v2 (no repeats), waiting for his OK |
+| 06-one-more-prompt/ | 6 | same template, swap one thing: the clock time and the UI card change, the headline stays | car6/s1.html to s6.html | v2 (no repeats), waiting for his OK |
+| 07-free-claude-courses/ | 7 | course list with real Claude Academy page screenshots, one course a slide | car7/s1.html to s7.html | he said "cert are looking great" |
 Captions: carousels/CAPTIONS.txt and instagram/CAPTIONS.md. Folders 05, 06 and 07 also hold ig-cXX-*.txt (caption) and
 ig-cXX-*-ALT-TEXT.txt (alt text, one line a slide), blank lines carry U+2800. carousels/captions-05-06-07.json has both as data.
 
@@ -47,12 +47,14 @@ ig-cXX-*-ALT-TEXT.txt (alt text, one line a slide), blank lines carry U+2800. ca
 The real render files: HTML + base.css + logos (svg) + photo props (props/*.png) + shot.mjs (Playwright screenshot at
 1080x1350). base.css loads Inter Tight, Inter and JetBrains Mono from Brain's machine (`file:///opt/sd-google-fonts/...`)
 and shot.mjs has Brain's paths: on another computer, point both at local copies of the same Google fonts.
-Props are AI-made photo objects (Brain), never logos. Logos are the real files.
+Props are AI-made photo objects (Brain), never logos. Logos are the real files. A prop that is already in a post is used
+up (instagram/USED.md): never reuse it.
 car2, car3, car4 = the Nov 6 carousels: base.css has the `.gr` gradient class (and `.grl`, the light one for dark
 photo covers), head.png = the OLD cartoon headshot, car4/shots = the real homepage screenshots taken Nov 6 (the -c
 files are the crops used), car4/cover-photo.png = the AI photo cover made by Brain.
 car5, car6, car7 = carousels 05 to 07 (Nov 6): head.png = his sticker photo headshot (profile-sticker.png cropped
-152,70 to 872,790, saved at 600px, shown round). car5/ui.css = the GitHub diff, Claude limit and web analytics card
-UIs (built in HTML, not screenshots: the numbers are a joke, not his real stats). Props: clock, coldchai, chai2, ups,
-rusk. car7/shots = Claude Academy course page screenshots taken Nov 6 in a fresh browser (the -c files are 1264x720
-crops), car7/tpl.html = the one-course slide template.
+152,70 to 872,790, saved at 600px, shown round). ui2.css = the UI cards (domain search, browser tabs + 16x16 favicon,
+Chrome DNS error page, privacy policy doc, support email, dark terminal, music player, sunrise widget), built in HTML:
+the names (yourapp, Jake) and numbers are a joke, not his real data. ui.css in car5 is the retired first version.
+car7/shots = Claude Academy course page screenshots taken Nov 6 in a fresh browser (the -c files are 1264x720 crops),
+car7/tpl.html = the one-course slide template.

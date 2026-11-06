@@ -4,6 +4,7 @@ Shadab, Nov 6: "we need to add keywords in the caption as this is my growing acc
 Rules: PLAYBOOK.md section 5. Copy-ready files are on his ClickUp task "Post the Instagram fresh-start set, 3 a day": ig-<post>.txt (blank lines carry U+2800) and ig-<post>-ALT-TEXT.txt. To rebuild one: copy the block below and replace every empty line with U+2800.
 Days 1 to 8 are ON HOLD ("the first few posts are bad", which ones is still open): write their SEO captions when he says which survive. Day 9 is retired.
 Carousels 05, 06 and 07 (made Nov 6) also have their caption and alt text .txt files inside their library folders.
+No repeats: every new caption and post is checked against instagram/USED.md first.
 
 ## carousel 04 · 5 tools I use to ship apps solo (7 slides)
 File: library/carousels/04-5-tools/
@@ -78,45 +79,45 @@ Save this before your next coding session. Which bad habit are you still doing?
 Alt text (Advanced settings, Accessibility, Write alt text):
 - Two columns. Bad agent habits, how vibe coders break their own apps, versus good agent habits, how the app actually ships. Ten rows from one giant prompt versus one small task at a time to starting over versus asking it to explain first.
 
-## carousel 05 · Things nobody tells you about shipping apps solo (7 slides)
-File: library/carousels/05-shipping-solo/ (planned: Mon Nov 9, 20:00 PKT)
+## carousel 05 · Things nobody tells you about shipping apps solo (7 slides, v2)
+File: library/carousels/05-shipping-solo/ (planned: Mon Nov 9, 20:00 PKT). v2 = rebuilt Nov 6 evening with no repeats.
 
 ```text
-Things nobody tells you about shipping apps solo with AI agents, from a solo developer who does it every day 👇
+Things nobody tells you about shipping apps solo as an indie developer building with AI 👇
 
-1. The 47-file diff: the agent writes it in minutes, you review it for days.
-2. The Claude usage limit hits mid-task, right before the fix works.
-3. Launch day: 1 visitor. It was me, checking if the site is live.
-4. Nobody to ask at 3 AM. No team, no standup, just you and the AI coding agent.
-5. Every chai goes cold.
+1. Naming it takes longer than building it. Every .com is taken.
+2. The favicon is 16 pixels and it eats a whole afternoon.
+3. DNS takes up to 48 hours, and you check every 5 minutes.
+4. You're also the legal team: privacy policy, terms of service, cookie banner.
+5. Your first bug report says "it doesn't work". Sent from my iPhone.
 
-Building a SaaS or side project alone with Claude Code, Codex or Cursor? This is the part nobody posts.
+Launching a SaaS, side project or first app alone with Claude Code or any AI coding agent? This is the part nobody posts.
 
-Save this for your next build. Which one hit you this week?
+Save this for your launch week. Which one got you?
 
-#solodeveloper #indiehacker #vibecoding #buildinpublic #claudecode
+#solodeveloper #indiehacker #buildinpublic #saas #vibecoding
 ```
 
 Alt text (Advanced settings, Accessibility, Write alt text):
-- slide 1: Cover: Things nobody tells you about shipping apps solo. A GitHub diff with 47 files changed, Claude's you've hit your limit card, a web analytics card showing 1 visitor, an alarm clock at 3 AM and a cup of cold chai.
-- slide 2: GitHub files changed card: 47 files, plus 4,812 and minus 2,106 lines. Text: The agent writes it. You read it all.
-- slide 3: Claude card that says you've hit your limit. Text: The limit hits mid-task.
-- slide 4: Web analytics card: 1 visitor and 38 page views in the last 24 hours. Text: Launch day: 1 visitor.
-- slide 5: Red alarm clock at 3 o'clock. Text: Nobody to ask at 3 AM.
-- slide 6: A cup of cold chai. Text: Every chai goes cold.
+- slide 1: Cover: Things nobody tells you about shipping apps solo. A domain search where every yourapp domain is taken, a support email that says it doesn't work, a 16 pixel favicon, a browser page that says this site can't be reached, and a privacy policy written by you.
+- slide 2: Domain search for yourapp: .com, .io, .ai and .dev are taken, only getyourapp-hq.app is available. Text: Naming it takes longer than building it.
+- slide 3: A browser tab with a tiny purple favicon, tabs named favicon-v14.png and favicon-final.png, and the 16 by 16 pixel icon blown up. Text: The favicon is 16 pixels.
+- slide 4: Browser page: This site can't be reached, DNS_PROBE_FINISHED_NXDOMAIN. Text: DNS takes up to 48 hours.
+- slide 5: A privacy policy, last updated today, written by the founder, the dev and the designer (you). Text: You're also the legal team.
+- slide 6: Support email from Jake. Subject: it doesn't work. Body: it doesn't work. Sent from my iPhone. Text: First bug report: it doesn't work.
 - slide 7: Shadab's photo with the line: every week I send free notes on what I built, what broke and what I'd use again.
 
-## carousel 06 · Just one more prompt, then I'll sleep (6 slides)
-File: library/carousels/06-one-more-prompt/ (planned: Tue Nov 10, 20:00 PKT)
+## carousel 06 · Just one more prompt, then I'll sleep (6 slides, v2)
+File: library/carousels/06-one-more-prompt/ (planned: Tue Nov 10, 20:00 PKT). v2 = rebuilt Nov 6 evening with no repeats.
 
 ```text
 Just one more prompt, then I'll sleep: a vibe coding night in 5 timestamps 🌙
 
-11:02 PM: chai number 1, fresh.
-1:17 AM: chai number 2, cold already.
-3:00 AM: power cut. The AI agent didn't notice.
-5:12 AM: breakfast, technically.
-7:30 AM: merged, all checks passed. Ok, one more feature.
+11:02 PM: "add dark mode. just the toggle. quick one."
+12:48 AM: 37 tabs open, all docs. Research, technically.
+2:14 AM: the same lo-fi playlist, third time.
+5:40 AM: sunrise in 44 minutes.
+7:30 AM: dark mode works. Ok, one more feature.
 
 Every developer coding late at night with Claude Code or any AI coding agent has said this line.
 
@@ -126,11 +127,11 @@ Send this to the friend who says "5 more minutes" to their agent.
 ```
 
 Alt text (Advanced settings, Accessibility, Write alt text):
-- slide 1: 11:02 PM on Friday and a fresh glass of chai. Text: just one more prompt, then I'll sleep.
-- slide 2: 1:17 AM and a cup of cold chai. Text: just one more prompt, then I'll sleep.
-- slide 3: 3:00 AM and a UPS during a power cut while the AI agent keeps running. Text: just one more prompt, then I'll sleep.
-- slide 4: 5:12 AM and a plate of rusks for breakfast. Text: just one more prompt, then I'll sleep.
-- slide 5: 7:30 AM and a GitHub pull request, merged, all checks have passed. Text: ok, one more feature, then I'll sleep.
+- slide 1: 11:02 PM on Friday. A terminal with the prompt: add dark mode, just the toggle, quick one. Text: just one more prompt, then I'll sleep.
+- slide 2: 12:48 AM. A browser with 37 tabs open, all of them docs. Text: just one more prompt, then I'll sleep.
+- slide 3: 2:14 AM. A music player on repeat: lo-fi beats to code to. Text: just one more prompt, then I'll sleep.
+- slide 4: 5:40 AM. A weather widget: sunrise at 6:24 AM, in 44 minutes. Text: just one more prompt, then I'll sleep.
+- slide 5: 7:30 AM. A terminal: dark mode added, 1 file changed, tests pass, then the prompt: nice, now add a settings page. Text: ok, one more feature, then I'll sleep.
 - slide 6: Shadab's photo with the line: every week I send free notes on what I built, what broke and what I'd use again.
 
 ## carousel 07 · 5 free Claude courses with a certificate (7 slides)
