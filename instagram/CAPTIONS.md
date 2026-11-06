@@ -3,6 +3,7 @@
 Shadab, Nov 6: "we need to add keywords in the caption as this is my growing account i need everything to target new accounts in search everywhere ... caption should be soo soo much optimized for seo keywords".
 Rules: PLAYBOOK.md section 5. Copy-ready files are on his ClickUp task "Post the Instagram fresh-start set, 3 a day": ig-<post>.txt (blank lines carry U+2800) and ig-<post>-ALT-TEXT.txt. To rebuild one: copy the block below and replace every empty line with U+2800.
 Days 1 to 8 are ON HOLD ("the first few posts are bad", which ones is still open): write their SEO captions when he says which survive. Day 9 is retired.
+Carousels 05, 06 and 07 (made Nov 6) also have their caption and alt text .txt files inside their library folders.
 
 ## carousel 04 · 5 tools I use to ship apps solo (7 slides)
 File: library/carousels/04-5-tools/
@@ -76,6 +77,89 @@ Save this before your next coding session. Which bad habit are you still doing?
 
 Alt text (Advanced settings, Accessibility, Write alt text):
 - Two columns. Bad agent habits, how vibe coders break their own apps, versus good agent habits, how the app actually ships. Ten rows from one giant prompt versus one small task at a time to starting over versus asking it to explain first.
+
+## carousel 05 · Things nobody tells you about shipping apps solo (7 slides)
+File: library/carousels/05-shipping-solo/ (planned: Mon Nov 9, 20:00 PKT)
+
+```text
+Things nobody tells you about shipping apps solo with AI agents, from a solo developer who does it every day 👇
+
+1. The 47-file diff: the agent writes it in minutes, you review it for days.
+2. The Claude usage limit hits mid-task, right before the fix works.
+3. Launch day: 1 visitor. It was me, checking if the site is live.
+4. Nobody to ask at 3 AM. No team, no standup, just you and the AI coding agent.
+5. Every chai goes cold.
+
+Building a SaaS or side project alone with Claude Code, Codex or Cursor? This is the part nobody posts.
+
+Save this for your next build. Which one hit you this week?
+
+#solodeveloper #indiehacker #vibecoding #buildinpublic #claudecode
+```
+
+Alt text (Advanced settings, Accessibility, Write alt text):
+- slide 1: Cover: Things nobody tells you about shipping apps solo. A GitHub diff with 47 files changed, Claude's you've hit your limit card, a web analytics card showing 1 visitor, an alarm clock at 3 AM and a cup of cold chai.
+- slide 2: GitHub files changed card: 47 files, plus 4,812 and minus 2,106 lines. Text: The agent writes it. You read it all.
+- slide 3: Claude card that says you've hit your limit. Text: The limit hits mid-task.
+- slide 4: Web analytics card: 1 visitor and 38 page views in the last 24 hours. Text: Launch day: 1 visitor.
+- slide 5: Red alarm clock at 3 o'clock. Text: Nobody to ask at 3 AM.
+- slide 6: A cup of cold chai. Text: Every chai goes cold.
+- slide 7: Shadab's photo with the line: every week I send free notes on what I built, what broke and what I'd use again.
+
+## carousel 06 · Just one more prompt, then I'll sleep (6 slides)
+File: library/carousels/06-one-more-prompt/ (planned: Tue Nov 10, 20:00 PKT)
+
+```text
+Just one more prompt, then I'll sleep: a vibe coding night in 5 timestamps 🌙
+
+11:02 PM: chai number 1, fresh.
+1:17 AM: chai number 2, cold already.
+3:00 AM: power cut. The AI agent didn't notice.
+5:12 AM: breakfast, technically.
+7:30 AM: merged, all checks passed. Ok, one more feature.
+
+Every developer coding late at night with Claude Code or any AI coding agent has said this line.
+
+Send this to the friend who says "5 more minutes" to their agent.
+
+#vibecoding #programmerhumor #developerlife #claudecode #codinglife
+```
+
+Alt text (Advanced settings, Accessibility, Write alt text):
+- slide 1: 11:02 PM on Friday and a fresh glass of chai. Text: just one more prompt, then I'll sleep.
+- slide 2: 1:17 AM and a cup of cold chai. Text: just one more prompt, then I'll sleep.
+- slide 3: 3:00 AM and a UPS during a power cut while the AI agent keeps running. Text: just one more prompt, then I'll sleep.
+- slide 4: 5:12 AM and a plate of rusks for breakfast. Text: just one more prompt, then I'll sleep.
+- slide 5: 7:30 AM and a GitHub pull request, merged, all checks have passed. Text: ok, one more feature, then I'll sleep.
+- slide 6: Shadab's photo with the line: every week I send free notes on what I built, what broke and what I'd use again.
+
+## carousel 07 · 5 free Claude courses with a certificate (7 slides)
+File: library/carousels/07-free-claude-courses/ (planned: Wed Nov 11, 20:00 PKT). Facts checked Nov 6 on academy.claude.com: recount hours and lessons on posting day.
+
+```text
+5 free Claude courses with a certificate, straight from Anthropic's Claude Academy 🎓
+
+1. Claude 101: Claude for everyday work. 2.5 hours, 13 lessons.
+2. Claude Code 101: build software with Claude Code. 1.5 hours, 12 lessons.
+3. Claude Code in action: long, hands-off coding sessions. 1 hour, 9 lessons.
+4. Introduction to Model Context Protocol: build your first MCP server. 1 hour, 10 lessons.
+5. Building with the Claude API: tools, RAG and agents. 9 hours, 67 lessons.
+
+All free with a Claude account. Pass the quiz, get the completion certificate and add it to LinkedIn. A few hands-on lessons need a paid plan or an API key.
+
+Save this and start with Claude 101 tonight. Which one are you taking first?
+
+#claudecode #anthropic #aicourses #learnai #freecourses
+```
+
+Alt text (Advanced settings, Accessibility, Write alt text):
+- slide 1: Cover: 5 free Claude courses with a certificate. Screenshots of Claude Academy course pages fanned out, the Claude logo, and the tags free, certificate, Add to LinkedIn.
+- slide 2: Claude Academy page for Claude 101. Claude for everyday work: 2.5 hours, 13 lessons, free certificate.
+- slide 3: Claude Academy page for Claude Code 101. Build software with Claude Code: 1.5 hours, 12 lessons, free certificate.
+- slide 4: Claude Academy page for Claude Code in action. Long, hands-off coding sessions: 1 hour, 9 lessons, free certificate.
+- slide 5: Claude Academy page for Introduction to Model Context Protocol. Build your first MCP server: 1 hour, 10 lessons, free certificate.
+- slide 6: Claude Academy page for Building with the Claude API. Tools, RAG and agents on the API: 9 hours, 67 lessons, free certificate.
+- slide 7: Shadab's photo with the line: every week I send free notes on what I built, what broke and what I'd use again.
 
 ## day 10 · carousel 1, my 4 AI agents ranked by GitHub stars (6 slides)
 File: library/posts/day-10-carousel-agents-by-stars

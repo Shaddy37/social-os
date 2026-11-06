@@ -6,8 +6,8 @@ text to GitHub. Rules for using them: instagram/PLAYBOOK.md. Captions: instagram
 Where we stopped: instagram/HANDOFF-2026-11-06.md.
 
 ## profile/
-- profile-cartoon.png: his cartoon on the brand gradient (his profile picture, and the headshot on every brand slide)
-- profile-sticker.png: his real photo as a white-bordered sticker on the gradient
+- profile-cartoon.png: his cartoon on the brand gradient (the OLD profile picture; now only his comic character)
+- profile-sticker.png: his real photo as a white-bordered sticker on the gradient (his profile picture on every social since Nov 6, and the headshot on every new brand slide)
 
 ## posts/ (singles + carousel 1)
 | day | file | family | made from (source/) |
@@ -31,13 +31,17 @@ Where we stopped: instagram/HANDOFF-2026-11-06.md.
 | 17 | day-17-dev-history.png | timeline | ig6/p16.html |
 | 18 | day-18-mom-was-right.png | what X thinks I do | ig6/p17.html |
 
-## carousels/ (approved Nov 6, final gradient versions; all slides in order, in ONE post)
-| folder | slides | shape | made from (source/) |
-|---|---|---|---|
-| 02-meanwhile-me/ | 6 | cover = the whole list as objects, then one object a slide | car2/s1.html to s6.html |
-| 03-agent-habits/ | 3 | panorama (one 2160x1350 picture cut in half) + brand slide | car3/pano.html + end.html |
-| 04-5-tools/ | 7 | tool list with real homepage screenshots, photo cover with the Apple logo on the lid | car4/s1.html to s7.html |
-Captions: carousels/CAPTIONS.txt and instagram/CAPTIONS.md.
+## carousels/ (all slides in order, in ONE post)
+| folder | slides | shape | made from (source/) | status |
+|---|---|---|---|---|
+| 02-meanwhile-me/ | 6 | cover = the whole list as objects, then one object a slide | car2/s1.html to s6.html | approved Nov 6 |
+| 03-agent-habits/ | 3 | panorama (one 2160x1350 picture cut in half) + brand slide | car3/pano.html + end.html | approved Nov 6 |
+| 04-5-tools/ | 7 | tool list with real homepage screenshots, photo cover with the Apple logo on the lid | car4/s1.html to s7.html | posted Nov 6 |
+| 05-shipping-solo/ | 7 | cover = all 5 truths as real UI cards + objects, then one truth a slide (card or object, headline, 3 bullets) | car5/s1.html to s7.html | made Nov 6, waiting for his OK |
+| 06-one-more-prompt/ | 6 | same template, swap one thing: the clock time and the object change, the headline stays | car6/s1.html to s6.html | made Nov 6, waiting for his OK |
+| 07-free-claude-courses/ | 7 | course list with real Claude Academy page screenshots, one course a slide | car7/s1.html to s7.html | made Nov 6, waiting for his OK |
+Captions: carousels/CAPTIONS.txt and instagram/CAPTIONS.md. Folders 05, 06 and 07 also hold ig-cXX-*.txt (caption) and
+ig-cXX-*-ALT-TEXT.txt (alt text, one line a slide), blank lines carry U+2800. carousels/captions-05-06-07.json has both as data.
 
 ## source/
 The real render files: HTML + base.css + logos (svg) + photo props (props/*.png) + shot.mjs (Playwright screenshot at
@@ -45,5 +49,10 @@ The real render files: HTML + base.css + logos (svg) + photo props (props/*.png)
 and shot.mjs has Brain's paths: on another computer, point both at local copies of the same Google fonts.
 Props are AI-made photo objects (Brain), never logos. Logos are the real files.
 car2, car3, car4 = the Nov 6 carousels: base.css has the `.gr` gradient class (and `.grl`, the light one for dark
-photo covers), head.png = his profile-picture headshot, car4/shots = the real homepage screenshots taken Nov 6 (the -c
+photo covers), head.png = the OLD cartoon headshot, car4/shots = the real homepage screenshots taken Nov 6 (the -c
 files are the crops used), car4/cover-photo.png = the AI photo cover made by Brain.
+car5, car6, car7 = carousels 05 to 07 (Nov 6): head.png = his sticker photo headshot (profile-sticker.png cropped
+152,70 to 872,790, saved at 600px, shown round). car5/ui.css = the GitHub diff, Claude limit and web analytics card
+UIs (built in HTML, not screenshots: the numbers are a joke, not his real stats). Props: clock, coldchai, chai2, ups,
+rusk. car7/shots = Claude Academy course page screenshots taken Nov 6 in a fresh browser (the -c files are 1264x720
+crops), car7/tpl.html = the one-course slide template.
