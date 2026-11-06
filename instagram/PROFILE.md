@@ -7,12 +7,18 @@ Profile status: Removed content and messaging issues = clear. Limits to your rea
 So there is NO reach penalty. The 0 views came from the content and the followers (AUDIT-shadabdoai.md causes 1, 3, 4, 5,
 6, 7), not from a block. He switched to a creator account (Digital creator) and is cleaning the following list.
 
-## Photo (pick one)
-- Recommended: the cartoon of him on the brand gradient (same cartoon as the comics): https://t9018822343.p.clickup-attachments.com/t9018822343/a8e0c974-0cab-41ea-bea5-a2308b5d9850/generated-image-3bbf8322-a995-418a-989f-412c6eb335c0.png?view=open
-- Option: his real photo as a white-bordered sticker on the gradient: https://t9018822343.p.clickup-attachments.com/t9018822343/4cf8c0d5-48ca-4c3e-8115-ac4c3c55be6b/generated-image-672633c9-9b6e-4e9b-9c99-9498cec8b104.png?view=open
+## Photo: CHOSEN Nov 6, on every social
+- **`instagram/library/profile/profile-sticker.png`**: his real photo as a white-bordered sticker on the violet to
+  magenta to orange gradient. His words, Nov 6 noon: "i choose this profile no need to update existing one but from now
+  on keep this ... i like this profile soo much its now on every social".
+- It is his picture on Instagram, LinkedIn, X, Facebook and Substack, and the headshot on every NEW graphic (cropped
+  round). Posts made before Nov 6 noon keep their old headshot: no re-renders.
+- Retired as profile picture and headshot: the cartoon on the gradient (`profile-cartoon.png`). The cartoon stays only
+  as his character inside comics.
 
-## Name field (searchable, 34 characters)
-Shadab | AI agents + builder memes
+## Name field (searchable)
+Now: Shadab | AI agents + builder memes
+Suggested for search (Nov 6, not applied, his call): Shadab | AI Tools, Vibe Coding & Claude Code
 
 ## Bio (Instagram max 150 characters)
 Recommended (A, 115):
@@ -43,3 +49,4 @@ Retired: the first bio A ("Solo builder from Pakistan" + flag). Never use it.
 - Remove the old "200+ Workflows" bio for good (banned claim).
 - Keep the handle @shadabdoai. It is on every graphic.
 - Posting window 20:00 to 23:00 PKT = 10 AM to 1 PM New York, 3 to 6 PM London. It already fits a world audience.
+- Captions are written for search since Nov 6 (PLAYBOOK.md section 5, CAPTIONS.md).
