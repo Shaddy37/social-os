@@ -10,6 +10,8 @@ Nov 6, later: "impascio use black and i use gradient like in single images we ma
 carousels too ... why not use own style like you were doing in 18 single images". So: ONE gradient phrase, everywhere.
 Nov 6, noon: "hashtags are not important any more ... we need to add keywords in the caption as this is my growing
 account ... caption should be soo soo much optimized for seo keywords". So: captions are written for search (section 5).
+Nov 6, 12:00: "i choose this profile no need to update existing one but from now on keep this" (profile-sticker.png).
+So: the sticker photo is his face on every new headshot (section 2).
 
 **Open `instagram/library/posts/` and `instagram/library/carousels/` first and look at every image,** then
 `instagram/study/iampascio/CAROUSELS.md`. The bar is Pascio's level. Copy the feel and the shape, never a post, and
@@ -37,8 +39,10 @@ never his black look: the gradient phrase is what makes it ours. Where we stoppe
   cards that look 100% real (iOS notification, Stripe, GitHub PR, "All checks have passed", Vercel "Ready", the Claude
   limit card), real website screenshots, or a comic with his cartoon self. Fewer words than you think.
 - Real objects keep their real logo: a MacBook shows the Apple logo on the lid (Nov 6: "just add logo to macbook").
-- His face on a brand slide = his profile picture (`library/profile/profile-cartoon.png`) as a round headshot. Never
-  a lounging, leaning-back or lying-down picture of him (Nov 6: "avoid these laying off images").
+- His face on a brand slide = his profile picture `library/profile/profile-sticker.png` (his real photo on the
+  gradient, chosen Nov 6 noon, on every social), cropped round on the face. Posts made before Nov 6 noon keep their
+  cartoon headshot: no re-renders. The cartoon stays only as his comic character. Never a lounging, leaning-back or
+  lying-down picture of him (Nov 6: "avoid these laying off images"). Never generate his face.
 - Footer: `@shadabdoai`, small grey, centered. Nothing else at the bottom.
 - Never: paper or bone backgrounds, hard black offset shadows, orange blocks, mono UPPERCASE labels, fake UIs built
   from boxes, emoji as the picture, dense text, LinkedIn infographics, big faded background logos, data-card slides,
@@ -84,10 +88,12 @@ it, never re-render it away.
   slide: icon tile, name, the tool's real homepage screenshot in a browser frame, 1 plain line on what it does with
   its gradient phrase, 1 grey line on how HE uses it (true only). Screenshots: taken the same week in a fresh browser,
   popups closed, no cursor in shot.
-- Last slide = the same brand slide every time: his profile-picture headshot, "Every week I send free notes on" with
-  "free notes" in the gradient, "(link in bio)", the Caveat "Shadab" sign-off. Never a price.
+- Last slide = the same brand slide every time: his profile-picture headshot (the sticker photo since Nov 6 noon),
+  "Every week I send free notes on" with "free notes" in the gradient, "(link in bio)", the Caveat "Shadab" sign-off.
+  Never a price.
 - 3 to 12 slides, about 6 is the sweet spot. Never data cards (our carousel 1 read like documentation).
-- Files: `library/carousels/<nn-name>/slide-N.png`. Render files: `library/source/car2`, `car3`, `car4`.
+- Files: `library/carousels/<nn-name>/slide-N.png`. Render files: `library/source/car2`, `car3`, `car4` (their head.png
+  is the old cartoon: make a new one from the sticker photo for new carousels).
 
 ## 4. Ideas
 - About 7 in 10 posts: the builder's life and feelings (waiting on agents, the limit hitting mid-task, 47-file diffs,
