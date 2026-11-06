@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-06",
+  "slug": "claude-certificates",
+  "format": "graphic",
+  "theme": "light",
+  "trend": {
+    "id": "brain-live",
+    "title": "Claude certificate posts blowing up on LinkedIn (Ruben Hassid and others); Claude Academy has 28 free courses",
+    "url": "https://academy.claude.com/courses",
+    "seen": "2026-11-06",
+    "note": "Shadab picked it on Nov 6: 'use claude cert but stop this moving angle'. No Skilljar-closing angle."
+  },
+  "pillar": "Free resource (W3)",
+  "funnel": "TOFU",
+  "worlds": ["spreadsheet-typing"],
+  "picked": "spreadsheet-typing",
+  "files": "GIF, MP4, poster and render source on his ClickUp task 'Post the Claude certificates (Fri) and ChatGPT GIFs (Sat) on LinkedIn' (linkedin-render-src-nov-6.zip has certs.html)"
+}

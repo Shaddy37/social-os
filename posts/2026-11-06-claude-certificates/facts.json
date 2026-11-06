@@ -1,0 +1,28 @@
+{
+  "read": "2026-11-06",
+  "facts": [
+    { "value": "28", "means": "free courses in the Claude Academy catalog", "source": "https://academy.claude.com/courses" },
+    { "value": "12", "means": "courses on Shadab's list, all marked Completion badge in the catalog", "source": "https://academy.claude.com/courses" },
+    { "value": "31.5 hours", "means": "sum of Anthropic's own hour estimates for the 12: 2.5+4+3.5+2.5+2.5+1.5+1+1+1.5+1.5+9+1", "source": "https://academy.claude.com/courses" },
+    { "value": "191 lessons", "means": "sum of lessons for the 12 (13+14+13+14+11+12+9+10+11+13+67+4)", "source": "https://academy.claude.com/courses" },
+    { "value": "67 lessons, 8 quizzes, 9 hr", "means": "Building with the Claude API", "source": "https://academy.claude.com/courses/building-with-the-claude-api" },
+    { "value": "4 lessons, 1 hr", "means": "Introduction to evals", "source": "https://academy.claude.com/courses" },
+    { "value": "unlimited retakes, Download PDF, Add to LinkedIn, public verification link, free Claude account", "means": "how badges work", "source": "https://academy.claude.com/help" },
+    { "value": "paid, proctored, Pearson + Credly, partner program only", "means": "the Claude certification exams are a different thing from the free badges", "source": "https://academy.claude.com/help" },
+    { "value": "paid plan or API key", "means": "Cowork needs a paid plan, Claude Code 101 needs a paid plan or an API key, Platform 101 and evals need a Console account", "source": "https://academy.claude.com/courses/introduction-to-claude-cowork" }
+  ],
+  "links_checked": [
+    "https://academy.claude.com/courses/claude-101",
+    "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+    "https://academy.claude.com/courses/ai-capabilities-and-limitations",
+    "https://academy.claude.com/courses/introduction-to-claude-cowork",
+    "https://academy.claude.com/courses/introduction-to-claude-tag",
+    "https://academy.claude.com/courses/claude-code-101",
+    "https://academy.claude.com/courses/claude-code-in-action",
+    "https://academy.claude.com/courses/introduction-to-model-context-protocol",
+    "https://academy.claude.com/courses/model-context-protocol-advanced-topics",
+    "https://academy.claude.com/courses/claude-platform-101",
+    "https://academy.claude.com/courses/building-with-the-claude-api",
+    "https://academy.claude.com/courses/introduction-to-evals"
+  ]
+}
