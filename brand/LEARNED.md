@@ -2,7 +2,13 @@
 
 The OS exists to keep learning him (Shadab, Nov 5: "this is what I am building this OS for: to keep improving, to keep understanding me better").
 Every agent reads this file before /idea, /design and /caption. When he teaches a new rule, add it here first: the date, his words, the rule, where it is enforced.
-Where the last chat stopped: instagram/HANDOFF-2026-11-06.md.
+Where the last chat stopped: substack/HANDOFF-2026-11-06.md (Substack, the next chat) and instagram/HANDOFF-2026-11-06.md (Instagram).
+
+## 2026-11-06 (midday) · Copy-paste that survives LinkedIn, no artifacts, Facebook as a still
+- His words: "can you please make it copy paste ready actully when i paste into to the linkedin it got veyr bad make sure thw way i copy and paste exactly there", then "ok good but from now on avoid making artifacts it costs me money", then "ok need a fb post in png".
+- The rules: (1) Never hand him post text to copy out of a chat or a task description: that carries formatting and LinkedIn mangles it. Give plain .txt files, one per piece, numbered in posting order: 1-linkedin-post, 2-first-comment-60s, 3-repost-ask-45min, 4-bonus-comment-3h, 5-x-post, 6-facebook-post, 7-facebook-first-comment. Blank lines in LinkedIn and Facebook files carry U+2800 (an invisible character) so the spacing survives the paste; X files keep normal blank lines. He opens the file, Ctrl+A, Ctrl+C, pastes. (2) No ClickUp artifacts (interactive pages) unless he asks for one: they cost him money. The copy desk made today stays, no more. (3) Facebook gets a static PNG, 4:5, 2160x2700: the final frame of the LinkedIn visual with every motion-only prop (keyboard, cursor) swapped for a DO-style strip (here: 3 steps to the badge plus the honest line). Links go in the first comment, and the image points there.
+- Files: posts/2026-11-06-claude-certificates/ and posts/2026-11-07-chatgpt-gifs/, each with copy/, media/ and src/ (robot task fetch-library, which may unzip into posts/ since today), plus facebook.md.
+- Next lane: Substack, in a new chat: substack/HANDOFF-2026-11-06.md.
 
 ## 2026-11-06 · LinkedIn GIFs: typing, lots happening, like the unslop post
 - His words: "for gif my recommedation is in excel style a course name and about course with all links in posts and but animation should be perfect a keyborad style typing for courses name about courses and more animation the animations we put in the unslop posts that was best lots happeing i want same thing for it to". Then: "use claude cert but stop this moving angel" and "make post for chatgpt now make gifs and add uses cases for it or any good thing that people will love".
@@ -90,4 +96,5 @@ Where the last chat stopped: instagram/HANDOFF-2026-11-06.md.
 - Nov 5: the judge knows his taste now: "picked" in post.json = his one design is final; the logo rule is checked (2+ card logos, 2 to 4 faded background logos); never the same layout 2 posts in a row; "spare": true posts are skipped.
 
 - Nov 5: Apify on a budget. His words: "apify is costing me too much in 2 days 1 dollars it is too much try going for less". The guard reads the real month from Apify before every paid run: $2 a month, $0.25 a run, big pulls cut to fit. Cheapest actor per job (Instagram: 12 posts a creator for about $0.003). His history pull (250 posts) is done once, never again. npm run spend shows where it went. Creators he wants to post like go in data/study.json, then npm run study. Nov 5: slides:<handle>:<codes> pulls every slide of chosen posts (7 posts = $0.019).
+
 
