@@ -1,0 +1,286 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Claude certificates, Nov 6 2026. A real-looking spreadsheet that types itself: course, what you learn, lessons,
+     hours (data bars grow), badge (checkbox ticks with the space bar), link (typed, then pasted with cmd+V),
+     a keyboard under it lights every key that is pressed, the selection box walks cell to cell, the formula bar
+     mirrors it, the status bar counts, then =SUM lands 31.5 and the cost cell types $0.
+     Facts: academy.claude.com/courses, read 2026-11-06. ?theme=light, window.at(t). -->
+<style>
+@font-face{font-family:SG;src:url(file:///opt/sd-google-fonts/spacegrotesk/SpaceGrotesk[wght].ttf);font-weight:300 700}
+@font-face{font-family:DM;src:url(file:///opt/sd-google-fonts/dmsans/DMSans[opsz,wght].ttf);font-weight:100 1000}
+@font-face{font-family:JB;src:url(file:///opt/sd-google-fonts/jetbrainsmono/JetBrainsMono[wght].ttf);font-weight:100 800}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888;width:1080px}
+.b{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:DM,sans-serif}
+.light{--bg:#F7F8FC;--bg2:#EEF1F8;--ink:#0B1220;--body:#343D52;--muted:#5F6880;--card:#FFFFFF;--line:#DCE0EA;--gl:rgba(11,18,32,.045);
+ --g1:#6D28D9;--g2:#C026D3;--g3:#EA580C;--xg:#107C41;--xgl:#E6F2EA;--hl:#0563C1;--cell:#E1E5EC;--hd:#F3F5F8}
+.bg{position:absolute;inset:0;background:linear-gradient(180deg,var(--bg) 0,var(--bg2) 1350px)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:30px 30px}
+.deco{position:absolute;inset:0;pointer-events:none;overflow:hidden}.dl{position:absolute;will-change:transform}
+.hd{position:absolute;left:52px;right:52px;top:34px}
+.eye{font-family:JB;font-weight:700;font-size:13px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.eye i{width:8px;height:8px;border-radius:50%;background:linear-gradient(90deg,var(--g1),var(--g3))}
+h1{font-family:SG;font-weight:700;font-size:60px;line-height:1.02;letter-spacing:-.035em;color:var(--ink);margin-top:10px}
+.grad{background:linear-gradient(90deg,var(--g1),var(--g2) 55%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:2px}
+.sub{display:flex;align-items:center;justify-content:space-between;margin-top:12px;gap:20px}
+.sub p{font-size:19px;line-height:1.36;color:var(--body);font-weight:500;max-width:660px}
+.sub p b{color:var(--ink);font-weight:700}
+.by{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--ink);white-space:nowrap}
+.by img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--g2)}
+
+/* the sheet */
+#ss{position:absolute;left:44px;width:992px;top:262px;height:684px;background:#fff;border:1.5px solid #CBD2DD;border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -36px rgba(11,18,32,.45)}
+.xt{position:absolute;left:0;right:0;top:0;height:42px;background:var(--xg);display:flex;align-items:center;gap:12px;padding:0 14px;color:#fff}
+.xt .ic{width:24px;height:24px;border-radius:5px;background:#fff;display:grid;place-items:center;flex:none}
+.xt .ic svg{width:15px;height:15px}
+.xt .as{font-size:13px;font-weight:600;opacity:.92;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.xt .as i{width:26px;height:14px;border-radius:999px;background:rgba(255,255,255,.95);position:relative;display:inline-block}
+.xt .as i::after{content:"";position:absolute;right:2px;top:2px;width:10px;height:10px;border-radius:50%;background:var(--xg)}
+.xt .fn{font-size:15px;font-weight:700;letter-spacing:-.01em;margin-left:8px;white-space:nowrap}
+.xt .sv{font-size:13px;font-weight:500;opacity:.88;white-space:nowrap;min-width:92px}
+.xt .se{margin-left:auto;width:250px;height:26px;border-radius:7px;background:rgba(255,255,255,.18);font-size:13px;display:flex;align-items:center;padding:0 10px;opacity:.95;white-space:nowrap}
+.xt .av{width:28px;height:28px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.85)}
+.xr{position:absolute;left:0;right:0;top:42px;height:34px;background:#F3F4F6;border-bottom:1px solid #DADFE6;display:flex;align-items:flex-end;gap:2px;padding:0 10px;font-size:13.5px;font-weight:600;color:#424A5A}
+.xr span{padding:0 11px 8px;white-space:nowrap}
+.xr span.on{color:var(--xg);box-shadow:inset 0 -3px 0 var(--xg)}
+.xr .tb{margin-left:auto;display:flex;gap:14px;padding-bottom:8px;font-family:JB;font-size:12.5px;font-weight:700;color:#5F6880}
+.xf{position:absolute;left:0;right:0;top:76px;height:38px;display:flex;align-items:center;border-bottom:1px solid #DADFE6;background:#fff}
+.xf .nb{width:84px;height:100%;display:flex;align-items:center;justify-content:center;font-family:JB;font-size:14px;font-weight:700;color:#202838;border-right:1px solid #DADFE6}
+.xf .gl{display:flex;gap:12px;padding:0 12px;font-family:JB;font-size:13.5px;color:#8A93A6;font-weight:700;border-right:1px solid #DADFE6;height:100%;align-items:center}
+.xf .gl em{font-style:italic;color:#5F6880}
+.xf .fv{flex:1;padding:0 14px;font-family:JB;font-size:15px;font-weight:600;color:#0B1220;white-space:nowrap;overflow:hidden}
+.car{display:inline-block;width:2px;height:17px;background:var(--xg);vertical-align:-3px;margin-left:1px}
+#g{position:absolute;left:0;right:0;top:114px;height:518px;overflow:hidden}
+.c{position:absolute;border-right:1px solid var(--cell);border-bottom:1px solid var(--cell);display:flex;align-items:center;padding:0 10px;overflow:hidden;white-space:nowrap}
+.c.let{background:var(--hd);justify-content:center;font-family:JB;font-size:11.5px;font-weight:700;color:#6B7487;padding:0}
+.c.rn{background:var(--hd);justify-content:center;font-family:JB;font-size:11.5px;font-weight:700;color:#6B7487;padding:0}
+.c.let.on,.c.rn.on{background:#D7E9DD;color:var(--xg);box-shadow:inset 0 -2px 0 var(--xg)}
+.c.rn.on{box-shadow:inset -2px 0 0 var(--xg)}
+.c.h{background:#F7F9FB;font-size:13px;font-weight:800;color:#3B4456;letter-spacing:.02em;text-transform:uppercase}
+.c.num{justify-content:flex-end;font-family:JB;font-size:15px;font-weight:700;color:#0B1220}
+.c .lg{width:22px;height:22px;flex:none;margin-right:9px;border-radius:6px;display:grid;place-items:center;background:#F4F1EC;border:1px solid #ECE5DA}
+.c .lg img{width:15px;height:15px}
+.c .nm{font-size:15.5px;font-weight:700;color:#0B1220;letter-spacing:-.01em}
+.c .ln{font-size:14px;font-weight:500;color:#343D52}
+.c .bar{position:absolute;left:6px;top:7px;bottom:7px;width:0;border-radius:4px;background:linear-gradient(90deg,rgba(109,40,217,.28),rgba(192,38,211,.16));box-shadow:inset 3px 0 0 #6D28D9}
+.c .v{position:relative}
+.c.ck{justify-content:center}
+.bx{width:18px;height:18px;border-radius:4px;border:1.8px solid #9AA3B5;display:grid;place-items:center;background:#fff}
+.bx.on{background:var(--xg);border-color:var(--xg)}
+.bx svg{width:12px;height:12px;opacity:0}.bx.on svg{opacity:1}
+.c .hk{font-size:14px;font-weight:600;color:var(--hl);text-decoration:underline;text-underline-offset:3px}
+.c.tot{background:#F3F7F4;border-top:2px solid #0B1220}
+.c.tot .tl{font-family:JB;font-size:12.5px;font-weight:800;letter-spacing:.12em;color:#0B1220}
+.c.tot.num{font-size:18px;font-weight:800}
+.c .fl{position:absolute;inset:0;background:var(--xg);opacity:0}
+.c .cost{font-family:JB;font-size:15px;font-weight:800;color:#0B1220}
+#sel{position:absolute;border:2.5px solid var(--xg);z-index:5;pointer-events:none;left:0;top:0;opacity:0}
+#sel::after{content:"";position:absolute;right:-5px;bottom:-5px;width:8px;height:8px;background:var(--xg);border:1.5px solid #fff}
+.xs{position:absolute;left:0;right:0;top:632px;height:28px;background:#F3F4F6;border-top:1px solid #DADFE6;display:flex;align-items:center;gap:4px;padding:0 10px}
+.xs span{font-size:13px;font-weight:600;color:#5F6880;padding:5px 14px;border-radius:6px 6px 0 0;white-space:nowrap}
+.xs span.on{color:var(--xg);background:#fff;box-shadow:inset 0 -3px 0 var(--xg);font-weight:800}
+.xs b{font-family:JB;font-size:16px;color:#7C8597;padding:0 8px}
+.xb{position:absolute;left:0;right:0;top:660px;height:24px;background:#EEF0F3;display:flex;align-items:center;padding:0 14px;font-size:12.5px;font-weight:600;color:#4A5366;gap:22px}
+.xb .md{min-width:52px}
+.xb .st{margin-left:auto;display:flex;gap:22px;font-family:JB;font-size:12.5px;font-weight:700;color:#202838}
+.xb .zm{font-family:JB;color:#6B7487}
+
+/* the keyboard */
+#kb{position:absolute;left:96px;width:888px;top:960px;height:216px;border-radius:22px;background:linear-gradient(180deg,#E9ECF1,#DCE1E9);border:1px solid #C9CFDA;box-shadow:0 22px 40px -26px rgba(11,18,32,.45),inset 0 1px 0 #fff}
+.k{position:absolute;height:33px;border-radius:7px;background:linear-gradient(180deg,#FFFFFF,#F4F6F9);border:1px solid #CDD3DE;box-shadow:0 2px 0 #B9C0CD;display:flex;align-items:center;justify-content:center;font-family:JB;font-size:13px;font-weight:700;color:#3B4456;text-transform:uppercase;transition:none}
+.k.sm{font-size:10.5px;letter-spacing:.06em;text-transform:lowercase;color:#6B7487;justify-content:flex-start;padding-left:9px}
+.k.dn{background:linear-gradient(180deg,#7C3AED,#6D28D9);border-color:#5B21B6;color:#fff;box-shadow:0 0 0 #B9C0CD,0 0 0 3px rgba(124,58,237,.18);transform:translateY(2px)}
+.k.dn.sm{color:#fff}
+.k.gw{background:linear-gradient(180deg,#EFE7FF,#E7DCFF);border-color:#C9B5F5}
+
+.vd{position:absolute;left:52px;right:52px;top:1192px;height:62px;border-radius:16px;display:flex;align-items:center;gap:16px;padding:0 22px;background:#0B1220;border:1px solid #2A3B60}
+.vd .kk{font-family:JB;font-weight:800;font-size:12px;letter-spacing:.14em;color:#1A0E06;background:#FF8A50;padding:6px 10px;border-radius:8px;flex:none}
+.vd .v{font-family:SG;font-weight:700;font-size:22.5px;color:#EEF2F9;letter-spacing:-.01em;flex:1;white-space:nowrap}
+.vd .v span{color:#FF8A50}
+.vd .r{font-family:JB;font-size:11.5px;font-weight:700;color:#93A0B8;text-align:right;line-height:1.45;white-space:nowrap}
+.ft{position:absolute;left:52px;right:52px;bottom:30px;display:flex;align-items:center;justify-content:space-between}
+.ft .s{color:var(--body);font-size:16px;font-weight:600}.ft .s b{color:var(--ink);font-weight:800}
+.cta{font-family:JB;font-weight:800;font-size:15px;color:#fff;padding:11px 18px;border-radius:999px;background:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);white-space:nowrap}
+</style></head>
+<body>
+<div class="b light" id="B">
+ <div class="bg"></div><div class="grid"></div><div class="deco" id="deco"></div>
+ <div class="hd" id="hd">
+  <div class="eye"><i></i><span>Free from Anthropic · Claude Academy</span></div>
+  <h1>12 free Claude certificates.<br><span class="grad">31.5 hours. Zero dollars.</span></h1>
+  <div class="sub"><p><b>Every course is on Anthropic's own Claude Academy.</b> The 12 I'd take first, in this order.</p><div class="by"><img src="headc.png"><span>Muhammad Shadab Shams</span></div></div>
+ </div>
+ <div id="ss">
+  <div class="xt"><span class="ic"><svg viewBox="0 0 18 18"><path d="M3 3h12v12H3zM3 7.5h12M3 11.5h12M7.5 3v12" fill="none" stroke="#107C41" stroke-width="1.7"/></svg></span>
+   <span class="as">AutoSave <i></i></span><span class="fn">claude-certificates.xlsx</span><span class="sv" id="sv">Saved</span>
+   <span class="se">⌕&nbsp; Search</span><img class="av" src="headc.png"></div>
+  <div class="xr"><span>File</span><span class="on">Home</span><span>Insert</span><span>Draw</span><span>Page Layout</span><span>Formulas</span><span>Data</span><span>Review</span><span>View</span>
+   <span class="tb"><span>B</span><span><i>I</i></span><span><u>U</u></span><span>Σ</span><span>☑</span><span>🔗</span></span></div>
+  <div class="xf"><div class="nb" id="nb">A3</div><div class="gl"><span>✕</span><span>✓</span><em>fx</em></div><div class="fv" id="fv"></div></div>
+  <div id="g"></div>
+  <div class="xs"><b>+</b><b>≡</b><span class="on">Claude courses</span><span>My notes</span></div>
+  <div class="xb"><span class="md" id="md">Ready</span><span>♿ Accessibility: Good to go</span><span class="st"><span id="cnt">Count: 0</span><span id="sum">Sum: 0</span></span><span class="zm">− ━━●━━ + 100%</span></div>
+ </div>
+ <div id="kb"></div>
+ <div class="vd"><span class="kk">MY TAKE</span><span class="v">Start with Claude 101. <span>Building? Claude Code 101 next.</span></span><span class="r">EARN IT, THEN:<br>YOUR LEARNING → ADD TO LINKEDIN</span></div>
+ <div class="ft"><span class="s"><b>Save this</b> before your next job search.</span><span class="cta">Follow for more</span></div>
+</div>
+<script src="deco.js"></script>
+<script>
+const R = [
+ { n: "Claude 101", l: "Claude for everyday work", c: 13, h: 2.5, lg: "claude", s: "claude-101" },
+ { n: "AI Fluency: Foundations", l: "The 4D way to work with AI", c: 14, h: 4, lg: "anthropic-k", s: "ai-fluency-framework-foundations" },
+ { n: "AI Capabilities and Limits", l: "What AI can and can't do", c: 13, h: 3.5, lg: "anthropic-k", s: "ai-capabilities-and-limitations" },
+ { n: "Intro to Claude Cowork", l: "Hand off multi-step work", c: 14, h: 2.5, lg: "claude", s: "introduction-to-claude-cowork" },
+ { n: "Intro to Claude Tag", l: "Claude inside your team Slack", c: 11, h: 2.5, lg: "claude", s: "introduction-to-claude-tag" },
+ { n: "Claude Code 101", l: "Build software with Claude", c: 12, h: 1.5, lg: "claudecode", s: "claude-code-101" },
+ { n: "Claude Code in Action", l: "Long hands-off sessions", c: 9, h: 1, lg: "claudecode", s: "claude-code-in-action" },
+ { n: "Intro to MCP", l: "Build your first MCP server", c: 10, h: 1, lg: "mcp", s: "introduction-to-model-context-protocol" },
+ { n: "MCP: Advanced Topics", l: "Sampling, roots, transports", c: 11, h: 1.5, lg: "mcp", s: "model-context-protocol-advanced-topics" },
+ { n: "Claude Platform 101", l: "Build an agent from zero", c: 13, h: 1.5, lg: "claude", s: "claude-platform-101" },
+ { n: "Building with the Claude API", l: "Tools, RAG, agents, MCP", c: 67, h: 9, lg: "claude", s: "building-with-the-claude-api" },
+ { n: "Intro to Evals", l: "Pick models by evidence", c: 4, h: 1, lg: "claude", s: "introduction-to-evals" } ];
+const SUMH = R.reduce((a, r) => a + r.h, 0), SUMC = R.reduce((a, r) => a + r.c, 0);
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)); const sm = x => { x = cl(x); return x * x * (3 - 2 * x); };
+
+// ---------- grid geometry ----------
+const COLS = [36, 268, 258, 82, 118, 76, 154]; const X = [0]; COLS.forEach((w, i) => X.push(X[i] + w));
+const LH = 24, HH = 32, RH = 34, TH = 40; const rowY = r => r === 0 ? LH : r === 1 ? LH : LH + HH + (r - 2) * RH; // r = sheet row number (1 = header)
+const yOf = r => r === 1 ? LH : LH + HH + (r - 2) * RH; const hOf = r => r === 1 ? HH : r === 14 ? TH : RH;
+const g = $("g"); let H = "";
+["", "A", "B", "C", "D", "E", "F"].forEach((L, j) => H += `<div class="c let" id="L${j}" style="left:${X[j]}px;top:0;width:${COLS[j]}px;height:${LH}px">${L}</div>`);
+const HD = ["Course", "What you learn", "Lessons", "Hours", "Badge", "Link"];
+const rowsOn = 15; let lastY = 0;
+for (let r = 1; r <= 17; r++) { const y = r <= 14 ? yOf(r) : lastY; const h = r <= 14 ? hOf(r) : RH; lastY = y + h; if (y > 518) break;
+ H += `<div class="c rn" id="N${r}" style="left:0;top:${y}px;width:${COLS[0]}px;height:${h}px">${r}</div>`;
+ for (let j = 1; j <= 6; j++) { let cls = "c", inner = "";
+  if (r === 1) { cls += " h" + (j >= 3 && j <= 4 ? " num" : "") + (j === 5 ? " ck" : ""); inner = HD[j - 1]; }
+  else if (r <= 13) { const k = r - 2, d = R[k];
+   if (j === 1) inner = `<span class="lg"><img src="logos/${d.lg}.svg"></span><span class="nm" id="t${k}_1"></span>`;
+   if (j === 2) inner = `<span class="ln" id="t${k}_2"></span>`;
+   if (j === 3) { cls += " num"; inner = `<span class="v" id="t${k}_3"></span>`; }
+   if (j === 4) { cls += " num"; inner = `<i class="bar" id="bar${k}"></i><span class="v" id="t${k}_4"></span>`; }
+   if (j === 5) { cls += " ck"; inner = `<span class="bx" id="bx${k}"><svg viewBox="0 0 12 12"><path d="M2.2 6.3l2.5 2.4 5-5.2" fill="none" stroke="#fff" stroke-width="2"/></svg></span>`; }
+   if (j === 6) inner = `<span class="hk" id="t${k}_6"></span>`; }
+  else if (r === 14) { cls += " tot" + (j >= 3 && j <= 4 ? " num" : "") + (j === 5 ? " ck num" : "");
+   if (j === 1) inner = `<span class="tl" id="tl">TOTAL</span>`;
+   if (j === 2) inner = `<span class="cost" id="tcost"></span>`;
+   if (j === 3) inner = `<i class="fl" id="f3"></i><span class="v" id="tc"></span>`;
+   if (j === 4) inner = `<i class="fl" id="f4"></i><span class="v" id="th"></span>`;
+   if (j === 5) inner = `<i class="fl" id="f5"></i><span class="v" id="tb"></span>`; }
+  H += `<div class="${cls}" style="left:${X[j]}px;top:${y}px;width:${COLS[j]}px;height:${h}px">${inner}</div>`; } }
+g.innerHTML = H + `<div id="sel"></div>`;
+
+// ---------- keyboard ----------
+const KR = [
+ [["`", 1], ["1", 1], ["2", 1], ["3", 1], ["4", 1], ["5", 1], ["6", 1], ["7", 1], ["8", 1], ["9", 1], ["0", 1], ["-", 1], ["=", 1], ["delete", 2]],
+ [["tab", 1.5], ["q", 1], ["w", 1], ["e", 1], ["r", 1], ["t", 1], ["y", 1], ["u", 1], ["i", 1], ["o", 1], ["p", 1], ["[", 1], ["]", 1], ["\\", 1.5]],
+ [["caps", 1.75], ["a", 1], ["s", 1], ["d", 1], ["f", 1], ["g", 1], ["h", 1], ["j", 1], ["k", 1], ["l", 1], [";", 1], ["'", 1], ["return", 2.25]],
+ [["shift", 2.25], ["z", 1], ["x", 1], ["c", 1], ["v", 1], ["b", 1], ["n", 1], ["m", 1], [",", 1], [".", 1], ["/", 1], ["rshift", 2.75]],
+ [["fn", 1], ["ctrl", 1], ["opt", 1], ["cmd", 1.25], ["space", 5.5], ["rcmd", 1.25], ["ropt", 1], ["←", 1], ["↕", 1], ["→", 1]] ];
+const KU = (888 - 28) / 15, KG = 6; let KH = "";
+KR.forEach((row, ri) => { let x = 14; row.forEach(([k, w]) => { const big = k.length > 1 && !"←↕→".includes(k);
+  const lab = { rshift: "shift", rcmd: "cmd", ropt: "opt", space: "", delete: "delete", return: "return" }[k] ?? k;
+  KH += `<div class="k${big ? " sm" : ""}" id="k_${encodeURIComponent(k)}" style="left:${x.toFixed(1)}px;top:${14 + ri * 39}px;width:${(KU * w - KG).toFixed(1)}px">${esc(lab)}</div>`; x += KU * w; }); });
+$("kb").innerHTML = KH;
+const KEL = {}; document.querySelectorAll(".k").forEach(e => KEL[decodeURIComponent(e.id.slice(2))] = e);
+const SHIFTED = { ":": ";", "(": "9", ")": "0", "$": "4", "!": "1", "?": "/", "_": "-", "+": "=", '"': "'" };
+const keysFor = ch => { if (ch === " ") return ["space"]; if (/[A-Z]/.test(ch)) return [ch.toLowerCase(), "shift"]; if (SHIFTED[ch]) return [SHIFTED[ch], "shift"];
+  const l = ch.toLowerCase(); return KEL[l] ? [l] : []; };
+
+// ---------- the timeline ----------
+const EV = []; // typing events: {id, cell:[row,col], t0, cps, text, pre?, fx?}
+const PR = []; // key presses: {k, a, b}
+const CUR = []; // active cell changes: {t, r, c}
+const DONE = []; // instant states: {t, fn}
+let t = 1.15;
+const press = (k, a, d) => PR.push({ k, a, b: a + d });
+const typeCell = (id, r, c, text, cps, fx) => { CUR.push({ t, r, c }); const t0 = t; EV.push({ id, r, c, t0, cps, text, fx: fx ?? text });
+  [...text].forEach((ch, i) => keysFor(ch).forEach(k => press(k, t0 + i / cps, Math.min(.12, .85 / cps)))); t = t0 + text.length / cps; return t; };
+const gap = (key, d) => { press(key, t, Math.min(.12, d * .9)); t += d; };
+R.forEach((d, k) => {
+ const sp = Math.min(5, Math.pow(1.45, k)); const r = k + 2;
+ typeCell(`t${k}_1`, r, 1, d.n, 26 * sp); gap("tab", .12 / sp);
+ typeCell(`t${k}_2`, r, 2, d.l, 32 * sp); gap("tab", .1 / sp);
+ typeCell(`t${k}_3`, r, 3, String(d.c), 14 * sp); gap("tab", .1 / sp);
+ const th = typeCell(`t${k}_4`, r, 4, String(d.h), 14 * sp); DONE.push({ t: th, k, what: "bar" }); gap("tab", .1 / sp);
+ CUR.push({ t, r, c: 5 }); press("space", t + .05 / sp, .1); DONE.push({ t: t + .07 / sp, k, what: "box" }); t += .2 / sp; gap("tab", .08 / sp);
+ const url = "academy.claude.com/courses/" + d.s;
+ if (k < 2) { typeCell(`t${k}_6`, r, 6, "open ↗", 1e9, url); EV[EV.length - 1].urlType = { t0: t, cps: 90 * sp }; [...url].forEach((ch, i) => keysFor(ch).forEach(kk => press(kk, t + i / (90 * sp), .05))); t += url.length / (90 * sp); }
+ else { CUR.push({ t, r, c: 6 }); press("cmd", t, .2 / sp + .06); press("v", t + .06, .12); EV.push({ id: `t${k}_6`, r, c: 6, t0: t + .1, cps: 1e9, text: "open ↗", fx: url }); t += .26 / sp; }
+ DONE.push({ t, k, what: "row" }); gap("return", .15 / sp);
+});
+// totals: =SUM types into D15, then fill C15 and E15, then the cost cell
+t += .25; const TS = t; typeCell("th", 14, 4, "=SUM(D2:D13)", 15); const TV = t + .02; gap("return", .18);
+DONE.push({ t: TV, what: "sum" });
+const TF = t + .15; DONE.push({ t: TF, what: "fill" }); CUR.push({ t: TF, r: 14, c: 3 }); CUR.push({ t: TF + .28, r: 14, c: 5 });
+t = TF + .6; typeCell("tcost", 14, 2, "Cost: $0", 14); const TC = t; gap("return", .2);
+const END = t + .1; window.FINAL = END + 2.2; window.DURATION = Math.ceil((FINAL + .3) * 2) / 2; window.LOOP = window.DURATION;
+DECO([
+ { src: "logos/claude.svg", x: 800, y: -60, w: 380, o: .11, rot: -8, ph: 0, dx: 14, dy: 10 },
+ { src: "logos/anthropic-k.svg", x: -110, y: 1040, w: 300, o: .06, rot: 8, ph: 2.2, dx: 12, dy: 9 },
+ { src: "logos/claudecode.svg", x: 900, y: 1070, w: 260, o: .08, rot: -6, ph: 4, dx: 10, dy: 8 } ]);
+
+// ---------- draw at time t ----------
+const sel = $("sel"), fv = $("fv"), nb = $("nb");
+const cellBox = (r, c) => [X[c], yOf(r), COLS[c], hOf(r)];
+const LET = ["", "A", "B", "C", "D", "E", "F"];
+window.at = T => {
+ // intro
+ const ki = sm((T - .1) / .6); $("hd").style.opacity = ki; $("hd").style.transform = `translateY(${(1 - ki) * 12}px)`;
+ const ks = sm((T - .3) / .6); $("ss").style.opacity = .15 + .85 * ks; $("ss").style.transform = `translateY(${(1 - ks) * 18}px)`;
+ const kk = sm((T - .45) / .6); $("kb").style.opacity = .15 + .85 * kk; $("kb").style.transform = `translateY(${(1 - kk) * 18}px)`;
+ // cells
+ let act = null;
+ EV.forEach(e => { const el = $(e.id); if (!el) return; let n = 0;
+  if (T >= e.t0) n = Math.min(e.text.length, Math.floor((T - e.t0) * e.cps + 1e-6) + (e.cps > 1e8 ? e.text.length : 0));
+  let shown = e.text.slice(0, n);
+  if (e.urlType) { const ue = e.urlType; const u = Math.floor((T - ue.t0) * ue.cps); shown = T < ue.t0 + e.fx.length / ue.cps ? "" : "open ↗"; e._u = Math.max(0, Math.min(e.fx.length, u)); }
+  if (e.id === "th") { el.textContent = T >= TV ? SUMH.toFixed(1) : ""; }
+  else el.textContent = shown; });
+ // current cell
+ let cur = CUR[0]; CUR.forEach(c => { if (T >= c.t) cur = c; });
+ const typing = EV.filter(e => T >= e.t0 && e.r === cur.r && e.c === cur.c).pop();
+ let fx = "", caret = false, mode = "Ready";
+ if (typing) { if (typing.urlType) { const u = typing.urlType; const n = Math.max(0, Math.min(typing.fx.length, Math.floor((T - u.t0) * u.cps)));
+    fx = typing.fx.slice(0, n); caret = T < u.t0 + typing.fx.length / u.cps; }
+  else if (typing.id === "th") { const n = Math.max(0, Math.min(typing.text.length, Math.floor((T - typing.t0) * typing.cps))); fx = typing.text.slice(0, n); caret = T < TV; if (caret) $("th").textContent = fx; }
+  else { const n = Math.max(0, Math.min(typing.text.length, Math.floor((T - typing.t0) * typing.cps))); fx = typing.cps > 1e8 ? typing.fx : (typing.fx.length > typing.text.length ? typing.fx : typing.text.slice(0, n)); caret = typing.cps < 1e8 && n < typing.text.length; } }
+ if (cur.c === 5 && cur.r <= 13) fx = T > (DONE.find(d => d.what === "box" && d.k === cur.r - 2) || {}).t ? "TRUE" : "FALSE";
+ if (cur.r === 14 && cur.c === 3 && T >= TF) fx = "=SUM(C2:C13)"; if (cur.r === 14 && cur.c === 5 && T >= TF) fx = "=COUNTIF(E2:E13,TRUE)";
+ if (cur.r === 14 && cur.c === 4 && T >= TV) fx = "=SUM(D2:D13)";
+ if (caret) mode = "Enter";
+ fv.innerHTML = esc(fx) + (caret ? '<i class="car"></i>' : "");
+ nb.textContent = LET[cur.c] + cur.r; $("md").textContent = mode;
+ // caret inside the cell too
+ document.querySelectorAll(".c .car2").forEach(e => e.remove());
+ if (caret && typing && !typing.urlType) { const el = $(typing.id); if (el && T % .5 < .32) el.insertAdjacentHTML("beforeend", '<i class="car car2" style="height:16px"></i>'); }
+ // selection box glides
+ let prev = CUR[0]; for (const c of CUR) { if (c.t <= T) { if (c !== cur) prev = c; } }
+ const idx = CUR.indexOf(cur); const p = idx > 0 ? CUR[idx - 1] : cur; const k2 = sm((T - cur.t) / .07);
+ const A = cellBox(p.r, p.c), B2 = cellBox(cur.r, cur.c); const L = A.map((v, i) => v + (B2[i] - v) * k2);
+ sel.style.opacity = T > 1.05 ? 1 : 0; sel.style.left = (L[0] - 1).toFixed(1) + "px"; sel.style.top = (L[1] - 1).toFixed(1) + "px"; sel.style.width = (L[2] + 1).toFixed(1) + "px"; sel.style.height = (L[3] + 1).toFixed(1) + "px";
+ document.querySelectorAll(".c.let.on,.c.rn.on").forEach(e => e.classList.remove("on")); if (T > 1.05) { $("L" + cur.c)?.classList.add("on"); $("N" + cur.r)?.classList.add("on"); }
+ // bars, boxes, counters
+ let cnt = 0, s = 0;
+ R.forEach((d, k) => { const bt = DONE.find(x => x.k === k && x.what === "bar").t; const kb = sm((T - bt) / .35); $("bar" + k).style.width = (kb * (d.h / 9) * 96).toFixed(2) + "px";
+  const bx = DONE.find(x => x.k === k && x.what === "box").t; const on = T >= bx; const bxe = $("bx" + k); bxe.classList.toggle("on", on); const pop = on ? 1 + .35 * Math.max(0, 1 - (T - bx) / .18) : 1; bxe.style.transform = `scale(${pop.toFixed(3)})`;
+  const rt = DONE.find(x => x.k === k && x.what === "row").t; if (T >= rt) { cnt++; s += d.h; } });
+ $("cnt").textContent = "Count: " + cnt; $("sum").textContent = "Sum: " + (Math.round(s * 10) / 10);
+ const lastRow = DONE.filter(x => x.what === "row" && x.t <= T).pop(); $("sv").textContent = lastRow && T - lastRow.t < .45 ? "Saving…" : "Saved";
+ // totals
+ const fl = (id, t0) => $(id).style.opacity = (.28 * Math.max(0, 1 - Math.abs(T - t0 - .12) / .3)).toFixed(3);
+ fl("f4", TV); fl("f3", TF); fl("f5", TF + .28);
+ $("tc").textContent = T >= TF ? String(SUMC) : ""; $("tb").textContent = T >= TF + .28 ? "12 ✓" : "";
+ $("tl").style.opacity = T >= TS ? 1 : 0;
+ // keyboard
+ for (const k in KEL) KEL[k].classList.remove("dn", "gw");
+ PR.forEach(q => { if (T >= q.a && T < q.b) KEL[q.k]?.classList.add("dn"); else if (T >= q.b && T < q.b + .14) KEL[q.k]?.classList.add("gw"); });
+ decoAt(T);
+};
+window.check = () => { const bad = []; document.querySelectorAll(".c").forEach(e => { if (e.scrollWidth > e.clientWidth + 1 && !e.classList.contains("let")) bad.push(e.textContent.slice(0, 30)); });
+ if (document.querySelector("h1").scrollWidth > 980) bad.push("h1 too wide"); return { bad, FINAL, DURATION, SUMH, SUMC, presses: PR.length }; };
+window.at(0);
+</script></body></html>

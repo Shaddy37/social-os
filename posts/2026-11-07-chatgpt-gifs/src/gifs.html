@@ -1,0 +1,167 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- ChatGPT makes GIFs, Nov 2026. 8 ideas, each with a tiny looping tile that moves in 6 stepped frames like a real GIF
+     (frame chip counts 1/6 to 6/6), the exact prompt types itself card by card, then the 4-step prompt shape lights up.
+     Facts: openai.com/index/introducing-images-2-6 + help.openai.com Images in ChatGPT, read 2026-11-06. ?theme=dark -->
+<style>
+@font-face{font-family:SG;src:url(file:///opt/sd-google-fonts/spacegrotesk/SpaceGrotesk[wght].ttf);font-weight:300 700}
+@font-face{font-family:DM;src:url(file:///opt/sd-google-fonts/dmsans/DMSans[opsz,wght].ttf);font-weight:100 1000}
+@font-face{font-family:JB;src:url(file:///opt/sd-google-fonts/jetbrainsmono/JetBrainsMono[wght].ttf);font-weight:100 800}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888;width:1080px}
+.b{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:DM,sans-serif}
+.dark{--bg:#0B1220;--bg2:#0E1729;--ink:#EEF2F9;--body:#C9D3E4;--muted:#93A0B8;--card:#111A2E;--card2:#16203A;--inset:#080E1A;--line:#1E2B45;--rail:#243354;--gl:rgba(238,242,249,.035);
+ --g1:#A78BFA;--g2:#E879F9;--g3:#FF8A50;--blue:#5B9DFF;--green:#4ADE80;--teal:#2DD4BF;--pur:#B57BFF}
+.bg{position:absolute;inset:0;background:linear-gradient(180deg,var(--bg) 0,var(--bg2) 1350px)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:30px 30px}
+.deco{position:absolute;inset:0;pointer-events:none;overflow:hidden}.dl{position:absolute;will-change:transform}
+.hd{position:absolute;left:52px;right:52px;top:34px}
+.eye{font-family:JB;font-weight:700;font-size:13px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.eye img{width:20px;height:20px}
+h1{font-family:SG;font-weight:700;font-size:62px;line-height:1.02;letter-spacing:-.035em;color:var(--ink);margin-top:10px}
+.grad{background:linear-gradient(90deg,var(--g1),var(--g2) 55%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:2px}
+.sub{display:flex;align-items:center;justify-content:space-between;margin-top:12px;gap:20px}
+.sub p{font-size:19px;line-height:1.38;color:var(--body);font-weight:450;max-width:660px;letter-spacing:.01em}
+.sub p b{color:var(--ink);font-weight:700}
+.by{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--ink);white-space:nowrap}
+.by img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--g2)}
+.cd{position:absolute;width:480px;height:190px;border-radius:18px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.cd.on{border-color:#6E58C8;background:#131D35}
+.tile{position:absolute;left:16px;top:19px;width:152px;height:152px;border-radius:14px;background:var(--inset);border:1px solid var(--line);overflow:hidden}
+.tile svg{position:absolute;left:0;top:0;width:150px;height:150px}
+.gif{position:absolute;left:8px;top:8px;font-family:JB;font-size:10px;font-weight:800;letter-spacing:.1em;color:#0B1220;background:#EEF2F9;border-radius:5px;padding:2px 6px}
+.fr{position:absolute;right:8px;bottom:8px;font-family:JB;font-size:10.5px;font-weight:800;color:var(--muted);background:rgba(8,14,26,.85);border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+.rt{position:absolute;left:186px;right:18px;top:16px}
+.cat{font-family:JB;font-size:10.5px;font-weight:800;letter-spacing:.14em}
+.ti{font-family:SG;font-size:21px;font-weight:700;color:var(--ink);letter-spacing:-.015em;margin-top:5px;white-space:nowrap}
+.pr{margin-top:9px;font-family:JB;font-size:12.6px;font-weight:500;line-height:1.5;color:var(--body);height:76px;overflow:hidden;letter-spacing:.005em}
+.pr .q{color:var(--g1);font-weight:800}
+.car{display:inline-block;width:7px;height:14px;background:var(--g1);vertical-align:-2px;margin-left:1px}
+.ps{position:absolute;left:52px;right:52px;top:1076px;height:76px;border-radius:16px;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;padding:0 14px 0 20px;gap:10px}
+.ps .lb{font-family:JB;font-size:10.5px;font-weight:800;letter-spacing:.12em;color:var(--muted);line-height:1.35;width:92px;flex:none}
+.st{flex:1;height:50px;border-radius:12px;background:var(--card2);border:1px solid var(--line);display:flex;align-items:center;gap:10px;padding:0 12px;white-space:nowrap}
+.st i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-family:JB;font-style:normal;font-size:12.5px;font-weight:800;color:#0B1220;background:var(--muted);flex:none}
+.st span{font-size:15px;font-weight:700;color:var(--body);letter-spacing:.005em}
+.st.on{border-color:#6E58C8;background:#18213F}.st.on i{background:linear-gradient(135deg,#A78BFA,#E879F9 60%,#FF8A50)}.st.on span{color:var(--ink)}
+.vd{position:absolute;left:52px;right:52px;top:1168px;height:64px;border-radius:16px;display:flex;align-items:center;gap:16px;padding:0 22px;background:var(--inset);border:1px solid #2A3B60}
+.vd .kk{font-family:JB;font-weight:800;font-size:12px;letter-spacing:.14em;color:#1A0E06;background:#FF8A50;padding:6px 10px;border-radius:8px;flex:none}
+.vd .v{font-family:SG;font-weight:700;font-size:23px;color:#EEF2F9;letter-spacing:-.01em;flex:1;white-space:nowrap}
+.vd .v span{color:#FF8A50}
+.vd .r{font-family:JB;font-size:11.5px;font-weight:700;color:#93A0B8;text-align:right;line-height:1.45;white-space:nowrap}
+.ft{position:absolute;left:52px;right:52px;bottom:30px;display:flex;align-items:center;justify-content:space-between}
+.ft .s{color:var(--body);font-size:16px;font-weight:600}.ft .s b{color:var(--ink);font-weight:800}
+.cta{font-family:JB;font-weight:800;font-size:15px;color:#fff;padding:11px 18px;border-radius:999px;background:linear-gradient(90deg,#7C3AED,#C026D3 55%,#EA580C);white-space:nowrap}
+</style></head>
+<body>
+<div class="b dark" id="B">
+ <div class="bg"></div><div class="grid"></div><div class="deco" id="deco"></div>
+ <div class="hd" id="hd">
+  <div class="eye"><img src="logos/openai-w.svg"><span>ChatGPT · every plan, free included</span></div>
+  <h1>ChatGPT makes GIFs now.<br><span class="grad">8 worth making tonight.</span></h1>
+  <div class="sub"><p><b>One photo or one line in. A looping GIF out.</b> The prompt for each one is right there.</p><div class="by"><img src="headc.png"><span>Muhammad Shadab Shams</span></div></div>
+ </div>
+ <div id="cards"></div>
+ <div class="ps"><span class="lb">THE PROMPT<br>SHAPE THAT<br>WORKS</span>
+  <div class="st" id="s1"><i>1</i><span>Say what moves</span></div><div class="st" id="s2"><i>2</i><span>Lock what stays</span></div>
+  <div class="st" id="s3"><i>3</i><span>Loop to frame 1</span></div><div class="st" id="s4"><i>4</i><span>No captions</span></div></div>
+ <div class="vd"><span class="kk">MY TAKE</span><span class="v">Animate a photo you love. <span>Then your logo.</span></span><span class="r">OPEN THE GIF TO:<br>CHANGE SPEED · FIX A FRAME · SAVE</span></div>
+ <div class="ft"><span class="s"><b>Save this</b> for your next build.</span><span class="cta">Follow for more</span></div>
+</div>
+<script src="deco.js"></script>
+<script>
+const C = [
+ { cat: "TRY THIS FIRST", col: "#FF8A50", ti: "A paper boat, bobbing", pr: "Make a looping GIF of a paper boat bobbing on the water.", per: 1.2, d: "boat" },
+ { cat: "FOR FUN", col: "#4ADE80", ti: "Your cat, slow blinking", pr: "Animate this photo of my cat: one slow blink, tail sways, loops back to the start.", per: 2, d: "cat" },
+ { cat: "FOR FUN", col: "#4ADE80", ti: "A kid's drawing, alive", pr: "Animate my kid's drawing: the star hops across the page and back. Same paper.", per: 1.5, d: "star" },
+ { cat: "FOR FUN", col: "#4ADE80", ti: "You, as a reaction GIF", pr: "Turn my photo into a reaction GIF: a slow eye roll. Same face, no words.", per: 2, d: "face" },
+ { cat: "FOR WORK", col: "#5B9DFF", ti: "Your logo, waving hi", pr: "Make my logo wave hello once, then return to the start pose. No captions.", per: 1.2, d: "logo" },
+ { cat: "FOR WORK", col: "#5B9DFF", ti: "Your product, turning", pr: "Loop this product shot: a slow quarter turn on a white table, soft light.", per: 1.5, d: "box" },
+ { cat: "FOR WORK", col: "#5B9DFF", ti: "Storyboard a video first", pr: "6-frame storyboard: a man walks in, sits, opens a laptop. Same room, same angle.", per: 3, d: "story" },
+ { cat: "FOR BUILDERS", col: "#B57BFF", ti: "An app loading mascot", pr: "A loading mascot for my app: a small blob that bounces while it waits, on repeat.", per: 1, d: "blob" } ];
+const $ = id => document.getElementById(id); const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)); const sm = x => { x = cl(x); return x * x * (3 - 2 * x); };
+const TOP = 266, CH = 190, GAP = 12; let H = "";
+C.forEach((c, i) => { const x = 52 + (i % 2) * (480 + 16), y = TOP + Math.floor(i / 2) * (CH + GAP);
+ H += `<div class="cd" id="c${i}" style="left:${x}px;top:${y}px"><div class="tile"><svg viewBox="0 0 150 150" id="sv${i}"></svg><span class="gif">GIF</span><span class="fr" id="fr${i}">1/6</span></div>
+ <div class="rt"><div class="cat" style="color:${c.col}">${c.cat}</div><div class="ti">${esc(c.ti)}</div><div class="pr" id="p${i}"></div></div></div>`; });
+$("cards").innerHTML = H;
+const NS = "http://www.w3.org/2000/svg";
+const S = (i, html) => { $("sv" + i).innerHTML = html; };
+// ---- the 8 tiles (6 stepped frames each) ----
+S(0, `<circle cx="116" cy="34" r="13" fill="#FF8A50" opacity=".9"/>
+ <g id="boat"><path d="M75 38 L75 92 L108 89 Z" fill="#A78BFA"/><path d="M75 44 L75 90 L52 88 Z" fill="#E879F9" opacity=".85"/><line x1="75" y1="36" x2="75" y2="96" stroke="#EEF2F9" stroke-width="2.4"/>
+ <path d="M34 94 L116 94 L102 112 L48 112 Z" fill="#EEF2F9"/></g>
+ <g id="w1"><path d="M-50 112 q12.5 -8 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 V150 H-50Z" fill="#2563EB" opacity=".85"/></g>
+ <g id="w2"><path d="M-50 124 q12.5 -7 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 V150 H-50Z" fill="#5B9DFF" opacity=".9"/></g>`);
+S(1, `<g id="tail"><path d="M104 128 C 132 120, 134 92, 120 78" fill="none" stroke="#E8964A" stroke-width="11" stroke-linecap="round"/></g>
+ <ellipse cx="75" cy="128" rx="38" ry="20" fill="#F2A65A"/>
+ <path d="M44 58 L48 26 L68 44 Z" fill="#F2A65A"/><path d="M106 58 L102 26 L82 44 Z" fill="#F2A65A"/><path d="M50 52 L52 34 L63 45 Z" fill="#F7C9A0"/><path d="M100 52 L98 34 L87 45 Z" fill="#F7C9A0"/>
+ <circle cx="75" cy="72" r="35" fill="#F2A65A"/><path d="M60 46 q15 -8 30 0" stroke="#D9803A" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <ellipse id="e1" cx="62" cy="70" rx="5.5" ry="8" fill="#0B1220"/><ellipse id="e2" cx="88" cy="70" rx="5.5" ry="8" fill="#0B1220"/>
+ <path d="M71 82 L79 82 L75 87 Z" fill="#F08DA6"/><path d="M75 87 q-6 7 -11 3 M75 87 q6 7 11 3" stroke="#7A3E1E" stroke-width="2" fill="none" stroke-linecap="round"/>
+ <g stroke="#FCE7D2" stroke-width="1.6" stroke-linecap="round"><line x1="40" y1="82" x2="58" y2="85"/><line x1="40" y1="90" x2="58" y2="89"/><line x1="110" y1="82" x2="92" y2="85"/><line x1="110" y1="90" x2="92" y2="89"/></g>`);
+S(2, `<rect x="0" y="0" width="150" height="150" fill="#F5F1E6"/><g stroke="#C9D7EE" stroke-width="1">${[30, 48, 66, 84, 102, 120, 138].map(y => `<line x1="0" y1="${y}" x2="150" y2="${y}"/>`).join("")}</g>
+ <line x1="22" y1="0" x2="22" y2="150" stroke="#F2A0A0" stroke-width="1.4"/>
+ <g id="star"><path d="M0 -24 L7 -8 L24 -7 L11 4 L15 21 L0 12 L-15 21 L-11 4 L-24 -7 L-7 -8 Z" fill="#FFD166" stroke="#E07A1F" stroke-width="3" stroke-linejoin="round"/>
+ <circle cx="-6" cy="-1" r="2.2" fill="#3B2A12"/><circle cx="6" cy="-1" r="2.2" fill="#3B2A12"/><path d="M-5 6 q5 4 10 0" stroke="#3B2A12" stroke-width="1.8" fill="none" stroke-linecap="round"/></g>
+ <g id="ml" stroke="#E07A1F" stroke-width="2" stroke-linecap="round" opacity=".6"><line x1="-44" y1="-6" x2="-32" y2="-6"/><line x1="-46" y1="4" x2="-34" y2="4"/></g>`);
+S(3, `<circle cx="75" cy="80" r="44" fill="#C98A64"/><path d="M33 70 q2 -42 42 -44 q40 2 42 44 q-8 -18 -20 -22 q-8 10 -22 6 q-16 6 -26 -2 q-12 6 -16 18 Z" fill="#1F1B18"/>
+ <g id="br"><path d="M50 62 q9 -5 18 0" stroke="#1F1B18" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M82 62 q9 -5 18 0" stroke="#1F1B18" stroke-width="3.5" fill="none" stroke-linecap="round"/></g>
+ <ellipse cx="59" cy="76" rx="10" ry="8" fill="#fff"/><ellipse cx="91" cy="76" rx="10" ry="8" fill="#fff"/>
+ <circle id="p1" cx="59" cy="76" r="4.2" fill="#1F1B18"/><circle id="p2" cx="91" cy="76" r="4.2" fill="#1F1B18"/>
+ <path d="M62 102 L88 101" stroke="#6B3A22" stroke-width="3" stroke-linecap="round"/><path d="M40 112 q35 18 70 0" stroke="#1F1B18" stroke-width="6" fill="none" opacity=".0"/>`);
+S(4, `<defs><linearGradient id="lg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset=".55" stop-color="#E879F9"/><stop offset="1" stop-color="#FF8A50"/></linearGradient></defs>
+ <g id="arm"><rect x="98" y="70" width="34" height="11" rx="5.5" fill="#E879F9"/><circle cx="133" cy="75.5" r="8" fill="#FF8A50"/></g>
+ <g id="bod"><rect x="34" y="40" width="70" height="70" rx="20" fill="url(#lg4)"/><circle cx="56" cy="70" r="6" fill="#0B1220"/><circle cx="82" cy="70" r="6" fill="#0B1220"/>
+ <circle cx="58" cy="68" r="2" fill="#fff"/><circle cx="84" cy="68" r="2" fill="#fff"/><path d="M60 86 q9 8 18 0" stroke="#0B1220" stroke-width="3.2" fill="none" stroke-linecap="round"/></g>
+ <ellipse cx="69" cy="126" rx="34" ry="5" fill="#000" opacity=".35"/>`);
+S(5, `<ellipse cx="75" cy="122" rx="48" ry="8" fill="#000" opacity=".4"/><g id="box"></g><g id="shine"></g>`);
+S(6, `<g id="pn"></g><g id="big"></g>`);
+S(7, `<ellipse id="bsh" cx="75" cy="112" rx="26" ry="5" fill="#000" opacity=".4"/><g id="blob"><path d="M-26 0 C-26 -30, 26 -30, 26 0 C26 12, -26 12, -26 0Z" fill="#4ADE80"/>
+ <circle cx="-9" cy="-8" r="4" fill="#0B1220"/><circle cx="9" cy="-8" r="4" fill="#0B1220"/><circle cx="-7.5" cy="-9.5" r="1.4" fill="#fff"/><circle cx="10.5" cy="-9.5" r="1.4" fill="#fff"/></g>
+ <rect x="30" y="126" width="90" height="8" rx="4" fill="#1E2B45"/><rect id="pb" x="30" y="126" width="0" height="8" rx="4" fill="#4ADE80"/>`);
+const g = id => document.getElementById(id); const TAU = Math.PI * 2;
+const draw = [
+ f => { const a = TAU * f / 6; g("boat").setAttribute("transform", `translate(0 ${(4 * Math.sin(a)).toFixed(2)}) rotate(${(5 * Math.sin(a + 1)).toFixed(2)} 75 104)`);
+  g("w1").setAttribute("transform", `translate(${(-(f / 6) * 50).toFixed(2)} ${(1.5 * Math.sin(a)).toFixed(2)})`); g("w2").setAttribute("transform", `translate(${(-25 + (f / 6) * 50).toFixed(2)} 0)`); },
+ f => { g("tail").setAttribute("transform", `rotate(${[0, 10, 18, 10, 0, -8][f]} 104 128)`); const ry = [8, 8, 1, 1, 8, 8][f]; g("e1").setAttribute("ry", ry); g("e2").setAttribute("ry", ry); },
+ f => { const xs = [42, 70, 100, 100, 70, 42], ys = [96, 66, 96, 96, 66, 96], sq = [1, 1, .86, .86, 1, 1]; const flip = f >= 3 ? -1 : 1;
+  g("star").setAttribute("transform", `translate(${xs[f]} ${ys[f]}) scale(${1 / sq[f] * 1} ${sq[f]}) rotate(${[0, -14, 0, 0, 14, 0][f]})`);
+  g("ml").setAttribute("transform", `translate(${xs[f]} ${ys[f]}) scale(${flip} 1)`); g("ml").style.opacity = (f === 1 || f === 4) ? .6 : 0; },
+ f => { const px = [0, -1, 1, 3, 1, 0][f], py = [0, -3, -5, -5, -3, 0][f]; g("p1").setAttribute("cx", 59 + px); g("p2").setAttribute("cx", 91 + px); g("p1").setAttribute("cy", 76 + py); g("p2").setAttribute("cy", 76 + py);
+  g("br").setAttribute("transform", `translate(0 ${[0, -2, -4, -4, -2, 0][f]})`); },
+ f => { g("arm").setAttribute("transform", `rotate(${[0, -38, -12, -38, -12, 0][f]} 100 75)`); g("bod").setAttribute("transform", `translate(0 ${[0, -2, 0, -2, 0, 0][f]})`); },
+ f => { const th = (f / 6) * Math.PI / 2, W = 64, D = 64, cx = 75, by = 116, Hh = 56; const a = W * Math.cos(th), b2 = D * Math.sin(th);
+  const L = cx - (a + b2) / 2, M = L + a, Rr = M + b2, sk = 13; // front face then side face, slight top
+  const fr = `M${L} ${by} L${M} ${by} L${M} ${by - Hh} L${L} ${by - Hh}Z`, sd = `M${M} ${by} L${Rr} ${by - 0} L${Rr} ${by - Hh} L${M} ${by - Hh}Z`;
+  const tp = `M${L} ${by - Hh} L${M} ${by - Hh} L${Rr} ${by - Hh} L${Rr - 0 + -sk * 0} ${by - Hh - sk} L${L + sk * 0} ${by - Hh - sk}Z`;
+  g("box").innerHTML = `<path d="${tp}" fill="#C9D3E4"/><path d="${fr}" fill="#EEF2F9"/><path d="${sd}" fill="#93A0B8"/>
+   ${a > 8 ? `<rect x="${L + a * .18}" y="${by - Hh * .62}" width="${a * .64}" height="10" rx="3" fill="#A78BFA"/>` : ""}${b2 > 8 ? `<rect x="${M + b2 * .18}" y="${by - Hh * .62}" width="${b2 * .64}" height="10" rx="3" fill="#7C6BC4"/>` : ""}`;
+  g("shine").innerHTML = `<rect x="${L + (Rr - L) * (f / 6)}" y="${by - Hh}" width="7" height="${Hh}" fill="#fff" opacity=".22"/>`; },
+ f => { const p = Math.floor(f / 2); let s = "";
+  for (let k = 0; k < 3; k++) { const x = 12 + k * 44; s += `<rect x="${x}" y="12" width="38" height="30" rx="5" fill="${k === p ? "#18213F" : "#111A2E"}" stroke="${k === p ? "#A78BFA" : "#243354"}" stroke-width="${k === p ? 2 : 1}"/><text x="${x + 5}" y="23" font-family="JB" font-size="8" font-weight="800" fill="${k === p ? "#A78BFA" : "#5F6880"}">${k + 1}</text>`; }
+  g("pn").innerHTML = s;
+  const st = "#EEF2F9"; const fig = [
+   `<circle cx="52" cy="70" r="8" fill="${st}"/><path d="M52 78 L54 104 M54 104 L44 128 M54 104 L66 126 M53 86 L42 98 M53 86 L66 94" stroke="${st}" stroke-width="4" stroke-linecap="round" fill="none"/><rect x="104" y="64" width="6" height="64" fill="#243354"/>`,
+   `<circle cx="70" cy="70" r="8" fill="${st}"/><path d="M70 78 L72 102 L92 102 L92 126 M72 102 L72 126 M71 88 L86 96" stroke="${st}" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M60 104 L60 128 M60 104 L88 104" stroke="#5F6880" stroke-width="4" stroke-linecap="round"/>`,
+   `<circle cx="62" cy="70" r="8" fill="${st}"/><path d="M62 78 L64 102 L84 102 L84 126 M64 102 L64 126 M63 88 L90 92" stroke="${st}" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M52 104 L52 128 M52 104 L80 104" stroke="#5F6880" stroke-width="4" stroke-linecap="round"/><path d="M86 96 L118 96 M104 96 L112 74" stroke="#93A0B8" stroke-width="4" stroke-linecap="round"/><path d="M106 76 L118 92" stroke="#5B9DFF" stroke-width="10" opacity=".25" stroke-linecap="round"/>`][p];
+  g("big").innerHTML = `<line x1="10" y1="129" x2="140" y2="129" stroke="#243354" stroke-width="2"/>` + fig; },
+ f => { const y = [0, -14, -24, -14, 0, 2][f], sx = [1, .94, .96, .94, 1.16, 1.06][f], sy = [1, 1.08, 1.02, 1.08, .84, .94][f];
+  g("blob").setAttribute("transform", `translate(75 ${104 + y}) scale(${sx} ${sy})`); g("bsh").setAttribute("rx", (26 - Math.abs(y) * .5).toFixed(1)); g("pb").setAttribute("width", (90 * (f + 1) / 6).toFixed(1)); } ];
+// ---- timeline ----
+const T0 = .7, CPS = 110, PG = .16; const ST = []; let tt = T0; C.forEach((c, i) => { ST.push(tt); tt += c.pr.length / CPS + PG; }); const TEND = tt;
+const STEPS = [TEND + .2, TEND + .55, TEND + .9, TEND + 1.25];
+window.DURATION = 12; window.LOOP = 12; window.FINAL = 11.6;
+DECO([{ src: "logos/openai-w.svg", x: 820, y: -70, w: 360, o: .06, rot: -10, ph: 0, dx: 12, dy: 9 },
+ { src: "logos/openai-w.svg", x: -120, y: 1120, w: 300, o: .05, rot: 12, ph: 3, dx: 10, dy: 8 }]);
+window.at = T => { const ki = sm((T - .05) / .5); $("hd").style.opacity = ki; $("hd").style.transform = `translateY(${(1 - ki) * 10}px)`;
+ C.forEach((c, i) => { const f = Math.floor(((T % c.per) / c.per) * 6 + 1e-6) % 6; draw[i](f); $("fr" + i).textContent = (f + 1) + "/6";
+  const ce = $("c" + i); const kc = sm((T - .15 - i * .05) / .45); ce.style.opacity = .2 + .8 * kc; ce.style.transform = `translateY(${(1 - kc) * 14}px)`;
+  const n = Math.max(0, Math.min(c.pr.length, Math.floor((T - ST[i]) * CPS))); const typing = T >= ST[i] && n < c.pr.length;
+  $("p" + i).innerHTML = (n || typing ? '<span class="q">› </span>' : "") + esc(c.pr.slice(0, n)) + (typing && (T * 2.4 % 1) < .65 ? '<i class="car"></i>' : "");
+  ce.classList.toggle("on", typing || (T >= ST[i] && T < ST[i] + c.pr.length / CPS + PG)); });
+ STEPS.forEach((s, k) => $("s" + (k + 1)).classList.toggle("on", T >= s)); decoAt(T); };
+window.check = () => { const bad = []; document.querySelectorAll(".ti,.st span,.vd .v").forEach(e => { if (e.scrollWidth > e.clientWidth + 1 || e.getBoundingClientRect().right > 1030) bad.push(e.textContent.slice(0, 30)); });
+ document.querySelectorAll(".pr").forEach(e => { if (e.scrollHeight > e.clientHeight + 1) bad.push("prompt overflow " + e.id); }); return { bad, TEND, FINAL }; };
+window.at(0);
+</script></body></html>
