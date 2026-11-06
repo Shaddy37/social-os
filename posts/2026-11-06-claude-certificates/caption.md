@@ -1,60 +1,81 @@
 ## LinkedIn
-12 free Claude certificates. 31.5 hours. $0.
-All from Anthropic's own Claude Academy.
-Here's the order I'd take them in, every link included 👇
+12 free Claude certificates, straight from Anthropic.
+1 hour a night and they're all on your LinkedIn in a month.
+The order I'd take them in, with every link 👇
 
-✦ Start here (no coding)
+✦ Level 1: anyone (no coding)
+
 ↳ Claude 101 · 2.5 hr
+Better prompts, Projects, Skills and connected tools
 https://academy.claude.com/courses/claude-101
+
 ↳ AI Fluency: Framework and foundations · 4 hr
+What to hand to AI, how to ask, how to check the answer
 https://academy.claude.com/courses/ai-fluency-framework-foundations
+
 ↳ AI capabilities and limitations · 3.5 hr
+Why AI makes things up, forgets, and skips instructions
 https://academy.claude.com/courses/ai-capabilities-and-limitations
 
-✦ Hand Claude real work
+✦ Level 2: hand Claude real work
+
 ↳ Introduction to Claude Cowork · 2.5 hr
+Give Claude a multi-step task on your files, then steer it
 https://academy.claude.com/courses/introduction-to-claude-cowork
-↳ Introduction to Claude Tag (Claude in Slack) · 2.5 hr
+
+↳ Introduction to Claude Tag · 2.5 hr
+Tag Claude in Slack and hand it a whole job
 https://academy.claude.com/courses/introduction-to-claude-tag
 
-✦ Build with it
+✦ Level 3: build with it
+
 ↳ Claude Code 101 · 1.5 hr
+Explore, plan, code, commit. Plus CLAUDE.md and hooks
 https://academy.claude.com/courses/claude-code-101
+
 ↳ Claude Code in action · 1 hr
+Run long hands-off sessions, then check what it did
 https://academy.claude.com/courses/claude-code-in-action
+
 ↳ Introduction to Model Context Protocol · 1 hr
+Build your first MCP server in Python
 https://academy.claude.com/courses/introduction-to-model-context-protocol
+
 ↳ Model Context Protocol: Advanced topics · 1.5 hr
+Sampling, roots, and how to scale it
 https://academy.claude.com/courses/model-context-protocol-advanced-topics
 
-✦ Put it inside a product
+✦ Level 4: put it in a product
+
 ↳ Claude Platform 101 · 1.5 hr
+From your first API call to a working agent
 https://academy.claude.com/courses/claude-platform-101
+
 ↳ Building with the Claude API · 9 hr
+Tools, RAG, agents and caching in 67 lessons
 https://academy.claude.com/courses/building-with-the-claude-api
+
 ↳ Introduction to evals · 1 hr
+Pick the cheapest model that's still right
 https://academy.claude.com/courses/introduction-to-evals
 
-How to get the badge:
+To put one on your profile:
 1. Sign in with a free Claude account
-2. Pass every quiz (retakes are unlimited)
-3. Your learning → Download PDF or Add to LinkedIn
+2. Pass the quizzes (retakes are unlimited)
+3. Your learning → Add to LinkedIn
 
-The honest part: these are completion badges, not the paid Claude certification exams. Those are proctored and only open to Anthropic partner companies.
-The badges still go on your profile, and each one has a public link anyone can check.
+Honest part: these are completion badges, not Anthropic's paid certification exams. Those are only open to partner companies.
+Every badge still has a public link anyone can check. The courses are free, a few hands-on lessons need a paid plan.
 
-The courses are free. A few hands-on lessons need a paid plan or an API key.
-
-I build apps with AI agents every day.
-If I started over, Claude 101 and Claude Code 101 come first.
+I ship apps with AI agents every day.
+If I started from zero, I'd do Claude 101 and Claude Code 101 this weekend.
 
 Save this for your next build.
 
-P.S. Which one are you starting with?
+P.S. Which level are you starting at?
 
 ## Comments
-C1 (right after posting, attach claude-certificates-poster.jpg): The full catalog, including the 16 courses I didn't list: https://academy.claude.com/courses
-
+C1 (right after posting, attach claude-certificates-poster.jpg): All 28 free courses, including the 16 I didn't list: https://academy.claude.com/courses
 Badges vs the paid exams, from Anthropic's own FAQ: https://academy.claude.com/help
 
 C2 (about 45 minutes, attach your repost sticker): Know someone job hunting right now? Repost this for them ♻️
