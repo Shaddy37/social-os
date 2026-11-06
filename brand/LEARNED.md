@@ -4,6 +4,12 @@ The OS exists to keep learning him (Shadab, Nov 5: "this is what I am building t
 Every agent reads this file before /idea, /design and /caption. When he teaches a new rule, add it here first: the date, his words, the rule, where it is enforced.
 Where the last chat stopped: substack/README.md (reusable Substack system; shared identity, voice, native research, assets and scoped learning), with article continuation in substack/HANDOFF-2026-11-06-mvp-v2.md. Instagram remains in instagram/HANDOFF-2026-11-06.md.
 
+## 2026-11-06 (19:00) · No repeats: every post gets new props, jokes and UI cards
+- His words: "why using chai too much stop reppeating things please cert are looking great but things are veyr repting avoid this always".
+- What went wrong: the first carousels 05 and 06 reused chai, cold chai, the 3 AM clock, the 47-file diff, Claude's limit card, the UPS and rusks, all already in his queue (days 11 to 16, carousel 02). Both were rebuilt the same evening with new things only.
+- The rules: (1) A new post never reuses a prop, object, UI card, joke or number from any earlier post, on any lane. (2) instagram/USED.md lists every motif used so far: read it before /idea, add the new post's motifs after. (3) Used up for now: chai of any kind, the 47-file diff, the limit card, the 3 AM clock, the UPS, rusks, the hammock, the robot butler, the smartwatch, "All checks have passed", the 2 AM merge conflict. (4) The only things that repeat: the brand slide, the gradient, the fonts, the handle. (5) Inside a "same template, swap one thing" carousel the repeated line is the format; the swapped things must be new. (6) Carousel 07 (5 free Claude courses, real Claude Academy screenshots) is approved as is: "cert are looking great".
+- Enforced: instagram/USED.md, instagram/HANDOFF-2026-11-06.md (rules that never move), this file.
+
 ## 2026-11-06 (Substack system integration)
 - His correction: "I want a total system in my os for the sub stack"; a fresh agent must know his name, voice, preferences, research method and visuals without this conversation. He approved the researched build and tests: "ok go build and test".
 - Implemented route: `substack/README.md`, `/substack`, repo-owned `substack-editor`, PROFILE/VOICE/RESEARCH/VISUALS, typed LEARNING/radar, clean scaffolding and a separate checker. Shared identity/proof remain canonical; no duplicate biography or forced LinkedIn daily loop.
@@ -138,5 +144,3 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - Nov 5: the judge knows his taste now: "picked" in post.json = his one design is final; the logo rule is checked (2+ card logos, 2 to 4 faded background logos); never the same layout 2 posts in a row; "spare": true posts are skipped.
 
 - Nov 5: Apify on a budget. His words: "apify is costing me too much in 2 days 1 dollars it is too much try going for less". The guard reads the real month from Apify before every paid run: $2 a month, $0.25 a run, big pulls cut to fit. Cheapest actor per job (Instagram: 12 posts a creator for about $0.003). His history pull (250 posts) is done once, never again. npm run spend shows where it went. Creators he wants to post like go in data/study.json, then npm run study. Nov 5: slides:<handle>:<codes> pulls every slide of chosen posts (7 posts = $0.019).
-
-
