@@ -4,6 +4,14 @@ The OS exists to keep learning him (Shadab, Nov 5: "this is what I am building t
 Every agent reads this file before /idea, /design and /caption. When he teaches a new rule, add it here first: the date, his words, the rule, where it is enforced.
 Where the last chat stopped: substack/HANDOFF-2026-11-06.md (Substack, the next chat) and instagram/HANDOFF-2026-11-06.md (Instagram).
 
+## 2026-11-06 (noon) · Instagram captions are written for search, not Pascio-short
+- His words: "one thing i want to modify the caption for ig the captions are impascio style i get it it uses 2 hashtags but hashtags are not important any more i also get it but we need to add keywords in the caption as this is my growing account i need everything to target new accounts in search everywhere ... i dont have followers so caption should be soo soo much optimized for seo keywords, search related keywords proper things each and everything proper set".
+- The rule: every Instagram caption follows instagram/PLAYBOOK.md section 5. Line 1 (under 125 characters) names the topic in plain search words plus the hook. The body names everything in the picture (every tool, object, label, number). One context line adds more keywords (solo developers, indie hackers, vibe coders, software developers). Then a save line or a question, then 3 to 5 specific hashtags (Instagram's cap is 5; no numbers-only tags). Plus one alt-text sentence per image. His punchline stays; no keyword stuffing.
+- Why: Instagram search matches the words people type against usernames, profile names, captions and hashtags. Adam Mosseri, Dec 18, 2025: hashtags help search but "don't increase your reach", and posts are capped at 5 hashtags (The Verge, Social Media Today).
+- Dead: the "1 or 2 short lines + 2 hashtags" caption rule in the Nov 5 entries below and in older copies of PLAYBOOK and /ig.
+- Files: instagram/CAPTIONS.md (carousels 02, 03, 04 and days 10 to 18, each with alt text) and library/carousels/CAPTIONS.txt. Copy-ready .txt + ALT-TEXT .txt for each post are on his ClickUp posting task. Days 1 to 8 still wait for his answer on which are bad.
+- Enforced: PLAYBOOK.md section 5, .agent/workflows/ig.md step 7.
+
 ## 2026-11-06 (midday) · Copy-paste that survives LinkedIn, no artifacts, Facebook as a still
 - His words: "can you please make it copy paste ready actully when i paste into to the linkedin it got veyr bad make sure thw way i copy and paste exactly there", then "ok good but from now on avoid making artifacts it costs me money", then "ok need a fb post in png".
 - The rules: (1) Never hand him post text to copy out of a chat or a task description: that carries formatting and LinkedIn mangles it. Give plain .txt files, one per piece, numbered in posting order: 1-linkedin-post, 2-first-comment-60s, 3-repost-ask-45min, 4-bonus-comment-3h, 5-x-post, 6-facebook-post, 7-facebook-first-comment. Blank lines in LinkedIn and Facebook files carry U+2800 (an invisible character) so the spacing survives the paste; X files keep normal blank lines. He opens the file, Ctrl+A, Ctrl+C, pastes. (2) No ClickUp artifacts (interactive pages) unless he asks for one: they cost him money. The copy desk made today stays, no more. (3) Facebook gets a static PNG, 4:5, 2160x2700: the final frame of the LinkedIn visual with every motion-only prop (keyboard, cursor) swapped for a DO-style strip (here: 3 steps to the badge plus the honest line). Links go in the first comment, and the image points there.
@@ -39,7 +47,7 @@ Where the last chat stopped: substack/HANDOFF-2026-11-06.md (Substack, the next 
 
 ## 2026-11-05 · The approved Instagram set is the gold
 - His words: "ok this is great ... these are greats for now keep making me like this ... make sure all agents follow this".
-- The rule: the 18 posts, carousel 1 and the 2 profile pictures in instagram/library/ are the standard. Every new Instagram post must look like it belongs in that grid (instagram/PLAYBOOK.md). Captions follow instagram/CAPTIONS.md: 1 or 2 short lines + 2 hashtags.
+- The rule: the 18 posts, carousel 1 and the 2 profile pictures in instagram/library/ are the standard. Every new Instagram post must look like it belongs in that grid (instagram/PLAYBOOK.md). Captions follow instagram/CAPTIONS.md (since Nov 6 noon: the search shape, see the newest entry).
 - Enforced for every agent: AGENTS.md law 27, GEMINI.md law 12, the /ig workflow (.agent/workflows/ig.md).
 - Delivery: ClickUp attachment links did not download in his browser ("they are not downloading in browser some kind of error"). Give him a zip and a ClickUp task with every file attached, and keep every image in the repo (instagram/library/, robot task fetch-library).
 - His part from here: he deletes the old reels and unfollows in small batches every day. Brain and the agents make the posts.
@@ -86,7 +94,7 @@ Where the last chat stopped: substack/HANDOFF-2026-11-06.md (Substack, the next 
 ## 2026-11-05 · Instagram and Facebook are on
 - His words: "I am also upload them on the ig and facebook make caption for them too".
 - Facebook is back (it was on hold since Nov 4). Set rules.json caption.facebook.on_hold to false when Mission 03 is applied. Shape: brand/VOICE.md "Facebook shape", with option C: no "DM me BUILD", no price. Plain words, 3 numbered points, end with a question.
-- Instagram is new: `## Instagram` in caption.md. First line under 125 characters, short lines, 3 numbered points, one do-this-today step, a save line, a question, 5 hashtags at the end, no links. (Replaced for the Instagram lane on Nov 5 by instagram/PLAYBOOK.md: 1 or 2 lines + 2 hashtags. This shape stays only for LinkedIn graphics re-shared to Instagram.)
+- Instagram is new: `## Instagram` in caption.md. First line under 125 characters, short lines, 3 numbered points, one do-this-today step, a save line, a question, 5 hashtags at the end, no links. (Replaced for the Instagram lane on Nov 5 by instagram/PLAYBOOK.md, and on Nov 6 noon by the search shape in PLAYBOOK section 5.)
 - Motion on Instagram and Facebook = MP4, not GIF (1080x1350, H.264, 30 fps, made from the same frames as the GIF).
 
 - Nov 5: Charlie's 10 Claude Code graphics are references r17 to r26 (cards hold the recipe). iceberg, pyramid, versus are approved templates (ref-r21-iceberg, ref-r20-pyramid, ref-r25-versus). The other 7 get built the first time a post needs their shape.

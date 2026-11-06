@@ -1,14 +1,47 @@
-CAROUSEL 02 "meanwhile, me:" (6 slides, in order)
-the agent works. I have other responsibilities.
-which slide is you?
-#vibecoding #aiagents
+CAROUSEL CAPTIONS, SEO version (Nov 6). Full set with alt text: instagram/CAPTIONS.md
 
-CAROUSEL 03 "Bad / Good agent habits" (3 slides, in order)
-save this before your next session.
-which one are you still doing?
-#claudecode #vibecoding
+===== 04 5 tools I use to ship apps solo =====
+5 tools I use to build and ship apps solo with AI agents. The boring tech stack behind everything I ship 👇
+⠀
+1. OpenRouter: one API key for 600+ AI models like Claude, GPT, Gemini and DeepSeek. It runs the AI writing agents on my review site.
+2. Supabase: a database and user logins, ready in minutes. The backend behind ApePublish.
+3. Tavily: a live web search API made for AI agents. My agents research with it before they write.
+4. Apify: 111,000+ ready-made web scrapers and tools. It pulls the posts I study, capped at $2 a month.
+5. GitHub: where every one of my apps lives. Push the code and the site deploys itself.
+⠀
+A simple stack for solo developers, indie hackers and vibe coders building their first AI app or SaaS. Every one of them has a free way to start.
+⠀
+Save this for your next build. Which tool is missing from your stack?
+⠀
+#solodeveloper #indiehacker #vibecoding #aitools #buildinpublic
 
-CAROUSEL 04 "5 tools I use to ship apps solo" (7 slides, in order)
-the boring stack behind everything I ship.
-save this for your next build.
-#buildinpublic #aitools
+===== 02 meanwhile, me: =====
+What I really do while my AI coding agent edits 47 files 😅
+⠀
+Make chai number 4. Scroll other people's launches. "Review" the diff. Plan my early retirement.
+⠀
+Vibe coding with AI agents like Claude Code is half building, half waiting. Every developer who codes with AI knows this part.
+⠀
+Which slide is you? Send this to the friend whose agent is running right now.
+⠀
+#vibecoding #claudecode #aiagents #programmerhumor #developerlife
+
+===== 03 Bad / Good agent habits =====
+Bad vs good AI coding habits: 10 mistakes vibe coders make with AI agents, and what to do instead 👇
+⠀
+1. One giant prompt for the whole app → one small task at a time
+2. Accepting every diff → read the diff before merging
+3. No tests → tests first, then "make them pass"
+4. Merging on red → merge only on green
+5. One chat for 3 days → /clear between tasks
+6. Letting it guess your stack → a rules file it reads every time
+7. Pasting API keys into the chat → keys in .env, never in a prompt
+8. Fixing its bugs by hand, quietly → tell it what broke and why
+9. "make it better" → say exactly what better means
+10. Starting over when it fails → ask it to explain first
+⠀
+These work in Claude Code, Codex, Cursor or any AI coding agent.
+⠀
+Save this before your next coding session. Which bad habit are you still doing?
+⠀
+#vibecoding #claudecode #aicoding #codingtips #aiagents
