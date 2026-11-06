@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-06",
+  "current_handoff": "substack/HANDOFF-2026-11-06-mvp-v2.md",
+  "identity_sources": ["brand/VOICE.md", "brand/PROOF.md", "brand/POSITIONING.md", "brand/PROFILE.md"],
+  "records": [
+    {"id":"system-not-one-article","kind":"preference","scope":"substack","status":"confirmed","date":"2026-11-06","quote":"I want a total system in my os for the sub stack","source":"Direct user correction in the November 6 Substack OS conversation","rule":"Every fresh agent loads identity, long-form voice, reader research, visual taste, examples and scoped learning from the repo, without this chat.","targets":["substack/README.md",".agent/workflows/substack.md",".agents/skills/substack-editor/SKILL.md"],"supersedes":["article-bundle-equals-system"]},
+    {"id":"reader-first","kind":"preference","scope":"substack","status":"confirmed","date":"2026-11-06","quote":"instead of focusing more on myself for substack I am focusing on delivering something valuable to the audience","source":"Direct user words preserved in brand/LEARNED.md","rule":"Teach the audience; no mandatory personal story. Personal words and research are distinct inputs.","targets":["substack/PLAYBOOK.md","substack/VOICE.md"]},
+    {"id":"his-brand","kind":"preference","scope":"substack","status":"confirmed","date":"2026-11-06","quote":"make sure to use the my accent color and use proper font of me these are existing as default","source":"Direct user correction preserved in brand/LEARNED.md","rule":"Use his brand, not SF Pro and Substack orange defaults.","targets":["substack/PROFILE.md","substack/VISUALS.md"]},
+    {"id":"no-repeated-cta","kind":"preference","scope":"substack","status":"confirmed","date":"2026-11-06","quote":"do not repeat same cta always like free ai guides","source":"Direct user correction preserved in brand/LEARNED.md","rule":"Choose a specific ending from this issue, different from the recent one.","targets":["substack/PLAYBOOK.md","substack/VOICE.md"]},
+    {"id":"no-writing-blockers","kind":"correction","scope":"substack","status":"confirmed","date":"2026-11-06","quote":"actually i want you tocover all this by using the real data from web i am confuse","source":"User requested sourced research; subsequent requests to continue writing","rule":"Missing personal answers and screenshots do not block research-based drafting. No invented firsthand story to fill the gap.","targets":["substack/PLAYBOOK.md"],"supersedes":["mandatory-personal-interview"]},
+    {"id":"both-covers-liked","kind":"approval","scope":"issue:2026-11-11-issue-1","status":"confirmed","date":"2026-11-06","quote":"i am kinda confuse in the dark photo and the riso both are good","source":"Direct user cover feedback","rule":"Both visual families were liked. Riso is a working choice only.","targets":["substack/VISUALS.md"],"supersedes":[]},
+    {"id":"mvp-baseline","kind":"approval","scope":"issue:2026-11-11-issue-1","status":"confirmed","date":"2026-11-06","quote":"ok looks good for now add assets and more things to make it best first mvp is good","source":"Direct user response to issue 1 draft","rule":"The first draft is a good MVP baseline, not published gold or proof of a completed tutorial.","targets":["substack/VOICE.md"]}
+  ],
+  "examples": [
+    {"path":"substack/issues/2026-11-11-issue-1/issue.md","status":"mvp_approved","provenance":"User approved the first MVP, November 6, 2026. AI-assisted research draft, not user-written."},
+    {"path":"substack/issues/2026-11-11-issue-1/issue-v2.md","status":"mvp_approved","provenance":"User subsequently said Substack is looking great, November 6. Illustrated derivative of MVP; still not personally tested/published."},
+    {"path":"substack/issues/2026-11-11-issue-1/images/cover-1.gif","status":"provisional","provenance":"Dark-photo family liked; no permanent series approval."},
+    {"path":"substack/issues/2026-11-11-issue-1/images/cover-3.gif","status":"provisional","provenance":"Riso family liked; working layout, not permanent series approval."}
+  ],
+  "cta_history": [{"issue":"2026-11-11-issue-1","status":"draft","text":"If a step breaks, reply with three things: the step number, what you expected, and what happened instead.","source":"substack/issues/2026-11-11-issue-1/stats.md"}],
+  "voice_corpus_status":"No user-edited or published Substack corpus supplied yet; do not invent one."
+}

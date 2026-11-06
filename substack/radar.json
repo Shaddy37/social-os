@@ -1,0 +1,15 @@
+{
+  "schema_version":1,"updated_at":"2026-11-06","mode":"saved_observations_not_a_live_crawler",
+  "watchlist":[
+    {"name":"Shadab Do AI","url":"https://shadabdoai.substack.com","purpose":"Own reader needs and archive. Publisher metrics require access or supplied export."},
+    {"name":"Charlie Hills","url":"https://charliehills.substack.com","purpose":"Adjacent AI guides and public reader questions; not a voice to copy."},
+    {"name":"Ruben Hassid","url":"https://ruben.substack.com","purpose":"Adjacent AI guides and public questions; not proof of Shadab audience demand."}
+  ],
+  "signals":[{"id":"beginner-subscription-question","captured_at":"2026-11-06","published_at":null,"date_label":"Feb 12","surface":"post_comment","url":"https://ruben.substack.com/p/magic/comments","exact_language":"an article for complete beginners might be helpful","reader_job":"Understand how to start with AI and whether a paid subscription is needed","evidence_class":"reader_request","public_metrics":null,"owned_metrics":null,"limitations":"One older public question. Exact publication year not established from this date label; not a current trend or population estimate."}],
+  "backlog":[
+    {"id":"os-linkedin-graphics","reader_job":"Understand the actual reusable OS behind Shadab's LinkedIn graphics","origin":"user_selected","status":"topic_recorded_not_drafted","evidence":["User: sunday post ... about this os on how i make best graphics, November 6, 2026"],"native_demand":"not_established","date":null,"next":"Read actual workflow, source, approved graphics, corrections and checks before briefing; do not assume calendar date."},
+    {"id":"first-app","reader_job":"Build and check a small first app with a coding agent","origin":"user_selected","status":"mvp_drafted","issue":"substack/issues/2026-11-11-issue-1","native_demand":"one_adjacent_evergreen_reader_question_not_broad_demand","next":"Account walkthrough and paste checks, not a rewrite of the system."}
+  ],
+  "owned_analytics":[],"coverage":{"own_dashboard":"unavailable","current_native_scan":"not_run_in_this_system_build","known_public_signal":"One older verified comment; do not treat as this-week trend"},
+  "rules":{"unknown_metrics":null,"scoring":"editorial reasons, not Substack algorithm weights","paid_collection":"requires approval and existing budget guard","schedule":"manual_invocation_only"}
+}
