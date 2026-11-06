@@ -6,6 +6,10 @@ a step: /post, /caption and `npm run check` always win (law 21).
 Installed by `node setup/install-skills.mjs` (list: `setup/skills.json`, what is in: `INSTALLED.json`). Each folder
 keeps its LICENSE and a SOURCE.md with the exact commit. Never edit them; run the installer again to update.
 
+## Repo-owned Substack editor
+
+`substack-editor/SKILL.md` is authored for this repo, not a vendored package. It powers `.agent/workflows/substack.md` and plain-language Substack requests. Read `substack/README.md` for the ordered context and scope. Unlike the LinkedIn tools below, this lane does not run inside `/post` or use its caption judge. Preserve this folder during vendor skill updates. Other imported skills retain their own licenses and sources.
+
 ## Which step uses which skill
 
 | step | skill | what it does there |

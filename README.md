@@ -11,6 +11,14 @@ Inspired by Charlie Hills' AI OS (CLAUDE.md + REFERENCE.md + examples/ + DESIGN.
 
 ---
 
+## Substack: a reusable editorial system
+
+For a Substack article, Notes, research or revisions, type `/substack` and describe the job. New agents start at `substack/README.md`, not the LinkedIn daily loop. The lane shares Shadab's identity and proof, with its own long-form voice, Substack-native research, headline decisions, asset guide and scoped learning history.
+
+Commands (the agent runs them): `npm run substack -- status`, `npm run substack -- topics`, `npm run substack -- new <slug> --title "Title"`, `npm run substack:check -- substack/issues/<slug>` and `npm run substack:selftest`. The topics command reads saved observations, not a hidden live crawler. The agent collects live sources when asked using authorized reading tools. No background schedule or publication is enabled.
+
+See `data/substack-os-tests.json` for actual original/new-suite exits. A mechanical pass does not certify factual truth, personal voice, account walkthrough or Substack paste behavior. The existing issue 1 is an approved MVP, not final publishing gold. Root `/post` and the daily loop below still serve LinkedIn/X; Instagram keeps `/ig`.
+
 ## Setup (once, about 10 minutes)
 
 1. Install **Node.js LTS** (nodejs.org) and **ffmpeg**:

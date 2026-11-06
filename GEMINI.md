@@ -1,3 +1,7 @@
+## Substack request routing
+
+For Substack or newsletter requests, start at `substack/README.md` and `.agent/workflows/substack.md`. This channel route takes precedence over the LinkedIn-only numbered defaults below, including `npm run today`, caption geometry and graphic variants. Load shared identity/proof and Substack voice/research/visual/learning modules. Run `npm run substack -- status`. Do not invent personal experience or publication. Other channel workflows remain unchanged.
+
 # GEMINI.md
 
 Read `AGENTS.md` now. It is the full instruction set for this repo. This file only repeats the 12 laws that matter most.

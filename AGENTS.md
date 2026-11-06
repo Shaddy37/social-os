@@ -9,6 +9,12 @@ There are no templates. Every graphic post is designed fresh: you pick 3 differe
 an org chart...) from the kit, a repeat guard blocks anything used recently, and you fill the picked worlds with words.
 You never decide what looks good on your own. You never grade your own work. You apply the FIX lines exactly.
 
+## Substack channel routing
+
+Before the daily loop, identify the requested channel. For Substack/newsletter work, read `substack/README.md`, `.agent/workflows/substack.md` and `.agents/skills/substack-editor/SKILL.md`, then run `npm run substack -- status`. The LinkedIn loop below applies to LinkedIn/X requests, not every interaction with this repo. Do not divert an explicit Substack request into unrelated missions or a LinkedIn post.
+
+Shared identity, proof, banned authored language, real face/logo rules and no autonomous publication remain in force. For Substack, the lane modules override short social line lengths, 2-line graphic headlines, 3 worlds, daily themes, four-day trends, C1/C2, caption limits, fixed social CTAs and mandatory personal interviews. Tool pricing may be explained with sources; Shadab's sales pitch/prices stay out of the article. Missing firsthand details are omitted, never invented. Current user instruction and confirmed scoped learnings beat historical handoffs. Provisional art and an MVP are not published gold. Follow `substack/PLAYBOOK.md` for actual issue checks and keep existing LinkedIn/Instagram judges intact.
+
 ## Start every session with this
 
 ```

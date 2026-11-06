@@ -3,7 +3,7 @@
   "version": "0.8.0",
   "private": true,
   "type": "module",
-  "description": "Shadab's AI OS for LinkedIn + X. Files hold the taste, the model fills slots, scripts judge.",
+  "description": "Shadab's editorial/design OS: LinkedIn, X, Instagram and a reusable Substack lane.",
   "scripts": {
     "setup": "npm install && npx playwright install chromium && node scripts/doctor.mjs",
     "doctor": "node scripts/doctor.mjs",
@@ -29,7 +29,10 @@
     "review": "node scripts/ref.mjs month",
     "dm": "node scripts/dm.mjs",
     "spend": "node scripts/spend.mjs",
-    "study": "node scripts/study.mjs"
+    "study": "node scripts/study.mjs",
+    "substack": "node scripts/substack.mjs",
+    "substack:check": "node scripts/substack-check.mjs",
+    "substack:selftest": "node scripts/substack-selftest.mjs"
   },
   "dependencies": {
     "playwright": "^1.48.0"

@@ -2,7 +2,14 @@
 
 The OS exists to keep learning him (Shadab, Nov 5: "this is what I am building this OS for: to keep improving, to keep understanding me better").
 Every agent reads this file before /idea, /design and /caption. When he teaches a new rule, add it here first: the date, his words, the rule, where it is enforced.
-Where the last chat stopped: substack/HANDOFF-2026-11-06-mvp-v2.md (Substack: researched issue 1 approved as a first MVP; illustrated v2, reader kit and both animated cover choices ready. Screenshots are finishing work, not writing blockers) and instagram/HANDOFF-2026-11-06.md (Instagram).
+Where the last chat stopped: substack/README.md (reusable Substack system; shared identity, voice, native research, assets and scoped learning), with article continuation in substack/HANDOFF-2026-11-06-mvp-v2.md. Instagram remains in instagram/HANDOFF-2026-11-06.md.
+
+## 2026-11-06 (Substack system integration)
+- His correction: "I want a total system in my os for the sub stack"; a fresh agent must know his name, voice, preferences, research method and visuals without this conversation. He approved the researched build and tests: "ok go build and test".
+- Implemented route: `substack/README.md`, `/substack`, repo-owned `substack-editor`, PROFILE/VOICE/RESEARCH/VISUALS, typed LEARNING/radar, clean scaffolding and a separate checker. Shared identity/proof remain canonical; no duplicate biography or forced LinkedIn daily loop.
+- Scope rules: native reader evidence plus actual work and primary facts, not generic web heat; long-form voice rather than caption geometry; useful graphics with provenance; missing personal stories/screenshots do not block drafting. An MVP is not final gold, riso is not permanently picked, and saved radar data is not a live scan.
+- Learning is file-backed, not automatic training. Save actual user edits, scope and approval levels; apply durable corrections to the rule/example. Read `substack/LEARNING.json` and the relevant shared learnings before the next issue. A passing checker is not proof of truth or personal voice.
+- Testing record: `data/substack-os-tests.json` records the real original and Substack suite exits. Do not claim a passing old suite or finished account/paste test unless the record shows it.
 
 ## 2026-11-06 (16:05) · The OS compounds taste, corrections and proof
 - His words: "this whole os is not a random things its improve learn and gets better on each thing get my preference do not hallucinate or make bad things this os is world class os and push all things to os everything so future things get better". He also said Substack is looking great and the first draft is a good MVP.

@@ -6,6 +6,15 @@ description: Everything this OS can do, in plain English. Shadab types /help whe
 
 Show Shadab this list as it is, then ask what he wants to do. He never needs npm or git: you run those.
 
+**Substack system**
+- `/substack ideas`: native reader signals, primary facts and up to three supported topics.
+- `/substack write <topic>`: researched article in Shadab's long-form voice, not a LinkedIn caption.
+- `/substack visuals <issue>`: purposeful screenshots, diagrams, demonstrations and useful files.
+- `/substack review <issue>`: mechanical and recorded editorial checks, no fake completed tests.
+- `/substack learn <feedback>`: save scoped preferences/corrections and update applicable examples.
+- `/substack status`: current files, real gaps and the next useful step.
+Start at `substack/README.md`. No autonomous posting, scheduling or paid collection.
+
 **Every day**
 - `/update`: get the newest OS from GitHub (Brain pushes improvements there). First thing, every day.
 - `/post`: the whole daily post, start to finish. Stops only when Shadab has to pick or answer.
