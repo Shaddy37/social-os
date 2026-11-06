@@ -1,1 +1,4 @@
-{"tasks":["fetch-library"],"note":"Nov 6 11:40 PKT: media + copy for posts 2026-11-06-claude-certificates and 2026-11-07-chatgpt-gifs"}
+{
+  "tasks": ["fetch-library"],
+  "note": "Nov 6 16:05 PKT: user approved full Substack MVP repo sync. Import and byte-verify 75 research, setup, draft, asset and source files; preserve/add OS learnings and record Sunday's OS-to-LinkedIn-graphics topic. No publishing and no paid Apify jobs."
+}

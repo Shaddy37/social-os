@@ -11,6 +11,7 @@
 # fetch-library into posts/ (Nov 6): LinkedIn + Facebook media, copy and render source land in posts/<date-slug>/.
 # slides:<handle>:<code1,code2> (Nov 5): every slide of chosen posts -> instagram/study/<handle>/carousels/ (Apify, capped at $0.10).
 # shots:<set>:<name=host,...> (Nov 6): real website screenshots + app icons -> instagram/assets/shots/<set>/ (free, Playwright).
+# fetch-library into substack/ (Nov 6): approved research, copy, assets, render source and additive brand learnings.
 # Raw scrapes: the brain-data branch (one commit, replaced every run, so the repo stays small).
 name: brain
 on:
@@ -93,7 +94,7 @@ jobs:
       - name: save the results to main
         run: |
           git config user.name brain-bot; git config user.email brain-bot@users.noreply.github.com
-          for f in data/trends.md data/trends.json data/winners.md data/posts.json data/brain-log.md data/corpus data/apify-spend.md data/apify-spend.csv data/study-*.md data/study-*.json data/me instagram/study instagram/library instagram/assets posts; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in data/trends.md data/trends.json data/winners.md data/posts.json data/brain-log.md data/corpus data/apify-spend.md data/apify-spend.csv data/study-*.md data/study-*.json data/me instagram/study instagram/library instagram/assets posts substack brand/LEARNED.md; do if [ -e "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -qm "brain: ${{ steps.t.outputs.tasks }}"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
