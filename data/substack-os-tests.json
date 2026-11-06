@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-06T13:23:17.893256+00:00",
-  "source_commit": "332a4678f08223784f4014f70d5afe25e97f5fdc",
+  "checked_at": "2026-11-06T14:52:49.703908+00:00",
+  "source_commit": "237a6ab37664bf87c8f24f7230e105b9da297497",
   "suites": {
     "existing_os": {
       "command": "node scripts/selftest.mjs",
