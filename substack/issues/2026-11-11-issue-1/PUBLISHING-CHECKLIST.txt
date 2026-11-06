@@ -1,0 +1,27 @@
+SHADAB DO AI: ISSUE 1 FINISHING CHECKLIST
+
+CONTENT
+[ ] Read issue-v2 out loud and edit phrases you wouldn't say.
+[ ] Keep the title evergreen: Your first app with an AI agent.
+[ ] No personal first-ship date or invented "I tested" statement.
+[ ] Re-check access, limits and hosting terms before publication.
+
+PROOF
+[ ] Run the plan, build, browser tests and actual Netlify deployment.
+[ ] Keep real screenshots at the folder, plan, finished app and public-link steps.
+[ ] Redact personal details. Never show keys or account secrets.
+[ ] Don't seed fake streak history to make a screenshot look better.
+
+LAYOUT
+[ ] Keep the working riso cover or replace it with the supplied dark-photo GIF.
+[ ] Add PNGs in the order recorded in ASSETS.json, with their alt text/captions.
+[ ] Paste only the article, not the editorial review note or working-cover label.
+[ ] Upload images directly if embedded clipboard images do not transfer.
+[ ] Verify prompt blocks, headings, links, image crops and spacing in Substack.
+[ ] Preview on mobile and send a test email before the actual send.
+[ ] If offering the reader kit as a download, upload the reader-only ZIP first.
+
+PUBLISHING
+[ ] Shadab publishes. No agent publishes or schedules the issue.
+[ ] Source-ledger and internal research files are not reader downloads.
+[ ] Repo sync must be verified from the remote files, not inferred from a queued job.

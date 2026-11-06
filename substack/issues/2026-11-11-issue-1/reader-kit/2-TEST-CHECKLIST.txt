@@ -1,0 +1,29 @@
+YOUR FIRST APP: TEST BEFORE SHARING
+
+App URL: ______________________________
+Date checked: _________________________
+Browser + device: _____________________
+
+Use the hosted HTTPS app in a normal browser window for storage checks.
+Leave a box empty until you run it. A diagram or screenshot isn't a pass.
+
+[ ] Name a habit and mark today done.
+[ ] Click "Done today" again. The same day must count only once.
+[ ] Refresh. The habit and today's entry remain.
+[ ] Close and reopen in the same normal browser. Check the entry again.
+[ ] Narrow the window. There is no sideways scrolling or hidden control.
+[ ] Use Tab, then Enter or Space. The controls are reachable and work.
+[ ] Open the public link while signed out. No hosting login is required.
+[ ] Open on another device. The app works; separate saved entries are expected.
+[ ] Check the date/streak rules. Mark untested cases honestly.
+
+If something breaks, write this before asking the agent to fix it:
+
+Step: _____________________________________________
+Action I took: ____________________________________
+What I expected: __________________________________
+What happened: ____________________________________
+
+Don't include passwords, keys, or other private data in a bug report.
+A new site origin or private window has different storage. A deployed file
+will not automatically contain the entries from your local file preview.

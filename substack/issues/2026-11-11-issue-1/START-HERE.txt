@@ -1,0 +1,34 @@
+ISSUE 1: ILLUSTRATED MVP V2
+
+START WITH issue-v2.html
+A self-contained reading copy with brand fonts, the animated riso working
+cover, and three teaching visuals. No ClickUp artifact was created.
+
+COPY
+issue-v2.txt = plain-text article.
+issue-v2.md = editable source.
+reader-kit/ = the five prompts and the test checklist, without internal notes.
+PUBLISHING-CHECKLIST.txt = your finishing list, not material to publish.
+ASSETS.json = exact placements, alt text, captions and provenance.
+facts.json = the source ledger and remaining verification work.
+
+COVERS
+images/cover-3.gif is the riso working choice.
+images/cover-1.gif is the dark-photo alternate.
+Matching MP4 and still PNG versions are supplied.
+Neither choice is locked as the series style.
+
+THREE NEW DRAWINGS
+01-folder-to-public-link.png: the build-to-publish route.
+02-same-link-separate-data.png: why localStorage doesn't sync across devices.
+03-before-you-share.png: six checks, deliberately unticked.
+
+WHAT IS STILL UNVERIFIED
+The actual Codex account, generated app, live Netlify deployment and Substack
+paste behavior. These are not claimed as completed tests in this package.
+Screenshots are not a blocker for drafting; genuine ones finish the proof.
+
+RENDER SOURCE
+src/render-assets.py draws all three PNGs from explicit coordinates at 2x.
+It uses bundled fonts and SVG logos; font copyright/OFL notices are included.
+Run it with Python plus Pillow, numpy and cairosvg.

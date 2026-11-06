@@ -1,0 +1,25 @@
+{
+  "version": "illustrated MVP v2",
+  "words": 3029,
+  "inline_teaching_images": 3,
+  "prompt_blocks": 5,
+  "checks": {
+    "PNG_overflow": "pass",
+    "PNG_and_HTML_image_consistency": "pass",
+    "prompt_block_integrity": "pass",
+    "image_alt_text": "pass",
+    "brand_fonts_embedded": "pass",
+    "body_contrast_7_to_1": "pass",
+    "banned_words_and_dash_scan": "separate rules.py output",
+    "Codex_account_build": "not run",
+    "Netlify_live_deployment": "not run",
+    "Substack_paste_test": "not run"
+  },
+  "contrast": {
+    "body_on_white": 7.2644823042850675,
+    "dark_body": 12.371116909152422,
+    "dark_foot": 7.0744787986635425
+  },
+  "screenshot_claims": "none",
+  "working_cover": "riso for layout, not approved permanent series style"
+}

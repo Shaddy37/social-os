@@ -1,0 +1,95 @@
+{
+  "title": "Your first app with an AI agent",
+  "status": "research-based draft for review, not published",
+  "checked_date": "2026-11-06",
+  "scope": "Beginner single-file habit tracker, Codex local client and Netlify Drop",
+  "facts": [
+    {
+      "claim": "Codex is included across ChatGPT plans including Free and Go; Codex Cloud is not included with Free or Go.",
+      "source": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+      "evidence": "Official help page explicitly distinguishes local access from Cloud eligibility.",
+      "checked_date": "2026-11-06"
+    },
+    {
+      "claim": "The ChatGPT desktop app supports Windows and macOS, opening a folder, and selecting Codex for software development.",
+      "source": "https://developers.openai.com/codex/quickstart",
+      "checked_date": "2026-11-06",
+      "caveat": "Account, availability and UI can vary; no assertion that the author's account was tested."
+    },
+    {
+      "claim": "Claude Code supports subscription access through eligible paid Claude plans or separate API usage.",
+      "source": "https://support.anthropic.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan",
+      "checked_date": "2026-11-06"
+    },
+    {
+      "claim": "OpenCode software is free; model-provider costs are separate and some hosted free models are temporary.",
+      "source": "https://opencode.ai/download",
+      "supporting_source": "https://opencode.ai/v2/docs/console/models/",
+      "checked_date": "2026-11-06",
+      "evidence_basis": "Earlier official-page research in this conversation."
+    },
+    {
+      "claim": "localStorage persists across browser sessions, is scoped to origin, and is cleared with a private browsing session. Behavior on file URLs is undefined and can vary.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
+      "checked_date": "2026-11-06"
+    },
+    {
+      "claim": "Netlify Drop accepts a folder without a Git repository, gives a netlify.app URL, and may require explicitly enabling public visibility based on plan/team settings.",
+      "source": "https://docs.netlify.com/start/quickstarts/netlify-drop-quickstart/",
+      "checked_date": "2026-11-06"
+    },
+    {
+      "claim": "Netlify Free includes 300 credits/month with a hard limit and no auto recharge; production deployments consume 15 credits each, with traffic and bandwidth consuming credits too.",
+      "source": "https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans",
+      "checked_date": "2026-11-06",
+      "caveat": "Avoid paid plans, optional add-ons and domain purchases when describing a free path."
+    },
+    {
+      "claim": "OpenAI recommends a fresh chat with a short summary if Codex repeatedly compacts without progress. Starting a new chat does not reset usage limits.",
+      "source": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+      "checked_date": "2026-11-06"
+    },
+    {
+      "claim": "Claude Code best practices recommend exploration and planning before implementation for suitable tasks.",
+      "source": "https://code.claude.com/docs/en/best-practices",
+      "checked_date": "2026-11-06",
+      "evidence_basis": "Earlier official-page research in this conversation."
+    },
+    {
+      "claim": "Codex reads repository instructions from AGENTS.md.",
+      "source": "https://developers.openai.com/codex/guides/agents-md",
+      "checked_date": "2026-11-06",
+      "evidence_basis": "Earlier official-page research in this conversation."
+    },
+    {
+      "claim": "GitGuardian detected 28,649,024 new secrets in public GitHub commits during 2025.",
+      "source": "https://www.gitguardian.com/state-of-secrets-sprawl-report-2026",
+      "checked_date": "2026-11-06",
+      "caveat": "Detection in the scanned corpus, not every secret in all GitHub repositories."
+    }
+  ],
+  "editorial_choices_not_empirical_claims": [
+    "Recommend Codex for a free local first-build path, not a benchmark ranking or a guarantee of availability worldwide.",
+    "Habit tracker is the selected example, not a proven optimal first app.",
+    "5 plan bullets and a 30-day grid are design specifications, not external statistics.",
+    "No guaranteed completion time or fixed free-tier project allowance.",
+    "No fixed model-version dependency, preserving an evergreen workflow."
+  ],
+  "corrections_to_earlier_answers": [
+    "A repository creation date does not prove a live launch date or a first-ever agent build. Remove the unverified February 21, 2026 first-ship claim.",
+    "Do not call Codex the only free agent or promise zero setup decisions.",
+    "Do not characterize GitHub Pages as banning every commercial use; its stated restrictions are more specific. Host comparison omitted from draft as unnecessary.",
+    "Do not promise localStorage works consistently on file URLs. Verify persistence on hosted HTTPS too.",
+    "Do not call Netlify usage negligible: deployments and traffic consume the finite credit allowance."
+  ],
+  "remaining_editorial_work": [
+    "Read-aloud voice review by Shadab.",
+    "End-to-end run in actual supported Codex client and Netlify account; not yet performed.",
+    "Final cover choice remains open. Both animated variants exist; no further generation needed.",
+    "Substack paste test has not been performed.",
+    "Final repository push has not been performed. No Substack publishing by an agent.",
+    "Add genuine account-run screenshots after testing. Three current diagrams are explanatory, not screenshots."
+  ],
+  "version": "illustrated MVP v2",
+  "assets_ledger": "ASSETS.json"
+}

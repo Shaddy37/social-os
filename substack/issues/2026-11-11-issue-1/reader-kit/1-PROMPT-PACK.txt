@@ -1,0 +1,67 @@
+YOUR FIRST APP WITH AN AI AGENT
+Copyable prompts from Shadab Do AI
+
+These are project instructions, not a record of a personal build.
+Use one prompt at a time in the project folder. Keep normal approval controls on.
+
+1. PLAN THE APP
+
+Build a personal habit tracker in this folder.
+
+Use one file named index.html, with CSS and JavaScript inside it.
+Use standard browser features only. No frameworks, external libraries,
+external fonts, APIs, accounts, backend, database, or package installs.
+
+The first version should:
+- Let me name one habit.
+- Have a large "Done today" button.
+- Count a calendar day only once, even if I click repeatedly.
+- Use my local calendar date, not UTC, to decide what "today" means.
+- Show my current streak and a grid of the last 30 days.
+- Save the habit and completed dates in localStorage.
+- Work on mobile and with a keyboard.
+- Show a readable warning if browser storage is unavailable.
+
+Explain how the streak will behave if yesterday is complete but I
+haven't completed today yet. Keep that rule consistent in the UI.
+
+Before writing code, explain your plan in 5 short bullets.
+Tell me which file you will create, what you will not build,
+and how I can check the result. Wait for my approval.
+
+2. KEEP THE PLAN SMALL
+
+Keep the scope to the requested single-file browser app.
+Remove the database, authentication, external services and dependencies.
+Revise the plan without writing code yet.
+
+3. IMPLEMENT THE APPROVED PLAN
+
+Implement the approved plan.
+Only create or change files inside this project folder.
+Keep the app in index.html and don't add dependencies.
+When you finish, list what you changed, any checks you actually ran,
+and anything you could not verify. Don't call an unrun check a pass.
+
+4. FIX A DUPLICATE-DAY BUG
+
+Bug: I clicked "Done today" twice and the streak increased twice.
+
+Expected: one completed local calendar date can count only once.
+Fix only this behavior. Keep the design and all other features unchanged.
+Explain the cause and give me the exact steps to retest it.
+
+5. REVIEW DATE AND STREAK LOGIC
+
+Review the date and streak logic without changing the UI.
+
+Check these cases:
+- Today is complete.
+- Yesterday is complete but today is not yet complete.
+- A day was missed.
+- The button is clicked repeatedly on the same day.
+- The month or year changes.
+- Stored data is missing or invalid.
+
+Explain expected outcomes. Distinguish tests you ran from reasoning only.
+Do not add fake completions to my real saved habit.

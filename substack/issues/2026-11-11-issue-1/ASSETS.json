@@ -1,0 +1,53 @@
+{
+  "checked_date": "2026-11-06",
+  "working_cover": {
+    "file": "images/cover-3.gif",
+    "status": "Working layout choice for this draft only; series style not approved",
+    "fallback": "images/cover-3-still.png",
+    "alternate": "images/cover-1.gif"
+  },
+  "assets": [
+    {
+      "file": "images/01-folder-to-public-link.png",
+      "placement": "The route at a glance",
+      "alt": "Five stages: create a folder, plan and build with Codex, test in a browser, upload to Netlify, and test the public link.",
+      "caption": "You approve the plan. You test the result. Publishing comes last.",
+      "type": "Editorial workflow illustration, not a product screenshot",
+      "sources": [
+        "https://developers.openai.com/codex/quickstart",
+        "https://docs.netlify.com/start/quickstarts/netlify-drop-quickstart/"
+      ]
+    },
+    {
+      "file": "images/02-same-link-separate-data.png",
+      "placement": "Step 1, after the localStorage limitation",
+      "alt": "The hosted app code reaches a laptop and phone, but each browser keeps separate localStorage. The phone starts without the laptop entries.",
+      "caption": "The link shares the app. It does not sync your saved habit history.",
+      "type": "Conceptual storage diagram, not a product screenshot",
+      "sources": [
+        "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+      ]
+    },
+    {
+      "file": "images/03-before-you-share.png",
+      "placement": "Step 7, after the public-link testing instructions",
+      "alt": "Six unchecked tests: repeated clicks, refresh persistence, narrow screen, keyboard controls, signed-out access, and a second device.",
+      "caption": "These are checks to run, not claims that this walkthrough has already passed them.",
+      "type": "Reader checklist, not claimed test results",
+      "sources": [
+        "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
+        "https://docs.netlify.com/start/quickstarts/netlify-drop-quickstart/"
+      ]
+    }
+  ],
+  "logos": {
+    "codex": "Existing brand/assets/logos/codex.svg in linkedin-os; reused unchanged",
+    "netlify": "https://github.com/simple-icons/simple-icons/blob/develop/icons/netlify.svg; original shape, Netlify color; trademark belongs to Netlify"
+  },
+  "fonts": [
+    "Space Grotesk",
+    "DM Sans",
+    "JetBrains Mono"
+  ],
+  "honesty": "No screenshots, personal streak history, user testing or provider UI are fabricated."
+}
