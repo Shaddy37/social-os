@@ -43,6 +43,7 @@ the 2 AM merge conflict, the family-wedding uncle, the printer joke, mom.
 | carousel 07 | Claude Academy course pages: Claude 101, Claude Code 101, Claude Code in action, Intro to MCP, Building with the Claude API |
 | LinkedIn Nov 6 | 12 free Claude certificates, typing spreadsheet GIF |
 | LinkedIn Nov 7 | 8 ChatGPT GIF ideas with prompts |
+| LinkedIn Nov 8 | "Claude forgets you. 6 files fix it.": repo window (Shaddy37/linkedin-os) with the file tree lighting up, files typing in tabs, a CLAUDE TAKES callout, a chat where he asks "write tomorrow's LinkedIn post" and Claude answers with 6 green checks + a DRAFT line, a LinkedIn repost card with "THIS ONE" arrow; the counts 27 rules, 6 parts, 7 rules, 10 claims, 15 no's, 23 lessons, 26 posts, 100 banned |
 
 The first 05 and 06 (chai, cold chai, clock, UPS, rusks, the diff, the limit card, Vercel analytics "1 visitor", GitHub "Merged" card) are
 retired and were never posted. The Vercel "1 visitor" and "Merged" cards were never shown, so they are still free.
