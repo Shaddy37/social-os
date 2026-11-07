@@ -8,11 +8,12 @@ Shadab, Nov 6, 19:00: "why using chai too much stop reppeating things please cer
 3. The only things that repeat: the brand slide (last slide), the gradient phrase, the fonts, the @shadabdoai footer.
 4. Inside a "same template, swap one thing" carousel the repeated line is the format. The swapped things must be new.
 5. A prop in the source folders (library/source/*/props) is NOT free to reuse. Check this list first.
+6. Check the COPY against this list too, not only the picture (Nov 7: "the story you tell at every wedding" was caught, weddings are used up).
 
 ## Used up (do not use again until he says so)
 Chai of any kind (glass, cup, cold, "chai number N", chai chart), the 47-file diff (+4,812 / -2,106), Claude's "You've hit
 your limit" card, the 3 AM clock, the UPS, rusks, the hammock, the robot butler, the smartwatch, "All checks have passed",
-the 2 AM merge conflict, the family-wedding uncle, the printer joke, mom.
+the 2 AM merge conflict, the family-wedding uncle (and weddings in general), the printer joke, mom.
 
 ## Used, post by post
 | post | motifs |
@@ -43,7 +44,9 @@ the 2 AM merge conflict, the family-wedding uncle, the printer joke, mom.
 | carousel 07 | Claude Academy course pages: Claude 101, Claude Code 101, Claude Code in action, Intro to MCP, Building with the Claude API |
 | LinkedIn Nov 6 | 12 free Claude certificates, typing spreadsheet GIF |
 | LinkedIn Nov 7 | 8 ChatGPT GIF ideas with prompts |
-| LinkedIn Nov 8 | "Claude forgets you. 6 files fix it.": repo window (Shaddy37/linkedin-os) with the file tree lighting up, files typing in tabs, a CLAUDE TAKES callout, a chat where he asks "write tomorrow's LinkedIn post" and Claude answers with 6 green checks + a DRAFT line, a LinkedIn repost card with "THIS ONE" arrow; the counts 27 rules, 6 parts, 7 rules, 10 claims, 15 no's, 23 lessons, 26 posts, 100 banned |
+| LinkedIn 6-files (shelved, never posted, kept for a day he wants a repo post) | "Claude forgets you. 6 files fix it.": repo window (Shaddy37/linkedin-os) with the file tree lighting up, files typing in tabs, a CLAUDE TAKES callout, a chat where he asks "write tomorrow's LinkedIn post" and Claude answers with 6 green checks + a DRAFT line, a LinkedIn repost card with "THIS ONE" arrow; the counts 27 rules, 6 parts, 7 rules, 10 claims, 15 no's, 23 lessons, 26 posts, 100 banned |
+| LinkedIn Nov 8 | "My Claude knows me better than my friends do" (light): a GOOD FRIEND KNOWS card (birthday + cake icon, favourite movie + film icon, worst haircut ever + scissors, "Great people. Short list."), a CLAUDE KNOWS memory card with 6 numbered topic rows (what you're building, where you're stuck, how you like answers, the corrections you keep making "Shorter, please." "Skip the intro.", busiest day and peak hour, where your month went + a 5-colour month bar) with edit + delete icons and a TOPICS counter, a dark 39% tile, 5 prompts typing (SEE THE LIST, THE REVEAL, BLIND SPOT, FILL IT IN, CLEAN IT UP), dark strip "A friend remembers your birthday. Claude remembers how you think.", shield line "You stay in charge"; C1 card "5 prompts to see what Claude knows about you"; the stats 39%, 1 in 5 / 54%, about 6% of 1M chats |
+| LinkedIn Nov 9 | "7 settings turn Claude into your best friend" (dark): a Claude-style Settings panel, 7 rows with menu-path chips, FREE / PAID tags and switches flipping on, an "x / 7 ON" counter, a friend meter (Stranger, Coworker, Friend, Best friend), a ghost-icon incognito strip, "Flip them once. Every chat after that starts with a friend."; C1 card "The 7-switch checklist" with empty tick boxes |
 
 The first 05 and 06 (chai, cold chai, clock, UPS, rusks, the diff, the limit card, Vercel analytics "1 visitor", GitHub "Merged" card) are
 retired and were never posted. The Vercel "1 visitor" and "Merged" cards were never shown, so they are still free.
