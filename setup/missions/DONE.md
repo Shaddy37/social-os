@@ -17,3 +17,4 @@
 15 · 2026-11-08 · Facebook study round 2 targets, report label fix, caption length from the study (run by Brain on GitHub)
 16 · 2026-11-08 · Facebook: post 1 packed (fb:pack), list-card look, line-1 warning, timestamped study pulls + round 1 archive (run by Brain on GitHub)
 17 · 2026-11-08 · Facebook: public image links in facebook/library/SHARE.md (0 of 3) (run by Brain on GitHub)
+18 · 2026-11-08 · Facebook: public image links in facebook/library/SHARE.md (3 of 3) (run by Brain on GitHub)

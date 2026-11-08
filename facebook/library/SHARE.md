@@ -4,3 +4,6 @@ Public image links (the cards go on public Facebook anyway). Newest at the botto
 
 | date | file | link |
 |---|---|---|
+| 2026-11-08 | facebook/library/posts/2026-11-08-claude-dont-ask-again/card.png | freeimage | https://iili.io/nbKUMKl.png |
+| 2026-11-08 | facebook/library/looks/list-card.png | freeimage | https://iili.io/nbKUWSS.png |
+| 2026-11-08 | facebook/library/looks/list-card-dark.png | freeimage | https://iili.io/nbKUhH7.png |
