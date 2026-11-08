@@ -1,0 +1,7 @@
+{ "facts": [
+  { "value": "1,122", "claim": "public GitHub copies of .claude/settings.local.json holding at least one secret", "source": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html (Apiiro research)", "date": "2026-11-08" },
+  { "value": "379", "claim": "database passwords among the secrets found", "source": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html", "date": "2026-11-08" },
+  { "value": "104,185", "claim": "public copies of the file Apiiro found in total", "source": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html", "date": "2026-11-08" },
+  { "value": "217", "claim": "in half of the repos with a secret, the file had sat on the default branch for at least 217 days", "source": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html", "date": "2026-11-08" },
+  { "value": "215", "claim": "files with a secret that neither gitleaks nor TruffleHog flagged", "source": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html", "date": "2026-11-08" }
+] }

@@ -1,0 +1,12 @@
+If you ever clicked "Yes, and don't ask again" in Claude Code, check one file today.
+
+Claude Code can save the exact command you approved, password and all, inside .claude/settings.local.json.
+
+Security firm Apiiro searched public GitHub and found 1,122 copies of that file holding at least one secret. 379 of them were database passwords.
+
+The fix takes 2 minutes:
+1. Open .claude/settings.local.json and delete any rule with a key or password in it
+2. Run git rm --cached .claude/settings.local.json and add the file to your .gitignore
+3. If it was ever pushed, change those keys first. Deleting the file does not remove it from git history
+
+Did you know this file existed before today?

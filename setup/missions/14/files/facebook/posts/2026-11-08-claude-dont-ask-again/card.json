@@ -1,0 +1,9 @@
+{
+  "theme": "light",
+  "paragraphs": [
+    "Clicked **\"Yes, and don't ask again\"** in Claude Code? It can save the full command, password included, in **settings.local.json**.",
+    "Apiiro found **1,122 public GitHub copies** of that file holding a secret. **379** were database passwords."
+  ],
+  "punch": "Your shortcut button just became a public password list.",
+  "media": { "type": "split", "left": { "logo": "claude.svg", "bg": "#15181c" }, "right": { "logo": "github.svg", "bg": "#ffffff" } }
+}
