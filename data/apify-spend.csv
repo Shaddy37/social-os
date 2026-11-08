@@ -7,3 +7,5 @@ when_utc,actor,label,items,cap_usd,about_usd,month_usd
 2026-11-08T10:23,apify~facebook-search-scraper,"scrape facebook-search study",40,0.25,0.241,1.23
 2026-11-08T10:24,apify~facebook-posts-scraper,"scrape facebook-pages study",30,0.25,0.121,1.11
 2026-11-08T10:24,apify~facebook-groups-scraper,"scrape facebook-groups study",20,0.25,0.101,1.37
+2026-11-08T10:29,apify~facebook-groups-scraper,"scrape facebook-groups study",31,0.25,0.146,1.63
+2026-11-08T10:30,apify~facebook-posts-scraper,"scrape facebook-pages study",20,0.25,0.096,1.58

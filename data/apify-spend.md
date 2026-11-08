@@ -1,8 +1,8 @@
-# Apify spend, 2026-11-08 10:24 UTC (auto-built by npm run spend. Do not edit by hand)
+# Apify spend, 2026-11-08 10:30 UTC (auto-built by npm run spend. Do not edit by hand)
 
-- **This cycle** (2026-11-04 to 2026-12-03): **$1.39 used** of the account's $10 limit. Plan: FREE.
-- **OS budget** (data/apify.json): $2 a month, $0.25 a run. **Left: $0.61.** 
-- 11 runs this cycle, about $1.485 by the run-by-run math below (Apify's own total above is the real one).
+- **This cycle** (2026-11-04 to 2026-12-03): **$1.63 used** of the account's $10 limit. Plan: FREE.
+- **OS budget** (data/apify.json): $2 a month, $0.25 a run. **Left: $0.37.** 
+- 13 runs this cycle, about $1.737 by the run-by-run math below (Apify's own total above is the real one).
 
 ## By actor (most expensive first)
 
@@ -10,9 +10,9 @@
 |---|---|---|---|
 | harvestapi~linkedin-profile-posts | 1 | 250 | $0.500 |
 | harvestapi~linkedin-post-search | 1 | 200 | $0.400 |
+| apify~facebook-groups-scraper | 2 | 51 | $0.257 |
+| apify~facebook-posts-scraper | 2 | 46 | $0.247 |
 | apify~facebook-search-scraper | 1 | 40 | $0.241 |
-| apify~facebook-posts-scraper | 1 | 30 | $0.151 |
-| apify~facebook-groups-scraper | 1 | 20 | $0.101 |
 | scrapegeist~instagram-profile-posts-scraper | 2 | 202 | $0.053 |
 | apify~instagram-scraper | 1 | 7 | $0.019 |
 | apify~instagram-profile-scraper | 2 | 6 | $0.016 |
@@ -22,6 +22,8 @@
 
 | when | actor | started from | status | rows | about | billed events |
 |---|---|---|---|---|---|---|
+| 2026-11-08 15:29 | apify~facebook-posts-scraper | API | SUCCEEDED | 16 | $0.096 | post 19, actor-start 1, filter-applied 0 |
+| 2026-11-08 15:29 | apify~facebook-groups-scraper | API | SUCCEEDED | 31 | $0.156 | post 31, actor-start 1, filter-applied 0 |
 | 2026-11-08 15:24 | apify~facebook-groups-scraper | API | SUCCEEDED | 20 | $0.101 | post 20, actor-start 1, filter-applied 0 |
 | 2026-11-08 15:23 | apify~facebook-posts-scraper | API | SUCCEEDED | 30 | $0.151 | post 30, actor-start 1, filter-applied 0 |
 | 2026-11-08 15:23 | apify~facebook-search-scraper | API | SUCCEEDED | 40 | $0.241 | facebook-result 40, google-result 0, page-profile 0, actor-start 1 |
@@ -42,10 +44,10 @@ started from: API = the OS scripts (cloud brain or a local npm run), WEB = someo
 |---|---|
 | 2026-11-04 | $0.904 |
 | 2026-11-05 | $0.088 |
-| 2026-11-08 | $0.393 |
+| 2026-11-08 | $0.680 |
 
 ## By service (Apify's numbers)
 
 | service | usd | quantity |
 |---|---|---|
-| PAID_ACTORS_PER_EVENT | $1.385 | 1.38468 |
+| PAID_ACTORS_PER_EVENT | $1.672 | 1.6716799999999998 |
