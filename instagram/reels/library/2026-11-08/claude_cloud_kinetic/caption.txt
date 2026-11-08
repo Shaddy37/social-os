@@ -1,0 +1,15 @@
+Claude Code cloud now sets up your repo by itself: dependencies, network access and API keys, saved for next time.
+⠀
+Anthropic shipped this on Nov 6 for Pro, Max and Ultra.
+⠀
+1. Dependencies: Claude works out what your project needs to install, then saves the environment.
+2. Network access: every cloud environment gets one level. None, Trusted, Full or Custom. Trusted is the default: package registries, GitHub, cloud SDKs.
+3. API keys: store them as network secrets. A proxy adds the key after the request leaves Claude's machine, so Claude never sees it.
+⠀
+Do this today: move any key out of your environment variables. Anyone using that environment can read them.
+⠀
+Source: code.claude.com/docs (cloud environments) and @ClaudeDevs, Nov 6, 2026.
+⠀
+Follow @shadabdoai for one AI tool update a day.
+⠀
+#claudecode #claudeai #aicoding #apikeys
