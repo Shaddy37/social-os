@@ -3,7 +3,7 @@
 ## 0. The two kinds of reel (Shadab, Nov 8, 12:16)
 "when we are delivering information we should make voiceover ... text only topics will be humor based ... memes, humor, or fun things ... there should be some objects or graphics ... laptop, screen, Claude Code UI, a hoodie ... a voiceover for these reels will make them very bad ... it should really pay off."
 - **Information = voiceover. Always.** News, explainers, stats, prices, how-tos, scams, launches. If the reel teaches or reports something, it gets the Puck voice (section 2). No information reel is ever text-only again.
-- **Text-only = a meme.** Humor a developer or AI user gets in 2 seconds, built from real-looking objects (laptop, screen, Claude Code UI, keyboard keycap, sticky note, hoodie, rubber duck, cardboard box, phone), a meme format (section 6), and a payoff at the end. No voice, no facts dump. Shadab adds Instagram music.
+- **Text-only = a meme.** Humor a developer or AI user gets in 1 second, built from real-looking objects (laptop, screen, Claude Code UI, keyboard keycap, sticky note, hoodie, phone), a meme format (section 6), and a payoff at the end. No voice, no facts dump. Shadab adds Instagram music. It must pass the meme bar (section 6).
 - Never chai or any local object or word. The audience is the world.
 
 ## 1. Why reels and the daily mix
@@ -53,8 +53,15 @@ Transcript:
 - **The judge:** `REELS_AUDIT=1 python <reel>.py audit` must print `LAYOUT PASS` before any render. It finds partial overlaps on screen, anything outside the safe area, and anything spilling out of a card. Do exactly each FIX.
 
 ## 6. Memes (text-only)
-- One joke, one object world, one payoff. The viewer gets the setup in 2 seconds and the payoff makes them send it.
-- Formats that work: then vs now ("2019: / 2026:"), "When X says Y" then the reveal, escalation (each step worse, then the disaster), "Me, 1 second later:", "Meanwhile, the duck:". Recreate famous meme formats with our own objects and words; never paste a copyrighted meme image or a real person.
+- One joke, one object world, one payoff. The viewer gets the setup in 1 second and the payoff makes them send it.
+- **The meme bar (Shadab, Nov 8, 12:44: "no context nothing"). A meme ships only if all five are true:**
+  1. The setup line says the whole situation in plain words ("Me approving Claude Code without reading", "What I asked Claude Code:"). A stranger who has never heard the meme gets it.
+  2. No insider reference that needs a backstory (rubber duck debugging failed).
+  3. The words that carry the joke are 30px or bigger and read on a phone. Never hide the punchline in small code on a screen (All Tests Pass failed).
+  4. Something happens: an escalation, a counter, a consequence you can see.
+  5. The last beat is a twist or a reaction ("it was like this when I got here", "You're absolutely right!" right after "I disagree", the button still gray). A lesson or a tag line can follow it, never replace it.
+- Gold memes to copy: Press One (escalation + consequence + reaction), and after his yes, Absolutely Right (repeat + twist) and Button Side Quests (asked vs did + the one thing missing). Scripts in `library/2026-11-09/`.
+- Formats that work: escalation (each step worse, then the disaster), "When X says Y" then a BIG reveal, asked vs did, "Me, 1 second later:". Recreate famous meme formats with our own objects and words; never paste a copyrighted meme image or a real person.
 - Objects: draw them with the kit (`laptop()`, `keycap()`, `sticky()`, Claude Code UI screens) or use cut-out props from Brain (generated objects with transparent backgrounds, never faces or logos), saved in `work/props/` with their ClickUp link in the library README.
 - Meme text sits at the top like a meme caption (Inter Tight 800, one gradient phrase). No captions track, no voice.
 - Sound: soft clicks, ticks, squeaks, a thud on the payoff, mastered to -24 LUFS so the music Shadab adds stays on top.

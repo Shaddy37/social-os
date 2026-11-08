@@ -29,7 +29,8 @@ def run(mp4, cap, kind):
     tags = re.findall(r'#\w+', t)
     if not 3 <= len(tags) <= 5: fails.append(f'FIX {len(tags)} hashtags, use 3 to 5')
     for b in BANNED:
-        if b in low: fails.append(f'FIX caption has banned "{b}"')
+        # whole words only (Nov 8: "desi" was matching inside "design")
+        if re.search(r"(?<![a-z0-9])" + re.escape(b) + r"(?![a-z0-9])", low): fails.append(f'FIX caption has banned "{b}"')
     if '\n\n' in t: fails.append('FIX empty line in caption: blank lines must carry U+2800 so Instagram keeps them')
     for f in fails: print(f)
     if not fails: print(f'PASS {os.path.basename(mp4)}: 1080x1920, 30 fps, {dur:.1f}s, loudness ok, caption ok')

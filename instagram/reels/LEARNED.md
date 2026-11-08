@@ -2,6 +2,15 @@
 
 Every entry: date and time, his words, the rule, where the rule now lives.
 
+## Nov 8, 12:44: a meme needs context in 1 second and a payoff you can see
+- His words: "only thrid one was good me approving claude code without readin what the hell was other 2 no context nothing one of wrost things i have ever scene cmon man what was this"
+- Approved: Press One ("Me approving Claude Code without reading", 16 s, light). Rejected, never post: Rubber Duck (2019 duck / 2026 Claude Code / "Tag a dev who still talks to their duck") and All Tests Pass ("When Claude says all tests pass" / "Me, opening the test file:" / "Read the diff. Every time.").
+- Why the two failed: (1) the duck only works if you already know "rubber duck debugging"; without that it is a laptop and a duck. (2) The test-file reveal was small code on a laptop screen, unreadable at phone size, so the joke never landed. (3) Both ended on a lesson or a tag line, not a punchline. (4) Nothing happened: no escalation, no consequence.
+- Why Press One worked: a habit every Claude Code user has (pressing 1 without reading), each step visibly worse in big words, a real consequence on screen ("Production database dropped. 0 tables left"), and a human reaction as the payoff ("it was like this when I got here").
+- Rules (PLAYBOOK 6, "the meme bar"): the setup line explains the whole situation in plain words; no insider reference that needs a backstory; the joke text is 30px or bigger and readable on a phone; something escalates or happens; the last beat is a twist or a reaction, never a lesson.
+- Replacements built the same hour: Absolutely Right (dark: Claude Code answers "You're absolutely right!" to everything, says "I disagree" once, then agrees again) and Button Side Quests (light: "make the Submit button blue", 6 side tasks ticked, the one asked for left unchecked, the button still gray). Both LAYOUT PASS and check.py PASS. Their library entry and USED.md rows wait for his yes.
+- Also fixed: check.py matched banned words inside other words ("desi" in "design"). It now matches whole words only.
+
 ## Nov 8, 12:16: information is voiceover, text-only is memes, and zero alignment issues
 - His words: "These all five topics are basically voiceover topics. The text only topics will be humor based ... memes, humor, or fun things ... there should be some objects or graphics ... laptop, screen, Claude Code UI and a hoodie ... like how my Instagram page actually treats ... Chai is basically a Pakistani term and I am targeting global community ... a voiceover for these reels will make them very bad ... it should really pay off." And: "there is a huge issue that I am seeing in these reels. The alignment ... texts going outside of the cards ... Never ever repeat alignment issue again."
 - What went wrong: the cards were shadowed BEFORE their labels were pasted in, so every label landed about 64px up and left of where it was meant to be. Stickers and stamps were also placed over card edges on purpose.
@@ -34,3 +43,4 @@ Every entry: date and time, his words, the rule, where the rule now lives.
 - A real fact with a real source in every voiceover reel, plus one honest line ("self-reported", "approved security teams only", "prosecutors say").
 - A do-today step or a takeaway at the end of explainers, a send line on stat and scam reels, a vote on news reels, a tag line on memes.
 - Pictures timed to the exact word in the voice.
+- Memes: a habit everyone has, escalation in big words, a consequence you can see, a reaction as the payoff (Press One).
