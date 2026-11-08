@@ -1,0 +1,9 @@
+{
+  "theme": "light",
+  "paragraphs": [
+    "DeepSeek V4.1 Flash costs **$0.30 per million tokens** while **Claude Opus 5.5** and **GPT-6 Astra** cost up to **50x more**.",
+    "Yet every developer who switches back to budget models to save **$2 in API credits** ends up losing **3 hours debugging** broken imports in the terminal."
+  ],
+  "punch": "Once Opus 5.5 one-shots your architecture, cheap tokens feel way too expensive.",
+  "media": { "type": "split", "left": { "logo": "deepseek.svg", "bg": "#15181c" }, "right": { "logo": "claude.svg", "bg": "#ffffff" } }
+}

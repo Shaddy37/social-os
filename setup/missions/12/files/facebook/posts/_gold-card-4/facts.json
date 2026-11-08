@@ -1,0 +1,5 @@
+{ "facts": [
+  { "value": "$0.30", "claim": "DeepSeek V4.1 Flash price per million tokens", "source": "", "date": "", "note": "not recorded when the card shipped" },
+  { "value": "50x", "claim": "Claude Opus 5.5 and GPT-6 Astra cost up to 50x more", "source": "", "date": "", "note": "not recorded" },
+  { "value": "$2", "kind": "example", "why": "a plainly illustrative saving in a contrarian take, not presented as data" }
+] }

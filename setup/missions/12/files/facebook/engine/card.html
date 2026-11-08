@@ -1,0 +1,66 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Facebook x-card (the gold look: facebook/library/gold/shadab-viral-card-4.png). render.mjs injects window.CARD. Never edit by hand for one post: change card.json. -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#0f1419;--muted:#536471;--line:#0f1419;--badge:#0f1419;--badgeInk:#fff}
+.dark{--bg:#000;--ink:#e7e9ea;--muted:#71767b;--line:#2f3336;--badge:#e7e9ea;--badgeInk:#000}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+#card{width:1080px;height:1350px;padding:84px 78px 78px;display:flex;flex-direction:column}
+.head{display:flex;align-items:center;gap:30px;flex:none}
+.ring{width:138px;height:138px;border-radius:50%;padding:6px;background:linear-gradient(135deg,#EA580C,#C026D3 50%,#6D28D9);flex:none}
+.ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:5px solid var(--bg);display:block}
+.who{display:flex;flex-direction:column;gap:6px}
+.name{display:flex;align-items:center;gap:16px;font-weight:800;font-size:46px;letter-spacing:-.5px}
+.x{width:46px;height:46px;border-radius:9px;background:var(--badge);display:flex;align-items:center;justify-content:center}
+.x svg{width:26px;height:26px;fill:var(--badgeInk)}
+.handle{font-size:34px;color:var(--muted);font-weight:400}
+.body{margin-top:58px;display:flex;flex-direction:column;gap:40px;flex:none}
+.body p{font-size:var(--fs,41px);line-height:1.36;font-weight:400;letter-spacing:-.2px}
+.body p b{font-weight:800}
+.body p.punch{font-weight:800}
+.media{margin-top:56px;flex:1;min-height:0;border:4px solid var(--line);border-radius:36px;overflow:hidden;display:flex}
+.media.none{display:none}
+.half{flex:1;display:flex;align-items:center;justify-content:center}
+.half img{width:74%;max-height:84%;object-fit:contain}
+.media.image img{width:100%;height:100%;object-fit:cover;display:block}
+.media.logos{align-items:center;justify-content:space-evenly;padding:0 40px}
+.media.logos img{height:46%;max-width:28%;object-fit:contain}
+.media.number{flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:30px 48px;text-align:center}
+.media.number .big{font-size:150px;font-weight:800;letter-spacing:-4px;line-height:1;background:linear-gradient(90deg,#6D28D9,#C026D3,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.media.number .what{font-size:36px;color:var(--muted);font-weight:500;line-height:1.3}
+</style></head>
+<body><div id="card"></div>
+<script>
+(function(){
+  const C = window.CARD || {};
+  const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const md = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+  if (C.theme === 'dark') document.documentElement.classList.add('dark');
+  const X = '<svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>';
+  const m = C.media || {type:'none'};
+  let media = '';
+  if (m.type === 'split') media = ['left','right'].map(k => `<div class="half" style="background:${esc((m[k]||{}).bg||'#fff')}"><img src="${esc((m[k]||{}).logo_url||'')}"></div>`).join('');
+  else if (m.type === 'image') media = `<img src="${esc(m.src_url||'')}" style="object-position:${esc(m.pos||'50% 50%')}">`;
+  else if (m.type === 'logos') media = (m.items_url||[]).map(u => `<img src="${esc(u)}">`).join('');
+  else if (m.type === 'number') media = `<div class="big">${esc(m.big||'')}</div><div class="what">${md(m.what||'')}</div>`;
+  const paras = (C.paragraphs||[]).map(p => `<p>${md(p)}</p>`).join('') + (C.punch ? `<p class="punch">${md(C.punch)}</p>` : '');
+  document.getElementById('card').innerHTML =
+    `<div class="head"><div class="ring"><img src="${esc(C.avatar_url||'')}" style="object-position:${esc(C.avatar_pos||'50% 30%')}"></div>`+
+    `<div class="who"><div class="name">${esc(C.name||'Shadab Shams')}<span class="x">${X}</span></div><div class="handle">${esc(C.handle||'@shadabdoai')}</div></div></div>`+
+    `<div class="body" style="${m.type==='none'?'--fs:52px':''}">${paras}</div>`+
+    `<div class="media ${esc(m.type)}"${m.bg?` style="background:${esc(m.bg)}"`:''}>${media}</div>`;
+  const imgs = [...document.images];
+  Promise.all([document.fonts ? document.fonts.ready : 0, ...imgs.map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; }))]).then(() => {
+    const el = document.querySelector('.media'), body = document.querySelector('.body'), card = document.getElementById('card');
+    const mediaH = m.type === 'none' ? null : Math.round(el.getBoundingClientRect().height);
+    const bottom = Math.round(body.getBoundingClientRect().bottom);
+    window.LAYOUT = { media_height: mediaH, body_bottom: bottom, broken_images: imgs.filter(i => !i.naturalWidth).map(i => i.src),
+      overflow: (m.type !== 'none' && mediaH < (m.type === 'number' ? 320 : 360)) || bottom > card.clientHeight - 78 };
+    window.READY = true;
+  });
+})();
+</script></body></html>

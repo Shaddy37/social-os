@@ -1,0 +1,11 @@
+# Facebook: used up (read together with instagram/USED.md: a repeat on any lane is a repeat)
+
+Rule (brand/LEARNED.md, Nov 6, 19:00): a new piece never reuses a prop, object, UI card, joke, number or layout from any earlier
+post on any lane. Before /fb read this file and instagram/USED.md. post.json `motifs` lists the new piece's motifs, and check.mjs
+fails any motif already written here or in instagram/USED.md. After his yes, add the row.
+
+Limit jokes land (the costume meme), but the Claude limit card itself is used up (Nov 6). A limit joke needs a new object and a new line.
+
+| date | slug | look | angle | motifs |
+|---|---|---|---|---|
+| before Nov 8 | viral-card-4 (gold) | x-card | contrarian | DeepSeek whale vs Claude starburst split, $0.30 per million tokens, up to 50x more, $2 in API credits, 3 hours debugging broken imports, one-shots your architecture |
