@@ -1,0 +1,19 @@
+MCP explained in 50 seconds: how Claude, ChatGPT and Cursor connect to your GitHub, database and files
+⠀
+MCP stands for Model Context Protocol. Think USB-C, but for AI tools.
+⠀
+What's in the video:
+1. Why your AI can't open GitHub, Supabase, your files or your calendar on its own
+2. How it works: you ask Claude to fix a bug, Claude asks the GitHub MCP server for the code, the server hands it back
+3. Anthropic open-sourced MCP on Nov 25, 2024
+4. 10,000+ public MCP servers (Anthropic, Dec 2025)
+5. ChatGPT, Cursor, Gemini and VS Code all support MCP
+6. MCP now lives in the Agentic AI Foundation, under the Linux Foundation, so no single company owns it
+⠀
+Try it today: open Claude Code and type /mcp to see your connected servers.
+⠀
+For developers, vibe coders and anyone building with AI agents and AI coding tools.
+⠀
+Save this so you don't forget it.
+⠀
+#mcp #claudecode #aiagents #aitools #vibecoding

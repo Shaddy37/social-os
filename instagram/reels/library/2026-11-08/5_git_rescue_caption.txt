@@ -1,0 +1,16 @@
+AI coding agent broke your app? 3 git commands to undo it: git status, git diff, git restore
+⠀
+1. git status: see which files the agent touched
+2. git diff --stat: see how much it changed in each file
+3. git restore . : throw away every uncommitted edit and go back to your last commit
+Then git status again: nothing to commit, working tree clean.
+⠀
+The rule: commit before every prompt. Then undo is one line.
+⠀
+Heads up: git restore only undoes files git already tracks. New files the agent created stay, and git clean -n lists them before you delete anything.
+⠀
+For vibe coders and developers using Claude Code, Codex, Cursor or any AI coding agent.
+⠀
+Save this for the next time your agent goes rogue.
+⠀
+#git #vibecoding #claudecode #aicoding #programming
