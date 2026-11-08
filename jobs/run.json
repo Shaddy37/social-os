@@ -1,4 +1,5 @@
 {
-  "tasks": ["fetch-library"],
-  "note": "Nov 6 19:38 PKT: user approved the IG carousels 05-07 import (\"send it for update of os for ig and keeping it there as what work has being done\"). Import and byte-verify 80 files into instagram/library. No publishing and no paid Apify jobs."
+  "tasks": ["spend", "scrape:facebook-search:study:40", "scrape:facebook-pages:study:15", "scrape:facebook-groups:study:20", "scrape:facebook-report:study", "spend"],
+  "why": "Shadab, Nov 8 15:06 PKT: \"yes use paid scraper and also get to know top compitators and their stle and what get more views\". Round 1 of the Facebook study: keyword search (Claude Code, vibe coding, OpenAI Codex, OpenClaw, Hermes Agent), Kanji Low + Galactic AI Explorers pages, AI Fire group top posts, then the free report. About $0.49, every run under the $0.25 cap and the $2 month.",
+  "at": "2026-11-08T15:45:00+05:00"
 }
