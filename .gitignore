@@ -15,3 +15,5 @@ posts/*/out/
 stickers/out/
 # shipped GIFs stay on your PC (they are big). PNG + JSON go in git
 examples/*/*.gif
+# reels scratch: fonts, audio, stills, MP4 renders (the MP4s live on ClickUp, links in library READMEs)
+instagram/reels/work/
