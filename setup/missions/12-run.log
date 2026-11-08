@@ -1,0 +1,95 @@
+MISSION 12 RUN, 2026-11-08 09:47 UTC, commit 394257b
+same    AGENTS.md
+same    GEMINI.md
+same    README.md
+same    instagram/README.md
+same    brand/LEARNED.md
+same    package.json
+
+$ node setup/missions/12-fix.mjs
+edited  AGENTS.md: Reels are their own lane inside Instagram (law 28, `instagra
+edited  AGENTS.md: ## Start every session with this
+edited  AGENTS.md: **Facebook is ON HOLD** (Shadab, Nov 4 evening: "keep fb on 
+edited  AGENTS.md: ## The 28 laws. Break one and the post fails.
+edited  AGENTS.md: still hold. You never post. 
+edited  AGENTS.md: | /reel after his yes | 
+edited  GEMINI.md: This file only repeats the 12 laws that matter most.
+edited  GEMINI.md: + DM reply (Facebook is ON HOLD),
+edited  GEMINI.md: Workflow: /ig.
+edited  README.md: ## Setup (once, about 10 minutes)
+edited  README.md: the PNG for the Facebook post (`out/facebook.png`)
+edited  README.md: · `/new-world` · `/sticker`
+edited  instagram/README.md: - On hold until Shadab is happy with Instagram: the Facebook
+edited  brand/LEARNED.md: Instagram remains in instagram/HANDOFF-2026-11-06.md.
+edited  brand/LEARNED.md: ## 2026-11-08 (00:11) · The visual tells the topic
+edited  package.json: "substack:selftest": "node scripts/substack-selftest.mjs"
+edited  package.json: LinkedIn, X, Instagram and a reusable Substack lane.
+MISSION 12 FIX: ALL APPLIED
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 2s
+
+$ node facebook/engine/selftest.mjs
+PASS a clean piece is READY
+PASS long dash is caught
+PASS banned word is caught
+PASS pitch is caught
+PASS local word is caught
+PASS same caption in two groups is caught
+PASS near copy in two groups is caught
+PASS unsourced number is caught
+PASS joke number without a why is caught
+PASS versions and years are free
+PASS too many words on the card is caught
+PASS no punchline is caught
+PASS a reel into groups is caught
+PASS a LinkedIn post into groups as it is is caught
+PASS a link where the group says no is caught
+PASS a link where comments only is sent to the comment
+PASS a link where links are ok passes
+PASS the same angle twice in a row is caught
+PASS a 4th contrarian in 7 days is caught
+PASS a 2nd contrarian the same day is caught
+PASS a used motif from Instagram is caught
+PASS a used motif from Facebook is caught
+PASS no motifs is caught
+PASS a hook over 150 characters is caught
+PASS meta words on the graphic are caught
+PASS a newsjack with no source is caught
+
+26 passed, 0 failed
+FB SELFTEST: ALL PASS
+
+$ node scripts/selftest.mjs
+  PASS  sticker lint catches a 2-word keyword
+  PASS  keyword GUIDE allowed
+
+35 passed, 0 failed
+ALL PASS. The judges still catch everything Shadab said no to.
+
+$ npx playwright install --with-deps chromium
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 125.9 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 125.9 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 125.9 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 125.9 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 125.9 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.9 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.9 MiB
+Chrome Headless Shell 158.0.8127.18 (playwright chromium-headless-shell v1254) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1254
+
+$ node facebook/engine/render.mjs facebook/posts/_gold-card-4
+rendered facebook/posts/_gold-card-4/out/card.png (2160x2700)
+FAIL the text does not fit (media block 354px tall)
+FIX  cut words from the paragraphs until the media block is at least 360px (the gold card is 58 words)
+
+$ node facebook/engine/render.mjs facebook/posts/_gold-card-4 --theme dark
+rendered facebook/posts/_gold-card-4/out/card-dark.png (2160x2700)
+FAIL the text does not fit (media block 354px tall)
+FIX  cut words from the paragraphs until the media block is at least 360px (the gold card is 58 words)
+
+MISSION 12 REPORT
+fb:selftest: 26 passed, 0 failed
+selftest:    35 passed, 0 failed
+render:      light rendered with FAIL lines (see above), dark with FAIL lines
+pushed:      fb64ec3 mission 12: Facebook groups lane (law 29, /fb, x-card engine, judge and selftest)
