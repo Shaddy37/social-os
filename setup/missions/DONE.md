@@ -11,3 +11,4 @@
 09 · 2026-11-05 · Apify budget guard ($2 a month, $0.25 a run), npm run spend, cheap Instagram creator pulls, npm run study (run by Brain on GitHub)
 10 · 2026-11-05 · study keeps alt text + image links, @iampascio + 4 reference accounts in data/study.json (run by Brain on GitHub)
 11 · 2026-11-05 · Instagram history pull + history study + numbered image sheets (run by Brain on GitHub)
+12 · 2026-11-08 · Facebook groups lane: facebook/, /fb, law 29, x-card engine, judge + selftest (run by Brain on GitHub)

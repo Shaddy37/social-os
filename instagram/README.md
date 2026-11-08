@@ -10,7 +10,7 @@
 - Audience: **the world**. No Pakistan or desi wording anywhere (brand/LEARNED.md, Nov 5).
 - **Reels are ON (Nov 8).** Faceless motion-graphics reels with one fixed AI voice, their own lane: `reels/README.md`,
   workflow /reel, AGENTS.md law 28. Daily mix: 5 reels (2 text-only, 3 voiceover) + 1 carousel + 2 singles.
-- On hold until Shadab is happy with Instagram: the Facebook, X and Substack lanes.
+- Facebook has its own lane since Nov 8 (`facebook/README.md`, AGENTS.md law 29): reels go to his Facebook profile, never into groups. Substack has its own lane (`substack/README.md`). X stays with the LinkedIn loop.
 
 | file | what |
 |---|---|

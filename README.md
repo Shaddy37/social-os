@@ -19,6 +19,12 @@ Commands (the agent runs them): `npm run substack -- status`, `npm run substack 
 
 See `data/substack-os-tests.json` for actual original/new-suite exits. A mechanical pass does not certify factual truth, personal voice, account walkthrough or Substack paste behavior. The existing issue 1 is an approved MVP, not final publishing gold. Root `/post` and the daily loop below still serve LinkedIn/X; Instagram keeps `/ig`.
 
+## Facebook: the groups lane
+
+For a Facebook group piece type `/fb`. New agents start at `facebook/README.md`. Groups are where his Facebook followers come from: X-style cards (the gold card got about 100,000 views), memes, fact cards, experience, knowledge, newsjacking and humor, with contrarian takes capped at 1 a day and 3 a week. Instagram reels and LinkedIn stills go to his profile only, never into a group.
+
+Commands (the agent runs them): `npm run fb:new -- <slug> --look x-card --angle humor`, `npm run fb:render -- facebook/posts/<folder>`, `npm run fb:check -- facebook/posts/<folder>` and `npm run fb:selftest`. Shadab posts every piece by hand, one group at a time, each group with its own caption.
+
 ## Setup (once, about 10 minutes)
 
 1. Install **Node.js LTS** (nodejs.org) and **ffmpeg**:
@@ -74,7 +80,7 @@ Your interview answers live in `brand/INTERVIEW.md`.
 | `npm run render -- posts/<folder>` | PNGs at 2x + `out/sheet.png` side by side |
 | `npm run render -- posts/<folder> --only <t> --theme dark` | the other-theme copy for C1 |
 | `npm run gif -- posts/<folder> --only <winner>` | the 10 s GIF |
-| `npm run render -- posts/<folder> --only <winner> --facebook` | the PNG for the Facebook post (`out/facebook.png`) |
+| `npm run render -- posts/<folder> --only <winner> --facebook` | the PNG for his Facebook profile (`out/facebook.png`; groups have their own lane: `/fb`) |
 | `npm run check -- posts/<folder>` | the judge: PASS/FAIL + FIX + SCORE /100 |
 | `npm run ship -- posts/<folder> <winner>` | saves to examples/, logs it, flips tomorrow's theme |
 | `npm run result -- <folder> <imp> <reactions> <comments> <reposts> [dms]` | real numbers in, `data/top10.md` out |
@@ -88,7 +94,7 @@ Your interview answers live in `brand/INTERVIEW.md`.
 
 ## Workflows (type these in Antigravity)
 
-`/update` · `/help` · `/post` · `/idea` · `/detail` · `/hooks` · `/facts` · `/design` · `/graphic` · `/caption` · `/check` · `/ship` · `/result` · `/onboard` · `/refresh` · `/snap` · `/new-world` · `/sticker`
+`/update` · `/help` · `/post` · `/idea` · `/detail` · `/hooks` · `/facts` · `/design` · `/graphic` · `/caption` · `/check` · `/ship` · `/result` · `/onboard` · `/refresh` · `/snap` · `/new-world` · `/sticker` · `/fb`
 
 ## Files to copy in (git can't carry these from ClickUp)
 

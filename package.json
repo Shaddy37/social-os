@@ -3,7 +3,7 @@
   "version": "0.8.0",
   "private": true,
   "type": "module",
-  "description": "Shadab's editorial/design OS: LinkedIn, X, Instagram and a reusable Substack lane.",
+  "description": "Shadab's editorial/design OS: LinkedIn, X, Instagram, Facebook groups and a reusable Substack lane.",
   "scripts": {
     "setup": "npm install && npx playwright install chromium && node scripts/doctor.mjs",
     "doctor": "node scripts/doctor.mjs",
@@ -32,7 +32,11 @@
     "study": "node scripts/study.mjs",
     "substack": "node scripts/substack.mjs",
     "substack:check": "node scripts/substack-check.mjs",
-    "substack:selftest": "node scripts/substack-selftest.mjs"
+    "substack:selftest": "node scripts/substack-selftest.mjs",
+    "fb:new": "node facebook/engine/new.mjs",
+    "fb:render": "node facebook/engine/render.mjs",
+    "fb:check": "node facebook/engine/check.mjs",
+    "fb:selftest": "node facebook/engine/selftest.mjs"
   },
   "dependencies": {
     "playwright": "^1.48.0"

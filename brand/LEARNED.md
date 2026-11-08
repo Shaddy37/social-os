@@ -2,7 +2,12 @@
 
 The OS exists to keep learning him (Shadab, Nov 5: "this is what I am building this OS for: to keep improving, to keep understanding me better").
 Every agent reads this file before /idea, /design and /caption. When he teaches a new rule, add it here first: the date, his words, the rule, where it is enforced.
-Where the last chat stopped: substack/README.md (reusable Substack system; shared identity, voice, native research, assets and scoped learning), with article continuation in substack/HANDOFF-2026-11-06-mvp-v2.md. Instagram remains in instagram/HANDOFF-2026-11-06.md.
+Where the last chat stopped: substack/README.md (reusable Substack system; shared identity, voice, native research, assets and scoped learning), with article continuation in substack/HANDOFF-2026-11-06-mvp-v2.md. Instagram remains in instagram/HANDOFF-2026-11-06.md. Facebook starts at facebook/README.md (its lessons: facebook/LEARNED.md).
+
+## 2026-11-08 (14:29) · Facebook gets its own lane: groups first
+- His words: "i wanna target fb more i share a lots in groups and from these groups i get a traffic i am top contributor in many groups ... the views i was getting was from twitter cards they get me 100k views ... i want something like people follows me from groups".
+- The rules: Facebook is a groups lane (AGENTS.md law 29). Group pieces are Facebook-native: the X-style card is the gold (about 100,000 views), memes done properly (the Claude limit costume is the bar), facts, experience, knowledge, newsjacking, humor, contrarian max 1 a day and 3 a week. Instagram reels and LinkedIn stills go to his profile only, never into a group; LinkedIn posts in groups did not do well. The full entry and every Facebook lesson from now on: facebook/LEARNED.md.
+- Enforced: AGENTS.md law 29, GEMINI.md law 13, facebook/PLAYBOOK.md, facebook/engine/check.mjs, /fb.
 
 ## 2026-11-08 (00:11) · The visual tells the topic through its own tool, never the same headline over cards
 - His words: "The second post seven setting that turn cloud into your best friend is actually good. But the my cloud knows me better than my friends ... The visuals actually feels like I have already posted some same thing again and again ... if someone go to my profile ... it will look like exactly the same the heading and the same cards. The visuals should convey the real message of the topic ... The visuals should be telling lesson or topic through its visual tool, not just some kind of cards ... the seven setting post, they are different because it is using dark theme and there is a settings toggle button. They are actually looking good. I will post them."
