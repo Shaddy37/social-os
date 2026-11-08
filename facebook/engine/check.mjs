@@ -12,10 +12,11 @@ const DATA = process.env.FB_DATA || path.join(ROOT, 'facebook');
 const IG_USED = process.env.IG_USED || path.join(ROOT, 'instagram/USED.md');
 const rules = JSON.parse(fs.readFileSync(path.join(ROOT, 'brand/rules.json'), 'utf8'));
 
-export const LOOKS = ['x-card', 'meme', 'fact-card', 'photo-text', 'text-only', 'reel', 'still'];
+export const LOOKS = ['x-card', 'meme', 'fact-card', 'list-card', 'photo-text', 'text-only', 'reel', 'still'];
 export const ANGLES = ['humor', 'fact', 'experience', 'knowledge', 'newsjack', 'contrarian'];
 const LOCAL_WORDS = ['pakistan', 'pakistani', 'desi', 'ammi', 'load-shedding', 'loadshedding', 'pakhi', 'peshawari', 'lahore', 'karachi', '\u{1F1F5}\u{1F1F0}'];
 const CARD_MAX_WORDS = 70, MEME_MAX_WORDS = 25, TOO_ALIKE = 0.5, CONTRARIAN_WEEK = 3, VERSIONS = ['v1', 'v2', 'v3'];
+const LIST_MAX_WORDS = 90, LIST_ROW_MAX = 12, LIST_ROWS = [3, 6];
 
 const fails = [], warns = [], passes = [];
 const fail = (what, fix) => fails.push({ what, fix });
@@ -32,7 +33,7 @@ if (!dirArg) { console.log('usage: npm run fb:check -- facebook/posts/<folder>')
 const dir = path.resolve(dirArg);
 const slug = path.basename(dir);
 const post = readJSON(path.join(dir, 'post.json'), true) || {};
-const card = readJSON(path.join(dir, 'card.json'), ['x-card', 'fact-card', 'meme'].includes(post.look));
+const card = readJSON(path.join(dir, 'card.json'), ['x-card', 'fact-card', 'meme', 'list-card'].includes(post.look));
 const factsFile = readJSON(path.join(dir, 'facts.json'), false) || { facts: [] };
 const facts = factsFile.facts || [];
 const where = post.where || 'groups';
@@ -51,7 +52,7 @@ if (!fails.length) pass(`look ${post.look}, angle ${post.angle}, where ${where}`
 const texts = [];
 const cardText = [];
 if (card) {
-  const walk = (v, k) => { if (typeof v === 'string') { if (!['logo', 'src', 'image', 'bg', 'avatar', 'theme', 'type', 'pos', 'avatar_pos', 'handle', 'name'].includes(k)) cardText.push(v); }
+  const walk = (v, k) => { if (typeof v === 'string') { if (!['logo', 'src', 'image', 'bg', 'avatar', 'theme', 'type', 'pos', 'avatar_pos', 'handle', 'name'].includes(k) && !/\.(svg|png|jpe?g|webp)$/i.test(v)) cardText.push(v); }
     else if (Array.isArray(v)) v.forEach(x => walk(x, k)); else if (v && typeof v === 'object') for (const [kk, vv] of Object.entries(v)) walk(vv, kk); };
   walk(card, '');
   texts.push({ name: 'card.json', text: cardText.join('\n'), graphic: true });
@@ -91,11 +92,22 @@ if (card && post.look === 'x-card') {
   const m = card.media || {};
   if (!['split', 'image', 'logos', 'number', 'none'].includes(m.type)) fail(`media type "${m.type}" unknown`, 'use split (2 logos), image (a real screenshot or photo), logos, number or none');
 }
+if (card && post.look === 'list-card') {
+  const m = card.media || {}, paras = card.paragraphs || [], rows = m.rows || [];
+  if (m.type !== 'list') fail('a list-card without a list', 'set media to { "type": "list", "rows": ["**Name**: what to do", ...] }');
+  if (paras.length < 1 || paras.length > 2) fail(`list-card has ${paras.length} paragraphs`, 'one short line on top that says what the list is (2 at most)');
+  if (rows.length < LIST_ROWS[0] || rows.length > LIST_ROWS[1]) fail(`the list has ${rows.length} rows`, `use ${LIST_ROWS[0]} to ${LIST_ROWS[1]} rows. A longer list is a carousel, and never "comment for the rest" (law 24: the whole list is on the card)`);
+  rows.forEach((r, i) => { const w = words(String(r)).length;
+    if (w > LIST_ROW_MAX) fail(`list row ${i + 1} has ${w} words`, `cut it to ${LIST_ROW_MAX}: a bold name, then what to do`);
+    if (!/^\*\*.+?\*\*/.test(String(r).trim())) fail(`list row ${i + 1} does not start with a bold name`, 'start every row with the **tool, setting or step** in bold'); });
+  const n = words([...paras, ...rows, card.punch || ''].join(' ')).length;
+  if (n > LIST_MAX_WORDS) fail(`list-card has ${n} words`, `cut to ${LIST_MAX_WORDS} or fewer`); else pass(`list-card ${n} words, ${rows.length} rows`);
+}
 if (card && post.look === 'meme') { const n = words(cardText.join(' ')).length; if (n > MEME_MAX_WORDS) fail(`meme has ${n} words on the image`, `cut to ${MEME_MAX_WORDS}: the joke lands without reading`); }
 if (card && post.look === 'fact-card' && (card.media || {}).type !== 'number') fail('a fact-card without a big number', 'set media to { "type": "number", "big": "...", "what": "..." }');
 const layout = readJSON(path.join(dir, 'out/layout.json'), false);
 if (layout && layout.overflow) fail('the last render did not fit', 'cut words, then npm run fb:render again');
-if (card && ['x-card', 'fact-card'].includes(post.look) && !layout) warn('not rendered yet: npm run fb:render -- ' + path.relative(ROOT, dir));
+if (card && ['x-card', 'fact-card', 'list-card'].includes(post.look) && !layout) warn('not rendered yet: npm run fb:render -- ' + path.relative(ROOT, dir));
 if (card) { const plain = (rules.plain_words || {}).above_the_fold || []; const first = (card.paragraphs || [cardText[0] || ''])[0] || '';
   const hit = plain.filter(w => new RegExp(`\\b${esc(w)}\\b`, 'i').test(first)); if (hit.length) warn(`tech words in the card's first line (${hit.join(', ')}): fine in AI groups, cut them for general groups`); }
 
@@ -133,7 +145,8 @@ for (const c of captions) {
   if (/https?:\/\/|www\./i.test(c.text)) fail(`${c.name}: a link in the post`, 'move the link to comment.txt: most groups block links in the post, and these versions go to many groups');
   if ((c.text.match(/#[\p{L}\p{N}_]+/gu) || []).length > 3) warn(`${c.name}: more than 3 hashtags`);
   if (!c.text.includes('?')) warn(`${c.name}: no question: an easy one (A or B, which one) gets the comments`);
-  if (c.text.length > 500) warn(`${c.name}: ${c.text.length} characters. The top quarter of the Facebook study runs about 156 (data/study-facebook.md): let the card carry the detail`);
+  if (!/\?|\d/.test(fl)) warn(`${c.name}: line 1 has no question and no number. The study's top quarter opens with one (question 27% vs 8%, number 50% vs 31%, facebook/STUDY.md)`);
+  if (c.text.length > 500) warn(`${c.name}: ${c.text.length} characters. 82% of the study's top quarter is under 300 (facebook/STUDY.md): let the card carry the detail`);
 }
 for (let i = 0; i < captions.length; i++) for (let j = i + 1; j < captions.length; j++) {
   const a = captions[i], b = captions[j];
@@ -144,7 +157,7 @@ if (captions.length > 1 && !fails.some(f => / (too alike|same first line)/.test(
 
 // 7. rhythm: never the same angle twice in a row, contrarian max 1 a day and 3 a week
 const res = read(path.join(DATA, 'RESULTS.csv')).split('\n').slice(1).filter(Boolean).map(l => { const c = l.split(','); return { date: c[0], slug: c[1], look: c[2], angle: c[3] }; })
-  .filter(r => /^\d{4}-\d{2}-\d{2}$/.test(r.date) && r.slug !== slug);
+  .filter(r => /^\d{4}-\d{2}-\d{2}$/.test(r.date) && r.slug !== slug && r.slug !== post.slug);
 const shipped = [...new Map(res.map(r => [r.slug, r])).values()].sort((a, b) => a.date.localeCompare(b.date));
 const day = post.date || new Date().toISOString().slice(0, 10);
 const last = shipped.filter(r => r.date <= day).pop();
@@ -159,7 +172,7 @@ if (post.angle === 'contrarian') {
 // 8. no repeats across every lane
 const motifs = post.motifs || [];
 if (!motifs.length) fail('post.json has no motifs', 'list this piece\'s props, jokes, UI cards and numbers in "motifs" so the repeat guard can check them');
-const usedLines = [read(path.join(DATA, 'USED.md')), read(IG_USED)].join('\n').split('\n').filter(l => !l.includes(slug));
+const usedLines = [read(path.join(DATA, 'USED.md')), read(IG_USED)].join('\n').split('\n').filter(l => !l.includes(slug) && !(post.slug && l.includes(`| ${post.slug} |`)));
 for (const mo of motifs) { const hit = usedLines.find(l => l.toLowerCase().includes(String(mo).toLowerCase())); if (hit) fail(`motif "${mo}" is already used`, `swap it for something new (USED: "${hit.trim().slice(0, 90)}")`); }
 
 // report

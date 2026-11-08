@@ -32,6 +32,7 @@ Two hard lines (Nov 8): reels never go into groups, and a LinkedIn post never go
 - `npm run fb:render -- facebook/posts/<folder>` renders out/card.png (2160x2700, 4:5) and out/layout.json. `--theme dark` for the dark copy.
 - `npm run fb:check -- facebook/posts/<folder>` the judge: PASS/FAIL, a FIX for every FAIL, READY at the end.
 - `npm run fb:selftest` proves the judge still catches every rule. Run it after any edit to engine/.
+- `npm run fb:pack -- facebook/posts/<folder>` after his yes: library/posts/<folder>/ (card.png, v1 to v3 and comment.txt with U+2800 blank lines, POST.md) plus the USED.md and RESULTS.csv rows. It refuses anything the judge does not call READY.
 - The study (paid, through the $2 a month guard): brain tasks `scrape:facebook-search:study`, `scrape:facebook-pages:study`, `scrape:facebook-groups:study`, then `scrape:facebook-report:study` (free). Targets: study/targets.json.
 
 ## Files
@@ -39,18 +40,20 @@ Two hard lines (Nov 8): reels never go into groups, and a LinkedIn post never go
 | file | what |
 |---|---|
 | PLAYBOOK.md | the rulebook: the funnel, angles and looks, the daily mix, group safety, captions, the look, learning |
+| STUDY.md | what wins in his topics, from 177 counted posts (Nov 8): short, a question or a number first, no link, list posts pull comments |
 | GROUPS.md | his group topics (vibe coding, Claude Code, Hermes Agent, OpenClaw, open source, ChatGPT Codex) and any group rule he mentions |
 | RESEARCH.md | what is known (with sources) and the studies still to run |
 | USED.md | every motif used on Facebook. Read with instagram/USED.md: a repeat on any lane is a repeat |
 | LEARNED.md | every yes and no from Shadab about Facebook, his words, the rule, where it lives |
 | RESULTS.csv | numbers 48 hours after posting, one row per group |
-| library/ | gold/ (the 100K card + the engine replica), references/ (the costume meme), posts/ (every approved piece) |
-| engine/ | card.html (the x-card), render.mjs, check.mjs (the judge), new.mjs, selftest.mjs |
+| library/ | gold/ (the 100K card + the engine replica), references/ (the costume meme), posts/ (every approved piece, the folder he posts from), looks/ (one render per look), drafts/ |
+| engine/ | card.html (x-card, fact-card, list-card), render.mjs, check.mjs (the judge), new.mjs, pack.mjs (the posting folder), selftest.mjs |
 | posts/ | work in progress, one folder per piece. _gold-card-4 is the replica of the gold |
 | study/ | targets.json (who the study pulls). The results: data/study-facebook.md + .json |
 
-## Status, Nov 8
+## Status, Nov 8 (evening)
 
-Lane built (mission 12), 3 caption versions and the study (mission 14). Shadab said hold: he pushes every image at once when
-the system is done (the gold PNG, the costume screenshot). The first sample piece: posts/2026-11-08-claude-dont-ask-again (a draft,
-not approved). Nothing is posted by an agent, ever. He posts every piece by hand, one group at a time.
+Lane built (mission 12), 3 caption versions and the study (mission 14), STUDY.md (177 posts), the list card, fb:pack and the
+study archive (mission 16). Post 1 has his yes: library/posts/2026-11-08-claude-dont-ask-again/ is what he posts from, his numbers
+are due Nov 10. Still held on his side: the gold PNG, the costume screenshot, his profile setup. Nothing is posted by an agent,
+ever. He posts every piece by hand, one group at a time.

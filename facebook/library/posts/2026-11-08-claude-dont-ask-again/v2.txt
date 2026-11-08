@@ -1,0 +1,7 @@
+Is your Claude Code shortcut button a public password list?
+⠀
+379 database passwords were sitting in one Claude Code settings file on public GitHub.
+⠀
+The 2 minute fix: add .claude/settings.local.json to your .gitignore, and keep keys in variables like $DB_URL instead of typing them into commands.
+⠀
+Patterns or single commands, which do you approve?

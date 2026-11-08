@@ -15,3 +15,4 @@
 13 · 2026-11-08 · x-card proportions matched to the gold, replica rendered light + dark (run by Brain on GitHub)
 14 · 2026-11-08 · Facebook: 3 caption versions, groups by topic, the paid study (fb-study.mjs), sample piece 1 (run by Brain on GitHub)
 15 · 2026-11-08 · Facebook study round 2 targets, report label fix, caption length from the study (run by Brain on GitHub)
+16 · 2026-11-08 · Facebook: post 1 packed (fb:pack), list-card look, line-1 warning, timestamped study pulls + round 1 archive (run by Brain on GitHub)

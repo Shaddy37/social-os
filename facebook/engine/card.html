@@ -32,6 +32,10 @@ body{background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",Helvetic
 .media.number{flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:30px 48px;text-align:center}
 .media.number .big{font-size:150px;font-weight:800;letter-spacing:-4px;line-height:1;background:linear-gradient(90deg,#6D28D9,#C026D3,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent}
 .media.number .what{font-size:36px;color:var(--muted);font-weight:500;line-height:1.3}
+.media.list{flex-direction:column;justify-content:center;justify-content:safe center;gap:22px;padding:34px 44px}
+.media.list .row{display:flex;align-items:center;gap:24px;font-size:33px;line-height:1.28;letter-spacing:-.2px}
+.media.list .row b{font-weight:800}
+.media.list .n{flex:none;width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,#6D28D9,#C026D3 60%,#EA580C);color:#fff;font-weight:800;font-size:28px;display:flex;align-items:center;justify-content:center}
 </style></head>
 <body><div id="card"></div>
 <script>
@@ -47,6 +51,7 @@ body{background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",Helvetic
   else if (m.type === 'image') media = `<img src="${esc(m.src_url||'')}" style="object-position:${esc(m.pos||'50% 50%')}">`;
   else if (m.type === 'logos') media = (m.items_url||[]).map(u => `<img src="${esc(u)}">`).join('');
   else if (m.type === 'number') media = `<div class="big">${esc(m.big||'')}</div><div class="what">${md(m.what||'')}</div>`;
+  else if (m.type === 'list') media = (m.rows||[]).map((r, i) => `<div class="row"><span class="n">${i + 1}</span><span>${md(r)}</span></div>`).join('');
   const paras = (C.paragraphs||[]).map(p => `<p>${md(p)}</p>`).join('') + (C.punch ? `<p class="punch">${md(C.punch)}</p>` : '');
   document.getElementById('card').innerHTML =
     `<div class="head"><div class="ring"><img src="${esc(C.avatar_url||'')}" style="object-position:${esc(C.avatar_pos||'50% 30%')}"></div>`+
@@ -59,7 +64,8 @@ body{background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",Helvetic
     const mediaH = m.type === 'none' ? null : Math.round(el.getBoundingClientRect().height);
     const bottom = Math.round(body.getBoundingClientRect().bottom);
     window.LAYOUT = { media_height: mediaH, body_bottom: bottom, broken_images: imgs.filter(i => !i.naturalWidth).map(i => i.src),
-      overflow: (m.type !== 'none' && mediaH < (m.type === 'number' ? 320 : 360)) || bottom > card.clientHeight - 70 };
+      list_clipped: m.type === 'list' && el.scrollHeight > el.clientHeight + 1,
+      overflow: (m.type !== 'none' && mediaH < (m.type === 'number' ? 320 : m.type === 'list' ? 300 : 360)) || (m.type === 'list' && el.scrollHeight > el.clientHeight + 1) || bottom > card.clientHeight - 70 };
     window.READY = true;
   });
 })();

@@ -1,0 +1,7 @@
+Ever clicked "Yes, and don't ask again" in Claude Code?
+⠀
+It can save the full command, password included, in .claude/settings.local.json. Apiiro found 1,122 public GitHub copies of that file holding a secret.
+⠀
+Open it today. See a key? Change the key, then delete the line.
+⠀
+Did you know this file existed?

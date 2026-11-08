@@ -33,8 +33,10 @@ async function pull() {
   if (DRY) { console.log(`dry   nothing ran. targets: ${list.join(", ")}`); process.exit(0); }
   try {
     const items = await runActor(c.actor, input, { maxMinutes: 20, maxItems: rows, label: `scrape facebook-${mode} study` });
-    writeJSON(P("data/raw", `${today()}-facebook-${mode}.json`), items);
-    console.log(`saved ${items.length} items → data/raw/${today()}-facebook-${mode}.json\nnext  scrape:facebook-report:study`);
+    // the time in the name keeps a 2nd pull of the same kind on the same day (Nov 8: round 2 replaced round 1's raw files)
+    const name = `${today()}-${new Date().toISOString().slice(11, 19).replace(/:/g, "")}-facebook-${mode}.json`;
+    writeJSON(P("data/raw", name), items);
+    console.log(`saved ${items.length} items → data/raw/${name}\nnext  scrape:facebook-report:study`);
   } catch (e) { console.log("FAIL  " + e.message); process.exit(1); }
 }
 
@@ -79,6 +81,12 @@ function report() {
   for (const f of files) { const src = f.match(/-facebook-(\w+)\.json$/)[1]; const items = readJSON(path.join(dir, f), []) || [];
     if (items[0]) keys[src] = Object.keys(items[0]).slice(0, 40);
     for (const r of items) { if (r.error || r.errorDescription) continue; const n = normalise(r, src); const id = n.url || n.text.slice(0, 80); if (!id || seen.has(id)) continue; seen.add(id); all.push(n); } }
+  // earlier rounds whose raw files are gone (facebook/study/archive/*.json = an old data/study-facebook.json), so every report counts every round
+  const arch = P("facebook/study/archive");
+  if (fs.existsSync(arch)) for (const f of fs.readdirSync(arch).filter(f => f.endsWith(".json")).sort()) { let k = 0;
+    for (const p of (readJSON(path.join(arch, f), {}) || {}).posts || []) { const id = p.url || String(p.text || "").slice(0, 80); if (!id || seen.has(id)) continue; seen.add(id);
+      all.push({ ...p, text: String(p.text || ""), firstLine: String(p.firstLine || ""), imageText: String(p.imageText || ""), where: /\[object Object\]/.test(p.where || "") ? `page: ${p.author}` : p.where }); k++; }
+    if (k) files.push(`archive/${f} (+${k})`); }
   all.sort((a, b) => b.score - a.score);
   const L = [];
   L.push(`# Facebook study (${today()})`, "", `What public Facebook posts in Shadab's topics get the most reactions, comments and shares. ${all.length} posts from ${files.length} pulls (${files.join(", ")}).`,

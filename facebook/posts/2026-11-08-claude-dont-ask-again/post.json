@@ -4,7 +4,18 @@
   "look": "x-card",
   "angle": "newsjack",
   "where": "groups",
-  "topics": ["claude code", "vibe coding", "open source"],
-  "motifs": ["Claude starburst vs GitHub octocat split", "settings.local.json", "Yes, and don't ask again", "1,122 public copies", "379 database passwords", "shortcut button became a public password list"],
-  "status": "draft: the first sample for Shadab (Nov 8), not approved"
+  "topics": [
+    "claude code",
+    "vibe coding",
+    "open source"
+  ],
+  "motifs": [
+    "Claude starburst vs GitHub octocat split",
+    "settings.local.json",
+    "Yes, and don't ask again",
+    "1,122 public copies",
+    "379 database passwords",
+    "shortcut button became a public password list"
+  ],
+  "status": "approved: Shadab's yes, packed 2026-11-08"
 }

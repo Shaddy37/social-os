@@ -3,7 +3,7 @@
 Read with PLAYBOOK.md before every /fb. Only counted numbers. Score = reactions + 2 x comments + 3 x shares.
 Round 1: 90 posts, $0.49 (report at commit b30dfa3: keyword search, Kanji Low + Galactic AI Explorers pages, AI Fire group).
 Round 2: 87 posts, $0.24 (data/study-facebook.md, commit 44c3bdb: Vibe Coding is Life, Hermes-Agent Community, OpenClaw Community, one more group, Kanji Low AI page, Julian Goldie).
-Known bug: a second pull of the same kind on the same day replaces the first raw file, so round 2's report keeps round 1's search only. Fix next: timestamped raw names.
+Fixed (mission 16): a pull now carries the time in its file name, and round 1 is kept in study/archive/round-1.json, so data/study-facebook.md counts both rounds.
 Apify left this month: $0.37 of $2.
 
 ## The numbers
@@ -20,8 +20,8 @@ Apify left this month: $0.37 of $2.
 
 ## What the lane does with it (until his own numbers say otherwise)
 
-1. Every caption version: a question or a number in line 1, under about 300 characters. The card carries the detail. check.mjs warns over 500.
-2. A new look to build next: the **list card** ("50 Claude Code prompts", "100 free AI tools"), only when the list really exists (law 24: the thing exists first).
+1. Every caption version: a question or a number in line 1, under about 300 characters. The card carries the detail. check.mjs warns when line 1 has neither, and over 500.
+2. The **list card** is built (mission 16, PLAYBOOK 2): 3 to 6 numbered rows, the whole list on the card (law 24), never "comment for the rest". Demo render: library/looks/list-card.png.
 3. One ask-the-group text post a day is cheap and pulls comments: "$100 for one AI subscription: Claude, ChatGPT or Codex?"
 4. Memes go to the OpenClaw and vibe coding groups first.
 5. Contrarian was not measured here: keep the cap (1 a day, 3 a week) until his RESULTS.csv says more.

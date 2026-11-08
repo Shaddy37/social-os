@@ -36,7 +36,8 @@
     "fb:new": "node facebook/engine/new.mjs",
     "fb:render": "node facebook/engine/render.mjs",
     "fb:check": "node facebook/engine/check.mjs",
-    "fb:selftest": "node facebook/engine/selftest.mjs"
+    "fb:selftest": "node facebook/engine/selftest.mjs",
+    "fb:pack": "node facebook/engine/pack.mjs"
   },
   "dependencies": {
     "playwright": "^1.48.0"

@@ -1,7 +1,7 @@
 1,122 public GitHub copies of one Claude Code file had a password or key inside 👀
-
+⠀
 .claude/settings.local.json
-
+⠀
 The usual secret scanners missed 215 of them. Check yours before you push again.
-
+⠀
 Who else had no idea?

@@ -8,7 +8,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const a = process.argv.slice(2);
 const opt = k => { const i = a.indexOf('--' + k); return i > -1 ? a[i + 1] : null; };
 const slug = a.find((x, i) => !x.startsWith('--') && !(i > 0 && a[i - 1].startsWith('--')));
-const LOOKS = ['x-card', 'meme', 'fact-card', 'photo-text', 'text-only', 'reel', 'still'];
+const LOOKS = ['x-card', 'meme', 'fact-card', 'list-card', 'photo-text', 'text-only', 'reel', 'still'];
 const ANGLES = ['humor', 'fact', 'experience', 'knowledge', 'newsjack', 'contrarian'];
 const look = opt('look'), angle = opt('angle');
 if (!slug || !LOOKS.includes(look) || !ANGLES.includes(angle)) { console.log(`usage: npm run fb:new -- <slug> --look <${LOOKS.join('|')}> --angle <${ANGLES.join('|')}>`); process.exit(1); }
@@ -22,6 +22,7 @@ w('post.json', { slug, date, look, angle, where, topics: [], motifs: [], status:
 w('facts.json', { facts: [] });
 if (look === 'x-card') w('card.json', { theme: 'light', paragraphs: ['<<FILL: line 1, the hook, **bold** the number or name>>', '<<FILL: the turn>>'], punch: '<<FILL: the bold last line>>', media: { type: 'split', left: { logo: '<<FILL>>.svg', bg: '#15181c' }, right: { logo: '<<FILL>>.svg', bg: '#ffffff' } } });
 if (look === 'fact-card') w('card.json', { theme: 'light', paragraphs: ['<<FILL: one line, **bold** the name>>'], punch: '<<FILL: what it means for you>>', media: { type: 'number', big: '<<FILL>>', what: '<<FILL: the plain line under the number>>' } });
+if (look === 'list-card') w('card.json', { theme: 'light', paragraphs: ['<<FILL: one line on what the list is, **bold** the tool or the count>>'], media: { type: 'list', rows: ['**<<FILL name>>**: <<FILL what to do>>', '**<<FILL>>**: <<FILL>>', '**<<FILL>>**: <<FILL>>'] }, punch: '<<FILL: the bold last line, or delete it>>' });
 if (look === 'meme') w('card.json', { setup: '<<FILL: one setup line>>', labels: [], image: '<<FILL: the real photo or template file in this folder>>' });
 w('captions/README.md', '3 versions: v1.txt, v2.txt, v3.txt. Shadab rotates them across his groups. Each its own opening, middle and ending, no links (links go in comment.txt). PLAYBOOK 5.\n');
 if (where !== 'groups') w('profile.txt', '');

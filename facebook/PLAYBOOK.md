@@ -35,6 +35,7 @@ The path: group piece, his name, his profile, Follow. So every piece has to be w
 | x-card | **the gold.** An X-post card: his photo in the gradient ring, "Shadab Shams" + X badge + handle, 1 to 3 short paragraphs, 2 to 6 bold numbers or names, a bold punchline, one media block (2 logos split, a real screenshot, a real object photo, a row of logos). Max 70 words (the gold is 58) | groups |
 | meme | a real photo or a classic meme template from a real file (never a generated person, law 11), one setup line, the punchline is a real-looking UI or object. Max 25 words on the image. 1080x1080 or 1080x1350 | groups |
 | fact-card | the x-card with a big gradient number in the media block and one plain line under it | groups |
+| list-card | the x-card head, one short line on top, then 3 to 6 numbered rows: a **bold** name, then what to do. Max 90 words, 12 a row. The whole list is on the card (law 24), never "comment for the rest". Shape: posts/_look-list-card | groups |
 | photo-text | a real screenshot or photo and a longer caption (experience, knowledge) | groups |
 | text-only | a short text post, no image: a one-line joke, an A or B question | groups |
 | reel | an approved Instagram reel (MP4) with a Facebook caption | profile only |
@@ -42,7 +43,8 @@ The path: group piece, his name, his profile, Follow. So every piece has to be w
 
 ## 3. The daily mix (the starting point; his numbers decide from week 2)
 
-- **3 new group pieces a day**: 1 x-card, 1 meme, 1 rotating look (fact-card, photo-text, text-only).
+- **3 new group pieces a day**: 1 x-card, 1 meme, 1 rotating look (fact-card, list-card, photo-text, text-only).
+- The rotating slot, from the study (STUDY.md): an ask-the-group text-only ("$100 for one AI subscription: Claude, ChatGPT or Codex?") pulled 91 comments for the least work. Use it at least 3 days a week. List cards are the other comment engine.
 - Each piece ships **3 caption versions** (captions/v1, v2, v3). Shadab shares the piece into his groups and rotates the 3 versions at random (Nov 8: "gave me three version and i will share randomly"). About 6 to 9 group posts a day.
 - His profile: the day's best Instagram reel and the LinkedIn still, with Facebook captions.
 - Angles rotate. Contrarian max 1 a day, 3 a week. check.mjs enforces both from RESULTS.csv.
@@ -60,6 +62,7 @@ Sources: RESEARCH.md. These are field reports from tool makers, not Meta's rules
 ## 5. The caption in a group
 
 - Line 1 is the hook, under 150 characters (brand/rules.json), before "See more".
+- Line 1 asks a question or carries a number (STUDY.md: a question in 27% of the top quarter vs 8% of the rest, a number 50% vs 31%). The whole version under about 300 characters (82% of the top quarter vs 28%): the card carries the detail. check.mjs warns on both.
 - Short lines, plain words, every tool named (people search inside groups).
 - Written for his group topics (GROUPS.md): vibe coding, Claude Code, Hermes Agent, OpenClaw, open source, ChatGPT Codex. Name the tool in line 1 so it lands in all of them.
 - Ends with an easy question people answer in 3 words (A or B, which one, your number). Never "What do you think?".
@@ -80,14 +83,15 @@ Sources: RESEARCH.md. These are field reports from tool makers, not Meta's rules
 ## 7. How a piece gets made
 
 /fb (.agent/workflows/fb.md). In short: read, pick the slot, find the topic, pitch 3, he picks, scaffold, fill, render,
-check until READY, 3 caption versions, show him, his yes, log it.
+check until READY, 3 caption versions, show him, his yes, then `npm run fb:pack -- facebook/posts/<folder>`: library/posts/<folder>/ is the folder
+he posts from (card.png, v1 to v3, comment.txt, POST.md), and it logs USED.md and RESULTS.csv.
 
 ## 8. How the lane learns
 
 - Every yes and no from Shadab goes in LEARNED.md the same day: the date, his words, the rule, where it now lives.
 - 48 hours after posting: his numbers in RESULTS.csv, one row per group he names, or one row for the piece (reactions, comments, shares, views if shown, new followers if he sees them, which version).
 - Every Sunday: the best look x angle x group gets an extra slot next week, the weakest loses one. Write the call in LEARNED.md.
-- The Facebook study (data/study-facebook.md, RESEARCH.md) feeds this playbook with counts, never guesses. Re-run it monthly or when Shadab asks.
+- The Facebook study (STUDY.md, data/study-facebook.md, RESEARCH.md) feeds this playbook with counts, never guesses. Re-run it monthly or when Shadab asks. Old rounds live in study/archive/, so every report counts every round.
 
 ## 9. Which laws hold
 

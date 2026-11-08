@@ -9,3 +9,4 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | date | slug | look | angle | motifs |
 |---|---|---|---|---|
 | before Nov 8 | viral-card-4 (gold) | x-card | contrarian | DeepSeek whale vs Claude starburst split, $0.30 per million tokens, up to 50x more, $2 in API credits, 3 hours debugging broken imports, one-shots your architecture |
+| 2026-11-08 | claude-dont-ask-again | x-card | newsjack | Claude starburst vs GitHub octocat split, settings.local.json, Yes, and don't ask again, 1,122 public copies, 379 database passwords, shortcut button became a public password list |
