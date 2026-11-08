@@ -1,0 +1,148 @@
+MISSION 16 RUN, 2026-11-08 13:04 UTC, commit 465dfc5
+same    facebook/engine/check.mjs
+same    facebook/engine/selftest.mjs
+same    facebook/engine/new.mjs
+same    facebook/engine/card.html
+same    scripts/fb-study.mjs
+same    package.json
+same    facebook/PLAYBOOK.md
+same    facebook/STUDY.md
+same    facebook/README.md
+same    facebook/LEARNED.md
+same    .agent/workflows/fb.md
+same    facebook/USED.md
+same    facebook/RESULTS.csv
+same    facebook/posts/2026-11-08-claude-dont-ask-again/post.json
+same    facebook/posts/2026-11-08-claude-dont-ask-again/captions/v3.txt
+same    facebook/library/drafts/2026-11-08-claude-dont-ask-again.png
+
+$ python3 setup/missions/16-edit-code.py
+EDIT 16: CODE DONE
+
+$ python3 setup/missions/16-edit-selftest.py
+EDIT 16: SELFTEST DONE
+exact   facebook/engine/check.mjs
+exact   facebook/engine/selftest.mjs
+exact   facebook/engine/new.mjs
+exact   facebook/engine/card.html
+exact   facebook/engine/pack.mjs
+exact   scripts/fb-study.mjs
+exact   package.json
+exact   facebook/posts/2026-11-08-claude-dont-ask-again/captions/v3.txt
+
+$ python3 setup/missions/16-edit-docs.py
+EDIT 16: DOCS DONE
+round 1 archived: 90 posts
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 2s
+
+$ node facebook/engine/selftest.mjs
+PASS a clean piece is READY
+PASS long dash is caught
+PASS banned word is caught
+PASS pitch is caught
+PASS local word is caught
+PASS the same caption twice is caught
+PASS a near copy is caught
+PASS unsourced number is caught
+PASS joke number without a why is caught
+PASS versions and years are free
+PASS too many words on the card is caught
+PASS no punchline is caught
+PASS a reel into groups is caught
+PASS a LinkedIn post into groups as it is is caught
+PASS a link in a caption version is caught
+PASS a link in comment.txt passes
+PASS only 2 caption versions is caught
+PASS the same angle twice in a row is caught
+PASS a 4th contrarian in 7 days is caught
+PASS a 2nd contrarian the same day is caught
+PASS a used motif from Instagram is caught
+PASS a used motif from Facebook is caught
+PASS no motifs is caught
+PASS a hook over 150 characters is caught
+PASS meta words on the graphic are caught
+PASS a newsjack with no source is caught
+PASS a clean list-card is READY
+PASS a list-card with 2 rows is caught
+PASS a list-card with 7 rows is caught
+PASS a list row with no bold name is caught
+PASS a long list row is caught
+PASS a list-card without a list is caught
+PASS a list-card with no card.json is caught
+PASS line 1 with no question and no number warns, still READY
+PASS logo file names are not card words
+PASS pack makes the posting folder (U+2800 blank lines) and logs USED + RESULTS once
+
+36 passed, 0 failed
+FB SELFTEST: ALL PASS
+
+$ node scripts/selftest.mjs
+  PASS  keyword GUIDE allowed
+
+35 passed, 0 failed
+ALL PASS. The judges still catch everything Shadab said no to.
+
+$ node scripts/scrape.mjs facebook-pages study --dry
+plan  apify~facebook-posts-scraper on 2 pages target(s), 20 posts. About $0.101
+dry   nothing ran. targets: https://www.facebook.com/kanjilowai, https://www.facebook.com/61587274601783
+
+$ node scripts/scrape.mjs facebook-groups study --dry
+plan  apify~facebook-groups-scraper on 4 groups target(s), 40 posts. About $0.201
+dry   nothing ran. targets: https://www.facebook.com/groups/vibecodinglife, https://www.facebook.com/groups/1283855437217819, https://www.facebook.com/groups/1704410769839550, https://www.facebook.com/groups/1577315533418837
+
+$ node scripts/scrape.mjs facebook-report study
+report 134 posts → data/study-facebook.md + data/study-facebook.json. Top author: Kanji Low AI
+## What the top quarter does differently (top 34 vs the other 100)
+
+| trait | top | rest |
+|---|---|---|
+| first line has a number | 38% | 29% |
+| first line asks a question | 26% | 10% |
+| has text in the image | 62% | 49% |
+| post under 300 characters | 76% | 50% |
+| names a tool (Claude, Codex, GPT, Cursor, OpenClaw, Hermes) | 38% | 42% |
+| has a link in the post | 6% | 14% |
+
+$ npx playwright install --with-deps chromium
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.9 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.9 MiB
+Chrome Headless Shell 158.0.8127.18 (playwright chromium-headless-shell v1254) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1254
+
+$ node facebook/engine/render.mjs facebook/posts/_look-list-card
+rendered facebook/posts/_look-list-card/out/card.png (2160x2700)
+FITS
+{
+  "media_height": 757,
+  "body_bottom": 475,
+  "broken_images": [],
+  "list_clipped": false,
+  "overflow": false
+}
+$ node facebook/engine/render.mjs facebook/posts/_look-list-card --theme dark
+rendered facebook/posts/_look-list-card/out/card-dark.png (2160x2700)
+FITS
+
+$ node facebook/engine/pack.mjs facebook/posts/2026-11-08-claude-dont-ask-again
+packed facebook/library/posts/2026-11-08-claude-dont-ask-again: card.png, v1.txt, v2.txt, v3.txt, comment.txt, POST.md
+logged USED.md + RESULTS.csv (claude-dont-ask-again). Numbers due 2026-11-10.
+PACKED
+
+$ node facebook/engine/check.mjs facebook/posts/2026-11-08-claude-dont-ask-again
+PASS look x-card, angle newsjack, where groups
+PASS card 44 words
+PASS 3 numbers with a source
+PASS 3 caption versions, each its own
+WARN not rendered yet: npm run fb:render -- facebook/posts/2026-11-08-claude-dont-ask-again
+
+READY (for Shadab's review. He posts, one group at a time.)
+
+MISSION 16 REPORT
+fb:selftest: 36 passed, 0 failed
+selftest:    35 passed, 0 failed
+report:      report 134 posts → data/study-facebook.md + data/study-facebook.json. Top author: Kanji Low AI
+list-card:   light FITS, dark FITS
+post 1:      READY (for Shadab's review. He posts, one group at a time.)
+pushed:      8c798e3 mission 16: Facebook post 1 packed, list-card look, fb:pack, study archive
