@@ -24,8 +24,9 @@ then fix the post. If a script can catch it, add the check and a case to `script
 ### 3. Laggy motion (Nov 3)
 - **He said:** "this feels laggy".
 - **We did:** 15 fps with uneven frame delays, and scale animations that made text shimmer.
-- **Rule:** 25 fps, even frames, 10 s, under 5 MB. Motion = move, fade, clip-path reveal. Never animate scale.
-- **Enforced by:** render.mjs, test-world (GIF size), worlds/README.md contract.
+- **Rule:** 24 or 25 fps, even frames. Motion = move, fade, clip-path reveal. Never animate scale.
+- **Size (changed Nov 8):** there is NO megabyte cap any more. Shadab: "please please remove this rule that it should be less than 5 MB. No, I don't care about five MB. I care about the better" visuals. Never cut colours, frames or length to hit a file size. The only hard cap is LinkedIn's own: a GIF can have at most 500 frames (linkedin.com/help a564109). Quality first.
+- **Enforced by:** render.mjs, worlds/README.md contract. Any old check that fails a GIF for being over 5 MB is retired: ignore it, and Brain removes it on the next system edit.
 
 ### 4. Templates (Nov 3)
 - **He said:** templates will be repetitive. He wants "a proper thinking system that think what kind of style or the design we should make for this post".
@@ -95,6 +96,18 @@ then fix the post. If a script can catch it, add the check and a case to `script
 - **We did:** Anthropic's message threads (a Messages API change: time to first token, 500k to 1M tokens, threads that expire after 5 idle minutes). Headlines "What Claude Code Stopped Resending" and "35% Less Wait, Same Token Bill", and a code-review diff full of API words.
 - **Rule:** the topic passes the 5-second stranger test first (idea.md row "simple" scores 1 or 2). Lines 1 to 3, the hooks and every headline use zero tech words. A technical topic leads with what changes for a normal person, in an everyday picture; if you can't say that in one plain line, drop the topic. W1 insider news must ALSO be simple: "Anthropic just dropped 13 free AI courses" (72,043) worked because anyone gets free courses.
 - **Enforced by:** check ("jargon above the fold", "jargon in the headline", the Facebook and X hooks), plain_words in rules.json, the topic test row "simple", `.agents/skills/plain-words`, selftest.
+
+### 16. The same heading and the same cards again (Nov 8)
+- **He said:** "I have already posted some same thing again and again... it will look like exactly the same, the heading and the same cards. The visuals should convey the real message of the topic... telling the lesson or topic through its visual tool, not just some kind of cards."
+- **We did:** "My Claude knows me better than my friends do" as a headline on top with two columns of cards under it (v1 and v2).
+- **Rule:** the picture IS the lesson, told through the topic's own real-world tool or moment (the 7 settings post = a real settings page with switches flipping). "Headline on top + cards under it" is used up (instagram/USED.md rule 7).
+- **Enforced by:** USED.md rule 7, design.md "why this world tells the topic" line.
+
+### 17. A stage with nobody on it (Nov 8)
+- **He said:** "Man, this is even bad. There should be some kind of person's mock-up or some person in the front."
+- **We did:** a TV quiz show (marquee bulbs, podiums with scores, a flip board of questions) with only a small host sticker.
+- **Rule:** a post about people (friends, memory, how AI knows you) puts a real person in front, big: his real cut-out from `profile-sticker.png`, or a real-looking photo moment (a hand holding the phone, a friend in the room). Never generate his face (law 11). When he is unsure about a style, show 3 different concepts as finished stills first, he picks one, only then build the motion.
+- **Enforced by:** design.md (3 concepts as stills before any GIF), this entry.
 
 ### Standing dislikes (always)
 - Generic AI-slop design: glowing purple card dashboards, emoji headers, "SUPERCHARGE" copy. That is the BEFORE pane, never our style.
