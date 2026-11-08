@@ -65,7 +65,7 @@ export function normalise(r, source) {
   const shares = num(first(r, "sharesCount", "shares", "shareCount", "reshareCount"));
   const views = num(first(r, "viewsCount", "videoViewCount", "playCount", "views", "viewCount"));
   return { source, author: author || "", authorUrl: first(r, "user.profileUrl", "user.url", "author.url", "author.profileUrl", "pageUrl", "inputUrl") || "",
-    where: group ? `group: ${group}` : (first(r, "pageName") ? `page: ${first(r, "pageName")}` : source), url, time: String(first(r, "time", "date", "timestamp", "publishedAt", "creation_time") || ""),
+    where: group ? `group: ${group}` : (typeof first(r, "pageName") === "string" ? `page: ${first(r, "pageName")}` : author ? `page: ${author}` : source), url, time: String(first(r, "time", "date", "timestamp", "publishedAt", "creation_time") || ""),
     type: isVideo ? "video" : isPhoto ? "photo" : /https?:\/\//.test(text) || first(r, "link") ? "link" : "text",
     text, firstLine: (text.split("\n").find(l => l.trim()) || "").trim(), chars: text.length, imageText,
     image: first(r, "media.0.thumbnail", "media.0.photo_image.uri", "media.0.url", "thumbnail", "photoUrl", "image") || "",

@@ -133,7 +133,7 @@ for (const c of captions) {
   if (/https?:\/\/|www\./i.test(c.text)) fail(`${c.name}: a link in the post`, 'move the link to comment.txt: most groups block links in the post, and these versions go to many groups');
   if ((c.text.match(/#[\p{L}\p{N}_]+/gu) || []).length > 3) warn(`${c.name}: more than 3 hashtags`);
   if (!c.text.includes('?')) warn(`${c.name}: no question: an easy one (A or B, which one) gets the comments`);
-  if (c.text.length > 1200) warn(`${c.name}: ${c.text.length} characters, long for a group`);
+  if (c.text.length > 500) warn(`${c.name}: ${c.text.length} characters. The top quarter of the Facebook study runs about 156 (data/study-facebook.md): let the card carry the detail`);
 }
 for (let i = 0; i < captions.length; i++) for (let j = i + 1; j < captions.length; j++) {
   const a = captions[i], b = captions[j];

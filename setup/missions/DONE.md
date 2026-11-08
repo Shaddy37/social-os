@@ -14,3 +14,4 @@
 12 · 2026-11-08 · Facebook groups lane: facebook/, /fb, law 29, x-card engine, judge + selftest (run by Brain on GitHub)
 13 · 2026-11-08 · x-card proportions matched to the gold, replica rendered light + dark (run by Brain on GitHub)
 14 · 2026-11-08 · Facebook: 3 caption versions, groups by topic, the paid study (fb-study.mjs), sample piece 1 (run by Brain on GitHub)
+15 · 2026-11-08 · Facebook study round 2 targets, report label fix, caption length from the study (run by Brain on GitHub)

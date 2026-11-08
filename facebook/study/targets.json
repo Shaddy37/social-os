@@ -1,5 +1,7 @@
 { "_what": "Who the Facebook study pulls (scripts/fb-study.mjs). Shadab, Nov 8: his groups are about vibe coding, Claude Code, Hermes Agent, OpenClaw, open source and ChatGPT Codex.",
+  "_round1": "Nov 8, done ($0.49, 90 posts): search Claude Code, vibe coding, OpenAI Codex, OpenClaw, Hermes Agent; pages kanji.low, galacticaiexplorers; group aifire.co",
+  "_round2": "Nov 8: the public groups and authors round 1 surfaced (Vibe Coding is Life, a Hermes Agent group, two AI builder groups; Kanji Low AI page, Julian Goldie)",
   "search": ["Claude Code", "vibe coding", "OpenAI Codex", "OpenClaw", "Hermes Agent"],
-  "pages": ["https://www.facebook.com/kanji.low", "https://www.facebook.com/galacticaiexplorers"],
-  "groups": ["https://www.facebook.com/groups/aifire.co"],
+  "pages": ["https://www.facebook.com/kanjilowai", "https://www.facebook.com/61587274601783"],
+  "groups": ["https://www.facebook.com/groups/vibecodinglife", "https://www.facebook.com/groups/1283855437217819", "https://www.facebook.com/groups/1704410769839550", "https://www.facebook.com/groups/1577315533418837"],
   "groups_sort": "TOP_POSTS" }
