@@ -1,0 +1,35 @@
+MISSION 15 RUN, 2026-11-08 10:26 UTC, commit 9cfd71b
+same    scripts/fb-study.mjs
+same    facebook/engine/check.mjs
+same    facebook/study/targets.json
+
+$ python3 setup/missions/15-edit.py
+EDIT 15: DONE
+exact   scripts/fb-study.mjs
+exact   facebook/engine/check.mjs
+exact   facebook/study/targets.json
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 1s
+
+$ node facebook/engine/selftest.mjs
+
+26 passed, 0 failed
+FB SELFTEST: ALL PASS
+
+$ node scripts/selftest.mjs
+
+35 passed, 0 failed
+ALL PASS. The judges still catch everything Shadab said no to.
+
+$ node scripts/scrape.mjs facebook-pages study --dry
+plan  apify~facebook-posts-scraper on 2 pages target(s), 20 posts. About $0.101
+dry   nothing ran. targets: https://www.facebook.com/kanjilowai, https://www.facebook.com/61587274601783
+
+$ node scripts/scrape.mjs facebook-groups study --dry
+plan  apify~facebook-groups-scraper on 4 groups target(s), 40 posts. About $0.201
+dry   nothing ran. targets: https://www.facebook.com/groups/vibecodinglife, https://www.facebook.com/groups/1283855437217819, https://www.facebook.com/groups/1704410769839550, https://www.facebook.com/groups/1577315533418837
+
+MISSION 15 REPORT
+pushed: f67a3ae mission 15: Facebook study round 2 targets, report label fix, caption length from the study
