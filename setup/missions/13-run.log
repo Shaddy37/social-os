@@ -1,0 +1,37 @@
+MISSION 13 RUN, 2026-11-08 09:50 UTC, commit 478a50f
+
+$ node setup/missions/13-fix.mjs
+MISSION 13 FIX: ALL APPLIED
+card.html now c1257b3804d80cc156bee42d7c34f31e5bd534ba
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 2s
+
+$ node facebook/engine/selftest.mjs
+PASS a newsjack with no source is caught
+
+26 passed, 0 failed
+FB SELFTEST: ALL PASS
+
+$ npx playwright install --with-deps chromium
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.9 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.9 MiB
+Chrome Headless Shell 158.0.8127.18 (playwright chromium-headless-shell v1254) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1254
+
+$ node facebook/engine/render.mjs facebook/posts/_gold-card-4
+rendered facebook/posts/_gold-card-4/out/card.png (2160x2700)
+FITS
+{
+  "media_height": 522,
+  "body_bottom": 711,
+  "broken_images": [],
+  "overflow": false
+}
+$ node facebook/engine/render.mjs facebook/posts/_gold-card-4 --theme dark
+rendered facebook/posts/_gold-card-4/out/card-dark.png (2160x2700)
+FITS
+
+MISSION 13 REPORT
+render: light + dark FIT
+pushed: 12e088c mission 13: x-card proportions matched to the gold, replica-card-4 light + dark
