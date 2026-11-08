@@ -1,9 +1,7 @@
-1,122 public GitHub copies of one Claude Code file hold passwords and keys.
+Check this file before you push again 👀
 
-The file is .claude/settings.local.json. It grows every time you pick "Yes, and don't ask again", and sometimes it saves the full command with the secret in it.
+.claude/settings.local.json
 
-In half of those repos the file had been sitting there for at least 217 days. The usual secret scanners missed 215 of them.
+1,122 public GitHub copies had a password or key inside. The usual secret scanners missed 215 of them.
 
-Quick check: open that file in your project. If a password or token is in there, change that key today, then delete the line.
-
-Claude Code users here: do you approve patterns or single commands?
+Who else had no idea?

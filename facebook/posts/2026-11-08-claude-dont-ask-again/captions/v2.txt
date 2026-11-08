@@ -1,12 +1,7 @@
-Your Claude Code shortcut button might be a public password list.
+Is your Claude Code shortcut button a public password list?
 
-When you approve a command with "don't ask again", Claude Code can write that full command into a file in your project. If the command had a token in it, the token is in the file too.
+379 database passwords were sitting in one Claude Code settings file on public GitHub.
 
-Apiiro found that file in 104,185 public GitHub copies. 1,122 of them had a secret inside, from AWS keys to SSH logins.
+The 2 minute fix: add .claude/settings.local.json to your .gitignore, and keep keys in variables like $DB_URL instead of typing them into commands.
 
-What to change on every project tonight:
-→ add .claude/settings.local.json to the project's .gitignore
-→ approve patterns like npm run instead of one full command
-→ keep keys in variables like $DB_URL, never typed into the command
-
-Ever pasted a key straight into a terminal command?
+Patterns or single commands, which do you approve?
