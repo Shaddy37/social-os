@@ -10,6 +10,8 @@
 // Needs APIFY_TOKEN in .env (copy .env.example to .env). Never paste the token anywhere else.
 import { P, readJSON, writeJSON, today, loadEnv } from "./lib/common.mjs"; import { runActor, budget } from "./lib/apify.mjs";
 loadEnv(); const args = process.argv.slice(2); const DRY = args.includes("--dry");
+// Facebook (Nov 8): facebook-search, facebook-pages, facebook-groups, facebook-report live in scripts/fb-study.mjs
+if (/^facebook/.test(args[0] || "")) { await import("./fb-study.mjs"); process.exit(process.exitCode || 0); }
 const [net = "linkedin", who = "all", max] = args.filter(a => a !== "--dry");
 const HIST = net === "instagram-history"; const LN = HIST ? "instagram" : net; // the history pull uses the Instagram lists and handles
 const cfg = readJSON(P("data/apify.json"))?.[net]; const wl = readJSON(P("data/watchlist.json")); const st = readJSON(P("data/study.json"), {});

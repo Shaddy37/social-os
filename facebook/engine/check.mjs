@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // npm run fb:check -- facebook/posts/<folder>
 // The Facebook judge (AGENTS.md law 29). PASS/FAIL, a FIX for every FAIL, READY at the end. You never grade your own work.
-// Data files: facebook/GROUPS.md, RESULTS.csv, USED.md and instagram/USED.md. FB_DATA / IG_USED override them (the selftest uses this).
+// Data files: facebook/RESULTS.csv, USED.md and instagram/USED.md. FB_DATA / IG_USED override them (the selftest uses this).
+// Captions: every group piece ships exactly 3 versions (captions/v1.txt, v2.txt, v3.txt) that Shadab rotates across his groups (Nov 8).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -14,7 +15,7 @@ const rules = JSON.parse(fs.readFileSync(path.join(ROOT, 'brand/rules.json'), 'u
 export const LOOKS = ['x-card', 'meme', 'fact-card', 'photo-text', 'text-only', 'reel', 'still'];
 export const ANGLES = ['humor', 'fact', 'experience', 'knowledge', 'newsjack', 'contrarian'];
 const LOCAL_WORDS = ['pakistan', 'pakistani', 'desi', 'ammi', 'load-shedding', 'loadshedding', 'pakhi', 'peshawari', 'lahore', 'karachi', '\u{1F1F5}\u{1F1F0}'];
-const CARD_MAX_WORDS = 70, MEME_MAX_WORDS = 25, TOO_ALIKE = 0.5, CONTRARIAN_WEEK = 3;
+const CARD_MAX_WORDS = 70, MEME_MAX_WORDS = 25, TOO_ALIKE = 0.5, CONTRARIAN_WEEK = 3, VERSIONS = ['v1', 'v2', 'v3'];
 
 const fails = [], warns = [], passes = [];
 const fail = (what, fix) => fails.push({ what, fix });
@@ -55,14 +56,13 @@ if (card) {
   walk(card, '');
   texts.push({ name: 'card.json', text: cardText.join('\n'), graphic: true });
 }
-const gdir = path.join(dir, 'groups');
-const groupFiles = fs.existsSync(gdir) ? fs.readdirSync(gdir).filter(f => f.endsWith('.txt')).sort() : [];
-const captions = groupFiles.map(f => ({ id: f.replace(/\.txt$/, ''), name: `groups/${f}`, text: read(path.join(gdir, f)).replace(/\u2800/g, '') }));
+const cdir = path.join(dir, 'captions');
+const captions = VERSIONS.filter(v => read(path.join(cdir, `${v}.txt`)).trim()).map(v => ({ id: v, name: `captions/${v}.txt`, text: read(path.join(cdir, `${v}.txt`)).replace(/\u2800/g, '') }));
 captions.forEach(c => texts.push(c));
 if (toProfile) { const t = read(path.join(dir, 'profile.txt')); if (!t.trim()) fail('no profile caption', 'write profile.txt (the Facebook caption for his profile)'); else texts.push({ name: 'profile.txt', text: t.replace(/\u2800/g, '') }); }
 const comment = read(path.join(dir, 'comment.txt'));
 if (comment.trim()) texts.push({ name: 'comment.txt', text: comment });
-if (toGroups && !captions.length) fail('no group captions', 'write one caption per group in groups/<group-id>.txt (the id from facebook/GROUPS.md)');
+if (toGroups && captions.length < 3) fail(`${captions.length} of 3 caption versions`, `write ${VERSIONS.filter(v => !captions.some(c => c.id === v)).map(v => 'captions/' + v + '.txt').join(', ')}: 3 versions he rotates across groups (Shadab, Nov 8)`);
 
 // 3. words, characters, claims, local words
 for (const { name, text, graphic } of texts) {
@@ -122,12 +122,7 @@ for (const t of tokens) {
 if (tokens.size && !fails.some(f => f.what.startsWith('number'))) pass(`${tokens.size} number${tokens.size === 1 ? "" : "s"} with a source`);
 if (['newsjack', 'fact'].includes(post.angle) && !facts.some(f => f.source)) fail(`a ${post.angle} piece with no sourced fact`, 'add the news or the number with its source and date to facts.json');
 
-// 6. group captions: each group its own version
-const groupsMd = read(path.join(DATA, 'GROUPS.md'));
-const groupRows = {};
-{ const lines = groupsMd.split('\n').filter(l => l.trim().startsWith('|')); const head = lines[0] ? lines[0].split('|').map(s => s.trim().toLowerCase()) : [];
-  const iId = head.indexOf('id'), iLinks = head.indexOf('links'), iAud = head.indexOf('audience');
-  for (const l of lines.slice(2)) { const c = l.split('|').map(s => s.trim()); if (c[iId]) groupRows[c[iId].replace(/`/g, '')] = { links: (c[iLinks] || '').toLowerCase(), audience: (c[iAud] || '').toLowerCase() }; } }
+// 6. the 3 caption versions: each its own opening, middle and ending, no links (they go in comment.txt)
 const hookMax = ((rules.caption || {}).facebook || {}).hook_max_chars || 150;
 const firstLine = t => (t.split('\n').find(l => l.trim()) || '').trim();
 const grams = t => { const w = t.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean); const s = new Set(); for (let i = 0; i + 2 < w.length; i++) s.add(w.slice(i, i + 3).join(' ')); return s; };
@@ -135,9 +130,7 @@ const jac = (a, b) => { if (!a.size || !b.size) return 0; let i = 0; for (const 
 for (const c of captions) {
   const fl = firstLine(c.text);
   if (fl.length > hookMax) fail(`${c.name}: the hook is ${fl.length} characters`, `cut line 1 to ${hookMax} (it has to land before "See more")`);
-  const row = groupRows[c.id];
-  if (!row) warn(`${c.id} is not in facebook/GROUPS.md: add its row (rules, links, memes) before posting there`);
-  if (/https?:\/\/|www\./i.test(c.text) && (!row || !['yes'].includes(row.links))) fail(`${c.name}: a link in a group post`, row && row.links === 'comment' ? 'move the link to comment.txt (this group allows links in comments only)' : 'cut the link: GROUPS.md does not say this group allows links');
+  if (/https?:\/\/|www\./i.test(c.text)) fail(`${c.name}: a link in the post`, 'move the link to comment.txt: most groups block links in the post, and these versions go to many groups');
   if ((c.text.match(/#[\p{L}\p{N}_]+/gu) || []).length > 3) warn(`${c.name}: more than 3 hashtags`);
   if (!c.text.includes('?')) warn(`${c.name}: no question: an easy one (A or B, which one) gets the comments`);
   if (c.text.length > 1200) warn(`${c.name}: ${c.text.length} characters, long for a group`);
@@ -147,7 +140,7 @@ for (let i = 0; i < captions.length; i++) for (let j = i + 1; j < captions.lengt
   if (firstLine(a.text).toLowerCase() === firstLine(b.text).toLowerCase()) fail(`${a.name} and ${b.name} have the same first line`, `rewrite the opening of ${b.name}: identical text across groups is the fastest spam flag (PLAYBOOK 4)`);
   else { const s = jac(grams(a.text), grams(b.text)); if (s > TOO_ALIKE) fail(`${a.name} and ${b.name} are too alike (${Math.round(s * 100)}% the same phrases)`, `rewrite the opening, the middle and the ending of ${b.name} in that group's words`); }
 }
-if (captions.length > 1 && !fails.some(f => / (too alike|same first line)/.test(f.what))) pass(`${captions.length} group captions, each its own version`);
+if (captions.length > 1 && !fails.some(f => / (too alike|same first line)/.test(f.what))) pass(`${captions.length} caption versions, each its own`);
 
 // 7. rhythm: never the same angle twice in a row, contrarian max 1 a day and 3 a week
 const res = read(path.join(DATA, 'RESULTS.csv')).split('\n').slice(1).filter(Boolean).map(l => { const c = l.split(','); return { date: c[0], slug: c[1], look: c[2], angle: c[3] }; })

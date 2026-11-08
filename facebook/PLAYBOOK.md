@@ -43,7 +43,7 @@ The path: group piece, his name, his profile, Follow. So every piece has to be w
 ## 3. The daily mix (the starting point; his numbers decide from week 2)
 
 - **3 new group pieces a day**: 1 x-card, 1 meme, 1 rotating look (fact-card, photo-text, text-only).
-- Each piece goes to the 2 or 3 groups it fits, each with its own caption: about 6 to 9 group posts a day.
+- Each piece ships **3 caption versions** (captions/v1, v2, v3). Shadab shares the piece into his groups and rotates the 3 versions at random (Nov 8: "gave me three version and i will share randomly"). About 6 to 9 group posts a day.
 - His profile: the day's best Instagram reel and the LinkedIn still, with Facebook captions.
 - Angles rotate. Contrarian max 1 a day, 3 a week. check.mjs enforces both from RESULTS.csv.
 
@@ -51,21 +51,21 @@ The path: group piece, his name, his profile, Follow. So every piece has to be w
 
 Sources: RESEARCH.md. These are field reports from tool makers, not Meta's rules, so Shadab's own results win.
 - **By hand only.** Meta removed the Groups API on April 22, 2024. No tool can post into a group for him, and bulk tools risk 24 to 72 hour posting blocks.
-- **Every group gets its own version**: its own opening line, its own wording in the middle, its own ending. Identical text across groups is the fastest spam flag. check.mjs fails captions that share a first line or are more than half the same phrases.
+- **3 versions, never one text everywhere**: each version has its own opening line, its own wording in the middle, its own ending. Identical text across groups is the fastest spam flag. check.mjs fails versions that share a first line or are more than half the same phrases. Never the same version in two groups back to back.
 - **Spread out**: one group at a time, at least 30 minutes apart, with real comments in between. Never a burst.
-- **Read the pinned rules first** and log them in GROUPS.md: links ok, memes ok, promo day, approval queue.
-- **Links**: never in a group post unless GROUPS.md says `yes`. `comment` = the link goes in comment.txt only. `no` = no link at all.
+- **Links never go in the post.** The versions travel to many groups and most block links, so a link goes in comment.txt (the first comment) and only where the group allows it. check.mjs fails a link inside a version.
+- A group that bans something (memes, promo days) gets a note in GROUPS.md when Shadab mentions it.
 - Pending is not failed: many groups hold posts for the admin.
 
 ## 5. The caption in a group
 
 - Line 1 is the hook, under 150 characters (brand/rules.json), before "See more".
 - Short lines, plain words, every tool named (people search inside groups).
-- One line in that group's world: a Claude group hears about Claude first, a general AI group hears what changes for them.
+- Written for his group topics (GROUPS.md): vibe coding, Claude Code, Hermes Agent, OpenClaw, open source, ChatGPT Codex. Name the tool in line 1 so it lands in all of them.
 - Ends with an easy question people answer in 3 words (A or B, which one, your number). Never "What do you think?".
 - No hashtags unless the group uses them (max 3).
 - No pitch, no link unless allowed, no long dashes, no Pakistan or desi words: the audience is the world.
-- Copy-paste delivery: one .txt per group, blank lines carry U+2800 (brand/LEARNED.md, Nov 6).
+- Copy-paste delivery: one .txt per version (v1, v2, v3) plus the first comment, blank lines carry U+2800 (brand/LEARNED.md, Nov 6).
 
 ## 6. The look (x-card and fact-card)
 
@@ -80,14 +80,14 @@ Sources: RESEARCH.md. These are field reports from tool makers, not Meta's rules
 ## 7. How a piece gets made
 
 /fb (.agent/workflows/fb.md). In short: read, pick the slot, find the topic, pitch 3, he picks, scaffold, fill, render,
-check until READY, one caption per group, show him, his yes, log it.
+check until READY, 3 caption versions, show him, his yes, log it.
 
 ## 8. How the lane learns
 
 - Every yes and no from Shadab goes in LEARNED.md the same day: the date, his words, the rule, where it now lives.
-- 48 hours after posting: his numbers in RESULTS.csv, one row per group (reactions, comments, shares, views if shown, new followers if he sees them).
+- 48 hours after posting: his numbers in RESULTS.csv, one row per group he names, or one row for the piece (reactions, comments, shares, views if shown, new followers if he sees them, which version).
 - Every Sunday: the best look x angle x group gets an extra slot next week, the weakest loses one. Write the call in LEARNED.md.
-- When the Kanji Low study lands (RESEARCH.md), this playbook gets a section from it, with counts, never guesses.
+- The Facebook study (data/study-facebook.md, RESEARCH.md) feeds this playbook with counts, never guesses. Re-run it monthly or when Shadab asks.
 
 ## 9. Which laws hold
 

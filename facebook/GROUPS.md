@@ -1,14 +1,19 @@
-# His Facebook groups (Shadab fills it, the agent keeps it current)
+# His Facebook groups: by topic (Shadab, Nov 8)
 
-Every group gets a row before the first post there. The id is the file name of its caption: groups/<id>.txt.
-check.mjs reads the `id`, `audience` and `links` columns. Read each group's pinned rules before filling a row.
+"groups mostly are vibe coding, claude code, hermes agens , openclaw and open source these topics and chatgpt codex so i cant gave name here for all groups long process"
 
-- audience: `ai` (AI tool groups, the tool words are fine) or `general` (plain words only)
-- links: `yes` (in the post), `comment` (first comment only), `no`, or `?` (not checked yet, treated as no)
-- memes: `yes`, `no`, `?`
+So the lane does not list every group. Every group piece is written for these topics and ships 3 caption versions that he rotates.
+He is a top contributor in many of them. Most are AI tool groups: the tool words are fine there (the gold card says "tokens").
 
-| id | group | members | audience | links | memes | promo rules | approval | his badge | best look | last post |
-|---|---|---|---|---|---|---|---|---|---|---|
-| claude-community | Claude Ai Community | ? | ai | ? | yes | ? | ? | ? | ? | |
+| topic | tools to name | what members care about |
+|---|---|---|
+| vibe coding | Claude Code, Codex, Cursor, Lovable, Bolt | shipping an app without being a senior developer, limits, bills, broken builds |
+| claude code | Claude Code, Opus, Sonnet, skills, hooks, MCP | settings, limits, new versions, prompts that work, leaks and bugs |
+| hermes agent | Hermes Agent (Nous Research) | setup, open models, what it can do for free |
+| openclaw | OpenClaw | self-hosting, skills, what people automate with it |
+| open source | GitHub repos, open models, licenses | free tools, stars, what to install today |
+| chatgpt codex | Codex, ChatGPT, GPT models | plans, limits, Codex vs Claude Code |
 
-claude-community: seen in his feed on Nov 8 (the costume meme ran there). His membership and badge are not confirmed yet.
+## Group rules he mentions (add a line when he says one)
+
+- Links: assume none in the post. The link goes in the first comment, and only where the group allows it.

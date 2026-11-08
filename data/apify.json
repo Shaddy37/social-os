@@ -39,5 +39,8 @@
     "profile_price_per_1k": 1.9,
     "_cost": "a profile row about $0.0019 (its 12 newest posts ride along) + $0.00028 a further post: 1 creator x 100 posts = about $0.027. Prices read 5 Nov 2026",
     "_why": "Shadab, Nov 5: \"SCRAPE MORE OF HIS STYLES\". Since Oct 23 these rows carry no likes or comments (Instagram hides them from logged-out readers), so it shows WHAT a creator posts. The numbers come from the 12-newest study (instagram)"
-  }
+  },
+  "facebook-search": { "actor": "apify~facebook-search-scraper", "price_per_result": 0.006, "per_target": 40, "_cost": "Free plan, read Nov 8 2026: $0.006 a result + $0.001 a run. per_target = posts in total for the whole keyword list" },
+  "facebook-pages": { "actor": "apify~facebook-posts-scraper", "price_per_result": 0.005, "per_target": 10, "_cost": "Free plan, read Nov 8 2026: $0.005 a post + $0.001 a run. Public pages only, a personal profile may return nothing" },
+  "facebook-groups": { "actor": "apify~facebook-groups-scraper", "price_per_result": 0.005, "per_target": 10, "_cost": "Free plan, read Nov 8 2026: $0.005 a post + $0.001 a run. Public groups only, TOP_POSTS sort", "_why": "Shadab, Nov 8: \"yes use paid scraper and also get to know top compitators and their stle and what get more views\"" }
 }

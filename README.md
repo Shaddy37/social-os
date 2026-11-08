@@ -23,7 +23,7 @@ See `data/substack-os-tests.json` for actual original/new-suite exits. A mechani
 
 For a Facebook group piece type `/fb`. New agents start at `facebook/README.md`. Groups are where his Facebook followers come from: X-style cards (the gold card got about 100,000 views), memes, fact cards, experience, knowledge, newsjacking and humor, with contrarian takes capped at 1 a day and 3 a week. Instagram reels and LinkedIn stills go to his profile only, never into a group.
 
-Commands (the agent runs them): `npm run fb:new -- <slug> --look x-card --angle humor`, `npm run fb:render -- facebook/posts/<folder>`, `npm run fb:check -- facebook/posts/<folder>` and `npm run fb:selftest`. Shadab posts every piece by hand, one group at a time, each group with its own caption.
+Commands (the agent runs them): `npm run fb:new -- <slug> --look x-card --angle humor`, `npm run fb:render -- facebook/posts/<folder>`, `npm run fb:check -- facebook/posts/<folder>` and `npm run fb:selftest`. Shadab posts every piece by hand, one group at a time, rotating its 3 caption versions. What wins in his topics: `data/study-facebook.md` (the paid study, `scripts/fb-study.mjs`).
 
 ## Setup (once, about 10 minutes)
 

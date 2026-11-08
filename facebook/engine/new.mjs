@@ -16,13 +16,13 @@ const date = opt('date') || new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/K
 const where = opt('where') || (['reel', 'still'].includes(look) ? 'profile' : 'groups');
 const dir = path.join(ROOT, 'facebook/posts', `${date}-${slug}`);
 if (fs.existsSync(dir)) { console.log(`exists: ${path.relative(ROOT, dir)}`); process.exit(1); }
-fs.mkdirSync(path.join(dir, 'groups'), { recursive: true });
+fs.mkdirSync(path.join(dir, 'captions'), { recursive: true });
 const w = (f, o) => fs.writeFileSync(path.join(dir, f), typeof o === 'string' ? o : JSON.stringify(o, null, 2) + '\n');
-w('post.json', { slug, date, look, angle, where, groups: [], motifs: [], status: 'draft' });
+w('post.json', { slug, date, look, angle, where, topics: [], motifs: [], status: 'draft' });
 w('facts.json', { facts: [] });
 if (look === 'x-card') w('card.json', { theme: 'light', paragraphs: ['<<FILL: line 1, the hook, **bold** the number or name>>', '<<FILL: the turn>>'], punch: '<<FILL: the bold last line>>', media: { type: 'split', left: { logo: '<<FILL>>.svg', bg: '#15181c' }, right: { logo: '<<FILL>>.svg', bg: '#ffffff' } } });
 if (look === 'fact-card') w('card.json', { theme: 'light', paragraphs: ['<<FILL: one line, **bold** the name>>'], punch: '<<FILL: what it means for you>>', media: { type: 'number', big: '<<FILL>>', what: '<<FILL: the plain line under the number>>' } });
 if (look === 'meme') w('card.json', { setup: '<<FILL: one setup line>>', labels: [], image: '<<FILL: the real photo or template file in this folder>>' });
-w('groups/README.md', 'One caption per group: <group-id>.txt (the id from facebook/GROUPS.md). Each its own opening, middle and ending (PLAYBOOK 5).\n');
+w('captions/README.md', '3 versions: v1.txt, v2.txt, v3.txt. Shadab rotates them across his groups. Each its own opening, middle and ending, no links (links go in comment.txt). PLAYBOOK 5.\n');
 if (where !== 'groups') w('profile.txt', '');
 console.log(`made ${path.relative(ROOT, dir)}: ${look}, ${angle}, ${where}. Next: fill post.json motifs, facts.json, card.json, then npm run fb:render and npm run fb:check`);
