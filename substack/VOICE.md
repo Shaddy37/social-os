@@ -12,15 +12,15 @@ First person is for his supported experience or an honestly framed editorial rec
 
 ## Learn from actual edits
 
-`LEARNING.json` records examples with status and provenance. Read the source example before using it.
+`LEARNING.json` records examples with status and provenance. Read the source example before using it. Latest direct feedback supersedes older temporary reactions.
 
 - user_written / user_edited: strongest voice evidence, with exact edits and scope.
-- mvp_approved: useful baseline, still subject to editing and testing.
+- mvp_approved: temporary baseline only while not superseded; never publication approval.
 - provisional: proposal only.
 - published: published status must have an actual URL/date; publication alone does not prove he liked every phrase.
-- rejected: preserve the reason and replacement rule, do not imitate it.
+- rejected / rejected_for_publication: preserve the reason and replacement rule, do not imitate it as an approved target.
 
-The issue 1 v2 draft is mvp_approved, not user-written or published. No user-edited newsletter corpus exists in this initial version. Say so; don't claim the OS has learned a large personal-writing corpus.
+On November 8, Shadab explicitly said he had not published the previous app tutorial because its quality was very bad. This supersedes the November 6 temporary MVP reaction for the whole article. Do not call issue 1 v2 or its visual rebuilds the current approved writing baseline. No user-edited or published newsletter corpus has been supplied. The new Sunday reference-first graphics article is a proposal awaiting his wording review, not new gold merely because it was generated.
 
 ## Small demonstrations, not borrowed catchphrases
 
@@ -30,11 +30,14 @@ This better line demonstrates the intended specificity; it is an editorial examp
 
 Do not transplant Ruben Hassid's taglines, one-word titles or "For Dummies", or Charlie Hills' recognizable headline framing. Learn from structure and reader clarity, not their identity.
 
+For a reference-first design article, show the reference-to-own-work decision and the actual rejected/later exports. Label proposal, approved design and verified publication separately. Explain what the reader brings, does and checks. One continuous case beats an inventory of OS features. A rendering source, attractive image or mechanical pass is not evidence of a live account run, accurate instructions or user approval.
+
 ## Editing passes
 
-1. Factual: each external or personal claim has applicable support.
+1. Factual: each external or personal claim has applicable support; primary documentation resolves contradictory review summaries.
 2. Voice: remove generic warm-ups, slogans, mirrored sentence patterns and overdone fragments; compare against actual approved edits.
-3. Reader: explain what to do, what to expect and what can go wrong.
-4. Ending: one specific action or answerable question from the piece; compare recent endings, no repeated stock ask.
+3. Reader: explain what to do, what to expect and what can go wrong. Make prompts executable with clear inputs and keep/revise criteria.
+4. Assets: inspect the actual export and its captions. Recheck copy independently from visual approval. Preserve attribution and before/later status; never imply a controlled comparison when copy also changed.
+5. Ending: one specific action or answerable question from the piece; compare recent endings, no repeated stock ask.
 
 Preserve facts in literal quotes/code when necessary; flag banned-language hits for an editor rather than silently falsifying a quote. No long or medium dashes in authored prose. Do not sell AI-detector scores as proof of human writing. Shadab reviews final wording; no one else certifies his voice for him.
