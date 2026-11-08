@@ -1,15 +1,20 @@
 # Reels playbook: every agent reads this before any reel (AGENTS.md law 28)
 
+## 0. The two kinds of reel (Shadab, Nov 8, 12:16)
+"when we are delivering information we should make voiceover ... text only topics will be humor based ... memes, humor, or fun things ... there should be some objects or graphics ... laptop, screen, Claude Code UI, a hoodie ... a voiceover for these reels will make them very bad ... it should really pay off."
+- **Information = voiceover. Always.** News, explainers, stats, prices, how-tos, scams, launches. If the reel teaches or reports something, it gets the Puck voice (section 2). No information reel is ever text-only again.
+- **Text-only = a meme.** Humor a developer or AI user gets in 2 seconds, built from real-looking objects (laptop, screen, Claude Code UI, keyboard keycap, sticky note, hoodie, rubber duck, cardboard box, phone), a meme format (section 6), and a payoff at the end. No voice, no facts dump. Shadab adds Instagram music.
+- Never chai or any local object or word. The audience is the world.
+
 ## 1. Why reels and the daily mix
 - Reels reach non-followers. Carousels and singles go to followers first (Shadab, Nov 8, 09:41). With a small account, reels are the growth lane.
-- **Daily (Shadab, Nov 8, 10:31): 5 reels = 2 text-only + 3 voiceover, plus 1 carousel + 2 singles.** This replaces the rhythm in `instagram/PLAYBOOK.md` section 6.
-- Never two reels of the same format back to back. Alternate light (white) and dark (navy) through the day.
-- Topics: about 7 in 10 = AI tools, AI news and a do-today step (explainers, news, stats); about 3 in 10 = the builder's life (lock screen, terminal humor). The world is the audience: never Pakistan, desi or local words.
+- Daily (Shadab, Nov 8, 10:31): at least 5 reels, plus 1 carousel + 2 singles. The Nov 9 set was 5 voiceover + 3 memes. Never two reels of the same format back to back, alternate light (white) and dark (navy).
+- Topics: information reels = AI tools, AI news, prices, safety, a do-today step. Memes = the life of someone who builds with AI (agents, prompts, tests, permissions, usage limits). Check `instagram/USED.md` for both.
 
 ## 2. The voice (never changes)
 Shadab, Nov 8, 10:31: "please use the exact same voiceover ... always, because it will make me look consistent."
 - Model: Gemini 3.8 Flash TTS (Brain's default speech model). Voice: **Puck**. Never another voice, model or vendor.
-- The prompt, word for word, with only the Transcript changed:
+- The prompt, word for word, with only the Transcript changed. One extra sentence is allowed at the end of the Director's Notes only for pronunciation ("Say METR like the word meter") or "Read every line, in order, without skipping any":
 
 ```
 Voice: Puck
@@ -21,47 +26,52 @@ Transcript:
 <last line>
 ```
 
-- Who makes it: Brain (ClickUp Brain). An agent writes the script to `library/<date>/<slug>_script.txt` and asks Shadab to have Brain make the voice. The file goes in `work/audio/`.
-- Script rules: one idea per line, lines split with `[medium pause]` (that is what `timing.py` cuts on), `[short pause]` inside a line. About 2.3 to 2.6 spoken words a second. Numbers written as words in the transcript ("forty-eight point five percent"), shown as digits on screen. Plain words, real contractions, no "It's not X, it's Y", no "What do you think?".
-- Shape: hook line first (a problem, a number or a question), the meat, one do-today step or an honest twist, last line = save, send or a real question.
+- Who makes it: Brain. An agent writes the script to `library/<date>/<slug>_script.txt` and asks Shadab to have Brain make the voice. The file goes in `work/audio/`.
+- **Always transcribe the take before using it** (Brain: transcription with tenth-second timestamps). TTS sometimes skips lines (Nov 8: the plans take dropped the whole Ultra part) or mispronounces names (METR). Fix and re-record before building.
+- Script rules: one idea per line, lines split with `[medium pause]`, `[short pause]` inside a line. Numbers written as words in the transcript, digits on screen. Plain words, contractions, no "It's not X, it's Y", no "What do you think?". Hook first, last line = save, send or a real question.
 
 ## 3. Length
-- **Voiceover reels: 45 to 60 seconds** (Nov 8: "the voiceover are great as long they you made them long"). check.py allows 40 to 65.
-- **Text-only reels: sized to the topic, 12 to 25 seconds** (check.py allows 10 to 35). Shadab adds Instagram music on these.
+- **Voiceover reels: 40 to 60 seconds** (Nov 8: "as long as you made them long they are looking great"). check.py allows 40 to 65.
+- **Memes: 12 to 18 seconds.** Setup, escalation, payoff, one end line. check.py allows 10 to 35.
 - The hook is readable in the first 0.5 seconds. The first frame is never blank.
 
 ## 4. The look: clean (Shadab, Nov 8, 10:56)
-"remove that [progress line] ... the BG it is basically dotted, make it clean ... the captions ... clean and minimal, not this gradient look ... too much bubbling, screen shaking, remove that ... make them barely minimum."
-- Canvas: plain white `#FFFFFF` (light) or plain navy `#0B1220` (dark). No dot grid, no faded background logos, no progress bar.
-- Motion: soft fade-up entrances only (`pop()` in fx.py: scale 0.94 to 1, no bounce). No confetti, no screen shake, no zoom punches. A scene change is a quick dip to the background colour (`wipe()`, 0.5s).
-- Type: Inter Tight 800 for headlines, Inter for labels, JetBrains Mono only inside terminals. ONE gradient phrase per scene (light `#6D28D9 > #C026D3 > #EA580C`, dark `#A78BFA > #E879F9 > #FB923C`).
-- **The visual tells the topic through its own tool** (`brand/LEARNED.md`, Nov 8): a diagram for how MCP works, a terminal for git, a lock screen for notifications, bars for a race, a calendar page for a date, keycaps for copy-paste. Never a headline over a grid of cards.
-- **A new picture every 2 to 4 seconds, timed to the word that names it.** The voice says "GitHub", the GitHub card appears.
-- Real logos only from `brand/assets/logos/` (law 11). No file? A neutral monogram tile ("V", "SC", "WWW"). Never draw a vendor logo, never generate a face.
-- `@shadabdoai` footer at y 1565, small grey.
+- Plain white `#FFFFFF` or plain navy `#0B1220`. No dot grid, no faded background logos, no progress bar.
+- Soft fade-up entrances only (`pop()`), no confetti, no shake, no zoom punches. Scene change = `wipe()` (a quick dip to the background colour).
+- Inter Tight 800 headlines, Inter labels, JetBrains Mono only in terminals and code UIs. ONE gradient phrase per scene.
+- **The visual tells the topic through its own tool**: a usage screen for plans, a dashboard for agents, a phone call for a scam, a terminal for code.
+- A new picture every 2 to 4 seconds, timed to the word that names it.
+- Real logos only from `brand/assets/logos/` (law 11). No file: a neutral monogram tile. Never draw a vendor logo, never generate a face.
+- `@shadabdoai` footer at y 1565.
 
-## 5. Safe zones (1080x1920, 30 fps)
-- Keep everything between y 250 and y 1480, x 60 to 1020. Instagram covers the top bar, the bottom caption and the right-side buttons (x 960+, from y 1100).
-- Captions on video sit at y 1345 to 1385. Nothing important under them.
+## 5. Layout: zero alignment problems (Shadab, Nov 8, 12:16: "Never ever repeat alignment issue again")
+- **Build every card with the kit:** `c = card(w, h)`, add content with `put(c, sprite, x, y, anchor)`, then `lift(c)` for the shadow LAST. Never paste content into a shadowed sprite (that is what pushed labels off the cards on Nov 8). `put()` refuses anything closer than 24px to the card edge.
+- Text that might be long goes through `fit(sprite, maxw)`.
+- **No stickers, stamps, badges or bubbles hanging over a card edge, no rotated labels on borders.** Things are fully inside a card (24px in) or fully outside it (24px gap). Bubbles never cross a phone or laptop edge: move or shrink the device first.
+- Safe area: x 48 to 1032, y 200 to 1600. Content stays above y 1300 when captions run (captions live at y 1345 to 1430).
+- Intentional layering (a duck sitting inside a box) is built as ONE object with `Image.paste`, back part, then the thing, then the front part.
+- **The judge:** `REELS_AUDIT=1 python <reel>.py audit` must print `LAYOUT PASS` before any render. It finds partial overlaps on screen, anything outside the safe area, and anything spilling out of a card. Do exactly each FIX.
 
-## 6. Captions on the video (voiceover reels)
-- The approved style (Nov 8): plain text, 3 to 4 words at a time (max 20 characters), Inter Tight 800, 68 to 72 px. Light: ink `#0A0A0A` with the spoken word in `#6D28D9`. Dark: `#EEF2F9` with the spoken word in `#FB923C`. `Captions` in eng.py does this. No pills, no gradient boxes.
-- Join names that must not split with `_` in the line list (`VS_Code`, `Claude_Code`, `Inkling_2_Small`).
-- Hide captions on the end card when the end card says the same line.
+## 6. Memes (text-only)
+- One joke, one object world, one payoff. The viewer gets the setup in 2 seconds and the payoff makes them send it.
+- Formats that work: then vs now ("2019: / 2026:"), "When X says Y" then the reveal, escalation (each step worse, then the disaster), "Me, 1 second later:", "Meanwhile, the duck:". Recreate famous meme formats with our own objects and words; never paste a copyrighted meme image or a real person.
+- Objects: draw them with the kit (`laptop()`, `keycap()`, `sticky()`, Claude Code UI screens) or use cut-out props from Brain (generated objects with transparent backgrounds, never faces or logos), saved in `work/props/` with their ClickUp link in the library README.
+- Meme text sits at the top like a meme caption (Inter Tight 800, one gradient phrase). No captions track, no voice.
+- Sound: soft clicks, ticks, squeaks, a thud on the payoff, mastered to -24 LUFS so the music Shadab adds stays on top.
 
-## 7. Facts
-- Every number on screen has a source checked the same day (law 1). A small "Source: X" line on screen and the full source in the caption. AI news only from the company's own post plus one trusted outlet.
-- Honesty earns trust: say when numbers count different things (the 1M users reel), say who can really use a release ("approved security teams only"). Never claim "fastest ever" if something beat it (Threads did).
-- Joke numbers only inside obvious jokes ("Total stars: 3").
+## 7. Captions on the video (voiceover reels)
+- Plain text, 3 to 4 words at a time (max 20 characters), Inter Tight 800, 68 to 72 px. Light: ink with the spoken word in `#6D28D9`. Dark: `#EEF2F9` with the spoken word in `#FB923C`. `Captions` in eng.py. Join names with `_` (`Claude_Code`). Hide on the end card.
 
-## 8. Sound
-- Voiceover reels: the voice on top, one quiet instrumental bed (gain about 0.12), light whooshes and pops on scene changes. Master to -16 LUFS (`master.py ... vo`). Tell Shadab: Instagram music at about 10% if he adds any.
-- Text-only reels: soft clicks, ticks and chimes only, mastered to -24 LUFS (`master.py ... text`), so the Instagram music he adds stays on top.
-- New beds come from Brain (Lyria 3 Clip, instrumental, "room in the mids for a voiceover"). Reuse the two approved beds until he asks for new ones.
+## 8. Facts
+- Every number on screen has a source checked the same day (law 1), a small "Source: X" on screen and the full source in the caption. Say when numbers are estimates or self-reported. Crime stories say "prosecutors say" and "charged", never "guilty".
+- Joke numbers only inside obvious memes.
 
-## 9. The post caption
-- Same rules as `instagram/PLAYBOOK.md` section 5: line 1 under 125 characters with the search keywords and the hook, the body names everything in the reel, one context line, a save, send or question line, 3 to 5 specific hashtags, blank lines carry U+2800. One alt-text sentence per reel.
-- `check.py` fails a caption with a long or medium dash, banned words, more than 5 hashtags, or a line 1 over 125 characters.
+## 9. Sound
+- Voiceover reels: Puck on top, a quiet instrumental bed (gain about 0.12), light whooshes and pops. `master.py ... vo` (-16 LUFS).
+- Memes: `master.py ... text` (-24 LUFS).
 
-## 10. Delivery
-The final MP4 + the caption .txt + the alt text, on his posting task. He posts. Agents never post (law 12).
+## 10. The post caption
+- `instagram/PLAYBOOK.md` section 5 rules: line 1 under 125 characters with the search keywords and the hook, the body names everything, a save, send, tag or question line, 3 to 5 hashtags, blank lines carry U+2800. One alt-text sentence per reel. `check.py` judges it.
+
+## 11. Delivery
+The final MP4 + the caption .txt + the alt text. He posts. Agents never post (law 12).

@@ -121,6 +121,7 @@ def rrect(w, h, r, fill, outline=None, ow=0, ss=2):
     return im.resize((w, h), Image.LANCZOS)
 
 def shadowed(sp, blur=28, alpha=0.13, dy=14, spread=0):
+    """Adds a soft shadow AND padding around sp. Never paste content into the result: use fx.card + fx.lift."""
     pad = blur * 2 + abs(dy)
     out = Image.new('RGBA', (sp.width + pad * 2, sp.height + pad * 2), (0, 0, 0, 0))
     sh = Image.new('RGBA', out.size, (0, 0, 0, 0))
@@ -165,6 +166,7 @@ def fade(sp, a):
     if a >= 0.999: return sp
     sp = sp.copy(); sp.putalpha(sp.getchannel('A').point(lambda v: int(v * a))); return sp
 
+AUDIT = None   # list while an alignment audit runs (see audit())
 def place(fr, sp, x, y, a=1.0, s=1.0, anchor='c', rot=0.0):
     if a <= 0.004 or sp is None: return
     if abs(s - 1.0) > 0.002:
@@ -180,6 +182,13 @@ def place(fr, sp, x, y, a=1.0, s=1.0, anchor='c', rot=0.0):
     elif anchor == 'cb': px, py = x - sp.width / 2, y - sp.height
     else: px, py = x, y
     px, py = int(round(px)), int(round(py))
+    if AUDIT is not None and fr.size == (W, H) and a > 0.5 and not (sp.width >= W * 0.9 and sp.height >= H * 0.5):
+        bb = sp.getchannel('A').point(lambda v: 255 if v > 100 else 0).getbbox()
+        if bb:
+            import sys as _s
+            f = _s._getframe(1); ln = f.f_lineno; fn = f.f_code.co_name
+            if fn in ('draw',) or f.f_code.co_filename.endswith(('eng.py', 'fx.py')): f2 = f.f_back; ln, fn = (f2.f_lineno, f2.f_code.co_name) if f2 else (ln, fn)
+            AUDIT.append((px + bb[0], py + bb[1], px + bb[2], py + bb[3], f'{fn}:{ln}'))
     sx0, sy0 = max(0, -px), max(0, -py)
     dx0, dy0 = max(0, px), max(0, py)
     w = min(sp.width - sx0, fr.width - dx0); h = min(sp.height - sy0, fr.height - dy0)
@@ -346,3 +355,79 @@ class Captions:
                 p = prog(t, st - 0.03, 0.14)
                 place(fr, self.sprite(ci, wi), x, y + (1 - eo3(p)) * 18, a * eo3(p), 0.9 + 0.1 * eback(p))
                 return
+
+# in-card check: while auditing (REELS_AUDIT=1), every sprite a reel script pastes INTO a card must sit fully inside that
+# card's solid area (or fully outside it). Catches labels hanging off a card edge, text wider than its box, badges on borders.
+# Intentional layering (a duck inside a box) uses Image.paste, which this check does not watch.
+CARD_ISSUES = []
+if os.environ.get('REELS_AUDIT'):
+    _orig_ac = Image.Image.alpha_composite
+    def _ac(self, im, dest=(0, 0), source=(0, 0)):
+        import sys as _s
+        f = _s._getframe(1); fn = f.f_code.co_filename
+        if not fn.endswith(('eng.py', 'fx.py')) and self.mode == 'RGBA' and im.mode == 'RGBA':
+            D = self.getchannel('A').point(lambda v: 255 if v > 200 else 0).getbbox()
+            S = im.getchannel('A').point(lambda v: 255 if v > 100 else 0).getbbox()
+            if D and S:
+                dx, dy = (dest if len(dest) == 2 else dest[:2])
+                S = (S[0] + dx, S[1] + dy, S[2] + dx, S[3] + dy)
+                ix = min(S[2], D[2]) - max(S[0], D[0]); iy = min(S[3], D[3]) - max(S[1], D[1])
+                inside = S[0] >= D[0] - 3 and S[1] >= D[1] - 3 and S[2] <= D[2] + 3 and S[3] <= D[3] + 3
+                sw_, sh_, dw_, dh_ = S[2] - S[0], S[3] - S[1], D[2] - D[0], D[3] - D[1]
+                near = min(S[0] - D[0], S[1] - D[1], D[2] - S[2], D[3] - S[3]) < 12
+                fill_like = sw_ >= 0.8 * dw_ or sh_ >= 0.8 * dh_
+                if ix > 4 and iy > 4 and sw_ * sh_ < dw_ * dh_ and (not inside or (near and not fill_like)):
+                    CARD_ISSUES.append(f'{f.f_code.co_name}:{f.f_lineno}')
+        return _orig_ac(self, im, dest, source)
+    Image.Image.alpha_composite = _ac
+
+# ---------- alignment audit (Shadab, Nov 8: "Never ever repeat alignment issue again") ----------
+def _boxes(draw, t):
+    global AUDIT
+    AUDIT = []
+    try: draw(t)
+    finally: res, AUDIT = AUDIT, None
+    return res
+
+def audit(draw, dur, step=0.2, min_area=1800, safe=(48, 1032), persist=3, skip=()):
+    """Run with REELS_AUDIT=1:  python <reel>.py audit
+    Renders the reel every `step` seconds and FAILS on:
+    1. PARTIAL OVERLAP: two things on screen cut into each other (a label half outside its card, a sticker over a card edge,
+       a bubble across a phone edge). Fully inside another thing is fine, fully apart is fine.
+    2. OUTSIDE SAFE AREA: anything past x 48 or x 1032, or above y 200 / below y 1600.
+    3. IN-CARD SPILL: something pasted into a card that hangs over or touches its edge.
+    Only on-screen problems that last `persist` samples in a row count (slide-ins and fades may pass through).
+    skip = caller tags like 's1:88' allowed to overlap on purpose (only with Shadab's yes)."""
+    hits = {}
+    n = int(dur / step)
+    for i in range(n):
+        t = round(i * step, 3); bx = [b for b in _boxes(draw, t) if (b[2] - b[0]) * (b[3] - b[1]) >= min_area]
+        seen = set()
+        for j, A_ in enumerate(bx):
+            if A_[0] < safe[0] or A_[2] > safe[1] or A_[1] < 200 or A_[3] > 1600:
+                seen.add(('SAFE', A_[4], ''))
+            for B_ in bx[j + 1:]:
+                ix = min(A_[2], B_[2]) - max(A_[0], B_[0]); iy = min(A_[3], B_[3]) - max(A_[1], B_[1])
+                if ix <= 6 or iy <= 6: continue
+                ain = A_[0] >= B_[0] - 3 and A_[1] >= B_[1] - 3 and A_[2] <= B_[2] + 3 and A_[3] <= B_[3] + 3
+                bin_ = B_[0] >= A_[0] - 3 and B_[1] >= A_[1] - 3 and B_[2] <= A_[2] + 3 and B_[3] <= A_[3] + 3
+                if ain or bin_: continue
+                k = tuple(sorted((A_[4], B_[4])))
+                if k[0] in skip or k[1] in skip: continue
+                seen.add(('OVERLAP',) + k)
+        for k in seen: hits.setdefault(k, []).append(t)
+    fails = []
+    for k, ts in hits.items():
+        run, best, prev = 1, 1, None
+        for x in ts:
+            run = run + 1 if prev is not None and abs(x - prev - step) < 1e-6 else 1; best = max(best, run); prev = x
+        if best >= persist: fails.append((ts[0], k, ts[-1]))
+    for tag in sorted(set(CARD_ISSUES)):
+        fails.append((0.0, ('CARD', tag, ''), 0.0))
+    for t0, k, t1 in sorted(fails):
+        if k[0] == 'CARD': print(f'FIX {k[1]}: something pasted into a card hangs over its edge or touches it. Keep 24px inside, or move it outside'); continue
+        if k[0] == 'SAFE': print(f'FIX {t0:.1f}s to {t1:.1f}s: {k[1]} goes outside the safe area')
+        else: print(f'FIX {t0:.1f}s to {t1:.1f}s: {k[1]} and {k[2]} cut into each other. Move one fully inside or fully outside the other (24px gap)')
+    if not os.environ.get('REELS_AUDIT'): print('NOTE: run with REELS_AUDIT=1 so the in-card check runs too')
+    print('LAYOUT PASS: nothing overlaps, nothing outside the safe area' if not fails else f'LAYOUT FAIL: {len(fails)} problems')
+    return not fails
