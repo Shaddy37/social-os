@@ -1,0 +1,19 @@
+gstack by Garry Tan: Y Combinator's CEO open-sourced his Claude Code setup, 140,730 GitHub stars.
+⠀
+gstack turns Claude Code into a virtual engineering team. Every role is a slash command, all Markdown, free, MIT license.
+⠀
+Start with these 4 (from the README):
+1. /office-hours: six forcing questions, then a design doc
+2. /review: finds bugs that pass CI but break in production
+3. /qa: opens a real browser, reproduces bugs, fixes them
+4. /ship: runs tests, review and opens the PR
+⠀
+His own GitHub: 772 contributions in 2013, 1,237 in early 2026.
+⠀
+It runs on Claude Code (full support), plus Codex, OpenCode and Hermes (experimental). Install takes about 30 seconds.
+⠀
+Repo: github.com/garrytan/gstack (stars read Nov 8, 2026)
+⠀
+Follow @shadabdoai for one AI tool update a day.
+⠀
+#claudecode #gstack #aicoding #opensource
