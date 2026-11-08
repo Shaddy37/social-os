@@ -8,7 +8,9 @@
 
 ## 1. Why reels and the daily mix
 - Reels reach non-followers. Carousels and singles go to followers first (Shadab, Nov 8, 09:41). With a small account, reels are the growth lane.
-- Daily (Shadab, Nov 8, 10:31): at least 5 reels, plus 1 carousel + 2 singles. The Nov 9 set was 5 voiceover + 3 memes. Never two reels of the same format back to back, alternate light (white) and dark (navy).
+- Daily (Shadab, Nov 8, 10:31): at least 5 reels, plus 1 carousel + 2 singles. The Nov 9 set was 5 voiceover + 3 memes. Never two reels of the same format back to back.
+- **One reel every day is F11, the kinetic explainer** (Shadab, Nov 8, 19:06: "this style we will make once a day"). Section 12.
+- **Theme: light by default** (Shadab, Nov 8, 18:43: "default theme will be light until i ever say it"). Dark only when he asks for it.
 - Topics: information reels = AI tools, AI news, prices, safety, a do-today step. Memes = the life of someone who builds with AI (agents, prompts, tests, permissions, usage limits). Check `instagram/USED.md` for both.
 
 ## 2. The voice (never changes)
@@ -36,12 +38,12 @@ Transcript:
 - The hook is readable in the first 0.5 seconds. The first frame is never blank.
 
 ## 4. The look: clean (Shadab, Nov 8, 10:56)
-- Plain white `#FFFFFF` or plain navy `#0B1220`. No dot grid, no faded background logos, no progress bar.
+- Plain white `#FFFFFF` or plain navy `#0B1220`. No dot grid, no faded background logos, no progress bar. (F11 has its own look: section 12.)
 - Soft fade-up entrances only (`pop()`), no confetti, no shake, no zoom punches. Scene change = `wipe()` (a quick dip to the background colour).
 - Inter Tight 800 headlines, Inter labels, JetBrains Mono only in terminals and code UIs. ONE gradient phrase per scene.
 - **The visual tells the topic through its own tool**: a usage screen for plans, a dashboard for agents, a phone call for a scam, a terminal for code.
 - A new picture every 2 to 4 seconds, timed to the word that names it.
-- Real logos only from `brand/assets/logos/` (law 11). No file: a neutral monogram tile. Never draw a vendor logo, never generate a face.
+- Real logos only from `brand/assets/logos/` (law 11). No file: ask Shadab for it (section 12). Never draw a vendor logo, never generate a face.
 - `@shadabdoai` footer at y 1565.
 
 ## 5. Layout: zero alignment problems (Shadab, Nov 8, 12:16: "Never ever repeat alignment issue again")
@@ -67,7 +69,7 @@ Transcript:
 - Sound: soft clicks, ticks, squeaks, a thud on the payoff, mastered to -24 LUFS so the music Shadab adds stays on top.
 
 ## 7. Captions on the video (voiceover reels)
-- Plain text, 3 to 4 words at a time (max 20 characters), Inter Tight 800, 68 to 72 px. Light: ink with the spoken word in `#6D28D9`. Dark: `#EEF2F9` with the spoken word in `#FB923C`. `Captions` in eng.py. Join names with `_` (`Claude_Code`). Hide on the end card.
+- Plain text, 3 to 4 words at a time (max 20 characters), Inter Tight 800, 68 to 72 px. Light: ink with the spoken word in `#6D28D9`. Dark: `#EEF2F9` with the spoken word in `#FB923C`. `Captions` in eng.py. Join names with `_` (`Claude_Code`). Hide on the end card. (F11 uses kinetic captions instead: section 12.)
 
 ## 8. Facts
 - Every number on screen has a source checked the same day (law 1), a small "Source: X" on screen and the full source in the caption. Say when numbers are estimates or self-reported. Crime stories say "prosecutors say" and "charged", never "guilty".
@@ -82,3 +84,18 @@ Transcript:
 
 ## 11. Delivery
 The final MP4 + the caption .txt + the alt text. He posts. Agents never post (law 12).
+
+## 12. F11, the kinetic explainer (Shadab, Nov 8, 18:10 to 19:06)
+His words, 19:06: "holy cow this was amazing ... from now on you will plan the reel then if you cant find any logo or anything any assets then you will aske me i will provide you ... this style we will make once a day". Engine and steps: `kinetic/README.md`. Gold: `library/2026-11-08/gstack_kinetic/`.
+- **Where it comes from:** 3 reference reels he sent (InsiderForce: 3 Claude Code skills, 3 MCPs, GStack), studied frame by frame: centred kinetic text, a new picture every 2 to 4 s, real UI cards and real logos, big starbursts in the corners, a quiet lo-fi bed with whooshes and clicks.
+- **Plan first, then ask.** Before building: a beat sheet with every scene, its seconds, its picture, the exact asset file and where it comes from. Any asset you cannot get (a logo, a photo, a screenshot, a chart): **STOP and ask Shadab with a list**, he provides it. Never a stand-in logo, a generated face, a placeholder avatar or a drawn vendor mark.
+- **Real assets only, and verified.** Logos from `brand/assets/logos/` or the vendor's own repo or press kit. A person's photo from their own verified account (check the account id; Nov 8: a guessed avatar URL pulled the wrong person). Charts and screenshots from the source itself. Every number read the same day, with the date on screen or in the caption.
+- **Theme:** light by default, `#F6F6F3` with a soft white centre. Dark only when he asks (the Claude Code cloud reel is the dark sibling).
+- **Corner stars:** the topic's own logo (the Claude logo for Claude topics; Nov 8: "the corners stars should be claudes logos"), 560 px, half off the frame, slowly turning, switching corners every scene. Never a generic starburst.
+- **Background:** a faint + grid only behind the hub or diagram scene. This is the one exception to section 4.
+- **Kinetic captions** (they replace section 7): every word appears when it is spoken, rising 26 px out of a 9 px blur over 0.24 s, grey then ink. Each group: a small line (54 px), a big line (78 to 100 px), optionally ONE black pill line with white text for the punch phrase. ONE gradient phrase per group. Words are timed from the tenth-second transcript plus the pauses (`word@time` anchors).
+- **Layout:** pictures y 260 to 1100, captions y 1150 to 1570, watermark aifloxium.online at y 1705 in `#E6E6EA`. The judge (`node instagram/reels/kinetic/shot.cjs <folder> audit`) checks every 0.2 s: inside the frame, no overlaps between cards, labels, props and captions, no clipped text inside cards. It must print LAYOUT PASS; the only allowed flag is a planned fly-in transition.
+- **Motion:** cards rise in with an ease-out, tiles pop with a soft spring, a photo flies into the next card (Garry's photo became the repo owner avatar), counters count up, terminal commands type. No shake, no zoom punch.
+- **Voice:** section 2, word for word. (The first two F11 takes on Nov 8 used a custom note; from now on, the fixed note.)
+- **Sound:** a fresh instrumental bed per reel (Brain, Eleven Music, about 60 s, lo-fi electronic, 86 to 92 BPM, intensity 3/10) at gain 0.12, a whoosh per scene, pops per card, clicks per typed command, a chime on the hero number. `master.py ... vo`, then `check.py ... vo`.
+- **QA:** after the render, Brain watches the MP4 (video analysis) for caption sync, cut-off text, glitches and music level.

@@ -2,6 +2,24 @@
 
 Every entry: date and time, his words, the rule, where the rule now lives.
 
+## Nov 8, 19:06: the kinetic style is gold, once a day; plan first and ask for missing assets
+- His words: "holy cow this was amazing now this is great thing i just saw here is the thing from now on you will plan the reel then if you cant find any logo or anything any assets then you will aske me i will provide you this will make it more better and add this style to reel section this style we will make once a day".
+- Approved: the gstack kinetic reel (light, 58 s): Garry Tan's real photo + YC logo, the live repo card (140,730 stars), role cards flipping to slash commands, a terminal typing the README's 4 starter commands, his real 2013 vs 2026 contribution graphs, host cards, the install command.
+- Rules: F11 is a daily format. Every reel is planned as a beat sheet with every asset and its source first; anything missing = ask Shadab, never a stand-in.
+- Lives in: PLAYBOOK 1 and 12, FORMATS F11, `kinetic/` (engine + steps), `.agent/workflows/reel.md` step 4, `library/2026-11-08/gstack_kinetic/`.
+
+## Nov 8, 18:43: light is the default theme; real assets; the topic's logo in the corners
+- His words: "use light theme keep the dark theme but default theme will be light until i ever say it second use real assets the corners stars should be claudes logos as we are talking about now ... no hallucnination nothing".
+- What happened: the first kinetic reel (Claude Code cloud) was dark with gradient starbursts and generated 3D props. He kept dark as an option and asked for light, real assets and Claude logos in the corners.
+- Mistakes caught while collecting real assets: a guessed GitHub avatar URL pulled the wrong person (fixed by checking the account id with user search); the Hermes org avatar came back as GitHub's grey placeholder (not used, the tile shows the text "Nous").
+- Rules: light by default, dark only on request. Logos, photos, charts and numbers come from the real source and are verified. Corner stars = the topic's own logo.
+- Lives in: PLAYBOOK 1 and 12.
+
+## Nov 8, 18:10: study the reference reels before building
+- His words: "read them, understand them very, very carefully. How each frame work, how each animations work, the caption styles ... coloring and styling should be according to my Theme ... real assets".
+- What we learned from the 3 InsiderForce reels: words reveal one at a time as they are spoken (grey to solid, rising out of a blur), a small line plus a big punch line plus sometimes a pill, a hub diagram that zooms into each item, real UI cards (GitHub cards, X profile cards, phone mockups), big corner starbursts, a quiet lo-fi bed with whooshes and clicks, a picture every 1.5 to 3 s.
+- Lives in: PLAYBOOK 12, `kinetic/`.
+
 ## Nov 8, 12:44: a meme needs context in 1 second and a payoff you can see
 - His words: "only thrid one was good me approving claude code without readin what the hell was other 2 no context nothing one of wrost things i have ever scene cmon man what was this"
 - Approved: Press One ("Me approving Claude Code without reading", 16 s, light). Rejected, never post: Rubber Duck (2019 duck / 2026 Claude Code / "Tag a dev who still talks to their duck") and All Tests Pass ("When Claude says all tests pass" / "Me, opening the test file:" / "Read the diff. Every time.").
@@ -44,3 +62,4 @@ Every entry: date and time, his words, the rule, where the rule now lives.
 - A do-today step or a takeaway at the end of explainers, a send line on stat and scam reels, a vote on news reels, a tag line on memes.
 - Pictures timed to the exact word in the voice.
 - Memes: a habit everyone has, escalation in big words, a consequence you can see, a reaction as the payoff (Press One).
+- F11: the real person and the real repo on screen, the source's own words in the cards, one real chart, his face at the end.
