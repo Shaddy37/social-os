@@ -12,3 +12,4 @@
 10 · 2026-11-05 · study keeps alt text + image links, @iampascio + 4 reference accounts in data/study.json (run by Brain on GitHub)
 11 · 2026-11-05 · Instagram history pull + history study + numbered image sheets (run by Brain on GitHub)
 12 · 2026-11-08 · Facebook groups lane: facebook/, /fb, law 29, x-card engine, judge + selftest (run by Brain on GitHub)
+13 · 2026-11-08 · x-card proportions matched to the gold, replica rendered light + dark (run by Brain on GitHub)
