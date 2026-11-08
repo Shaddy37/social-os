@@ -1,0 +1,10 @@
+{
+  "slug": "_look-list-card",
+  "date": "2026-11-08",
+  "look": "list-card",
+  "angle": "knowledge",
+  "where": "groups",
+  "topics": ["claude code"],
+  "motifs": ["5 checks before your next push"],
+  "status": "look demo (mission 16): proves the list-card renders. Not a post: it repeats settings.local.json from post 1"
+}

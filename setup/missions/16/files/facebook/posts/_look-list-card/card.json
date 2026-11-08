@@ -1,0 +1,17 @@
+{
+  "theme": "light",
+  "paragraphs": [
+    "Use **Claude Code**? Do these **5 checks** before your next push."
+  ],
+  "media": {
+    "type": "list",
+    "rows": [
+      "**Open** .claude/settings.local.json in every repo",
+      "**Search** it for keys, tokens and passwords",
+      "**Change** any key you find, then delete the line",
+      "**Add** the file to your .gitignore",
+      "**Keep** secrets in variables like $DB_URL"
+    ]
+  },
+  "punch": "One saved click can leak a password. Five checks stop it."
+}
