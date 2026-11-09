@@ -1,0 +1,25 @@
+TITLE:
+AI agent harness explained: same model, up to 3x the cost
+
+DESCRIPTION:
+AI agent harness explained: why Claude Code, Codex and OpenCode can cost 3x more with the same model
+⠀
+Claude is the model. Claude Code is the harness: the loop, the tools, the context and the permissions around the model.
+⠀
+What's in the video:
+1. A model alone turns text into more text, then stops
+2. The harness builds the context, hands the model tools, runs them and feeds the results back
+3. Claude Code's docs call it a loop: gather context, take action, verify results
+4. It decides what the agent can touch: Manual asks first, Auto runs and blocks the risky actions
+5. A Shandong University study ran the same models through Claude Code, OpenCode and mini-SWE-agent on SWE-bench Verified: pass rates about the same, cost per task up to 3x apart
+6. The gap starts on the first call: 16,581 tokens of harness preamble in Claude Code, 7,025 in OpenCode, 829 in mini-SWE-agent
+⠀
+Sources: code.claude.com/docs (How Claude Code works), arXiv 2610.04433 "What Does a Harness Buy? Tokens, Mostly." and VentureBeat (Oct 2026).
+⠀
+For developers comparing AI coding agents, agentic AI tools and LLM costs.
+⠀
+Save this for the next time someone says "just use a better model".
+⠀
+#aiagents #claudecode #aicoding #llm #agenticai
+
+AI label (Altered or synthetic content): ON (AI voiceover)

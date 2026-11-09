@@ -1,0 +1,8 @@
+TITLE:
+AI agent harness explained: why the same model can cost 3x more
+
+DESCRIPTION:
+Model vs harness, explained in 55 seconds. Claude is the model, Claude Code is the harness: the loop that builds context, hands the model tools and runs them. A Shandong University study ran the same models through Claude Code, OpenCode and mini-SWE-agent: about the same pass rate, cost per task up to 3x apart. Check the harness, not only the model. Save this pin before you pick your next AI agent.
+
+LINK: https://aifloxium.online
+BOARD: AI Explained
