@@ -191,3 +191,8 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - OCR can match the wrong cell in price tables (several "$0.20" on one page): box by row + column x, then check the QA watch.
 - The flap counter is big: give the stars tile its own row (gk.css .tile.hi 100%).
 - A Puck voice under 40 s fails check.py: hold the end card to 40.2 s.
+
+## Nov 9, 2026 · gstack-light (reels 30-31)
+- Owner: reels 25/26 had small browser screenshots and small corner logos. From reel 30 every VO reel is gstack-light (instagram/reels/kinetic/GSTACK-LIGHT.md): real photos, big repo cards, typed real commands, big corner logos, links in every caption, 2 per turn, quality over quantity.
+- position:relative on a reel element (.photo, .ba) pushes it into normal flow: force position:absolute.
+- SVG logos can't be imported from outside; use the brand's GitHub org avatar PNG (api.github.com/users/<org> > avatar_url).
