@@ -1,0 +1,8 @@
+{"reel": "mirofish", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [
+ {"style": "Tech creator hook for a vertical short. Leaning in, intrigued, a grin in the voice, like spilling a secret to a friend. Punchy and quick, every word crisp, a beat of silence after the first line. Neutral international English.",
+  "text": "<inhale> Test your launch on THOUSANDS of fake people... first. <short pause> A student built this in ten days. <short pause> <gasp> A billionaire backed it within a day."},
+ {"style": "Confident, quick tech explainer with a vocal smile, like telling a friend something cool you just figured out. Brisk pace, clear and crisp, light punch on the key words. Neutral international English.",
+  "text": "It's called MiroFish. Almost eighty-five thousand GitHub stars. <short pause> You drop in a news story, a report, or your launch post. It builds a fake internet: a Twitter and a Reddit, full of AI people, each with a personality and a memory. <short pause> Then they react. They post, reply, like and repost, round after round. <chuckle> At the end, a report agent tells you what happened, and you can chat with ANY of them. <short pause> It's free and open source. You need Python, Node, an LLM key, and a free Zep /zɛp/ key. <short pause> Start under forty rounds. It burns tokens FAST. <sigh> And it's a rehearsal... not a crystal ball."},
+ {"style": "Warm, direct, friendly sign-off, slightly slower, a smile in the voice.",
+  "text": "Send this to the friend who launches without testing."}
+]}

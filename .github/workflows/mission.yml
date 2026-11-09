@@ -4,7 +4,8 @@
 # Trigger: Brain pushes jobs/mission.json, for example {"mission": "03"}. Or press Run workflow on GitHub.
 # APIFY_TOKEN is here only so a mission can READ the Apify spend (npm run spend, free). A mission never starts a paid run:
 # its proofs use the fake Apify in setup/missions/09/mock-apify.mjs. Paid runs belong to brain.yml, on Shadab's call.
-# CLICKUP_TOKEN (Nov 9) lets a mission upload free music picks to the ClickUp Music Inbox task (instagram/reels/MUSIC.md).
+# CLICKUP_TOKEN (Nov 9): upload music picks and voiceovers to the ClickUp inbox task (instagram/reels/MUSIC.md).
+# GEMINI_API_KEY (Nov 9): Gemini 3.8 TTS voiceovers from jobs/tts.json (instagram/reels/VOICE-GEMINI.md). Never commit the key.
 name: mission
 on:
   push:
@@ -23,6 +24,7 @@ jobs:
     env:
       APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
       CLICKUP_TOKEN: ${{ secrets.CLICKUP_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:
