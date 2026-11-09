@@ -196,3 +196,9 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - Owner: reels 25/26 had small browser screenshots and small corner logos. From reel 30 every VO reel is gstack-light (instagram/reels/kinetic/GSTACK-LIGHT.md): real photos, big repo cards, typed real commands, big corner logos, links in every caption, 2 per turn, quality over quantity.
 - position:relative on a reel element (.photo, .ba) pushes it into normal flow: force position:absolute.
 - SVG logos can't be imported from outside; use the brand's GitHub org avatar PNG (api.github.com/users/<org> > avatar_url).
+
+## Nov 9, 2026 · reels 32-33
+- Owner: every reel needs a perfect thumbnail. Make a cover (1080x1920, all text and faces inside the centre 1080x1440 so the 3:4 profile grid never cuts it) and a 1000x1500 pin. Hook text huge, real assets only.
+- Gemini TTS once SPOKE the tag "<short pause>" out loud when it opened the final sentence of a body part. Transcribe every voice and cut any spoken tag before mixing; prefer putting <short pause> mid-sentence or at the start of the CTA part.
+- Org repos without a person (Vercel Labs, Lemomo): fly the org avatar into the repo card instead of a face.
+- A wall of real frames from the README cover image makes a strong frame-0 hook (check the licence: CC BY needs a credit in the caption).
