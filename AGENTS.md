@@ -169,3 +169,5 @@ He reads on his phone between builds. No essays, no tables unless he asks.
 
 ## This OS is a product (Shadab, Nov 9, 2026)
 "in future i will sell this os to peoples so everything should be in the os for each users to get this os started". Every rule, engine, template and checklist lives in this repo. Personal details live only in `brand/` (and `brand/video-brand.js` for video). New owners start at `OWNER-SETUP.md`. Reels start at `instagram/reels/START-HERE.md`; distribution at `DISTRIBUTION.md`. Never leave a step that only works in one chat or on one PC.
+
+Reels (Nov 9): every reel is made fresh with the director loop in `instagram/reels/START-HERE.md`. `instagram/reels/library/` is for study only, never a template to re-post or re-skin.

@@ -20,3 +20,4 @@
 18 · 2026-11-08 · Facebook: public image links in facebook/library/SHARE.md (3 of 3) (run by Brain on GitHub)
 19 · 2026-11-09 · Reels: Kinetic default, Classic on hold, START-HERE/STYLES/OWNER-SETUP wired, 9 assets (0 failed) (run by Brain on GitHub)
 20 · 2026-11-09 · Clean Your TV reel + assets (6, 0 failed), gstack/cloud v2, splice_cta.py, COMPONENTS.md, lessons (run by Brain on GitHub)
+21 · 2026-11-09 · Reels are made fresh every time: director loop in START-HERE, library = study only (run by Brain on GitHub)
