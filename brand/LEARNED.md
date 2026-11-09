@@ -172,3 +172,7 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - Nov 5: the judge knows his taste now: "picked" in post.json = his one design is final; the logo rule is checked (2+ card logos, 2 to 4 faded background logos); never the same layout 2 posts in a row; "spare": true posts are skipped.
 
 - Nov 5: Apify on a budget. His words: "apify is costing me too much in 2 days 1 dollars it is too much try going for less". The guard reads the real month from Apify before every paid run: $2 a month, $0.25 a run, big pulls cut to fit. Cheapest actor per job (Instagram: 12 posts a creator for about $0.003). His history pull (250 posts) is done once, never again. npm run spend shows where it went. Creators he wants to post like go in data/study.json, then npm run study. Nov 5: slides:<handle>:<codes> pulls every slide of chosen posts (7 posts = $0.019).
+
+## Nov 9, 10:29: the Charlie-style LinkedIn posts were not good
+- His words: "charlie post was not good this system needs a lot of work".
+- Rule: do not ship another Charlie-style post (the Charlie Hills OS comparison lane) as it is. Before the next one, Brain asks what was off and rebuilds that system from his answer.

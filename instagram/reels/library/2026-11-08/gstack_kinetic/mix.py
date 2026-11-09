@@ -4,7 +4,7 @@ Needs work/audio/gstack_vo.wav (Puck take) and work/audio/gstack_bed.mp3 (the be
 import sys, os
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, '..', '..', '..', 'engine'))
 from eng import *
-m = Mix(58.0)
+m = Mix(58.6)
 m.add_file(os.path.join(A, 'gstack_bed.mp3'), 0.0, 0.12, fade_out=1.6)
 m.add_file(os.path.join(A, 'gstack_vo.wav'), 0.0, 1.0)
 for t in [4.45, 9.4, 21.8, 37.8, 46.8, 52.7, 55.1]: m.add(t - 0.08, sfx_whoosh(0.36, seed=int(t * 10)), 0.20)   # scene changes

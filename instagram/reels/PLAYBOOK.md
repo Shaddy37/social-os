@@ -118,3 +118,12 @@ His words, 19:06: "holy cow this was amazing ... from now on you will plan the r
 
 ## 15. After the render
 - Every reel ships with youtube.txt, tiktok.txt and pinterest.txt next to the caption (`../../DISTRIBUTION.md`), and gets a block with one box per platform on the distribution board.
+
+## 16. Re-cut an old reel (Nov 9)
+- Wrong watermark or a banned CTA in a finished reel: never re-record the whole take. Brain records ONE new Puck line (section 2), `engine/splice_cta.py gain` reads the old bed level, `splice_cta.py splice` swaps the line in, then change the last CAPS group, the watermark (`brand.js`) and DUR, re-render, mux, master, check, and add a `V2.md` note in the reel folder.
+- Real screenshots are never blurred or retouched (Nov 9, 10:29: "do not blur").
+
+## 17. Where real assets come from (Nov 9)
+- In this order: the repo's own README images and `docs/` (raw.githubusercontent.com at a fixed commit), the vendor's blog or press kit, the person's GitHub avatar by account id (user search, never a guessed URL), the paper's own figure, badges the project shows itself. Crop only the screen, never the bezel. Every asset gets a source line.
+- Binary files go into the repo through a mission (`setup/missions/NN-run.sh` downloads them from those public URLs).
+- Pieces already built (TV frame, before/after wipe, terminal typing, settings + toggles, repo card, quote card, stat tiles): `kinetic/COMPONENTS.md`.

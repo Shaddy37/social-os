@@ -68,3 +68,15 @@ Every entry: date and time, his words, the rule, where the rule now lives.
 - 8:59 "always use shadabdoai as watermark nor aifloxium.online and cta do not use follow for one ai update daily chaneg cta for each videos try to add more real world assets with their proper structure and animations". Rule: PLAYBOOK 12 (watermark), 13 (real assets), 14 (CTA); `brand/video-brand.js`.
 - 9:23 "convert this to gstack reel style and hold this style make it a name ... make the default style for voiceovers reel the gstack". Rule: `STYLES.md` (Kinetic default, Classic on hold), PLAYBOOK 1, reel.md 2 and 8. The harness reel was rebuilt in Kinetic: `library/2026-11-10/harness_kinetic/`.
 - 9:23 "in future i will sell this os to peoples so everything should be in the os for each users to get this os started". Rule: `OWNER-SETUP.md`, `instagram/reels/START-HERE.md`, `scripts/new-reel.mjs`, personal details only in `brand/`.
+
+## Nov 9, 10:29: keep real screenshots as they are; the dark cloud reel stays; 06 to 10 are maybes
+- His words: "do not blur, dark claud keep it reel 6 to 10 add them but i may post them or not i have not decided yet maybe i post them charlie post was not good this system needs a lot of work and push all things to make the os way more better".
+- Rules: a real before or after screenshot is never blurred or edited, even with non-English text on it (the Clean Your TV before photo keeps its Hindi ad). The dark Claude Code cloud reel is kept as the dark sibling. Reels 06 to 10 sit on the board as "maybe": never schedule them, he decides.
+- Lives in: PLAYBOOK 13 and 16, `kinetic/COMPONENTS.md`, the board.
+
+## Nov 9, 10:00: Clean Your TV reel (Claude Code removes TV ads), and what QA caught
+- His words: "collect assets of real tv screens that was before and after and everything about that skill or system ... explain it ... and tell how peoplw can do it too".
+- Built from the source itself: the repo's own card.jpg (before and after photos, stats, press strip), its launcher and theme screenshots, banner, trending badge, the maker's GitHub avatar (id checked), PROMPT.md steps. Story = what happened, how it works, the numbers, then a 2-step how-to and the limits.
+- QA (video analysis) caught one glitch: the end card crossfaded two launcher screenshots and their titles blended ("Netflix" + "Prime Video"). Rule: never crossfade two screenshots that both carry text. Cut, wipe or slide.
+- Caption files: write them with Python, never with bash `$'\u2800'` (it wrote the 6 characters literally and check.py still passed). Open the .txt and look for the blank-line character before shipping.
+- Lives in: `library/2026-11-10/cleantv_kinetic/`, `kinetic/COMPONENTS.md`, START-HERE step 11.

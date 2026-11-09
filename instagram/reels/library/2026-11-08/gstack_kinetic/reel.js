@@ -1,4 +1,4 @@
-const DUR=58.0;
+const DUR=58.6;
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const prog=(t,t0,d)=>d>0?clamp((t-t0)/d):(t>=t0?1:0);
 const eo3=p=>1-Math.pow(1-p,3), eo5=p=>1-Math.pow(1-p,5);
@@ -84,7 +84,7 @@ const CAPS=[
 [47.18,50.44,[['s','It runs on Claude Code,@47.18'],['s','Codex,@48.40 OpenCode@49.24'],['m','and *Hermes.@49.75']]],
 [50.82,52.44,[['b','Free.@50.82'],['p','MIT license.@51.69']]],
 [53.05,54.68,[['s','Install takes about'],['b','*30 *seconds.']]],
-[55.31,57.09,[['s','Follow for'],['m','*one *AI *tool *update *a *day.']]]];
+[55.31,57.75,[['s','Send this to the dev'],['m','who still ships@56.35'],['m','without a *review.@57.0']]]];
 const CAPEL=document.getElementById('cap');const G=[];
 CAPS.forEach(([t0,t1,lines])=>{const grp=document.createElement('div');grp.className='grp';CAPEL.appendChild(grp);const words=[];
   lines.forEach(([cls,txt])=>{const ln=document.createElement('div');ln.className='ln '+(cls==='p'?'b':cls);grp.appendChild(ln);let host=ln;

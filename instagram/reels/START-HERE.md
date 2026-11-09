@@ -16,7 +16,7 @@ This OS is built to be sold. Everything an agent or a new owner needs to make re
 |---|---|---|
 | 1 Pick | topic that builds authority + is trending today (not only news). Check `USED.md` | owner picks or swaps |
 | 2 Facts | every number with source + date read, in `facts.md` | each on-screen number has a source line |
-| 3 Plan | beat sheet: scene, seconds, picture, exact asset file, where it comes from. **3+ real assets** (repo demo GIF, product screenshot, blog post card, study figure, verified photo, real logo) | missing asset = STOP and ask the owner with a list |
+| 3 Plan | real assets first: where to find them is in `kinetic/COMPONENTS.md`. Beat sheet: scene, seconds, picture, exact asset file, where it comes from. **3+ real assets** (repo demo GIF, product screenshot, blog post card, study figure, verified photo, real logo) | missing asset = STOP and ask the owner with a list |
 | 4 Start | `node scripts/new-reel.mjs <date> <slug>` | folder with template, engine snapshot, brand.js, face, logos |
 | 5 Voice | fixed Puck note (PLAYBOOK 2), transcript of the script. Transcribe with tenth-second timestamps. Re-record if a line drops | `work/audio/<slug>_vo.wav` + transcript |
 | 6 Build | `reel.js`: `DUR`, `SCN` (from the VO silences), pictures with `add()`, `CAPS` with `word@time`, `scenes(t)`. CTA = a line written for this reel only | |
@@ -24,7 +24,7 @@ This OS is built to be sold. Everything an agent or a new owner needs to make re
 | 8 Look | `shot.cjs <folder> prev <one time per scene>` and look at every still | corner logos never sit on a label, numbers match facts.md |
 | 9 Sound | fresh bed (`<slug>_bed.mp3`), edit `mix.py`, run it | `<slug>_mix.wav` |
 | 10 Render | `render.cjs <folder> <slug>_silent.mp4`, mux, `master.py ... vo` | |
-| 11 Check | `check.py <final.mp4> caption.txt vo`, then watch the MP4 | `PASS`, captions in sync |
+| 11 Check | `check.py <final.mp4> caption.txt vo`, then watch the MP4 (video analysis). Never crossfade two screenshots that both carry text: cut or wipe | `PASS`, captions in sync |
 | 12 Texts | caption.txt, alt.txt, youtube.txt, tiktok.txt, pinterest.txt (DISTRIBUTION.md) | same CTA in all of them |
 | 13 Ship | owner says yes. Add the block to the board, motifs + CTA to `USED.md`, a row to `RESULTS.csv` | every platform box exists |
 

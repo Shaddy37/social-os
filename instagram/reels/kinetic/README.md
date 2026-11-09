@@ -54,3 +54,6 @@ Optional: set `CHROME_PATH` to use another Chrome or Chromium.
 | `../../../brand/video-brand.js` | the owner's handle, name and face: the watermark and end card come from here |
 
 Load order inside reel.html: `brand.js`, `core_a.js`, `reel.js`, `core_b.js`, `stars.js`. Each reel keeps its own copy of the engine so an engine change never breaks an old reel.
+
+## Components
+Every card, frame and animation already built, and the reel to copy it from: `COMPONENTS.md`. Re-cutting an old reel's CTA: `../engine/splice_cta.py` (PLAYBOOK 16).
