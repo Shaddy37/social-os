@@ -69,3 +69,7 @@ CTAs used (never repeat one): "Save this so you don't forget it." / "Send this t
 
 The first 05 and 06 (chai, cold chai, clock, UPS, rusks, the diff, the limit card, Vercel analytics "1 visitor", GitHub "Merged" card) are
 retired and were never posted. The GitHub "Merged" card was never shown, so it is still free. The Vercel "1 visitor" line is now used (reel Nov 8, lock screen).
+
+### Nov 9 · MiroFish Kinetic (own voice)
+- Motifs used: real graph hook with launch post + SIMULATED REPLIES pops, seed files dropping into the real upload screen, Twitter-like / Reddit-like SIM cards filling with agents, post/reply/like/repost pills + counting round chip, rehearsal (masks) vs crystal ball (strike).
+- CTA used: "Send this to the friend who launches without testing."

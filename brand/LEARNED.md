@@ -176,3 +176,6 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 ## Nov 9, 10:29: the Charlie-style LinkedIn posts were not good
 - His words: "charlie post was not good this system needs a lot of work".
 - Rule: do not ship another Charlie-style post (the Charlie Hills OS comparison lane) as it is. Before the next one, Brain asks what was off and rebuilds that system from his answer.
+
+- Nov 9 · Own voice works: a phone memo cleaned with engine/own_voice.py passed QA (voice clear over bed at 0.085). Map phrases with the probe trick before writing captions; phone takes split phrases in odd places. See instagram/reels/OWN-VOICE.md.
+- Nov 9 · One cursor, one cursorTo per frame: two calls in the same frame and the later one hides the first. Gate by time.

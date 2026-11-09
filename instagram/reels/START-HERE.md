@@ -54,3 +54,6 @@ Memes skip 5 and 9 (no voice) and use the Python engine: copy a meme from `libra
 
 ## New owner, first day
 See `../../OWNER-SETUP.md`. In short: edit `brand/video-brand.js`, put your photo at `brand/assets/face.png`, add logos to `brand/assets/logos/`, run the setup lines in `kinetic/README.md` and `README.md`, then make the demo reel: `node scripts/new-reel.mjs 2026-01-01 demo_kinetic` and run step 7.
+
+## Owner records the voice?
+Follow OWN-VOICE.md (clean, probe, caption per phrase). Example: library/2026-11-10/mirofish_kinetic.
