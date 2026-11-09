@@ -7,6 +7,8 @@ with what we did wrong and the rule that replaced it. **Never bring a rejected t
 When Shadab rejects something new: add an entry here FIRST (his words, what we did, the rule, what enforces it),
 then fix the post. If a script can catch it, add the check and a case to `scripts/selftest.mjs`.
 
+Newest lessons that are not rejections (what wins, routing, the Substack Notes rule): brand/LEARNED-2026-11-09.md.
+
 ---
 
 ### 1. Generic infographic cards (Nov 3)
@@ -108,6 +110,30 @@ then fix the post. If a script can catch it, add the check and a case to `script
 - **We did:** a TV quiz show (marquee bulbs, podiums with scores, a flip board of questions) with only a small host sticker.
 - **Rule:** a post about people (friends, memory, how AI knows you) puts a real person in front, big: his real cut-out from `profile-sticker.png`, or a real-looking photo moment (a hand holding the phone, a friend in the room). Never generate his face (law 11). When he is unsure about a style, show 3 different concepts as finished stills first, he picks one, only then build the motion.
 - **Enforced by:** design.md (3 concepts as stills before any GIF), this entry.
+
+### 18. A card floating on a grey background, with round corners and spare space (Nov 9)
+- **He said:** "make sure block cover full screen no free spacing as there is as it is showing with round corners"
+- **We did:** the LinkedIn profile mock for the OpenAI Academy post was a rounded white card with a 36 px grey margin all round, and the CTA footer sat outside the card on the grey.
+- **Rule:** a graphic fills the whole canvas edge to edge. No outer margin, no rounded outer corners, no grey strip, no empty band. A UI mock runs full-bleed (its header and rows touch every edge), and a footer or CTA is a full-width band INSIDE the frame.
+- **Enforced by:** this entry. Check all four edges of every still before showing it. (A mechanical edge check in check.mjs is not built yet.)
+
+### 19. His face and his name twice (Nov 9)
+- **He said:** "add my image in the headshot remove footer name shadabdoai for now because image already used there"
+- **We did:** a placeholder avatar in the UI and his photo plus his name in the footer.
+- **Rule:** his real face appears once per graphic. If the UI has a headshot or profile photo slot, it is his real photo (a crop of the real profile image, never generated) and the footer carries no name or handle. The big faded background logo in the banner may move (it rotates anticlockwise); a still keeps it static.
+- **Enforced by:** this entry.
+
+### 20. Copy-paste text that arrives as junk (Nov 9)
+- **He said:** "what is this gave me here is the chat in code block" (he pasted back text that read `ðŸ‘‡ â € âœ¦ Â·` where the emoji, the arrows, the stars, the dots and the blank-line characters should be).
+- **We did:** saved the copy-paste .txt files as UTF-8 with no byte-order mark. Windows opened them as ANSI and every non-ASCII character turned to junk.
+- **Rule:** every copy-paste .txt is saved UTF-8 WITH a BOM (Python `utf-8-sig`, Node `\uFEFF` first) and CRLF line endings. The LinkedIn post and the first comment are ALSO pasted into the chat inside a code block, so there is always a copy path that never touches a file encoding. Never tell him to copy from a ClickUp description or a normal chat bubble.
+- **Enforced by:** this entry. (check.mjs should fail a post .txt without the BOM: not built yet, needs a script edit.)
+
+### 21. Offering yesterday's topic or look again (Nov 9)
+- **He said:** "I already pasted what pasted yesterday, so give me a more topic. I want to post new topic on the LinkedIn." And: "visuals is important using same visuals again will not be good option it should be better".
+- **We did:** offered the pending Mon Nov 9 settings post he had already pasted on Sunday, with its dark settings-panel look.
+- **Rule:** once he says a post is pasted or posted, never offer that draft again. Ask nothing: pick a NEW topic (free official course or resource + number + named source is the pattern that wins, see brand/LEARNED-2026-11-09.md) and a NEW world (the lesson told through the topic's own tool). Check instagram/USED.md first.
+- **Enforced by:** this entry, USED.md rule 7.
 
 ### Standing dislikes (always)
 - Generic AI-slop design: glowing purple card dashboards, emoji headers, "SUPERCHARGE" copy. That is the BEFORE pane, never our style.
