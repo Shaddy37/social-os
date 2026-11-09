@@ -27,3 +27,4 @@
 25 · 2026-11-09 · Music pipe v2: picks upload to the ClickUp Music Inbox task, audio out of git (run by Brain on GitHub)
 26 · 2026-11-09 · Gemini 3.8 voice + free music for MiroFish to the ClickUp inbox (run by Brain on GitHub)
 27 · 2026-11-09 · MiroFish v3 on Gemini Puck + CC0 bed (run by Brain on GitHub)
+19 · 2026-11-09 · Facebook post 2 (claude-coffee-break) rendered, packed, public link; fb:pack finds dark renders (run by Brain on GitHub)

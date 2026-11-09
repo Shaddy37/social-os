@@ -25,7 +25,7 @@ const slug = post.slug || folder.replace(/^\d{4}-\d{2}-\d{2}-/, ''), date = post
 
 const out = path.join(LIB, 'posts', folder);
 fs.mkdirSync(out, { recursive: true });
-const img = [path.join(dir, 'out/card.png'), path.join(LIB, 'drafts', `${folder}.png`), path.join(dir, 'meme.png')].find(p => fs.existsSync(p));
+const img = [path.join(dir, 'out/card.png'), path.join(dir, 'out/card-dark.png'), path.join(LIB, 'drafts', `${folder}.png`), path.join(dir, 'meme.png')].find(p => fs.existsSync(p));
 if (img) fs.copyFileSync(img, path.join(out, 'card.png'));
 else if (post.look !== 'text-only') no('no image to pack', 'npm run fb:render -- ' + path.relative(ROOT, dir) + ' first');
 const paste = t => t.replace(/\r/g, '').replace(/\s+$/, '').split('\n').map(l => (l.trim() ? l : '\u2800')).join('\n') + '\n';
