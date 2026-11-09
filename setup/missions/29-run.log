@@ -1,0 +1,53 @@
+MISSION 29 RUN, 2026-11-09 11:25 UTC, commit 94ec468
+same    facebook/engine/render.mjs
+same    facebook/engine/check.mjs
+same    facebook/engine/pack.mjs
+
+$ python3 setup/missions/29-edit.py
+EDIT 29: DONE
+
+$ node scripts/logos.mjs --github MoonshotAI:kimi --github QwenLM:qwen
+saved kimi.png (GitHub avatar of MoonshotAI)
+saved qwen.png (GitHub avatar of QwenLM)
+
+done. Use them in slots as "logo": "<file>"
+logos: deepseek.svg, kimi.png, qwen.png
+PHOTO https://commons.wikimedia.org/wiki/Special:FilePath/Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg?width=1200 (JPEG image data, Exif standard: [TIFF image data, big-endian, direntries=4, desc)
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 2s
+
+$ node facebook/engine/selftest.mjs
+
+36 passed, 0 failed
+FB SELFTEST: ALL PASS
+
+$ npx playwright install --with-deps chromium
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.9 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.9 MiB
+Chrome Headless Shell 158.0.8127.18 (playwright chromium-headless-shell v1254) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1254
+
+$ node facebook/engine/render.mjs facebook/posts/2026-11-09-jensen-chinese-models
+rendered facebook/posts/2026-11-09-jensen-chinese-models/out/card.png (2160x2700)
+FITS
+{
+  "media_height": 912,
+  "punch_px": 104,
+  "broken_images": [],
+  "overflow": false
+}
+$ node facebook/engine/check.mjs facebook/posts/2026-11-09-jensen-chinese-models
+PASS look meme, angle newsjack, where groups
+PASS 3 caption versions, each its own
+
+READY (for Shadab's review. He posts, one group at a time.)
+
+$ node facebook/engine/pack.mjs facebook/posts/2026-11-09-jensen-chinese-models
+packed facebook/library/posts/2026-11-09-jensen-chinese-models: card.png, v1.txt, v2.txt, v3.txt, comment.txt, POST.md
+logged USED.md + RESULTS.csv (jensen-chinese-models). Numbers due 2026-11-11.
+PACKED
+LINK freeimage facebook/library/posts/2026-11-09-jensen-chinese-models/card.png https://iili.io/nbsCDDx.png
+
+MISSION 29 REPORT
+pushed: 86f04db mission 29: Facebook meme engine + post 3 (jensen-chinese-models)
