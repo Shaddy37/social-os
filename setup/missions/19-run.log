@@ -1,0 +1,39 @@
+MISSION 19 RUN, 2026-11-09 04:51 UTC, commit f50b670
+OK   instagram/reels/PLAYBOOK.md | # Reels playbook: every agent reads this before any reel (AG
+OK   instagram/reels/PLAYBOOK.md | - **One reel every day is F11, the kinetic explainer** (Shad
+OK   instagram/reels/PLAYBOOK.md | Hook first, last line = save, send or a real question.
+OK   instagram/reels/PLAYBOOK.md | watermark aifloxium.online at y 1705 in `#E6E6EA`
+OK   instagram/reels/PLAYBOOK.md | Gold: `library/2026-11-08/gstack_kinetic/`.
+OK   instagram/reels/PLAYBOOK.md | appended
+OK   .agent/workflows/reel.md | 1. Run /update. Read `instagram/reels/PLAYBOOK.md`
+OK   .agent/workflows/reel.md | **One reel every day is F11, the kinetic explainer** (light 
+OK   .agent/workflows/reel.md | F11: copy `library/2026-11-08/gstack_kinetic/`.
+OK   .agent/workflows/reel.md | Brain watches the final MP4 for caption sync and glitches.
+OK   .agent/workflows/reel.md | rows to `RESULTS.csv`.
+OK   instagram/reels/kinetic/README.md | the gold reel in `../library/2026-11-08/gstack_kinetic/`.
+OK   instagram/reels/kinetic/README.md | 5. **Build.** Copy the gold folder.
+OK   instagram/reels/kinetic/README.md | appended
+OK   instagram/reels/README.md | **Start here, in this order:** `PLAYBOOK.md` (the rules)
+OK   instagram/USED.md | inserted
+OK   instagram/reels/LEARNED.md | appended
+OK   instagram/reels/FORMATS.md | appended
+OK   AGENTS.md | appended
+OK   instagram/reels/library/2026-11-10/memes_texts/05_meme_auto_compact_platforms.txt | Tip: rules that must survive go in CLAUDE.md.
+
+#claudecode
+EDITS ok=20 miss=0
+GOT instagram/reels/library/2026-11-10/caveman_kinetic/as/cavbanner.png
+GOT instagram/reels/library/2026-11-10/caveman_kinetic/as/star.png
+GOT instagram/reels/library/2026-11-10/caveman_kinetic/as/rock.svg
+GOT instagram/reels/library/2026-11-10/caveman_kinetic/as/learn.png
+GOT instagram/reels/library/2026-11-10/caveman_kinetic/as/demo.gif
+GOT instagram/reels/library/2026-11-10/caveman_kinetic/as/julius.png
+GOT instagram/reels/library/2026-11-10/cloudflare_audit_kinetic/as/cloudflare.svg
+GOT instagram/reels/library/2026-11-10/harness_kinetic/as/fig1a.png
+GOT instagram/reels/library/2026-11-10/assets/harness_fig1a_tokens.png
+FACE from instagram/library/profile/profile-sticker.png
+PAGE OK caveman_kinetic
+PAGE OK cloudflare_audit_kinetic
+FRAMES + LEARN CROP OK
+
+MISSION 19 REPORT: assets 9 got, 0 failed
