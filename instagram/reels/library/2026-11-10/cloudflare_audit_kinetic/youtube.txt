@@ -1,0 +1,33 @@
+TITLE:
+Cloudflare's free skill turns Claude Code into a security auditor
+
+DESCRIPTION:
+Cloudflare security-audit skill: turn Claude Code or any coding agent into a security auditor (66,945 GitHub stars)
+⠀
+Cloudflare open-sourced the skill that seeded its own vulnerability discovery harness. MIT license.
+⠀
+From their blog post "Build your own vulnerability harness" (June 18, 2026): a ~450-line skill, 128 repos audited in about six weeks, 13,841 findings across 145 repos.
+⠀
+The 6 phases, from the README:
+1. Reconnaissance: map the code and its trust boundaries
+2. Hunting: isolated agents hunt for bugs
+3. Validation: a fresh agent tries to disprove every finding
+4. Structured output: findings.json
+5. Verification: new agents check every claim again
+6. Reporting: REPORT.md
+⠀
+The rule I'm stealing: the agent that checks a finding is never the agent that found it.
+⠀
+Every finding ends as confirmed, needs_validation or rejected. Run it more than once: in Cloudflare's test runs, a single run found roughly half of what repeated runs found.
+⠀
+Heads up: it wants a sandbox with networking off before it runs any of the target's code.
+⠀
+Try it today: npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit, then say "security audit this codebase".
+⠀
+Repo: github.com/cloudflare/security-audit-skill (stars read Nov 9, 2026)
+⠀
+Save this, and run it before your next launch.
+⠀
+#cybersecurity #claudecode #aiagents #opensource
+
+AI label (Altered or synthetic content): ON (AI voiceover)

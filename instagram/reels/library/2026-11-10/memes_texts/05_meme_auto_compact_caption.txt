@@ -1,0 +1,18 @@
+Me explaining my whole project to Claude Code, then auto-compact: "Hi! What are we working on today?"
+⠀
+the app has 3 services: web, api, worker
+auth is JWT, except the old admin panel
+never touch billing.ts. ever.
+deploys go through staging first
+and the tests live in /e2e, not /tests
+Context left until auto-compact: 0%
+Compacting conversation...
+"Hi! What are we working on today?"
+⠀
+Real tip: Claude Code's docs say to put the rules that must survive in CLAUDE.md, not in the chat.
+⠀
+Developer humor for anyone building with Claude Code, Codex or any AI coding agent.
+⠀
+Send this to the teammate with no CLAUDE.md.
+⠀
+#claudecode #programmerhumor #aicoding #vibecoding #developerlife
