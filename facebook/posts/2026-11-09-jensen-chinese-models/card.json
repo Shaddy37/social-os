@@ -1,7 +1,11 @@
 {
   "theme": "light",
   "setup": "US: Chinese AI models are a national security risk.",
-  "logos": ["deepseek.svg", "kimi.png", "qwen.png"],
+  "logos": [
+    "deepseek.svg",
+    "kimi.png",
+    "qwen.png"
+  ],
   "image": "jensen.jpg",
   "pos": "50% 22%",
   "punch": "JENSEN! THAT'S NOT WHAT WE MEANT BY CHINESE MODELS!!!",

@@ -28,12 +28,16 @@ if (m.type === 'split') for (const k of ['left', 'right']) m[k].logo_url = logo(
 if (m.type === 'logos') m.items_url = (m.items || []).map(logo);
 if (m.type === 'image') m.src_url = local(m.src);
 card.media = m;
+// the meme look (Nov 9): meme.html, a real photo (card.image) + real logos (card.logos), chosen by post.json look
+const post = fs.existsSync(path.join(dir, 'post.json')) ? JSON.parse(fs.readFileSync(path.join(dir, 'post.json'), 'utf8')) : {};
+const TEMPLATE = post.look === 'meme' ? 'meme.html' : 'card.html';
+if (post.look === 'meme') { if (card.image) card.image_url = local(card.image); card.logos_url = (card.logos || []).map(logo); }
 
 const { chromium } = await import('playwright');
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 2 });
 await page.addInitScript(c => { window.CARD = c; }, card);
-await page.goto(url(path.join(ROOT, 'facebook/engine/card.html')));
+await page.goto(url(path.join(ROOT, 'facebook/engine', TEMPLATE)));
 await page.waitForFunction(() => window.READY === true, null, { timeout: 20000 });
 const layout = await page.evaluate(() => window.LAYOUT);
 const out = path.join(dir, 'out');

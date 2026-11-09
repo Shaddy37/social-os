@@ -3,6 +3,11 @@
 Every agent reads this before /fb. When he says yes or no, add it here the same day: the date, his words, the rule, where it lives.
 Shared lessons (voice, faces, logos, no repeats, the world audience) stay in brand/LEARNED.md.
 
+## 2026-11-09 (16:20) · X-style cards paused, memes now, bigger topics
+- His words: "done with tweeter cards for now because your topics are not good if you gave me good content then do and make some memes and yes make meme about jensen hong the uesterday news that his gf was chinese spy so a meme set here us were afraid of chinese ai models like deepseek, kimi etc so lets make a meme in this context JENSEN! THATS NOT WHAT WE MEANT BY CHINESE MODELS!!!!!!!"
+- The rules: (1) No new x-cards until he asks again: memes are the main look. (2) Topics were too small (changelog details, a settings file). Pick news the whole AI world is already talking about (a CEO, a scandal, a price war, a model everyone uses), then the joke. (3) A meme = a real photo (free license, credited on the image) + one setup line + his punchline, his words when he gives them. (4) Real people: only what reputable outlets report, "alleged" stays alleged, never a private person's face.
+- Enforced: engine/meme.html + render.mjs (the meme look), post 3 jensen-chinese-models, /fb picks memes first.
+
 ## 2026-11-08 (17:48) · Post 1 approved to post now, keep building the lane
 - His words: "make me one post to post on fb rn and keep working fixing and making the fb system more better"
 - The rules: (1) Post 1 (posts/2026-11-08-claude-dont-ask-again) has his yes: packed in library/posts/, logged in USED.md and RESULTS.csv, his numbers due Nov 10. (2) Line 1 of every version carries a question or a number (v3 now opens with 1,122). (3) After a yes, `npm run fb:pack` makes the folder he posts from and logs it, nothing by hand. (4) The list card is a look. (5) Study pulls keep the time in the file name; old rounds live in study/archive/.
