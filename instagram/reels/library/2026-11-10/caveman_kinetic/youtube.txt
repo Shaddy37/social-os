@@ -1,0 +1,26 @@
+TITLE:
+caveman: the Claude Code skill that cuts your AI agent's tokens
+
+DESCRIPTION:
+caveman: the viral Claude Code skill that makes AI agents talk like a caveman and cut tokens (118,397 GitHub stars)
+⠀
+caveman by Julius Brussee makes your AI agent say less and read less. Code stays exact.
+⠀
+What the README measured:
+1. Same React fix: 63 tokens from a normal agent, 20 with /caveman
+2. The repo's own demo: caveman compress on a JSON file, 16,098 to 1,091 tokens (93% smaller)
+3. Read less: 33.2% fewer input tokens across whole Claude Code sessions (54 runs, 18 of 18 answers right)
+4. Auto picks the model per ask: 54% cheaper than Opus 5.5 at xhigh, about the same score (their own run, half done)
+5. Adobe Research cited it. JetBrains A/B tested it on 86 tasks: no measurable quality loss
+⠀
+Works with Claude Code, Codex, OpenCode, Gemini CLI and more. Apache-2.0 license.
+⠀
+Try it today: npx @caveman-ai/cli@latest, then type /caveman
+⠀
+Repo: github.com/JuliusBrussee/caveman (stars read Nov 9, 2026)
+⠀
+Send this to the friend whose Claude bill keeps going up.
+⠀
+#claudecode #aicoding #aiagents #opensource
+
+AI label (Altered or synthetic content): ON (AI voiceover)

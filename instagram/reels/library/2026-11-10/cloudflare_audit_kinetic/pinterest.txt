@@ -1,0 +1,8 @@
+TITLE:
+Cloudflare security-audit skill: turn your AI coding agent into a security auditor
+
+DESCRIPTION:
+Cloudflare's open-source security-audit skill (66,945 GitHub stars, MIT) runs a 6-phase audit with Claude Code or any coding agent: recon, hunting, validation, findings.json, verification, report. The agent that checks a finding is never the one that found it. One run finds about half the bugs, so run it more than once. Install with npx skills add. Save this pin for your pre-launch checklist.
+
+LINK: https://aifloxium.online
+BOARD: AI Tools for Developers

@@ -1,0 +1,8 @@
+TITLE:
+caveman Claude Code skill: talk like a caveman, cut AI agent tokens
+
+DESCRIPTION:
+caveman by Julius Brussee is a free Claude Code skill (118,397 GitHub stars) that makes AI agents answer short and read less. Same React fix: 63 tokens down to 20. 33.2% fewer input tokens across whole sessions. Works with Claude Code, Codex, OpenCode and Gemini CLI. Install: npx @caveman-ai/cli@latest, then type /caveman. Save this pin for your next Claude Code setup.
+
+LINK: https://aifloxium.online
+BOARD: AI Tools for Developers

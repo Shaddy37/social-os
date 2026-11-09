@@ -1,0 +1,9 @@
+Cloudflare open-sourced the security-audit skill behind its own bug-hunting harness. 66,945 GitHub stars, MIT. The agent that checks a bug is never the agent that found it.
+
+Try it: npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit
+
+Save this, and run it before your next launch.
+
+#cybersecurity #claudecode #aitools #aiagents
+
+AI-generated content toggle: ON (AI voiceover)
