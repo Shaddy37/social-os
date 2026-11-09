@@ -1,8 +1,18 @@
-{"reel": "mirofish", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [
+{"jobs": [
+{"reel": "egm", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [
  {"style": "Tech creator hook for a vertical short. Leaning in, intrigued, a grin in the voice, like spilling a secret to a friend. Punchy and quick, every word crisp, a beat of silence after the first line. Neutral international English.",
-  "text": "<breath> Test your launch on THOUSANDS of fake people... first. <short pause> A student built this in ten days. <gasp> A billionaire backed it within a day."},
+  "text": "<breath> Google's engineers make their AI write the plan... before a single line of code. <short pause> And now you can steal it."},
  {"style": "Confident, quick tech explainer with a vocal smile, like telling a friend something cool you just figured out. Brisk pace, clear and crisp, light punch on the key words. Neutral international English.",
-  "text": "It's called MiroFish. Almost eighty-five thousand GitHub stars. <short pause> You drop in a news story, a report, or your launch post. It builds a fake internet: a Twitter and a Reddit, full of AI people, each with a personality and a memory. Then they react. They post, reply, like and repost, round after round. <chuckle> At the end, a report agent tells you what happened, and you can chat with ANY of them. <short pause> It's free and open source. You need Python, Node, an LLM key, and a free Zep /zɛp/ key. Start under forty rounds. It burns tokens FAST. <sigh> And it's a rehearsal... not a crystal ball."},
+  "text": "It's called the Elephant-Goldfish Model. Google open-sourced it, and thousands of its engineers use it. <short pause> The Elephant is your main session. It knows your whole project, and it writes the spec. No code. Then the Goldfish show up. Fresh reviewers with zero memory of your chat. <chuckle> They only see the document, so every assumption you never wrote down gets caught. Five review stages. Every problem gets ranked: Blocker, Major, or Nit. So the wrong idea dies in a Markdown file, not in your pull request. <short pause> It works in Claude Code, Codex and Antigravity. In Claude Code it's two commands, then you type egm brainstorm. Fair warning: all those reviewers burn tokens. <sigh>"},
  {"style": "Warm, direct, friendly sign-off, slightly slower, a smile in the voice.",
-  "text": "<short pause> Send this to the friend who launches without testing."}
+  "text": "<short pause> Send this to the dev who codes before they plan."}
+]},
+{"reel": "copilot", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [
+ {"style": "Tech creator hook for a vertical short. Leaning in, a little amazed, a grin in the voice. Punchy and quick, every word crisp, a beat of silence after the first line. Neutral international English.",
+  "text": "<breath> GitHub Copilot can now run on your own graphics card. <short pause> No per-token bill. <gasp> No cloud."},
+ {"style": "Confident, quick tech explainer with a vocal smile, like telling a friend something cool you just figured out. Brisk pace, clear and crisp, light punch on the key words. Neutral international English.",
+  "text": "Microsoft just wired Foundry Local into Copilot. It runs Qwen /tʃwɛn/ three point eight, twenty-seven B, right on your machine. Your code, your context and your prompts never leave the box, and it keeps working when the Wi-Fi dies. <chuckle> The model scores seventy-three on Terminal-Bench, and sixty-one point seven on SWE-bench Pro. Squeezed to four bits, it's about eighteen gigabytes. <short pause> Now the catch. You need an NVIDIA card with twenty-four gigs of memory, and Windows. Mac and AMD are only on the roadmap. <sigh> Setup is four steps: install Foundry Local, load the model, copy the local address, and add it in Copilot as your own model. Keep the hard problems in the cloud. Run the everyday work at home."},
+ {"style": "Warm, direct, friendly sign-off, slightly slower, a smile in the voice.",
+  "text": "<short pause> Send this to the friend with a gaming PC and a Copilot bill."}
+]}
 ]}
