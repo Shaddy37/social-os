@@ -1,0 +1,14 @@
+MISSION 24 RUN, 2026-11-09 07:11 UTC, commit 3c5a10e
+GOT loafy 2634298 bytes
+GOT world 3607489 bytes
+GOT cinematic 4000273 bytes
+total 20012
+drwxr-xr-x 2 runner runner    4096 Nov  9 07:13 .
+drwxr-xr-x 3 runner runner    4096 Nov  9 07:11 ..
+-rw-r--r-- 1 runner runner     356 Nov  9 07:13 CREDITS.txt
+-rw-r--r-- 1 runner runner 4000273 Nov  9 07:13 cinematic.mp3
+-rw-r--r-- 1 runner runner 3993286 Nov  9 07:13 cinematic.png
+-rw-r--r-- 1 runner runner 2634298 Nov  9 07:11 loafy.mp3
+-rw-r--r-- 1 runner runner 2629465 Nov  9 07:11 loafy.png
+-rw-r--r-- 1 runner runner 3607489 Nov  9 07:12 world.mp3
+-rw-r--r-- 1 runner runner 3607336 Nov  9 07:12 world.png
