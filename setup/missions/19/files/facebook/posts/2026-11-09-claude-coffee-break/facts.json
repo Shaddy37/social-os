@@ -1,0 +1,5 @@
+{ "facts": [
+  { "value": "35%", "claim": "message threads cut median time to first token by about 35% for Claude Code requests of 500,000 to 1 million tokens", "source": "https://thenewstack.io/anthropic-claude-message-threads/ (Anthropic's own numbers)", "date": "2026-11-09" },
+  { "value": "5 minutes", "claim": "a message thread expires after five minutes of inactivity; the next request resends the conversation, context is not lost", "source": "https://thenewstack.io/anthropic-claude-message-threads/", "date": "2026-11-09" },
+  { "value": "6 minute", "kind": "joke", "why": "a made-up coffee break length, one minute past the real 5 minute limit; the reader sees it as a joke, not data" }
+] }

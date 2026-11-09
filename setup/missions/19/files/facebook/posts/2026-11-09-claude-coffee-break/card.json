@@ -1,0 +1,9 @@
+{
+  "theme": "dark",
+  "paragraphs": [
+    "Anthropic made long **Claude Code** sessions start replying about **35% faster** with message threads.",
+    "The catch: go idle for **5 minutes** and the thread expires. The next reply is slow again."
+  ],
+  "punch": "Claude Code now times your coffee breaks.",
+  "media": { "type": "number", "big": "5:00", "what": "idle, and your speed boost resets" }
+}

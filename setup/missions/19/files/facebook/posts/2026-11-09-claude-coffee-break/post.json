@@ -1,0 +1,10 @@
+{
+  "slug": "claude-coffee-break",
+  "date": "2026-11-09",
+  "look": "fact-card",
+  "angle": "humor",
+  "where": "groups",
+  "topics": ["claude code", "vibe coding"],
+  "motifs": ["5:00 idle countdown", "Claude Code times your coffee breaks", "message threads expire after 5 minutes idle", "35% faster replies in long sessions"],
+  "status": "draft"
+}
