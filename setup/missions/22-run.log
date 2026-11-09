@@ -1,0 +1,20 @@
+MISSION 22 RUN, 2026-11-09 06:29 UTC, commit 9f85fd3
+OK core_b punch 1
+OK core_b punch 2
+OK core_b punch 3
+OK template css
+OK template script
+OK new-reel motion.js
+OK new-reel hook.md
+OK START-HERE hook first
+OK PLAYBOOK 18
+OK COMPONENTS motion
+OK LEARNED
+EDITS ok=11 miss=0
+GOT instagram/reels/library/2026-11-10/motion_demo/as/s2.png
+GOT instagram/reels/library/2026-11-10/motion_demo/as/logo.jpeg
+GOT instagram/reels/library/2026-11-10/motion_demo/as/ghj.png
+ICON + SCREENSHOT OK
+PAGE OK motion_demo
+
+MISSION 22 REPORT: assets 3 got, 0 failed
