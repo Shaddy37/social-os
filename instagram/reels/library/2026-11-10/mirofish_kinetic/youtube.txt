@@ -1,0 +1,13 @@
+TITLE:
+MiroFish: test your launch on 1,000s of AI people first #shorts
+⠀
+DESCRIPTION:
+MiroFish (github.com/666ghj/MiroFish) builds a fake internet: a simulated Twitter and Reddit full of AI agents with personas and memory. Drop in a news story, report or launch post and watch them react round after round, then read the report and chat with any agent.
+⠀
+Built in 10 days by student Guo Hangjiang. 84,956 GitHub stars (Nov 9, 2026). Free, AGPL-3.0.
+⠀
+Setup: Node 18+, Python 3.11 or 3.12, an OpenAI-compatible LLM key, a free Zep key. Start under 40 rounds, it burns tokens.
+⠀
+Send this to the friend who launches without testing.
+⠀
+#MiroFish #AIagents #OpenSource

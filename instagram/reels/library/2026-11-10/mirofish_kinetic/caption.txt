@@ -1,0 +1,18 @@
+MiroFish: test your launch on thousands of AI agents before real customers see it
+⠀
+A student, Guo Hangjiang, built MiroFish in 10 days with AI coding tools. Shanda founder Chen Tianqiao backed it with 30M yuan (about $4.1M) within 24 hours of the demo. It has 84,956 GitHub stars (Nov 9, 2026).
+⠀
+How it works:
+1. Drop in a seed: a news story, a report, or your launch post
+2. It builds a knowledge graph from it (GraphRAG + Zep)
+3. Thousands of AI agents, each with a persona and long-term memory, live on a simulated Twitter and Reddit (CAMEL-AI OASIS)
+4. They post, reply, like and repost, round after round
+5. A report agent tells you what happened, and you can chat with any agent
+⠀
+Try it today: clone github.com/666ghj/MiroFish, install Node 18+ and Python 3.11 or 3.12, add an LLM_API_KEY (any OpenAI-compatible model) and a free ZEP_API_KEY. The README warns it burns tokens, so start under 40 rounds.
+⠀
+It is a rehearsal, not a crystal ball. Use it to find the objections you never thought of.
+⠀
+Send this to the friend who launches without testing.
+⠀
+#MiroFish #AIagents #OpenSource #AItools

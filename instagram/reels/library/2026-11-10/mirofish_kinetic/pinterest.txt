@@ -1,0 +1,11 @@
+TITLE:
+MiroFish: test your launch on thousands of AI agents first
+⠀
+DESCRIPTION:
+Open source swarm simulator: drop in a news story, report or launch post, and thousands of AI agents with personas and memory react on a simulated Twitter and Reddit. Then a report agent explains what happened. Needs Node 18+, Python 3.11/3.12, an LLM key and a free Zep key. Start under 40 rounds.
+⠀
+LINK:
+https://github.com/666ghj/MiroFish
+⠀
+ALT:
+Vertical explainer about MiroFish, an open source AI swarm simulator. Real screenshots of its knowledge graph, upload screen, live simulation, prediction report and report-agent chat, the 84,956 GitHub star counter, creator Guo Hangjiang, the .env keys it needs, and the README warning to start under 40 rounds.
