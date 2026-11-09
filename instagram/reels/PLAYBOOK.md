@@ -127,3 +127,7 @@ His words, 19:06: "holy cow this was amazing ... from now on you will plan the r
 - In this order: the repo's own README images and `docs/` (raw.githubusercontent.com at a fixed commit), the vendor's blog or press kit, the person's GitHub avatar by account id (user search, never a guessed URL), the paper's own figure, badges the project shows itself. Crop only the screen, never the bezel. Every asset gets a source line.
 - Binary files go into the repo through a mission (`setup/missions/NN-run.sh` downloads them from those public URLs).
 - Pieces already built (TV frame, before/after wipe, terminal typing, settings + toggles, repo card, quote card, stat tiles): `kinetic/COMPONENTS.md`.
+
+## 18. Hooks and the motion library (Nov 9, 11:15)
+- His words: "please focus on hooks this is very very imporattn the voice of hooks and atyles first few frames they should be veyr very best to keep users". Every reel follows `HOOKS.md`: frame 0 already moving with the best real asset, a 10-word hook line with the pause after it, line 2 opens a loop, and the 5-still hook check before render.
+- "add all the more assets ... add even more": `kinetic/motion.js` + `motion.css` add 13 pieces (cursor, browser scroll-zoom, self-drawing chart with crash, code diff, chat stack, split-flap, drop + stack, race bars, swarm, marker sweep / strike, pings, meter, steps rail) and punch-word captions (`~word`). All shown in `library/2026-11-10/motion_demo/`.

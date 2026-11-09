@@ -21,3 +21,4 @@
 19 · 2026-11-09 · Reels: Kinetic default, Classic on hold, START-HERE/STYLES/OWNER-SETUP wired, 9 assets (0 failed) (run by Brain on GitHub)
 20 · 2026-11-09 · Clean Your TV reel + assets (6, 0 failed), gstack/cloud v2, splice_cta.py, COMPONENTS.md, lessons (run by Brain on GitHub)
 21 · 2026-11-09 · Reels are made fresh every time: director loop in START-HERE, library = study only (run by Brain on GitHub)
+22 · 2026-11-09 · Motion library (13 pieces) in the engine + template, punch words, HOOKS.md, motion demo (3 assets, 0 failed) (run by Brain on GitHub)

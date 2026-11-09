@@ -80,3 +80,9 @@ Every entry: date and time, his words, the rule, where the rule now lives.
 - QA (video analysis) caught one glitch: the end card crossfaded two launcher screenshots and their titles blended ("Netflix" + "Prime Video"). Rule: never crossfade two screenshots that both carry text. Cut, wipe or slide.
 - Caption files: write them with Python, never with bash `$'\u2800'` (it wrote the 6 characters literally and check.py still passed). Open the .txt and look for the blank-line character before shipping.
 - Lives in: `library/2026-11-10/cleantv_kinetic/`, `kinetic/COMPONENTS.md`, START-HERE step 11.
+
+## Nov 9, 11:15: hooks first, and more motion pieces for every agent
+- His words: "add all the more assets we add the better new agensts will egt and make better reels add even more then make a reels about mirofish repo ... please focus on hooks ... the voice of hooks and atyles first few frames they should be veyr very best to keep users".
+- Built: `HOOKS.md` (frame 0, the line, the voice, styles, the check), the 13-piece motion library, punch-word captions, and the motion demo on MiroFish's real assets.
+- Blocked: the workspace ran out of AI credits (no voice, video or music), so the MiroFish voiceover reel waits; its hook is written ("Test your launch on thousands of fake people first." / "A student built this in ten days. A billionaire backed it within a day.").
+- Learned: the page already uses the id `st` for the stage, so a piece called `st` broke the frame. Ids st, grid, wm, L, cap are reserved.

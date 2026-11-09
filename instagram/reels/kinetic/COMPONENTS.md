@@ -49,3 +49,22 @@ Read this after the beat sheet (START-HERE step 3) and before writing any new ca
 - Every asset gets a `.src` line (22 px) or its source inside the card. Real screenshots are never blurred or retouched.
 - A how-to reel ends with what does NOT work and the safety step (switch debugging off), then the CTA.
 - Cards over 920 px wide or images wider than their card fail the judge (CLIP): use `width: 100%` for images inside padded cards.
+
+## Motion library (`motion.js` + `motion.css`, Nov 9)
+Loaded by the template. Build with `M.<piece>()` inside `add()`, drive it in `scenes(t)`. All 13 in one reel: `library/2026-11-10/motion_demo/`. Never give a piece the id st, grid, wm, L or cap.
+| piece | build | drive | use it for |
+|---|---|---|---|
+| Cursor | `M.cursor()` (add it last) | `M.cursorTo(el,t,[[t,x,y,click?]],[show,hide])` | clicking the real button in a screenshot |
+| Browser scroll-zoom | `M.browser(id,src,url,w,h)` | `M.scrollZoom(id,t,[[t,scrollY,zoom,fx,fy]])` | a README, docs or pricing page, zoom on the line that matters |
+| Self-drawing chart + crash | `M.chart(id,pts,w,h,crashFrom)` | `M.drawChart(id,t,a,d,crashAt)` | price drops, benchmark falls, real data only |
+| Code diff | `M.diff(id,file,[[+/-/' ',text]])` | `M.diffReveal(id,t,a,step)` | what an agent changed, config files |
+| Chat / social stack | `M.chat(id,msgs)` | `M.chatReveal(id,t,times)` | asked vs did, reactions, report agents |
+| Split-flap number | `M.flap(id,cells)` | `M.flapTo(id,'84,956',t,a,d)` | stars, prices, dates |
+| Drop + stack | any card | `M.dropAt(el,t,a,x,y)` | cost piling up, limits, files |
+| Race bars + crown | `M.race(id,title,rows)` | `M.raceRun(id,t,a,d,rows)` | model or tool comparisons with real numbers |
+| Swarm | `M.swarm(id,n,w,h,seed)` | `M.swarmStep(id,t,a,d,link,pulse,gather)` | agents, crowds, networks; a great hook (alive on frame 0) |
+| Marker sweep / strike | `M.mark(id,html,'under'|'strike')` | `M.sweep(id,t,a)` | the key phrase, killing a myth |
+| Pings | `M.pings(id,[[x,y]])` | `M.pingRun(id,t,times)` | countries, users, servers |
+| Meter | `M.meter(id,label)` | `M.meterTo(id,t,[[t,v]])` | tokens, credits, battery, limits |
+| Steps rail | `M.steps(id,items)` | `M.stepsRun(id,t,times)` | how-tos, workflows |
+| Punch word | in CAPS write `~word` | automatic | the one word per line that carries the feeling |

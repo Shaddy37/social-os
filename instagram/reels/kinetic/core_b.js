@@ -9,8 +9,8 @@ const CAPEL=document.getElementById('cap');const G=[];
 CAPS.forEach(([t0,t1,lines])=>{const grp=document.createElement('div');grp.className='grp';CAPEL.appendChild(grp);const words=[];
   lines.forEach(([cls,txt])=>{const ln=document.createElement('div');ln.className='ln '+(cls==='p'?'b':cls);grp.appendChild(ln);let host=ln;
     if(cls==='p'){host=document.createElement('span');host.className='pillw';ln.appendChild(host)}
-    const toks=txt.split(' ');toks.forEach((tk,i)=>{let g=tk.startsWith('*');if(g)tk=tk.slice(1);let at=null;const m=tk.match(/^(.*)@([\d.]+)$/);if(m){tk=m[1];at=+m[2]}
-      const sp=document.createElement('span');sp.className='w'+(g?' g':'');sp.textContent=tk+(i<toks.length-1?' ':'');if(cls==='p')sp.style.color='#FFFFFF';host.appendChild(sp);words.push({el:sp,txt:tk,at,g,pill:cls==='p'})});
+    const toks=txt.split(' ');toks.forEach((tk,i)=>{let pw=tk.startsWith('~');if(pw)tk=tk.slice(1);let g=tk.startsWith('*');if(g)tk=tk.slice(1);let at=null;const m=tk.match(/^(.*)@([\d.]+)$/);if(m){tk=m[1];at=+m[2]}
+      const sp=document.createElement('span');sp.className='w'+(g?' g':'')+(pw?' pw':'');sp.textContent=tk+(i<toks.length-1?' ':'');if(cls==='p')sp.style.color='#FFFFFF';host.appendChild(sp);words.push({el:sp,txt:tk,at,g:g||pw,pill:cls==='p'})});
     ln.dataset.chk='cap'});
   const n=words.length,wts=words.map(w=>w.txt.replace(/[^\w']/g,'').length+1.6);const an=[[0,t0]];words.forEach((w,i)=>{if(w.at!=null&&i>0)an.push([i,w.at])});an.push([n,t1]);
   for(let a=0;a<an.length-1;a++){const [i0,ta]=an[a],[i1,tb]=an[a+1];let tot=0;for(let i=i0;i<i1;i++)tot+=wts[i];let c=0;for(let i=i0;i<i1;i++){words[i].t=ta+(tb-ta)*c/tot;c+=wts[i]}}
