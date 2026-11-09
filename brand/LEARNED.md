@@ -2,7 +2,7 @@
 
 The OS exists to keep learning him (Shadab, Nov 5: "this is what I am building this OS for: to keep improving, to keep understanding me better").
 Every agent reads this file before /idea, /design and /caption. When he teaches a new rule, add it here first: the date, his words, the rule, where it is enforced.
-Where the last chat stopped: substack/README.md (reusable Substack system; shared identity, voice, native research, assets and scoped learning), with article continuation in substack/HANDOFF-2026-11-06-mvp-v2.md. Instagram remains in instagram/HANDOFF-2026-11-06.md. Facebook starts at facebook/README.md (its lessons: facebook/LEARNED.md).
+Where the last chat stopped: substack/README.md (reusable Substack system; shared identity, voice, native research, assets and scoped learning), with article continuation in substack/HANDOFF-2026-11-06-mvp-v2.md. Instagram remains in instagram/HANDOFF-2026-11-06.md.
 
 ## 2026-11-08 (14:29) · Facebook gets its own lane: groups first
 - His words: "i wanna target fb more i share a lots in groups and from these groups i get a traffic i am top contributor in many groups ... the views i was getting was from twitter cards they get me 100k views ... i want something like people follows me from groups".

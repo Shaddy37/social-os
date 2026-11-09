@@ -3,7 +3,7 @@
   "version": "0.8.0",
   "private": true,
   "type": "module",
-  "description": "Shadab's editorial/design OS: LinkedIn, X, Instagram, Facebook groups and a reusable Substack lane.",
+  "description": "Shadab's editorial/design OS: LinkedIn, X, Instagram and a reusable Substack lane.",
   "scripts": {
     "setup": "npm install && npx playwright install chromium && node scripts/doctor.mjs",
     "doctor": "node scripts/doctor.mjs",
