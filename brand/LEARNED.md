@@ -202,3 +202,7 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - Gemini TTS once SPOKE the tag "<short pause>" out loud when it opened the final sentence of a body part. Transcribe every voice and cut any spoken tag before mixing; prefer putting <short pause> mid-sentence or at the start of the CTA part.
 - Org repos without a person (Vercel Labs, Lemomo): fly the org avatar into the repo card instead of a face.
 - A wall of real frames from the README cover image makes a strong frame-0 hook (check the licence: CC BY needs a credit in the caption).
+
+## Nov 9, 2026 · reels 34-35
+- Gemini TTS free tier: gemini-3.8-flash-tts allows 10 requests a day (each voice part is a request, so about 3 reels). After the cap the fallback gemini-3.8-flash-lite-tts runs, and on r35 it silently DROPPED the CTA part. Always transcribe and check every part is present; retake a missing part as its own job and splice it on (0.55 s gap, match loudness).
+- Plan voices around the cap: batch the day's scripts early, or add a paid key / second project.
