@@ -185,3 +185,9 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - Drawn cards, chips, fake posts and fake UI were called AI slop. Every reel visual is now a real screenshot with highlight / outline / source label only. Rule + capture method: instagram/reels/REAL-ASSETS.md. Camera: instagram/reels/kinetic/shot.js.
 - Yellow highlight vanishes on dark pages (multiply blend): use the purple outline box there.
 - Trim the voice so the first word lands by 0.15 s and no pause runs past 0.6 s.
+
+## Nov 9, 2026 · sprint batch 1
+- Owner approved TWO formats: highlight (real screenshots) AND gstack (cards with real data, photos, logos, typed real commands). The ban is on fake content, not on designed cards.
+- OCR can match the wrong cell in price tables (several "$0.20" on one page): box by row + column x, then check the QA watch.
+- The flap counter is big: give the stars tile its own row (gk.css .tile.hi 100%).
+- A Puck voice under 40 s fails check.py: hold the end card to 40.2 s.
