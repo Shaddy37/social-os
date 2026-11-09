@@ -1,0 +1,27 @@
+Claude Code removed the ads from a smart TV: Clean Your TV, the open-source Android TV debloat repo (54,853 GitHub stars)
+⠀
+On Oct 17, Gathin T. pointed Claude Code at his parents' Xiaomi TV. 8.6 million people watched the before and after.
+⠀
+Before: a sponsored ad on the Google TV home screen. Netflix was app number 7.
+After: a clean launcher with Netflix as the first tile. His words: "Looks like an Apple TV now lol"
+⠀
+How it worked:
+1. Claude Code found the TV on Wi-Fi and connected through ADB, the Android debug bridge
+2. It switched off 25 built-in apps with pm disable-user (switched off, not uninstalled)
+3. It installed a new 572 KB launcher
+⠀
+He open-sourced it as Clean Your TV: 457 TV models, 122 brands, 31 languages. Number 1 trending repo on GitHub, Oct 19 to 25. No root, nothing deleted, tools/restore.sh undoes it.
+⠀
+Do it on your TV today:
+1. On the TV: Settings, Device Preferences, About, press Build 7 times, then turn on USB debugging in Developer options
+2. On your computer: git clone github.com/Gathin23/cleanyourtv, open it in Claude Code, paste PROMPT.md with your TV model
+3. Accept "Allow USB debugging?" on the TV. About 15 minutes
+4. Turn USB debugging off when you're done
+⠀
+Android TV and Google TV only. Samsung Tizen, LG webOS and Roku are not supported. Also runs with Codex, Gemini CLI and Antigravity CLI.
+⠀
+Sources: github.com/Gathin23/cleanyourtv (read Nov 9, 2026), Decrypt (Oct 20), The Verge (Oct 23)
+⠀
+Send this to whoever still scrolls past an ad to open Netflix.
+⠀
+#claudecode #androidtv #aicoding #opensource #smarttv

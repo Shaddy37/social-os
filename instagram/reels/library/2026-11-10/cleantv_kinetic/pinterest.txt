@@ -1,0 +1,8 @@
+TITLE:
+Remove ads from your Android TV with Claude Code (Clean Your TV)
+
+DESCRIPTION:
+Clean Your TV by Gathin T. is a free open-source repo (54,853 GitHub stars) that uses Claude Code to remove the sponsored ads from Android TV and Google TV home screens. It connects over ADB, switches off built-in ad and tracking apps without root, and installs a 572 KB launcher. 457 TV models, 122 brands, one-command undo. Steps: press Build 7 times, turn on USB debugging, clone the repo, paste PROMPT.md into Claude Code with your TV model, about 15 minutes. Save this pin for your next TV setup.
+
+LINK: https://github.com/Gathin23/cleanyourtv
+BOARD: AI Tools for Developers
