@@ -1,26 +1,11 @@
-(Ran on Nov 9 under the number 19 by mistake: Brain did not see that 19 to 27 were already taken that morning. The script is kept as 28-run.sh.)
-MISSION 19 RUN, 2026-11-09 08:06 UTC, commit f59553f
-
-$ node facebook/engine/selftest.mjs
-36 passed, 0 failed
-FB SELFTEST: ALL PASS
-
-$ node facebook/engine/render.mjs facebook/posts/2026-11-09-claude-coffee-break
-rendered facebook/posts/2026-11-09-claude-coffee-break/out/card-dark.png (2160x2700)
-FITS
-{ "media_height": 672, "body_bottom": 560, "broken_images": [], "list_clipped": false, "overflow": false }
-
-$ node facebook/engine/check.mjs facebook/posts/2026-11-09-claude-coffee-break
-PASS look fact-card, angle humor, where groups
-PASS 1 number with a source
-PASS 3 caption versions, each its own
-READY
-
-$ node facebook/engine/pack.mjs facebook/posts/2026-11-09-claude-coffee-break
-packed facebook/library/posts/2026-11-09-claude-coffee-break: card.png, v1.txt, v2.txt, v3.txt, comment.txt, POST.md
-logged USED.md + RESULTS.csv (claude-coffee-break). Numbers due 2026-11-11.
-PACKED
-LINK freeimage facebook/library/posts/2026-11-09-claude-coffee-break/card.png https://iili.io/nbkLZue.png
-
-MISSION REPORT
-pushed: 6f3863a mission 19: Facebook post 2 (claude-coffee-break), packed + public link
+MISSION 28 RUN, 2026-11-09 11:44 UTC, commit f9b826b
+VOICE OK egm gemini-3.8-flash-tts 2536678 bytes
+VOICE OK copilot gemini-3.8-flash-tts 2448358 bytes
+UPLOADED copilot_vo.wav
+UPLOADED egm_vo.wav
+GOT nov9b_retro.mp3 2227164 bytes
+GOT nov9b_dreamchip.mp3 3736188 bytes
+TMP /tmp/music/nov9b
+UPLOADED nov9b_dreamchip.mp3
+UPLOADED nov9b_retro.mp3
+CREDITS POSTED
