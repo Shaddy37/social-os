@@ -1,0 +1,32 @@
+MISSION 20 RUN, 2026-11-09 05:39 UTC, commit ddda4ec
+OK USED row
+OK USED CTAs
+OK RESULTS rows + 16
+OK v2 text instagram/reels/library/2026-11-08/gstack_kinetic/script.txt
+OK v2 text instagram/reels/library/2026-11-08/gstack_kinetic/caption.txt
+OK v2 text instagram/reels/library/2026-11-08/gstack_kinetic/reel.html
+OK v2 text instagram/reels/library/2026-11-08/claude_cloud_kinetic/caption.txt
+OK gstack CTA caption
+OK gstack DUR
+OK gstack mix DUR
+MISS (no file) cloud CTA caption instagram/reels/library/2026-11-08/claude_cloud_kinetic/reel.js
+OK V2 note gstack_kinetic
+OK V2 note claude_cloud_kinetic
+OK reels LEARNED
+OK brand LEARNED
+OK START-HERE QA rule
+OK START-HERE assets pointer
+OK PLAYBOOK 16-17
+OK kinetic README
+EDITS ok=18 miss=1
+GOT instagram/reels/library/2026-11-10/cleantv_kinetic/as/card.jpg
+GOT instagram/reels/library/2026-11-10/cleantv_kinetic/as/home.png
+GOT instagram/reels/library/2026-11-10/cleantv_kinetic/as/aurora.jpg
+GOT instagram/reels/library/2026-11-10/cleantv_kinetic/as/trending.png
+GOT instagram/reels/library/2026-11-10/cleantv_kinetic/as/banner.png
+GOT instagram/reels/library/2026-11-10/cleantv_kinetic/as/gathin.png
+PAGE OK cleantv_kinetic
+YOUTUBE OK
+CROPS OK before.jpg after.jpg featured.jpg
+
+MISSION 20 REPORT: assets 6 got, 0 failed
