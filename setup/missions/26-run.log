@@ -1,0 +1,13 @@
+MISSION 26 RUN, 2026-11-09 07:40 UTC, commit 0364dee
+SECRET GEMINI_API_KEY: present
+SECRET CLICKUP_TOKEN: present
+VOICE OK gemini-3.8-flash-tts /tmp/tts/mirofish_vo.wav 2331238 bytes
+UPLOADED mirofish_vo.wav
+GOT mirofish_loafy.mp3 2634298 bytes
+GOT mirofish_world.mp3 3607489 bytes
+GOT mirofish_cinematic.mp3 4000273 bytes
+TMP /tmp/music/mirofish
+UPLOADED mirofish_cinematic.mp3
+UPLOADED mirofish_loafy.mp3
+UPLOADED mirofish_world.mp3
+CREDITS POSTED
