@@ -206,3 +206,8 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 ## Nov 9, 2026 · reels 34-35
 - Gemini TTS free tier: gemini-3.8-flash-tts allows 10 requests a day (each voice part is a request, so about 3 reels). After the cap the fallback gemini-3.8-flash-lite-tts runs, and on r35 it silently DROPPED the CTA part. Always transcribe and check every part is present; retake a missing part as its own job and splice it on (0.55 s gap, match loudness).
 - Plan voices around the cap: batch the day's scripts early, or add a paid key / second project.
+
+## Nov 9, 2026 · reel 36
+- Voice from the owner's own Gemini Pro (AI Studio, Puck, one take with one style block covering hook, body and CTA) came back clean: 51.8 s, no spoken tags, no dropped parts. Preferred over the free-tier mission when the cap is hit.
+- News reels: rumors are not news. GPT-6.2 Sol was only a quota-page leak on Nov 9, so it waits for OpenAI's own announcement.
+- Check counts "#1" in line 1 as a hashtag: write "No. 1" in the Instagram caption.
