@@ -179,3 +179,4 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 
 - Nov 9 · Own voice works: a phone memo cleaned with engine/own_voice.py passed QA (voice clear over bed at 0.085). Map phrases with the probe trick before writing captions; phone takes split phrases in odd places. See instagram/reels/OWN-VOICE.md.
 - Nov 9 · One cursor, one cursorTo per frame: two calls in the same frame and the later one hides the first. Gate by time.
+- Nov 9 · Owner said his own phone voice was "way bad". Default VO = Gemini 3.8 TTS Puck through the mission pipe (VOICE-GEMINI.md). Tags from the list only, none were read aloud; the take came out 48.4 s for a 52 s own-voice script. Bed: free CC0 from Openverse, ducked with sidechaincompress (MUSIC.md).

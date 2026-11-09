@@ -73,3 +73,4 @@ retired and were never posted. The GitHub "Merged" card was never shown, so it i
 ### Nov 9 · MiroFish Kinetic (own voice)
 - Motifs used: real graph hook with launch post + SIMULATED REPLIES pops, seed files dropping into the real upload screen, Twitter-like / Reddit-like SIM cards filling with agents, post/reply/like/repost pills + counting round chip, rehearsal (masks) vs crystal ball (strike).
 - CTA used: "Send this to the friend who launches without testing."
+- Bed used (MiroFish v3): "Cinematic Lofi Beat" by Seth_Makes_Sounds (CC0, freesound 687006), from 15 s.

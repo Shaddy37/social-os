@@ -13,3 +13,6 @@ Study this, never copy it. Every reel is made fresh (START-HERE.md).
 - Bug caught: two `M.cursorTo` calls on one cursor in the same frame, the later one hides the first. Gate each by time (`if(t<26)`).
 
 Build: mission 23 downloads `as/` and writes `reel.html` (template + extra.css). Put the cleaned take at `vo.wav` and any light bed at `bed.wav`, run `python3 instagram/reels/library/2026-11-10/mirofish_kinetic/mix.py` from the repo root, render with kinetic/render.cjs, mux, then `engine/master.py in out vo`.
+
+## v3 (Nov 9): Gemini 3.8 Puck voice
+- Voice from jobs/tts.json (mission 26), 48.4 s. Bed: Cinematic Lofi Beat (CC0) from 15 s, ducked. DUR 50.0. QA PASS. The own-voice cut (v2) is kept on the board as a reference only.
