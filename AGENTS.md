@@ -166,3 +166,6 @@ He reads on his phone between builds. No essays, no tables unless he asks.
 - Same FAIL 3 times: the content does not fit that world. Pick another OPEN world in design.md, run `npm run variants`, refill.
 - The menu says fewer than 3 fresh worlds fit: that is fine for now, the guard allows it. Tell Shadab once a week which shapes need more worlds.
 - Missing file: run `npm run doctor` and do its FIX lines.
+
+## This OS is a product (Shadab, Nov 9, 2026)
+"in future i will sell this os to peoples so everything should be in the os for each users to get this os started". Every rule, engine, template and checklist lives in this repo. Personal details live only in `brand/` (and `brand/video-brand.js` for video). New owners start at `OWNER-SETUP.md`. Reels start at `instagram/reels/START-HERE.md`; distribution at `DISTRIBUTION.md`. Never leave a step that only works in one chat or on one PC.

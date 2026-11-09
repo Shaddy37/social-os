@@ -1,5 +1,7 @@
 # Reels playbook: every agent reads this before any reel (AGENTS.md law 28)
 
+> Start at `START-HERE.md` (the full map). Styles and defaults: `STYLES.md`. Nov 9: **Kinetic is the default for every voiceover reel**, Classic is on hold.
+
 ## 0. The two kinds of reel (Shadab, Nov 8, 12:16)
 "when we are delivering information we should make voiceover ... text only topics will be humor based ... memes, humor, or fun things ... there should be some objects or graphics ... laptop, screen, Claude Code UI, a hoodie ... a voiceover for these reels will make them very bad ... it should really pay off."
 - **Information = voiceover. Always.** News, explainers, stats, prices, how-tos, scams, launches. If the reel teaches or reports something, it gets the Puck voice (section 2). No information reel is ever text-only again.
@@ -9,7 +11,7 @@
 ## 1. Why reels and the daily mix
 - Reels reach non-followers. Carousels and singles go to followers first (Shadab, Nov 8, 09:41). With a small account, reels are the growth lane.
 - Daily (Shadab, Nov 8, 10:31): at least 5 reels, plus 1 carousel + 2 singles. The Nov 9 set was 5 voiceover + 3 memes. Never two reels of the same format back to back.
-- **One reel every day is F11, the kinetic explainer** (Shadab, Nov 8, 19:06: "this style we will make once a day"). Section 12.
+- **Every voiceover reel is Kinetic (F11)** (Shadab, Nov 9, 9:23: "make the default style for voiceovers reel the gstack"). Classic (F1) and the other old voiceover formats are on hold until he names them (`STYLES.md`). Section 12.
 - **Theme: light by default** (Shadab, Nov 8, 18:43: "default theme will be light until i ever say it"). Dark only when he asks for it.
 - Topics: information reels = AI tools, AI news, prices, safety, a do-today step. Memes = the life of someone who builds with AI (agents, prompts, tests, permissions, usage limits). Check `instagram/USED.md` for both.
 
@@ -30,7 +32,7 @@ Transcript:
 
 - Who makes it: Brain. An agent writes the script to `library/<date>/<slug>_script.txt` and asks Shadab to have Brain make the voice. The file goes in `work/audio/`.
 - **Always transcribe the take before using it** (Brain: transcription with tenth-second timestamps). TTS sometimes skips lines (Nov 8: the plans take dropped the whole Ultra part) or mispronounces names (METR). Fix and re-record before building.
-- Script rules: one idea per line, lines split with `[medium pause]`, `[short pause]` inside a line. Numbers written as words in the transcript, digits on screen. Plain words, contractions, no "It's not X, it's Y", no "What do you think?". Hook first, last line = save, send or a real question.
+- Script rules: one idea per line, lines split with `[medium pause]`, `[short pause]` inside a line. Numbers written as words in the transcript, digits on screen. Plain words, contractions, no "It's not X, it's Y", no "What do you think?". Hook first, last line = a CTA written for this reel only (save, send or a real question). Never reuse one, never "Follow for one AI tool update a day" (section 14).
 
 ## 3. Length
 - **Voiceover reels: 40 to 60 seconds** (Nov 8: "as long as you made them long they are looking great"). check.py allows 40 to 65.
@@ -86,7 +88,7 @@ Transcript:
 The final MP4 + the caption .txt + the alt text. He posts. Agents never post (law 12).
 
 ## 12. F11, the kinetic explainer (Shadab, Nov 8, 18:10 to 19:06)
-His words, 19:06: "holy cow this was amazing ... from now on you will plan the reel then if you cant find any logo or anything any assets then you will aske me i will provide you ... this style we will make once a day". Engine and steps: `kinetic/README.md`. Gold: `library/2026-11-08/gstack_kinetic/`.
+His words, 19:06: "holy cow this was amazing ... from now on you will plan the reel then if you cant find any logo or anything any assets then you will aske me i will provide you ... this style we will make once a day". Engine and steps: `kinetic/README.md`. Gold: `library/2026-11-10/harness_kinetic/` (newest) and `library/2026-11-08/gstack_kinetic/`. Start every one with `node scripts/new-reel.mjs <date> <slug>`.
 - **Where it comes from:** 3 reference reels he sent (InsiderForce: 3 Claude Code skills, 3 MCPs, GStack), studied frame by frame: centred kinetic text, a new picture every 2 to 4 s, real UI cards and real logos, big starbursts in the corners, a quiet lo-fi bed with whooshes and clicks.
 - **Plan first, then ask.** Before building: a beat sheet with every scene, its seconds, its picture, the exact asset file and where it comes from. Any asset you cannot get (a logo, a photo, a screenshot, a chart): **STOP and ask Shadab with a list**, he provides it. Never a stand-in logo, a generated face, a placeholder avatar or a drawn vendor mark.
 - **Real assets only, and verified.** Logos from `brand/assets/logos/` or the vendor's own repo or press kit. A person's photo from their own verified account (check the account id; Nov 8: a guessed avatar URL pulled the wrong person). Charts and screenshots from the source itself. Every number read the same day, with the date on screen or in the caption.
@@ -94,8 +96,25 @@ His words, 19:06: "holy cow this was amazing ... from now on you will plan the r
 - **Corner stars:** the topic's own logo (the Claude logo for Claude topics; Nov 8: "the corners stars should be claudes logos"), 560 px, half off the frame, slowly turning, switching corners every scene. Never a generic starburst.
 - **Background:** a faint + grid only behind the hub or diagram scene. This is the one exception to section 4.
 - **Kinetic captions** (they replace section 7): every word appears when it is spoken, rising 26 px out of a 9 px blur over 0.24 s, grey then ink. Each group: a small line (54 px), a big line (78 to 100 px), optionally ONE black pill line with white text for the punch phrase. ONE gradient phrase per group. Words are timed from the tenth-second transcript plus the pauses (`word@time` anchors).
-- **Layout:** pictures y 260 to 1100, captions y 1150 to 1570, watermark aifloxium.online at y 1705 in `#E6E6EA`. The judge (`node instagram/reels/kinetic/shot.cjs <folder> audit`) checks every 0.2 s: inside the frame, no overlaps between cards, labels, props and captions, no clipped text inside cards. It must print LAYOUT PASS; the only allowed flag is a planned fly-in transition.
+- **Layout:** pictures y 260 to 1100, captions y 1150 to 1570, watermark = the owner's handle from `brand/video-brand.js` (@shadabdoai) at y 1705 in `#E6E6EA`, never a website (Nov 9). The judge (`node instagram/reels/kinetic/shot.cjs <folder> audit`) checks every 0.2 s: inside the frame, no overlaps between cards, labels, props and captions, no clipped text inside cards. It must print LAYOUT PASS; the only allowed flag is a planned fly-in transition.
 - **Motion:** cards rise in with an ease-out, tiles pop with a soft spring, a photo flies into the next card (Garry's photo became the repo owner avatar), counters count up, terminal commands type. No shake, no zoom punch.
 - **Voice:** section 2, word for word. (The first two F11 takes on Nov 8 used a custom note; from now on, the fixed note.)
 - **Sound:** a fresh instrumental bed per reel (Brain, Eleven Music, about 60 s, lo-fi electronic, 86 to 92 BPM, intensity 3/10) at gain 0.12, a whoosh per scene, pops per card, clicks per typed command, a chime on the hero number. `master.py ... vo`, then `check.py ... vo`.
 - **QA:** after the render, Brain watches the MP4 (video analysis) for caption sync, cut-off text, glitches and music level.
+
+## 13. Real-world assets with motion (Shadab, Nov 9, 8:59: "try to add more real world assets with their proper structure and animations")
+- Every voiceover reel shows **3 or more real assets from the source itself**, each with a small source line, each moving:
+  - the repo's own demo GIF, played frame by frame inside a terminal card, tied to the clock (caveman: `as/dm/`, `DFR` in reel.js)
+  - the product's own screenshot as a card (Caveman Learn report)
+  - the vendor's blog post as a card with its real title, date, authors and counters counting up (Cloudflare)
+  - the study's own figure (harness: Fig. 1a), the paper card (arXiv id, title, authors), the press line
+  - verified photos (the person's own GitHub avatar, account id checked), real logos, real docs quotes with the docs URL
+- Corner logos stay small (`stars.js`, scale 0.66) so they never sit on a label.
+
+## 14. The CTA (Shadab, Nov 9, 8:59: "do not use follow for one ai update daily chaneg cta for each videos")
+- Every video ends with its own CTA, written for its topic, spoken in the VO and repeated in the caption, YouTube, TikTok and Pinterest texts.
+- Banned: "Follow for one AI tool update a day" and any follow-for-daily line. Check the CTA list in `../USED.md` first.
+- Good shapes: send this to the person it fits ("the friend whose Claude bill keeps going up"), save it for the moment it is needed ("run it before your next launch"), a real question.
+
+## 15. After the render
+- Every reel ships with youtube.txt, tiktok.txt and pinterest.txt next to the caption (`../../DISTRIBUTION.md`), and gets a block with one box per platform on the distribution board.

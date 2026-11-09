@@ -63,3 +63,8 @@ Every entry: date and time, his words, the rule, where the rule now lives.
 - Pictures timed to the exact word in the voice.
 - Memes: a habit everyone has, escalation in big words, a consequence you can see, a reaction as the payoff (Press One).
 - F11: the real person and the real repo on screen, the source's own words in the cards, one real chart, his face at the end.
+
+## Nov 9, 2026
+- 8:59 "always use shadabdoai as watermark nor aifloxium.online and cta do not use follow for one ai update daily chaneg cta for each videos try to add more real world assets with their proper structure and animations". Rule: PLAYBOOK 12 (watermark), 13 (real assets), 14 (CTA); `brand/video-brand.js`.
+- 9:23 "convert this to gstack reel style and hold this style make it a name ... make the default style for voiceovers reel the gstack". Rule: `STYLES.md` (Kinetic default, Classic on hold), PLAYBOOK 1, reel.md 2 and 8. The harness reel was rebuilt in Kinetic: `library/2026-11-10/harness_kinetic/`.
+- 9:23 "in future i will sell this os to peoples so everything should be in the os for each users to get this os started". Rule: `OWNER-SETUP.md`, `instagram/reels/START-HERE.md`, `scripts/new-reel.mjs`, personal details only in `brand/`.

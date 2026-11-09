@@ -3,7 +3,7 @@
 Shadab, Nov 8, 09:41: "reels are the only way that get to the non-followers ... carousels go to followers first ... I have only like 67 followers ... so we should focus on the reels too." He has no camera, so every reel is motion graphics: big text, real logos, real-looking UI, and one fixed AI voice.
 Shadab, Nov 8, 11:14: "update the os to make reels too with proper workflow and system ... it learn and get better in reels ... each agent make best reels from now on".
 
-**Start here, in this order:** `PLAYBOOK.md` (the rules), `FORMATS.md` (the approved formats with beat sheets), `LEARNED.md` (every yes and no, newest first), `RESULTS.csv` (what actually got reach), the newest folder in `library/`, then run `/reel` (`.agent/workflows/reel.md`). AGENTS.md law 28.
+**Start here:** `START-HERE.md` (the full map), `STYLES.md` (Kinetic is the default for voiceover), then `PLAYBOOK.md` (the rules), `FORMATS.md` (the approved formats with beat sheets), `LEARNED.md` (every yes and no, newest first), `RESULTS.csv` (what actually got reach), the newest folder in `library/`, then run `/reel` (`.agent/workflows/reel.md`). AGENTS.md law 28.
 
 | file | what |
 |---|---|

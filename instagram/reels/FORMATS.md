@@ -42,3 +42,6 @@ Beats: (1) hook on a real face or product with its logo badge, (2) the real proo
 - Voiceover: what an AI agent really is, context windows, what tokens cost, Claude Code skills, every Sunday AI this week, model price ladders.
 - F11: trending GitHub repos for Claude Code, Codex and OpenCode users, new agent harness releases, MCP servers worth installing.
 - Memes: "You're absolutely right!" after the 5th wrong fix, the usage limit at 98% mid-task, the agent that renamed every variable, "quick question" that becomes a 3-hour session, the PR with 1 line changed and 900 lines of lock file, the hoodie that has seen every deploy.
+
+## Names and defaults (Nov 9)
+F11 is now called **Kinetic** and is the default for every voiceover reel. F1 is **Classic** (on hold). F2, F3, F9, F10 are on hold. Memes stay active. Full table: `STYLES.md`.
