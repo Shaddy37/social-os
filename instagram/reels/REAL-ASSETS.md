@@ -29,5 +29,5 @@ Every visual in a reel is a REAL screenshot or a real image from the source. No 
 Before render, list every visual and its source URL. If any item has no URL, it is a mock: replace it or ask the owner.
 
 ## Pending (Nov 9)
-- Reel 23 Google EGM (egm.dev, github.com/google/elephant-goldfish-model, egm-review SKILL.md, MarkTechPost Nov 8): voice done (jobs/tts.json egm), real screenshots captured, reel.js built and audited. Still to fix: MarkTechPost and SKILL.md zoom framing, then render, mix, captions.
-- Reel 24 Copilot on your GPU (Microsoft Foundry blog Nov 5, Qwen3.8-27B model card): voice done, real screenshots captured, reel not built yet.
+- Reel 23 Google EGM: DONE, PASS 50.4 s, on the board, waiting for the owner to post.
+- Reel 24 Copilot on your GPU: DONE, PASS 50.9 s, on the board, waiting for the owner to post.
