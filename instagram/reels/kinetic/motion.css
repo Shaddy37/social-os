@@ -1,0 +1,56 @@
+/* Kinetic motion library styles (Nov 9). The template's reel.html carries these (mission 22); old reels keep their own copy. */
+@font-face{font-family:SER;src:url(/opt/sd-google-fonts/dmserifdisplay/DMSerifDisplay-Italic.ttf)}
+/* punch word in captions: write ~word in CAPS (serif italic, the trick from the talking-head reference reel) */
+.w.pw{font-family:SER;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#6D28D9}
+/* 1 cursor */
+.m-cur{position:absolute;left:0;top:0;width:54px;height:54px;z-index:50;pointer-events:none;filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))}
+.m-cur i{position:absolute;left:8px;top:6px;width:60px;height:60px;border-radius:50%;background:#6D28D9}
+/* 2 browser */
+.m-bw{background:#fff;border:2px solid #E3E3EA;border-radius:28px;overflow:hidden;box-shadow:0 34px 70px rgba(25,25,45,.12)}
+.m-bh{height:58px;display:flex;align-items:center;gap:10px;padding:0 22px;background:#F6F6F8;border-bottom:2px solid #ECECF1}
+.m-bh s{width:14px;height:14px;border-radius:50%;background:#FF5F57;display:inline-block;text-decoration:none}.m-bh s:nth-child(2){background:#FEBC2E}.m-bh s:nth-child(3){background:#28C840}
+.m-bh span{margin-left:14px;flex:1;height:36px;border-radius:18px;background:#fff;border:2px solid #E6E6EC;font:600 20px/32px JB;color:#6B6B76;padding:0 16px;white-space:nowrap;overflow:hidden}
+.m-vp{position:relative;overflow:hidden;background:#fff}.m-vp img{position:absolute;left:0;top:0;width:100%;display:block}
+/* 3 chart */
+.m-ch{display:block;background:#fff;border-radius:28px}
+/* 4 diff */
+.m-df{width:920px;background:#0F1117;border-radius:28px;overflow:hidden;font:600 25px/48px JB;color:#D6D9E2;padding-bottom:12px}
+.m-dh{height:62px;display:flex;align-items:center;padding:0 26px;background:#1A1D26;color:#C9CDD8;font:700 22px JB}.m-dh span{margin-left:auto;display:flex;gap:14px}
+.m-dh em{font-style:normal}.m-dh em.a{color:#4ADE80}.m-dh em.r{color:#F87171}
+.m-dl{height:48px;padding:0 26px;white-space:nowrap;overflow:hidden}.m-dl i{display:inline-block;width:30px;font-style:normal;color:#6B7080}
+.m-dl.a{background:rgba(34,197,94,.14);color:#BBF7D0}.m-dl.a i{color:#4ADE80}.m-dl.r{background:rgba(239,68,68,.14);color:#FECACA;text-decoration:line-through;text-decoration-color:rgba(248,113,113,.6)}.m-dl.r i{color:#F87171}
+/* 5 chat / social stack */
+.m-cs{width:920px;display:flex;flex-direction:column;gap:18px}
+.m-msg{display:flex;gap:16px;align-items:flex-start;background:#fff;border:2px solid #E8E8EE;border-radius:28px;padding:20px 24px;box-shadow:0 16px 34px rgba(25,25,45,.08);max-width:860px}
+.m-msg.r{align-self:flex-end;background:#6D28D9;border:0;color:#fff}.m-msg.r small{color:#E9D5FF}
+.m-msg img,.m-av{width:60px;height:60px;border-radius:50%;flex:none;object-fit:cover;display:grid;place-items:center;background:#ECE7FB;color:#6D28D9;font:800 28px IT}
+.m-msg small{display:block;font:600 21px JB;color:#8A8A95}.m-msg small u{text-decoration:none;color:#A1A1AA}
+.m-msg p{font:600 31px/1.3 IN;margin-top:6px}
+.m-typ{display:flex;gap:8px;padding:22px 26px;background:#fff;border:2px solid #E8E8EE;border-radius:24px;width:120px}.m-typ.r{align-self:flex-end}
+.m-typ s{width:14px;height:14px;border-radius:50%;background:#A1A1AA;display:block;text-decoration:none}
+/* 6 split-flap */
+.m-fl{display:flex;gap:10px;perspective:600px}
+.m-fl span{width:96px;height:136px;border-radius:16px;background:#0B0B0F;color:#fff;display:grid;place-items:center;font:800 92px IT;letter-spacing:-.04em;position:relative;box-shadow:inset 0 -68px 0 rgba(255,255,255,.04)}
+.m-fl span::after{content:'';position:absolute;left:0;right:0;top:50%;height:3px;background:#F6F6F3}
+/* 8 race */
+.m-rc{width:920px;background:#fff;border:2px solid #E8E8EE;border-radius:36px;padding:26px 32px;box-shadow:0 30px 60px rgba(25,25,45,.08)}
+.m-rt{font:700 24px JB;color:#8A8A95;margin-bottom:8px}
+.m-rr{height:104px;display:flex;align-items:center;gap:18px;border-bottom:2px solid #F3F3F6}.m-rr:last-child{border-bottom:0}
+.m-rn{width:250px;display:flex;align-items:center;gap:12px;font:800 32px IT;letter-spacing:-.02em;white-space:nowrap}.m-rn img{width:40px;height:40px}
+.m-rk{flex:1;height:24px;border-radius:12px;background:#F1F1F4;overflow:hidden}.m-rk div{height:100%;border-radius:12px;background:linear-gradient(90deg,#6D28D9,#C026D3 60%,#EA580C);width:0}
+.m-rr b{width:110px;text-align:right;font:800 32px JB}.m-rr em{font-style:normal;width:40px;font-size:36px;color:#EAB308}
+/* 9 swarm */
+.m-sw{display:block;overflow:visible}
+/* 10 marker sweep */
+.m-mk{position:relative;display:inline-block}.m-mk i{position:absolute;left:-4px;bottom:.06em;height:.36em;width:0;background:#EBD9FF;z-index:-1;border-radius:6px}
+.m-mk.strike i{bottom:auto;top:52%;height:.12em;background:#DC2626;z-index:1}
+/* 11 pings */
+.m-pg{position:relative;width:920px;height:520px}.m-pg b{position:absolute;width:22px;height:22px;border-radius:50%;background:#C026D3}
+.m-pg b i{position:absolute;left:50%;top:50%;width:22px;height:22px;border-radius:50%;border:3px solid #C026D3}
+/* 12 meter */
+.m-mt{width:860px}.m-ml{display:flex;justify-content:space-between;font:700 30px IN;margin-bottom:14px}.m-ml b{font:800 30px JB}
+.m-mk2{height:40px;border-radius:20px;background:#ECECF1;overflow:hidden}.m-mk2 div{height:100%;border-radius:20px}
+/* 13 steps rail */
+.m-st{position:relative;width:880px;padding-left:20px}.m-sl{position:absolute;left:55px;top:40px;bottom:40px;width:6px;background:#ECECF1;border-radius:3px}.m-sl div{width:100%;background:#6D28D9;border-radius:3px}
+.m-si{position:relative;height:110px;display:flex;align-items:center;gap:26px}.m-si i{width:76px;height:76px;border-radius:50%;background:#fff;border:3px solid #DADAE2;display:grid;place-items:center;font:800 32px JB;font-style:normal;flex:none}
+.m-si b{font:800 40px IT;letter-spacing:-.025em;white-space:nowrap}.m-si.on i{background:#6D28D9;border-color:#6D28D9;color:#fff}
