@@ -1,0 +1,27 @@
+{
+  "facts": [
+    {
+      "value": "30",
+      "claim": "Fable 5.2 and Mythos 5.2 formalized the proof of Fermat's Last Theorem in 30 hours during prerelease testing",
+      "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "date": "2026-11-10"
+    },
+    {
+      "value": "1637",
+      "claim": "around 1637 Fermat wrote in the margin of his Arithmetica that he had a proof the margin was too narrow to contain",
+      "source": "https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem",
+      "date": "2026-11-10"
+    },
+    {
+      "value": "389",
+      "kind": "example",
+      "why": "simple subtraction, 2026 minus 1637, the year Fermat wrote his margin note"
+    },
+    {
+      "value": "photo",
+      "claim": "portrait of Pierre de Fermat, 17th century, public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre_de_Fermat.jpg",
+      "date": "2026-11-10"
+    }
+  ]
+}

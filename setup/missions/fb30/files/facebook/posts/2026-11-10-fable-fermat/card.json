@@ -1,0 +1,8 @@
+{
+  "theme": "dark",
+  "setup": "Claude Fable 5.2 formalized Fermat's Last Theorem in 30 hours.",
+  "logos": ["claude.svg"],
+  "image": "fermat.jpg",
+  "fit": "contain",
+  "punch": "FERMAT: I TOLD YOU. THE MARGIN WAS JUST TOO SMALL."
+}

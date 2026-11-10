@@ -1,0 +1,15 @@
+{ "facts": [
+  { "value": "16", "claim": "Pro and standard Team seats can use Fable 5.2 at no extra cost through November 16, 11:59 pm PT", "source": "https://www.makeuseof.com/fable-52-is-here-and-these-claude-users-get-a-week-to-try-it-at-no-extra-cost/", "date": "2026-11-10" },
+  { "value": "50%", "claim": "Fable can use up to 50% of weekly usage limits for Pro plans during the promotion", "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2", "date": "2026-11-10" },
+  { "value": "49.1%", "claim": "FrontierCode 2.0, Fable 5.2 (xhigh effort)", "source": "Anthropic benchmark table, @claudeai, Nov 9 2026", "date": "2026-11-10" },
+  { "value": "45.5%", "claim": "FrontierCode 2.0, Opus 5.5", "source": "Anthropic benchmark table, @claudeai, Nov 9 2026", "date": "2026-11-10" },
+  { "value": "42.8%", "claim": "FrontierCode 2.0, GPT-6 Astra", "source": "Anthropic benchmark table, @claudeai, Nov 9 2026", "date": "2026-11-10" },
+  { "value": "$8", "claim": "Fable 5.2 price per million input tokens", "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2", "date": "2026-11-10" },
+  { "value": "$40", "claim": "Fable 5.2 price per million output tokens", "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2", "date": "2026-11-10" },
+  { "value": "$10", "claim": "Fable 5.1 input price", "source": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/", "date": "2026-11-10" },
+  { "value": "$50", "claim": "Fable 5.1 output price", "source": "https://venturebeat.com/technology/anthropic-releases-claude-fable-5-2-and-mythos-5-2-pairing-new-record-high-benchmarks-with-20-api-cost-reduction", "date": "2026-11-10" },
+  { "value": "41.3%", "claim": "Remote Labor Index, Fable 5.2 (high effort)", "source": "Anthropic benchmark table, @claudeai, Nov 9 2026", "date": "2026-11-10" },
+  { "value": "21.3%", "claim": "Remote Labor Index, Opus 5.5", "source": "Anthropic benchmark table, @claudeai, Nov 9 2026", "date": "2026-11-10" },
+  { "value": "53.9%", "claim": "AutomationBench, Gemini 4 Carbon (beats Fable 5.2)", "source": "Anthropic benchmark table, @claudeai, Nov 9 2026", "date": "2026-11-10" },
+  { "value": "51.4%", "claim": "AutomationBench, Fable 5.2", "source": "Anthropic benchmark table, @claudeai, Nov 9 2026", "date": "2026-11-10" }
+] }

@@ -1,0 +1,7 @@
+{ "facts": [
+  { "value": "65", "claim": "Claude Fable 5.2 (max) tops the Artificial Analysis Intelligence Index v5.0.1", "source": "Artificial Analysis chart, @ArtificialAnlys on X, Nov 9 2026", "date": "2026-11-10" },
+  { "value": "55", "claim": "GPT-6.1 Sol (max) on the same index", "source": "Artificial Analysis chart, @ArtificialAnlys on X, Nov 9 2026", "date": "2026-11-10" },
+  { "value": "$20", "claim": "read off the log-scale cost chart: Fable 5.2 (max) sits past $20 per index task, GPT-6.1 Sol under $2", "source": "Artificial Analysis chart, @ArtificialAnlys on X, Nov 9 2026", "date": "2026-11-10" },
+  { "value": "$2", "claim": "GPT-6.1 Sol under $2 per index task on the same chart", "source": "Artificial Analysis chart, @ArtificialAnlys on X, Nov 9 2026", "date": "2026-11-10" },
+  { "value": "10x", "claim": "over $20 vs under $2 per task is about 10 times the price", "source": "Artificial Analysis chart, @ArtificialAnlys on X, Nov 9 2026", "date": "2026-11-10" }
+] }
