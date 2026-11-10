@@ -1,0 +1,83 @@
+MISSION fb32 RUN, 2026-11-10 16:01 UTC, commit 210fe9a
+same    facebook/engine/meme.html
+same    facebook/engine/render.mjs
+
+$ python3 setup/missions/fb32-edit.py
+EDIT fb32: DONE
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 2s
+
+$ node facebook/engine/selftest.mjs
+
+36 passed, 0 failed
+FB SELFTEST: ALL PASS
+
+$ npx playwright install --with-deps chromium
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.9 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.9 MiB
+Chrome Headless Shell 158.0.8127.18 (playwright chromium-headless-shell v1254) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1254
+
+$ node facebook/engine/render.mjs facebook/posts/2026-11-10-fable-test-cat --bare
+rendered facebook/posts/2026-11-10-fable-test-cat/out/x.png (2160x2700)
+FITS
+{
+  "media_height": 696,
+  "punch_px": 104,
+  "broken_images": [],
+  "page_h": 696,
+  "labels_fit": true,
+  "overflow": false
+}LINK x 2026-11-10-fable-test-cat https://iili.io/nmX6Wfp.png
+
+$ node facebook/engine/render.mjs facebook/posts/2026-11-10-fable-distracted --bare
+rendered facebook/posts/2026-11-10-fable-distracted/out/x.png (2160x2700)
+FITS
+{
+  "media_height": 720,
+  "punch_px": 104,
+  "broken_images": [],
+  "page_h": 720,
+  "labels_fit": true,
+  "overflow": false
+}LINK x 2026-11-10-fable-distracted https://iili.io/nmX6hgI.png
+
+$ node facebook/engine/render.mjs facebook/posts/2026-11-10-fable-drake --bare
+rendered facebook/posts/2026-11-10-fable-drake/out/x.png (2160x2700)
+FITS
+{
+  "media_height": 1080,
+  "punch_px": 104,
+  "broken_images": [],
+  "page_h": 1080,
+  "labels_fit": true,
+  "overflow": false
+}LINK x 2026-11-10-fable-drake https://iili.io/nmX6N5X.png
+
+$ node facebook/engine/render.mjs facebook/posts/2026-11-10-fable-fermat --bare
+rendered facebook/posts/2026-11-10-fable-fermat/out/x.png (2160x2700)
+FITS
+{
+  "media_height": 1080,
+  "punch_px": 104,
+  "broken_images": [],
+  "page_h": 1080,
+  "labels_fit": true,
+  "overflow": false
+}LINK x 2026-11-10-fable-fermat https://iili.io/nmX6vzG.png
+
+$ node facebook/engine/render.mjs facebook/posts/2026-11-09-jensen-chinese-models --bare
+rendered facebook/posts/2026-11-09-jensen-chinese-models/out/x.png (2160x2700)
+FITS
+{
+  "media_height": 1080,
+  "punch_px": 104,
+  "broken_images": [],
+  "page_h": 1080,
+  "labels_fit": true,
+  "overflow": false
+}LINK x 2026-11-09-jensen-chinese-models https://iili.io/nmX6Ss4.png
+
+MISSION fb32 REPORT
+pushed: 8562566 mission fb32: plain X versions of the 5 memes
