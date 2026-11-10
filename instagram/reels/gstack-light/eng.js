@@ -1,5 +1,6 @@
 // gstack-light engine v2 (shared). Per reel: cfg.js (DUR, SCN, STARIMG, STARO, CAPS, optional HITS, DARK(t)), then eng.js, then reel.js (scenes + R0(t) + boot()).
 // v2 (Nov 10): camera punch on every scene cut and hit, shake, dark-hook support, captions readable on dark.
+// v2.1 (Nov 10, reel 39): the first caption group stays solid from frame 0 (no flicker between frame 0 and the word reveal). Tag hook words @0, @0.02... to show the whole hook line at once.
 const L=document.getElementById('L');
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const prog=(t,t0,d)=>d>0?clamp((t-t0)/d):(t>=t0?1:0);
@@ -56,7 +57,7 @@ G.forEach((g,i)=>{g.gs=g.t0-0.1;g.ge=(i<G.length-1)?G[i+1].t0-0.1:DUR+1});
 function fitLines(){G.forEach(g=>g.lines.forEach(ln=>{const w=ln.scrollWidth;if(w>990){const cs=parseFloat(getComputedStyle(ln).fontSize);ln.style.fontSize=(cs*990/w)+'px'}}))}
 function drawCaps(t){const dk=window.DARK?DARK(t)>0.5:false;G.forEach(g=>{const vis=t>=g.gs-0.05&&t<g.ge+0.1;g.grp.style.display=vis?'flex':'none';if(!vis)return;
   const out=eo3(prog(t,g.ge,0.1));g.grp.style.opacity=1-out;g.grp.style.transform=`translateY(${-out*16}px)`;
-  g.words.forEach(w=>{const p=t<0.05&&w.t<0.6?1:prog(t,w.t-0.07,0.2),q=t<0.05&&w.t<0.6?1:prog(t,w.t+0.02,0.22);const e=w.el;e.style.opacity=w.g?(eo3(p)*(0.4+0.6*q)):eo3(p);e.style.transform=`translateY(${(1-eo3(p))*26}px) scale(${1+0.06*(1-eo3(q))*(p>0?1:0)})`;
+  g.words.forEach(w=>{const z0=g.gs<0.05&&w.t<0.6&&t<w.t+0.3;const p=z0?1:prog(t,w.t-0.07,0.2),q=z0?1:prog(t,w.t+0.02,0.22);const e=w.el;e.style.opacity=w.g?(eo3(p)*(0.4+0.6*q)):eo3(p);e.style.transform=`translateY(${(1-eo3(p))*26}px) scale(${1+0.06*(1-eo3(q))*(p>0?1:0)})`;
     const bl=(1-p)*9;e.style.filter=bl>0.05?`blur(${bl}px)`:'';if(!w.g&&!w.pill){const c=dk?Math.round(lerp(120,250,eo3(q))):Math.round(lerp(196,11,eo3(q)));e.style.color=`rgb(${c},${c},${Math.min(255,c+6)})`}});
   g.grp.querySelectorAll('.pillw').forEach(pw=>{const w0=g.words.find(w=>w.pill);const p=prog(t,w0.t-0.12,0.42);pw.style.transform=`scale(${0.7+0.3*spring(p)})`;pw.style.opacity=eo3(prog(t,w0.t-0.12,0.2))})})}
 function audit(step=0.2){const issues=[];const vis=e=>{let p=e,a=1;while(p&&p!==document.body){const cs=getComputedStyle(p);if(cs.display==='none'||cs.visibility==='hidden')return 0;a*=+cs.opacity;p=p.parentElement}return a};
