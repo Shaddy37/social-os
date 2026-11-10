@@ -16,3 +16,6 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-11-10 | fable-free-week | photo-text | newsjack | Anthropic Fable 5.2 benchmark table, Fable 5.2 free for Pro until November 16, Remote Labor Index 41.3% vs 21.3% |
 | 2026-11-10 | fable-fermat | meme | humor | Fermat portrait, the margin was too small, Fermat's Last Theorem in 30 hours |
 | 2026-11-10 | fable-daily-driver | photo-text | contrarian | Artificial Analysis index vs cost chart, Opus for daily, Fable for hard, Fable 5.2 scores 65 |
+| 2026-11-10 | fable-test-cat | meme | newsjack | Woman Yelling At Cat template, Fable 5.2 suspects it's being tested |
+| 2026-11-10 | fable-distracted | meme | humor | Distracted Boyfriend template, cheating on Opus 5.5 with Fable 5.2 |
+| 2026-11-10 | fable-drake | meme | knowledge | Drake template, save Fable for the bug nobody can fix |
