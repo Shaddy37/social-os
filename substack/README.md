@@ -11,6 +11,14 @@ This is Muhammad Shadab Shams's reusable Substack lane, not an article template.
 - Why this exists: on Nov 9 an agent wrote a full OpenAI Academy guide next to the LinkedIn post. He had not asked. It was never used (see brand/LEARNED-2026-11-09.md).
 - Enforced by: this section, PLAYBOOK.md (Scope and precedence + Cadence), brand/LEARNED-2026-11-09.md.
 
+## Default article handoff: one-shot copy and paste (Nov 10)
+
+Read `SHIPPING.md` and `LEARNED-2026-11-10.md` before delivering any requested article. Shadab reported posting the GitHub repos article and explicitly approved copying the whole rendered article into Substack in one shot. This is now the default handoff, not an optional backup.
+
+Give him a complete illustrated reading HTML and a separate body-only HTML to open in a browser and copy in one selection, with title/subtitle in separate fields. Use native headings, paragraphs, linked names, lists and selectable prompts. No Markdown pipe tables or HTML tables in the Substack paste copy. Keep real image files available for upload if clipboard transfer drops media. A section revision gets a replacement-only HTML as well as the updated full copy.
+
+This user-reported paste success is evidence for this workflow, not a universal guarantee about every browser, email client or image transfer. He still publishes; no autonomous posting or email sending.
+
 ## Route the request first
 
 "Substack", "newsletter", "new article" in this lane, or `/substack` uses `.agent/workflows/substack.md` and `.agents/skills/substack-editor/SKILL.md`. Do not run LinkedIn's `/post`, daily theme, C1/C2, 3 worlds or four-day trend gate here. Ask the channel only when the request is genuinely ambiguous. "Give me the Substack version" of a LinkedIn post = a Note (see the standing rule above), not a `/substack write`.
@@ -19,9 +27,9 @@ This is Muhammad Shadab Shams's reusable Substack lane, not an article template.
 
 1. This file and `PROFILE.md`, then `npm run substack -- status`.
 2. `brand/LEARNED.md` newest relevant decisions (and `brand/LEARNED-2026-11-09.md`); `brand/VOICE.md`, `brand/PROOF.md`, `brand/POSITIONING.md`, `brand/SLOP.md`, `brand/REJECTED.md`.
-3. `VOICE.md`, `PLAYBOOK.md`, `LEARNING.json`; inspect the relevant example files, do not just trust their names.
+3. `VOICE.md`, `PLAYBOOK.md`, `SHIPPING.md`, `LEARNED-2026-11-10.md`, then `LEARNING.json`; inspect the relevant example files, do not just trust their names. The Nov 10 shipping confirmation supersedes older unrun-paste status for the GitHub repos article only.
 4. For ideas or headlines: `RESEARCH.md`, `radar.json`, relevant `STUDY.md` sections. For assets: `VISUALS.md` and applicable shared taste references.
-5. Current continuation: `HANDOFF-2026-11-06-mvp-v2.md`. Older handoffs are historical. Latest explicit user corrections and typed learning records beat old prose.
+5. Historical setup continuation: `HANDOFF-2026-11-06-mvp-v2.md`. Latest article shipping continuation: `LEARNED-2026-11-10.md`. Older handoffs and older `LEARNING.json.current_work` are historical when superseded by dated direct feedback.
 
 Identity/proof live in shared brand files. PROFILE adds publication facts, not a second biography. Missing personal stories are omitted, not invented and not writing blockers. Prose rules are not claimed to be automatically enforced.
 
@@ -44,8 +52,12 @@ The agent runs commands; Shadab need not type npm.
 
 A passing mechanical check does not prove an article is true or sounds like Shadab. Release mode requires explicit recorded reviews with evidence; even then the result means ready for Shadab's review. He publishes. No agent sends, schedules, comments, restacks, pays or changes publication settings under this workflow.
 
+A direct user report that he posted is recorded as `user_reported_posted`, with its date and wording. Keep the public URL null until actually supplied or found. Do not deny his report because an archive or search index has not caught up, and do not label an unknown URL as independently verified.
+
 ## Current baseline
 
-Issue 1 `issues/2026-11-11-issue-1/issue-v2.*` is an approved first MVP, not a published writing gold. Diagrams are explanatory. Actual Codex/Netlify run and Substack paste test remain unrun. Riso and dark-photo covers were liked; neither is a permanent series decision.
+The prior app tutorial `issues/2026-11-11-issue-1/issue-v2.*` was a temporary MVP and was later rejected for publication on Nov 8. It is not current approved writing gold. Its actual Codex/Netlify run and paste gates remain historical and unrun; the new article's paste success does not complete those unrelated checks.
+
+The Nov 10 GitHub repos article is a user-reported posted issue and an explicitly approved one-shot delivery example. Its finished riso animation and table-free copy were delivered; the full issue/source bundle has not been imported into this repository by this documentation update. See the dated learning file for exact status and filenames.
 
 Sunday's user-selected topic is the actual OS behind his LinkedIn graphics. No date, finished draft or publication is implied. No article or guide is written until Shadab says so (Nov 9).
