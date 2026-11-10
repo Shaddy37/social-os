@@ -1,0 +1,95 @@
+MISSION fb31 RUN, 2026-11-10 15:35 UTC, commit 2b9794a
+same    facebook/engine/meme.html
+same    facebook/engine/pack.mjs
+same    facebook/engine/render.mjs
+
+$ python3 setup/missions/fb31-edit.py
+EDIT fb31: DONE
+TEMPLATE fable-test-cat: Woman Yelling At Cat 680x438 https://i.imgflip.com/345v97.jpg
+TEMPLATE fable-distracted: Distracted Boyfriend 1200x800 https://i.imgflip.com/1ur9b0.jpg
+TEMPLATE fable-drake: Drake Hotline Bling 1200x1200 https://i.imgflip.com/30b1gx.jpg
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 2s
+
+$ node facebook/engine/selftest.mjs
+
+36 passed, 0 failed
+FB SELFTEST: ALL PASS
+
+$ npx playwright install --with-deps chromium
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.9 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.9 MiB
+Chrome Headless Shell 158.0.8127.18 (playwright chromium-headless-shell v1254) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1254
+
+$ node facebook/engine/render.mjs facebook/posts/2026-11-10-fable-test-cat
+rendered facebook/posts/2026-11-10-fable-test-cat/out/card.png (2160x2700)
+FITS
+{
+  "media_height": 912,
+  "punch_px": 104,
+  "broken_images": [],
+  "labels_fit": true,
+  "overflow": false
+}
+$ node facebook/engine/check.mjs facebook/posts/2026-11-10-fable-test-cat
+PASS look meme, angle newsjack, where groups
+PASS 3 caption versions, each its own
+
+READY (for Shadab's review. He posts, one group at a time.)
+
+$ node facebook/engine/pack.mjs facebook/posts/2026-11-10-fable-test-cat
+packed facebook/library/posts/2026-11-10-fable-test-cat: card.png, v1.txt, v2.txt, v3.txt, comment.txt, POST.md
+logged USED.md + RESULTS.csv (fable-test-cat). Numbers due 2026-11-12.
+PACKED
+LINK fable-test-cat https://iili.io/nmX3XPS.png
+
+$ node facebook/engine/render.mjs facebook/posts/2026-11-10-fable-distracted
+rendered facebook/posts/2026-11-10-fable-distracted/out/card.png (2160x2700)
+FITS
+{
+  "media_height": 969,
+  "punch_px": 104,
+  "broken_images": [],
+  "labels_fit": true,
+  "overflow": false
+}
+$ node facebook/engine/check.mjs facebook/posts/2026-11-10-fable-distracted
+PASS look meme, angle humor, where groups
+PASS 1 number with a source
+PASS 3 caption versions, each its own
+
+READY (for Shadab's review. He posts, one group at a time.)
+
+$ node facebook/engine/pack.mjs facebook/posts/2026-11-10-fable-distracted
+packed facebook/library/posts/2026-11-10-fable-distracted: card.png, v1.txt, v2.txt, v3.txt, comment.txt, POST.md
+logged USED.md + RESULTS.csv (fable-distracted). Numbers due 2026-11-12.
+PACKED
+LINK fable-distracted https://iili.io/nmX3vNj.png
+
+$ node facebook/engine/render.mjs facebook/posts/2026-11-10-fable-drake
+rendered facebook/posts/2026-11-10-fable-drake/out/card.png (2160x2700)
+FITS
+{
+  "media_height": 912,
+  "punch_px": 104,
+  "broken_images": [],
+  "labels_fit": true,
+  "overflow": false
+}
+$ node facebook/engine/check.mjs facebook/posts/2026-11-10-fable-drake
+PASS look meme, angle knowledge, where groups
+PASS 1 number with a source
+PASS 3 caption versions, each its own
+
+READY (for Shadab's review. He posts, one group at a time.)
+
+$ node facebook/engine/pack.mjs facebook/posts/2026-11-10-fable-drake
+packed facebook/library/posts/2026-11-10-fable-drake: card.png, v1.txt, v2.txt, v3.txt, comment.txt, POST.md
+logged USED.md + RESULTS.csv (fable-drake). Numbers due 2026-11-12.
+PACKED
+LINK fable-drake https://iili.io/nmX3gVV.png
+
+MISSION fb31 REPORT
+pushed: 2bfdf9a mission fb31: meme templates + 3 Fable 5.2 memes
