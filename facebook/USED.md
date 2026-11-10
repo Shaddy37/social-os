@@ -12,3 +12,7 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-11-08 | claude-dont-ask-again | x-card | newsjack | Claude starburst vs GitHub octocat split, settings.local.json, Yes, and don't ask again, 1,122 public copies, 379 database passwords, shortcut button became a public password list |
 | 2026-11-09 | claude-coffee-break | fact-card | humor | 5:00 idle countdown, Claude Code times your coffee breaks, message threads expire after 5 minutes idle, 35% faster replies in long sessions |
 | 2026-11-09 | jensen-chinese-models | meme | newsjack | Jensen Huang Stanford photo, THAT'S NOT WHAT WE MEANT BY CHINESE MODELS, DeepSeek Kimi Qwen logo row, Chinese models as a national security risk |
+| 2026-11-10 | fable-advice | photo-text | knowledge | Fable 5.2 advice for the next 10 years screenshot, let agents do the work, keep the judgment yours |
+| 2026-11-10 | fable-free-week | photo-text | newsjack | Anthropic Fable 5.2 benchmark table, Fable 5.2 free for Pro until November 16, Remote Labor Index 41.3% vs 21.3% |
+| 2026-11-10 | fable-fermat | meme | humor | Fermat portrait, the margin was too small, Fermat's Last Theorem in 30 hours |
+| 2026-11-10 | fable-daily-driver | photo-text | contrarian | Artificial Analysis index vs cost chart, Opus for daily, Fable for hard, Fable 5.2 scores 65 |

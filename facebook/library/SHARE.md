@@ -9,3 +9,4 @@ Public image links (the cards go on public Facebook anyway). Newest at the botto
 | 2026-11-08 | facebook/library/looks/list-card-dark.png | freeimage | https://iili.io/nbKUhH7.png |
 | 2026-11-09 | facebook/library/posts/2026-11-09-claude-coffee-break/card.png | freeimage | https://iili.io/nbkLZue.png |
 | 2026-11-09 | facebook/library/posts/2026-11-09-jensen-chinese-models/card.png | freeimage | https://iili.io/nbsCDDx.png |
+| 2026-11-10 | facebook/library/posts/2026-11-10-fable-fermat/card.png | freeimage | https://iili.io/nmoiLHx.png |
