@@ -1,0 +1,84 @@
+MISSION fb30 RUN, 2026-11-10 04:37 UTC, commit 6f26d65
+same    facebook/engine/meme.html
+same    facebook/engine/pack.mjs
+same    facebook/engine/render.mjs
+same    facebook/engine/check.mjs
+
+$ python3 setup/missions/fb30-edit.py
+EDIT 30: DONE
+PHOTO JPEG image data, JFIF standard 1.02, resolution (DPI), density 72x72, segment length 16, c
+
+$ npm install --no-audit --no-fund --no-package-lock
+
+added 2 packages in 1s
+
+$ node facebook/engine/selftest.mjs
+
+36 passed, 0 failed
+FB SELFTEST: ALL PASS
+
+$ npx playwright install --with-deps chromium
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.9 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.9 MiB
+Chrome Headless Shell 158.0.8127.18 (playwright chromium-headless-shell v1254) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1254
+
+$ node facebook/engine/render.mjs facebook/posts/2026-11-10-fable-fermat
+rendered facebook/posts/2026-11-10-fable-fermat/out/card-dark.png (2160x2700)
+FITS
+{
+  "media_height": 912,
+  "punch_px": 104,
+  "broken_images": [],
+  "overflow": false
+}
+$ node facebook/engine/check.mjs facebook/posts/2026-11-10-fable-advice
+PASS look photo-text, angle knowledge, where groups
+PASS 3 caption versions, each its own
+
+READY (for Shadab's review. He posts, one group at a time.)
+
+$ node facebook/engine/pack.mjs facebook/posts/2026-11-10-fable-advice
+packed facebook/library/posts/2026-11-10-fable-advice: v1.txt, v2.txt, v3.txt, comment.txt, POST.md
+logged USED.md + RESULTS.csv (fable-advice). Numbers due 2026-11-12.
+PACKED
+
+$ node facebook/engine/check.mjs facebook/posts/2026-11-10-fable-free-week
+PASS look photo-text, angle newsjack, where groups
+PASS 13 numbers with a source
+PASS 3 caption versions, each its own
+
+READY (for Shadab's review. He posts, one group at a time.)
+
+$ node facebook/engine/pack.mjs facebook/posts/2026-11-10-fable-free-week
+packed facebook/library/posts/2026-11-10-fable-free-week: v1.txt, v2.txt, v3.txt, comment.txt, POST.md
+logged USED.md + RESULTS.csv (fable-free-week). Numbers due 2026-11-12.
+PACKED
+
+$ node facebook/engine/check.mjs facebook/posts/2026-11-10-fable-fermat
+PASS look meme, angle humor, where groups
+PASS 3 numbers with a source
+PASS 3 caption versions, each its own
+
+READY (for Shadab's review. He posts, one group at a time.)
+
+$ node facebook/engine/pack.mjs facebook/posts/2026-11-10-fable-fermat
+packed facebook/library/posts/2026-11-10-fable-fermat: card.png, v1.txt, v2.txt, v3.txt, comment.txt, POST.md
+logged USED.md + RESULTS.csv (fable-fermat). Numbers due 2026-11-12.
+PACKED
+
+$ node facebook/engine/check.mjs facebook/posts/2026-11-10-fable-daily-driver
+PASS look photo-text, angle contrarian, where groups
+PASS 5 numbers with a source
+PASS 3 caption versions, each its own
+PASS contrarian 1 of 3 this week
+
+READY (for Shadab's review. He posts, one group at a time.)
+
+$ node facebook/engine/pack.mjs facebook/posts/2026-11-10-fable-daily-driver
+packed facebook/library/posts/2026-11-10-fable-daily-driver: v1.txt, v2.txt, v3.txt, comment.txt, POST.md
+logged USED.md + RESULTS.csv (fable-daily-driver). Numbers due 2026-11-12.
+PACKED
+LINK freeimage fable-fermat https://iili.io/nmoiLHx.png
+
+MISSION fb30 REPORT
+pushed: 2383d3e mission fb30: 4 Fable 5.2 Facebook pieces packed + Fermat meme
