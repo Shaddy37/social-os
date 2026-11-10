@@ -216,3 +216,8 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - Shadab saw people scroll away immediately (Instagram insights, very low views). Cause: slow hooks (the r37 raw voice took 6.8 s to say the hook), still white first frames, sleepy lofi beds. Fix and rule: instagram/reels/RETENTION.md (motion + hook text on frame 0, dark pattern-interrupt opening, payoff slam inside 4 s, voice gaps cut to 0.18 s + 1.06x, punch/shake/hits, punchy bed at 1.08x and less ducking).
 - The sandbox gets wiped between days: the engine now lives in instagram/reels/gstack-light/ so nothing is lost again.
 - Music generation needs AI credits in the workspace; when out, use the punchiest Music Inbox bed + synthesized hits.
+
+## Nov 10, 2026 · reel 38: first Highlight reel
+- Real pages are captured in the cloud browser at 1080 wide, then cropped and upscaled with an unsharp mask. Text lines (about 17 px on the page) are too small even at 1.1x: zoom the card to about 1.5x and pan to the highlighted words, or crop the single card (36, $0.14) and show it at 1.6x.
+- Retention adds that cost nothing: a thin gradient progress bar on top, an open-loop chip in the hook that the reel pays off later ("+ the one test Haiku still wins" closes at THE CATCH), a stamp on every key number.
+- Voice tightened from 42.6 s to 36.0 s (gaps to 0.17 s, 1.05x).
