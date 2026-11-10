@@ -211,3 +211,8 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - Voice from the owner's own Gemini Pro (AI Studio, Puck, one take with one style block covering hook, body and CTA) came back clean: 51.8 s, no spoken tags, no dropped parts. Preferred over the free-tier mission when the cap is hit.
 - News reels: rumors are not news. GPT-6.2 Sol was only a quota-page leak on Nov 9, so it waits for OpenAI's own announcement.
 - Check counts "#1" in line 1 as a hashtag: write "No. 1" in the Instagram caption.
+
+## Nov 10, 2026 · reel 37: the scroll problem
+- Shadab saw people scroll away immediately (Instagram insights, very low views). Cause: slow hooks (the r37 raw voice took 6.8 s to say the hook), still white first frames, sleepy lofi beds. Fix and rule: instagram/reels/RETENTION.md (motion + hook text on frame 0, dark pattern-interrupt opening, payoff slam inside 4 s, voice gaps cut to 0.18 s + 1.06x, punch/shake/hits, punchy bed at 1.08x and less ducking).
+- The sandbox gets wiped between days: the engine now lives in instagram/reels/gstack-light/ so nothing is lost again.
+- Music generation needs AI credits in the workspace; when out, use the punchiest Music Inbox bed + synthesized hits.
