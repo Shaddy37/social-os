@@ -35,6 +35,7 @@ body{background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",Helvetic
 .lab{position:absolute;transform:translate(-50%,-50%);text-align:center;font-family:Anton,Impact,"Arial Black",sans-serif;text-transform:uppercase;color:#fff;
   line-height:1.05;letter-spacing:.3px;-webkit-text-stroke:2.5px #000;paint-order:stroke fill;text-shadow:0 3px 0 #000}
 .lab.plain{font-family:Inter,"Segoe UI",sans-serif;font-weight:800;text-transform:none;color:#0f1419;-webkit-text-stroke:0;text-shadow:none;line-height:1.15;letter-spacing:-.5px}
+.bare .head,.bare .top{display:none}
 .credit{position:absolute;right:18px;top:14px;font-size:17px;color:rgba(255,255,255,.75);text-shadow:0 1px 2px rgba(0,0,0,.8)}
 </style></head>
 <body><div id="m"></div>
@@ -43,6 +44,7 @@ body{background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",Helvetic
   const C = window.CARD || {};
   const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
   if (C.theme === 'dark') document.documentElement.classList.add('dark');
+  if (C.bare) document.documentElement.classList.add('bare');
   const logos = (C.logos_url||[]).map(u => `<span><img class="${/\.png($|\?)/i.test(u)?'round':''}" src="${esc(u)}"></span>`).join('');
   document.getElementById('m').innerHTML =
     `<div class="head"><div class="ring"><img src="${esc(C.avatar_url||'')}" style="object-position:${esc(C.avatar_pos||'50% 30%')}"></div>`+
@@ -53,6 +55,9 @@ body{background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",Helvetic
   const imgs = [...document.images];
   Promise.all([document.fonts ? document.fonts.ready : 0, ...imgs.map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; }))]).then(() => {
     const ph = document.querySelector('.photo'), p = document.querySelector('.punch');
+    let pageH = 1350;
+    if (C.bare) { const im0 = document.querySelector('.photo img'); pageH = C.labels && im0 && im0.naturalWidth ? Math.round(1080 * im0.naturalHeight / im0.naturalWidth) : 1080;
+      for (const el of [document.documentElement, document.body, document.getElementById('m')]) el.style.height = pageH + 'px'; }
     let labOver = false;
     if (C.labels) { const t = document.querySelector('.tpl'), im = t.querySelector('img'); const k = Math.min(ph.clientWidth / im.naturalWidth, ph.clientHeight / im.naturalHeight);
       t.style.width = Math.round(im.naturalWidth * k) + 'px'; t.style.height = Math.round(im.naturalHeight * k) + 'px'; const W = t.clientWidth, H = t.clientHeight;
@@ -62,7 +67,7 @@ body{background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",Helvetic
     let fs = 104; p.style.fontSize = fs + 'px';
     while (fs > 54 && p.getBoundingClientRect().height > ph.clientHeight * 0.46) { fs -= 2; p.style.fontSize = fs + 'px'; }
     window.LAYOUT = { media_height: ph.clientHeight, punch_px: fs, broken_images: imgs.filter(i => !i.naturalWidth).map(i => i.src),
-      labels_fit: !labOver, overflow: labOver || ph.clientHeight < 560 || p.getBoundingClientRect().height > ph.clientHeight * 0.5 };
+      page_h: pageH, labels_fit: !labOver, overflow: labOver || ph.clientHeight < (C.bare ? 400 : 560) || p.getBoundingClientRect().height > ph.clientHeight * 0.5 };
     window.READY = true;
   });
 })();

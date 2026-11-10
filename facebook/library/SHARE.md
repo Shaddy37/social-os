@@ -13,3 +13,8 @@ Public image links (the cards go on public Facebook anyway). Newest at the botto
 | 2026-11-10 | facebook/library/posts/2026-11-10-fable-test-cat/card.png | freeimage | https://iili.io/nmX3XPS.png |
 | 2026-11-10 | facebook/library/posts/2026-11-10-fable-distracted/card.png | freeimage | https://iili.io/nmX3vNj.png |
 | 2026-11-10 | facebook/library/posts/2026-11-10-fable-drake/card.png | freeimage | https://iili.io/nmX3gVV.png |
+| 2026-11-10 | facebook/library/x/2026-11-10-fable-test-cat.png | freeimage | https://iili.io/nmX6Wfp.png |
+| 2026-11-10 | facebook/library/x/2026-11-10-fable-distracted.png | freeimage | https://iili.io/nmX6hgI.png |
+| 2026-11-10 | facebook/library/x/2026-11-10-fable-drake.png | freeimage | https://iili.io/nmX6N5X.png |
+| 2026-11-10 | facebook/library/x/2026-11-10-fable-fermat.png | freeimage | https://iili.io/nmX6vzG.png |
+| 2026-11-10 | facebook/library/x/2026-11-09-jensen-chinese-models.png | freeimage | https://iili.io/nmX6Ss4.png |

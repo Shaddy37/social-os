@@ -13,6 +13,7 @@ const dir = path.resolve(dirArg);
 const ti = args.indexOf('--theme');
 const card = JSON.parse(fs.readFileSync(path.join(dir, 'card.json'), 'utf8'));
 if (ti > -1) card.theme = args[ti + 1];
+if (args.includes('--bare')) card.bare = true; // the plain meme for X: no head strip, no setup line
 
 const url = p => pathToFileURL(p).href;
 const logo = n => {
@@ -42,8 +43,8 @@ await page.waitForFunction(() => window.READY === true, null, { timeout: 20000 }
 const layout = await page.evaluate(() => window.LAYOUT);
 const out = path.join(dir, 'out');
 fs.mkdirSync(out, { recursive: true });
-const name = card.theme === 'dark' ? 'card-dark.png' : 'card.png';
-await page.screenshot({ path: path.join(out, name), clip: { x: 0, y: 0, width: 1080, height: 1350 } });
+const name = card.bare ? 'x.png' : card.theme === 'dark' ? 'card-dark.png' : 'card.png';
+await page.screenshot({ path: path.join(out, name), clip: { x: 0, y: 0, width: 1080, height: layout.page_h || 1350 } });
 await browser.close();
 fs.writeFileSync(path.join(out, 'layout.json'), JSON.stringify(layout, null, 2));
 console.log(`rendered ${path.relative(ROOT, path.join(out, name))} (2160x2700)`);
