@@ -1,0 +1,10 @@
+{
+  "theme": "light",
+  "setup": "Anthropic says Fable 5.2 keeps suspecting it's being tested.",
+  "logos": ["claude.svg"],
+  "image": "template.jpg",
+  "labels": [
+    { "t": "ANTHROPIC: IT'S JUST A NORMAL TASK, I PROMISE", "x": 25, "y": 15, "w": 46, "s": 0.062, "h": 0.28 },
+    { "t": "FABLE 5.2: THIS IS A TEST, ISN'T IT", "x": 75, "y": 15, "w": 46, "s": 0.062, "h": 0.28 }
+  ]
+}

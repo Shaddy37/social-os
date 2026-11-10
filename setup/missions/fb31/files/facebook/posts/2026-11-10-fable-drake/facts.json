@@ -1,0 +1,4 @@
+{ "facts": [
+  { "value": "50%", "claim": "during the launch promotion Fable can use up to 50% of weekly usage limits on Pro plans and standard Team seats", "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2", "date": "2026-11-10" },
+  { "value": "template", "claim": "Drake Hotline Bling, the classic meme template (imgflip)", "source": "https://imgflip.com/memetemplates", "date": "2026-11-10" }
+] }

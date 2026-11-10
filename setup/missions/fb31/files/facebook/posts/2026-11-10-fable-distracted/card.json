@@ -1,0 +1,11 @@
+{
+  "theme": "light",
+  "setup": "Claude Pro users this week:",
+  "logos": ["claude.svg"],
+  "image": "template.jpg",
+  "labels": [
+    { "t": "FABLE 5.2 (FREE TILL NOV 16)", "x": 27, "y": 74, "w": 34, "s": 0.055, "h": 0.26 },
+    { "t": "ME", "x": 59, "y": 50, "w": 20, "s": 0.08, "h": 0.18 },
+    { "t": "OPUS 5.5", "x": 84, "y": 60, "w": 26, "s": 0.06, "h": 0.2 }
+  ]
+}

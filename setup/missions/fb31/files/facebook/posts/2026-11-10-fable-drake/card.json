@@ -1,0 +1,10 @@
+{
+  "theme": "light",
+  "setup": "Fable 5.2 can eat 50% of your weekly limit.",
+  "logos": ["claude.svg"],
+  "image": "template.jpg",
+  "labels": [
+    { "t": "Asking Fable 5.2 to fix a typo", "x": 75, "y": 25, "w": 44, "s": 0.075, "h": 0.42, "plain": true },
+    { "t": "Saving Fable 5.2 for the bug nobody can fix", "x": 75, "y": 75, "w": 44, "s": 0.075, "h": 0.42, "plain": true }
+  ]
+}

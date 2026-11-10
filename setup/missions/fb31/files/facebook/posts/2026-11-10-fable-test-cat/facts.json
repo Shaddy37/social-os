@@ -1,0 +1,4 @@
+{ "facts": [
+  { "value": "tested", "claim": "Anthropic: \"Claude Mythos 5.2 and Fable 5.2 each voice suspicion that they are being evaluated more often than any of our recent models\"", "source": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/", "date": "2026-11-10" },
+  { "value": "template", "claim": "Woman Yelling At Cat, the classic meme template (imgflip)", "source": "https://imgflip.com/memetemplates", "date": "2026-11-10" }
+] }
