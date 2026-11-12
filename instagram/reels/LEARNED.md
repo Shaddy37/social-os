@@ -86,3 +86,9 @@ Every entry: date and time, his words, the rule, where the rule now lives.
 - Built: `HOOKS.md` (frame 0, the line, the voice, styles, the check), the 13-piece motion library, punch-word captions, and the motion demo on MiroFish's real assets.
 - Blocked: the workspace ran out of AI credits (no voice, video or music), so the MiroFish voiceover reel waits; its hook is written ("Test your launch on thousands of fake people first." / "A student built this in ten days. A billionaire backed it within a day.").
 - Learned: the page already uses the id `st` for the stage, so a piece called `st` broke the frame. Ids st, grid, wm, L, cap are reserved.
+
+## Nov 12, 2026 · CREAM CUT becomes the default voiceover style
+- Shadab, 6:38 PM: "make reel like this exclude the avatar the character the animation of this reel make reels aniamtion like these in this reference reel exclude character the cretor below" (reference: a cream-background Claude rant reel with a creator on camera; the creator is excluded).
+- Rule: cream canvas, one prop or window card per beat every 1 to 2 s, slide-up entrances, hard cuts, static camera, word-by-word captions with serif italic keywords, foley sound. Real screenshots still required.
+- Lives in: instagram/reels/STYLES.md (default), instagram/reels/cream-cut/README.md (rules + pipeline), cream-cut/gold/r45_claude_seo.py (gold).
+- Same day: the first Claude SEO reel (gradient Highlight look) was called "needs work"; the Cream Cut v2 replaced it.

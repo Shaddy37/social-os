@@ -32,7 +32,7 @@ If he has already pasted the article, deliver a replacement-only rendered HTML s
 
 When he does ask: Wednesday, a focused guide, usually 1,500 to 2,500 words. Sunday, a deeper workflow or system, usually 3,000 to 5,000. Useful ranges, not padding quotas. Daily Note as discovery and conversation, not an automatic email or repeated teaser. No calendar scheduling is enabled by these preferences.
 
-Open with the reader need or a supported point. Explain what it is, the practical steps, checks, limits and a useful next move. Use a specific ending from the piece, different from the previous one. No default offer/footer, generic "free AI guides" ending, AI-detector certificate or personal anecdote requirement.
+Open with the reader need or a supported point. Explain what it is, the practical steps, checks, limits and a useful next move. Use a specific ending from the piece, different from the previous one. No generic "free AI guides" ending, AI-detector certificate or personal anecdote requirement. **CTAs inside the article are required (Nov 12):** subscribe after the intro, share in the middle, a comment question, subscribe again at the end and a P.S. restack ask, each written for that article (`LEARNED-2026-11-12.md`).
 
 ## New issue contract
 

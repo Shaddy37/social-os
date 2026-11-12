@@ -26,7 +26,10 @@ For Facebook or Facebook group requests, read `facebook/README.md`, `facebook/PL
 ```
 /update          (pulls the newest OS from GitHub: Brain pushes improvements there)
 npm run today
+npm run dashboard   (http://localhost:4321: every piece, what is still unposted, the 6-week history)
 ```
+
+Newest handoff: `HANDOFF-2026-11-12.md`. Reel default style: **Cream Cut** (`instagram/reels/STYLES.md`, `instagram/reels/cream-cut/README.md`); STYLES.md beats the older look lines in law 28. X lane: `x/README.md` (3 posts a day). Every finished piece goes on the dashboard (`DISTRIBUTION.md` 2).
 
 It prints today's pillar, theme (light or dark), and the ONE next step. Do that step. Nothing else.
 Shadab never types npm or git. You run every command. If he forgets a command, run /help.
