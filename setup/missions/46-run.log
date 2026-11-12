@@ -1,0 +1,14 @@
+MISSION 46 RUN, 2026-11-12 14:13 UTC
+SEEDED 35 pieces
+AGENTS.md ok
+PLAYBOOK ok
+board.json ok
+dashboard scripts ok
+py ok instagram/reels/cream-cut/align.py
+py ok instagram/reels/cream-cut/cream.py
+py ok instagram/reels/cream-cut/eng.py
+py ok instagram/reels/cream-cut/logos.py
+py ok instagram/reels/cream-cut/mix.py
+py ok instagram/reels/cream-cut/voice.py
+py ok instagram/reels/cream-cut/gold/r45_claude_seo.py
+py ok instagram/reels/cream-cut/gold/r45_mix.py
