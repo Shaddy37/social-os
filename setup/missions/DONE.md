@@ -49,3 +49,4 @@ fb32 · 2026-11-10 · Plain X versions of the 5 memes (render --bare, library/x/
 44 · 2026-11-12 · VO for reels 45 + 46 (run by Brain on GitHub)
 45 · 2026-11-12 · reels 45 + 46 logged, cream style learned (run by Brain on GitHub)
 46 · 2026-11-12 · Nov 12 OS update wired: Cream Cut default, dashboard, X lane, Substack CTAs (run by Brain on GitHub)
+47 · 2026-11-12 · Greek statue images for the dashboard (run by Brain on GitHub)
