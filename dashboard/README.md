@@ -1,25 +1,33 @@
-# Social OS dashboard (localhost)
-
-One page that shows every piece the OS made, where it still needs to go, and what is already live.
+# Pantheon: the Social OS dashboard (v2)
 
 ```
 npm run dashboard        # then open http://localhost:4321
 ```
+No install, no account (Node 18+). Fonts load from Google Fonts when online, with serif fallbacks offline.
 
-No install, no account, no internet needed (Node 18+). Data lives in `dashboard/board.json`, so it travels with the repo.
+## The five rooms
+| key | room | what it is for |
+|---|---|---|
+| 1 | **Agora** | Today. Goal tiles (made vs goal, platform posts live), the Post next queue, backlog, ‹ › to change day. |
+| 2 | **Atelier** | Every piece as a card. Filter by type and state. Click any card to open it. |
+| 3 | **Oracle** | Your numbers from `data/me/study-*.json`: latest week KPIs, 16-week trend, format lift, best days, hook lab, top 10, Instagram, and what you posted from the OS. Plus three plain verdicts: what worked, what to fix, what to do this week. |
+| 4 | **Archive** | Six-week heatmap and every platform post you ticked, newest first. |
+| 5 | **Laws** | Platform rules and the routing table. |
 
-## What you see
-- **Today's goal**: the daily plan (1 LinkedIn, 2 reels, 1 carousel, 2 singles, 2 Facebook, 3 X) as made vs goal, plus how many are fully posted. Use ‹ › to look at another day.
-- **Post next**: every piece with a platform still not posted, newest first, with its file, captions, cover and pin links.
-- **Platform chips**: click to move a platform along: ready → scheduled → posted (posted stamps the date and time). "All posted" ticks every platform at once.
-- **Everything**: the full list, including finished pieces (faded).
-- **History**: a 6-week heatmap of platform posts per day, totals per platform, and every posted piece.
+**Open a piece** and you get: one tab per platform with its status, a preview of how the post will look on that platform (Instagram feed or Reels, YouTube Shorts, TikTok, LinkedIn with your comments, Facebook profile or group, X thread, Pinterest pin, Substack Note or article), every caption block with a Copy button, a character count against the platform limit, auto checks (banned words, dashes, hashtag count, the 125-character fold, links where they are not allowed), alt text, and every file link. Arrow keys move between pieces.
+
+Keys: `1`-`5` rooms, `/` search (titles and every caption), `Esc` close, `←` `→` next piece. Deep link: `/#atelier&open=reel-45&pl=instagram`.
+
+## Statues
+Arch frames show Shadab pointing at things. They use `assets/statue-<pose>.png` when it exists (Gemini marble statues, `scripts/statue_gemini.py`, mission 47) and fall back to the gallery photos in `assets/statues/photo-<pose>.jpg`. Poses: r1 r4 c1 point left, r3 c2 f1 point right, r2 points up.
+
+## Numbers
+The Oracle reads `data/me/study-<net>.json`, built by the Apify pull (`jobs/run.json` tasks `scrape:<net>:me:<n>`, then `study-me:<net>`). It shows a red banner when the data is older than 3 days. Posted pieces get matched to scraped posts by date and hook, or an agent can write `metrics: { platform: { likes, comments, views, lift, url } }` on the piece.
 
 ## Rules for agents (DISTRIBUTION.md step 2)
-1. A piece is not done until it is on this board. After every finished piece run:
-   `node dashboard/add.mjs --type reel --title "47 Tool name" --made 2026-11-13 --main <mp4 link> --texts <zip link> --cover <link> --pin <link> --note "Cream Cut, 41 s"`
-   Types: linkedin, reel, carousel, single, facebook, x, substack, note. Platforms come from `routing` in board.json (override with `--platforms a,b`).
-2. Never mark anything posted yourself. Only Shadab ticks, or you tick exactly what he tells you he posted (with the platform).
-3. Keep the ClickUp "Reels tracker" board in sync until Shadab says the dashboard replaces it.
-4. A broken save keeps `board.json.bak` next to the file.
-5. `seed_board.py` made the first board (reels 22 to 46 + the Nov 12 pack). It never overwrites an existing board.
+1. A piece is not done until it is on this board **with captions and a thumbnail**:
+   `node dashboard/add.mjs --type reel --title "47 Tool" --made 2026-11-13 --main <mp4 link> --cover <link> --pin <link> --captions <caption folder> --thumb <cover.jpg> --duration 41 --style "Cream Cut"`
+   Fix one later: `node dashboard/add.mjs --id reel-47 --update yes --captions <folder>`.
+2. Images Shadab posts by hand (singles, carousel slides, LinkedIn GIF) go in `dashboard/files/<date>/` so the dashboard links straight to them. Videos stay as ClickUp links.
+3. Never mark anything posted yourself. Only Shadab ticks, or you tick exactly what he tells you he posted.
+4. A broken save keeps `board.json.bak`.
