@@ -1,5 +1,5 @@
 {
-  "tasks": ["scrape:facebook-groups:study:8", "scrape:facebook-pages:study:10", "scrape:facebook-report:study", "spend"],
-  "why": "Shadab, Nov 8: \"get to know top compitators and their stle and what get more views and more and more things\". Round 2: top posts of Vibe Coding is Life + 3 AI groups round 1 surfaced, the Kanji Low AI page and Julian Goldie. About $0.26, then the free report over both rounds.",
-  "at": "2026-11-08T16:05:00+05:00"
+  "tasks": ["scrape:linkedin:me:15", "scrape:x:me:40", "scrape:instagram:me", "study-me:linkedin", "study-me:x", "study-me:instagram", "spend"],
+  "why": "Shadab, Nov 12, 22:38: \"a week of data from apify how much this got then what get week what need improvement\". His own accounts only (watchlist me). About $0.05.",
+  "at": "2026-11-12T22:45:00+05:00"
 }
