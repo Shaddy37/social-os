@@ -1,0 +1,10 @@
+MISSION 44 RUN, 2026-11-12 13:08 UTC
+VOICE OK r45_claude_seo gemini-3.8-flash-tts 2140828 bytes
+VOICE OK r46_rea_video gemini-3.8-flash-tts 2434588 bytes
+total 4480
+drwxr-xr-x  2 runner runner    4096 Nov 12 13:08 .
+drwxrwxrwt 13 root   root      4096 Nov 12 13:08 ..
+-rw-r--r--  1 runner runner 2140828 Nov 12 13:08 r45_claude_seo_vo.wav
+-rw-r--r--  1 runner runner 2434588 Nov 12 13:08 r46_rea_video_vo.wav
+UPLOADED r45_claude_seo_vo.wav
+UPLOADED r46_rea_video_vo.wav

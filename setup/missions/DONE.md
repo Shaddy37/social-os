@@ -46,3 +46,4 @@ fb30 · 2026-11-10 · Facebook: 4 Fable 5.2 pieces packed (advice, free week, Fe
 43 · 2026-11-10 · reel 38 logged (run by Brain on GitHub)
 fb31 · 2026-11-10 · Facebook: classic meme templates in meme.html, 3 Fable 5.2 memes (cat, distracted, drake) packed + public links (run by Brain on GitHub)
 fb32 · 2026-11-10 · Plain X versions of the 5 memes (render --bare, library/x/, x.txt), public links (run by Brain on GitHub)
+44 · 2026-11-12 · VO for reels 45 + 46 (run by Brain on GitHub)
