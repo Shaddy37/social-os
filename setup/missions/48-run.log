@@ -1,0 +1,25 @@
+MISSION 48 RUN, 2026-11-12 17:45 UTC
+sticker: ./instagram/library/profile/profile-sticker.png
+total 2996
+drwxr-xr-x  2 runner runner    4096 Nov 12 17:45 .
+drwxrwxrwt 14 root   root      4096 Nov 12 17:45 ..
+-rw-r--r--  1 runner runner   26822 Nov 12 17:45 board-current.json
+-rw-r--r--  1 runner runner  255352 Nov 12 17:45 c1.jpg
+-rw-r--r--  1 runner runner  208160 Nov 12 17:45 c2.jpg
+-rw-r--r--  1 runner runner  166575 Nov 12 17:45 data-me.zip
+-rw-r--r--  1 runner runner  191051 Nov 12 17:45 f1.jpg
+-rw-r--r--  1 runner runner 1351398 Nov 12 17:45 profile-sticker.png
+-rw-r--r--  1 runner runner  206303 Nov 12 17:45 r1.jpg
+-rw-r--r--  1 runner runner  211703 Nov 12 17:45 r2.jpg
+-rw-r--r--  1 runner runner  219843 Nov 12 17:45 r3.jpg
+-rw-r--r--  1 runner runner  208035 Nov 12 17:45 r4.jpg
+UPLOADED board-current.json
+UPLOADED c1.jpg
+UPLOADED c2.jpg
+UPLOADED data-me.zip
+UPLOADED f1.jpg
+UPLOADED profile-sticker.png
+UPLOADED r1.jpg
+UPLOADED r2.jpg
+UPLOADED r3.jpg
+UPLOADED r4.jpg
