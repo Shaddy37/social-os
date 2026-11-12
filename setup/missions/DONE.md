@@ -52,3 +52,4 @@ fb32 · 2026-11-10 · Plain X versions of the 5 memes (render --bare, library/x/
 47 · 2026-11-12 · Greek statue images for the dashboard (run by Brain on GitHub)
 48 · 2026-11-12 · sent photos + stats to Brain for dashboard v2
 49 · 2026-11-12 · Pantheon dashboard v2 installed
+50 · 2026-11-12 · dashboard: no fade-in
