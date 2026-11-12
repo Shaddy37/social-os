@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Social OS</title>
+<style>
+:root{--ink:#0A0A0A;--mut:#78716C;--line:#E7E5E4;--bg:#FAFAF9;--ready:#E7E5E4;--sched:#FDE68A;--post:#BBF7D0;--g:linear-gradient(90deg,#6D28D9,#C026D3,#EA580C)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,-apple-system,"Segoe UI",system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:14px 22px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+h1{font-size:20px;margin:0;font-weight:800;letter-spacing:-.02em}h1 b{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{display:flex;gap:6px}nav button,.btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font:600 13px Inter,system-ui;cursor:pointer}
+nav button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+input[type=search]{margin-left:auto;border:1px solid var(--line);border-radius:999px;padding:7px 14px;min-width:220px;font:14px Inter,system-ui}
+main{max-width:1180px;margin:0 auto;padding:20px 22px 80px}
+.day{display:flex;align-items:center;gap:10px;margin:4px 0 12px}.day h2{margin:0;font-size:17px}
+.goals{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:26px}
+.goal{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}.goal .k{font:600 12px Inter,system-ui;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.goal .n{font-size:26px;font-weight:800;margin-top:2px}.goal .n small{font-size:14px;color:var(--mut);font-weight:600}.bar{height:6px;background:#F1EFEC;border-radius:6px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--g)}
+.goal .p{font-size:12px;color:var(--mut);margin-top:6px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px;display:grid;grid-template-columns:1fr auto;gap:8px 16px}
+.t{font-weight:700}.meta{font-size:13px;color:var(--mut)}.badge{display:inline-block;font:700 11px Inter,system-ui;text-transform:uppercase;letter-spacing:.04em;border-radius:6px;padding:2px 7px;background:#F5F3FF;color:#6D28D9;margin-right:8px;vertical-align:1px}
+.files a{font-size:13px;color:#6D28D9;margin-right:12px;text-decoration:none;font-weight:600}.files a:hover{text-decoration:underline}
+.chips{display:flex;flex-wrap:wrap;gap:6px;grid-column:1/-1}.chip{border:0;border-radius:999px;padding:5px 12px;font:600 12.5px Inter,system-ui;cursor:pointer;background:var(--ready)}
+.chip.scheduled{background:var(--sched)}.chip.posted{background:var(--post)}.chip .s{opacity:.6;font-weight:500;margin-left:4px}
+.side{display:flex;gap:6px;align-items:start}.done{opacity:.55}
+.legend{font-size:12.5px;color:var(--mut);margin:-4px 0 14px}.legend span{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 4px 0 10px;vertical-align:-1px}
+.heat{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;max-width:560px}.heat div{aspect-ratio:1;border-radius:6px;background:#F1EFEC;font:600 11px Inter,system-ui;color:#57534E;display:flex;align-items:end;justify-content:end;padding:4px}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;max-width:560px;font:600 11px Inter,system-ui;color:var(--mut);margin-bottom:6px}
+.tot{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.tot div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13px}.tot b{font-size:18px;margin-right:6px}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 16px;border-radius:999px;font:600 13px Inter,system-ui;opacity:0;transition:.2s}
+h3{font-size:15px;margin:26px 0 10px}.empty{color:var(--mut);padding:30px 0}
+</style></head><body>
+<header><h1>Social <b>OS</b></h1><nav><button data-v="next" class="on">Post next</button><button data-v="all">Everything</button><button data-v="hist">History</button></nav><input type="search" id="q" placeholder="Search pieces"></header>
+<main id="app"></main><div id="toast">Saved</div>
+<script>
+const NAMES={linkedin:'LinkedIn',instagram:'Instagram',youtube:'YouTube',tiktok:'TikTok',facebook:'Facebook',pinterest:'Pinterest',x:'X',substack:'Substack',substack_note:'Substack Note',facebook_group:'FB groups'};
+const TYPES={linkedin:'LinkedIn post',reel:'Reel',carousel:'Carousel',single:'Single',facebook:'Facebook',x:'X post',substack:'Substack article',note:'Substack Note'};
+const ORDER=['ready','scheduled','posted'];
+let B=null,view='next',day=new Date().toISOString().slice(0,10),q='';
+const $=s=>document.querySelector(s);
+async function load(){B=await (await fetch('/api/board')).json();draw()}
+async function save(){const r=await fetch('/api/board',{method:'POST',body:JSON.stringify(B)});toast(r.ok?'Saved':'Save failed')}
+function toast(t){const e=$('#toast');e.textContent=t;e.style.opacity=1;setTimeout(()=>e.style.opacity=0,1100)}
+const done=p=>Object.values(p.status).every(s=>s==='posted');
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function shift(n){const d=new Date(day+'T12:00:00');d.setDate(d.getDate()+n);day=d.toISOString().slice(0,10);draw()}
+function goals(){
+  const g=B.goal,made=B.pieces.filter(p=>p.made===day);
+  return `<div class="day"><button class="btn" onclick="shift(-1)">‹</button><h2>${new Date(day+'T12:00:00').toDateString()}</h2><button class="btn" onclick="shift(1)">›</button></div>
+  <div class="goals">${Object.entries(g).map(([t,n])=>{const m=made.filter(p=>p.type===t),mc=m.length,pc=m.filter(done).length;
+  return `<div class="goal"><div class="k">${TYPES[t]||t}</div><div class="n">${mc}<small> / ${n} made</small></div><div class="bar"><i style="width:${Math.min(100,mc/n*100)}%"></i></div><div class="p">${pc} fully posted</div></div>`}).join('')}</div>`}
+function card(p){
+  const f=p.files||{};const links=Object.entries(f).map(([k,u])=>`<a href="${esc(u)}" target="_blank">${{main:'File',texts:'Captions',cover:'Cover',pin:'Pin'}[k]||k}</a>`).join('');
+  const chips=Object.entries(p.status).map(([pl,s])=>`<button class="chip ${s}" onclick="cyc('${p.id}','${pl}')">${NAMES[pl]||pl}<span class="s">${s==='posted'&&p.posted[pl]?'posted '+p.posted[pl].slice(5,10):s}</span></button>`).join('');
+  return `<div class="card ${done(p)?'done':''}"><div><div class="t"><span class="badge">${TYPES[p.type]||p.type}</span>${esc(p.title)}</div><div class="meta">made ${p.made}${p.note?' · '+esc(p.note):''}</div><div class="files">${links}</div></div>
+  <div class="side">${done(p)?'':`<button class="btn" onclick="allPosted('${p.id}')">All posted</button>`}</div><div class="chips">${chips}</div></div>`}
+function cyc(id,pl){const p=B.pieces.find(x=>x.id===id);const s=p.status[pl];const n=ORDER[(ORDER.indexOf(s)+1)%3];p.status[pl]=n;
+  if(n==='posted')p.posted[pl]=new Date().toISOString().slice(0,16);else delete p.posted[pl];save();draw()}
+function allPosted(id){const p=B.pieces.find(x=>x.id===id);const t=new Date().toISOString().slice(0,16);for(const k in p.status){if(p.status[k]!=='posted'){p.status[k]='posted';p.posted[k]=t}}save();draw()}
+function list(ps){ps=ps.filter(p=>!q||(p.title+' '+p.note+' '+p.type).toLowerCase().includes(q));
+  return ps.length?ps.map(card).join(''):'<div class="empty">Nothing here.</div>'}
+function hist(){
+  const days=[];const end=new Date();end.setHours(12);for(let i=41;i>=0;i--){const d=new Date(end);d.setDate(d.getDate()-i);days.push(d.toISOString().slice(0,10))}
+  const cnt={},tot={};for(const p of B.pieces)for(const [pl,t] of Object.entries(p.posted||{})){const d=t.slice(0,10);cnt[d]=(cnt[d]||0)+1;tot[pl]=(tot[pl]||0)+1}
+  const max=Math.max(1,...Object.values(cnt));const off=(new Date(days[0]+'T12:00:00').getDay()+6)%7;
+  const cells=Array(off).fill('<div style="background:transparent"></div>').concat(days.map(d=>{const c=cnt[d]||0;const a=c?0.18+0.82*c/max:0;
+    return `<div title="${d}: ${c} posts" style="background:${c?`rgba(192,38,211,${a})`:'#F1EFEC'};color:${a>.55?'#fff':'#57534E'}">${c||''}</div>`}));
+  const posted=B.pieces.filter(p=>Object.keys(p.posted||{}).length).sort((a,b)=>Math.max(...Object.values(b.posted).map(Date.parse))-Math.max(...Object.values(a.posted).map(Date.parse)));
+  return `<h3>Last 6 weeks: platform posts per day</h3><div class="wk">${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(x=>`<span>${x}</span>`).join('')}</div><div class="heat">${cells.join('')}</div>
+  <div class="tot">${Object.entries(tot).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div><b>${v}</b>${NAMES[k]||k}</div>`).join('')||'<div>No posts ticked yet</div>'}</div><h3>Posted pieces</h3>${list(posted)}`}
+function draw(){
+  const pend=B.pieces.filter(p=>!done(p)).sort((a,b)=>b.made.localeCompare(a.made));
+  let h=goals()+`<div class="legend">Click a platform to move it along:<span style="background:var(--ready)"></span>ready<span style="background:var(--sched)"></span>scheduled<span style="background:var(--post)"></span>posted</div>`;
+  if(view==='next')h+=`<h3>Post next · ${pend.length} pieces waiting</h3>`+list(pend);
+  if(view==='all')h+=list([...B.pieces].sort((a,b)=>b.made.localeCompare(a.made)));
+  if(view==='hist')h=hist();
+  $('#app').innerHTML=h}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));b.classList.add('on');view=b.dataset.v;draw()});
+$('#q').oninput=e=>{q=e.target.value.toLowerCase();draw()};
+load();
+</script></body></html>
