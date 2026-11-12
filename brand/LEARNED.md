@@ -221,3 +221,9 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - Real pages are captured in the cloud browser at 1080 wide, then cropped and upscaled with an unsharp mask. Text lines (about 17 px on the page) are too small even at 1.1x: zoom the card to about 1.5x and pan to the highlighted words, or crop the single card (36, $0.14) and show it at 1.6x.
 - Retention adds that cost nothing: a thin gradient progress bar on top, an open-loop chip in the hook that the reel pays off later ("+ the one test Haiku still wins" closes at THE CATCH), a stamp on every key number.
 - Voice tightened from 42.6 s to 36.0 s (gaps to 0.17 s, 1.05x).
+
+## Nov 12, 2026 · reel 45: the CREAM style (Shadab's reference reel, creator excluded)
+- Cream background #F4F2EE, terracotta #D97757 accent, dark cards #1C1B1A, white macOS-style window cards with 3 dots and a small title, soft shadows.
+- Captions word by word, Inter Bold ~86 px centered at about 59% height; keywords in a serif bold italic.
+- One object in the upper middle per beat (emoji prop, logo tile, window card, real screenshot in a window), a new beat every 1 to 2 s, slide-up entrance with a slight overshoot, hard cuts, static camera.
+- Sound is foley matched to the action: clicks on buttons, coins, ticks on counters, whistle on drops, typing on terminals, soft whoosh per beat.
