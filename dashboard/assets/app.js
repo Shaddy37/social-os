@@ -54,7 +54,7 @@ const chip = (p, k, full) => `<span class="pill chip st-${p.status[k]}" data-chi
 const cycle = (id, k, to) => {
   const p = piece(id); const nx = to || STATUS[(STATUS.indexOf(p.status[k]) + 1) % 3];
   p.status[k] = nx; p.posted = p.posted || {};
-  if (nx === 'posted') p.posted[k] = new Date().toISOString().slice(0, 16); else delete p.posted[k];
+  if (nx === 'posted') p.posted[k] = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 16); else delete p.posted[k];
   save(`${PL[k]?.n || k} → ${nx}`); render();
   if (cur === id) openPiece(id, curPl);
 };
@@ -174,7 +174,7 @@ function openPiece(id, pl) {
   $('#drawer').classList.add('on'); $('#scrim').classList.add('on');
   $$('#drawer [data-pl]').forEach(b => b.onclick = e => { if (e.target.closest('[data-chip]')) return; openPiece(id, b.dataset.pl); });
   $('#pclose').onclick = closePiece; $('#pprev').onclick = () => idx > 0 && openPiece(list[idx - 1].id); $('#pnext').onclick = () => idx < list.length - 1 && openPiece(list[idx + 1].id);
-  $('#pall').onclick = () => { ps.forEach(k => { if (p.status[k] !== 'posted') { p.status[k] = 'posted'; (p.posted = p.posted || {})[k] = new Date().toISOString().slice(0, 16); } }); save('Every platform marked posted'); render(); openPiece(id, curPl); };
+  $('#pall').onclick = () => { ps.forEach(k => { if (p.status[k] !== 'posted') { p.status[k] = 'posted'; (p.posted = p.posted || {})[k] = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 16); } }); save('Every platform marked posted'); render(); openPiece(id, curPl); };
   $$('#drawer [data-st]').forEach(b => b.onclick = () => cycle(id, curPl, b.dataset.st));
   $$('#drawer .more').forEach(m => m.onclick = () => { m.parentElement.querySelector('.rest').style.display = 'inline'; m.remove(); });
   let si = 0; const sl = p.slides || []; const img = $('#drawer #slide');
