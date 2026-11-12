@@ -103,7 +103,7 @@
    "alt": "Vertical video with real screenshots: the CAMEL-AI OASIS figure of simulated users on X and Reddit, an X post by @slash1sol about MiroFish, a LinkedIn post by Tianqiao Chen showing GitHub Trending number 1, the MiroFish GitHub page at about 85,000 stars, the MiroFish upload, persona, agent posts, report and chat screens, the real .env.example file, a WPP Research article and the mirofish.co.uk guide line \"It is a rehearsal, not a forecast.\" Bold kinetic captions read the voiceover. Ends with Shadab Shams, @shadabdoai.",
    "thumb": "assets/thumbs/reel-22.jpg",
    "format": "9:16 video",
-   "duration": 50.0,
+   "duration": 50,
    "style": "News"
   },
   {
@@ -1463,12 +1463,15 @@
    },
    "status": {
     "linkedin": "posted",
-    "facebook": "ready",
-    "substack_note": "ready",
-    "pinterest": "ready"
+    "facebook": "posted",
+    "substack_note": "posted",
+    "pinterest": "posted"
    },
    "posted": {
-    "linkedin": "2026-11-12T12:00"
+    "linkedin": "2026-11-12T12:00",
+    "facebook": "2026-11-12T18:20",
+    "substack_note": "2026-11-12T18:20",
+    "pinterest": "2026-11-12T18:20"
    },
    "copy": {
     "linkedin": [
@@ -1707,9 +1710,11 @@
     "main": "files/2026-11-12/fb-group-comment-trigger.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-12T18:24"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -1746,9 +1751,11 @@
    "note": "text only",
    "files": {},
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-12T18:46"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -1781,13 +1788,19 @@
     "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/34c8962d-e63c-5109-99a8-682670c857df/45_pin_v2.jpg?view=open"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-12T18:30",
+    "pinterest": "2026-11-12T18:31",
+    "tiktok": "2026-11-12T18:31",
+    "facebook": "2026-11-12T18:42",
+    "youtube": "2026-11-12T18:46"
+   },
    "copy": {
     "instagram": [
      {
@@ -1904,9 +1917,11 @@
     "texts": "https://t9018822343.p.clickup-attachments.com/t9018822343/62fd3b42-5597-5b98-99c1-8290d5344c9a/X-posts-Nov-12.txt?view=open"
    },
    "status": {
-    "x": "ready"
+    "x": "posted"
    },
-   "posted": {},
+   "posted": {
+    "x": "2026-11-12T18:35"
+   },
    "copy": {
     "x": [
      {
@@ -1976,9 +1991,11 @@
     "texts": "https://t9018822343.p.clickup-attachments.com/t9018822343/62fd3b42-5597-5b98-99c1-8290d5344c9a/X-posts-Nov-12.txt?view=open"
    },
    "status": {
-    "x": "ready"
+    "x": "posted"
    },
-   "posted": {},
+   "posted": {
+    "x": "2026-11-12T18:29"
+   },
    "copy": {
     "x": [
      {
@@ -2007,9 +2024,11 @@
     "texts": "https://t9018822343.p.clickup-attachments.com/t9018822343/2883723b-1dec-57bf-875d-47e98b09e463/Substack-34-free-AI-certificates.zip?view=open"
    },
    "status": {
-    "substack": "ready"
+    "substack": "posted"
    },
-   "posted": {},
+   "posted": {
+    "substack": "2026-11-12T18:23"
+   },
    "copy": {
     "substack": [
      {
