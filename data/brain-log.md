@@ -1,52 +1,80 @@
-# brain log, 2026-11-08 10:29 UTC (push)
+# brain log, 2026-11-12 17:40 UTC (push)
 
-## scrape:facebook-groups:study:8
+## scrape:linkedin:me:15
 ```
-plan  apify~facebook-groups-scraper on 4 groups target(s), 32 posts. About $0.161
-cap   this run can cost at most $0.25. Month so far $1.49 of $2
-wait  apify~facebook-groups-scraper RUNNING 5s   wait  apify~facebook-groups-scraper RUNNING 10s   wait  apify~facebook-groups-scraper SUCCEEDED 16s   
-cost  about $0.146 for 31 items. Month about $1.63 of $2
-saved 31 items → data/raw/2026-11-08-facebook-groups.json
-next  scrape:facebook-report:study
-```
-
-## scrape:facebook-pages:study:10
-```
-plan  apify~facebook-posts-scraper on 2 pages target(s), 20 posts. About $0.101
-cap   this run can cost at most $0.25. Month so far $1.49 of $2
-wait  apify~facebook-posts-scraper RUNNING 5s   wait  apify~facebook-posts-scraper RUNNING 10s   wait  apify~facebook-posts-scraper SUCCEEDED 16s   
-cost  about $0.096 for 20 items. Month about $1.58 of $2
-saved 20 items → data/raw/2026-11-08-facebook-pages.json
-next  scrape:facebook-report:study
+FAILED
+plan  harvestapi~linkedin-profile-posts on 1 linkedin target(s), 15 posts each. About $0.030
+FAIL  budget guard: could not read this month's Apify spend, so no run. Apify said 401 on /users/me/limits: {
+  "error": {
+    "type": "user-or-token-not-found",
+    "message": "User was not found or authentication token is not valid"
+  }
+}
 ```
 
-## scrape:facebook-report:study
+## scrape:x:me:40
 ```
-report 87 posts → data/study-facebook.md + data/study-facebook.json. Top author: Kanji Low AI
+FAILED
+plan  apidojo~tweet-scraper on 1 x target(s), 40 posts in total. About $0.016
+FAIL  budget guard: could not read this month's Apify spend, so no run. Apify said 401 on /users/me/limits: {
+  "error": {
+    "type": "user-or-token-not-found",
+    "message": "User was not found or authentication token is not valid"
+  }
+}
+```
+
+## scrape:instagram:me
+```
+FAILED
+plan  apify~instagram-profile-scraper on 1 instagram target(s), 12 newest posts each. About $0.003
+FAIL  budget guard: could not read this month's Apify spend, so no run. Apify said 401 on /users/me/limits: {
+  "error": {
+    "type": "user-or-token-not-found",
+    "message": "User was not found or authentication token is not valid"
+  }
+}
+```
+
+## study-me:linkedin
+```
+studied 250 LinkedIn posts from 1 creator(s)
+  Formats: 72% single images, 17% carousels, 4% videos, 3% multi-image posts, 2% text posts, 1% articles. Best median lift: carousels (2.1x their normal).
+  Carousels: median 9 slides.
+  Caption: median 1,846 characters, 293 words, 23 lines. First line (the hook) median 65 characters.
+  Hashtags: median 5 a post. Most used: #aiautomation (115), #claudecode (85), #aifloxium (77), #agenticai (48), #buildwithai (46), #n8n (44), #ai (25), #automation (25).
+  Emoji: median 0 a post.
+  Calls to action: save 26%, P.S. 22%, comment / tell me 20%, comment WORD 17%, follow 11%, repost 7%, share 5%, DM 4%. Ends with a question: 54%.
+  Rhythm: median 4 posts a week a creator. Busiest: Thu, Tue, Wed, around 11:00, 12:00, 13:00 Pakistan time.
+wrote  data/me/study-linkedin.md + .json
+```
+
+## study-me:x
+```
+FAILED
+FAIL  none is missing or broken
+```
+
+## study-me:instagram
+```
+studied 12 Instagram posts from 1 creator(s)
+  Formats: 83% single images, 17% reels. Best median lift: single images (0x their normal).
+  Size: 92% 4:5 portrait, 8% 9:16 tall.
+  Caption: median 1,052 characters, 154 words, 15 lines. First line (the hook) median 60 characters.
+  Hashtags: median 5 a post. Most used: #buildinpublic (5), #claudecode (3), #softwareengineering (3), #solopreneur (3), #artificialintelligence (3), #claudeai (2), #anthropic (2), #webdev (2).
+  Emoji: median 1 a post.
+  Calls to action: save 67%, comment WORD 33%, comment / tell me 33%, follow 25%. Ends with a question: 17%.
+  Rhythm: median 2 posts a week a creator. Busiest: Thu, Tue, Sun, around 10:00, 12:00, 18:00 Pakistan time.
+wrote  data/me/study-instagram.md + .json
 ```
 
 ## spend
 ```
-month  $1.63 used (2026-11-04 to 2026-12-03), plan FREE. OS budget $2, left $0.37
-   $0.500   1 runs   250 rows  harvestapi~linkedin-profile-posts
-   $0.400   1 runs   200 rows  harvestapi~linkedin-post-search
-   $0.257   2 runs    51 rows  apify~facebook-groups-scraper
-   $0.247   2 runs    46 rows  apify~facebook-posts-scraper
-   $0.241   1 runs    40 rows  apify~facebook-search-scraper
-   $0.053   2 runs   202 rows  scrapegeist~instagram-profile-posts-scraper
-   $0.019   1 runs     7 rows  apify~instagram-scraper
-   $0.016   2 runs     6 rows  apify~instagram-profile-scraper
-  run 2026-11-08 15:29  API       SUCCEEDED   16 rows  $0.096  apify~facebook-posts-scraper
-  run 2026-11-08 15:29  API       SUCCEEDED   31 rows  $0.156  apify~facebook-groups-scraper
-  run 2026-11-08 15:24  API       SUCCEEDED   20 rows  $0.101  apify~facebook-groups-scraper
-  run 2026-11-08 15:23  API       SUCCEEDED   30 rows  $0.151  apify~facebook-posts-scraper
-  run 2026-11-08 15:23  API       SUCCEEDED   40 rows  $0.241  apify~facebook-search-scraper
-  run 2026-11-05 23:45  API       SUCCEEDED    7 rows  $0.019  apify~instagram-scraper
-  run 2026-11-05 17:51  API       SUCCEEDED  101 rows  $0.026  scrapegeist~instagram-profile-posts-scraper
-  run 2026-11-05 17:51  API       SUCCEEDED    1 rows  $0.003  apify~instagram-profile-scraper
-  run 2026-11-05 16:53  API       SUCCEEDED  101 rows  $0.026  scrapegeist~instagram-profile-posts-scraper
-  run 2026-11-05 16:22  API       SUCCEEDED    5 rows  $0.013  apify~instagram-profile-scraper
-  run 2026-11-04 16:38  API       SUCCEEDED  250 rows  $0.500  harvestapi~linkedin-profile-posts
-  run 2026-11-04 16:38  API       SUCCEEDED   10 rows  $0.004  apidojo~tweet-scraper
-wrote  data/apify-spend.md
+FAILED
+FAIL  Apify said 401 on /users/me/limits: {
+  "error": {
+    "type": "user-or-token-not-found",
+    "message": "User was not found or authentication token is not valid"
+  }
+}
 ```

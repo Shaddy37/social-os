@@ -1,6 +1,6 @@
 # Study: Instagram, 1 creator(s), 12 posts (auto-built by npm run study. No AI. Do not edit by hand)
 
-raw: data/raw/2026-11-05-instagram-me.json · built 2026-11-05 12:58 UTC · lift = engagement / that creator's own median post (likes + 2 x comments)
+raw: data/raw/2026-11-05-instagram-me.json · built 2026-11-12 17:40 UTC · lift = engagement / that creator's own median post (likes + 2 x comments)
 
 ## What they have in common
 
