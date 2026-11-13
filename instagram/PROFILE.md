@@ -50,3 +50,6 @@ Retired: the first bio A ("Solo builder from Pakistan" + flag). Never use it.
 - Keep the handle @shadabdoai. It is on every graphic.
 - Posting window 20:00 to 23:00 PKT = 10 AM to 1 PM New York, 3 to 6 PM London. It already fits a world audience.
 - Captions are written for search since Nov 6 (PLAYBOOK.md section 5, CAPTIONS.md).
+
+## New account (Nov 13, 2026)
+Shadab moved to https://www.instagram.com/shadab.do.ai/ because the old account (shadabdoai) still got near-zero views. Watermark stays **@shadabdoai** on every piece (his call). Warm-up week: profile complete, 1 post a day, normal scrolling and comments, then the full daily plan.

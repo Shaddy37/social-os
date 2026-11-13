@@ -55,3 +55,4 @@ fb32 · 2026-11-10 · Plain X versions of the 5 memes (render --bare, library/x/
 50 · 2026-11-12 · dashboard: no fade-in
 51 · 2026-11-12 · dashboard ticks in local time
 52 · 2026-11-13 · Simple Icons logos for viral templates
+53 · 2026-11-13 · logos from jsDelivr + new IG shadab.do.ai
