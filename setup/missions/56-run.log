@@ -1,0 +1,32 @@
+MISSION 56 RUN, 2026-11-13 07:11 UTC
+VOICE OK r47_cc_shortcuts gemini-3.8-flash-tts 2087068 bytes
+total 2048
+drwxr-xr-x  2 runner runner    4096 Nov 13 07:11 .
+drwxrwxrwt 13 root   root      4096 Nov 13 07:11 ..
+-rw-r--r--  1 runner runner 2087068 Nov 13 07:11 r47_cc_shortcuts_vo.wav
+SHOT interactive-top
+SHOT d_shifttab | Shift+Tab, or Alt+M on Windows when the Node or Bun runtime doesn’t enable VT input mode
+MISS d_bang locator.scrollIntoViewIfNeeded: Timeout 8000ms exceeded.
+SHOT d_esc | Stop the current response or tool call mid-turn so you can redirect. Claude keeps the work done so far. If you have messages queued, Claude Code sends them next
+SHOT d_at | @ File path mention Trigger file path autocomplete. In sessions with cross-session messaging, when you type at least one letter after the @, Claude Code also su
+SHOT slash-top
+SHOT d_init | /init
+SHOT d_compact | /compact
+SHOT cli-top
+SHOT d_continue | claude -c
+SHOT d_continue2 | --continue, -c
+SHOT memory-top
+SHOT d_initmem | /init
+UPLOADED cli-top.png
+UPLOADED d_at.png
+UPLOADED d_compact.png
+UPLOADED d_continue.png
+UPLOADED d_continue2.png
+UPLOADED d_esc.png
+UPLOADED d_init.png
+UPLOADED d_initmem.png
+UPLOADED d_shifttab.png
+UPLOADED interactive-top.png
+UPLOADED memory-top.png
+UPLOADED r47_cc_shortcuts_vo.wav
+UPLOADED slash-top.png
