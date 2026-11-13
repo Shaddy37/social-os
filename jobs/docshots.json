@@ -1,0 +1,6 @@
+{"pages": [
+ {"name": "interactive", "url": "https://code.claude.com/docs/en/interactive-mode", "needles": [["d_shifttab", "Shift\\+Tab"], ["d_bang", "Bash mode"], ["d_esc", "(Esc|Escape).{0,40}(stop|interrupt|cancel)"], ["d_at", "@.{0,30}(file|path|mention)"]]},
+ {"name": "slash", "url": "https://code.claude.com/docs/en/slash-commands", "needles": [["d_init", "^/init"], ["d_compact", "^/compact"]]},
+ {"name": "cli", "url": "https://code.claude.com/docs/en/cli-reference", "needles": [["d_continue", "claude -c"], ["d_continue2", "--continue"]]},
+ {"name": "memory", "url": "https://code.claude.com/docs/en/memory", "needles": [["d_initmem", "/init"]]}
+]}
