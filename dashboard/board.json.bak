@@ -3645,13 +3645,14 @@
    },
    "status": {
     "linkedin": "posted",
-    "facebook": "ready",
+    "facebook": "posted",
     "substack_note": "ready",
     "pinterest": "posted"
    },
    "posted": {
     "linkedin": "2026-11-13T14:50",
-    "pinterest": "2026-11-13T14:50"
+    "pinterest": "2026-11-13T14:50",
+    "facebook": "2026-11-13T18:43"
    },
    "copy": {
     "linkedin": [
@@ -3740,6 +3741,150 @@
    "thumb": "assets/thumbs/2026-11-13-47-claude-code-shortcuts.jpg",
    "duration": 39,
    "style": "Kinetic"
+  },
+  {
+   "id": "fb-2026-11-13-keep-one",
+   "type": "facebook",
+   "title": "FB Daily 3: Keep ONE for 2026 (Claude Code vs Codex)",
+   "made": "2026-11-13",
+   "note": "POST TODAY (Nov 13). Ask-the-group slot. 3 groups, v1 / v2 / v3, 30+ min apart, reply to every comment in the first hour. Numbers due Sun Nov 15.",
+   "format": "image",
+   "style": "Arena",
+   "files": {
+    "main": "files/2026-11-13/fb-keep-one-claude-code-vs-codex.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "You can only keep ONE for 2026: Claude Code or Codex?\n⠀\nNo switching. No \"both\". Every other AI coding tool is gone.\n⠀\nComment 1 or 2 👇"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "1 or 2? Claude Code vs Codex, and you only get one 👀\n⠀\nThe other one disappears tomorrow, with every other AI coding tool.\n⠀\nWhich one stays?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Hard choice for vibe coders: Claude Code (1) or Codex (2)?\n⠀\nYou keep one tool for all of 2026.\n⠀\nJust type the number 👇"
+     }
+    ]
+   },
+   "alt": "Facebook card titled Keep ONE for 2026. Two big panels: 1 Claude Code by Anthropic on terracotta and 2 Codex by OpenAI on black, a VS disc between them and two 3D boxing gloves clashing at the bottom. Line: Every other AI coding tool disappears tomorrow. Footer with Shadab Shams, @shadabdoai and a button: Comment 1 or 2.",
+   "thumb": "assets/thumbs/fb-2026-11-13-keep-one.png",
+   "how": "FACEBOOK DAILY 3 (about 30 minutes for the whole day)\n⠀\nMORNING: 1-bingo. Post in 3 groups: v1, v2, v3. 30+ min between groups.\nAFTERNOON: 3-keep-one. Same: 3 groups, v1, v2, v3.\nEVENING: 2-tier-contrarian (the one people argue with, so post it when you can reply fast).\n⠀\nRules:\n1. Never the same caption twice in a row. Never the same group twice in one day.\n2. No links in posts. These 3 need no link at all.\n3. First hour after each post: reply to every comment with 1 short line (agree, joke, or ask them why). Replies = reach.\n4. On the tier list: never argue, ask. \"Fair, where would you put it?\" keeps them commenting.\n5. Pending in a group is normal. Don't repost.\n6. In 48 hours send me reactions / comments / shares per post. The best format gets an extra slot next week."
+  },
+  {
+   "id": "fb-2026-11-13-claude-meetings",
+   "type": "facebook",
+   "title": "FB x-card: Claude Meetings leaves when the client joins",
+   "made": "2026-11-13",
+   "note": "POST TODAY (Nov 13), a few hours apart from Keep ONE. Newsjack. Source link only in the first comment where allowed. Numbers due Sun Nov 15.",
+   "format": "image",
+   "style": "x-card",
+   "files": {
+    "main": "files/2026-11-13/fb-claude-meetings-xcard.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Claude now joins your Google Meet calls. And it leaves the second the client shows up 😂\n⠀\nAnthropic's new Claude Meetings drafts the plan and the timeline live while you talk.\n⠀\nWould you let Claude sit in your meetings? Yes or no?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Would you trust Claude in a client call? Anthropic made sure it walks out first.\n⠀\nClaude Meetings sits in Google Meet as a visible participant, builds the plan as people talk, and exits when an external guest joins.\n⠀\nRelatable or creepy?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "1 new Claude feature and it already gets me 😅\n⠀\nClaude Meetings writes the plan during your Google Meet call. When someone from outside the company joins, Claude leaves.\n⠀\nWhich meeting would you send Claude to first?"
+     },
+     {
+      "label": "First comment (only where links are allowed)",
+      "text": "Source: Claude Meetings is in beta for Claude Team and Enterprise (Google Meet first). It announces itself in the call and leaves if an unauthorized external guest joins.\nhttps://www.techdogs.com/tech-news/td-newsdesk/openai-adds-chatgpt-business-profiles-anthropic-launches-claude-meetings-amid-tightened-ai-oversight"
+     }
+    ]
+   },
+   "alt": "X-style post card by Shadab Shams: Anthropic's new Claude Meetings joins your Google Meet as a visible participant, drafts the plan and timeline while everyone talks, and leaves the second an external guest joins. Punchline: Finally, an AI that does what we all want to do when the client joins. Below, the Claude logo with an arrow pointing to a 3D open exit door.",
+   "thumb": "assets/thumbs/fb-2026-11-13-claude-meetings.png",
+   "how": "FACEBOOK GROUPS: POST THIS ONE PIECE TODAY (about 20 minutes total)\n⠀\n1. Pick 4 of your groups: 1 Claude Code, 1 vibe coding, 1 ChatGPT Codex, 1 open source.\n2. Group 1: upload card.png + paste v1.txt. Group 2: v2.txt. Group 3: v3.txt. Group 4: v1.txt again (never the same version twice in a row).\n3. Wait 30+ minutes between groups. Do something real in between (like or reply to 2 posts in that group).\n4. No link in the post. Put comment.txt as the FIRST COMMENT, only in groups that allow links.\n5. First hour: reply to every comment yourself with 1 short line. This is where people click your name and follow.\n6. If a group holds it as \"pending\", that's normal. Don't repost.\n7. After 48 hours send me the numbers per group (reactions, comments, shares). I log them and we double down on what works."
+  },
+  {
+   "id": "fb-2026-11-13-bingo",
+   "type": "facebook",
+   "title": "FB Daily 3: Vibe coder bingo",
+   "made": "2026-11-13",
+   "note": "LIBRARY, post on a later day (comment-engine slot, morning).",
+   "format": "image",
+   "style": "Arena",
+   "files": {
+    "main": "files/2026-11-13/fb-vibe-coder-bingo.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Vibe coders, be honest. How many did you get? 😂\n⠀\nClaude Code, Codex, Cursor and Lovable users, this one is for you.\n⠀\nDrop your number 👇"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "25 squares. Most of us hit 10+ without trying 👀\n⠀\nUsage limits, AI deleting files, \"it should work now\"...\n⠀\nWhat's your score?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Rate yourself: how many squares this month?\n⠀\nBonus points if you got \"API key pushed to GitHub\" 💀\n⠀\nScore + your worst square below 👇"
+     }
+    ]
+   },
+   "alt": "Facebook card titled Vibe coder bingo with a 3D stressed laptop on fire. A 5 by 5 bingo board with B I N G O headers and squares like Usage limit hit mid task, AI deleted a file I needed, Fixed 1 bug made 3 new ones, API key pushed to GitHub, Agent ran 2 hours changed nothing, and a FREE square: Just one more prompt. Button: Comment your score.",
+   "thumb": "assets/thumbs/fb-2026-11-13-bingo.png",
+   "how": "FACEBOOK DAILY 3 (about 30 minutes for the whole day)\n⠀\nMORNING: 1-bingo. Post in 3 groups: v1, v2, v3. 30+ min between groups.\nAFTERNOON: 3-keep-one. Same: 3 groups, v1, v2, v3.\nEVENING: 2-tier-contrarian (the one people argue with, so post it when you can reply fast).\n⠀\nRules:\n1. Never the same caption twice in a row. Never the same group twice in one day.\n2. No links in posts. These 3 need no link at all.\n3. First hour after each post: reply to every comment with 1 short line (agree, joke, or ask them why). Replies = reach.\n4. On the tier list: never argue, ask. \"Fair, where would you put it?\" keeps them commenting.\n5. Pending in a group is normal. Don't repost.\n6. In 48 hours send me reactions / comments / shares per post. The best format gets an extra slot next week."
+  },
+  {
+   "id": "fb-2026-11-13-tier",
+   "type": "facebook",
+   "title": "FB Daily 3: AI coding tier list (contrarian)",
+   "made": "2026-11-13",
+   "note": "LIBRARY, post on a later day (contrarian slot, evening). Max 1 contrarian a day.",
+   "format": "image",
+   "style": "Arena",
+   "files": {
+    "main": "files/2026-11-13/fb-ai-coding-tier-list.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Unpopular opinion: Lovable, Replit and v0 are C tier for shipping real apps.\n⠀\nGreat for demos. Hard to take to production.\n⠀\nWhat would you move up?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "My AI coding tier list for 2026. Claude Code and Codex on top 👇\n⠀\nRanked for one job only: shipping a real app, not a demo.\n⠀\nWhich one did I get wrong?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "S tier: 2 tools. C tier: 3 tools. Fight me 😅\n⠀\nCursor in A, Copilot in B, Claude Code and Codex in S.\n⠀\nWhere does Windsurf go for you?"
+     }
+    ]
+   },
+   "alt": "Facebook card titled AI coding tier list, ranked for shipping a real app, with a 3D gold trophy on a podium. S tier: Claude Code and Codex. A tier: Cursor and OpenCode. B tier: Copilot and Windsurf. C tier: Lovable, Replit and v0, fast demos, hard to ship. Button: Fix my list.",
+   "thumb": "assets/thumbs/fb-2026-11-13-tier.png",
+   "how": "FACEBOOK DAILY 3 (about 30 minutes for the whole day)\n⠀\nMORNING: 1-bingo. Post in 3 groups: v1, v2, v3. 30+ min between groups.\nAFTERNOON: 3-keep-one. Same: 3 groups, v1, v2, v3.\nEVENING: 2-tier-contrarian (the one people argue with, so post it when you can reply fast).\n⠀\nRules:\n1. Never the same caption twice in a row. Never the same group twice in one day.\n2. No links in posts. These 3 need no link at all.\n3. First hour after each post: reply to every comment with 1 short line (agree, joke, or ask them why). Replies = reach.\n4. On the tier list: never argue, ask. \"Fair, where would you put it?\" keeps them commenting.\n5. Pending in a group is normal. Don't repost.\n6. In 48 hours send me reactions / comments / shares per post. The best format gets an extra slot next week."
   }
  ],
  "labels": {
