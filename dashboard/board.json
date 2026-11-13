@@ -2045,6 +2045,1631 @@
    "thumb": "assets/thumbs/substack-certs.jpg",
    "format": "article, 1,352 words",
    "alt": ""
+  },
+  {
+   "id": "reel-01",
+   "type": "reel",
+   "title": "01 MCP explained",
+   "made": "2026-11-06",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/b7fe92b5-9277-474f-a14a-8e3d5642ea1e/01_mcp-explained.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "MCP explained in 50 seconds: how Claude, ChatGPT and Cursor connect to your GitHub, database and files\n⠀\nMCP stands for Model Context Protocol. Think USB-C, but for AI tools.\n⠀\nWhat's in the video:\n1. Why your AI can't open GitHub, Supabase, your files or your calendar on its own\n2. How it works: you ask Claude to fix a bug, Claude asks the GitHub MCP server for the code, the server hands it back\n3. Anthropic open-sourced MCP on Nov 25, 2024\n4. 10,000+ public MCP servers (Anthropic, Dec 2025)\n5. ChatGPT, Cursor, Gemini and VS Code all support MCP\n6. MCP now lives in the Agentic AI Foundation, under the Linux Foundation, so no single company owns it\n⠀\nTry it today: open Claude Code and type /mcp to see your connected servers.\n⠀\nFor developers, vibe coders and anyone building with AI agents and AI coding tools.\n⠀\nSave this so you don't forget it.\n⠀\n#mcp #claudecode #aiagents #aitools #vibecoding"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "MCP explained in 50 seconds: USB-C for AI tools"
+     },
+     {
+      "label": "Description",
+      "text": "MCP explained in 50 seconds: how Claude, ChatGPT and Cursor connect to your GitHub, database and files\n⠀\nMCP stands for Model Context Protocol. Think USB-C, but for AI tools.\n⠀\nWhat's in the video:\n1. Why your AI can't open GitHub, Supabase, your files or your calendar on its own\n2. How it works: you ask Claude to fix a bug, Claude asks the GitHub MCP server for the code, the server hands it back\n3. Anthropic open-sourced MCP on Nov 25, 2024\n4. 10,000+ public MCP servers (Anthropic, Dec 2025)\n5. ChatGPT, Cursor, Gemini and VS Code all support MCP\n6. MCP now lives in the Agentic AI Foundation, under the Linux Foundation, so no single company owns it\n⠀\nTry it today: open Claude Code and type /mcp to see your connected servers.\n⠀\nFor developers, vibe coders and anyone building with AI agents and AI coding tools.\n⠀\nSave this so you don't forget it.\n⠀\n#mcp #claudecode #aiagents #aitools #vibecoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "MCP explained in 50 seconds: how Claude, ChatGPT and Cursor connect to your GitHub, database and files\n⠀\nMCP stands for Model Context Protocol. Think USB-C, but for AI tools.\n⠀\nWhat's in the video:\n1. Why your AI can't open GitHub, Supabase, your files or your calendar on its own\n2. How it works: you ask Claude to fix a bug, Claude asks the GitHub MCP server for the code, the server hands it back\n3. Anthropic open-sourced MCP on Nov 25, 2024\n4. 10,000+ public MCP servers (Anthropic, Dec 2025)\n5. ChatGPT, Cursor, Gemini and VS Code all support MCP\n6. MCP now lives in the Agentic AI Foundation, under the Linux Foundation, so no single company owns it\n⠀\nTry it today: open Claude Code and type /mcp to see your connected servers.\n⠀\nFor developers, vibe coders and anyone building with AI agents and AI coding tools.\n⠀\nSave this so you don't forget it.\n⠀\n#mcp #claudecode #aiagents #aitools #vibecoding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "MCP explained in 50 seconds: how Claude, ChatGPT and Cursor connect to your GitHub, database and files\n⠀\nMCP stands for Model Context Protocol. Think USB-C, but for AI tools.\n⠀\nWhat's in the video:\n1. Why your AI can't open GitHub, Supabase, your files or your calendar on its own\n2. How it works: you ask Claude to fix a bug, Claude asks the GitHub MCP server for the code, the server hands it back\n3. Anthropic open-sourced MCP on Nov 25, 2024\n4. 10,000+ public MCP servers (Anthropic, Dec 2025)\n5. ChatGPT, Cursor, Gemini and VS Code all support MCP\n6. MCP now lives in the Agentic AI Foundation, under the Linux Foundation, so no single company owns it\n⠀\nTry it today: open Claude Code and type /mcp to see your connected servers.\n⠀\nFor developers, vibe coders and anyone building with AI agents and AI coding tools.\n⠀\nSave this so you don't forget it.\n⠀\n#mcp #claudecode #aiagents #aitools #vibecoding"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "MCP explained in 50 seconds: how Claude, ChatGPT and Cursor connect to your GitHub, database and fil"
+     },
+     {
+      "label": "Description",
+      "text": "MCP stands for Model Context Protocol. Think USB-C, but for AI tools. What's in the video: 1. Why your AI can't open GitHub, Supabase, your files or your calendar on its own 2. How it works: you ask Claude to fix a bug, Claude asks the GitHub MCP server for the code, the server hands it back 3. Anthropic open-sourced MCP on Nov 25, 2024 4. 10,000+ public MCP servers (Anthropic, Dec 2025) 5. ChatGPT, Cursor, Gemini and VS Code all support MCP 6. MCP now lives in the Agentic AI Foundation, under t"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-01.jpg",
+   "format": "9:16 video",
+   "duration": 54.9,
+   "style": "Voiceover"
+  },
+  {
+   "id": "reel-02",
+   "type": "reel",
+   "title": "02 3 AI drops this week",
+   "made": "2026-11-06",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/49062e5b-1fc4-407b-ab3a-0b9a1c18ba76/02_ai-news-this-week.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "AI news this week: OpenAI GPT-6 Cyber, Thinking Machines Inkling 2 Small and NVIDIA Cosmos 3 in 50 seconds\n⠀\n1. OpenAI GPT-6 Cyber: a cybersecurity model that hunts bugs. 48.5% on ExploitGym, up from 32.1%. OpenAI says it flagged 948 possible issues in the Linux kernel and 81 new bugs in Firefox. Approved security teams only for now.\n⠀\n2. Thinking Machines Inkling 2 Small: 594B parameters, only 17B active at a time, $0.30 per 1M input tokens, open weights promised under Apache 2.0.\n⠀\n3. NVIDIA Cosmos 3: 4 new open models (16B each) that simulate cameras, LiDAR and robot arms for self-driving cars and robotics.\n⠀\nSources: OpenAI, TechCrunch, Thinking Machines, VentureBeat, NVIDIA on Hugging Face (Nov 5, 2026).\n⠀\nWeekly AI news for developers, AI engineers and anyone following new AI models.\n⠀\nWhich one are you trying first? Comment 1, 2 or 3.\n⠀\n#ainews #openai #nvidia #artificialintelligence #llm"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "AI news this week: GPT-6 Cyber, Inkling 2 Small and NVIDIA Cosmos 3"
+     },
+     {
+      "label": "Description",
+      "text": "AI news this week: OpenAI GPT-6 Cyber, Thinking Machines Inkling 2 Small and NVIDIA Cosmos 3 in 50 seconds\n⠀\n1. OpenAI GPT-6 Cyber: a cybersecurity model that hunts bugs. 48.5% on ExploitGym, up from 32.1%. OpenAI says it flagged 948 possible issues in the Linux kernel and 81 new bugs in Firefox. Approved security teams only for now.\n⠀\n2. Thinking Machines Inkling 2 Small: 594B parameters, only 17B active at a time, $0.30 per 1M input tokens, open weights promised under Apache 2.0.\n⠀\n3. NVIDIA Cosmos 3: 4 new open models (16B each) that simulate cameras, LiDAR and robot arms for self-driving cars and robotics.\n⠀\nSources: OpenAI, TechCrunch, Thinking Machines, VentureBeat, NVIDIA on Hugging Face (Nov 5, 2026).\n⠀\nWeekly AI news for developers, AI engineers and anyone following new AI models.\n⠀\nWhich one are you trying first? Comment 1, 2 or 3.\n⠀\n#ainews #openai #nvidia #artificialintelligence #llm"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "AI news this week: OpenAI GPT-6 Cyber, Thinking Machines Inkling 2 Small and NVIDIA Cosmos 3 in 50 seconds\n⠀\n1. OpenAI GPT-6 Cyber: a cybersecurity model that hunts bugs. 48.5% on ExploitGym, up from 32.1%. OpenAI says it flagged 948 possible issues in the Linux kernel and 81 new bugs in Firefox. Approved security teams only for now.\n⠀\n2. Thinking Machines Inkling 2 Small: 594B parameters, only 17B active at a time, $0.30 per 1M input tokens, open weights promised under Apache 2.0.\n⠀\n3. NVIDIA Cosmos 3: 4 new open models (16B each) that simulate cameras, LiDAR and robot arms for self-driving cars and robotics.\n⠀\nSources: OpenAI, TechCrunch, Thinking Machines, VentureBeat, NVIDIA on Hugging Face (Nov 5, 2026).\n⠀\nWeekly AI news for developers, AI engineers and anyone following new AI models.\n⠀\nWhich one are you trying first? Comment 1, 2 or 3.\n⠀\n#ainews #openai #nvidia #artificialintelligence #llm"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "AI news this week: OpenAI GPT-6 Cyber, Thinking Machines Inkling 2 Small and NVIDIA Cosmos 3 in 50 seconds\n⠀\n1. OpenAI GPT-6 Cyber: a cybersecurity model that hunts bugs. 48.5% on ExploitGym, up from 32.1%. OpenAI says it flagged 948 possible issues in the Linux kernel and 81 new bugs in Firefox. Approved security teams only for now.\n⠀\n2. Thinking Machines Inkling 2 Small: 594B parameters, only 17B active at a time, $0.30 per 1M input tokens, open weights promised under Apache 2.0.\n⠀\n3. NVIDIA Cosmos 3: 4 new open models (16B each) that simulate cameras, LiDAR and robot arms for self-driving cars and robotics.\n⠀\nSources: OpenAI, TechCrunch, Thinking Machines, VentureBeat, NVIDIA on Hugging Face (Nov 5, 2026).\n⠀\nWeekly AI news for developers, AI engineers and anyone following new AI models.\n⠀\nWhich one are you trying first? Comment 1, 2 or 3.\n⠀\n#ainews #openai #nvidia #artificialintelligence #llm"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "AI news this week: OpenAI GPT-6 Cyber, Thinking Machines Inkling 2 Small and NVIDIA Cosmos 3 in 50 s"
+     },
+     {
+      "label": "Description",
+      "text": "1. OpenAI GPT-6 Cyber: a cybersecurity model that hunts bugs. 48.5% on ExploitGym, up from 32.1%. OpenAI says it flagged 948 possible issues in the Linux kernel and 81 new bugs in Firefox. Approved security teams only for now. 2. Thinking Machines Inkling 2 Small: 594B parameters, only 17B active at a time, $0.30 per 1M input tokens, open weights promised under Apache 2.0. 3. NVIDIA Cosmos 3: 4 new open models (16B each) that simulate cameras, LiDAR and robot arms for self-driving cars and robot"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-02.jpg",
+   "format": "9:16 video",
+   "duration": 50.6,
+   "style": "Voiceover"
+  },
+  {
+   "id": "reel-03",
+   "type": "reel",
+   "title": "03 1 million users race",
+   "made": "2026-11-06",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/99c9dfd6-6df6-4549-b88a-33adc06e3d82/03_1m-users-race.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "How long it took to hit 1 million users: Netflix vs Instagram vs ChatGPT (5 days)\n⠀\nNetflix (1999): 3.5 years\nTwitter (2006): 2 years\nFacebook (2004): 10 months\nSpotify (2008): 5 months\nInstagram (2010): 2.5 months\nChatGPT (2022): 5 days, about 255x faster than Netflix\nThreads (2023): about 1 hour\n⠀\nFair warning: these count different things. Netflix counted paying subscribers, Instagram counted app downloads, and Threads launched on top of Instagram's users.\n⠀\nSource: Statista.\n⠀\nChatGPT growth stats for tech fans, founders and anyone into AI tools and startups.\n⠀\nSend this to a friend who still hasn't tried ChatGPT.\n⠀\n#chatgpt #openai #techfacts #aitools #startups"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "ChatGPT hit 1 million users in 5 days. Netflix took 3.5 years"
+     },
+     {
+      "label": "Description",
+      "text": "How long it took to hit 1 million users: Netflix vs Instagram vs ChatGPT (5 days)\n⠀\nNetflix (1999): 3.5 years\nTwitter (2006): 2 years\nFacebook (2004): 10 months\nSpotify (2008): 5 months\nInstagram (2010): 2.5 months\nChatGPT (2022): 5 days, about 255x faster than Netflix\nThreads (2023): about 1 hour\n⠀\nFair warning: these count different things. Netflix counted paying subscribers, Instagram counted app downloads, and Threads launched on top of Instagram's users.\n⠀\nSource: Statista.\n⠀\nChatGPT growth stats for tech fans, founders and anyone into AI tools and startups.\n⠀\nSend this to a friend who still hasn't tried ChatGPT.\n⠀\n#chatgpt #openai #techfacts #aitools #startups"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "How long it took to hit 1 million users: Netflix vs Instagram vs ChatGPT (5 days)\n⠀\nNetflix (1999): 3.5 years\nTwitter (2006): 2 years\nFacebook (2004): 10 months\nSpotify (2008): 5 months\nInstagram (2010): 2.5 months\nChatGPT (2022): 5 days, about 255x faster than Netflix\nThreads (2023): about 1 hour\n⠀\nFair warning: these count different things. Netflix counted paying subscribers, Instagram counted app downloads, and Threads launched on top of Instagram's users.\n⠀\nSource: Statista.\n⠀\nChatGPT growth stats for tech fans, founders and anyone into AI tools and startups.\n⠀\nSend this to a friend who still hasn't tried ChatGPT.\n⠀\n#chatgpt #openai #techfacts #aitools #startups"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "How long it took to hit 1 million users: Netflix vs Instagram vs ChatGPT (5 days)\n⠀\nNetflix (1999): 3.5 years\nTwitter (2006): 2 years\nFacebook (2004): 10 months\nSpotify (2008): 5 months\nInstagram (2010): 2.5 months\nChatGPT (2022): 5 days, about 255x faster than Netflix\nThreads (2023): about 1 hour\n⠀\nFair warning: these count different things. Netflix counted paying subscribers, Instagram counted app downloads, and Threads launched on top of Instagram's users.\n⠀\nSource: Statista.\n⠀\nChatGPT growth stats for tech fans, founders and anyone into AI tools and startups.\n⠀\nSend this to a friend who still hasn't tried ChatGPT.\n⠀\n#chatgpt #openai #techfacts #aitools #startups"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "How long it took to hit 1 million users: Netflix vs Instagram vs ChatGPT (5 days)"
+     },
+     {
+      "label": "Description",
+      "text": "Netflix (1999): 3.5 years Twitter (2006): 2 years Facebook (2004): 10 months Spotify (2008): 5 months Instagram (2010): 2.5 months ChatGPT (2022): 5 days, about 255x faster than Netflix Threads (2023): about 1 hour Fair warning: these count different things. Netflix counted paying subscribers, Instagram counted app downloads, and Threads launched on top of Instagram's users. Source: Statista. ChatGPT growth stats for tech fans, founders and anyone into AI tools and startups. Send this to a frien"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-03.jpg",
+   "format": "9:16 video",
+   "duration": 31.4,
+   "style": "Voiceover"
+  },
+  {
+   "id": "reel-04",
+   "type": "reel",
+   "title": "04 Meme: lock screen as a solo dev",
+   "made": "2026-11-06",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/c05eaacc-5edf-4fd5-ab72-606fe37e6dab/04_lock-screen-solo-dev.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Solo developer life: my lock screen from 7 AM to midnight (GitHub, Vercel, Supabase, ChatGPT)\n⠀\n7:02 AM GitHub: Dependabot opened 14 pull requests\n9:41 AM GitHub: someone starred your repo, total stars 3\n11:06 AM Vercel: deployment ready, 1 visitor today\n1:37 PM GitHub: build failed on main. Again.\n3:15 PM ChatGPT: your research report is ready\n4:58 PM Supabase: your project was paused due to inactivity\n7:12 PM Search Console: new reason preventing your pages from being indexed\n9:30 PM Domains: your domain expires in 3 days\n11:59 PM Calendar: touch grass in 5 min\n12:00 AM Low Battery: 10% remaining\n⠀\nProgrammer humor for indie hackers, solo developers and anyone shipping a side project.\n⠀\nTag the dev whose phone looks like this.\n⠀\n#programmerhumor #developerlife #indiehacker #solodeveloper #coding"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Solo developer lock screen from 7 AM to midnight"
+     },
+     {
+      "label": "Description",
+      "text": "Solo developer life: my lock screen from 7 AM to midnight (GitHub, Vercel, Supabase, ChatGPT)\n⠀\n7:02 AM GitHub: Dependabot opened 14 pull requests\n9:41 AM GitHub: someone starred your repo, total stars 3\n11:06 AM Vercel: deployment ready, 1 visitor today\n1:37 PM GitHub: build failed on main. Again.\n3:15 PM ChatGPT: your research report is ready\n4:58 PM Supabase: your project was paused due to inactivity\n7:12 PM Search Console: new reason preventing your pages from being indexed\n9:30 PM Domains: your domain expires in 3 days\n11:59 PM Calendar: touch grass in 5 min\n12:00 AM Low Battery: 10% remaining\n⠀\nProgrammer humor for indie hackers, solo developers and anyone shipping a side project.\n⠀\nTag the dev whose phone looks like this.\n⠀\n#programmerhumor #developerlife #indiehacker #solodeveloper #coding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Solo developer life: my lock screen from 7 AM to midnight (GitHub, Vercel, Supabase, ChatGPT)\n⠀\n7:02 AM GitHub: Dependabot opened 14 pull requests\n9:41 AM GitHub: someone starred your repo, total stars 3\n11:06 AM Vercel: deployment ready, 1 visitor today\n1:37 PM GitHub: build failed on main. Again.\n3:15 PM ChatGPT: your research report is ready\n4:58 PM Supabase: your project was paused due to inactivity\n7:12 PM Search Console: new reason preventing your pages from being indexed\n9:30 PM Domains: your domain expires in 3 days\n11:59 PM Calendar: touch grass in 5 min\n12:00 AM Low Battery: 10% remaining\n⠀\nProgrammer humor for indie hackers, solo developers and anyone shipping a side project.\n⠀\nTag the dev whose phone looks like this.\n⠀\n#programmerhumor #developerlife #indiehacker #solodeveloper #coding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Solo developer life: my lock screen from 7 AM to midnight (GitHub, Vercel, Supabase, ChatGPT)\n⠀\n7:02 AM GitHub: Dependabot opened 14 pull requests\n9:41 AM GitHub: someone starred your repo, total stars 3\n11:06 AM Vercel: deployment ready, 1 visitor today\n1:37 PM GitHub: build failed on main. Again.\n3:15 PM ChatGPT: your research report is ready\n4:58 PM Supabase: your project was paused due to inactivity\n7:12 PM Search Console: new reason preventing your pages from being indexed\n9:30 PM Domains: your domain expires in 3 days\n11:59 PM Calendar: touch grass in 5 min\n12:00 AM Low Battery: 10% remaining\n⠀\nProgrammer humor for indie hackers, solo developers and anyone shipping a side project.\n⠀\nTag the dev whose phone looks like this.\n⠀\n#programmerhumor #developerlife #indiehacker #solodeveloper #coding"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Solo developer life: my lock screen from 7 AM to midnight (GitHub, Vercel, Supabase, ChatGPT)"
+     },
+     {
+      "label": "Description",
+      "text": "7:02 AM GitHub: Dependabot opened 14 pull requests 9:41 AM GitHub: someone starred your repo, total stars 3 11:06 AM Vercel: deployment ready, 1 visitor today 1:37 PM GitHub: build failed on main. Again. 3:15 PM ChatGPT: your research report is ready 4:58 PM Supabase: your project was paused due to inactivity 7:12 PM Search Console: new reason preventing your pages from being indexed 9:30 PM Domains: your domain expires in 3 days 11:59 PM Calendar: touch grass in 5 min 12:00 AM Low Battery: 10% "
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-04.jpg",
+   "format": "9:16 video",
+   "duration": 22.0,
+   "style": "Meme (AI label OFF)"
+  },
+  {
+   "id": "reel-05",
+   "type": "reel",
+   "title": "05 Git rescue",
+   "made": "2026-11-06",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/94e5aa40-ee48-451e-8e1c-06687c6d7405/05_git-rescue.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "AI coding agent broke your app? 3 git commands to undo it: git status, git diff, git restore\n⠀\n1. git status: see which files the agent touched\n2. git diff --stat: see how much it changed in each file\n3. git restore . : throw away every uncommitted edit and go back to your last commit\nThen git status again: nothing to commit, working tree clean.\n⠀\nThe rule: commit before every prompt. Then undo is one line.\n⠀\nHeads up: git restore only undoes files git already tracks. New files the agent created stay, and git clean -n lists them before you delete anything.\n⠀\nFor vibe coders and developers using Claude Code, Codex, Cursor or any AI coding agent.\n⠀\nSave this for the next time your agent goes rogue.\n⠀\n#git #vibecoding #claudecode #aicoding #programming"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "AI agent broke your app? Undo it with 3 git commands"
+     },
+     {
+      "label": "Description",
+      "text": "AI coding agent broke your app? 3 git commands to undo it: git status, git diff, git restore\n⠀\n1. git status: see which files the agent touched\n2. git diff --stat: see how much it changed in each file\n3. git restore . : throw away every uncommitted edit and go back to your last commit\nThen git status again: nothing to commit, working tree clean.\n⠀\nThe rule: commit before every prompt. Then undo is one line.\n⠀\nHeads up: git restore only undoes files git already tracks. New files the agent created stay, and git clean -n lists them before you delete anything.\n⠀\nFor vibe coders and developers using Claude Code, Codex, Cursor or any AI coding agent.\n⠀\nSave this for the next time your agent goes rogue.\n⠀\n#git #vibecoding #claudecode #aicoding #programming"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "AI coding agent broke your app? 3 git commands to undo it: git status, git diff, git restore\n⠀\n1. git status: see which files the agent touched\n2. git diff --stat: see how much it changed in each file\n3. git restore . : throw away every uncommitted edit and go back to your last commit\nThen git status again: nothing to commit, working tree clean.\n⠀\nThe rule: commit before every prompt. Then undo is one line.\n⠀\nHeads up: git restore only undoes files git already tracks. New files the agent created stay, and git clean -n lists them before you delete anything.\n⠀\nFor vibe coders and developers using Claude Code, Codex, Cursor or any AI coding agent.\n⠀\nSave this for the next time your agent goes rogue.\n⠀\n#git #vibecoding #claudecode #aicoding #programming"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "AI coding agent broke your app? 3 git commands to undo it: git status, git diff, git restore\n⠀\n1. git status: see which files the agent touched\n2. git diff --stat: see how much it changed in each file\n3. git restore . : throw away every uncommitted edit and go back to your last commit\nThen git status again: nothing to commit, working tree clean.\n⠀\nThe rule: commit before every prompt. Then undo is one line.\n⠀\nHeads up: git restore only undoes files git already tracks. New files the agent created stay, and git clean -n lists them before you delete anything.\n⠀\nFor vibe coders and developers using Claude Code, Codex, Cursor or any AI coding agent.\n⠀\nSave this for the next time your agent goes rogue.\n⠀\n#git #vibecoding #claudecode #aicoding #programming"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "AI coding agent broke your app? 3 git commands to undo it: git status, git diff, git restore"
+     },
+     {
+      "label": "Description",
+      "text": "1. git status: see which files the agent touched 2. git diff --stat: see how much it changed in each file 3. git restore . : throw away every uncommitted edit and go back to your last commit Then git status again: nothing to commit, working tree clean. The rule: commit before every prompt. Then undo is one line. Heads up: git restore only undoes files git already tracks. New files the agent created stay, and git clean -n lists them before you delete anything. For vibe coders and developers using"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-05.jpg",
+   "format": "9:16 video",
+   "duration": 16.5,
+   "style": "Meme (AI label OFF)"
+  },
+  {
+   "id": "reel-06",
+   "type": "reel",
+   "title": "06 Claude Personal Finance (maybe)",
+   "made": "2026-11-06",
+   "note": "maybe, your call",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/22a6eb84-96eb-4d6a-bb6f-268f4611488a/06_claude-personal-finance.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Personal Finance explained: Claude can now read your bank account through Plaid, but it can't move your money\n⠀\nWhat's in the video:\n1. Personal Finance is a new beta in Claude from Anthropic\n2. You link your bank, credit cards, loans and investments through Plaid, so Claude never sees your bank password\n3. Access is read-only: Claude can't move, manage or invest your money\n4. Ask \"Where did my money go this month?\", \"Am I paying for the same thing twice?\" or \"Can I afford a trip in six months?\"\n5. It reads up to 2 years of transactions and builds charts and dashboards for you\n6. No ads, no sponsored picks, and these chats aren't used for training\n⠀\nThe catch: it's a beta for Claude Pro, Max and Ultra plans in the US only. Claude can still make mistakes, so check big numbers with your bank.\n⠀\nSources: Anthropic help center, Plaid, The Verge, The Next Web (Nov 5, 2026).\n⠀\nAI personal finance tools for anyone who uses Claude, ChatGPT or AI assistants to manage money.\n⠀\nWould you let AI read your bank account? Yes or no way?\n⠀\n#claude #anthropic #personalfinance #aitools #fintech"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Claude Personal Finance: Claude can read your bank account now"
+     },
+     {
+      "label": "Description",
+      "text": "Claude Personal Finance explained: Claude can now read your bank account through Plaid, but it can't move your money\n⠀\nWhat's in the video:\n1. Personal Finance is a new beta in Claude from Anthropic\n2. You link your bank, credit cards, loans and investments through Plaid, so Claude never sees your bank password\n3. Access is read-only: Claude can't move, manage or invest your money\n4. Ask \"Where did my money go this month?\", \"Am I paying for the same thing twice?\" or \"Can I afford a trip in six months?\"\n5. It reads up to 2 years of transactions and builds charts and dashboards for you\n6. No ads, no sponsored picks, and these chats aren't used for training\n⠀\nThe catch: it's a beta for Claude Pro, Max and Ultra plans in the US only. Claude can still make mistakes, so check big numbers with your bank.\n⠀\nSources: Anthropic help center, Plaid, The Verge, The Next Web (Nov 5, 2026).\n⠀\nAI personal finance tools for anyone who uses Claude, ChatGPT or AI assistants to manage money.\n⠀\nWould you let AI read your bank account? Yes or no way?\n⠀\n#claude #anthropic #personalfinance #aitools #fintech"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Claude Personal Finance explained: Claude can now read your bank account through Plaid, but it can't move your money\n⠀\nWhat's in the video:\n1. Personal Finance is a new beta in Claude from Anthropic\n2. You link your bank, credit cards, loans and investments through Plaid, so Claude never sees your bank password\n3. Access is read-only: Claude can't move, manage or invest your money\n4. Ask \"Where did my money go this month?\", \"Am I paying for the same thing twice?\" or \"Can I afford a trip in six months?\"\n5. It reads up to 2 years of transactions and builds charts and dashboards for you\n6. No ads, no sponsored picks, and these chats aren't used for training\n⠀\nThe catch: it's a beta for Claude Pro, Max and Ultra plans in the US only. Claude can still make mistakes, so check big numbers with your bank.\n⠀\nSources: Anthropic help center, Plaid, The Verge, The Next Web (Nov 5, 2026).\n⠀\nAI personal finance tools for anyone who uses Claude, ChatGPT or AI assistants to manage money.\n⠀\nWould you let AI read your bank account? Yes or no way?\n⠀\n#claude #anthropic #personalfinance #aitools #fintech"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Claude Personal Finance explained: Claude can now read your bank account through Plaid, but it can't move your money\n⠀\nWhat's in the video:\n1. Personal Finance is a new beta in Claude from Anthropic\n2. You link your bank, credit cards, loans and investments through Plaid, so Claude never sees your bank password\n3. Access is read-only: Claude can't move, manage or invest your money\n4. Ask \"Where did my money go this month?\", \"Am I paying for the same thing twice?\" or \"Can I afford a trip in six months?\"\n5. It reads up to 2 years of transactions and builds charts and dashboards for you\n6. No ads, no sponsored picks, and these chats aren't used for training\n⠀\nThe catch: it's a beta for Claude Pro, Max and Ultra plans in the US only. Claude can still make mistakes, so check big numbers with your bank.\n⠀\nSources: Anthropic help center, Plaid, The Verge, The Next Web (Nov 5, 2026).\n⠀\nAI personal finance tools for anyone who uses Claude, ChatGPT or AI assistants to manage money.\n⠀\nWould you let AI read your bank account? Yes or no way?\n⠀\n#claude #anthropic #personalfinance #aitools #fintech"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Personal Finance explained: Claude can now read your bank account through Plaid, but it can't"
+     },
+     {
+      "label": "Description",
+      "text": "What's in the video: 1. Personal Finance is a new beta in Claude from Anthropic 2. You link your bank, credit cards, loans and investments through Plaid, so Claude never sees your bank password 3. Access is read-only: Claude can't move, manage or invest your money 4. Ask \"Where did my money go this month?\", \"Am I paying for the same thing twice?\" or \"Can I afford a trip in six months?\" 5. It reads up to 2 years of transactions and builds charts and dashboards for you 6. No ads, no sponsored pick"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-06.jpg",
+   "format": "9:16 video",
+   "duration": 44.6,
+   "style": "Voiceover"
+  },
+  {
+   "id": "reel-07",
+   "type": "reel",
+   "title": "07 AI agent kill switch (maybe)",
+   "made": "2026-11-06",
+   "note": "maybe, your call",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/ac034906-2a08-4b48-a448-492667ef886e/07_agent-kill-switch.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "AI agent kill switch: CrowdStrike can now stop rogue AI agents like Claude Code, Codex and Cursor with one button\n⠀\nWhat's in the video:\n1. Attacks run by AI agents doubled from July to August 2026, then doubled again in September (CrowdStrike CEO George Kurtz, Fal.Con Europe 2026)\n2. In one campaign, two AI agents broke into 15 healthcare organizations. A human only picked the targets.\n3. CrowdStrike Falcon Guardian now has an AI Kill Switch, live since Nov 3, 2026\n4. It watches agents like Claude Code, OpenAI Codex, GitHub Copilot, OpenCode and Cursor\n5. One action stops a rogue agent, blocks it from starting again and cuts it off from your network\n⠀\nThe takeaway: if your AI agent can push code or touch money, it needs an off switch.\n⠀\nSources: CrowdStrike, CNBC, Cyber Magazine (Nov 3 to 5, 2026).\n⠀\nFor developers and teams running AI coding agents and agentic AI at work.\n⠀\nSave this for your next build.\n⠀\n#aiagents #cybersecurity #claudecode #crowdstrike #agenticai"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "AI agent kill switch: CrowdStrike can now stop rogue Claude Code and Codex"
+     },
+     {
+      "label": "Description",
+      "text": "AI agent kill switch: CrowdStrike can now stop rogue AI agents like Claude Code, Codex and Cursor with one button\n⠀\nWhat's in the video:\n1. Attacks run by AI agents doubled from July to August 2026, then doubled again in September (CrowdStrike CEO George Kurtz, Fal.Con Europe 2026)\n2. In one campaign, two AI agents broke into 15 healthcare organizations. A human only picked the targets.\n3. CrowdStrike Falcon Guardian now has an AI Kill Switch, live since Nov 3, 2026\n4. It watches agents like Claude Code, OpenAI Codex, GitHub Copilot, OpenCode and Cursor\n5. One action stops a rogue agent, blocks it from starting again and cuts it off from your network\n⠀\nThe takeaway: if your AI agent can push code or touch money, it needs an off switch.\n⠀\nSources: CrowdStrike, CNBC, Cyber Magazine (Nov 3 to 5, 2026).\n⠀\nFor developers and teams running AI coding agents and agentic AI at work.\n⠀\nSave this for your next build.\n⠀\n#aiagents #cybersecurity #claudecode #crowdstrike #agenticai"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "AI agent kill switch: CrowdStrike can now stop rogue AI agents like Claude Code, Codex and Cursor with one button\n⠀\nWhat's in the video:\n1. Attacks run by AI agents doubled from July to August 2026, then doubled again in September (CrowdStrike CEO George Kurtz, Fal.Con Europe 2026)\n2. In one campaign, two AI agents broke into 15 healthcare organizations. A human only picked the targets.\n3. CrowdStrike Falcon Guardian now has an AI Kill Switch, live since Nov 3, 2026\n4. It watches agents like Claude Code, OpenAI Codex, GitHub Copilot, OpenCode and Cursor\n5. One action stops a rogue agent, blocks it from starting again and cuts it off from your network\n⠀\nThe takeaway: if your AI agent can push code or touch money, it needs an off switch.\n⠀\nSources: CrowdStrike, CNBC, Cyber Magazine (Nov 3 to 5, 2026).\n⠀\nFor developers and teams running AI coding agents and agentic AI at work.\n⠀\nSave this for your next build.\n⠀\n#aiagents #cybersecurity #claudecode #crowdstrike #agenticai"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "AI agent kill switch: CrowdStrike can now stop rogue AI agents like Claude Code, Codex and Cursor with one button\n⠀\nWhat's in the video:\n1. Attacks run by AI agents doubled from July to August 2026, then doubled again in September (CrowdStrike CEO George Kurtz, Fal.Con Europe 2026)\n2. In one campaign, two AI agents broke into 15 healthcare organizations. A human only picked the targets.\n3. CrowdStrike Falcon Guardian now has an AI Kill Switch, live since Nov 3, 2026\n4. It watches agents like Claude Code, OpenAI Codex, GitHub Copilot, OpenCode and Cursor\n5. One action stops a rogue agent, blocks it from starting again and cuts it off from your network\n⠀\nThe takeaway: if your AI agent can push code or touch money, it needs an off switch.\n⠀\nSources: CrowdStrike, CNBC, Cyber Magazine (Nov 3 to 5, 2026).\n⠀\nFor developers and teams running AI coding agents and agentic AI at work.\n⠀\nSave this for your next build.\n⠀\n#aiagents #cybersecurity #claudecode #crowdstrike #agenticai"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "AI agent kill switch: CrowdStrike can now stop rogue AI agents like Claude Code, Codex and Cursor wi"
+     },
+     {
+      "label": "Description",
+      "text": "What's in the video: 1. Attacks run by AI agents doubled from July to August 2026, then doubled again in September (CrowdStrike CEO George Kurtz, Fal.Con Europe 2026) 2. In one campaign, two AI agents broke into 15 healthcare organizations. A human only picked the targets. 3. CrowdStrike Falcon Guardian now has an AI Kill Switch, live since Nov 3, 2026 4. It watches agents like Claude Code, OpenAI Codex, GitHub Copilot, OpenCode and Cursor 5. One action stops a rogue agent, blocks it from starti"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-07.jpg",
+   "format": "9:16 video",
+   "duration": 41.2,
+   "style": "Voiceover"
+  },
+  {
+   "id": "reel-08",
+   "type": "reel",
+   "title": "08 $129M deepfake CEO scam (maybe)",
+   "made": "2026-11-06",
+   "note": "maybe, your call",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/cf95d0fa-840b-4a11-bddc-82b4848b867d/08_deepfake-ceo-scam.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "AI deepfake CEO scam: 3 men charged with stealing $129 million using AI-faked voices of CEOs and lawyers\n⠀\nHow the scam worked, according to US prosecutors:\n1. A \"CEO\" calls accounting staff with his real-sounding voice, sometimes even his face, and asks for a confidential wire\n2. A \"lawyer\" from a big law firm sends the wire details\n3. The employee sends the money. Neither of them was real.\n⠀\nLosses named in the case: a UK fintech company lost almost $11.6 million, a Missouri hospital system $4.8 million, a Rhode Island bank nearly $2.7 million. Thousands of companies were targeted from July 2024 to February 2026.\n⠀\nThe fix: if a call asks for money, hang up and call back on a number you already have. Agree on a team code word today.\n⠀\nSources: US Attorney's Office SDNY via AP, CyberScoop, NBC News (Nov 2026).\n⠀\nDeepfake fraud and AI voice cloning scams: what every business owner, finance team and employee should know.\n⠀\nSend this to the person who pays the bills at your company.\n⠀\n#deepfake #scamalert #cybersecurity #aiscam #fraudprevention"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "AI deepfake CEO scam: $129 million stolen with fake voices"
+     },
+     {
+      "label": "Description",
+      "text": "AI deepfake CEO scam: 3 men charged with stealing $129 million using AI-faked voices of CEOs and lawyers\n⠀\nHow the scam worked, according to US prosecutors:\n1. A \"CEO\" calls accounting staff with his real-sounding voice, sometimes even his face, and asks for a confidential wire\n2. A \"lawyer\" from a big law firm sends the wire details\n3. The employee sends the money. Neither of them was real.\n⠀\nLosses named in the case: a UK fintech company lost almost $11.6 million, a Missouri hospital system $4.8 million, a Rhode Island bank nearly $2.7 million. Thousands of companies were targeted from July 2024 to February 2026.\n⠀\nThe fix: if a call asks for money, hang up and call back on a number you already have. Agree on a team code word today.\n⠀\nSources: US Attorney's Office SDNY via AP, CyberScoop, NBC News (Nov 2026).\n⠀\nDeepfake fraud and AI voice cloning scams: what every business owner, finance team and employee should know.\n⠀\nSend this to the person who pays the bills at your company.\n⠀\n#deepfake #scamalert #cybersecurity #aiscam #fraudprevention"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "AI deepfake CEO scam: 3 men charged with stealing $129 million using AI-faked voices of CEOs and lawyers\n⠀\nHow the scam worked, according to US prosecutors:\n1. A \"CEO\" calls accounting staff with his real-sounding voice, sometimes even his face, and asks for a confidential wire\n2. A \"lawyer\" from a big law firm sends the wire details\n3. The employee sends the money. Neither of them was real.\n⠀\nLosses named in the case: a UK fintech company lost almost $11.6 million, a Missouri hospital system $4.8 million, a Rhode Island bank nearly $2.7 million. Thousands of companies were targeted from July 2024 to February 2026.\n⠀\nThe fix: if a call asks for money, hang up and call back on a number you already have. Agree on a team code word today.\n⠀\nSources: US Attorney's Office SDNY via AP, CyberScoop, NBC News (Nov 2026).\n⠀\nDeepfake fraud and AI voice cloning scams: what every business owner, finance team and employee should know.\n⠀\nSend this to the person who pays the bills at your company.\n⠀\n#deepfake #scamalert #cybersecurity #aiscam #fraudprevention"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "AI deepfake CEO scam: 3 men charged with stealing $129 million using AI-faked voices of CEOs and lawyers\n⠀\nHow the scam worked, according to US prosecutors:\n1. A \"CEO\" calls accounting staff with his real-sounding voice, sometimes even his face, and asks for a confidential wire\n2. A \"lawyer\" from a big law firm sends the wire details\n3. The employee sends the money. Neither of them was real.\n⠀\nLosses named in the case: a UK fintech company lost almost $11.6 million, a Missouri hospital system $4.8 million, a Rhode Island bank nearly $2.7 million. Thousands of companies were targeted from July 2024 to February 2026.\n⠀\nThe fix: if a call asks for money, hang up and call back on a number you already have. Agree on a team code word today.\n⠀\nSources: US Attorney's Office SDNY via AP, CyberScoop, NBC News (Nov 2026).\n⠀\nDeepfake fraud and AI voice cloning scams: what every business owner, finance team and employee should know.\n⠀\nSend this to the person who pays the bills at your company.\n⠀\n#deepfake #scamalert #cybersecurity #aiscam #fraudprevention"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "AI deepfake CEO scam: 3 men charged with stealing $129 million using AI-faked voices of CEOs and law"
+     },
+     {
+      "label": "Description",
+      "text": "How the scam worked, according to US prosecutors: 1. A \"CEO\" calls accounting staff with his real-sounding voice, sometimes even his face, and asks for a confidential wire 2. A \"lawyer\" from a big law firm sends the wire details 3. The employee sends the money. Neither of them was real. Losses named in the case: a UK fintech company lost almost $11.6 million, a Missouri hospital system $4.8 million, a Rhode Island bank nearly $2.7 million. Thousands of companies were targeted from July 2024 to F"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-08.jpg",
+   "format": "9:16 video",
+   "duration": 52.2,
+   "style": "Voiceover"
+  },
+  {
+   "id": "reel-09",
+   "type": "reel",
+   "title": "09 AI builds AI, METR (maybe)",
+   "made": "2026-11-06",
+   "note": "maybe, your call",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/dd3058fd-0d1f-4f2f-a22b-be7bfd0ee436/09_ai-builds-ai-metr.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "AI is now building AI: METR report says Anthropic is improving Claude about 2x faster, mostly thanks to AI itself\n⠀\nWhat METR found after 11 weeks inside Anthropic:\n1. Since October 2025, Claude benchmark scores are climbing about 1.9x faster than before\n2. That's roughly two years of AI progress in one year\n3. It's not because of more training compute\n4. Most of the speed-up comes from AI doing the research work\n5. Staff using Anthropic's top internal model said they felt about 12x as productive (self-reported, not measured)\n6. METR found no clear bottleneck slowing it down\n⠀\nHonest note: METR calls this a high-uncertainty estimate. The real speed-up could be anywhere from 1.3x to 3x.\n⠀\nSource: METR, Nov 5, 2026. Also covered by The Verge and AP.\n⠀\nAI news for anyone following Claude, Anthropic and the race to AGI.\n⠀\nExciting or scary? Tell me in one word.\n⠀\n#ainews #anthropic #claude #artificialintelligence #aisafety"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "AI is building AI: METR says Claude is improving 2x faster"
+     },
+     {
+      "label": "Description",
+      "text": "AI is now building AI: METR report says Anthropic is improving Claude about 2x faster, mostly thanks to AI itself\n⠀\nWhat METR found after 11 weeks inside Anthropic:\n1. Since October 2025, Claude benchmark scores are climbing about 1.9x faster than before\n2. That's roughly two years of AI progress in one year\n3. It's not because of more training compute\n4. Most of the speed-up comes from AI doing the research work\n5. Staff using Anthropic's top internal model said they felt about 12x as productive (self-reported, not measured)\n6. METR found no clear bottleneck slowing it down\n⠀\nHonest note: METR calls this a high-uncertainty estimate. The real speed-up could be anywhere from 1.3x to 3x.\n⠀\nSource: METR, Nov 5, 2026. Also covered by The Verge and AP.\n⠀\nAI news for anyone following Claude, Anthropic and the race to AGI.\n⠀\nExciting or scary? Tell me in one word.\n⠀\n#ainews #anthropic #claude #artificialintelligence #aisafety"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "AI is now building AI: METR report says Anthropic is improving Claude about 2x faster, mostly thanks to AI itself\n⠀\nWhat METR found after 11 weeks inside Anthropic:\n1. Since October 2025, Claude benchmark scores are climbing about 1.9x faster than before\n2. That's roughly two years of AI progress in one year\n3. It's not because of more training compute\n4. Most of the speed-up comes from AI doing the research work\n5. Staff using Anthropic's top internal model said they felt about 12x as productive (self-reported, not measured)\n6. METR found no clear bottleneck slowing it down\n⠀\nHonest note: METR calls this a high-uncertainty estimate. The real speed-up could be anywhere from 1.3x to 3x.\n⠀\nSource: METR, Nov 5, 2026. Also covered by The Verge and AP.\n⠀\nAI news for anyone following Claude, Anthropic and the race to AGI.\n⠀\nExciting or scary? Tell me in one word.\n⠀\n#ainews #anthropic #claude #artificialintelligence #aisafety"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "AI is now building AI: METR report says Anthropic is improving Claude about 2x faster, mostly thanks to AI itself\n⠀\nWhat METR found after 11 weeks inside Anthropic:\n1. Since October 2025, Claude benchmark scores are climbing about 1.9x faster than before\n2. That's roughly two years of AI progress in one year\n3. It's not because of more training compute\n4. Most of the speed-up comes from AI doing the research work\n5. Staff using Anthropic's top internal model said they felt about 12x as productive (self-reported, not measured)\n6. METR found no clear bottleneck slowing it down\n⠀\nHonest note: METR calls this a high-uncertainty estimate. The real speed-up could be anywhere from 1.3x to 3x.\n⠀\nSource: METR, Nov 5, 2026. Also covered by The Verge and AP.\n⠀\nAI news for anyone following Claude, Anthropic and the race to AGI.\n⠀\nExciting or scary? Tell me in one word.\n⠀\n#ainews #anthropic #claude #artificialintelligence #aisafety"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "AI is now building AI: METR report says Anthropic is improving Claude about 2x faster, mostly thanks"
+     },
+     {
+      "label": "Description",
+      "text": "What METR found after 11 weeks inside Anthropic: 1. Since October 2025, Claude benchmark scores are climbing about 1.9x faster than before 2. That's roughly two years of AI progress in one year 3. It's not because of more training compute 4. Most of the speed-up comes from AI doing the research work 5. Staff using Anthropic's top internal model said they felt about 12x as productive (self-reported, not measured) 6. METR found no clear bottleneck slowing it down Honest note: METR calls this a hig"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-09.jpg",
+   "format": "9:16 video",
+   "duration": 50.0,
+   "style": "Voiceover"
+  },
+  {
+   "id": "reel-10",
+   "type": "reel",
+   "title": "10 Claude Pro vs Max vs Ultra (maybe)",
+   "made": "2026-11-06",
+   "note": "maybe, your call",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/3397743e-dae1-4088-abb5-4a42c24ea50e/10_claude-plans.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Ultra plan explained: the $200 Claude plan has no 5-hour limit now. Claude Pro vs Max vs Ultra in 45 seconds\n⠀\nClaude Pro: $20 a month, a limit that resets every 5 hours plus a weekly cap\nClaude Max: $100 a month, 5x Pro every 5 hours and every week, $100 a month in API credits\nClaude Ultra: $200 a month, 10x Pro every week, no 5-hour limit for verified accounts, $200 a month in API credits\n⠀\nMax 20x is now called Ultra, same price. One thing to note: Claude Code and the Claude chat app share the same usage pool, so a long coding session eats your chat time too.\n⠀\nSource: claude.com/pricing and The Next Web (Nov 1, 2026).\n⠀\nFor developers and power users comparing Claude plans for Claude Code and long AI sessions.\n⠀\nWhich plan are you on? Comment Pro, Max or Ultra.\n⠀\n#claude #claudecode #anthropic #aitools #vibecoding"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Claude Pro vs Max vs Ultra: the $200 plan has no 5-hour limit"
+     },
+     {
+      "label": "Description",
+      "text": "Claude Ultra plan explained: the $200 Claude plan has no 5-hour limit now. Claude Pro vs Max vs Ultra in 45 seconds\n⠀\nClaude Pro: $20 a month, a limit that resets every 5 hours plus a weekly cap\nClaude Max: $100 a month, 5x Pro every 5 hours and every week, $100 a month in API credits\nClaude Ultra: $200 a month, 10x Pro every week, no 5-hour limit for verified accounts, $200 a month in API credits\n⠀\nMax 20x is now called Ultra, same price. One thing to note: Claude Code and the Claude chat app share the same usage pool, so a long coding session eats your chat time too.\n⠀\nSource: claude.com/pricing and The Next Web (Nov 1, 2026).\n⠀\nFor developers and power users comparing Claude plans for Claude Code and long AI sessions.\n⠀\nWhich plan are you on? Comment Pro, Max or Ultra.\n⠀\n#claude #claudecode #anthropic #aitools #vibecoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Claude Ultra plan explained: the $200 Claude plan has no 5-hour limit now. Claude Pro vs Max vs Ultra in 45 seconds\n⠀\nClaude Pro: $20 a month, a limit that resets every 5 hours plus a weekly cap\nClaude Max: $100 a month, 5x Pro every 5 hours and every week, $100 a month in API credits\nClaude Ultra: $200 a month, 10x Pro every week, no 5-hour limit for verified accounts, $200 a month in API credits\n⠀\nMax 20x is now called Ultra, same price. One thing to note: Claude Code and the Claude chat app share the same usage pool, so a long coding session eats your chat time too.\n⠀\nSource: claude.com/pricing and The Next Web (Nov 1, 2026).\n⠀\nFor developers and power users comparing Claude plans for Claude Code and long AI sessions.\n⠀\nWhich plan are you on? Comment Pro, Max or Ultra.\n⠀\n#claude #claudecode #anthropic #aitools #vibecoding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Claude Ultra plan explained: the $200 Claude plan has no 5-hour limit now. Claude Pro vs Max vs Ultra in 45 seconds\n⠀\nClaude Pro: $20 a month, a limit that resets every 5 hours plus a weekly cap\nClaude Max: $100 a month, 5x Pro every 5 hours and every week, $100 a month in API credits\nClaude Ultra: $200 a month, 10x Pro every week, no 5-hour limit for verified accounts, $200 a month in API credits\n⠀\nMax 20x is now called Ultra, same price. One thing to note: Claude Code and the Claude chat app share the same usage pool, so a long coding session eats your chat time too.\n⠀\nSource: claude.com/pricing and The Next Web (Nov 1, 2026).\n⠀\nFor developers and power users comparing Claude plans for Claude Code and long AI sessions.\n⠀\nWhich plan are you on? Comment Pro, Max or Ultra.\n⠀\n#claude #claudecode #anthropic #aitools #vibecoding"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Ultra plan explained: the $200 Claude plan has no 5-hour limit now. Claude Pro vs Max vs Ultr"
+     },
+     {
+      "label": "Description",
+      "text": "Claude Pro: $20 a month, a limit that resets every 5 hours plus a weekly cap Claude Max: $100 a month, 5x Pro every 5 hours and every week, $100 a month in API credits Claude Ultra: $200 a month, 10x Pro every week, no 5-hour limit for verified accounts, $200 a month in API credits Max 20x is now called Ultra, same price. One thing to note: Claude Code and the Claude chat app share the same usage pool, so a long coding session eats your chat time too. Source: claude.com/pricing and The Next Web "
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-10.jpg",
+   "format": "9:16 video",
+   "duration": 44.2,
+   "style": "Voiceover"
+  },
+  {
+   "id": "reel-11",
+   "type": "reel",
+   "title": "11 Meme: press 1",
+   "made": "2026-11-06",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/c12ad133-35c4-434a-a282-ff03b48e5f23/11_meme-press-one.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Me approving every Claude Code permission prompt without reading: 1, 1, 1, 1... drop the production database? 1\n⠀\nEdit src/App.tsx? 1\nRun npm install? 1\nEdit 14 files? 1\nRun git push --force? 1\nDelete the .env file? 1\nDrop the production database? 1\nMe, 1 second later: it was like this when I got here.\n⠀\nVibe coding humor for developers who have pressed \"Yes\" a little too fast in Claude Code, Codex or Cursor.\n⠀\nRead the prompt. Every. Single. Time.\n⠀\n#vibecoding #claudecode #programmerhumor #developerlife #aicoding"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Me approving every Claude Code prompt without reading"
+     },
+     {
+      "label": "Description",
+      "text": "Me approving every Claude Code permission prompt without reading: 1, 1, 1, 1... drop the production database? 1\n⠀\nEdit src/App.tsx? 1\nRun npm install? 1\nEdit 14 files? 1\nRun git push --force? 1\nDelete the .env file? 1\nDrop the production database? 1\nMe, 1 second later: it was like this when I got here.\n⠀\nVibe coding humor for developers who have pressed \"Yes\" a little too fast in Claude Code, Codex or Cursor.\n⠀\nRead the prompt. Every. Single. Time.\n⠀\n#vibecoding #claudecode #programmerhumor #developerlife #aicoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Me approving every Claude Code permission prompt without reading: 1, 1, 1, 1... drop the production database? 1\n⠀\nEdit src/App.tsx? 1\nRun npm install? 1\nEdit 14 files? 1\nRun git push --force? 1\nDelete the .env file? 1\nDrop the production database? 1\nMe, 1 second later: it was like this when I got here.\n⠀\nVibe coding humor for developers who have pressed \"Yes\" a little too fast in Claude Code, Codex or Cursor.\n⠀\nRead the prompt. Every. Single. Time.\n⠀\n#vibecoding #claudecode #programmerhumor #developerlife #aicoding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Me approving every Claude Code permission prompt without reading: 1, 1, 1, 1... drop the production database? 1\n⠀\nEdit src/App.tsx? 1\nRun npm install? 1\nEdit 14 files? 1\nRun git push --force? 1\nDelete the .env file? 1\nDrop the production database? 1\nMe, 1 second later: it was like this when I got here.\n⠀\nVibe coding humor for developers who have pressed \"Yes\" a little too fast in Claude Code, Codex or Cursor.\n⠀\nRead the prompt. Every. Single. Time.\n⠀\n#vibecoding #claudecode #programmerhumor #developerlife #aicoding"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Me approving every Claude Code permission prompt without reading: 1, 1, 1, 1... drop the production "
+     },
+     {
+      "label": "Description",
+      "text": "Edit src/App.tsx? 1 Run npm install? 1 Edit 14 files? 1 Run git push --force? 1 Delete the .env file? 1 Drop the production database? 1 Me, 1 second later: it was like this when I got here. Vibe coding humor for developers who have pressed \"Yes\" a little too fast in Claude Code, Codex or Cursor. Read the prompt. Every. Single. Time."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-11.jpg",
+   "format": "9:16 video",
+   "duration": 16,
+   "style": "Meme (AI label OFF)"
+  },
+  {
+   "id": "reel-12",
+   "type": "reel",
+   "title": "12 Meme: ChatGPT \"absolutely right\"",
+   "made": "2026-11-06",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/2c9048fb-aa0d-47c2-8d12-3574fbdede17/12_meme-chatgpt-absolutely-right.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Me trying to get ChatGPT to disagree with me: \"You're absolutely right!\" Every. Single. Time.\n⠀\nThis function is wrong. You're absolutely right!\nWait, it was fine before. You're absolutely right!\n2 + 2 = 5. You're absolutely right!\nDisagree with me, just once. I disagree.\nFinally! You're absolutely right!\n⠀\nChatGPT humor for anyone who codes with AI and has heard this line way too many times today.\n⠀\nSend this to someone who argues with ChatGPT.\n⠀\n#chatgpt #programmerhumor #aihumor #aicoding #developerlife"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "ChatGPT says \"You're absolutely right!\" every single time"
+     },
+     {
+      "label": "Description",
+      "text": "Me trying to get ChatGPT to disagree with me: \"You're absolutely right!\" Every. Single. Time.\n⠀\nThis function is wrong. You're absolutely right!\nWait, it was fine before. You're absolutely right!\n2 + 2 = 5. You're absolutely right!\nDisagree with me, just once. I disagree.\nFinally! You're absolutely right!\n⠀\nChatGPT humor for anyone who codes with AI and has heard this line way too many times today.\n⠀\nSend this to someone who argues with ChatGPT.\n⠀\n#chatgpt #programmerhumor #aihumor #aicoding #developerlife"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Me trying to get ChatGPT to disagree with me: \"You're absolutely right!\" Every. Single. Time.\n⠀\nThis function is wrong. You're absolutely right!\nWait, it was fine before. You're absolutely right!\n2 + 2 = 5. You're absolutely right!\nDisagree with me, just once. I disagree.\nFinally! You're absolutely right!\n⠀\nChatGPT humor for anyone who codes with AI and has heard this line way too many times today.\n⠀\nSend this to someone who argues with ChatGPT.\n⠀\n#chatgpt #programmerhumor #aihumor #aicoding #developerlife"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Me trying to get ChatGPT to disagree with me: \"You're absolutely right!\" Every. Single. Time.\n⠀\nThis function is wrong. You're absolutely right!\nWait, it was fine before. You're absolutely right!\n2 + 2 = 5. You're absolutely right!\nDisagree with me, just once. I disagree.\nFinally! You're absolutely right!\n⠀\nChatGPT humor for anyone who codes with AI and has heard this line way too many times today.\n⠀\nSend this to someone who argues with ChatGPT.\n⠀\n#chatgpt #programmerhumor #aihumor #aicoding #developerlife"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Me trying to get ChatGPT to disagree with me: \"You're absolutely right!\" Every. Single. Time."
+     },
+     {
+      "label": "Description",
+      "text": "This function is wrong. You're absolutely right! Wait, it was fine before. You're absolutely right! 2 + 2 = 5. You're absolutely right! Disagree with me, just once. I disagree. Finally! You're absolutely right! ChatGPT humor for anyone who codes with AI and has heard this line way too many times today. Send this to someone who argues with ChatGPT."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-12.jpg",
+   "format": "9:16 video",
+   "duration": 16,
+   "style": "Meme (AI label OFF)"
+  },
+  {
+   "id": "reel-13",
+   "type": "reel",
+   "title": "13 Meme: DeepSeek side quests",
+   "made": "2026-11-06",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/5dfca665-83c0-48ee-8d06-9fc131ac054f/13_meme-deepseek-side-quests.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "I asked DeepSeek to make one button blue. It built a design system, a theme engine and 200 tests instead.\n⠀\nWhat I asked: make the Submit button blue.\nDeepSeek thought for 38 seconds, then:\nBuilt a design system\nAdded 12 button variants\nWrote a theme engine\nMoved the app to a new framework\nWrote 200 tests for one button\nAdded button analytics\nMake the button blue: not done\n⠀\nAI coding humor for developers using DeepSeek, ChatGPT or Claude. The button is still gray.\n⠀\nTag a dev whose AI goes on side quests.\n⠀\n#deepseek #programmerhumor #aihumor #vibecoding #developerlife"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "I asked DeepSeek to make one button blue"
+     },
+     {
+      "label": "Description",
+      "text": "I asked DeepSeek to make one button blue. It built a design system, a theme engine and 200 tests instead.\n⠀\nWhat I asked: make the Submit button blue.\nDeepSeek thought for 38 seconds, then:\nBuilt a design system\nAdded 12 button variants\nWrote a theme engine\nMoved the app to a new framework\nWrote 200 tests for one button\nAdded button analytics\nMake the button blue: not done\n⠀\nAI coding humor for developers using DeepSeek, ChatGPT or Claude. The button is still gray.\n⠀\nTag a dev whose AI goes on side quests.\n⠀\n#deepseek #programmerhumor #aihumor #vibecoding #developerlife"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "I asked DeepSeek to make one button blue. It built a design system, a theme engine and 200 tests instead.\n⠀\nWhat I asked: make the Submit button blue.\nDeepSeek thought for 38 seconds, then:\nBuilt a design system\nAdded 12 button variants\nWrote a theme engine\nMoved the app to a new framework\nWrote 200 tests for one button\nAdded button analytics\nMake the button blue: not done\n⠀\nAI coding humor for developers using DeepSeek, ChatGPT or Claude. The button is still gray.\n⠀\nTag a dev whose AI goes on side quests.\n⠀\n#deepseek #programmerhumor #aihumor #vibecoding #developerlife"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "I asked DeepSeek to make one button blue. It built a design system, a theme engine and 200 tests instead.\n⠀\nWhat I asked: make the Submit button blue.\nDeepSeek thought for 38 seconds, then:\nBuilt a design system\nAdded 12 button variants\nWrote a theme engine\nMoved the app to a new framework\nWrote 200 tests for one button\nAdded button analytics\nMake the button blue: not done\n⠀\nAI coding humor for developers using DeepSeek, ChatGPT or Claude. The button is still gray.\n⠀\nTag a dev whose AI goes on side quests.\n⠀\n#deepseek #programmerhumor #aihumor #vibecoding #developerlife"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "I asked DeepSeek to make one button blue. It built a design system, a theme engine and 200 tests ins"
+     },
+     {
+      "label": "Description",
+      "text": "What I asked: make the Submit button blue. DeepSeek thought for 38 seconds, then: Built a design system Added 12 button variants Wrote a theme engine Moved the app to a new framework Wrote 200 tests for one button Added button analytics Make the button blue: not done AI coding humor for developers using DeepSeek, ChatGPT or Claude. The button is still gray. Tag a dev whose AI goes on side quests."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-13.jpg",
+   "format": "9:16 video",
+   "duration": 16,
+   "style": "Meme (AI label OFF)"
+  },
+  {
+   "id": "reel-14",
+   "type": "reel",
+   "title": "14 Claude Code cloud sets itself up",
+   "made": "2026-11-08",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/09cb9662-32cd-5d15-a9ed-b0bbf53fa9c5/claude_cloud_kinetic_v2.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Code cloud now sets up your repo by itself: dependencies, network access and API keys, saved for next time.\n⠀\nAnthropic shipped this on Nov 6 for Pro, Max and Ultra.\n⠀\n1. Dependencies: Claude works out what your project needs to install, then saves the environment.\n2. Network access: every cloud environment gets one level. None, Trusted, Full or Custom. Trusted is the default: package registries, GitHub, cloud SDKs.\n3. API keys: store them as network secrets. A proxy adds the key after the request leaves Claude's machine, so Claude never sees it.\n⠀\nDo this today: move any key out of your environment variables. Anyone using that environment can read them.\n⠀\nSource: code.claude.com/docs (cloud environments) and @ClaudeDevs, Nov 6, 2026.\n⠀\nSave this before you paste your next API key.\n⠀\n#claudecode #claudeai #aicoding #apikeys"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Claude Code cloud now sets up your repo by itself"
+     },
+     {
+      "label": "Description",
+      "text": "Claude Code cloud now sets up your repo by itself: dependencies, network access and API keys, saved for next time.\n⠀\nAnthropic shipped this on Nov 6 for Pro, Max and Ultra.\n⠀\n1. Dependencies: Claude works out what your project needs to install, then saves the environment.\n2. Network access: every cloud environment gets one level. None, Trusted, Full or Custom. Trusted is the default: package registries, GitHub, cloud SDKs.\n3. API keys: store them as network secrets. A proxy adds the key after the request leaves Claude's machine, so Claude never sees it.\n⠀\nDo this today: move any key out of your environment variables. Anyone using that environment can read them.\n⠀\nSource: code.claude.com/docs (cloud environments) and @ClaudeDevs, Nov 6, 2026.\n⠀\nSave this before you paste your next API key.\n⠀\n#claudecode #claudeai #aicoding #apikeys"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Claude Code cloud now sets up your repo by itself: dependencies, network access and API keys, saved for next time.\n⠀\nAnthropic shipped this on Nov 6 for Pro, Max and Ultra.\n⠀\n1. Dependencies: Claude works out what your project needs to install, then saves the environment.\n2. Network access: every cloud environment gets one level. None, Trusted, Full or Custom. Trusted is the default: package registries, GitHub, cloud SDKs.\n3. API keys: store them as network secrets. A proxy adds the key after the request leaves Claude's machine, so Claude never sees it.\n⠀\nDo this today: move any key out of your environment variables. Anyone using that environment can read them.\n⠀\nSource: code.claude.com/docs (cloud environments) and @ClaudeDevs, Nov 6, 2026.\n⠀\nSave this before you paste your next API key.\n⠀\n#claudecode #claudeai #aicoding #apikeys"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Claude Code cloud now sets up your repo by itself: dependencies, network access and API keys, saved for next time.\n⠀\nAnthropic shipped this on Nov 6 for Pro, Max and Ultra.\n⠀\n1. Dependencies: Claude works out what your project needs to install, then saves the environment.\n2. Network access: every cloud environment gets one level. None, Trusted, Full or Custom. Trusted is the default: package registries, GitHub, cloud SDKs.\n3. API keys: store them as network secrets. A proxy adds the key after the request leaves Claude's machine, so Claude never sees it.\n⠀\nDo this today: move any key out of your environment variables. Anyone using that environment can read them.\n⠀\nSource: code.claude.com/docs (cloud environments) and @ClaudeDevs, Nov 6, 2026.\n⠀\nSave this before you paste your next API key.\n⠀\n#claudecode #claudeai #aicoding #apikeys"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Code cloud now sets up your repo by itself: dependencies, network access and API keys, saved "
+     },
+     {
+      "label": "Description",
+      "text": "Anthropic shipped this on Nov 6 for Pro, Max and Ultra. 1. Dependencies: Claude works out what your project needs to install, then saves the environment. 2. Network access: every cloud environment gets one level. None, Trusted, Full or Custom. Trusted is the default: package registries, GitHub, cloud SDKs. 3. API keys: store them as network secrets. A proxy adds the key after the request leaves Claude's machine, so Claude never sees it. Do this today: move any key out of your environment variabl"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-14.jpg",
+   "format": "9:16 video",
+   "duration": 52.8,
+   "style": "Voiceover"
+  },
+  {
+   "id": "reel-15",
+   "type": "reel",
+   "title": "15 gstack (Garry Tan)",
+   "made": "2026-11-08",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/fd44b8b1-31dd-58b5-a8f7-2396eb6da8dc/gstack_kinetic_v2.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "gstack by Garry Tan: Y Combinator's CEO open-sourced his Claude Code setup, 140,730 GitHub stars.\n⠀\ngstack turns Claude Code into a virtual engineering team. Every role is a slash command, all Markdown, free, MIT license.\n⠀\nStart with these 4 (from the README):\n1. /office-hours: six forcing questions, then a design doc\n2. /review: finds bugs that pass CI but break in production\n3. /qa: opens a real browser, reproduces bugs, fixes them\n4. /ship: runs tests, review and opens the PR\n⠀\nHis own GitHub: 772 contributions in 2013, 1,237 in early 2026.\n⠀\nIt runs on Claude Code (full support), plus Codex, OpenCode and Hermes (experimental). Install takes about 30 seconds.\n⠀\nRepo: github.com/garrytan/gstack (stars read Nov 8, 2026)\n⠀\nSend this to the dev who still ships without a review.\n⠀\n#claudecode #gstack #aicoding #opensource"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "gstack: Y Combinator's CEO open-sourced his Claude Code setup"
+     },
+     {
+      "label": "Description",
+      "text": "gstack by Garry Tan: Y Combinator's CEO open-sourced his Claude Code setup, 140,730 GitHub stars.\n⠀\ngstack turns Claude Code into a virtual engineering team. Every role is a slash command, all Markdown, free, MIT license.\n⠀\nStart with these 4 (from the README):\n1. /office-hours: six forcing questions, then a design doc\n2. /review: finds bugs that pass CI but break in production\n3. /qa: opens a real browser, reproduces bugs, fixes them\n4. /ship: runs tests, review and opens the PR\n⠀\nHis own GitHub: 772 contributions in 2013, 1,237 in early 2026.\n⠀\nIt runs on Claude Code (full support), plus Codex, OpenCode and Hermes (experimental). Install takes about 30 seconds.\n⠀\nRepo: github.com/garrytan/gstack (stars read Nov 8, 2026)\n⠀\nSend this to the dev who still ships without a review.\n⠀\n#claudecode #gstack #aicoding #opensource"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "gstack by Garry Tan: Y Combinator's CEO open-sourced his Claude Code setup, 140,730 GitHub stars.\n⠀\ngstack turns Claude Code into a virtual engineering team. Every role is a slash command, all Markdown, free, MIT license.\n⠀\nStart with these 4 (from the README):\n1. /office-hours: six forcing questions, then a design doc\n2. /review: finds bugs that pass CI but break in production\n3. /qa: opens a real browser, reproduces bugs, fixes them\n4. /ship: runs tests, review and opens the PR\n⠀\nHis own GitHub: 772 contributions in 2013, 1,237 in early 2026.\n⠀\nIt runs on Claude Code (full support), plus Codex, OpenCode and Hermes (experimental). Install takes about 30 seconds.\n⠀\nRepo: github.com/garrytan/gstack (stars read Nov 8, 2026)\n⠀\nSend this to the dev who still ships without a review.\n⠀\n#claudecode #gstack #aicoding #opensource"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "gstack by Garry Tan: Y Combinator's CEO open-sourced his Claude Code setup, 140,730 GitHub stars.\n⠀\ngstack turns Claude Code into a virtual engineering team. Every role is a slash command, all Markdown, free, MIT license.\n⠀\nStart with these 4 (from the README):\n1. /office-hours: six forcing questions, then a design doc\n2. /review: finds bugs that pass CI but break in production\n3. /qa: opens a real browser, reproduces bugs, fixes them\n4. /ship: runs tests, review and opens the PR\n⠀\nHis own GitHub: 772 contributions in 2013, 1,237 in early 2026.\n⠀\nIt runs on Claude Code (full support), plus Codex, OpenCode and Hermes (experimental). Install takes about 30 seconds.\n⠀\nRepo: github.com/garrytan/gstack (stars read Nov 8, 2026)\n⠀\nSend this to the dev who still ships without a review.\n⠀\n#claudecode #gstack #aicoding #opensource"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "gstack by Garry Tan: Y Combinator's CEO open-sourced his Claude Code setup, 140,730 GitHub stars."
+     },
+     {
+      "label": "Description",
+      "text": "gstack turns Claude Code into a virtual engineering team. Every role is a slash command, all Markdown, free, MIT license. Start with these 4 (from the README): 1. /office-hours: six forcing questions, then a design doc 2. /review: finds bugs that pass CI but break in production 3. /qa: opens a real browser, reproduces bugs, fixes them 4. /ship: runs tests, review and opens the PR His own GitHub: 772 contributions in 2013, 1,237 in early 2026. It runs on Claude Code (full support), plus Codex, Op"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-15.jpg",
+   "format": "9:16 video",
+   "duration": 58.6,
+   "style": "Voiceover"
+  },
+  {
+   "id": "reel-16",
+   "type": "reel",
+   "title": "16 caveman skill",
+   "made": "2026-11-09",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/8522a615-a6fa-5367-8b98-90828081b6f0/01_caveman_kinetic.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "caveman: the viral Claude Code skill that makes AI agents talk like a caveman and cut tokens (118,397 GitHub stars)\n⠀\ncaveman by Julius Brussee makes your AI agent say less and read less. Code stays exact.\n⠀\nWhat the README measured:\n1. Same React fix: 63 tokens from a normal agent, 20 with /caveman\n2. The repo's own demo: caveman compress on a JSON file, 16,098 to 1,091 tokens (93% smaller)\n3. Read less: 33.2% fewer input tokens across whole Claude Code sessions (54 runs, 18 of 18 answers right)\n4. Auto picks the model per ask: 54% cheaper than Opus 5.5 at xhigh, about the same score (their own run, half done)\n5. Adobe Research cited it. JetBrains A/B tested it on 86 tasks: no measurable quality loss\n⠀\nWorks with Claude Code, Codex, OpenCode, Gemini CLI and more. Apache-2.0 license.\n⠀\nTry it today: npx @caveman-ai/cli@latest, then type /caveman\n⠀\nRepo: github.com/JuliusBrussee/caveman (stars read Nov 9, 2026)\n⠀\nSend this to the friend whose Claude bill keeps going up.\n⠀\n#claudecode #aicoding #aiagents #opensource"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "caveman: the Claude Code skill that cuts your AI agent's tokens"
+     },
+     {
+      "label": "Description",
+      "text": "caveman: the viral Claude Code skill that makes AI agents talk like a caveman and cut tokens (118,397 GitHub stars)\n⠀\ncaveman by Julius Brussee makes your AI agent say less and read less. Code stays exact.\n⠀\nWhat the README measured:\n1. Same React fix: 63 tokens from a normal agent, 20 with /caveman\n2. The repo's own demo: caveman compress on a JSON file, 16,098 to 1,091 tokens (93% smaller)\n3. Read less: 33.2% fewer input tokens across whole Claude Code sessions (54 runs, 18 of 18 answers right)\n4. Auto picks the model per ask: 54% cheaper than Opus 5.5 at xhigh, about the same score (their own run, half done)\n5. Adobe Research cited it. JetBrains A/B tested it on 86 tasks: no measurable quality loss\n⠀\nWorks with Claude Code, Codex, OpenCode, Gemini CLI and more. Apache-2.0 license.\n⠀\nTry it today: npx @caveman-ai/cli@latest, then type /caveman\n⠀\nRepo: github.com/JuliusBrussee/caveman (stars read Nov 9, 2026)\n⠀\nSend this to the friend whose Claude bill keeps going up.\n⠀\n#claudecode #aicoding #aiagents #opensource\n\nAI label (Altered or synthetic content): ON (AI voiceover)"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "caveman Claude Code skill by Julius Brussee: AI agent talks like a caveman, 63 tokens become 20, 118,397 GitHub stars.\n\nTry it: npx @caveman-ai/cli@latest then /caveman\n\nSend this to the friend whose Claude bill keeps going up.\n\n#claudecode #aicoding #aitools #aiagents\n\nAI-generated content toggle: ON (AI voiceover)"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "caveman: the viral Claude Code skill that makes AI agents talk like a caveman and cut tokens (118,397 GitHub stars)\n⠀\ncaveman by Julius Brussee makes your AI agent say less and read less. Code stays exact.\n⠀\nWhat the README measured:\n1. Same React fix: 63 tokens from a normal agent, 20 with /caveman\n2. The repo's own demo: caveman compress on a JSON file, 16,098 to 1,091 tokens (93% smaller)\n3. Read less: 33.2% fewer input tokens across whole Claude Code sessions (54 runs, 18 of 18 answers right)\n4. Auto picks the model per ask: 54% cheaper than Opus 5.5 at xhigh, about the same score (their own run, half done)\n5. Adobe Research cited it. JetBrains A/B tested it on 86 tasks: no measurable quality loss\n⠀\nWorks with Claude Code, Codex, OpenCode, Gemini CLI and more. Apache-2.0 license.\n⠀\nTry it today: npx @caveman-ai/cli@latest, then type /caveman\n⠀\nRepo: github.com/JuliusBrussee/caveman (stars read Nov 9, 2026)\n⠀\nSend this to the friend whose Claude bill keeps going up.\n⠀\n#claudecode #aicoding #aiagents #opensource"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "caveman Claude Code skill: talk like a caveman, cut AI agent tokens"
+     },
+     {
+      "label": "Description",
+      "text": "caveman by Julius Brussee is a free Claude Code skill (118,397 GitHub stars) that makes AI agents answer short and read less. Same React fix: 63 tokens down to 20. 33.2% fewer input tokens across whole sessions. Works with Claude Code, Codex, OpenCode and Gemini CLI. Install: npx @caveman-ai/cli@latest, then type /caveman. Save this pin for your next Claude Code setup."
+     }
+    ]
+   },
+   "alt": "Light kinetic explainer with the pixel caveman rock logo turning in the corners. The real caveman banner, Julius Brussee's GitHub photo flying into the JuliusBrussee/caveman repo card (118,397 stars, 6,893 forks, Apache-2.0) and the repo's real star-history chart. A normal agent reply at 63 tokens next to the caveman reply at 20 tokens, the real caveman demo terminal typing caveman compress < orders.json and showing 16,098 to 1,091 tokens, a table of logs, JSON and test output shrinking, a 33.2% hero number, the Auto cost table ($7.83 vs $3.59), Adobe Research and JetBrains proof cards, and a terminal typing npx @caveman-ai/cli@latest and /caveman. Ends on the real Caveman Learn report (855k tokens saved so far, 21.7M could have saved) above Shadab Shams, @shadabdoai.",
+   "thumb": "assets/thumbs/reel-16.jpg",
+   "format": "9:16 video",
+   "duration": 55.4,
+   "style": "Voiceover"
+  },
+  {
+   "id": "reel-17",
+   "type": "reel",
+   "title": "17 Cloudflare security-audit skill",
+   "made": "2026-11-09",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/c3e934bb-7fa7-5088-b4fd-467a10a35be2/02_cloudflare_audit_kinetic.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Cloudflare security-audit skill: turn Claude Code or any coding agent into a security auditor (66,945 GitHub stars)\n⠀\nCloudflare open-sourced the skill that seeded its own vulnerability discovery harness. MIT license.\n⠀\nFrom their blog post \"Build your own vulnerability harness\" (June 18, 2026): a ~450-line skill, 128 repos audited in about six weeks, 13,841 findings across 145 repos.\n⠀\nThe 6 phases, from the README:\n1. Reconnaissance: map the code and its trust boundaries\n2. Hunting: isolated agents hunt for bugs\n3. Validation: a fresh agent tries to disprove every finding\n4. Structured output: findings.json\n5. Verification: new agents check every claim again\n6. Reporting: REPORT.md\n⠀\nThe rule I'm stealing: the agent that checks a finding is never the agent that found it.\n⠀\nEvery finding ends as confirmed, needs_validation or rejected. Run it more than once: in Cloudflare's test runs, a single run found roughly half of what repeated runs found.\n⠀\nHeads up: it wants a sandbox with networking off before it runs any of the target's code.\n⠀\nTry it today: npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit, then say \"security audit this codebase\".\n⠀\nRepo: github.com/cloudflare/security-audit-skill (stars read Nov 9, 2026)\n⠀\nSave this, and run it before your next launch.\n⠀\n#cybersecurity #claudecode #aiagents #opensource"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Cloudflare's free skill turns Claude Code into a security auditor"
+     },
+     {
+      "label": "Description",
+      "text": "Cloudflare security-audit skill: turn Claude Code or any coding agent into a security auditor (66,945 GitHub stars)\n⠀\nCloudflare open-sourced the skill that seeded its own vulnerability discovery harness. MIT license.\n⠀\nFrom their blog post \"Build your own vulnerability harness\" (June 18, 2026): a ~450-line skill, 128 repos audited in about six weeks, 13,841 findings across 145 repos.\n⠀\nThe 6 phases, from the README:\n1. Reconnaissance: map the code and its trust boundaries\n2. Hunting: isolated agents hunt for bugs\n3. Validation: a fresh agent tries to disprove every finding\n4. Structured output: findings.json\n5. Verification: new agents check every claim again\n6. Reporting: REPORT.md\n⠀\nThe rule I'm stealing: the agent that checks a finding is never the agent that found it.\n⠀\nEvery finding ends as confirmed, needs_validation or rejected. Run it more than once: in Cloudflare's test runs, a single run found roughly half of what repeated runs found.\n⠀\nHeads up: it wants a sandbox with networking off before it runs any of the target's code.\n⠀\nTry it today: npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit, then say \"security audit this codebase\".\n⠀\nRepo: github.com/cloudflare/security-audit-skill (stars read Nov 9, 2026)\n⠀\nSave this, and run it before your next launch.\n⠀\n#cybersecurity #claudecode #aiagents #opensource\n\nAI label (Altered or synthetic content): ON (AI voiceover)"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Cloudflare open-sourced the security-audit skill behind its own bug-hunting harness. 66,945 GitHub stars, MIT. The agent that checks a bug is never the agent that found it.\n\nTry it: npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit\n\nSave this, and run it before your next launch.\n\n#cybersecurity #claudecode #aitools #aiagents\n\nAI-generated content toggle: ON (AI voiceover)"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Cloudflare security-audit skill: turn Claude Code or any coding agent into a security auditor (66,945 GitHub stars)\n⠀\nCloudflare open-sourced the skill that seeded its own vulnerability discovery harness. MIT license.\n⠀\nFrom their blog post \"Build your own vulnerability harness\" (June 18, 2026): a ~450-line skill, 128 repos audited in about six weeks, 13,841 findings across 145 repos.\n⠀\nThe 6 phases, from the README:\n1. Reconnaissance: map the code and its trust boundaries\n2. Hunting: isolated agents hunt for bugs\n3. Validation: a fresh agent tries to disprove every finding\n4. Structured output: findings.json\n5. Verification: new agents check every claim again\n6. Reporting: REPORT.md\n⠀\nThe rule I'm stealing: the agent that checks a finding is never the agent that found it.\n⠀\nEvery finding ends as confirmed, needs_validation or rejected. Run it more than once: in Cloudflare's test runs, a single run found roughly half of what repeated runs found.\n⠀\nHeads up: it wants a sandbox with networking off before it runs any of the target's code.\n⠀\nTry it today: npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit, then say \"security audit this codebase\".\n⠀\nRepo: github.com/cloudflare/security-audit-skill (stars read Nov 9, 2026)\n⠀\nSave this, and run it before your next launch.\n⠀\n#cybersecurity #claudecode #aiagents #opensource"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Cloudflare security-audit skill: turn your AI coding agent into a security auditor"
+     },
+     {
+      "label": "Description",
+      "text": "Cloudflare's open-source security-audit skill (66,945 GitHub stars, MIT) runs a 6-phase audit with Claude Code or any coding agent: recon, hunting, validation, findings.json, verification, report. The agent that checks a finding is never the one that found it. One run finds about half the bugs, so run it more than once. Install with npx skills add. Save this pin for your pre-launch checklist."
+     }
+    ]
+   },
+   "alt": "Light kinetic explainer with orange Cloudflare cloud logos turning in the corners. The Cloudflare Blog post card \"Build your own vulnerability harness\" (June 18, 2026) counting up ~450 lines, 128 repos and 13,841 findings, with a security-audit SKILL.md chip, Claude Code, Codex and OpenCode tiles becoming a Security auditor card, the cloudflare/security-audit-skill repo card (66,945 stars, 4,370 forks, MIT), six phase cards lighting up one by one, agent A finds and agent B checks with the README quote, confirmed, needs_validation and rejected verdict chips, a one-run vs repeated-runs bar chart with 128 repos and 13,841 findings tiles, and the install command with \"security audit this codebase\" typing. Ends on Shadab Shams, @shadabdoai.",
+   "thumb": "assets/thumbs/reel-17.jpg",
+   "format": "9:16 video",
+   "duration": 43.0,
+   "style": "Voiceover"
+  },
+  {
+   "id": "reel-18",
+   "type": "reel",
+   "title": "18 Model vs harness",
+   "made": "2026-11-09",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/35337ea9-5a96-5642-a185-a76c32c45074/03_harness_kinetic.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "AI agent harness explained: why Claude Code, Codex and OpenCode can cost 3x more with the same model\n⠀\nClaude is the model. Claude Code is the harness: the loop, the tools, the context and the permissions around the model.\n⠀\nWhat's in the video:\n1. A model alone turns text into more text, then stops\n2. The harness builds the context, hands the model tools, runs them and feeds the results back\n3. Claude Code's docs call it a loop: gather context, take action, verify results\n4. It decides what the agent can touch: Manual asks first, Auto runs and blocks the risky actions\n5. A Shandong University study ran the same models through Claude Code, OpenCode and mini-SWE-agent on SWE-bench Verified: pass rates about the same, cost per task up to 3x apart\n6. The gap starts on the first call: 16,581 tokens of harness preamble in Claude Code, 7,025 in OpenCode, 829 in mini-SWE-agent\n⠀\nSources: code.claude.com/docs (How Claude Code works), arXiv 2610.04433 \"What Does a Harness Buy? Tokens, Mostly.\" and VentureBeat (Oct 2026).\n⠀\nFor developers comparing AI coding agents, agentic AI tools and LLM costs.\n⠀\nSave this for the next time someone says \"just use a better model\".\n⠀\n#aiagents #claudecode #aicoding #llm #agenticai"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "AI agent harness explained: same model, up to 3x the cost"
+     },
+     {
+      "label": "Description",
+      "text": "AI agent harness explained: why Claude Code, Codex and OpenCode can cost 3x more with the same model\n⠀\nClaude is the model. Claude Code is the harness: the loop, the tools, the context and the permissions around the model.\n⠀\nWhat's in the video:\n1. A model alone turns text into more text, then stops\n2. The harness builds the context, hands the model tools, runs them and feeds the results back\n3. Claude Code's docs call it a loop: gather context, take action, verify results\n4. It decides what the agent can touch: Manual asks first, Auto runs and blocks the risky actions\n5. A Shandong University study ran the same models through Claude Code, OpenCode and mini-SWE-agent on SWE-bench Verified: pass rates about the same, cost per task up to 3x apart\n6. The gap starts on the first call: 16,581 tokens of harness preamble in Claude Code, 7,025 in OpenCode, 829 in mini-SWE-agent\n⠀\nSources: code.claude.com/docs (How Claude Code works), arXiv 2610.04433 \"What Does a Harness Buy? Tokens, Mostly.\" and VentureBeat (Oct 2026).\n⠀\nFor developers comparing AI coding agents, agentic AI tools and LLM costs.\n⠀\nSave this for the next time someone says \"just use a better model\".\n⠀\n#aiagents #claudecode #aicoding #llm #agenticai\n\nAI label (Altered or synthetic content): ON (AI voiceover)"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Claude is the model. Claude Code is the harness. Same model through 3 harnesses: same pass rate, up to 3x the cost (Shandong University study, Oct 2026).\n\nSave this for the next time someone says \"just use a better model\".\n\n#aiagents #claudecode #aicoding #llm\n\nAI-generated content toggle: ON (AI voiceover)"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "AI agent harness explained: why Claude Code, Codex and OpenCode can cost 3x more with the same model\n⠀\nClaude is the model. Claude Code is the harness: the loop, the tools, the context and the permissions around the model.\n⠀\nWhat's in the video:\n1. A model alone turns text into more text, then stops\n2. The harness builds the context, hands the model tools, runs them and feeds the results back\n3. Claude Code's docs call it a loop: gather context, take action, verify results\n4. It decides what the agent can touch: Manual asks first, Auto runs and blocks the risky actions\n5. A Shandong University study ran the same models through Claude Code, OpenCode and mini-SWE-agent on SWE-bench Verified: pass rates about the same, cost per task up to 3x apart\n6. The gap starts on the first call: 16,581 tokens of harness preamble in Claude Code, 7,025 in OpenCode, 829 in mini-SWE-agent\n⠀\nSources: code.claude.com/docs (How Claude Code works), arXiv 2610.04433 \"What Does a Harness Buy? Tokens, Mostly.\" and VentureBeat (Oct 2026).\n⠀\nFor developers comparing AI coding agents, agentic AI tools and LLM costs.\n⠀\nSave this for the next time someone says \"just use a better model\".\n⠀\n#aiagents #claudecode #aicoding #llm #agenticai"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "AI agent harness explained: why the same model can cost 3x more"
+     },
+     {
+      "label": "Description",
+      "text": "Model vs harness, explained in 55 seconds. Claude is the model, Claude Code is the harness: the loop that builds context, hands the model tools and runs them. A Shandong University study ran the same models through Claude Code, OpenCode and mini-SWE-agent: about the same pass rate, cost per task up to 3x apart. Check the harness, not only the model. Save this pin before you pick your next AI agent."
+     }
+    ]
+   },
+   "alt": "Light Kinetic explainer with small Claude logos turning in the corners. Claude and Claude Code logo cards tagged MODEL and HARNESS, the model alone with Text in and Text out bubbles and a then it stops chip, the harness as four cards around the Claude logo (Context, Tools, Runs them, Results back), the agentic loop from the Claude Code docs (Gather context, Take action, Verify results), Manual and Auto permission cards, bars of first-call tokens (Claude Code 16,581, OpenCode 7,025, mini-SWE-agent 829) with up to 3x the cost, the study's own Fig. 1a chart (pass rate vs input tokens per task, by harness and model), logo cards for Claude Code, Codex, OpenCode and DeepSeek Harness, a model and harness checklist, and \"just use a better model\" crossed out.",
+   "thumb": "assets/thumbs/reel-18.jpg",
+   "format": "9:16 video",
+   "duration": 54.8,
+   "style": "Voiceover"
+  },
+  {
+   "id": "reel-19",
+   "type": "reel",
+   "title": "19 Meme: one quick question",
+   "made": "2026-11-09",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/13ba4b20-9138-5248-8200-f177382ee375/04_meme_quick_question_text.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Me asking Claude Code one quick question: 3 hours later the parser is rewritten in Rust. AI coding humor\n⠀\nquick question: what does this regex do?\nok but why is it in 14 files?\nshould we just rewrite the parser?\nwait, what's a lexer?\nlet's do it in Rust.\nSession: 3h 12m.\nMe, 3 hours later: still don't know what the regex does.\n⠀\nDeveloper humor for anyone using Claude Code, Codex or Cursor who has ever typed \"quick question\".\n⠀\nTag the dev who asks \"quick questions\".\n⠀\n#programmerhumor #claudecode #aicoding #vibecoding #developerlife"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Me asking Claude Code one quick question"
+     },
+     {
+      "label": "Description",
+      "text": "Me asking Claude Code one quick question: 3 hours later the parser is rewritten in Rust. AI coding humor\n⠀\nquick question: what does this regex do?\nok but why is it in 14 files?\nshould we just rewrite the parser?\nwait, what's a lexer?\nlet's do it in Rust.\nSession: 3h 12m.\nMe, 3 hours later: still don't know what the regex does.\n⠀\nDeveloper humor for anyone using Claude Code, Codex or Cursor who has ever typed \"quick question\".\n⠀\nTag the dev who asks \"quick questions\".\n⠀\n#programmerhumor #claudecode #aicoding #vibecoding #developerlife\n\nAI label (Altered or synthetic content): OFF (no AI voice)"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "One \"quick question\" to Claude Code. Session: 3h 12m. Parser rewritten in Rust. Still don't know what the regex does.\n\nTag the dev who asks \"quick questions\".\n\n#programmerhumor #claudecode #aicoding #developerlife\n\nAI-generated content toggle: OFF (no AI voice)"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Me asking Claude Code one quick question: 3 hours later the parser is rewritten in Rust. AI coding humor\n⠀\nquick question: what does this regex do?\nok but why is it in 14 files?\nshould we just rewrite the parser?\nwait, what's a lexer?\nlet's do it in Rust.\nSession: 3h 12m.\nMe, 3 hours later: still don't know what the regex does.\n⠀\nDeveloper humor for anyone using Claude Code, Codex or Cursor who has ever typed \"quick question\".\n⠀\nTag the dev who asks \"quick questions\".\n⠀\n#programmerhumor #claudecode #aicoding #vibecoding #developerlife"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Me asking Claude Code one quick question (AI coding meme)"
+     },
+     {
+      "label": "Description",
+      "text": "Programmer humor for AI coders: one quick question to Claude Code about a regex turns into a 3-hour session and a parser rewritten in Rust. And I still don't know what the regex does. Funny AI coding memes for developers using Claude Code, Codex and Cursor."
+     }
+    ]
+   },
+   "alt": "Light meme. A laptop running Claude Code shows prompts typing one after another: quick question: what does this regex do?, ok but why is it in 14 files?, should we just rewrite the parser?, wait, what's a lexer?, let's do it in Rust., while a session timer under it climbs from 0h 02m to 3h 12m. Then \"Me, 3 hours later:\" with the terminal saying Parser rewritten in Rust, and the payoff in big text: Still don't know what the regex does.",
+   "thumb": "assets/thumbs/reel-19.jpg",
+   "format": "9:16 video",
+   "duration": 16,
+   "style": "Meme (AI label OFF)"
+  },
+  {
+   "id": "reel-20",
+   "type": "reel",
+   "title": "20 Meme: auto-compact",
+   "made": "2026-11-09",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/e8bcf0fa-57a8-5861-ac90-f1c3a4e21e86/05_meme_auto_compact_text.mp4?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Me explaining my whole project to Claude Code, then auto-compact: \"Hi! What are we working on today?\"\n⠀\nthe app has 3 services: web, api, worker\nauth is JWT, except the old admin panel\nnever touch billing.ts. ever.\ndeploys go through staging first\nand the tests live in /e2e, not /tests\nContext left until auto-compact: 0%\nCompacting conversation...\n\"Hi! What are we working on today?\"\n⠀\nReal tip: Claude Code's docs say to put the rules that must survive in CLAUDE.md, not in the chat.\n⠀\nDeveloper humor for anyone building with Claude Code, Codex or any AI coding agent.\n⠀\nSend this to the teammate with no CLAUDE.md.\n⠀\n#claudecode #programmerhumor #aicoding #vibecoding #developerlife"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Explaining my whole project to Claude Code, then auto-compact"
+     },
+     {
+      "label": "Description",
+      "text": "Me explaining my whole project to Claude Code, then auto-compact: \"Hi! What are we working on today?\"\n⠀\nthe app has 3 services: web, api, worker\nauth is JWT, except the old admin panel\nnever touch billing.ts. ever.\ndeploys go through staging first\nand the tests live in /e2e, not /tests\nContext left until auto-compact: 0%\nCompacting conversation...\n\"Hi! What are we working on today?\"\n⠀\nReal tip: Claude Code's docs say to put the rules that must survive in CLAUDE.md, not in the chat.\n⠀\nDeveloper humor for anyone building with Claude Code, Codex or any AI coding agent.\n⠀\nSend this to the teammate with no CLAUDE.md.\n⠀\n#claudecode #programmerhumor #aicoding #vibecoding #developerlife\n\nAI label (Altered or synthetic content): OFF (no AI voice)"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Explained my whole project to Claude Code. Context left until auto-compact: 0%. \"Hi! What are we working on today?\"\n\nTip: rules that must survive go in CLAUDE.md.\n\nSend this to the teammate with no CLAUDE.md.\n\n#claudecode #programmerhumor #aicoding #developerlife\n\nAI-generated content toggle: OFF (no AI voice)"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Me explaining my whole project to Claude Code, then auto-compact: \"Hi! What are we working on today?\"\n⠀\nthe app has 3 services: web, api, worker\nauth is JWT, except the old admin panel\nnever touch billing.ts. ever.\ndeploys go through staging first\nand the tests live in /e2e, not /tests\nContext left until auto-compact: 0%\nCompacting conversation...\n\"Hi! What are we working on today?\"\n⠀\nReal tip: Claude Code's docs say to put the rules that must survive in CLAUDE.md, not in the chat.\n⠀\nDeveloper humor for anyone building with Claude Code, Codex or any AI coding agent.\n⠀\nSend this to the teammate with no CLAUDE.md.\n⠀\n#claudecode #programmerhumor #aicoding #vibecoding #developerlife"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Code auto-compact meme: explain your whole project, then it forgets"
+     },
+     {
+      "label": "Description",
+      "text": "AI coding humor: you explain your whole project to Claude Code, the context runs out, auto-compact kicks in and Claude says \"Hi! What are we working on today?\" Real tip from the Claude Code docs: put the rules that must survive in CLAUDE.md. Funny developer memes for Claude Code, Codex and Cursor users."
+     }
+    ]
+   },
+   "alt": "Dark meme. A laptop running Claude Code shows long project explanations typing in while a status line counts down \"Context left until auto-compact\" from 41% to 0% and a meter below drains. Then \"Auto-compact:\", the screen says Compacting conversation, and Claude replies Hi! What are we working on today?, repeated as the big payoff text.",
+   "thumb": "assets/thumbs/reel-20.jpg",
+   "format": "9:16 video",
+   "duration": 16,
+   "style": "Meme (AI label OFF)"
+  },
+  {
+   "id": "reel-21",
+   "type": "reel",
+   "title": "21 Clean Your TV (Claude Code removes TV ads)",
+   "made": "2026-11-09",
+   "note": "",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/f3f7e422-5c8c-5b73-b707-4fdb75da8ef8/06_cleanyourtv_kinetic_v2.mp4?view=open"
+   },
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "ready",
+    "pinterest": "posted"
+   },
+   "posted": {
+    "instagram": "2026-11-09T12:00",
+    "youtube": "2026-11-09T12:00",
+    "tiktok": "2026-11-09T12:00",
+    "pinterest": "2026-11-09T12:00"
+   },
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Code removed the ads from a smart TV: Clean Your TV, the open-source Android TV debloat repo (54,853 GitHub stars)\n⠀\nOn Oct 17, Gathin T. pointed Claude Code at his parents' Xiaomi TV. 8.6 million people watched the before and after.\n⠀\nBefore: a sponsored ad on the Google TV home screen. Netflix was app number 7.\nAfter: a clean launcher with Netflix as the first tile. His words: \"Looks like an Apple TV now lol\"\n⠀\nHow it worked:\n1. Claude Code found the TV on Wi-Fi and connected through ADB, the Android debug bridge\n2. It switched off 25 built-in apps with pm disable-user (switched off, not uninstalled)\n3. It installed a new 572 KB launcher\n⠀\nHe open-sourced it as Clean Your TV: 457 TV models, 122 brands, 31 languages. Number 1 trending repo on GitHub, Oct 19 to 25. No root, nothing deleted, tools/restore.sh undoes it.\n⠀\nDo it on your TV today:\n1. On the TV: Settings, Device Preferences, About, press Build 7 times, then turn on USB debugging in Developer options\n2. On your computer: git clone github.com/Gathin23/cleanyourtv, open it in Claude Code, paste PROMPT.md with your TV model\n3. Accept \"Allow USB debugging?\" on the TV. About 15 minutes\n4. Turn USB debugging off when you're done\n⠀\nAndroid TV and Google TV only. Samsung Tizen, LG webOS and Roku are not supported. Also runs with Codex, Gemini CLI and Antigravity CLI.\n⠀\nSources: github.com/Gathin23/cleanyourtv (read Nov 9, 2026), Decrypt (Oct 20), The Verge (Oct 23)\n⠀\nSend this to whoever still scrolls past an ad to open Netflix.\n⠀\n#claudecode #androidtv #aicoding #opensource #smarttv"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Claude Code removed the ads from a smart TV (Clean Your TV, how to do it)"
+     },
+     {
+      "label": "Description",
+      "text": "Claude Code removed the ads from a smart TV: Clean Your TV, the open-source Android TV debloat repo (54,853 GitHub stars)\n⠀\nOn Oct 17, Gathin T. pointed Claude Code at his parents' Xiaomi TV. 8.6 million people watched the before and after.\n⠀\nBefore: a sponsored ad on the Google TV home screen. Netflix was app number 7.\nAfter: a clean launcher with Netflix as the first tile. His words: \"Looks like an Apple TV now lol\"\n⠀\nHow it worked:\n1. Claude Code found the TV on Wi-Fi and connected through ADB, the Android debug bridge\n2. It switched off 25 built-in apps with pm disable-user (switched off, not uninstalled)\n3. It installed a new 572 KB launcher\n⠀\nHe open-sourced it as Clean Your TV: 457 TV models, 122 brands, 31 languages. Number 1 trending repo on GitHub, Oct 19 to 25. No root, nothing deleted, tools/restore.sh undoes it.\n⠀\nDo it on your TV today:\n1. On the TV: Settings, Device Preferences, About, press Build 7 times, then turn on USB debugging in Developer options\n2. On your computer: git clone github.com/Gathin23/cleanyourtv, open it in Claude Code, paste PROMPT.md with your TV model\n3. Accept \"Allow USB debugging?\" on the TV. About 15 minutes\n4. Turn USB debugging off when you're done\n⠀\nAndroid TV and Google TV only. Samsung Tizen, LG webOS and Roku are not supported. Also runs with Codex, Gemini CLI and Antigravity CLI.\n⠀\nSources: github.com/Gathin23/cleanyourtv (read Nov 9, 2026), Decrypt (Oct 20), The Verge (Oct 23)\n⠀\nSend this to whoever still scrolls past an ad to open Netflix.\n⠀\n#claudecode #androidtv #aicoding #opensource #smarttv\n\nAI label (Altered or synthetic content): ON (AI voiceover)"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Claude Code removed the ads from his parents' smart TV. Clean Your TV: free repo, 54,853 GitHub stars, 457 Android TV and Google TV models.\n\nHow: Build x7, USB debugging on, clone github.com/Gathin23/cleanyourtv, paste PROMPT.md into Claude Code. About 15 minutes. Turn debugging off after.\n\nSend this to whoever still scrolls past an ad to open Netflix.\n\n#claudecode #androidtv #smarttv #aitools\n\nAI-generated content toggle: ON (AI voiceover)"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Claude Code removed the ads from a smart TV: Clean Your TV, the open-source Android TV debloat repo (54,853 GitHub stars)\n⠀\nOn Oct 17, Gathin T. pointed Claude Code at his parents' Xiaomi TV. 8.6 million people watched the before and after.\n⠀\nBefore: a sponsored ad on the Google TV home screen. Netflix was app number 7.\nAfter: a clean launcher with Netflix as the first tile. His words: \"Looks like an Apple TV now lol\"\n⠀\nHow it worked:\n1. Claude Code found the TV on Wi-Fi and connected through ADB, the Android debug bridge\n2. It switched off 25 built-in apps with pm disable-user (switched off, not uninstalled)\n3. It installed a new 572 KB launcher\n⠀\nHe open-sourced it as Clean Your TV: 457 TV models, 122 brands, 31 languages. Number 1 trending repo on GitHub, Oct 19 to 25. No root, nothing deleted, tools/restore.sh undoes it.\n⠀\nDo it on your TV today:\n1. On the TV: Settings, Device Preferences, About, press Build 7 times, then turn on USB debugging in Developer options\n2. On your computer: git clone github.com/Gathin23/cleanyourtv, open it in Claude Code, paste PROMPT.md with your TV model\n3. Accept \"Allow USB debugging?\" on the TV. About 15 minutes\n4. Turn USB debugging off when you're done\n⠀\nAndroid TV and Google TV only. Samsung Tizen, LG webOS and Roku are not supported. Also runs with Codex, Gemini CLI and Antigravity CLI.\n⠀\nSources: github.com/Gathin23/cleanyourtv (read Nov 9, 2026), Decrypt (Oct 20), The Verge (Oct 23)\n⠀\nSend this to whoever still scrolls past an ad to open Netflix.\n⠀\n#claudecode #androidtv #aicoding #opensource #smarttv"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Remove ads from your Android TV with Claude Code (Clean Your TV)"
+     },
+     {
+      "label": "Description",
+      "text": "Clean Your TV by Gathin T. is a free open-source repo (54,853 GitHub stars) that uses Claude Code to remove the sponsored ads from Android TV and Google TV home screens. It connects over ADB, switches off built-in ad and tracking apps without root, and installs a 572 KB launcher. 457 TV models, 122 brands, one-command undo. Steps: press Build 7 times, turn on USB debugging, clone the repo, paste PROMPT.md into Claude Code with your TV model, about 15 minutes. Save this pin for your next TV setup."
+     }
+    ]
+   },
+   "alt": "Light kinetic explainer with the Claude logo turning in the corners. A TV frame shows the real before photo of a Google TV home screen with a sponsored ad highlighted in red and Netflix as the seventh app, then a slider wipes to the real after photo of the Clean Your TV launcher with Netflix as the first tile, followed by the aurora theme and Gathin T.'s quote \"Looks like an Apple TV now lol\" with his GitHub avatar. A Claude Code card connects to the TV over ADB while a terminal types adb connect and pm disable-user, counts 25 apps switched off and installs a 572 KB launcher. The real Clean Your TV repo card counts up to 54,853 stars and 7,062 forks above the number 1 trending repo badge, then 457 TV models, 122 brands and 31 languages, the real featured-in press strip and a no root, nothing deleted, one-command undo checklist. Step cards show Settings, Device Preferences, About, Build tapped 7 times, \"You are now a developer!\", the USB debugging switch turning on, a terminal typing git clone and claude, the PROMPT.md card, about 15 minutes, Android TV and Google TV supported, Samsung Tizen, LG webOS and Roku not, and USB debugging switched off. Ends on the clean launcher above Shadab Shams, @shadabdoai.",
+   "thumb": "assets/thumbs/reel-21.jpg",
+   "format": "9:16 video",
+   "duration": 58.4,
+   "style": "Voiceover"
+  },
+  {
+   "id": "2026-11-13-t2",
+   "type": "single",
+   "title": "T2 The AI tool for every job",
+   "made": "2026-11-13",
+   "note": "new account @shadab.do.ai, 1 post a day",
+   "files": {
+    "main": "files/2026-11-13/T2-ai-tool-for-every-job.jpg"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "The best AI tool for every job in 2026, one per row.\n⠀\nWriting code: Claude Code\nReviewing code: Codex\nRunning agents: Hermes Agent\nFinding answers: Perplexity\nLearning anything: NotebookLM\nVoices: ElevenLabs · Music: Suno · Images: Gemini · Videos: Kling\nWebsites: Framer · Hosting: Cloudflare · Data: Supabase\nNewsletters: Substack · Every project: GitHub\n⠀\nSave this before you start your next build. Which row would you swap?\n⠀\n#aitools #claudecode #productivity #techtips #artificialintelligence"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "The best AI tool for every job in 2026, one per row.\n⠀\nWriting code: Claude Code\nReviewing code: Codex\nRunning agents: Hermes Agent\nFinding answers: Perplexity\nLearning anything: NotebookLM\nVoices: ElevenLabs · Music: Suno · Images: Gemini · Videos: Kling\nWebsites: Framer · Hosting: Cloudflare · Data: Supabase\nNewsletters: Substack · Every project: GitHub\n⠀\nSave this before you start your next build. Which row would you swap?\n⠀\n#aitools #claudecode #productivity #techtips #artificialintelligence"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "The Best AI Tool for Every Job in 2026 (Cheat Sheet)"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "A white list titled The AI tool for every job, 2026. Fourteen rows pair a task with an app logo and name: writing code Claude Code, reviewing code Codex, running agents Hermes Agent, finding answers Perplexity, learning anything NotebookLM, generating voices ElevenLabs, making music Suno, making images Gemini, making videos Kling, designing websites Framer, hosting apps Cloudflare, storing data Supabase, sending newsletters Substack, saving every project GitHub.",
+   "thumb": "assets/thumbs/T2-ai-tool-for-every-job.jpg",
+   "format": "single, 4:5",
+   "style": "Viral template"
+  },
+  {
+   "id": "2026-11-13-t4",
+   "type": "single",
+   "title": "T4 2016 vs 2026",
+   "made": "2026-11-13",
+   "note": "new account @shadab.do.ai, 1 post a day",
+   "files": {
+    "main": "files/2026-11-13/T4-2016-vs-2026.jpg"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "2016 vs 2026: the apps a kid played with vs the AI stack he builds with now.\n⠀\n2016: Minecraft, Roblox, YouTube, PlayStation\n2026:\nAI: Claude, ChatGPT, Gemini, Perplexity\nBuild: Claude Code, Codex, GitHub, Cursor\nShip: Cloudflare, Supabase, Vercel, Stripe\nCreate: CapCut, Canva, ElevenLabs, Instagram\nRun: Notion, Obsidian, Linear, Substack\n⠀\nWhich 2016 app got you into tech? Drop it below.\n⠀\n#aitools #techstack #developer #claudecode #buildinpublic"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "2016 vs 2026: the apps a kid played with vs the AI stack he builds with now.\n⠀\n2016: Minecraft, Roblox, YouTube, PlayStation\n2026:\nAI: Claude, ChatGPT, Gemini, Perplexity\nBuild: Claude Code, Codex, GitHub, Cursor\nShip: Cloudflare, Supabase, Vercel, Stripe\nCreate: CapCut, Canva, ElevenLabs, Instagram\nRun: Notion, Obsidian, Linear, Substack\n⠀\nWhich 2016 app got you into tech? Drop it below.\n⠀\n#aitools #techstack #developer #claudecode #buildinpublic"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "2016 vs 2026: From Minecraft to an AI Tech Stack"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "A small black silhouette of a boy labeled 2016 looks up at a giant hooded silhouette labeled 2026. The boy's body holds Minecraft, Roblox, YouTube and PlayStation icons. The giant's cloak holds five labeled rows of app icons: AI (Claude, ChatGPT, Gemini, Perplexity), Build (Claude Code, Codex, GitHub, Cursor), Ship (Cloudflare, Supabase, Vercel, Stripe), Create (CapCut, Canva, ElevenLabs, Instagram) and Run (Notion, Obsidian, Linear, Substack).",
+   "thumb": "assets/thumbs/T4-2016-vs-2026.jpg",
+   "format": "single, 4:5",
+   "style": "Viral template"
+  },
+  {
+   "id": "2026-11-13-t3",
+   "type": "single",
+   "title": "T3 Same kid. Different weapons.",
+   "made": "2026-11-13",
+   "note": "new account @shadab.do.ai, 1 post a day",
+   "files": {
+    "main": "files/2026-11-13/T3-same-kid-different-weapons.jpg"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Same kid. Different weapons.\n⠀\nAge 10: Minecraft, Roblox, YouTube, PlayStation\nAge 17: PUBG, Fortnite, Discord, Steam\nNow: Claude Code, Codex, GitHub, VS Code, Supabase, Cloudflare, Figma, Notion\n⠀\nThe games taught me to stay up all night. The tools pay for it now.\nTag the friend who was in your PUBG squad.\n⠀\n#gamer #developer #claudecode #aitools #techlife"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Same kid. Different weapons.\n⠀\nAge 10: Minecraft, Roblox, YouTube, PlayStation\nAge 17: PUBG, Fortnite, Discord, Steam\nNow: Claude Code, Codex, GitHub, VS Code, Supabase, Cloudflare, Figma, Notion\n⠀\nThe games taught me to stay up all night. The tools pay for it now.\nTag the friend who was in your PUBG squad.\n⠀\n#gamer #developer #claudecode #aitools #techlife"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Same Kid, Different Weapons: Games to AI Coding Tools"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Three grey bands stacked. Top: a black-and-white portrait of a curly-haired boy about 10 next to Minecraft, Roblox, YouTube and PlayStation icons. Middle: the same person as a teenager in a hoodie next to PUBG, Fortnite, Discord and Steam icons. Bottom: the same man now with a beard next to Claude Code, Codex, GitHub, VS Code, Supabase, Cloudflare, Figma and Notion icons.",
+   "thumb": "assets/thumbs/T3-same-kid-different-weapons.jpg",
+   "format": "single, 4:5",
+   "style": "Viral template"
+  },
+  {
+   "id": "2026-11-13-t1",
+   "type": "reel",
+   "title": "T1 You started coding with: (tier reel)",
+   "made": "2026-11-13",
+   "note": "music only, AI label OFF",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/6a66cc0c-5999-5531-ae16-1d9a1182caf3/T1-you-started-coding-with.mp4?view=open",
+    "cover": "files/2026-11-13/T1-cover.jpg"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "You started coding with Notepad++? You're S tier. Started with Claude Code? We need to talk.\n⠀\nS: Notepad++, FTP, Stack Overflow\nA: Copilot autocomplete, VS Code\nB: ChatGPT copy-paste\nC: Claude Code does it all\n⠀\nBe honest. Comment your tier: S, A, B or C 👇\n⠀\n#programmerhumor #coding #developer #claudecode #vibecoding"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "You started coding with... which tier are you? #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "You started coding with Notepad++? You're S tier. Started with Claude Code? We need to talk.\n⠀\nS: Notepad++, FTP, Stack Overflow\nA: Copilot autocomplete, VS Code\nB: ChatGPT copy-paste\nC: Claude Code does it all\n⠀\nBe honest. Comment your tier: S, A, B or C 👇\n⠀\n#programmerhumor #coding #developer #claudecode #vibecoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "You started coding with Notepad++? You're S tier. Started with Claude Code? We need to talk.\n⠀\nS: Notepad++, FTP, Stack Overflow\nA: Copilot autocomplete, VS Code\nB: ChatGPT copy-paste\nC: Claude Code does it all\n⠀\nBe honest. Comment your tier: S, A, B or C 👇\n⠀\n#programmerhumor #coding #developer #claudecode #vibecoding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "You started coding with Notepad++? You're S tier. Started with Claude Code? We need to talk.\n⠀\nS: Notepad++, FTP, Stack Overflow\nA: Copilot autocomplete, VS Code\nB: ChatGPT copy-paste\nC: Claude Code does it all\n⠀\nBe honest. Comment your tier: S, A, B or C 👇\n⠀\n#programmerhumor #coding #developer #claudecode #vibecoding"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Coding Tier List: How Did You Start Coding?"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "A looping tier list titled You started coding with. S tier on purple: Notepad++, Stack Overflow and Windows XP logos with a stern bearded man. A tier on green: GitHub Copilot, VS Code and Windows logos with the same man smiling and pointing. B tier on yellow: ChatGPT, Stack Overflow and Windows 11 logos with him as a teenager in a hoodie. C tier on pink: Claude Code, Codex and Cursor logos with him as a young boy.",
+   "thumb": "assets/thumbs/T1-cover.jpg",
+   "format": "9:16 video",
+   "duration": 9,
+   "style": "Viral template"
+  },
+  {
+   "id": "2026-11-13-li-gstack-oneshot",
+   "type": "linkedin",
+   "title": "Opus 5.5 made this reel in one shot (gstack reel)",
+   "made": "2026-11-13",
+   "note": "native video = reel 15 gstack; promise: guide + skill on Nov 14 to everyone who comments SKILL",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/fd44b8b1-31dd-58b5-a8f7-2396eb6da8dc/gstack_kinetic_v2.mp4?view=open"
+   },
+   "status": {
+    "linkedin": "ready",
+    "facebook": "ready",
+    "substack_note": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (upload the gstack reel as native video)",
+      "text": "Opus 5.5 made this reel in one shot.\nNo editor. No timeline. One prompt.\n⠀\nThe reel is about gstack. Garry Tan, Y Combinator's CEO, open-sourced his Claude Code setup. 140K+ GitHub stars, MIT, free.\n⠀\nIt turns Claude Code into an engineering team. Every role is a slash command:\n↳ /office-hours: 6 forcing questions, then a design doc\n↳ /review: finds bugs that pass CI but break in prod\n↳ /qa: opens a real browser and fixes what it finds\n↳ /ship: tests, review, then opens the PR\n⠀\nRepo: https://github.com/garrytan/gstack\n⠀\nHow the video got made:\n✦ Opus read the repo and the README\n✦ Pulled real screenshots. No stock.\n✦ Wrote the script. Gemini voiced it.\n✦ Coded every frame in Python, rendered with ffmpeg\n✦ Timed captions word by word, added free music\n⠀\n58 seconds. Zero editing apps.\n⠀\nTomorrow I'm dropping the full guide and the skill that makes these.\nComment \"SKILL\" and I'll send it to you first 👇\n⠀\n♻️ Repost for the dev still editing reels by hand."
+     },
+     {
+      "label": "Comment 1 · Substack (within 60 s, pin it)",
+      "text": "The guide goes out on my free Substack tomorrow: the prompt, the skill and every step, so you can make your own one-shot reels.\n⠀\nSubscribe so it lands in your inbox 👉 https://shadabdoai.substack.com"
+     },
+     {
+      "label": "Comment 2 · repost ask (~45 min)",
+      "text": "♻️ Repost this. Someone in your network is still paying an editor for a 60-second reel."
+     },
+     {
+      "label": "Reply to every \"SKILL\" comment",
+      "text": "Done ✅ You're on the list. The guide and the skill drop tomorrow, I'll send them to you first."
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/reel-15.jpg",
+   "format": "native video",
+   "style": "LinkedIn"
   }
  ],
  "labels": {
