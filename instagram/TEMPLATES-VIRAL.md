@@ -47,3 +47,6 @@ Specs: 1080x1350, silhouettes pure black, section titles white bold 30 px, icons
 - T1 counts as one of the 2 voiceover-free reels on light days, or a 3rd reel. Route: IG, TikTok, YT Shorts, FB profile, Pinterest (cover).
 - T2, T3, T4 are singles (or T2 as a carousel). Route: IG, FB profile, Pinterest. T2 also fits a LinkedIn "save this" post.
 - Log every use in `USED.md` (template + topic) so the same list never runs twice.
+
+## Renderers (Nov 13)
+Code lives in `instagram/templates/viral/` (kit.py, t1.py to t4.py, src/ images, README). First set made for @shadab.do.ai.
