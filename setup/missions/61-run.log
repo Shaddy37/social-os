@@ -1,0 +1,9 @@
+MISSION 61 RUN, 2026-11-13 14:48 UTC
+how index.html reads captions:
+copyside{overflow:auto
+copyside{grid-column:1/-1
+FIXED fb-2026-11-13-keep-one platforms: facebook_group | caption blocks: 3 | keys: facebook,facebook_group
+FIXED fb-2026-11-13-claude-meetings platforms: facebook_group | caption blocks: 4 | keys: facebook,facebook_group
+FIXED fb-2026-11-13-bingo platforms: facebook_group | caption blocks: 3 | keys: facebook,facebook_group
+FIXED fb-2026-11-13-tier platforms: facebook_group | caption blocks: 3 | keys: facebook,facebook_group
+other group piece copy keys: facebook_group
