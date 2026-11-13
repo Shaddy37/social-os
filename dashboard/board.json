@@ -3491,10 +3491,12 @@
    },
    "status": {
     "instagram": "ready",
-    "facebook": "ready",
+    "facebook": "posted",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "facebook": "2026-11-13T14:36"
+   },
    "copy": {
     "instagram": [
      {
@@ -3642,12 +3644,15 @@
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/fd44b8b1-31dd-58b5-a8f7-2396eb6da8dc/gstack_kinetic_v2.mp4?view=open"
    },
    "status": {
-    "linkedin": "ready",
+    "linkedin": "posted",
     "facebook": "ready",
     "substack_note": "ready",
-    "pinterest": "ready"
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-11-13T14:50",
+    "pinterest": "2026-11-13T14:50"
+   },
    "copy": {
     "linkedin": [
      {
