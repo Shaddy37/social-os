@@ -1,0 +1,13 @@
+MISSION 58 RUN, 2026-11-13 08:23 UTC
+fonts found:
+./substack/issues/2026-11-11-issue-1/src/fonts/DMSans.ttf
+./substack/issues/2026-11-11-issue-1/src/fonts/SpaceGrotesk.ttf
+./substack/issues/2026-11-11-issue-1/src/fonts/JetBrainsMono.ttf
+total 1624
+drwxr-xr-x  2 runner runner    4096 Nov 13 08:23 .
+drwxrwxrwt 14 root   root      4096 Nov 13 08:23 ..
+-rw-r--r--  1 runner runner 1654768 Nov 13 08:23 kinetic-kit.zip
+   187208  2026-11-13 08:23   substack/issues/2026-11-11-issue-1/src/fonts/JetBrainsMono.ttf
+---------                     -------
+  2136889                     64 files
+UPLOADED kinetic-kit.zip
