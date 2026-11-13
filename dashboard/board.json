@@ -539,13 +539,15 @@
     "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/a2aa6868-28e2-580e-90cc-05643109eb5e/30_matt_pocock_skills_pin_1000x1500.jpg?view=open"
    },
    "status": {
-    "instagram": "ready",
+    "instagram": "posted",
     "youtube": "ready",
     "tiktok": "ready",
     "facebook": "ready",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-13T10:49"
+   },
    "copy": {
     "instagram": [
      {
