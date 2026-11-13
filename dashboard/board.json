@@ -3803,9 +3803,11 @@
     "main": "files/2026-11-13/fb-claude-meetings-xcard.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-13T19:51"
+   },
    "copy": {
     "facebook": [
      {
