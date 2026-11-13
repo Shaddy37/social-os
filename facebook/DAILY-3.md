@@ -35,3 +35,8 @@ Templates: `engine/arena/base.css`, `bingo.html`, `tier.html`, `vs.html`. Put th
 
 ## First set (Nov 13): library/posts/2026-11-13-daily3/
 1-bingo (Vibe coder bingo, 25 squares), 2-tier-contrarian (AI coding tier list: S Claude Code + Codex, A Cursor + OpenCode, B Copilot + Windsurf, C Lovable + Replit + v0, "for shipping a real app, not a demo"), 3-keep-one (Claude Code vs Codex, keep one for 2026). 3 caption versions each. Motifs are now used (USED.md).
+
+## Nov 13 v2 (owner: "looks very minimal the images there should be more", "never ever use emojis in visuls")
+- Every Arena card gets ONE big 3D prop image at the top right or at the center seam (generated, glossy clay-plastic look, violet/magenta/orange accents, transparent PNG, no people, no text). Stock props: engine/arena/as/laptop.png (stressed laptop), trophy.png (podium), gloves.png (boxing gloves), door3d.png (exit door). Make a new prop per topic when none fits.
+- Zero emojis in the image (brand/NO-EMOJI.md). The CTA arrow is a drawn SVG.
+- Shipped Nov 13: 3-keep-one + the Claude Meetings x-card. In the library for later days: 1-bingo, 2-tier-contrarian.

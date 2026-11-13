@@ -19,3 +19,7 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-11-10 | fable-test-cat | meme | newsjack | Woman Yelling At Cat template, Fable 5.2 suspects it's being tested |
 | 2026-11-10 | fable-distracted | meme | humor | Distracted Boyfriend template, cheating on Opus 5.5 with Fable 5.2 |
 | 2026-11-10 | fable-drake | meme | knowledge | Drake template, save Fable for the bug nobody can fix |
+| 2026-11-13 | daily3-keep-one | arena | ask | Keep ONE for 2026, Claude Code vs Codex panels, 3D boxing gloves, by Anthropic / by OpenAI chips, every other AI coding tool disappears tomorrow |
+| 2026-11-13 | claude-meetings | x-card | newsjack | Claude Meetings joins Google Meet, leaves when an external guest joins, Claude starburst to 3D exit door, what we all want to do when the client joins |
+| 2026-11-13 | daily3-bingo (library) | arena | humor | Vibe coder bingo 25 squares, FREE just one more prompt, 3D stressed laptop on fire |
+| 2026-11-13 | daily3-tier (library) | arena | contrarian | AI coding tier list S Claude Code Codex, A Cursor OpenCode, B Copilot Windsurf, C Lovable Replit v0, 3D trophy podium |

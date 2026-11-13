@@ -1,5 +1,5 @@
-@font-face{font-family:IT;src:url('/opt/sd-google-fonts/intertight/InterTight[wght].ttf'),url('../../../instagram/reels/work/fonts/InterTight[wght].ttf')}
-@font-face{font-family:IN;src:url('/opt/sd-google-fonts/inter/Inter[opsz,wght].ttf'),url('../../../instagram/reels/work/fonts/Inter[opsz,wght].ttf')}
+@font-face{font-family:IT;src:url('/opt/sd-google-fonts/intertight/InterTight[wght].ttf')}
+@font-face{font-family:IN;src:url('/opt/sd-google-fonts/inter/Inter[opsz,wght].ttf')}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1350px;overflow:hidden}
 body{font-family:IN;color:#0B0B0F;-webkit-font-smoothing:antialiased;background:#F6F5F1}

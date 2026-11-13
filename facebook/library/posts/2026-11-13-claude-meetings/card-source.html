@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Inter;src:url('/opt/sd-google-fonts/inter/Inter[opsz,wght].ttf')}
+:root{--bg:#fff;--ink:#0f1419;--muted:#536471;--line:#0f1419}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
+#card{width:1080px;height:1350px;padding:72px 70px 70px;display:flex;flex-direction:column}
+.head{display:flex;align-items:center;gap:26px;flex:none}
+.ring{width:118px;height:118px;border-radius:50%;padding:6px;background:linear-gradient(135deg,#EA580C,#C026D3 50%,#6D28D9);flex:none}
+.ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:5px solid var(--bg);display:block;object-position:50% 30%}
+.who{display:flex;flex-direction:column;gap:6px}
+.name{display:flex;align-items:center;gap:14px;font-weight:800;font-size:40px;letter-spacing:-.5px}
+.x{width:40px;height:40px;border-radius:9px;background:#0f1419;display:flex;align-items:center;justify-content:center}.x svg{width:23px;height:23px;fill:#fff}
+.handle{font-size:30px;color:var(--muted);font-weight:400}
+.body{margin-top:50px;display:flex;flex-direction:column;gap:34px;flex:none}
+.body p{font-size:39px;line-height:1.36;font-weight:400;letter-spacing:-.2px}.body p b{font-weight:800}.body p.punch{font-weight:800}
+.media{margin-top:48px;flex:1;min-height:0;border:4px solid var(--line);border-radius:30px;overflow:hidden;display:flex}
+.half{flex:1;display:flex;align-items:center;justify-content:center;position:relative}
+.half img{width:62%;max-height:80%;object-fit:contain}
+.arrow{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:96px;height:96px;border-radius:50%;background:#fff;border:4px solid #0f1419;display:grid;place-items:center;font:800 54px Inter;z-index:2}
+</style></head><body><div id="card">
+<div class="head"><div class="ring"><img src="face.png"></div><div class="who"><div class="name">Shadab Shams<span class="x"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span></div><div class="handle">@shadabdoai</div></div></div>
+<div class="body">
+<p>Anthropic's new <b>Claude Meetings</b> joins your <b>Google Meet</b> as a visible participant.</p>
+<p>It drafts the plan, builds the timeline and answers questions while everyone talks.</p>
+<p>One rule: the second an <b>external guest</b> joins the call, Claude <b>leaves</b>.</p>
+<p class="punch">Finally, an AI that does what we all want to do when the client joins.</p>
+</div>
+<div class="media" style="position:relative"><div class="half" style="background:#F4E9E1"><img src="claude.svg"></div><div class="half" style="background:#F2F2F4"><img src="door3d.png" style="width:auto;height:84%"></div><div class="arrow">→</div></div>
+</div><script>document.fonts.ready.then(()=>{window.READY=1})</script></body></html>
