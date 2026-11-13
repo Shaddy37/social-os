@@ -3694,10 +3694,12 @@
     "instagram": "ready",
     "youtube": "ready",
     "tiktok": "ready",
-    "facebook": "ready",
+    "facebook": "posted",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "facebook": "2026-11-13T15:21"
+   },
    "copy": {
     "instagram": [
      {
