@@ -25,9 +25,11 @@ Arch frames show Shadab pointing at things. They use `assets/statue-<pose>.png` 
 The Oracle reads `data/me/study-<net>.json`, built by the Apify pull (`jobs/run.json` tasks `scrape:<net>:me:<n>`, then `study-me:<net>`). It shows a red banner when the data is older than 3 days. Posted pieces get matched to scraped posts by date and hook, or an agent can write `metrics: { platform: { likes, comments, views, lift, url } }` on the piece.
 
 ## Rules for agents (DISTRIBUTION.md step 2)
+0. **ONE PUSH, NO EXTRA STEPS (Shadab, Nov 13, 7:51 PM: "make sure never ever do these extra steps again").** The same mission that saves a piece to the library also puts it on this board with its captions and thumbnail. Never deliver to the library first and the board later. Before telling him "done", read the mission log and confirm for EVERY piece: `ADDED`/`UPDATED`, the caption block count is above 0 under the key of EVERY platform tab the piece has (`status` keys: e.g. `facebook_group`, not `facebook`), the thumb file exists, and the main file path resolves. If any check fails, fix it in the same turn before replying. He should never have to ask "where is it" or "add the captions".
 1. A piece is not done until it is on this board **with captions and a thumbnail**:
-   `node dashboard/add.mjs --type reel --title "47 Tool" --made 2026-11-13 --main <mp4 link> --cover <link> --pin <link> --captions <caption folder> --thumb <cover.jpg> --duration 41 --style "Cream Cut"`
+   `node dashboard/add.mjs --type reel --title "47 Tool" --made 2026-11-13 --main <mp4 link> --cover <link> --pin <link> --captions <caption folder> --thumb <cover.jpg> --duration 41 --style "Kinetic"`
+   Facebook group cards: `node dashboard/add-fb.mjs <spec.json>` (writes captions under `facebook_group`).
    Fix one later: `node dashboard/add.mjs --id reel-47 --update yes --captions <folder>`.
-2. Images Shadab posts by hand (singles, carousel slides, LinkedIn GIF) go in `dashboard/files/<date>/` so the dashboard links straight to them. Videos stay as ClickUp links.
+2. Images Shadab posts by hand (singles, carousel slides, LinkedIn GIF, Facebook cards) go in `dashboard/files/<date>/` so the dashboard links straight to them. Videos stay as ClickUp links.
 3. Never mark anything posted yourself. Only Shadab ticks, or you tick exactly what he tells you he posted.
 4. A broken save keeps `board.json.bak`.
