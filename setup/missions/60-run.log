@@ -1,0 +1,20 @@
+MISSION 60 RUN, 2026-11-13 13:47 UTC
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+existing local file example: files/2026-11-12/linkedin-route-map.gif | prefix: ""
+ADDED fb-2026-11-13-keep-one (facebook_group) 3 caption blocks
+ADDED fb-2026-11-13-claude-meetings (facebook_group) 4 caption blocks
+ADDED fb-2026-11-13-bingo (facebook_group) 3 caption blocks
+ADDED fb-2026-11-13-tier (facebook_group) 3 caption blocks
+board pieces now 66
+total 4524
+drwxr-xr-x 2 runner runner    4096 Nov 13 13:47 .
+drwxr-xr-x 4 runner runner    4096 Nov 13 13:47 ..
+-rw-r--r-- 1 runner runner  317508 Nov 13 13:47 T1-cover.jpg
+-rw-r--r-- 1 runner runner  280270 Nov 13 13:47 T2-ai-tool-for-every-job.jpg
+-rw-r--r-- 1 runner runner  242313 Nov 13 13:47 T3-same-kid-different-weapons.jpg
+-rw-r--r-- 1 runner runner  170205 Nov 13 13:47 T4-2016-vs-2026.jpg
+-rw-r--r-- 1 runner runner  921897 Nov 13 13:47 fb-ai-coding-tier-list.png
+-rw-r--r-- 1 runner runner  648401 Nov 13 13:47 fb-claude-meetings-xcard.png
+-rw-r--r-- 1 runner runner  891871 Nov 13 13:47 fb-keep-one-claude-code-vs-codex.png
+-rw-r--r-- 1 runner runner 1132919 Nov 13 13:47 fb-vibe-coder-bingo.png
