@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.board{margin-top:34px;position:relative;background:#fff;border-radius:40px;padding:22px;box-shadow:0 40px 80px rgba(25,25,45,.12),0 2px 6px rgba(25,25,45,.05);border:2px solid #ECEAE4}
+.hdr{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:12px}
+.hdr div{height:74px;border-radius:20px;display:grid;place-items:center;font:900 52px IT;color:#fff;letter-spacing:-.02em}
+.cells{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.c{height:150px;border-radius:22px;background:#FAF9F6;border:2px solid #EEECE6;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px 12px;font:700 23px/1.18 IN;color:#1F1F27;position:relative;letter-spacing:-.01em}
+.c.free{background:linear-gradient(135deg,#6D28D9,#C026D3 55%,#EA580C);color:#fff;border:0;font:800 24px/1.15 IT}
+.c.free small{display:block;font:900 30px IT;letter-spacing:.06em;margin-bottom:6px}
+.dab{position:absolute;inset:14px;border-radius:50%;border:7px solid rgba(234,88,12,.55);transform:rotate(-8deg)}
+.dab.v{border-color:rgba(109,40,217,.5);transform:rotate(12deg)}
+</style></head><body><div class="pg"><div class="grid"></div>
+<div style="position:relative"><div class="kick g">Be honest</div><div class="h1">Vibe coder <span class="g">bingo</span></div><div class="sub">Mark everything that happened to you this month.</div></div>
+<div class="board"><div class="hdr">
+<div style="background:#6D28D9">B</div><div style="background:#8E2BD6">I</div><div style="background:#C026D3">N</div><div style="background:#DB3F8E">G</div><div style="background:#EA580C">O</div></div>
+<div class="cells" id="cells"></div></div>
+<div class="foot"><div class="ring"><img src="as/face.png"></div><div class="who"><b>Shadab Shams</b><span>@shadabdoai</span></div><div class="cta">Comment your score 👇</div></div>
+</div><script>
+// 24 squares + FREE in the middle (index 12). D = squares with a hand-drawn dab ('' orange, 'v' violet). New set every time (USED.md).
+const T=["Usage limit hit mid task","AI deleted a file I needed","\u201cYou\u2019re absolutely right!\u201d","Fixed 1 bug, made 3 new ones","Works on localhost only",
+"Pasted the same error 5 times","API key pushed to GitHub","Paying for 3 AI plans","Asked AI to explain my own code","Agent ran 2 hours, changed nothing",
+"Switched models mid bug","Forgot to commit before the AI","FREE","AI invented a library","Deployed at 3 AM",
+"\u201cIt should work now\u201d","Context window full","Tests? What tests?","Copied code I don\u2019t understand","Rebuilt the app from scratch",
+"5 side projects started","README written by AI","Shipped nothing","npm install broke everything","Argued Claude vs Codex online"];
+const FREE='\u201cJust one more prompt\u201d';const D={0:'',3:'v',11:'',17:'v'};
+document.getElementById('cells').innerHTML=T.map((t,i)=>t==='FREE'?`<div class="c free"><div><small>FREE</small>${FREE}</div></div>`:`<div class="c">${t}${i in D?`<i class="dab ${D[i]}"></i>`:''}</div>`).join('');
+document.fonts.ready.then(()=>window.READY=1)</script></body></html>
