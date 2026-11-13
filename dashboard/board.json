@@ -3645,13 +3645,14 @@
    },
    "status": {
     "linkedin": "posted",
-    "facebook": "ready",
+    "facebook": "posted",
     "substack_note": "ready",
     "pinterest": "posted"
    },
    "posted": {
     "linkedin": "2026-11-13T14:50",
-    "pinterest": "2026-11-13T14:50"
+    "pinterest": "2026-11-13T14:50",
+    "facebook": "2026-11-13T18:43"
    },
    "copy": {
     "linkedin": [
