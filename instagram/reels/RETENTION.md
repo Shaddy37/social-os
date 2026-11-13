@@ -19,3 +19,6 @@ Nov 10, 2026. Shadab: "please focus on the hooks the music the visuals, i am see
 - Real assets only (real photos with license credited, real posts, real numbers). Watermark @shadabdoai, new CTA every reel, captions with links on every platform.
 
 Engine: instagram/reels/gstack-light/ (eng.js v2 supports DARK(t), HITS, SHAKE, FLASH in cfg.js). finish.sh masters to -16 LUFS and muxes.
+
+## Nov 13 update
+One theme from frame 0 (no dark-to-light hook), numbered n/7 header, locked #7 open loop. Full lesson: RETENTION-LIST-REEL.md

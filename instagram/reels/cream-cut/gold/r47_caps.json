@@ -1,0 +1,353 @@
+[
+{
+"d": "*7 Claude Code shortcuts",
+"sp": "Seven Claude Code shortcuts",
+"w": 32.5,
+"s": 0.0,
+"sent": 0,
+"new": true,
+"e": 1.8037837837837838
+},
+{
+"d": "almost nobody uses.",
+"sp": "almost nobody uses.",
+"w": 23.0,
+"s": 1.8037837837837838,
+"sent": 0,
+"new": false,
+"e": 3.2700000000000005
+},
+{
+"d": "And *number seven",
+"sp": "And number seven",
+"w": 21.0,
+"s": 3.2700000000000005,
+"sent": 1,
+"new": true,
+"e": 4.198249999999999
+},
+{
+"d": "saves me hours.",
+"sp": "saves me hours.",
+"w": 19.0,
+"s": 4.198249999999999,
+"sent": 1,
+"new": false,
+"e": 5.499999999999998
+},
+{
+"d": "*One.",
+"sp": "One.",
+"w": 7.0,
+"s": 5.499999999999998,
+"sent": 2,
+"new": true,
+"e": 6.059999999999998
+},
+{
+"d": "*/init.",
+"sp": "Slash init.",
+"w": 14.5,
+"s": 6.059999999999998,
+"sent": 3,
+"new": true,
+"e": 7.199999999999997
+},
+{
+"d": "Claude reads your repo",
+"sp": "Claude reads your repo",
+"w": 27.5,
+"s": 7.199999999999997,
+"sent": 4,
+"new": true,
+"e": 8.192516556291386
+},
+{
+"d": "and writes its own",
+"sp": "and writes its own",
+"w": 23.5,
+"s": 8.192516556291386,
+"sent": 4,
+"new": false,
+"e": 9.183576158940392
+},
+{
+"d": "*CLAUDE.md file.",
+"sp": "Claude dot M-D file.",
+"w": 24.5,
+"s": 9.183576158940392,
+"sent": 4,
+"new": false,
+"e": 10.369999999999994
+},
+{
+"d": "*Two.",
+"sp": "Two.",
+"w": 7.0,
+"s": 10.369999999999994,
+"sent": 5,
+"new": true,
+"e": 10.879999999999994
+},
+{
+"d": "The *@ sign.",
+"sp": "The at sign.",
+"w": 16.0,
+"s": 10.879999999999994,
+"sent": 6,
+"new": true,
+"e": 11.849999999999993
+},
+{
+"d": "Type @,",
+"sp": "Type at,",
+"w": 11.5,
+"s": 11.849999999999993,
+"sent": 7,
+"new": true,
+"e": 12.499999999999991
+},
+{
+"d": "then a file name,",
+"sp": "then a file name,",
+"w": 21.5,
+"s": 12.499999999999991,
+"sent": 7,
+"new": false,
+"e": 13.216107784431129
+},
+{
+"d": "and that file drops",
+"sp": "and that file drops",
+"w": 24.5,
+"s": 13.216107784431129,
+"sent": 7,
+"new": false,
+"e": 14.067005988023942
+},
+{
+"d": "straight into *context.",
+"sp": "straight into context.",
+"w": 26.0,
+"s": 14.067005988023942,
+"sent": 7,
+"new": false,
+"e": 15.33999999999999
+},
+{
+"d": "*Three.",
+"sp": "Three.",
+"w": 9.0,
+"s": 15.33999999999999,
+"sent": 8,
+"new": true,
+"e": 15.849999999999989
+},
+{
+"d": "*Exclamation mark.",
+"sp": "Exclamation mark.",
+"w": 20.5,
+"s": 15.849999999999989,
+"sent": 9,
+"new": true,
+"e": 16.90999999999999
+},
+{
+"d": "Run any *terminal command",
+"sp": "Run any terminal command",
+"w": 29.5,
+"s": 16.90999999999999,
+"sent": 10,
+"new": true,
+"e": 18.21785714285713
+},
+{
+"d": "right inside the chat.",
+"sp": "right inside the chat.",
+"w": 26.5,
+"s": 18.21785714285713,
+"sent": 10,
+"new": false,
+"e": 19.599999999999987
+},
+{
+"d": "*Four.",
+"sp": "Four.",
+"w": 8.0,
+"s": 19.599999999999987,
+"sent": 11,
+"new": true,
+"e": 20.139999999999986
+},
+{
+"d": "*Shift + Tab.",
+"sp": "Shift Tab.",
+"w": 13.5,
+"s": 20.139999999999986,
+"sent": 12,
+"new": true,
+"e": 21.149958333333323
+},
+{
+"d": "That's *plan mode.",
+"sp": "That's plan mode.",
+"w": 20.0,
+"s": 21.149958333333323,
+"sent": 13,
+"new": true,
+"e": 22.169958333333334
+},
+{
+"d": "Claude plans first,",
+"sp": "Claude plans first,",
+"w": 23.0,
+"s": 22.169958333333334,
+"sent": 14,
+"new": true,
+"e": 22.91910726950355
+},
+{
+"d": "and touches *nothing.",
+"sp": "and touches nothing.",
+"w": 24.0,
+"s": 22.91910726950355,
+"sent": 14,
+"new": false,
+"e": 24.12995833333334
+},
+{
+"d": "*Five.",
+"sp": "Five.",
+"w": 8.0,
+"s": 24.12995833333334,
+"sent": 15,
+"new": true,
+"e": 24.64995833333334
+},
+{
+"d": "*Escape.",
+"sp": "Escape.",
+"w": 10.0,
+"s": 24.64995833333334,
+"sent": 16,
+"new": true,
+"e": 25.309958333333345
+},
+{
+"d": "It *stops Claude",
+"sp": "It stops Claude",
+"w": 20.0,
+"s": 25.309958333333345,
+"sent": 17,
+"new": true,
+"e": 25.799958333333343
+},
+{
+"d": "the second it goes",
+"sp": "the second it goes",
+"w": 23.5,
+"s": 25.799958333333343,
+"sent": 17,
+"new": false,
+"e": 26.681177845528467
+},
+{
+"d": "the wrong way.",
+"sp": "the wrong way.",
+"w": 18.0,
+"s": 26.681177845528467,
+"sent": 17,
+"new": false,
+"e": 27.519958333333346
+},
+{
+"d": "*Six.",
+"sp": "Six.",
+"w": 7.0,
+"s": 27.519958333333346,
+"sent": 18,
+"new": true,
+"e": 28.119958333333347
+},
+{
+"d": "*/compact.",
+"sp": "Slash compact.",
+"w": 17.5,
+"s": 28.119958333333347,
+"sent": 19,
+"new": true,
+"e": 29.359958333333356
+},
+{
+"d": "It shrinks a *long chat,",
+"sp": "It shrinks a long chat,",
+"w": 28.0,
+"s": 29.359958333333356,
+"sent": 20,
+"new": true,
+"e": 30.35025536303633
+},
+{
+"d": "so you keep going.",
+"sp": "so you keep going.",
+"w": 22.5,
+"s": 30.35025536303633,
+"sent": 20,
+"new": false,
+"e": 31.509958333333362
+},
+{
+"d": "And *seven.",
+"sp": "And seven.",
+"w": 13.5,
+"s": 31.509958333333362,
+"sent": 21,
+"new": true,
+"e": 32.189958333333365
+},
+{
+"d": "Type *claude -c.",
+"sp": "Type claude, dash C.",
+"w": 23.5,
+"s": 32.189958333333365,
+"sent": 22,
+"new": true,
+"e": 33.87995833333337
+},
+{
+"d": "It reopens your *last chat,",
+"sp": "It reopens your last chat,",
+"w": 31.0,
+"s": 33.87995833333337,
+"sent": 23,
+"new": true,
+"e": 35.07995833333337
+},
+{
+"d": "exactly where you left it.",
+"sp": "exactly where you left it.",
+"w": 31.0,
+"s": 35.07995833333337,
+"sent": 23,
+"new": false,
+"e": 36.53995833333337
+},
+{
+"d": "*Save this",
+"sp": "Save this",
+"w": 13.5,
+"s": 36.53995833333337,
+"sent": 24,
+"new": true,
+"e": 36.94298158914732
+},
+{
+"d": "before your next session.",
+"sp": "before your next session.",
+"w": 29.5,
+"s": 36.94298158914732,
+"sent": 24,
+"new": false,
+"e": 38.95995833333337
+}
+]

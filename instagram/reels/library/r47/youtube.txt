@@ -1,0 +1,23 @@
+TITLE:
+7 Claude Code shortcuts almost nobody uses
+⠀
+DESCRIPTION:
+Seven Claude Code shortcuts that save me hours:
+1. /init writes a CLAUDE.md file for your repo
+2. @ adds a file to context
+3. ! runs a terminal command inside the chat
+4. Shift+Tab turns on plan mode (Claude plans, touches nothing)
+5. Esc stops Claude mid-answer
+6. /compact shrinks a long chat
+7. claude -c reopens your last chat
+⠀
+Docs: https://code.claude.com/docs/en/interactive-mode
+Commands: https://code.claude.com/docs/en/slash-commands
+CLI: https://code.claude.com/docs/en/cli-reference
+⠀
+More AI builds and guides: https://shadabdoai.substack.com
+⠀
+#claudecode #aicoding #shorts
+⠀
+TAGS:
+claude code, claude code tips, claude code shortcuts, claude code commands, claude ai, anthropic, ai coding, plan mode, claude.md, compact

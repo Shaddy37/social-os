@@ -1,0 +1,8 @@
+7 Claude Code shortcuts almost nobody uses. Number 7 saves me hours.
+⠀
+/init writes a CLAUDE.md for your repo. @ drops a file into context. ! runs a terminal command in the chat. Shift+Tab is plan mode. Esc stops Claude. /compact shrinks a long chat. And claude -c reopens your last chat exactly where you left it.
+⠀
+Which one did you not know?
+⠀
+FIRST COMMENT:
+All 7 come from the official docs: https://code.claude.com/docs/en/interactive-mode

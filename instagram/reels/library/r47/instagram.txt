@@ -1,0 +1,17 @@
+7 Claude Code shortcuts almost nobody uses (number 7 saves me hours).
+⠀
+1. /init: Claude reads your repo and writes its own CLAUDE.md file
+2. @ + file name: drops that file straight into context
+3. ! + command: runs a terminal command right inside the chat
+4. Shift+Tab: plan mode. Claude plans first and touches nothing
+5. Esc: stops Claude the second it goes the wrong way
+6. /compact: shrinks a long chat so you keep going
+7. claude -c: reopens your last chat exactly where you left it
+⠀
+Do this today: open your project, run /init, then end the session and come back with claude -c. You'll never start from zero again.
+⠀
+All 7 are in the official Claude Code docs: code.claude.com/docs
+⠀
+Save this before your next session.
+⠀
+#claudecode #claudeai #aicoding #codingtips #anthropic

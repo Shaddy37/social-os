@@ -1,6 +1,6 @@
 # F11 kinetic reels: the once-a-day style
 
-Shadab, Nov 8, 19:06: "holy cow this was amazing ... this style we will make once a day". The rules are in `../PLAYBOOK.md` section 12, the beat sheet in `../FORMATS.md` F11, the gold reels in `../library/2026-11-10/harness_kinetic/` (newest) and `../library/2026-11-08/gstack_kinetic/`. Kinetic is the default style for every voiceover reel (`../STYLES.md`).
+Shadab, Nov 8, 19:06: "holy cow this was amazing ... this style we will make once a day". The rules are in `../PLAYBOOK.md` section 12, the beat sheet in `../FORMATS.md` F11, the gold reels in `../library/2026-11-10/harness_kinetic/` (newest) and `../library/2026-11-08/gstack_kinetic/`. Kinetic is the DEFAULT style for every voiceover reel again from Nov 13 (gold: library/2026-11-13/r47_kinetic) (`../STYLES.md`).
 
 **How it works.** Each reel is one page (`reel.html` + `reel.js`). `R(t)` draws any moment `t` of the reel. A browser renders it frame by frame on a fake clock (30 fps), so every frame is exact and repeatable, and the layout judge can check any moment.
 

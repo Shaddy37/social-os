@@ -2313,7 +2313,7 @@
    "alt": "",
    "thumb": "assets/thumbs/reel-04.jpg",
    "format": "9:16 video",
-   "duration": 22.0,
+   "duration": 22,
    "style": "Meme (AI label OFF)"
   },
   {
@@ -2648,7 +2648,7 @@
    "alt": "",
    "thumb": "assets/thumbs/reel-09.jpg",
    "format": "9:16 video",
-   "duration": 50.0,
+   "duration": 50,
    "style": "Voiceover"
   },
   {
@@ -3176,7 +3176,7 @@
    "alt": "Light kinetic explainer with orange Cloudflare cloud logos turning in the corners. The Cloudflare Blog post card \"Build your own vulnerability harness\" (June 18, 2026) counting up ~450 lines, 128 repos and 13,841 findings, with a security-audit SKILL.md chip, Claude Code, Codex and OpenCode tiles becoming a Security auditor card, the cloudflare/security-audit-skill repo card (66,945 stars, 4,370 forks, MIT), six phase cards lighting up one by one, agent A finds and agent B checks with the README quote, confirmed, needs_validation and rejected verdict chips, a one-run vs repeated-runs bar chart with 128 repos and 13,841 findings tiles, and the install command with \"security audit this codebase\" typing. Ends on Shadab Shams, @shadabdoai.",
    "thumb": "assets/thumbs/reel-17.jpg",
    "format": "9:16 video",
-   "duration": 43.0,
+   "duration": 43,
    "style": "Voiceover"
   },
   {
@@ -3672,6 +3672,67 @@
    "thumb": "assets/thumbs/reel-15.jpg",
    "format": "native video",
    "style": "LinkedIn"
+  },
+  {
+   "id": "2026-11-13-47-claude-code-shortcuts",
+   "type": "reel",
+   "title": "47 Claude Code shortcuts",
+   "made": "2026-11-13",
+   "note": "Kinetic (default) + Cream Cut versions, numbered n/7 list, 39.2 s. Cream: https://t9018822343.p.clickup-attachments.com/t9018822343/4e0fc46b-7caf-5085-84d4-e718777475ef/47_claude_code_shortcuts_v2.mp4?view=open",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/97362695-4840-5f43-b427-06fd98cc8b17/47_claude_code_shortcuts_KINETIC.mp4?view=open",
+    "texts": "https://t9018822343.p.clickup-attachments.com/t9018822343/9d2c3a2a-3c50-5cd3-9d70-5bdfcb3f4f01/47_cc_shortcuts_texts_v2.zip?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/8d69edd9-31e5-5d9d-a8ae-ab0ec2c94b25/47K_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/4592861d-b1d0-5207-a774-a815e80019aa/47K_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "7 Claude Code shortcuts almost nobody uses (number 7 saves me hours).\n⠀\n1. /init: Claude reads your repo and writes its own CLAUDE.md file\n2. @ + file name: drops that file straight into context\n3. ! + command: runs a terminal command right inside the chat\n4. Shift+Tab: plan mode. Claude plans first and touches nothing\n5. Esc: stops Claude the second it goes the wrong way\n6. /compact: shrinks a long chat so you keep going\n7. claude -c: reopens your last chat exactly where you left it\n⠀\nDo this today: open your project, run /init, then end the session and come back with claude -c. You'll never start from zero again.\n⠀\nAll 7 are in the official Claude Code docs: code.claude.com/docs\n⠀\nSave this before your next session.\n⠀\n#claudecode #claudeai #aicoding #codingtips #anthropic"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "7 Claude Code shortcuts almost nobody uses"
+     },
+     {
+      "label": "Description",
+      "text": "Seven Claude Code shortcuts that save me hours:\n1. /init writes a CLAUDE.md file for your repo\n2. @ adds a file to context\n3. ! runs a terminal command inside the chat\n4. Shift+Tab turns on plan mode (Claude plans, touches nothing)\n5. Esc stops Claude mid-answer\n6. /compact shrinks a long chat\n7. claude -c reopens your last chat\n⠀\nDocs: https://code.claude.com/docs/en/interactive-mode\nCommands: https://code.claude.com/docs/en/slash-commands\nCLI: https://code.claude.com/docs/en/cli-reference\n⠀\nMore AI builds and guides: https://shadabdoai.substack.com\n⠀\n#claudecode #aicoding #shorts\n⠀\nTAGS:\nclaude code, claude code tips, claude code shortcuts, claude code commands, claude ai, anthropic, ai coding, plan mode, claude.md, compact"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "7 Claude Code shortcuts almost nobody uses ⌨️ /init, @file, !command, Shift+Tab plan mode, Esc, /compact and claude -c (that last one reopens your last chat exactly where you left it). All from the official docs. Save this before your next session.\n⠀\n#claudecode #aicoding #codingtips #techtok"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "7 Claude Code shortcuts almost nobody uses. Number 7 saves me hours.\n⠀\n/init writes a CLAUDE.md for your repo. @ drops a file into context. ! runs a terminal command in the chat. Shift+Tab is plan mode. Esc stops Claude. /compact shrinks a long chat. And claude -c reopens your last chat exactly where you left it.\n⠀\nWhich one did you not know?\n⠀\nFIRST COMMENT:\nAll 7 come from the official docs: https://code.claude.com/docs/en/interactive-mode"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin",
+      "text": "PIN TITLE:\n7 Claude Code Shortcuts Almost Nobody Uses (Cheat Sheet)\n⠀\nDESCRIPTION:\nClaude Code tips from the official docs: /init writes CLAUDE.md, @ adds a file to context, ! runs terminal commands, Shift+Tab plan mode, Esc stops Claude, /compact shrinks long chats, claude -c reopens your last chat. Save it for your next coding session.\n⠀\nLINK:\nhttps://code.claude.com/docs/en/interactive-mode\n⠀\nBOARD:\nAI Tools for Builders"
+     }
+    ]
+   },
+   "alt": "Short vertical video on a cream background, counting down 7 Claude Code shortcuts with a 1/7 to 7/7 counter at the top. Seven white keycaps drop in (/init, @, !, Shift Tab, esc, /compact) plus a locked orange question-mark key for number 7. Each shortcut gets its own visual: /init adds a CLAUDE.md file to a project file tree, followed by a real screenshot of the Claude Code memory docs; @ autocompletes a file name and drops it into a context box, followed by the real docs line; ! runs git status inside a chat window; Shift+Tab flips a plan mode switch with 0 files changed; Esc puts a stop sign in front of Claude going off course; /compact squeezes a long chat into one summary as a context meter falls from 94% to 21%; the locked key unlocks to reveal claude -c, which reopens the last chat with a bookmark. Ends with a save icon and @shadabdoai.",
+   "thumb": "assets/thumbs/2026-11-13-47-claude-code-shortcuts.jpg",
+   "duration": 39,
+   "style": "Kinetic"
   }
  ],
  "labels": {
