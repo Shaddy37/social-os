@@ -1,0 +1,20 @@
+{
+ "avatar_url": "face.png",
+ "paragraphs": [
+  "Google shipped **Gemini 4 Hydrogen**. It replaces 3.8 Flash as the everyday Gemini model.",
+  "On the Artificial Analysis Intelligence Index it scores **54**. GPT-6.1 Sol scores **55**.",
+  "And it comes with the **$4.99** Google AI Plus plan."
+ ],
+ "punch": "One point behind OpenAI. For $4.99.",
+ "media": {
+  "type": "split",
+  "left": {
+   "bg": "#ffffff",
+   "logo_url": "gemini.svg"
+  },
+  "right": {
+   "bg": "#0f1419",
+   "logo_url": "openai-w.svg"
+  }
+ }
+}

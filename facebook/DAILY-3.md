@@ -40,3 +40,8 @@ Templates: `engine/arena/base.css`, `bingo.html`, `tier.html`, `vs.html`. Put th
 - Every Arena card gets ONE big 3D prop image at the top right or at the center seam (generated, glossy clay-plastic look, violet/magenta/orange accents, transparent PNG, no people, no text). Stock props: engine/arena/as/laptop.png (stressed laptop), trophy.png (podium), gloves.png (boxing gloves), door3d.png (exit door). Make a new prop per topic when none fits.
 - Zero emojis in the image (brand/NO-EMOJI.md). The CTA arrow is a drawn SVG.
 - Shipped Nov 13: 3-keep-one + the Claude Meetings x-card. In the library for later days: 1-bingo, 2-tier-contrarian.
+
+## Nov 14 result + owner call (7:14 AM): "the bingo and more gave me zero likes so no more these design ... make me tweeter card for now we will talk this later"
+- The Arena look (bingo, tier list, keep-one, receipts, take) is PAUSED. Zero likes on the Nov 13 night posts.
+- Until he reopens the topic, every group piece (news AND opinion) is the x-card (engine/card.html, gold look). Opinion = his own words in the tweet body, 2 logos split below.
+- Nov 14 pieces: library/posts/2026-11-14-gemini/1-receipts (news: Gemini 4 Hydrogen 54 vs GPT-6.1 Sol 55, $4.99 AI Plus) and 2-take (opinion: keeping Claude Code for building).

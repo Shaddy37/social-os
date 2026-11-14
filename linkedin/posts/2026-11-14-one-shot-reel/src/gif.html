@@ -1,0 +1,94 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IT;src:url('/opt/sd-google-fonts/intertight/InterTight[wght].ttf')}
+@font-face{font-family:IN;src:url('/opt/sd-google-fonts/inter/Inter[opsz,wght].ttf')}
+@font-face{font-family:JB;src:url('/opt/sd-google-fonts/jetbrainsmono/JetBrainsMono[wght].ttf')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:IN;color:#0B0B0F;-webkit-font-smoothing:antialiased;background:#F7F6F2;position:relative}
+.bg{position:absolute;inset:0;background:radial-gradient(700px 600px at 92% -6%,rgba(192,38,211,.12),transparent 60%),radial-gradient(700px 600px at -8% 104%,rgba(234,88,12,.10),transparent 60%)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(#DCD9D1 1.4px,transparent 1.4px);background-size:30px 30px;opacity:.7}
+.g{background:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);-webkit-background-clip:text;color:transparent}
+h1{position:absolute;left:0;right:0;top:34px;text-align:center;font:900 55px/1 IT;letter-spacing:-.045em}
+.sub{position:absolute;left:0;right:0;top:110px;display:flex;justify-content:center;align-items:center;gap:14px;font:600 23px IN;color:#3A3A44}
+.sub span{color:#8A8A95;font-weight:500}
+.au{display:flex;align-items:center;gap:10px;font:800 23px IT;color:#0B0B0F;margin-left:8px}
+.au i{width:42px;height:42px;border-radius:50%;padding:3px;background:linear-gradient(135deg,#EA580C,#C026D3,#6D28D9)}
+.au i img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 30%;border:2px solid #F7F6F2;display:block}
+.card{position:absolute;width:352px;height:206px;background:#fff;border:2px solid #ECEAE4;border-radius:26px;padding:24px 20px 14px;box-shadow:0 18px 40px rgba(25,25,45,.07);transition:none}
+.card.on{border-color:transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#6D28D9,#C026D3,#EA580C) border-box;box-shadow:0 26px 60px rgba(192,38,211,.22);transform:scale(1.025)}
+.tag{position:absolute;top:-15px;left:16px;height:32px;padding:0 14px 0 6px;border-radius:16px;display:flex;align-items:center;gap:8px;font:800 16px IT;color:#fff}
+.tag b{height:22px;min-width:22px;padding:0 5px;border-radius:11px;background:rgba(255,255,255,.28);display:grid;place-items:center;font:700 12px JB}
+.card h3{font:800 22px/1.1 IT;letter-spacing:-.02em;margin-top:2px}
+.chips{display:flex;gap:6px;margin-top:9px;flex-wrap:nowrap}
+.chip{height:30px;padding:0 11px;border-radius:9px;background:#0F0F14;color:#E9E9EF;display:flex;align-items:center;font:600 13.5px JB;white-space:nowrap}
+.chip.l{background:#F3F2EE;color:#2B2B33;border:1.5px solid #E6E3DC}
+.chip.ok{background:#DCFCE7;color:#15803D}
+.chip.gr{background:linear-gradient(90deg,#6D28D9,#C026D3,#EA580C);color:#fff;font-family:IT;font-weight:800}
+.card p{margin-top:9px;font:500 14.5px/1.36 IN;color:#3E3E48}
+.card p b{color:#0B0B0F;font-weight:700}
+.why{position:absolute;left:20px;right:16px;bottom:13px;border-top:1.5px solid #F0EEE9;padding-top:8px;display:flex;gap:9px;align-items:baseline;font:700 13.5px IN;color:#1F1F27}
+.why em{font:800 11px JB;letter-spacing:.06em;font-style:normal;padding:2px 6px;border-radius:5px}
+.phone{position:absolute;left:395px;top:300px;width:290px;height:560px;border-radius:44px;background:#0B0B0F;padding:9px;box-shadow:0 40px 90px rgba(25,25,45,.28)}
+.phone .scr{width:100%;height:100%;border-radius:36px;overflow:hidden;background:#fff;position:relative}
+.phone img{width:100%;height:100%;object-fit:cover;display:block}
+.notch{position:absolute;top:16px;left:50%;transform:translateX(-50%);width:86px;height:22px;border-radius:12px;background:#0B0B0F;z-index:3}
+.pin{position:absolute;left:390px;width:300px;text-align:center}
+.bub{height:52px;border-radius:26px;background:#fff;border:2px solid #E6E3DC;display:flex;align-items:center;justify-content:center;gap:10px;font:700 18px IN;box-shadow:0 10px 24px rgba(25,25,45,.06)}
+.bub .ic{width:28px;height:28px;border-radius:8px;background:#0F0F14;color:#fff;display:grid;place-items:center;font:700 14px JB}
+.model{display:flex;align-items:center;justify-content:center;gap:10px;font:800 21px IT}
+.model img{width:30px;height:30px}
+.prog{display:flex;justify-content:center;gap:8px;margin-top:14px}.prog i{width:20px;height:8px;border-radius:4px;background:#DCD9D1}.prog i.on{background:linear-gradient(90deg,#6D28D9,#EA580C)}
+.prog i.done{background:#C9B6F5}
+svg.ln{position:absolute;left:0;top:0;width:1080px;height:1350px;pointer-events:none}
+.mov{position:absolute;width:14px;height:14px;border-radius:50%;margin:-7px 0 0 -7px;box-shadow:0 0 0 6px rgba(192,38,211,.18)}
+.tmr{height:288px;border-radius:30px;background:#0F0F14;color:#fff;padding:26px 22px;text-align:left;position:relative;overflow:hidden;box-shadow:0 30px 60px rgba(15,15,20,.25)}
+.tmr:after{content:'';position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(234,88,12,.55),rgba(192,38,211,.25) 50%,transparent 70%)}
+.tmr .k{font:800 14px JB;letter-spacing:.14em;color:#C9B6F5}
+.tmr>b{display:block;margin-top:12px;font:900 30px/1.04 IT;letter-spacing:-.035em}
+.tmr .hs{display:flex;gap:8px;margin-top:18px;position:relative;z-index:2}.tmr .hs span{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;font:700 12.5px IN;color:#C8C8D2}.tmr .hs img{width:44px;height:44px;border-radius:12px;display:block}
+.tmr .cm{position:relative;z-index:2;margin-top:18px;height:44px;border-radius:22px;background:#fff;color:#0F0F14;display:flex;align-items:center;justify-content:center;gap:8px;font:700 18px IN}.tmr .cm b{display:inline;margin:0;font:900 19px IT;letter-spacing:.06em;background:linear-gradient(90deg,#6D28D9,#C026D3,#EA580C);-webkit-background-clip:text;color:transparent}
+.tmr .s{display:block;margin-top:16px;font:500 17px/1.35 IN;color:#C8C8D2;position:relative;z-index:2}
+</style></head><body><div class="bg"></div><div class="dots"></div>
+<h1>How Opus 5.5 made this reel <span class="g">in one shot</span></h1>
+<div class="sub">One prompt in, a finished reel out. <span>10 steps, and what runs.</span><div class="au"><i><img src="as/face.png"></i>Shadab Shams</div></div>
+<svg class="ln" id="ln"></svg>
+<div id="cards"></div>
+<div class="phone"><div class="notch"></div><div class="scr"><img id="ph" src="ph/f001.jpg"></div></div>
+<div class="pin" style="top:226px"><div class="bub"><span class="ic">&gt;_</span>1 prompt in</div></div>
+<div class="pin" style="top:880px"><div class="bub" style="background:#0F0F14;color:#fff;border-color:#0F0F14"><span class="ic" style="background:linear-gradient(135deg,#6D28D9,#EA580C)">&#9654;</span>final.mp4 &middot; 58 s out</div></div>
+<div class="pin" style="top:952px"><div class="model"><img src="as/claude.svg">Opus 5.5 &middot; 1 shot</div><div class="prog" id="prog"></div></div>
+<div class="pin" style="top:1030px"><div class="tmr"><div class="k">FREE SKILL + FULL GUIDE</div><b>Make reels like this<br><span class="g">with your agent</span></b>
+<div class="hs"><span><img src="as/claudecode.svg" style="background:#2A1A14;padding:7px">Claude Code</span><span><img src="as/codex.svg">Codex</span><span><img src="as/opencode.svg">OpenCode</span></div>
+<div class="cm">Comment <b>SKILL</b></div></div></div>
+<div id="movs"></div>
+<script>
+const C=['#6D28D9','#7B29D8','#8A2AD7','#9A2BD6','#AD2BD5','#C026D3','#CE3197','#D94070','#E34D3E','#EA580C'];
+const S=[
+['Brief','Point it at a repo',[['github.com/garrytan/gstack','']],'One prompt with the repo link. <b>Opus 5.5 plans the whole reel</b> from there.','It starts from something real.'],
+['Facts','Facts, read the same day',[['stars','l'],['forks','l'],['license','l']],'The <b>GitHub API</b> gives the real numbers. Every fact gets a <b>source and a date</b>.','Nothing invented.'],
+['Script','Payoff in the first line',[['38 to 45 s','l'],['hook first','l']],'The answer comes first, the how comes after. <b>One idea per line.</b>','People decide in 3 seconds.'],
+['Voice','The voice comes from an API',[['gemini-3.8-flash-tts · Puck','']],'Script in, <b>WAV out</b>. Long pauses get trimmed so it never drags.','Same voice on every reel.'],
+['Timing','Every word gets a timestamp',[['silencedetect -32dB','']],'Pauses split the captions into groups. <b>Each word lands on its time.</b>','Captions hit on the word.'],
+['Assets','Real assets only',[['playwright','l'],['GitHub API','l'],['real logos','l']],'Real photo, <b>repo card, README commands</b>, captured live. No mockups.','Never a fake screenshot.'],
+['Build','The reel is one web page',[['reel.html · R(t)','']],'<b>R(t) draws any moment</b>: cards, counters, typed commands, corner logos.','Every frame is exact.'],
+['Check','It checks its own layout',[['LAYOUT PASS','ok']],'Every 0.2 s: <b>nothing off screen</b>, no overlaps, no clipped text.','You only see a version that passed.'],
+['Render','Rendered frame by frame',[['chromium → ffmpeg · 30 fps','']],'Each frame gets screenshotted. Music sits <b>under the voice at -16 LUFS</b>.','Same result every run.'],
+['Skill','It all becomes one skill',[['SKILL.md',''],['open source','gr']],'The whole pipeline, packed so <b>your agent can run it</b> on any repo.','Your agent makes the next one.']];
+const POS=[];const TOP=250,H=206,GAP=16;
+for(let i=0;i<10;i++){const col=i<5?0:1,row=i%5;POS.push([col?704:24,TOP+row*(H+GAP)-26])}
+// rows start lower because the header ends ~160; shift all up a bit
+document.getElementById('cards').innerHTML=S.map(([t,h,ch,p,w],i)=>`<div class="card" id="c${i}" style="left:${POS[i][0]}px;top:${POS[i][1]}px"><div class="tag" style="background:${C[i]}"><b>${String(i+1).padStart(2,'0')}</b>${t}</div><h3>${h}</h3><div class="chips">${ch.map(([x,c])=>`<span class="chip ${c}">${x}</span>`).join('')}</div><p>${p}</p><div class="why"><em style="background:${C[i]}1f;color:${C[i]}">WHY</em>${w}</div></div>`).join('');
+document.getElementById('prog').innerHTML=[...Array(10)].map((_,i)=>`<i id="p${i}"></i>`).join('');
+// connectors: card inner edge -> phone edge
+const PH={l:395,r:685,t:300,b:860};const L=[];let svg='';
+for(let i=0;i<10;i++){const [x,y]=POS[i];const cy=y+H/2;const left=i<5;const x0=left?x+352:x;const x1=left?PH.l:PH.r;const ty=Math.max(PH.t+40,Math.min(PH.b-40,cy));const xm=(x0+x1)/2;
+ const d=`M${x0} ${cy} C ${xm} ${cy}, ${xm} ${ty}, ${x1} ${ty}`;L.push({d,x0,cy,x1,ty,xm});svg+=`<path d="${d}" fill="none" stroke="${C[i]}" stroke-opacity=".45" stroke-width="2.5" stroke-dasharray="6 7"/><circle cx="${x1}" cy="${ty}" r="5" fill="${C[i]}"/>`}
+document.getElementById('ln').innerHTML=svg;
+const MV=document.createElement('div');MV.className='mov';document.getElementById('movs').appendChild(MV);
+function bez(p,a,b,c,d){const u=1-p;return u*u*u*a+3*u*u*p*b+3*u*p*p*c+p*p*p*d}
+window.R=async(f,img)=>{const t=f/12;const a=Math.min(9,Math.floor(t));
+ for(let i=0;i<10;i++){document.getElementById('c'+i).classList.toggle('on',i===a);const pi=document.getElementById('p'+i);pi.className=i===a?'on':(i<a?'done':'')}
+ const p=(t-a)%1;const q=Math.min(1,p/0.7);const l=L[a];MV.style.left=bez(q,l.x0,l.xm,l.xm,l.x1)+'px';MV.style.top=bez(q,l.cy,l.cy,l.ty,l.ty)+'px';MV.style.background=C[a];MV.style.opacity=q<1?1:0;
+ const el=document.getElementById('ph');if(img&&!el.src.endsWith(img)){el.src=img;await el.decode().catch(()=>{})}};
+document.fonts.ready.then(()=>window.READY=1);
+</script></body></html>

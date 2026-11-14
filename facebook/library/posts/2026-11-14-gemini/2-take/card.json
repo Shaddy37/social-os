@@ -1,0 +1,20 @@
+{
+ "avatar_url": "face.png",
+ "paragraphs": [
+  "Everyone's saying Gemini 4 Hydrogen means they don't need Claude anymore.",
+  "For chat? Fair. **$4.99** for a model this fast is the best deal in AI right now.",
+  "For building? I'm keeping **Claude Code**. It runs my agents for hours. A chat model doesn't."
+ ],
+ "punch": "Cheap chat and real building are two different jobs.",
+ "media": {
+  "type": "split",
+  "left": {
+   "bg": "#ffffff",
+   "logo_url": "gemini.svg"
+  },
+  "right": {
+   "bg": "#F4E9E1",
+   "logo_url": "claude.svg"
+  }
+ }
+}

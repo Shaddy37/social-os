@@ -3947,6 +3947,101 @@
    "alt": "Facebook card titled AI coding tier list, ranked for shipping a real app, with a 3D gold trophy on a podium. S tier: Claude Code and Codex. A tier: Cursor and OpenCode. B tier: Copilot and Windsurf. C tier: Lovable, Replit and v0, fast demos, hard to ship. Button: Fix my list.",
    "thumb": "assets/thumbs/fb-2026-11-13-tier.png",
    "how": "FACEBOOK DAILY 3 (about 30 minutes for the whole day)\n⠀\nMORNING: 1-bingo. Post in 3 groups: v1, v2, v3. 30+ min between groups.\nAFTERNOON: 3-keep-one. Same: 3 groups, v1, v2, v3.\nEVENING: 2-tier-contrarian (the one people argue with, so post it when you can reply fast).\n⠀\nRules:\n1. Never the same caption twice in a row. Never the same group twice in one day.\n2. No links in posts. These 3 need no link at all.\n3. First hour after each post: reply to every comment with 1 short line (agree, joke, or ask them why). Replies = reach.\n4. On the tier list: never argue, ask. \"Fair, where would you put it?\" keeps them commenting.\n5. Pending in a group is normal. Don't repost.\n6. In 48 hours send me reactions / comments / shares per post. The best format gets an extra slot next week."
+  },
+  {
+   "id": "fb-2026-11-14-gemini-receipts",
+   "type": "facebook",
+   "title": "FB group x-card: Gemini 4 Hydrogen, one point behind OpenAI for $4.99",
+   "made": "2026-11-14",
+   "note": "News x-card (Arena paused). Facts: Ars Technica Nov 12 + Artificial Analysis. 3 groups, 30+ min apart, no links.",
+   "format": "image",
+   "style": "x-card",
+   "files": {
+    "main": "files/2026-11-14/fb-gemini-receipts.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Be honest. Which one do you open first now?\n⠀\nGoogle released Gemini 4 Hydrogen on Nov 12. It replaces 3.8 Flash as the everyday model.\n⠀\nOn the Artificial Analysis Intelligence Index it scores 54 (xhigh). GPT-6.1 Sol scores 55 (max).\n⠀\nOne point apart. And Hydrogen sits in the $4.99 Google AI Plus plan.\n⠀\n1 = Gemini\n2 = ChatGPT\n⠀\nComment 1 or 2."
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The \"cheap fast model\" just got within one point of GPT-6.1 Sol.\n⠀\nGemini 4 Hydrogen: 54\nGPT-6.1 Sol: 55\n(Artificial Analysis Intelligence Index)\n⠀\nGoogle also says Hydrogen is 2.5x faster than 3.8 Flash and makes fabricated claims 5x less often.\n⠀\nSo who is your daily driver right now?\n⠀\nComment 1 for Gemini, 2 for ChatGPT."
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "54 vs 55.\n⠀\nGemini 4 Hydrogen vs GPT-6.1 Sol.\n⠀\nSpeed and price lean Google this week. Raw score still leans OpenAI, by one point.\n⠀\nWhich app is open on your phone more: 1 or 2?"
+     },
+     {
+      "label": "First comment (only where links are allowed)",
+      "text": "Sources: Ars Technica, \"Google rolls out Gemini 4 Hydrogen\" (Nov 12, 2026). Artificial Analysis, GPT-6.1 Sol model comparison. Google AI plans page (AI Plus, $4.99/month US)."
+     }
+    ]
+   },
+   "alt": "Tweet-style card by Shadab Shams: Google shipped Gemini 4 Hydrogen, replacing 3.8 Flash. It scores 54 on the Artificial Analysis Intelligence Index, GPT-6.1 Sol scores 55, and it comes with the 4.99 dollar Google AI Plus plan. One point behind OpenAI. For 4.99. Below: Gemini logo on white and OpenAI logo on black.",
+   "thumb": "assets/thumbs/fb-2026-11-14-gemini-receipts.png"
+  },
+  {
+   "id": "fb-2026-11-14-gemini-take",
+   "type": "facebook",
+   "title": "FB group x-card: I'm keeping Claude Code (opinion)",
+   "made": "2026-11-14",
+   "note": "Opinion x-card, contrarian slot. His words: approve before posting. Reply with questions, never argue.",
+   "format": "image",
+   "style": "x-card",
+   "files": {
+    "main": "files/2026-11-14/fb-gemini-take.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Unpopular opinion: Gemini 4 Hydrogen is the best deal in AI right now. I'm still keeping Claude.\n⠀\nFor chat, Hydrogen on the $4.99 AI Plus plan is plenty. Fast, cheap, good enough for most questions.\n⠀\nBut I build with agents every day, and Claude Code runs them. A cheaper chat model doesn't replace that.\n⠀\nDifferent jobs, different tools.\n⠀\nKEEP = you stay with what you pay for\nSWITCH = Hydrogen is enough for you\n⠀\nComment KEEP or SWITCH."
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "I keep seeing \"I might not need Claude anymore\" since Hydrogen came to the $4.99 plan.\n⠀\nI get it. For everyday chat, it's a great deal.\n⠀\nMy take: chatting and building are two different jobs. I chat in whatever is cheapest. I build in Claude Code, because it runs my agents for hours and ships real code.\n⠀\nSo I'm keeping both.\n⠀\nAre you keeping your AI plan or switching? Comment KEEP or SWITCH."
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Hot take: a cheap model won't cancel your Claude plan. Your workflow will.\n⠀\nIf you only chat, Hydrogen at $4.99 is enough.\nIf you build with agents, you still want Claude Code.\n⠀\nWhich camp are you in? KEEP or SWITCH."
+     }
+    ]
+   },
+   "alt": "Tweet-style card by Shadab Shams: Everyone's saying Gemini 4 Hydrogen means they don't need Claude anymore. For chat, fair, 4.99 dollars for a model this fast is the best deal in AI. For building, I'm keeping Claude Code, it runs my agents for hours. Cheap chat and real building are two different jobs. Below: Gemini logo and Claude logo.",
+   "thumb": "assets/thumbs/fb-2026-11-14-gemini-take.png"
+  },
+  {
+   "id": "li-2026-11-14-one-shot-reel",
+   "type": "linkedin",
+   "title": "LinkedIn GIF: How Opus 5.5 made this reel in one shot",
+   "made": "2026-11-14",
+   "note": "GIF v2 ready (TOMORROW block removed, skill block + Comment SKILL). Captions get written once the public skill repo link exists.",
+   "format": "gif",
+   "style": "10-step phone GIF",
+   "files": {
+    "main": "files/2026-11-14/li-one-shot-reel.gif",
+    "still": "files/2026-11-14/li-one-shot-reel-still.png"
+   },
+   "status": {
+    "linkedin": "draft",
+    "facebook": "draft",
+    "substack_note": "draft",
+    "pinterest": "draft"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "Animated infographic titled How Opus 5.5 made this reel in one shot, by Shadab Shams. Ten numbered step cards (Brief, Facts, Script, Voice, Timing, Assets, Build, Check, Render, Skill) light up one by one around a phone playing the real gstack reel. Below the phone: final.mp4, 58 s out, Opus 5.5, 1 shot, and a dark block: Free skill and full guide, make reels like this with your agent, Claude Code, Codex, OpenCode, Comment SKILL.",
+   "thumb": "assets/thumbs/li-2026-11-14-one-shot-reel.png"
   }
  ],
  "labels": {

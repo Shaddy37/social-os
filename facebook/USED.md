@@ -23,3 +23,5 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-11-13 | claude-meetings | x-card | newsjack | Claude Meetings joins Google Meet, leaves when an external guest joins, Claude starburst to 3D exit door, what we all want to do when the client joins |
 | 2026-11-13 | daily3-bingo (library) | arena | humor | Vibe coder bingo 25 squares, FREE just one more prompt, 3D stressed laptop on fire |
 | 2026-11-13 | daily3-tier (library) | arena | contrarian | AI coding tier list S Claude Code Codex, A Cursor OpenCode, B Copilot Windsurf, C Lovable Replit v0, 3D trophy podium |
+
+- Nov 14 x-cards: Gemini 4 Hydrogen vs GPT-6.1 Sol (Gemini | OpenAI split), keeping Claude Code (Gemini | Claude split).
