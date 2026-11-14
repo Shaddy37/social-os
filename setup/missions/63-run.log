@@ -1,2 +1,30 @@
-MISSION 63 RUN, 2026-11-14 04:08 UTC
-SHA MISMATCH 1022ffbe8d0ab92a28dda1b9d13e934c9df046dd492fcd7394343544828b2871
+MISSION 63 RUN, 2026-11-14 04:12 UTC
+zip ok
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fb-2026-11-14-gemini-receipts (facebook_group) 4 caption blocks
+ADDED fb-2026-11-14-gemini-take (facebook_group) 3 caption blocks
+board pieces now 68
+CHECK fb-2026-11-14-gemini-receipts | type facebook | platforms facebook_group | file true | thumb true | facebook_group captions 4
+CHECK fb-2026-11-14-gemini-take | type facebook | platforms facebook_group | file true | thumb true | facebook_group captions 3
+CHECK li-2026-11-14-one-shot-reel | type linkedin | platforms linkedin,facebook,substack_note,pinterest | file true | thumb true | facebook_group captions 0
+CHECK board pieces 69
+CHECK DAILY-3 rule lines: 1
+<anonymous_script>:1
+PLACEHOLDER
+^
+
+SyntaxError: Unexpected token 'P', "PLACEHOLDER" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at [eval]:3:14
+    at runScriptInThisContext (node:internal/vm:209:10)
+    at node:internal/process/execution:118:14
+    at [eval]-wrapper:6:24
+    at runScript (node:internal/process/execution:101:62)
+    at evalScript (node:internal/process/execution:133:3)
+    at node:internal/main/eval_string:51:3
+
+Node.js v20.20.2
+FINAL fb-2026-11-14-gemini-receipts | tabs facebook_group | empty caption tabs: none | file true | thumb true
+FINAL fb-2026-11-14-gemini-take | tabs facebook_group | empty caption tabs: none | file true | thumb true
+FINAL li-2026-11-14-one-shot-reel | tabs linkedin,facebook,substack_note,pinterest | empty caption tabs: linkedin,facebook,substack_note,pinterest | file true | thumb true
