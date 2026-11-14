@@ -1,0 +1,58 @@
+MISSION 62 RUN, 2026-11-14 03:19 UTC
+VOICE OK r48_turing gemini-3.8-flash-tts 2234908 bytes
+VOICE OK r49_thinking_bill gemini-3.8-flash-tts 2198428 bytes
+VOICE OK r50_sundar gemini-3.8-flash-tts 1983388 bytes
+VOICE OK r51_vibe gemini-3.8-flash-tts 1745308 bytes
+total 7988
+drwxr-xr-x  2 runner runner    4096 Nov 14 03:20 .
+drwxrwxrwt 13 root   root      4096 Nov 14 03:19 ..
+-rw-r--r--  1 runner runner 2234908 Nov 14 03:19 r48_turing_vo.wav
+-rw-r--r--  1 runner runner 2198428 Nov 14 03:20 r49_thinking_bill_vo.wav
+-rw-r--r--  1 runner runner 1983388 Nov 14 03:20 r50_sundar_vo.wav
+-rw-r--r--  1 runner runner 1745308 Nov 14 03:20 r51_vibe_vo.wav
+SHOT thinking-top
+SHOT th_billed | Thinking has a cost: the tokens Claude spends reasoning are billed as output tokens, even when the thinking text isn’t returned to you, and they count toward ma
+SHOT th_omitted | You don’t always see this text, and what you see is never the raw chain of thought: the text in a thinking block is a summary of Claude’s reasoning. The display
+SHOT th_cant | Claude Fable 5.2, Claude Mythos 5.2, Claude Fable 5.1, Claude Mythos 5.1, Claude Fable 5, Claude Mythos 5, Claude Opus 5.5, and Claude Mythos Preview reject thi
+SHOT extthink-top
+SHOT th_medium | effort: "high" is the default on Claude Sonnet 4.6, so omitting it here produces identical behavior; it appears only to show where the depth control lives in ad
+SHOT th_usage | To track what a budget actually costs you, monitor the usage.output_tokens_details.thinking_tokens field in the response, which reports how many of the billed o
+SHOT pricing-top
+SHOT pr_opus | Claude Opus 5.5
+SHOT arxiv-top
+SHOT ax_title | Large Language Models Pass the Turing Test
+SHOT ax_73 | We evaluated 4 systems (ELIZA, GPT-4o, LLaMa-3.1-405B, and GPT-4.5) in two randomised, controlled, and pre-registered Turing tests on independent populations. P
+SHOT cmi-top
+MISS cm_open locator.scrollIntoViewIfNeeded: Timeout 8000ms exceeded.
+MISS cm_70 locator.scrollIntoViewIfNeeded: Timeout 8000ms exceeded.
+SHOT gq4-top
+SHOT g_seven | Third, our products and platforms put AI into the hands of billions of people around the world. We have seven products and platforms with over 2 billion users, 
+GOTO FAIL https://9to5google.com/2024/10/29/google-maps-2-billion/ page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://9to5google.com/2024/10/29/google-maps-2-billion/", waiting until "networkidle"
+
+SHOT bbcvibe-top
+SHOT v_title | 'Vibe coding' named word of the year by Collins Dictionary
+SHOT v_coined | The term was coined in February by OpenAI co-founder Andrej Karpathy, who came up with the name to represent how AI can let some programmers "forget that the co
+UPLOADED arxiv-top.png
+UPLOADED ax_73.png
+UPLOADED ax_title.png
+UPLOADED bbcvibe-top.png
+UPLOADED cmi-top.png
+UPLOADED extthink-top.png
+UPLOADED g_seven.png
+UPLOADED gq4-top.png
+UPLOADED pr_opus.png
+UPLOADED pricing-top.png
+UPLOADED r48_turing_vo.wav
+UPLOADED r49_thinking_bill_vo.wav
+UPLOADED r50_sundar_vo.wav
+UPLOADED r51_vibe_vo.wav
+UPLOADED th_billed.png
+UPLOADED th_cant.png
+UPLOADED th_medium.png
+UPLOADED th_omitted.png
+UPLOADED th_usage.png
+UPLOADED thinking-top.png
+UPLOADED v_coined.png
+UPLOADED v_title.png
