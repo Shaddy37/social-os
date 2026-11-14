@@ -1,6 +1,10 @@
 {"pages": [
- {"name": "interactive", "url": "https://code.claude.com/docs/en/interactive-mode", "needles": [["d_shifttab", "Shift\\+Tab"], ["d_bang", "Bash mode"], ["d_esc", "(Esc|Escape).{0,40}(stop|interrupt|cancel)"], ["d_at", "@.{0,30}(file|path|mention)"]]},
- {"name": "slash", "url": "https://code.claude.com/docs/en/slash-commands", "needles": [["d_init", "^/init"], ["d_compact", "^/compact"]]},
- {"name": "cli", "url": "https://code.claude.com/docs/en/cli-reference", "needles": [["d_continue", "claude -c"], ["d_continue2", "--continue"]]},
- {"name": "memory", "url": "https://code.claude.com/docs/en/memory", "needles": [["d_initmem", "/init"]]}
+ {"name": "thinking", "url": "https://platform.claude.com/docs/en/build-with-claude/thinking", "needles": [["th_billed", "billed as output tokens, even when"], ["th_omitted", "the default on many models"], ["th_cant", "can.t be turned off on these models"]]},
+ {"name": "extthink", "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking", "needles": [["th_medium", "Haiku 5.5 default to"], ["th_usage", "thinking_tokens"]]},
+ {"name": "pricing", "url": "https://platform.claude.com/docs/en/about-claude/pricing", "needles": [["pr_opus", "^Claude Opus 5\\.5$"]]},
+ {"name": "arxiv", "url": "https://arxiv.org/abs/2503.23674", "needles": [["ax_title", "Large Language Models Pass the Turing Test"], ["ax_73", "judged to be the human 73%"]]},
+ {"name": "cmi", "url": "https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence", "needles": [["cm_open", "I propose to consider the question"], ["cm_70", "70 per cent"]]},
+ {"name": "gq4", "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2024/", "needles": [["g_seven", "seven products and platforms with over 2 billion users"]]},
+ {"name": "gmaps", "url": "https://9to5google.com/2024/10/29/google-maps-2-billion/", "needles": [["g_list", "Search, Gmail, Android, Chrome, Play Store"]]},
+ {"name": "bbcvibe", "url": "https://www.bbc.com/news/articles/cpd2y053nleo", "needles": [["v_title", "named word of the year by Collins"], ["v_coined", "coined in February by OpenAI co-founder"]]}
 ]}
