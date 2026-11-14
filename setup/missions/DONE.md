@@ -69,3 +69,4 @@ fb32 · 2026-11-10 · Plain X versions of the 5 memes (render --bare, library/x/
 63 · 2026-11-14 · FB x-cards Gemini + LI GIF v2 with captions
 64 · 2026-11-14 · LinkedIn GIF captions on every tab
 65 · 2026-11-14 · reels 48-51, four new styles, on the board
+65 · 2026-11-14 · Substack guide (kinetic-reels) on the board
