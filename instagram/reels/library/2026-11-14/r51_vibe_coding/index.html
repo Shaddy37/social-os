@@ -1,0 +1,173 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../lib/fonts.css"><script src="../lib/lib.js"></script><script src="../lib/map.js"></script>
+<style>
+body{background:#fff}
+#card{position:absolute;left:0;top:0;width:720px;height:1280px;transform:scale(1.5);transform-origin:0 0;overflow:hidden;background:#fff}
+.sc{position:absolute;inset:0;overflow:hidden;background:#fff}
+.h{position:absolute;font:900 92px/.95 IT,sans-serif;letter-spacing:-3.5px;color:#111;white-space:nowrap}
+.gbox{background:linear-gradient(135deg,#6D28D9,#C026D3 55%,#EA580C)}
+.gtxt{background:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.body{position:absolute;font:500 25px/1.32 DM;color:#222}
+.ol{color:transparent;-webkit-text-stroke:3px #111}
+.mono{position:absolute;font:600 17px JB;letter-spacing:3px;color:#555}
+.eyeS{position:absolute;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 38% 30%,#fff 0,#f6f4f1 32%,#e2ded9 60%,#b5b0ac 85%,#8e8986 100%);box-shadow:0 20px 30px rgba(0,0,0,.18)}
+.eyeS .ir{position:absolute;border-radius:50%;background:repeating-conic-gradient(rgba(255,255,255,.1) 0 2deg,rgba(0,0,0,.14) 2deg 5deg),radial-gradient(circle,#0b0710 0 22%,#4a1a80 28%,#6D28D9 40%,#C026D3 60%,#EA580C 82%,#140a14 100%)}
+.eyeS .hl{position:absolute;border-radius:50%;background:radial-gradient(ellipse,rgba(255,255,255,.95),transparent 70%)}
+.code{position:absolute;background:#111;color:#f1f1f1;font:500 22px/1.65 JB;border-radius:6px;padding:24px 26px;box-shadow:0 20px 40px rgba(0,0,0,.25);white-space:pre}
+.step{position:absolute;left:40px;right:40px}
+.step .n{font:900 30px JB;color:#C026D3;letter-spacing:2px}.step .t{font:900 64px/1 IT;letter-spacing:-2.5px;color:#111;margin-top:6px}
+.wm{color:#222}
+</style></head><body>
+<div id="card">
+ <div class="sc" id="s1">
+  <div class="mono" id="s1k" style="left:40px;top:40px">ISSUE 01 · AI · CODING</div>
+  <div class="h" id="s1a" style="left:40px;top:80px;font-size:120px">Two words</div>
+  <div class="h" id="s1b" style="right:40px;top:200px;font-size:80px">just <span class="gbox" style="color:#fff;padding:0 14px 6px;display:inline-block" id="s1n">changed</span> the</div>
+  <div class="gbox" id="s1blk" style="position:absolute;left:0;top:330px;width:340px;height:440px"><div id="s1g" style="position:absolute;left:0;right:0;top:120px;text-align:center;font:900 170px/1 JB;color:#fff">{ }</div></div>
+  <div class="h" id="s1v" style="left:520px;top:310px;writing-mode:vertical-rl;font-size:150px;letter-spacing:-2px">HISTORY</div>
+  <div class="h" id="s1c" style="left:40px;top:820px;font-size:118px">of <span class="gtxt" style="padding-bottom:10px;display:inline-block">coding.</span></div>
+  <div id="s1l" style="position:absolute;left:40px;top:1010px;height:3px;background:#111;width:420px;transform-origin:0 50%"></div><div id="s1d" style="position:absolute;left:452px;top:1002px;width:19px;height:19px;border-radius:50%;background:#111"></div>
+  <div class="body" id="s1t" style="left:40px;top:1050px;width:520px">Not a new language. Not a new tool. A new way to make software.</div>
+ </div>
+ <div class="sc" id="s2">
+  <div class="h gtxt" id="s2a" style="left:0;right:0;text-align:center;top:120px;font-size:210px;padding-bottom:16px">vibe</div>
+  <div class="gbox" id="s2c" style="position:absolute;left:100px;top:400px;width:520px;height:520px;border-radius:50%"></div>
+  <img id="s2t" src="thinker_cut.png" style="position:absolute;left:145px;top:360px;width:430px;filter:grayscale(1) contrast(1.15) brightness(1.08) drop-shadow(0 20px 20px rgba(0,0,0,.25))">
+  <div class="h ol" id="s2o" style="left:0;right:0;text-align:center;top:950px;font-size:170px;letter-spacing:-2px">CODING</div>
+ </div>
+ <div class="sc" id="s3">
+  <div class="h" id="s3a" style="left:40px;top:70px;font-size:120px;letter-spacing:-5px">FEB</div>
+  <div class="h gtxt" id="s3b" style="left:40px;top:180px;font-size:120px;letter-spacing:-5px;padding-bottom:10px">2025</div>
+  <div class="gbox" id="s3blk" style="position:absolute;left:420px;top:330px;width:300px;height:420px"></div>
+  <div id="s3ph" style="position:absolute;left:360px;top:300px;width:310px;height:400px;overflow:hidden;box-shadow:0 30px 50px rgba(0,0,0,.25)"><img src="karpathy.png" style="width:100%;height:100%;object-fit:cover;object-position:50% 12%;filter:grayscale(1) contrast(1.1)"></div>
+  <div class="mono" id="s3k" style="left:40px;top:360px;width:230px;line-height:1.6">ANDREJ<br>KARPATHY<br>OPENAI CO-FOUNDER</div>
+  <div class="h" id="s3c" style="left:40px;top:760px;font-size:86px">gave it a</div>
+  <div class="h gtxt" id="s3d" style="left:30px;top:850px;font-size:220px;letter-spacing:-9px;padding-bottom:16px">NAME.</div>
+ </div>
+ <div class="sc" id="s4">
+  <div class="mono" id="s4k" style="left:40px;top:60px">HOW IT WORKS</div>
+  <div class="step" id="st1" style="top:110px"><div class="n">01</div><div class="t">You describe it.</div></div>
+  <div class="step" id="st2" style="top:270px"><div class="n">02</div><div class="t">The AI <span class="gtxt">writes it.</span></div></div>
+  <div class="gbox" id="s4s" style="position:absolute;left:0;top:450px;width:720px;height:330px"></div>
+  <div class="code" id="s4c" style="left:60px;top:480px;width:600px;height:270px"></div>
+  <div class="step" id="st3" style="top:830px"><div class="n">03</div><div class="t">You forget the code<br>even exists.</div></div>
+  <div class="body" id="s4q" style="left:40px;top:1060px;width:560px;font-style:italic;font-family:IS;font-size:30px">“forget that the code even exists”<br><span style="font:600 16px JB;letter-spacing:3px;font-style:normal;color:#666">ANDREJ KARPATHY, FEB 2025</span></div>
+ </div>
+ <div class="sc" id="s5">
+  <div class="mono" id="s5k" style="left:40px;top:60px">COLLINS DICTIONARY · NOV 2025</div>
+  <div class="h" id="s5a" style="left:40px;top:120px;font-size:120px">vibe coding</div>
+  <div class="body" id="s5n" style="left:44px;top:250px;font-family:IS;font-style:italic;font-size:36px;color:#666">noun</div>
+  <div id="s5r" style="position:absolute;left:40px;top:310px;height:3px;width:640px;background:#111;transform-origin:0 50%"></div>
+  <div class="body" id="s5d" style="left:40px;top:340px;width:620px;font-size:34px;line-height:1.35">the use of artificial intelligence prompted by natural language to assist with the writing of computer code</div>
+  <div class="gbox" id="s5w" style="position:absolute;left:40px;top:600px;width:640px;height:300px;color:#fff"><div style="position:absolute;left:34px;top:34px;font:600 22px JB;letter-spacing:4px">COLLINS</div><div style="position:absolute;left:34px;top:80px;font:900 92px/.95 IT;letter-spacing:-3px">WORD OF<br>THE YEAR</div><div style="position:absolute;right:34px;top:26px;font:900 54px IT">2025</div></div>
+  <div id="s5b" style="position:absolute;left:40px;top:950px;width:640px;box-shadow:0 14px 30px rgba(0,0,0,.15)"><img src="bbc.png" style="width:100%;display:block"><div class="mono" style="position:relative;padding:10px 12px;font-size:14px;background:#fafafa">BBC NEWS · 6 NOVEMBER 2025</div></div>
+ </div>
+ <div class="sc" id="s6">
+  <div class="gbox" id="s6s" style="position:absolute;left:250px;top:0;width:220px;height:700px"></div>
+  <div class="code" id="s6k" style="left:60px;top:250px;width:600px">// the old way: type every line
+for (let line = 1; line &lt; 10000; line++) {
+  type(line);
+}</div>
+  <svg style="position:absolute;left:0;top:0;width:720px;height:1280px"><line id="s6x" x1="40" y1="460" x2="680" y2="260" stroke="#EA580C" stroke-width="12" stroke-linecap="round"/></svg>
+  <svg id="s6c" viewBox="0 0 440 470" style="position:absolute;left:440px;top:540px;width:250px;height:267px"><g fill="none" stroke="#111" stroke-width="9" stroke-linecap="round"><path d="M90,120 A70,70 0 0 1 190,60"/><path d="M250,60 A70,70 0 0 1 350,120"/><circle cx="220" cy="260" r="170" fill="#fff"/><path d="M110,410 L80,450 M330,410 L360,450"/></g><line id="hh" x1="220" y1="260" x2="220" y2="170" stroke="#111" stroke-width="12" stroke-linecap="round"/><line id="mh" x1="220" y1="260" x2="220" y2="130" stroke="#C026D3" stroke-width="8" stroke-linecap="round"/><circle cx="220" cy="260" r="12" fill="#111"/></svg>
+  <div class="h" id="s6a" style="left:40px;top:830px;font-size:104px">the old way</div>
+  <div class="h gtxt" id="s6b" style="left:40px;top:950px;font-size:98px;padding-bottom:10px">is fading fast.</div>
+ </div>
+ <div class="sc" id="s7">
+  <div class="h" id="s7a" style="left:0;right:0;text-align:center;top:170px;font-size:68px;letter-spacing:-2px">your idea is the</div>
+  <div class="h gtxt" id="s7b" style="left:0;right:0;text-align:center;top:255px;font-size:94px;letter-spacing:-4px;padding-bottom:8px">MASTERPIECE</div>
+  <div class="gbox" id="s7sh" style="position:absolute;left:225px;top:455px;width:330px;height:440px"></div>
+  <img id="s7m" src="monalisa.jpg" style="position:absolute;left:195px;top:425px;width:330px;height:440px;object-fit:cover;object-position:50% 30%">
+  <svg id="s7sp" viewBox="0 0 330 440" style="position:absolute;left:195px;top:425px;width:330px;height:440px"><path id="spi" fill="none" stroke="#fff" stroke-width="3" opacity=".9"/></svg>
+  <div class="h" id="s7c" style="left:0;right:0;text-align:center;top:960px;font-size:76px;letter-spacing:-2px">now.</div>
+ </div>
+ <div class="sc" id="s8">
+  <div class="eyeS" id="e1" style="left:-40px;top:30px;width:260px;height:260px"><div class="ir"></div><div class="hl"></div></div>
+  <div class="eyeS" id="e2" style="left:560px;top:250px;width:130px;height:130px"><div class="ir"></div><div class="hl"></div></div>
+  <div class="eyeS" id="e3" style="left:430px;top:960px;width:300px;height:300px"><div class="ir"></div><div class="hl"></div></div>
+  <div class="h" id="s8a" style="left:250px;top:430px;font-size:70px;letter-spacing:-2px">here's the</div>
+  <div class="h gtxt" id="s8a2" style="left:250px;top:505px;font-size:120px;letter-spacing:-5px;padding-bottom:8px">catch:</div>
+  <div class="h" id="s8b" style="left:40px;top:680px;font-size:96px;letter-spacing:-4px">vibes don't</div>
+  <div class="h" id="s8c" style="left:40px;top:790px;font-size:86px;letter-spacing:-4px">check <span class="gbox" style="color:#fff;padding:0 14px 8px;display:inline-block">the code.</span></div>
+ </div>
+ <div class="sc" id="s9">
+  <div class="h gtxt" id="s9a" style="left:0;right:0;text-align:center;top:330px;font-size:330px;letter-spacing:-14px;padding-bottom:20px">YOU</div>
+  <div class="h" id="s9b" style="left:0;right:0;text-align:center;top:690px;font-size:120px;letter-spacing:-5px">still do.</div>
+ </div>
+ <div class="sc" id="s10">
+  <div class="mono" style="left:40px;top:70px" id="s10k">BEFORE YOU SHIP</div>
+  <div class="h" id="s10a" style="left:40px;top:120px;font-size:100px;letter-spacing:-4px">read every</div>
+  <div class="h gtxt" id="s10b" style="left:40px;top:225px;font-size:130px;letter-spacing:-5px;padding-bottom:10px">change.</div>
+  <div id="s10d" style="position:absolute;left:40px;top:470px;width:640px;border:3px solid #111;background:#fff;box-shadow:12px 12px 0 #111">
+   <div style="font:700 20px JB;padding:14px 18px;border-bottom:3px solid #111;letter-spacing:1px">src/cart.js</div>
+   <div id="dm" style="font:500 21px/1.5 JB;padding:12px 18px;color:#777;text-decoration:line-through">− const total = price * qty;</div>
+   <div id="dp" style="font:600 21px/1.5 JB;padding:12px 18px;color:#fff" class="gbox">+ const total = price * qty - discount;</div>
+   <div style="font:700 24px DM;padding:18px;display:flex;align-items:center;gap:14px"><span id="cb" style="width:38px;height:38px;border:3px solid #111;display:inline-flex;align-items:center;justify-content:center;font:900 28px IT;color:#fff">✓</span>I read this change</div>
+  </div>
+  <div class="body" id="s10t" style="left:40px;top:850px;width:620px;font-size:30px">If you can't explain the change, don't ship it.</div>
+ </div>
+ <div class="sc" id="s11">
+  <div id="av" style="position:absolute;left:210px;top:240px;width:300px;height:300px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 10px #ececee,0 20px 40px rgba(0,0,0,.15)"><img src="face.png" style="width:100%;height:100%;object-fit:cover"></div>
+  <div class="h" id="z1" style="left:0;right:0;text-align:center;top:620px;font-size:46px;letter-spacing:-2px">Send this to the friend who</div>
+  <div class="h gtxt" id="z2" style="left:0;right:0;text-align:center;top:700px;font-size:82px;letter-spacing:-3px;padding-bottom:10px">still thinks coding</div>
+  <div class="h gtxt" id="z3" style="left:0;right:0;text-align:center;top:790px;font-size:82px;letter-spacing:-3px;padding-bottom:10px">means typing.</div>
+  <div class="h" id="z4" style="left:0;right:0;text-align:center;top:940px;font-size:46px;letter-spacing:-1px">@shadabdoai</div>
+ </div>
+</div>
+<div class="wm" id="wm">@shadabdoai</div>
+<script>
+(function(){let d='';const cx=205,cy=255,b=0.3063;const N=300;for(let i=0;i<=N;i++){const th=i/N*4.2*Math.PI;const r=4*Math.exp(b*th);d+=(i?'L':'M')+(cx+r*Math.cos(-th)).toFixed(1)+','+(cy+r*Math.sin(-th)).toFixed(1);}$('#spi').setAttribute('d',d);const L=$('#spi').getTotalLength();$('#spi').style.strokeDasharray=L;$('#spi').dataset.L=L;})();
+const CODE='const app = build("meal planner");\napp.addPage("this week");\napp.addLogin("google");\napp.ship();';
+const ON=[0,4.44,5.86,9.87,15.19,18.86,22.87,25.48,29.41,30.72,33.20,99];
+const W={};['#s1t','#s5d','#s7a','#s8a','#s10t','#z1'].forEach(k=>W[k]=split(k));
+function pp(id,lt,a,d=.28,dy=40,e=E.out3){const p=P(lt,a,a+d,e);S(id,{opacity:clamp(p*1.5),transform:`translateY(${(1-p)*dy}px)`});return p;}
+function eye(id,t,ph){const e=$(id);const W_=e.offsetWidth;const ir=e.querySelector('.ir'),hl=e.querySelector('.hl');const r=W_*.22;const ax=Math.sin(t*1.7+ph)*0.55,ay=Math.cos(t*1.3+ph)*0.35;
+ S(ir,{width:2*r+'px',height:2*r+'px',left:(W_/2-r+ax*W_*.28)+'px',top:(W_/2-r+ay*W_*.25)+'px',transform:`scaleX(${1-Math.abs(ax)*.35})`});S(hl,{width:W_*.25+'px',height:W_*.18+'px',left:W_*.25+'px',top:W_*.18+'px'});}
+window.seek=function(t){
+ for(let i=0;i<11;i++){const id='#s'+(i+1);const st=ON[i],en=ON[i+1];const pin=i===0?1:P(t,st-.14,st+.16,E.ioexpo);const pout=P(t,en-.14,en+.16,E.ioexpo);
+  S(id,{display:(t>=st-.14&&t<en+.16)?'block':'none',transform:`translateY(${(1-pin)*100-pout*100}%)`,zIndex:i});}
+ let lt;
+ // S1 (frame 0 already moving)
+ lt=t;S('#s1k',{opacity:P(lt,-.2,.1)});pp('#s1a',lt,-.25,.35,60);pp('#s1b',lt,1.25,.3);const nn=P(lt,1.55,1.8,E.back);S('#s1n',{transform:`scale(${.3+.7*nn})`,opacity:clamp(nn*2)});
+ const bk=P(lt,-.2,.35,E.ioexpo);S('#s1blk',{clipPath:`inset(${(1-bk)*100}% 0 0 0)`});S('#s1g',{transform:`scale(${.6+.4*P(lt,.1,.6,E.back2)+.05*Math.sin(lt*3)})`});
+ const vv=P(lt,2.0,2.45,E.ioexpo);S('#s1v',{clipPath:`inset(0 0 ${(1-vv)*100}% 0)`,transform:`translateY(${(1-vv)*-80}px)`});
+ pp('#s1c',lt,2.6,.3,50);S('#s1l',{transform:`scaleX(${P(lt,2.9,3.4,E.ioexpo)})`});S('#s1d',{transform:`translateX(${(P(lt,2.9,3.4,E.ioexpo)-1)*420}px)`,opacity:P(lt,2.9,2.95)});pop(W['#s1t'],lt,3.0,.03,.25,14,4);
+ // S2
+ lt=t-ON[1];const a2=P(lt,-.05,.3,E.back);S('#s2a',{transform:`scale(${.5+.5*a2})`,opacity:clamp(a2*2)});const c2=P(lt,0,.4,E.back2);S('#s2c',{transform:`scale(${c2})`});
+ const th=P(lt,.1,.5,E.out5);S('#s2t',{transform:`translateY(${(1-th)*300}px)`,opacity:clamp(th*2)});const o2=P(lt,.3,.75,E.ioexpo);S('#s2o',{letterSpacing:`${lerp(40,-2,o2)}px`,opacity:o2});
+ // S3
+ lt=t-ON[2];pp('#s3a',lt,-.05,.28,60);pp('#s3b',lt,.35,.3,60);const bl=P(lt,.1,.5,E.ioexpo);S('#s3blk',{clipPath:`inset(0 0 ${(1-bl)*100}% 0)`});
+ const ph=P(lt,1.75,2.2,E.out5);S('#s3ph',{transform:`translateX(${(1-ph)*500}px) rotate(${(1-ph)*6}deg)`});pp('#s3k',lt,2.0,.3,20);
+ pp('#s3c',lt,2.6,.28,30);const nm=P(lt,3.25,3.6,E.back);S('#s3d',{transform:`scale(${.4+.6*nm})`,opacity:clamp(nm*2),transformOrigin:'0 50%'});
+ // S4
+ lt=t-ON[3];S('#s4k',{opacity:P(lt,-.1,.2)});pp('#st1',lt,0,.3,40);pp('#st2',lt,1.2,.3,40);const s4s=P(lt,1.2,1.55,E.ioexpo);S('#s4s',{clipPath:`inset(0 ${(1-s4s)*100}% 0 0)`});
+ pp('#s4c',lt,1.3,.3,30);const ty=Math.floor(CODE.length*P(lt,1.4,2.6));const ghost=P(lt,3.0,3.8);$('#s4c').textContent=CODE.slice(0,ty);S('#s4c',{filter:ghost>0?`blur(${ghost*7}px)`:'none',opacity:lt<1.3?0:1-ghost*.75});
+ pp('#st3',lt,2.81,.3,40);pp('#s4q',lt,3.6,.35,20);
+ // S5
+ lt=t-ON[4];S('#s5k',{opacity:P(lt,-.1,.2)});pp('#s5a',lt,-.05,.3,50);pp('#s5n',lt,.25,.25,10);S('#s5r',{transform:`scaleX(${P(lt,.2,.6,E.ioexpo)})`});pop(W['#s5d'],lt,.45,.025,.22,12,4);
+ const sw=P(lt,1.75,2.15,E.back);S('#s5w',{transform:`rotate(${-3+(1-sw)*-10}deg) scale(${.4+.6*sw})`,opacity:clamp(sw*2)});pp('#s5b',lt,2.4,.35,60);
+ // S6
+ lt=t-ON[5];const ss=P(lt,-.1,.25,E.ioexpo);S('#s6s',{clipPath:`inset(0 0 ${(1-ss)*100}% 0)`});pp('#s6k',lt,0,.3,50);
+ const sx=P(lt,.85,1.15,E.ioexpo);$('#s6x').setAttribute('x2',40+640*sx);$('#s6x').setAttribute('y2',460-200*sx);$('#s6x').style.opacity=sx>0.03?1:0;
+ pp('#s6a',lt,.05,.28,40);const gb=P(lt,2.4,2.75,E.back);S('#s6b',{transform:`scale(${.5+.5*gb})`,opacity:clamp(gb*2),transformOrigin:'0 50%'});
+ const ck=P(lt,1.4,1.8,E.back2);S('#s6c',{transform:`scale(${ck}) rotate(${Math.sin(lt*40)*3*(lt>1.6&&lt<3?1:0)}deg)`});$('#mh').setAttribute('transform',`rotate(${lt*720} 220 260)`);$('#hh').setAttribute('transform',`rotate(${lt*60+60} 220 260)`);
+ // S7
+ lt=t-ON[6];pop(W['#s7a'],lt,-.05,.06,.25);const mp=P(lt,.6,1.0,E.out3);S('#s7b',{opacity:.2+.8*mp,transform:`translateY(${(1-mp)*30}px)`,letterSpacing:`${lerp(12,-4,mp)}px`});
+ const ml=P(lt,0,.4,E.back2);S('#s7m',{transform:`scale(${.6+.4*ml})`,opacity:clamp(ml*2)});S('#s7sh',{transform:`translate(${(1-P(lt,.25,.6,E.out3))*-30}px,${(1-P(lt,.25,.6,E.out3))*-30}px)`,opacity:P(lt,.25,.5)});S('#s7sp',{opacity:ml});
+ const sp=$('#spi');sp.style.strokeDashoffset=sp.dataset.L*(1-P(lt,.4,1.6,E.inout));pp('#s7c',lt,1.55,.28,30);
+ // S8
+ lt=t-ON[7];['#e1','#e2','#e3'].forEach((e,i)=>{const p=P(lt,-.05+i*.1,.35+i*.1,E.back2);S(e,{transform:`scale(${p}) translateY(${Math.sin(t*2+i)*8}px)`});eye(e,t,i*2);});
+ pop(W['#s8a'],lt,0,.06,.25);const ca=P(lt,.45,.8,E.back);S('#s8a2',{transform:`scale(${.4+.6*ca})`,opacity:clamp(ca*2),transformOrigin:'0 50%'});
+ pp('#s8b',lt,1.58,.28,50);const cc=P(lt,2.3,2.65,E.back);S('#s8c',{transform:`scale(${.5+.5*cc})`,opacity:clamp(cc*2),transformOrigin:'0 50%'});
+ // S9
+ lt=t-ON[8];const y9=P(lt,-.1,.25,E.back);S('#s9a',{transform:`scale(${2.2-1.2*y9})`,opacity:clamp(y9*2)});const sh=lt>.15&&lt<.5?Math.sin(lt*90)*8*(1-(lt-.15)/.35):0;S('#s9a',{marginLeft:sh+'px'});pp('#s9b',lt,.25,.25,40);
+ // S10
+ lt=t-ON[9];S('#s10k',{opacity:P(lt,-.1,.2)});pp('#s10a',lt,-.05,.28,40);const ch=P(lt,.45,.8,E.back);S('#s10b',{transform:`scale(${.5+.5*ch})`,opacity:clamp(ch*2),transformOrigin:'0 50%'});
+ const dd=P(lt,.2,.55,E.back2);S('#s10d',{transform:`translateY(${(1-dd)*200}px)`,opacity:clamp(dd*2)});S('#dm',{opacity:P(lt,.5,.7)});S('#dp',{clipPath:`inset(0 ${(1-P(lt,.8,1.2,E.ioexpo))*100}% 0 0)`});
+ const tk=P(lt,1.45,1.6,E.back);S('#cb',{background:tk>0?'linear-gradient(135deg,#6D28D9,#C026D3,#EA580C)':'#fff',color:tk>0?'#fff':'transparent',transform:`scale(${1+.4*Math.sin(Math.PI*clamp(tk))})`});pop(W['#s10t'],lt,1.6,.04,.25,12,4);
+ // S11
+ lt=t-ON[10];const av=P(lt,-.05,.35,E.back2);S('#av',{transform:`scale(${av})`});pop(W['#z1'],lt,0,.05,.25);pp('#z2',lt,.85,.3,30);pp('#z3',lt,1.5,.3,30);pp('#z4',lt,2.3,.3,20);
+ S('#wm',{opacity:t>33.1?0:.55});
+};
+useMap([[0.0, 0.12], [0.36, 0.48], [0.42, 0.58], [3.4, 3.56], [3.46, 4.32], [4.34, 5.2], [4.4, 5.74], [6.29, 7.63], [8.38, 9.72], [8.41, 9.75], [9.53, 10.87], [9.59, 10.96], [11.2, 12.57], [13.36, 14.73], [13.42, 15.07], [16.73, 18.38], [16.79, 18.74], [17.56, 19.51], [17.62, 19.59], [20.77, 22.74], [20.78, 22.75], [22.87, 24.84], [22.93, 25.36], [23.45, 25.88], [24.26, 26.69], [24.32, 26.94], [25.96, 28.58], [26.02, 28.92], [26.3, 29.2], [26.36, 29.29], [27.11, 30.04], [27.17, 30.6], [29.14, 32.57], [29.37, 32.8], [29.43, 33.07], [32.29, 35.93]]);
+boot();
+</script></body></html>

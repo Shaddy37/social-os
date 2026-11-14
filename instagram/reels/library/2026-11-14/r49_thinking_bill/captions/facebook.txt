@@ -1,0 +1,8 @@
+You're paying for words Claude never shows you.
+⠀
+On the Claude API, Opus 5.5 output costs $20 per million tokens, 5x the input price. Its thinking counts as output too, even when it's hidden from you (that's straight from Anthropic's docs).
+⠀
+Easy fix: set effort to low for simple jobs, and check the thinking tokens in your usage.
+⠀
+Send this to the dev who never opens the usage tab.
+More: https://shadabdoai.substack.com

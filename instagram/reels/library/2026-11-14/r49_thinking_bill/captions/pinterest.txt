@@ -1,0 +1,3 @@
+Title: Claude API Cost: Hidden Thinking Tokens Are Billed as Output
+Description: Claude Opus 5.5 costs $4 in and $20 out per million tokens, and its hidden thinking is billed as output. How to cut the bill: set effort to low for easy jobs, track thinking_tokens, use the Batch API for 50% off.
+Link: https://shadabdoai.substack.com

@@ -1,0 +1,16 @@
+@font-face{font-family:IT;src:url(/opt/sd-google-fonts/intertight/InterTight[wght].ttf);font-weight:100 900}
+@font-face{font-family:IT;src:url(/opt/sd-google-fonts/intertight/InterTight-Italic[wght].ttf);font-weight:100 900;font-style:italic}
+@font-face{font-family:DM;src:url(/opt/sd-google-fonts/dmsans/DMSans[opsz,wght].ttf);font-weight:100 900}
+@font-face{font-family:SG;src:url(/opt/sd-google-fonts/spacegrotesk/SpaceGrotesk[wght].ttf);font-weight:300 700}
+@font-face{font-family:JB;src:url(/opt/sd-google-fonts/jetbrainsmono/JetBrainsMono[wght].ttf);font-weight:100 800}
+@font-face{font-family:IS;src:url(/opt/sd-google-fonts/instrumentserif/InstrumentSerif-Regular.ttf)}
+@font-face{font-family:IS;src:url(/opt/sd-google-fonts/instrumentserif/InstrumentSerif-Italic.ttf);font-style:italic}
+@font-face{font-family:PF;src:url(/opt/sd-google-fonts/playfairdisplay/PlayfairDisplay[wght].ttf);font-weight:400 900}
+@font-face{font-family:PF;src:url(/opt/sd-google-fonts/playfairdisplay/PlayfairDisplay-Italic[wght].ttf);font-weight:400 900;font-style:italic}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{position:relative;font-family:DM,sans-serif;-webkit-font-smoothing:antialiased}
+.abs{position:absolute}
+.grad{background:linear-gradient(90deg,#6D28D9,#C026D3 52%,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.w{display:inline-block;will-change:transform}
+.wm{position:absolute;left:0;right:0;bottom:70px;text-align:center;font:600 26px JB,monospace;letter-spacing:2px;opacity:.55}

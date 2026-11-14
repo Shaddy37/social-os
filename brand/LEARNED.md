@@ -227,3 +227,10 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - Captions word by word, Inter Bold ~86 px centered at about 59% height; keywords in a serif bold italic.
 - One object in the upper middle per beat (emoji prop, logo tile, window card, real screenshot in a window), a new beat every 1 to 2 s, slide-up entrance with a slight overshoot, hard cuts, static camera.
 - Sound is foley matched to the action: clicks on buttons, coins, ticks on counters, whistle on drops, typing on terminals, soft whoosh per beat.
+
+## 2026-11-14 · four new reel styles + no dead air
+- Shadab, Nov 14: "there is too much silence and it feels boring". Every VO goes through instagram/reels/four-styles/engine/tighten.py: pauses cut to 0.30 s max (0.12 s padding each side). Build visuals in original VO time and remap with useMap(). Reels land at 33-42 s.
+- Person cutouts never end in a hard edge or crop the face: soft side and bottom fade, full head in frame, orbit and logos stay below the chin (Sundar "face half cut", Nov 14).
+- Puck (gemini-3.8-flash-tts) for EVERY reel, same voice across all styles.
+- Swiss style means the AFTER card only, full screen. The before/after frame was just a portfolio demo.
+- Four styles approved: Paper Halftone, Glass Fintech, Orbit Dial, Swiss Editorial (instagram/reels/four-styles/README.md).

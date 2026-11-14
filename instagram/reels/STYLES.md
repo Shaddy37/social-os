@@ -26,3 +26,6 @@ Rules
 2. Gold references: Kinetic = `library/2026-11-13/r47_kinetic/` (list) and `library/2026-11-10/harness_kinetic/` (explainer). Cream Cut = reel 45 v2 / reel 47 Cream. Highlight = reel 24. Classic = `library/2026-11-10/harness_explained_vo.py`. Meme = `library/2026-11-09/`.
 3. The same topic can exist in two styles. The one the owner approves is the one that ships.
 4. New style? It gets a name here, a gold file, and an owner yes before any agent uses it.
+
+## Nov 14 · four new styles (approved by Shadab)
+Paper Halftone, Glass Fintech, Orbit Dial, Swiss Editorial (after card only). Recipes, engine and gold reels: instagram/reels/four-styles/README.md, library/2026-11-14/r48-r51. Rotate them; never the same style two reels in a row.

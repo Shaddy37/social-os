@@ -1,0 +1,6 @@
+You pay for words Claude never shows you 👀
+⠀
+Thinking tokens are billed as output on the Claude API, even when they're hidden. Opus 5.5 output = $20 per million tokens. Fix: set effort to low for easy jobs and check thinking_tokens in your usage.
+⠀
+Send this to the dev who never opens the usage tab.
+#claudeai #anthropic #aicoding #llm

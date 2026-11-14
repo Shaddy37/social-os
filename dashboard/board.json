@@ -4079,6 +4079,278 @@
    },
    "alt": "Animated infographic titled How Opus 5.5 made this reel in one shot, by Shadab Shams. Ten numbered step cards (Brief, Facts, Script, Voice, Timing, Assets, Build, Check, Render, Skill) light up one by one around a phone playing the real gstack reel. Below the phone: final.mp4, 58 s out, Opus 5.5, 1 shot, and a dark block: Free skill and full guide, make reels like this with your agent, Claude Code, Codex, OpenCode, Comment SKILL.",
    "thumb": "assets/thumbs/li-2026-11-14-one-shot-reel.png"
+  },
+  {
+   "id": "2026-11-14-48-turing-test-73-percent",
+   "type": "reel",
+   "title": "48 Turing test 73 percent",
+   "made": "2026-11-14",
+   "note": "Paper Halftone, Puck VO, 41.5 s. Post: Sun Nov 15",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/7f442a62-7dd0-5b1a-bba8-97c3f395754e/48_turing_73_percent_paper_halftone.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/d81d88a1-b715-51c3-9553-fa7a72a3a81c/48_turing_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/a4ea7ad7-3147-52bb-9e27-7a0cf948ea83/48_turing_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Turing test passed: GPT-4.5 was picked as the human 73% of the time.\n⠀\nIn 1950, Alan Turing asked \"Can machines think?\" and turned it into the imitation game. A judge texts a person and a machine, then has to spot the machine.\nHe bet that within about 50 years, judges would get it right no more than 70% of the time after five minutes.\n⠀\nIn 2025, UC San Diego ran it for real (Jones and Bergen, arXiv 2503.23674). Five-minute chats. With a humanlike persona prompt, GPT-4.5 was judged to be the human 73% of the time, more often than the real humans. LLaMa-3.1 got 56%. ELIZA 23%. GPT-4o 21%.\n⠀\n75 years late. But Turing was right.\n⠀\nWould you have spotted it? Tell me in the comments.\nSend this to the friend who says they can always spot AI.\n⠀\nMore AI breakdowns: shadabdoai.substack.com\n⠀\n#turingtest #artificialintelligence #chatgpt #aiexplained"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "AI Passed the Turing Test: 73% Picked GPT-4.5 as the Human #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "In 1950, Alan Turing asked \"Can machines think?\" and designed the imitation game: a judge texts a person and a machine and has to spot the machine. He predicted that within about 50 years, judges would be right no more than 70% of the time after five minutes.\n\nIn 2025, UC San Diego researchers Cameron Jones and Benjamin Bergen ran a real three-party Turing test with five-minute chats. With a humanlike persona prompt, GPT-4.5 was judged to be the human 73% of the time, more often than the real human participants. LLaMa-3.1-405B: 56%. ELIZA: 23%. GPT-4o: 21%.\n\nSource: arXiv 2503.23674, \"Large Language Models Pass the Turing Test\" (also published in PNAS).\n\nMore AI breakdowns: https://shadabdoai.substack.com\n\n#turingtest #artificialintelligence #chatgpt #shorts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Turing test passed: people picked GPT-4.5 as the human 73% of the time 🤯\n⠀\nAlan Turing predicted this in 1950. UC San Diego tested it in 2025 with five-minute chats, and the AI beat the real humans.\n⠀\nSend this to the friend who says they can always spot AI.\n#turingtest #ai #chatgpt #aiexplained"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "73% of people picked the AI as the human.\n⠀\nAlan Turing called it in 1950. In 2025, UC San Diego ran his imitation game for real: five-minute text chats, a person and a machine, and a judge has to spot the machine. GPT-4.5 was picked as the human 73% of the time, more often than the actual humans.\n⠀\n75 years late, but Turing was right. Would you have spotted it?\n⠀\nSend this to the friend who says they can always spot AI.\nMore: https://shadabdoai.substack.com"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "AI Passed the Turing Test: GPT-4.5 Picked as Human 73% of the Time"
+     },
+     {
+      "label": "Description",
+      "text": "Alan Turing predicted it in 1950. A 2025 UC San Diego study ran five-minute chats and people picked GPT-4.5 as the human 73% of the time, more often than real humans. Turing test explained in 40 seconds."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "A paper-texture reel: a big gradient 73% above two halftone cards marked A and B, a HUMAN stamp on card B which flips to show a brain. Then a halftone photo of Alan Turing, a brain, an eyeball, a judge diagram, a 70% meter, a radar scene reading UC San Diego 2025, and a chalk bar chart: GPT-4.5 73% vs real humans 27%.",
+   "thumb": "assets/thumbs/2026-11-14-48-turing-test-73-percent.jpg",
+   "duration": 41.5,
+   "style": "Paper Halftone"
+  },
+  {
+   "id": "2026-11-14-49-claude-thinking-bill",
+   "type": "reel",
+   "title": "49 Claude thinking bill",
+   "made": "2026-11-14",
+   "note": "Glass Fintech, Puck VO, 41 s. Post: Sat Nov 14",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/f5d4b1d5-2bc3-5a04-a07e-7f05cce86465/49_claude_thinking_bill_glass_fintech.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/756df4c3-5704-524e-9fd6-bd236df94582/49_thinking_bill_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/5b064cb8-8f92-542c-93fa-79292479448a/49_thinking_bill_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude API thinking tokens are billed as output, even when you never see them.\n⠀\nClaude Opus 5.5 on the API: $4 per million input tokens, $20 per million output tokens. Output costs 5x more.\nBefore it answers, Claude thinks. Anthropic's docs: \"the tokens Claude spends reasoning are billed as output tokens, even when the thinking text isn't returned to you.\"\nOn Opus 5.5 the thinking is hidden by default (display: \"omitted\"), and thinking can't be turned off.\n⠀\nWhat you can do today:\n1. Set effort to low for easy jobs (Opus 5.5 starts at medium)\n2. Check usage.output_tokens_details.thinking_tokens in your responses\n3. Use the Batch API (50% off) when the job can wait\n⠀\nSend this to the dev who never opens the usage tab.\n⠀\nSources: Claude Platform Docs (Pricing, Thinking, Extended thinking)\nMore: shadabdoai.substack.com\n⠀\n#claudeai #anthropic #aicoding #llm #apicost"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Claude Bills You for Words You Never See (Thinking Tokens) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Claude Opus 5.5 on the API costs $4 per million input tokens and $20 per million output tokens. Before it answers, Claude thinks, and Anthropic's docs say those reasoning tokens are billed as output tokens even when the thinking text isn't returned to you. On Opus 5.5 the thinking display defaults to \"omitted\" and thinking can't be switched off.\n\nWhat to do: set effort to low for easy jobs (Opus 5.5 defaults to medium), watch usage.output_tokens_details.thinking_tokens, and use the Batch API (50% off) for jobs that can wait.\n\nSources: Claude Platform Docs, Pricing, Thinking and Extended thinking pages.\nMore: https://shadabdoai.substack.com\n\n#claudeai #anthropic #llm #shorts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "You pay for words Claude never shows you 👀\n⠀\nThinking tokens are billed as output on the Claude API, even when they're hidden. Opus 5.5 output = $20 per million tokens. Fix: set effort to low for easy jobs and check thinking_tokens in your usage.\n⠀\nSend this to the dev who never opens the usage tab.\n#claudeai #anthropic #aicoding #llm"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "You're paying for words Claude never shows you.\n⠀\nOn the Claude API, Opus 5.5 output costs $20 per million tokens, 5x the input price. Its thinking counts as output too, even when it's hidden from you (that's straight from Anthropic's docs).\n⠀\nEasy fix: set effort to low for simple jobs, and check the thinking tokens in your usage.\n⠀\nSend this to the dev who never opens the usage tab.\nMore: https://shadabdoai.substack.com"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude API Cost: Hidden Thinking Tokens Are Billed as Output"
+     },
+     {
+      "label": "Description",
+      "text": "Claude Opus 5.5 costs $4 in and $20 out per million tokens, and its hidden thinking is billed as output. How to cut the bill: set effort to low for easy jobs, track thinking_tokens, use the Batch API for 50% off."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "A dark glass-style reel: a frosted Claude response card with a hidden thinking section and price tags floating up, a real Claude docs screenshot with the line about thinking billed as output highlighted, glass pricing cards $4 input and $20 output, a cream bar chart showing 5x, a receipt with answer and thinking both at $0.02 per 1,000 tokens, a thinking toggle that can't be switched off, and an effort slider dragged from medium to low.",
+   "thumb": "assets/thumbs/2026-11-14-49-claude-thinking-bill.jpg",
+   "duration": 41,
+   "style": "Glass Fintech"
+  },
+  {
+   "id": "2026-11-14-50-sundar-pichai-7-products",
+   "type": "reel",
+   "title": "50 Sundar Pichai 7 products",
+   "made": "2026-11-14",
+   "note": "Orbit Dial, Puck VO, 36 s. Post: Sat Nov 14",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/aac5c0a8-2986-554e-a625-b79acdd34668/50_sundar_seven_products_orbit_dial_v2.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/a50ffc6c-9209-5c47-b6b9-b4e0cc77b71c/50_sundar_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/476a94d7-1e3a-532d-9216-e8b55c47f4e5/50_sundar_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Sundar Pichai runs 7 Google products with over 2 billion users each.\n⠀\nGoogle CEO since 2015. Alphabet CEO since 2019.\nThe seven: Search, YouTube, Android, Chrome, Gmail, Google Play Store and Google Maps (the latest to cross 2 billion, Oct 2024).\n⠀\nThe part most people miss: all seven use Gemini, Google's AI (Alphabet Q4 2024 earnings call). So one Gemini upgrade can reach billions of people. No download. No sign-up.\n⠀\nThat's the real AI race. Not the smartest model. The most doors.\n⠀\nSend this to the friend who thinks Google is just a search bar.\n⠀\nPhoto: Sundar Pichai, EU / Lukasz Kobus, CC BY 4.0\nMore: shadabdoai.substack.com\n⠀\n#sundarpichai #google #gemini #artificialintelligence"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Sundar Pichai Runs 7 Products With 2 Billion Users Each #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Sundar Pichai has led Google since 2015 and Alphabet since 2019. Google has seven products and platforms with over 2 billion users each: Search, YouTube, Android, Chrome, Gmail, Google Play Store and Google Maps, which crossed 2 billion in October 2024.\n\nOn the Alphabet Q4 2024 earnings call, Pichai said all seven are using Gemini. That means a single Gemini upgrade can reach billions of people with no download and no sign-up. The real AI race is distribution: not the smartest model, the most doors.\n\nSources: Alphabet Q3 and Q4 2024 earnings remarks (blog.google).\nPhoto: EU / Lukasz Kobus, CC BY 4.0.\nMore: https://shadabdoai.substack.com\n\n#sundarpichai #google #gemini #shorts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Sundar Pichai runs 7 products with 2B+ users EACH 🌍\n⠀\nSearch, YouTube, Android, Chrome, Gmail, Play Store, Maps. And all seven use Gemini. That's the real AI race: not the smartest model, the most doors.\n⠀\nSend this to the friend who thinks Google is just a search bar.\n#sundarpichai #google #gemini #ai"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Sundar Pichai isn't just Google's CEO. He runs seven products with over 2 billion users each: Search, YouTube, Android, Chrome, Gmail, the Play Store and Maps.\n⠀\nAnd all seven run on Gemini. So when Gemini gets an upgrade, billions of people get it with no download and no sign-up.\n⠀\nThat's the real AI race. Not the smartest model. The most doors.\n⠀\nSend this to the friend who thinks Google is just a search bar.\nMore: https://shadabdoai.substack.com"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Sundar Pichai Runs 7 Google Products With 2 Billion Users Each"
+     },
+     {
+      "label": "Description",
+      "text": "Search, YouTube, Android, Chrome, Gmail, Play Store and Maps all have 2B+ users, and all seven use Gemini. Why distribution, not the smartest model, decides the AI race."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "A light grey reel: SUNDAR PICHAI slides in with motion blur, his black-and-white photo rises over a city skyline with a gradient orbit of seven Google product logos. Then a metallic coin dial flips through Search, YouTube, Android, Chrome, Gmail, Play Store and Maps with 2B+ user chips, lands on the Gemini logo with gradient lines to every product, and ends on a struck-through search bar.",
+   "thumb": "assets/thumbs/2026-11-14-50-sundar-pichai-7-products.jpg",
+   "duration": 36.3,
+   "style": "Orbit Dial"
+  },
+  {
+   "id": "2026-11-14-51-vibe-coding",
+   "type": "reel",
+   "title": "51 Vibe coding",
+   "made": "2026-11-14",
+   "note": "Swiss Editorial (after card only), Puck VO, 34 s. Post: Sun Nov 15",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/c2361854-5c1b-5ee4-9975-9073e667d73d/51_vibe_coding_swiss.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/5f7ba22f-ef45-5c6e-8092-bd0b93d5bec9/51_vibe_coding_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/f5dda100-bccc-5532-97fa-89485b87ebda/51_vibe_coding_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Vibe coding: the two words that changed the history of coding.\n⠀\nIn February 2025, Andrej Karpathy (OpenAI co-founder) gave it a name. You describe the app, the AI writes the code, and you \"forget that the code even exists.\"\nBy November 2025, Collins Dictionary named vibe coding its Word of the Year. Their definition: \"the use of artificial intelligence prompted by natural language to assist with the writing of computer code.\"\n⠀\nThe old way, typing every line by hand, is fading fast. Your idea is the masterpiece now.\n⠀\nThe catch: vibes don't check the code. You still do. Read every change before you ship it.\n⠀\nSend this to the friend who still thinks coding means typing.\n⠀\nSources: Collins Dictionary, BBC News (Nov 6, 2025)\nMore: shadabdoai.substack.com\n⠀\n#vibecoding #aicoding #karpathy #coding #artificialintelligence"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Vibe Coding Explained: The Word That Changed Coding #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Vibe coding was named by Andrej Karpathy, OpenAI co-founder, in February 2025: you describe the app, the AI writes the code, and you \"forget that the code even exists\". In November 2025 Collins Dictionary made vibe coding its Word of the Year, defining it as \"the use of artificial intelligence prompted by natural language to assist with the writing of computer code\".\n\nThe catch: vibes don't check the code. You still do. Read every change before you ship it.\n\nSources: Collins Dictionary, BBC News (6 November 2025).\nMore: https://shadabdoai.substack.com\n\n#vibecoding #aicoding #shorts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Vibe coding changed coding forever ✨\n⠀\nKarpathy named it in Feb 2025. Collins made it Word of the Year. You describe it, AI writes it. The catch: vibes don't check the code. You still do.\n⠀\nSend this to the friend who still thinks coding means typing.\n#vibecoding #aicoding #coding #ai"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Two words just changed the history of coding: vibe coding.\n⠀\nAndrej Karpathy named it in February 2025. You describe the app, the AI writes the code, you forget the code even exists. Collins Dictionary made it the Word of the Year.\n⠀\nBut vibes don't check the code. You still do. Read every change before you ship it.\n⠀\nSend this to the friend who still thinks coding means typing.\nMore: https://shadabdoai.substack.com"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Vibe Coding Explained: Karpathy's Term, Collins Word of the Year"
+     },
+     {
+      "label": "Description",
+      "text": "What vibe coding means, who named it (Andrej Karpathy, Feb 2025), why Collins made it Word of the Year 2025, and the one rule that keeps it safe: read every change before you ship."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "A white Swiss-style editorial reel with heavy black type and purple-to-orange gradient blocks: Two words just changed the HISTORY of coding, the word vibe over Rodin's Thinker in a gradient circle with outlined CODING, FEB 2025 with a photo of Andrej Karpathy, three numbered steps with code typing, a Collins dictionary entry and Word of the Year stamp, struck-through old code with an alarm clock, the Mona Lisa with a golden spiral, floating eyeballs, a giant YOU, and a code diff with a reviewed checkbox.",
+   "thumb": "assets/thumbs/2026-11-14-51-vibe-coding.jpg",
+   "duration": 33.6,
+   "style": "Swiss Editorial"
   }
  ],
  "labels": {
