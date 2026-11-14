@@ -4025,7 +4025,7 @@
    "type": "linkedin",
    "title": "LinkedIn GIF: How Opus 5.5 made this reel in one shot",
    "made": "2026-11-14",
-   "note": "GIF v2 ready (TOMORROW block removed, skill block + Comment SKILL). Captions get written once the public skill repo link exists.",
+   "note": "GIF v2 ready. Post text about 1000 characters. Paste the Substack link into C1 and the SKILL reply once the guide is live.",
    "format": "gif",
    "style": "10-step phone GIF",
    "files": {
@@ -4039,7 +4039,44 @@
     "pinterest": "draft"
    },
    "posted": {},
-   "copy": {},
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (paste as is)",
+      "text": "Last post, I said Opus 5.5 made my reel in one shot.\nI promised the full process. Here it is.\n⠀\n10 steps, and what runs at each one:\n⠀\n→ Brief: one prompt with the repo link\n→ Facts: the GitHub API, every number with a source and a date\n→ Script: the payoff in the first line\n→ Voice: Gemini TTS, the Puck voice\n→ Timing: every word gets a timestamp\n→ Assets: real screenshots, real logos\n→ Build: the reel is one web page\n→ Check: the layout gets tested every 0.2 s\n→ Render: Chromium, 30 frames a second, ffmpeg\n→ Skill: all of it packed so your agent can run it\n⠀\nNo editor. No timeline. No stock footage.\n⠀\nThe part I like most is step 8. It caught a cut-off command in my own template before I ever saw it.\n⠀\nI made the skill free and open source. It works in Claude Code, Codex, OpenCode and Antigravity.\n⠀\nComment SKILL and I'll send you the repo and the step-by-step guide.\n⠀\n♻️ Repost this for someone who still edits every reel by hand.\n➕ Follow Shadab Shams for AI systems you can copy."
+     },
+     {
+      "label": "First comment C1 (add the Substack link)",
+      "text": "The full guide, from installing Claude Code to your first MP4, with every command: [SUBSTACK LINK]\nThe skill: github.com/Shaddy37/kinetic-reels"
+     },
+     {
+      "label": "Second comment C2",
+      "text": "If this saves you a weekend of editing, a repost helps more than a like."
+     },
+     {
+      "label": "Reply to every SKILL comment",
+      "text": "Here you go: github.com/Shaddy37/kinetic-reels\nThe step-by-step guide: [SUBSTACK LINK]\nStart with step 5 (render the example). If that says PASS, you're ready."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Facebook profile caption (post the PNG still)",
+      "text": "My last reel came out of one prompt.\n⠀\nHere are the 10 steps my agent ran, from the brief to the final MP4: facts with sources, the script, a Gemini voice, captions timed to every word, real screenshots, a layout check every 0.2 s, then the render.\n⠀\nI turned it into a free skill for Claude Code, Codex and OpenCode. Comment SKILL and I'll send it to you."
+     }
+    ],
+    "substack_note": [
+     {
+      "label": "Substack Note",
+      "text": "I packed my whole reel pipeline into a free skill.\n\nOne topic in, a 40-second reel out: Gemini voice, captions timed to every word, real screenshots, CC0 music. It checks its own layout every 0.2 s before it renders anything.\n\nRepo: github.com/Shaddy37/kinetic-reels\nThe full step-by-step guide is my latest post."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pinterest pin: title + description",
+      "text": "How an AI agent makes a reel in 10 steps\n\nA free, open source skill for Claude Code, Codex and OpenCode: Gemini voiceover, captions timed to every word, real screenshots and CC0 music, rendered at 30 fps. github.com/Shaddy37/kinetic-reels"
+     }
+    ]
+   },
    "alt": "Animated infographic titled How Opus 5.5 made this reel in one shot, by Shadab Shams. Ten numbered step cards (Brief, Facts, Script, Voice, Timing, Assets, Build, Check, Render, Skill) light up one by one around a phone playing the real gstack reel. Below the phone: final.mp4, 58 s out, Opus 5.5, 1 shot, and a dark block: Free skill and full guide, make reels like this with your agent, Claude Code, Codex, OpenCode, Comment SKILL.",
    "thumb": "assets/thumbs/li-2026-11-14-one-shot-reel.png"
   }
