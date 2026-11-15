@@ -42,6 +42,7 @@ function serveFile(res, rel) {
 http.createServer((req, res) => {
   const url = decodeURIComponent(req.url.split('?')[0]);
   if (req.method === 'GET' && url === '/') return send(res, 200, fs.readFileSync(path.join(dir, 'index.html')), 'text/html');
+  if (req.method === 'GET' && (url === '/scroll' || url === '/scroll/')) return send(res, 200, fs.readFileSync(path.join(dir, 'scroll.html')), 'text/html');
   if (req.method === 'GET' && url === '/api/board') return send(res, 200, fs.readFileSync(BOARD));
   if (req.method === 'GET' && url === '/api/stats') return send(res, 200, JSON.stringify(stats()));
   if (req.method === 'GET' && url === '/api/statues') return send(res, 200, JSON.stringify(statues()));
