@@ -1,0 +1,5 @@
+MISSION 75 RUN, 2026-11-15 17:26 UTC
+moved scroll.html to dashboard/assets/
+SERVER SYNTAX OK
+server route -> dashboard/server.mjs:0 | sidebar link -> 1 | rules pointing at new path: 3
+GET /assets/scroll.html: 200 marker 1 | GET /scroll: 200 | /assets/slopscan.js: 200
