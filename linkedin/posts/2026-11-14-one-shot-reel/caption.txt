@@ -1,37 +1,40 @@
 ----- Post (paste as is) -----
-Last post, I said Opus 5.5 made my reel in one shot.
-I promised the full process. Here it is.
+Opus 5.5 made my last reel in one shot.
+I promised the full process. Here it is, step by step.
 ⠀
-10 steps, and what runs at each one:
+One prompt went in and a 58-second MP4 came out. I never opened an editor, a timeline or a stock library.
 ⠀
-→ Brief: one prompt with the repo link
-→ Facts: the GitHub API, every number with a source and a date
-→ Script: the payoff in the first line
-→ Voice: Gemini TTS, the Puck voice
-→ Timing: every word gets a timestamp
-→ Assets: real screenshots, real logos
-→ Build: the reel is one web page
-→ Check: the layout gets tested every 0.2 s
-→ Render: Chromium, 30 frames a second, ffmpeg
-→ Skill: all of it packed so your agent can run it
+This is what ran in between:
 ⠀
-No editor. No timeline. No stock footage.
+1. Brief: one prompt with the repo link
+2. Facts: the GitHub API, every number with a source and a date
+3. Script: the payoff goes in the first line
+4. Voice: Gemini TTS, the Puck voice
+5. Timing: every word gets its own timestamp
+6. Assets: real screenshots, real logos, CC0 music
+7. Build: the whole reel is one web page
+8. Check: the layout gets tested every 0.2 s
+9. Render: Chromium at 30 frames a second, then ffmpeg
+10. Skill: all of it packed so your agent can run it
 ⠀
-The part I like most is step 8. It caught a cut-off command in my own template before I ever saw it.
+Step 8 is the one I didn't think I needed.
 ⠀
-I made the skill free and open source. It works in Claude Code, Codex, OpenCode and Antigravity.
+My own template had a command that got cut off on screen. The check caught it before I ever saw it. I wrote that template myself and I still missed it, which is exactly why the agent checks its own frames every 0.2 s instead of waiting for me to watch the render.
+⠀
+What it won't do is pick the topic. I still choose that, and I read the script before anything renders.
+⠀
+I made the skill free and open source. It runs in Claude Code, Codex, OpenCode and Antigravity.
 ⠀
 Comment SKILL and I'll send you the repo and the step-by-step guide.
 ⠀
-♻️ Repost this for someone who still edits every reel by hand.
-➕ Follow Shadab Shams for AI systems you can copy.
+#ClaudeCode
 
 ----- First comment C1 (add the Substack link) -----
 The full guide, from installing Claude Code to your first MP4, with every command: [SUBSTACK LINK]
 The skill: github.com/Shaddy37/kinetic-reels
 
------ Second comment C2 -----
-If this saves you a weekend of editing, a repost helps more than a like.
+----- Optional C2 (about 45 min, adds to the thread) -----
+Bonus: the phone in the GIF plays the real reel at 2.4x speed. Every caption in it was timed word by word by the agent, not by me.
 
 ----- Reply to every SKILL comment -----
 Here you go: github.com/Shaddy37/kinetic-reels
