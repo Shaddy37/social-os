@@ -18,6 +18,13 @@ No install, no account (Node 18+). Fonts load from Google Fonts when online, wit
 
 Keys: `1`-`5` rooms, `/` search (titles and every caption), `Esc` close, `←` `→` next piece. Deep link: `/#atelier&open=reel-45&pl=instagram`.
 
+## Daily checklist and missed posts (Nov 15)
+- **Today's checklist** (Agora): one box per post from the daily plan in `board.json` → `plan` (platform → type → how many). Default: Instagram 2 reels + 1 carousel + 1 single; Facebook profile the same + the LinkedIn post; Facebook groups 2; LinkedIn 1; X 3 posts + the LinkedIn post; Substack Note = the LinkedIn post; TikTok 2 reels + the carousel; YouTube 2 reels; Pinterest every Instagram piece + the LinkedIn post.
+- A box fills by itself when a piece is marked posted on that platform that day. Click an empty box to pick which piece you posted (today's first, then missed ones), or tick it for something not on the board (`manual` in board.json).
+- The week strip shows every day's score; click a day to see what went out. After 5 PM a red banner lists what's still left, and the browser tab shows `(N left)`.
+- **Missed**: every piece due on an earlier day that isn't out on every platform, grouped by the day it was due. Post today (moves it to today and keeps "moved from"), Move to a date, I posted it (ticks it for the day it was due), or Skip (status `skipped`, leaves the list). A piece's day is `due` (falls back to `made`).
+- Agents: set `due` when a piece is made for a later day (e.g. held for Monday).
+
 ## Statues
 Arch frames show Shadab pointing at things. They use `assets/statue-<pose>.png` when it exists (Gemini marble statues, `scripts/statue_gemini.py`, mission 47) and fall back to the gallery photos in `assets/statues/photo-<pose>.jpg`. Poses: r1 r4 c1 point left, r3 c2 f1 point right, r2 points up.
 

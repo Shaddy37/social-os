@@ -19,6 +19,7 @@ const PL = {
 const TYPES = { linkedin: 'LinkedIn', reel: 'Reel', carousel: 'Carousel', single: 'Single', facebook: 'Facebook', x: 'X post', substack: 'Substack', note: 'Note' };
 const GOALT = { linkedin: 'LinkedIn', reel: 'Reels', carousel: 'Carousel', single: 'Singles', facebook: 'Facebook', x: 'X posts' };
 const STATUS = ['ready', 'scheduled', 'posted'];
+const STATUS_ALL = ['ready', 'scheduled', 'posted', 'skipped'];
 const BANNED = ['—', '–', 'leverage', 'utilize', 'game-changer', 'game changer', 'delve', "let's dive in", 'what do you think?'];
 const VIEWS = [
   ['agora', 'Ⅰ', 'Agora', 'Today and what to post next'], ['atelier', 'Ⅱ', 'Atelier', 'Every piece, every caption'],
@@ -44,17 +45,20 @@ const save = (msg) => { clearTimeout(saveT); saveT = setTimeout(async () => {
 const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove('on'), 1800); };
 const plats = p => Object.keys(p.status || {});
 const done = p => plats(p).filter(k => p.status[k] === 'posted').length;
-const allPosted = p => plats(p).length && done(p) === plats(p).length;
+const closed = (p, k) => p.status[k] === 'posted' || p.status[k] === 'skipped';
+const allPosted = p => plats(p).length && plats(p).every(k => closed(p, k));
+const dueOf = p => p.due || p.made; // the day a piece is planned for (moves when you reschedule a missed post)
 const piece = id => B.pieces.find(p => p.id === id);
 const thumbOf = p => p.thumb || (p.slides || [])[0] || '';
 const firstLine = p => { const c = Object.values(p.copy || {})[0]; return c ? clean(c[0].text).split('\n').find(l => l.trim()) || '' : ''; };
 
 /* ---------- chips ---------- */
-const chip = (p, k, full) => `<span class="pill chip st-${p.status[k]}" data-chip="${esc(p.id)}|${k}" title="${PL[k]?.n || k}: ${p.status[k]}${p.posted?.[k] ? ' · ' + niceT(p.posted[k]) : ''} (click to change)">${full ? (PL[k]?.n || k) : (PL[k]?.a || k)}${p.status[k] === 'posted' ? ' ✓' : p.status[k] === 'scheduled' ? ' ◷' : ''}</span>`;
+const chip = (p, k, full) => `<span class="pill chip st-${p.status[k]}" data-chip="${esc(p.id)}|${k}" title="${PL[k]?.n || k}: ${p.status[k]}${p.posted?.[k] ? ' · ' + niceT(p.posted[k]) : ''} (click to change)">${full ? (PL[k]?.n || k) : (PL[k]?.a || k)}${p.status[k] === 'posted' ? ' ✓' : p.status[k] === 'scheduled' ? ' ◷' : p.status[k] === 'skipped' ? ' ✕' : ''}</span>`;
 const cycle = (id, k, to) => {
-  const p = piece(id); const nx = to || STATUS[(STATUS.indexOf(p.status[k]) + 1) % 3];
+  const p = piece(id); const nx = to || (p.status[k] === 'skipped' ? 'ready' : STATUS[(STATUS.indexOf(p.status[k]) + 1) % 3]);
   p.status[k] = nx; p.posted = p.posted || {};
   if (nx === 'posted') p.posted[k] = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 16); else delete p.posted[k];
+  p.skipped = p.skipped || {}; if (nx === 'skipped') p.skipped[k] = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 16); else delete p.skipped[k];
   save(`${PL[k]?.n || k} → ${nx}`); render();
   if (cur === id) openPiece(id, curPl);
 };
@@ -73,6 +77,9 @@ function renderNav() {
   const age = net => S[net] ? Math.round((Date.now() - new Date(lastPost(net))) / DAY) : null;
   const h = [];
   h.push(`<div><span class="dot"></span><span>Board: ${B.pieces.length} pieces, saved on this machine</span></div>`);
+  const mN = B.pieces.filter(p => dueOf(p) < iso(new Date()) && !allPosted(p)).length, tS = dayScore(iso(new Date()));
+  h.push(`<div><span class="dot ${tS.got < tS.need ? 'warn' : ''}"></span><span>Today: ${tS.got} of ${tS.need} posts out</span></div>`);
+  h.push(`<div><span class="dot ${mN ? 'bad' : ''}"></span><span>${mN ? mN + ' missed pieces waiting' : 'Nothing missed'}</span></div>`);
   for (const [net, n] of [['linkedin', 'LinkedIn'], ['instagram', 'Instagram'], ['x', 'X']]) {
     const a = age(net); h.push(`<div><span class="dot ${a == null ? 'bad' : a > 4 ? 'warn' : ''}"></span><span>${n} numbers: ${a == null ? 'none yet' : a === 0 ? 'today' : a + ' days old'}</span></div>`);
   }
@@ -84,47 +91,52 @@ const lastPost = net => (S[net]?.posts || []).reduce((m, p) => p.date > m ? p.da
 
 /* ---------- AGORA ---------- */
 function renderAgora() {
-  const today = B.pieces.filter(p => p.made === day);
+  const realToday = iso(new Date());
+  const today = B.pieces.filter(p => dueOf(p) === day);
   const hr = new Date().getHours();
   const greet = hr < 12 ? 'Καλημέρα' : 'Καλησπέρα';
   const tiles = Object.entries(B.goal).map(([t, g]) => {
     const ps = today.filter(p => p.type === t), made = ps.length;
     const tot = ps.reduce((a, p) => a + plats(p).length, 0), pd = ps.reduce((a, p) => a + done(p), 0);
     const pctPost = tot ? pd / tot : 0, pctMade = Math.min(1, made / g);
-    return `<div class="card tile ${made >= g ? 'done' : ''}"><div class="lab">${GOALT[t].toUpperCase()}</div>
+    return `<div class="card tile ${made >= g ? 'done' : ''}"><div class="lab">${(GOALT[t] || t).toUpperCase()}</div>
       <div class="big">${made}<small> / ${g} made</small></div>
       <div class="bar"><i style="width:${pctMade * 100 * (1 - pctPost)}%;background:var(--aegean)"></i><i style="width:${pctMade * 100 * pctPost}%;background:var(--olive)"></i></div>
       <div class="meta">${tot ? `${pd} of ${tot} platform posts live` : 'nothing made yet'}</div></div>`;
   }).join('');
   const madeN = today.filter(p => B.goal[p.type]).length, goalN = Object.values(B.goal).reduce((a, b) => a + b, 0);
-  const waiting = today.reduce((a, p) => a + plats(p).length - done(p), 0);
-  const q = B.pieces.filter(p => !allPosted(p)).sort((a, b) => (b.made > a.made) - (b.made < a.made) || order(a) - order(b));
-  const todayQ = q.filter(p => p.made === day), back = q.filter(p => p.made !== day);
+  const q = B.pieces.filter(p => !allPosted(p)).sort((a, b) => order(a) - order(b));
+  const todayQ = q.filter(p => dueOf(p) === day);
+  const later = q.filter(p => dueOf(p) > realToday && dueOf(p) !== day).sort((a, b) => dueOf(a).localeCompare(dueOf(b)) || order(a) - order(b));
+  const missed = q.filter(p => dueOf(p) < realToday && dueOf(p) !== day);
+  const sc = dayScore(day);
   const row = (p, i) => `<div class="card qrow" data-open="${esc(p.id)}"><div class="n">${i + 1}</div>
      ${thumbOf(p) ? `<img src="${thumbOf(p)}" alt="">` : `<div class="noimg">TEXT</div>`}
-     <div><div class="typetag">${TYPES[p.type]} · ${nice(p.made)}</div><h4>${esc(p.title)}</h4><div class="chips">${plats(p).map(k => chip(p, k, true)).join('')}</div>${p.note ? `<div class="why">${esc(p.note)}</div>` : ''}</div>
+     <div><div class="typetag">${TYPES[p.type] || p.type} · ${nice(dueOf(p))}${p.moved ? ` · moved from ${nice(p.moved.from)}` : ''}</div><h4>${esc(p.title)}</h4><div class="chips">${plats(p).map(k => chip(p, k, true)).join('')}</div>${p.note ? `<div class="why">${esc(p.note)}</div>` : ''}</div>
      <div><span class="btn">Open ›</span></div></div>`;
-  const first = todayQ[0] || back[0];
+  const first = todayQ[0] || missed[0];
   $('#v-agora').innerHTML = `
   <div class="hero">
     ${arch('r2', 'ΣΑΝΤΑΜΠ · THE BUILDER')}
     <div class="hello">
-      <div class="daynav"><button class="btn" id="dprev">‹</button><b>${new Date(day + 'T12:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }).toUpperCase()}</b><button class="btn" id="dnext">›</button>${day !== iso(new Date()) ? '<button class="btn" id="dtoday">Today</button>' : ''}</div>
+      <div class="daynav"><button class="btn" id="dprev">‹</button><b>${new Date(day + 'T12:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }).toUpperCase()}</b><button class="btn" id="dnext">›</button>${day !== realToday ? '<button class="btn" id="dtoday">Today</button>' : ''}</div>
       <div class="greek">${greet}, Shadab.</div>
-      <h1>${madeN >= goalN ? 'The offerings are ready.' : madeN ? `${goalN - madeN} offerings still to make.` : 'Nothing made yet for this day.'}</h1>
-      <p class="lead">${madeN} of ${goalN} pieces made${today.length ? `, <b>${waiting}</b> platform posts waiting to go live` : ''}. ${first ? `Start with <a href="#" data-open="${esc(first.id)}">${esc(first.title)}</a>.` : 'Everything is posted. Rest, mortal.'}</p>
+      <h1>${sc.got >= sc.need ? 'Every post for this day is out.' : `${sc.need - sc.got} posts still to go out.`}</h1>
+      <p class="lead">${sc.got} of ${sc.need} posts done${day === realToday ? ' today' : ' that day'} · ${madeN} of ${goalN} pieces ready${missed.length ? ` · <b style="color:var(--terra)">${missed.length} missed from earlier days</b>` : ''}. ${first ? `Start with <a href="#" data-open="${esc(first.id)}">${esc(first.title)}</a>.` : 'Nothing waiting. Rest, mortal.'}</p>
       <div class="tiles">${tiles}</div>
     </div>
   </div>
-  <h2 class="sec">POST NEXT</h2><p class="sub">Click a platform chip to move it along: ready → scheduled → posted. Click the row for captions and previews.</p>
-  <div class="qwrap"><div class="queue">${todayQ.length ? todayQ.map(row).join('') : '<div class="card empty">Nothing from this day is waiting.</div>'}
-    ${back.length ? `<details class="card" style="padding:12px 16px" ${todayQ.length ? '' : 'open'}><summary style="cursor:pointer;font:600 13px var(--serif);letter-spacing:.1em">BACKLOG · ${back.length} PIECES FROM EARLIER DAYS</summary><div class="queue" style="margin-top:12px">${back.map((p, i) => row(p, i + todayQ.length)).join('')}</div></details>` : ''}
-  </div>
-  <div class="pointer">${arch('c1', '')}<div class="bubble">${first ? `<b>START HERE</b><br>${esc(first.title)}. ${tipFor(first)}` : 'All posted. The gods are pleased.'}</div></div></div>`;
+  ${trackerHTML()}
+  <h2 class="sec">POST NEXT</h2><p class="sub">Pieces due ${day === realToday ? 'today' : 'on ' + nice(day)}. Click a platform chip to move it along: ready → scheduled → posted. Click the row for captions and previews.</p>
+  <div class="qwrap"><div class="queue">${todayQ.length ? todayQ.map(row).join('') : '<div class="card empty">Nothing due on this day is waiting.</div>'}</div>
+  <div class="pointer">${arch('c1', '')}<div class="bubble">${first ? `<b>START HERE</b><br>${esc(first.title)}. ${tipFor(first)}` : 'All posted. The gods are pleased.'}</div></div></div>
+  ${missedHTML()}
+  ${later.length ? `<h2 class="sec">COMING UP · ${later.length}</h2><p class="sub">Made already, planned for a later day.</p><div class="queue">${later.map(row).join('')}</div>` : ''}`;
   $('#dprev').onclick = () => { day = iso(new Date(new Date(day + 'T12:00') - DAY)); render(); };
   $('#dnext').onclick = () => { day = iso(new Date(+new Date(day + 'T12:00') + DAY)); render(); };
   $('#dtoday') && ($('#dtoday').onclick = () => { day = iso(new Date()); render(); });
 }
+
 const order = p => ['linkedin', 'reel', 'carousel', 'single', 'facebook', 'x', 'substack', 'note'].indexOf(p.type);
 function tipFor(p) {
   const best = bestSlot();
@@ -134,6 +146,109 @@ function tipFor(p) {
   if (p.type === 'facebook') return 'One group at a time, 30+ minutes apart, rotate v1 / v2 / v3.';
   return 'Captions, alt text and previews are inside.';
 }
+
+/* ---------- daily plan, checklist and missed posts (Nov 15) ---------- */
+// One box per post. The plan lives in board.json (B.plan) so it can change without touching code.
+const PLAN_DEFAULT = {
+  instagram: { reel: 2, carousel: 1, single: 1 },
+  facebook: { reel: 2, carousel: 1, single: 1, linkedin: 1 },
+  facebook_group: { facebook: 2 },
+  linkedin: { linkedin: 1 },
+  x: { x: 3, linkedin: 1 },
+  substack_note: { linkedin: 1 },
+  tiktok: { reel: 2, carousel: 1 },
+  youtube: { reel: 2 },
+  pinterest: { reel: 2, carousel: 1, single: 1, linkedin: 1 }
+};
+const plan = () => B.plan || PLAN_DEFAULT;
+const TN = { reel: ['reel', 'reels'], carousel: ['carousel', 'carousels'], single: ['single image', 'single images'], linkedin: ['LinkedIn post', 'LinkedIn posts'], x: ['X post', 'X posts'], facebook: ['group post', 'group posts'], substack: ['article', 'articles'], note: ['note', 'notes'] };
+const tn = (t, n) => (TN[t] || [t, t + 's'])[n === 1 ? 0 : 1];
+const nowLocal = () => new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 16);
+const postedOn = (d, pl, t) => B.pieces.filter(p => p.type === t && p.status?.[pl] === 'posted' && (p.posted?.[pl] || '').slice(0, 10) === d);
+const manualN = (d, pl, t) => B.manual?.[d]?.[pl]?.[t] || 0;
+const setManual = (d, pl, t, n) => { B.manual = B.manual || {}; const o = (B.manual[d] = B.manual[d] || {}); (o[pl] = o[pl] || {})[t] = Math.max(0, n); };
+function dayScore(d) {
+  let need = 0, got = 0; const left = [];
+  for (const [pl, ts] of Object.entries(plan())) for (const [t, n] of Object.entries(ts)) {
+    const g = postedOn(d, pl, t).length + manualN(d, pl, t); need += n; got += Math.min(n, g); if (g < n) left.push({ pl, t, n: n - g });
+  }
+  return { need, got, left };
+}
+const rankDue = p => { const t = iso(new Date()), d = dueOf(p); return d === day ? 0 : d < t ? 1 : 2; };
+const candidates = (pl, t) => B.pieces.filter(p => p.type === t && p.status?.[pl] && !closed(p, pl)).sort((a, b) => rankDue(a) - rankDue(b) || dueOf(a).localeCompare(dueOf(b)));
+function trackerHTML() {
+  const P = plan(), realToday = iso(new Date()), isToday = day === realToday;
+  const cards = Object.entries(P).map(([pl, ts]) => {
+    let need = 0, got = 0;
+    const rows = Object.entries(ts).map(([t, n]) => {
+      const ps = postedOn(day, pl, t), m = manualN(day, pl, t), g = ps.length + m; need += n; got += Math.min(n, g);
+      const boxes = [];
+      ps.forEach(p => boxes.push(`<button class="slot on" data-slot-open="${esc(p.id)}|${pl}" title="${esc(p.title)} · posted ${niceT(p.posted[pl])}">${thumbOf(p) ? `<img src="${thumbOf(p)}" alt="">` : ''}<i>✓</i></button>`));
+      for (let i = 0; i < m; i++) boxes.push(`<button class="slot on man" data-slot-un="${pl}|${t}" title="Ticked by hand. Click to undo.">✓</button>`);
+      for (let i = g; i < n; i++) boxes.push(`<button class="slot" data-slot-add="${pl}|${t}" title="Tick when you post a ${tn(t, 1)} on ${PL[pl]?.n || pl}">${i + 1}</button>`);
+      return `<div class="trow"><span class="tl">${tn(t, n)}</span><span class="slots">${boxes.join('')}</span><span class="tc ${g >= n ? 'ok' : ''}">${Math.min(g, n)}/${n}${g > n ? ` <b>+${g - n}</b>` : ''}</span></div>`;
+    }).join('');
+    const full = got >= need;
+    return `<div class="card tcard ${full ? 'full' : ''}"><div class="th"><span class="pdot" style="background:${PL[pl]?.c};color:#fff">${PL[pl]?.a || pl}</span><b>${PL[pl]?.n || pl}</b><span class="tp">${full ? 'Done ✓' : `${need - got} left`}</span></div>${rows}</div>`;
+  }).join('');
+  const s = dayScore(day), hr = new Date().getHours();
+  const byPl = {}; s.left.forEach(x => (byPl[x.pl] = byPl[x.pl] || []).push(`${x.n} ${tn(x.t, x.n)}`));
+  const leftTxt = Object.entries(byPl).map(([pl, a]) => `${PL[pl]?.n || pl}: ${a.join(', ')}`).join('  ·  ');
+  const banner = s.got >= s.need ? `<div class="tban ok">Every post for ${isToday ? 'today' : nice(day)} is out. ${s.got} of ${s.need}.</div>`
+    : isToday && hr >= 17 ? `<div class="tban late"><b>It's ${new Date().toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' })} and ${s.need - s.got} posts are still left today.</b><br>${esc(leftTxt)}</div>`
+    : `<div class="tban">${s.got} of ${s.need} posts out ${isToday ? 'today' : 'on ' + nice(day)}. Still to post: ${esc(leftTxt)}</div>`;
+  const base = new Date(day + 'T12:00');
+  const strip = [...Array(7)].map((_, i) => {
+    const d = iso(new Date(+base - (6 - i) * DAY)), sc = dayScore(d), pct = sc.need ? sc.got / sc.need : 0;
+    return `<button class="wd ${d === day ? 'on' : ''} ${d > realToday ? 'fut' : ''} ${d < realToday && pct < 1 ? 'short' : ''}" data-day="${d}" title="${nice(d)}: ${sc.got} of ${sc.need} posted"><span>${new Date(d + 'T12:00').toLocaleDateString('en-US', { weekday: 'short', day: 'numeric' }).toUpperCase()}</span><i style="--p:${Math.round(pct * 100)}%"></i><b>${sc.got}/${sc.need}</b></button>`;
+  }).join('');
+  return `<h2 class="sec">${isToday ? "TODAY'S" : nice(day).toUpperCase()} CHECKLIST</h2><p class="sub">One box per post. Tick it the moment you post. Boxes also fill by themselves when you mark a piece posted. Click a day to see what went out.</p>
+   <div class="wstrip">${strip}</div>${banner}<div class="trk">${cards}</div>`;
+}
+function missedHTML() {
+  const today = iso(new Date());
+  const ms = B.pieces.filter(p => dueOf(p) < today && dueOf(p) !== day && plats(p).some(k => !closed(p, k)));
+  if (!ms.length) return `<h2 class="sec">MISSED</h2><div class="card empty" style="padding:16px">Nothing missed. Every earlier post is out or skipped.</div>`;
+  const by = {}; ms.forEach(p => (by[dueOf(p)] = by[dueOf(p)] || []).push(p));
+  const ago = d => { const n = Math.round((new Date(today + 'T12:00') - new Date(d + 'T12:00')) / DAY); return n === 1 ? 'yesterday' : n + ' days ago'; };
+  return `<h2 class="sec">MISSED · ${ms.length} ${ms.length === 1 ? 'PIECE' : 'PIECES'}</h2><p class="sub">Due on an earlier day and not out on every platform yet. Post it today, move it to a day, or skip it. Nothing gets lost.</p>
+   ${Object.keys(by).sort().reverse().map(d => `<div class="mday"><div class="mdh"><b>${nice(d).toUpperCase()}</b><span>${ago(d)}</span></div>
+    ${by[d].map(p => { const miss = plats(p).filter(k => !closed(p, k)); return `<div class="card mrow"><div class="mthumb" data-open="${esc(p.id)}">${thumbOf(p) ? `<img src="${thumbOf(p)}" alt="">` : '<div class="noimg">TEXT</div>'}</div>
+      <div class="mmid"><div class="typetag">${TYPES[p.type] || p.type}${p.moved ? ` · moved from ${nice(p.moved.from)}` : ''}</div><h4 data-open="${esc(p.id)}">${esc(p.title)}</h4>
+      <div class="chips">Not posted on ${miss.map(k => chip(p, k, true)).join('')}</div></div>
+      <div class="macts"><button class="btn pri" data-mv="${esc(p.id)}|today">Post today</button><label class="btn" title="Plan it for another day">Move to <input type="date" data-mvd="${esc(p.id)}" min="${today}"></label><button class="btn" data-did="${esc(p.id)}" title="You did post it on ${nice(d)}: tick it for that day">I posted it</button><button class="btn" data-skip="${esc(p.id)}" title="Leave it out on the platforms still open">Skip</button></div></div>`; }).join('')}</div>`).join('')}`;
+}
+const moveTo = (id, d) => { const p = piece(id); p.moved = { from: p.moved?.from || dueOf(p), at: nowLocal() }; p.due = d; save(`Moved to ${nice(d)}`); render(); };
+function markPosted(id, pl, d) {
+  const p = piece(id); p.status[pl] = 'posted'; (p.posted = p.posted || {})[pl] = d === iso(new Date()) ? nowLocal() : d + 'T' + nowLocal().slice(11);
+  if (p.skipped) delete p.skipped[pl]; save(`${PL[pl]?.n || pl} → posted`); render();
+}
+function pickFor(pl, t) {
+  const c = candidates(pl, t).slice(0, 8), dd = day, today = iso(new Date());
+  const el = document.createElement('div'); el.className = 'pickwrap';
+  el.innerHTML = `<div class="pick card"><div class="ph"><b>${(PL[pl]?.n || pl).toUpperCase()} · ${tn(t, 1).toUpperCase()}</b><span>Which one did you post${dd !== today ? ' on ' + nice(dd) : ''}?</span></div>
+   ${c.map(p => `<button data-pk="${esc(p.id)}">${thumbOf(p) ? `<img src="${thumbOf(p)}" alt="">` : '<img alt="">'}<span><b>${esc(p.title)}</b><br><small>${dueOf(p) < today ? 'missed, was due ' : 'due '}${nice(dueOf(p))}</small></span></button>`).join('') || '<div class="empty" style="padding:10px">No open piece of this kind on the board.</div>'}
+   <button data-pk="__other" class="other">Something not on the board: just tick the box</button><button data-pk="__x" class="other">Cancel</button></div>`;
+  document.body.appendChild(el);
+  el.onclick = e => {
+    const b = e.target.closest('[data-pk]'); if (!b && e.target !== el) return; el.remove(); if (!b || b.dataset.pk === '__x') return;
+    if (b.dataset.pk === '__other') { setManual(dd, pl, t, manualN(dd, pl, t) + 1); save(`${PL[pl]?.n || pl}: ticked`); render(); return; }
+    markPosted(b.dataset.pk, pl, dd);
+  };
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-slot-add],[data-slot-un],[data-slot-open],[data-mv],[data-did],[data-skip],[data-day]'); if (!a) return;
+  const d = a.dataset;
+  if (d.slotAdd) { const [pl, t] = d.slotAdd.split('|'); pickFor(pl, t); }
+  else if (d.slotUn) { const [pl, t] = d.slotUn.split('|'); setManual(day, pl, t, manualN(day, pl, t) - 1); save('Unticked'); render(); }
+  else if (d.slotOpen) { const [id, pl] = d.slotOpen.split('|'); openPiece(id, pl); }
+  else if (d.mv) { const [id, w] = d.mv.split('|'); moveTo(id, w === 'today' ? iso(new Date()) : w); }
+  else if (d.did) { const p = piece(d.did); plats(p).filter(k => !closed(p, k)).forEach(k => { p.status[k] = 'posted'; (p.posted = p.posted || {})[k] = dueOf(p) + 'T20:00'; }); save('Ticked as posted on ' + nice(dueOf(p))); render(); }
+  else if (d.skip) { const p = piece(d.skip); p.skipped = p.skipped || {}; plats(p).filter(k => !closed(p, k)).forEach(k => { p.status[k] = 'skipped'; p.skipped[k] = nowLocal(); }); save('Skipped. It leaves the missed list.'); render(); }
+  else if (d.day) { day = d.day; render(); }
+});
+document.addEventListener('change', e => { const i = e.target.closest('[data-mvd]'); if (i && i.value) moveTo(i.dataset.mvd, i.value); });
+setInterval(() => { if (B && !cur && view === 'agora' && !document.querySelector('.pickwrap')) render(); }, 5 * 60e3);
 
 /* ---------- ATELIER ---------- */
 function renderAtelier() {
@@ -293,7 +408,7 @@ function copySide(p, pl) {
   const bl = p.copy?.[pl] || [];
   const st = p.status[pl];
   const perf = metricsFor(p, pl);
-  return `<div class="statusbar"><span style="font:600 11px var(--serif);letter-spacing:.12em">${(PL[pl]?.n || pl).toUpperCase()}</span><div class="seg" style="margin-left:auto">${STATUS.map(s => `<button class="${st === s ? 'on ' + s[0] : ''}" data-st="${s}">${s[0].toUpperCase() + s.slice(1)}</button>`).join('')}</div></div>
+  return `<div class="statusbar"><span style="font:600 11px var(--serif);letter-spacing:.12em">${(PL[pl]?.n || pl).toUpperCase()}</span><div class="seg" style="margin-left:auto">${STATUS_ALL.map(s => `<button class="${st === s ? 'on ' + (s === 'skipped' ? 'k' : s[0]) : ''}" data-st="${s}">${s[0].toUpperCase() + s.slice(1)}</button>`).join('')}</div></div>
    ${p.posted?.[pl] ? `<div style="font-size:12px;color:var(--olive);margin:-8px 0 12px 4px">Posted ${niceT(p.posted[pl])}</div>` : ''}
    ${perf}
    ${bl.length ? bl.map((b, i) => { const lim = limits(pl, b.label), n = pl === 'x' ? xlen(b.text) : clean(b.text).length; const cls = !lim ? 'ok' : n > lim ? 'over' : n > lim * .9 ? 'warn' : 'ok';
@@ -497,6 +612,7 @@ document.addEventListener('keydown', e => {
 /* ---------- render ---------- */
 function render() {
   renderNav();
+  { const t = dayScore(iso(new Date())); document.title = (t.got < t.need ? `(${t.need - t.got} left) ` : '') + 'Pantheon · Social OS'; }
   $$('.view').forEach(v => v.classList.toggle('on', v.id === 'v-' + view));
   ({ agora: renderAgora, atelier: renderAtelier, oracle: renderOracle, archive: renderArchive, laws: renderLaws })[view]();
 }
