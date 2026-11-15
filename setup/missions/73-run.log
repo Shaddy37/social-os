@@ -1,0 +1,8 @@
+MISSION 73 RUN, 2026-11-15 16:59 UTC
+PIECE KEYS id,type,title,made,note,format,style,files,status,posted,copy,alt,thumb,due | due 2026-11-16 | status {"linkedin":"draft","facebook":"draft","substack_note":"draft","pinterest":"draft"}
+BOARD UPDATED via copy | blocks 4 | has new hook true | old footer gone true | due kept 2026-11-16
+BOARD JSON OK
+SLOP SCAN linkedin/posts/2026-11-14-one-shot-reel/caption.txt: score 100 | red 0 | amber 0 | 1302 chars | line 1 39 chars
+  ok    Line 1 length [39 chars, 9 words]
+  ok    Length [1302 chars]
+  ok    Has a number
