@@ -25,3 +25,5 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-11-13 | daily3-tier (library) | arena | contrarian | AI coding tier list S Claude Code Codex, A Cursor OpenCode, B Copilot Windsurf, C Lovable Replit v0, 3D trophy podium |
 
 - Nov 14 x-cards: Gemini 4 Hydrogen vs GPT-6.1 Sol (Gemini | OpenAI split), keeping Claude Code (Gemini | Claude split).
+| 2026-11-16 | ai-slop-button | x-card | contrarian | Seems like AI slop button, 1 million presses in 2 weeks, 40% fewer views number block |
+| 2026-11-16 | kid-tools | meme (html) | humor | drawn Magic 8 Ball (YES), Tamagotchi egg, LEGO booklet step 1, A B C D encyclopedia spines, Deep research magnifier, Same toys. Bigger bills. |

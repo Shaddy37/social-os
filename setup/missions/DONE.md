@@ -82,3 +82,4 @@ rv52 · 2026-11-15 · VO reels 52-53 + source shots
 74 · 2026-11-15 · planner: Plan buttons, week ahead, shelf, spread, reminders
 rv53 · 2026-11-15 · reels 52-53 on the board, due Mon Nov 16
 75 · 2026-11-15 · The Scroll moved to /assets/scroll.html
+76 · 2026-11-15 · IG switch to shadab.do.ai, cert carousel to Nov 16, 2 IG singles, 2 FB group posts, 3 X posts

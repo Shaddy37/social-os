@@ -53,3 +53,6 @@ Retired: the first bio A ("Solo builder from Pakistan" + flag). Never use it.
 
 ## New account (Nov 13, 2026)
 Shadab moved to https://www.instagram.com/shadab.do.ai/ because the old account (shadabdoai) still got near-zero views. Watermark stays **@shadabdoai** on every piece (his call). Warm-up week: profile complete, 1 post a day, normal scrolling and comments, then the full daily plan.
+
+## Old account removed (Nov 15, 2026)
+Shadab's words: "i made a new ig account ... save it rmeove old accoint and start tracking it". The only Instagram account is now **@shadab.do.ai** (https://www.instagram.com/shadab.do.ai/). The old shadabdoai is gone from data/watchlist.json. New graphics carry **@shadab.do.ai** in the footer (Nov 16 singles onward). Old posts: he reposts them on the new account himself; agents never schedule or nag about them. New content keeps coming as normal.
