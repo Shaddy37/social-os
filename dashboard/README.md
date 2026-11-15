@@ -40,3 +40,12 @@ The Oracle reads `data/me/study-<net>.json`, built by the Apify pull (`jobs/run.
 2. Images Shadab posts by hand (singles, carousel slides, LinkedIn GIF, Facebook cards) go in `dashboard/files/<date>/` so the dashboard links straight to them. Videos stay as ClickUp links.
 3. Never mark anything posted yourself. Only Shadab ticks, or you tick exactly what he tells you he posted.
 4. A broken save keeps `board.json.bak`.
+
+## Planner (Nov 15)
+
+Every piece has a **Plan** button (Agora rows, the missed list, Atelier cards, the piece drawer). Pick Today, Tomorrow, Day after, the next free slot for that type, any day in the next two weeks (each day shows how many slots are free), or any date. Planning a skipped piece brings it back.
+
+- **The week ahead** (Agora): 7 day cards against your daily plan. `+ add` drops an unposted piece into a free slot, `Fill from shelf` fills a whole day.
+- **Spread them out**: when a day has more pieces of one type than the plan posts (2 carousels, plan says 1), one click moves the extras to the next free days.
+- **The shelf**: everything from the last 60 days that never went out, skipped ones included. Reuse before you build new.
+- **Desktop reminders**: turn on in The week ahead. At 11 AM, 5 PM and 8 PM, while the dashboard is open, you get a notification with what is still due.
