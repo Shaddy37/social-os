@@ -3919,10 +3919,12 @@
     "instagram": "skipped",
     "youtube": "skipped",
     "tiktok": "skipped",
-    "facebook": "skipped",
+    "facebook": "posted",
     "pinterest": "skipped"
    },
-   "posted": {},
+   "posted": {
+    "facebook": "2026-11-15T21:14"
+   },
    "copy": {
     "instagram": [
      {
@@ -4811,12 +4813,14 @@
     "video": "files/2026-11-15/li-20-animations.mp4"
    },
    "status": {
-    "linkedin": "ready",
+    "linkedin": "posted",
     "facebook": "ready",
     "substack_note": "ready",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-11-15T21:14"
+   },
    "copy": {
     "linkedin": [
      {
