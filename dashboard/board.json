@@ -1692,9 +1692,9 @@
     "pin": "files/2026-11-12/carousel/pinterest-pin.png"
    },
    "status": {
-    "instagram": "skipped",
-    "tiktok": "skipped",
-    "pinterest": "skipped"
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
    },
    "posted": {},
    "copy": {
@@ -1759,11 +1759,13 @@
    "extra_thumbs": {
     "pinterest": "assets/thumbs/car-pin.jpg"
    },
-   "skipped": {
-    "instagram": "2026-11-15T21:08",
-    "tiktok": "2026-11-15T21:08",
-    "pinterest": "2026-11-15T21:08"
-   }
+   "skipped": {},
+   "moved": {
+    "from": "2026-11-12",
+    "at": "2026-11-15T22:22"
+   },
+   "due": "2026-11-16",
+   "planned": "2026-11-15T22:22"
   },
   {
    "id": "2026-11-12-ig-single-tier",
@@ -2026,11 +2028,11 @@
     "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/1fadcb5c-5a0b-5c3f-b2ae-25ade3dc56ea/46_pin.jpg?view=open"
    },
    "status": {
-    "instagram": "skipped",
-    "youtube": "skipped",
-    "tiktok": "skipped",
-    "facebook": "skipped",
-    "pinterest": "skipped"
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
    },
    "posted": {},
    "copy": {
@@ -2075,13 +2077,13 @@
    "format": "9:16 video",
    "duration": 42.9,
    "style": "Highlight",
-   "skipped": {
-    "instagram": "2026-11-15T21:08",
-    "youtube": "2026-11-15T21:08",
-    "tiktok": "2026-11-15T21:08",
-    "facebook": "2026-11-15T21:08",
-    "pinterest": "2026-11-15T21:08"
-   }
+   "skipped": {},
+   "moved": {
+    "from": "2026-11-12",
+    "at": "2026-11-15T22:24"
+   },
+   "due": "2026-11-15",
+   "planned": "2026-11-15T22:24"
   },
   {
    "id": "2026-11-12-x-1",
@@ -2133,7 +2135,7 @@
     "texts": "https://t9018822343.p.clickup-attachments.com/t9018822343/62fd3b42-5597-5b98-99c1-8290d5344c9a/X-posts-Nov-12.txt?view=open"
    },
    "status": {
-    "x": "skipped"
+    "x": "ready"
    },
    "posted": {},
    "copy": {
@@ -2156,9 +2158,13 @@
    "format": "post + replies",
    "thumb": "assets/thumbs/reel-46.jpg",
    "alt": "",
-   "skipped": {
-    "x": "2026-11-15T21:08"
-   }
+   "skipped": {},
+   "moved": {
+    "from": "2026-11-12",
+    "at": "2026-11-15T22:24"
+   },
+   "due": "2026-11-15",
+   "planned": "2026-11-15T22:24"
   },
   {
    "id": "2026-11-12-x-3",
@@ -3866,9 +3872,9 @@
     "main": "files/2026-11-13/T3-same-kid-different-weapons.jpg"
    },
    "status": {
-    "instagram": "skipped",
-    "facebook": "skipped",
-    "pinterest": "skipped"
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
    },
    "posted": {},
    "copy": {
@@ -3899,11 +3905,13 @@
    "thumb": "assets/thumbs/T3-same-kid-different-weapons.jpg",
    "format": "single, 4:5",
    "style": "Viral template",
-   "skipped": {
-    "instagram": "2026-11-15T21:08",
-    "facebook": "2026-11-15T21:08",
-    "pinterest": "2026-11-15T21:08"
-   }
+   "skipped": {},
+   "moved": {
+    "from": "2026-11-13",
+    "at": "2026-11-15T22:24"
+   },
+   "due": "2026-11-15",
+   "planned": "2026-11-15T22:24"
   },
   {
    "id": "2026-11-13-t1",
@@ -4531,11 +4539,11 @@
     "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/5b064cb8-8f92-542c-93fa-79292479448a/49_thinking_bill_pin.jpg?view=open"
    },
    "status": {
-    "instagram": "skipped",
-    "youtube": "skipped",
-    "tiktok": "skipped",
-    "facebook": "skipped",
-    "pinterest": "skipped"
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
    },
    "posted": {},
    "copy": {
@@ -4586,13 +4594,13 @@
    "thumb": "assets/thumbs/2026-11-14-49-claude-thinking-bill.jpg",
    "duration": 41,
    "style": "Glass Fintech",
-   "skipped": {
-    "instagram": "2026-11-15T21:08",
-    "youtube": "2026-11-15T21:08",
-    "tiktok": "2026-11-15T21:08",
-    "facebook": "2026-11-15T21:08",
-    "pinterest": "2026-11-15T21:08"
-   }
+   "skipped": {},
+   "moved": {
+    "from": "2026-11-14",
+    "at": "2026-11-15T22:24"
+   },
+   "due": "2026-11-15",
+   "planned": "2026-11-15T22:24"
   },
   {
    "id": "2026-11-14-50-sundar-pichai-7-products",

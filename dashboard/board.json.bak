@@ -1692,9 +1692,9 @@
     "pin": "files/2026-11-12/carousel/pinterest-pin.png"
    },
    "status": {
-    "instagram": "skipped",
-    "tiktok": "skipped",
-    "pinterest": "skipped"
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
    },
    "posted": {},
    "copy": {
@@ -1759,11 +1759,13 @@
    "extra_thumbs": {
     "pinterest": "assets/thumbs/car-pin.jpg"
    },
-   "skipped": {
-    "instagram": "2026-11-15T21:08",
-    "tiktok": "2026-11-15T21:08",
-    "pinterest": "2026-11-15T21:08"
-   }
+   "skipped": {},
+   "moved": {
+    "from": "2026-11-12",
+    "at": "2026-11-15T22:22"
+   },
+   "due": "2026-11-16",
+   "planned": "2026-11-15T22:22"
   },
   {
    "id": "2026-11-12-ig-single-tier",
@@ -4939,6 +4941,136 @@
    "alt": "Text post: Meituan LongCat-2.5, 1.6T parameters, no Nvidia GPUs, MIT license",
    "thumb": "assets/thumbs/fb-2026-11-15-meituan-longcat.svg",
    "how": "Plain TEXT post, no image. Post V1 in one group, V2 in the next, V3 in the third. Source goes in the first comment only where links are allowed. Reply to every comment in the first hour."
+  },
+  {
+   "id": "2026-11-15-52-demis-hassabis-video-game-to-nobel",
+   "type": "reel",
+   "title": "52 Demis Hassabis video game to Nobel",
+   "made": "2026-11-15",
+   "note": "Orbit Dial, Puck VO, 47 s. Post: Mon Nov 16, lunch (post this one first)",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/cfc31878-7168-56f7-8ed5-50ce29499923/52_demis_hassabis_orbit_dial.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/f3dd39d0-518f-5107-9f82-1052d4805330/52_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/693eb79b-8f14-5ccc-9ab9-4b6f63312036/52_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Demis Hassabis made a hit video game at 17 and won the Nobel Prize at 48. Same guy.\n⠀\n13: chess master standard (rated 2300)\n17: co-designed Theme Park at Bullfrog\n2010: co-founded DeepMind\n2014: Google buys DeepMind for £400 million\n2016: AlphaGo beats Lee Sedol 4 to 1\n2020: AlphaFold cracks protein structure prediction, 200 million+ shapes\n2024: Nobel Prize in Chemistry\n⠀\nHe never stopped playing. He just picked bigger boards.\n⠀\nSend this to the friend who says gaming is a waste of time.\n⠀\nI break down one AI story a week in plain English: shadabdoai.substack.com\n⠀\n#DemisHassabis #GoogleDeepMind #AlphaFold #ArtificialIntelligence #AIHistory"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title + description",
+      "text": "TITLE: From Video Games to a Nobel Prize: Demis Hassabis in 45 Seconds #shorts\nDESCRIPTION: Demis Hassabis co-designed Theme Park at 17, co-founded DeepMind in 2010, beat Lee Sedol at Go with AlphaGo in 2016, and won the 2024 Nobel Prize in Chemistry for AlphaFold's protein structure prediction. He never stopped playing, he just picked bigger boards.\nSources: nobelprize.org (Chemistry 2024 press release), Wikipedia (Demis Hassabis, AlphaGo).\nWeekly AI breakdowns: https://shadabdoai.substack.com\n#DemisHassabis #DeepMind #AlphaFold #shorts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "At 17 he made a hit video game. At 48 he won a Nobel Prize. Demis Hassabis: chess, Theme Park, DeepMind, AlphaGo, AlphaFold. Send this to the friend who says gaming is a waste of time. #DemisHassabis #DeepMind #AlphaFold #AI #techhistory"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "At 17, Demis Hassabis co-designed a hit video game. At 48, he won the Nobel Prize in Chemistry.\n⠀\nChess master at 13. Theme Park at 17. DeepMind in 2010. AlphaGo beat Lee Sedol 4 to 1 in 2016. AlphaFold predicted 200 million+ protein shapes. Nobel in 2024.\n⠀\nHe never stopped playing. He just picked bigger boards.\n⠀\nSend this to the friend who says gaming is a waste of time.\nMore plain-English AI stories: https://shadabdoai.substack.com"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Demis Hassabis: From Video Games to a Nobel Prize"
+     },
+     {
+      "label": "Description",
+      "text": "The life of Google DeepMind co-founder Demis Hassabis in one timeline: chess master at 13, Theme Park at 17, DeepMind 2010, AlphaGo vs Lee Sedol 2016, AlphaFold and 200 million protein shapes, Nobel Prize in Chemistry 2024. AI history, DeepMind, AlphaFold explained."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Vertical video: an age dial spins from 17 (a Theme Park game card) to 48 (a gold Nobel medal), then a black and white cutout of Demis Hassabis rises with the words SAME GUY. A carousel of cards orbits his portrait while a year counter rolls through 1989, 1984, 1994, 2005, 2010, 2014, 2016, 2020 and 2024: chessboard, ZX Spectrum, Theme Park, neural network, DeepMind logo, £400M price tag, Go board with a 4 to 1 score vs Lee Sedol, the AlphaFold protein structure folding, and the Nobel medal with the nobelprize.org citation. Boards zoom out from chess to games to Go to proteins.",
+   "thumb": "assets/thumbs/2026-11-15-52-demis-hassabis-video-game-to-nobel.jpg",
+   "duration": 47.2,
+   "style": "Orbit Dial",
+   "due": "2026-11-16"
+  },
+  {
+   "id": "2026-11-15-53-dartmouth-1956-ai-in-one-summer",
+   "type": "reel",
+   "title": "53 Dartmouth 1956 AI in one summer",
+   "made": "2026-11-15",
+   "note": "Paper Halftone, Puck VO, 46 s. Post: Mon Nov 16, evening",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/ae80060d-e52d-5ab1-9cf4-7b6bbf65b9cd/53_dartmouth_one_summer_paper_halftone.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/f8efe629-6c9e-50fb-9fac-2faba834bde2/53_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/c7ce65a4-86bc-51d1-a966-7a775384a361/53_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "In 1955, four scientists planned to solve AI in one summer. That summer was 70 years ago.\n⠀\nJohn McCarthy, Marvin Minsky, Claude Shannon and Nathaniel Rochester asked for \"a 2 month, 10 man study of artificial intelligence\" at Dartmouth College in 1956.\n⠀\nThat proposal coined the term artificial intelligence. Most days only 3 to 8 people showed up. Just three (Solomonoff, Minsky, McCarthy) stayed the whole time.\n⠀\nThey didn't solve it. They named it.\n⠀\nSend this to the friend who thinks AI started with ChatGPT.\n⠀\nOne AI story a week in plain English: shadabdoai.substack.com\n⠀\n#ArtificialIntelligence #AIHistory #DartmouthWorkshop #JohnMcCarthy #ChatGPT"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title + description",
+      "text": "TITLE: AI Was Supposed to Take One Summer (Dartmouth 1956) #shorts\nDESCRIPTION: In 1955 John McCarthy, Marvin Minsky, Claude Shannon and Nathaniel Rochester proposed \"a 2 month, 10 man study of artificial intelligence\" for the summer of 1956 at Dartmouth College. The proposal coined the term artificial intelligence. Only three people stayed the whole time. 70 years later we're still working on that one summer.\nSources: the 1955 Dartmouth proposal (Stanford, jmc), Wikipedia (Dartmouth workshop).\nWeekly AI breakdowns: https://shadabdoai.substack.com\n#AIHistory #ArtificialIntelligence #shorts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Scientists once planned to solve AI in one summer. It was 1956, at Dartmouth. They didn't solve it, but they named it. Send this to the friend who thinks AI started with ChatGPT. #AIhistory #artificialintelligence #ChatGPT #techhistory #AI"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "AI was supposed to be solved in one summer. The summer of 1956.\n⠀\nFour scientists wrote the plan: 10 men, 2 months, Dartmouth College. Their proposal coined the words \"artificial intelligence\". Most days only a handful showed up, and just three stayed the whole time.\n⠀\nThey didn't solve it. But they gave it a name.\n⠀\nSend this to the friend who thinks AI started with ChatGPT.\nMore plain-English AI stories: https://shadabdoai.substack.com"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "AI Was Supposed to Take One Summer: The 1956 Dartmouth Workshop"
+     },
+     {
+      "label": "Description",
+      "text": "The origin of the term artificial intelligence: the 1955 Dartmouth proposal by McCarthy, Minsky, Shannon and Rochester planned a 2 month, 10 man study for summer 1956. Only three stayed the whole time. AI history explained in one timeline, from Dartmouth 1956 to ChatGPT 2022."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Vertical paper halftone video: a flip calendar turns from June 18 to Summer 1956 beside a lilac sticky note reading \"Solve AI (by end of summer)\", then a 70 YEARS AGO ink stamp. The real 1955 Dartmouth proposal slides in, four taped halftone portraits of McCarthy, Minsky, Shannon and Rochester, 10 MEN and 2 MONTHS with a halftone Dartmouth Hall, the proposal quote ending \"for a summer\", an ARTIFICIAL INTELLIGENCE stamp, ten chairs emptying down to three, the sticky note with \"Solve AI\" struck out and \"Name it\" ticked, a year counter from 1956 to 2026, and a 1956 to 2022 ChatGPT timeline.",
+   "thumb": "assets/thumbs/2026-11-15-53-dartmouth-1956-ai-in-one-summer.jpg",
+   "duration": 46.2,
+   "style": "Paper Halftone",
+   "due": "2026-11-16"
   }
  ],
  "labels": {
