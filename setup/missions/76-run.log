@@ -1,0 +1,33 @@
+MISSION 76 RUN, 2026-11-15 17:49 UTC
+npm install exit 0
+playwright install exit 0
+SHOT instagram/library/singles/2026-11-16/dev-to-english/out.png page_h=1350 broken=0 overflow=none errors=0
+SHOT dashboard/assets/thumbs/ig-2026-11-16-dev-to-english.png page_h=1350 broken=0 overflow=none errors=0
+SHOT instagram/library/singles/2026-11-16/prompt-libs/out.png page_h=1350 broken=0 overflow=none errors=0
+SHOT dashboard/assets/thumbs/ig-2026-11-16-prompt-libs.png page_h=1350 broken=0 overflow=none errors=0
+SHOT facebook/library/posts/2026-11-16-kid-tools/out.png page_h=1350 broken=0 overflow=none errors=0
+SHOT dashboard/assets/thumbs/fb-2026-11-16-kid-tools.png page_h=1350 broken=0 overflow=none errors=0
+rendered facebook/library/posts/2026-11-16-ai-slop-button/out/card.png (2160x2700)
+FITS
+SHOT dashboard/assets/thumbs/fb-2026-11-16-ai-slop-button.png page_h=1350 broken=0 overflow=none errors=0
+IMG dashboard/files/2026-11-16/fb-ai-slop-button.png 2160x2700 247251 bytes
+IMG dashboard/files/2026-11-16/fb-kid-tools.png 2160x2700 426130 bytes
+IMG dashboard/files/2026-11-16/ig-dev-to-english.png 1080x1350 123343 bytes
+IMG dashboard/files/2026-11-16/ig-prompt-libs.png 1080x1350 164593 bytes
+IMG dashboard/assets/thumbs/fb-2026-11-16-ai-slop-button.png 432x540 45480 bytes
+IMG dashboard/assets/thumbs/fb-2026-11-16-kid-tools.png 432x540 62813 bytes
+IMG dashboard/assets/thumbs/ig-2026-11-16-dev-to-english.png 432x540 40262 bytes
+IMG dashboard/assets/thumbs/ig-2026-11-16-prompt-libs.png 432x540 56845 bytes
+ROUTING {"reel":["instagram","youtube","tiktok","facebook","pinterest"],"carousel":["instagram","tiktok","pinterest"],"single":["instagram","facebook","pinterest"],"linkedin":["linkedin","facebook","substack_note","pinterest"],"facebook":["facebook_group"],"x":["x"],"substack":["substack"],"note":["substack_note"]}
+CAROUSEL 2026-11-12-ig-carousel-certs | Still paying to learn AI? (12 slides) | due 2026-11-16 | {"instagram":"ready","tiktok":"ready","pinterest":"ready"}
+NO CERT CAROUSEL FOUND
+FINAL ig-2026-11-16-dev-to-english | type single | due 2026-11-16 | tabs instagram,facebook,pinterest | empty caption tabs: none | file true | thumb true
+FINAL ig-2026-11-16-prompt-libs | type single | due 2026-11-16 | tabs instagram,facebook,pinterest | empty caption tabs: none | file true | thumb true
+FINAL fb-2026-11-16-ai-slop-button | type facebook | due 2026-11-16 | tabs facebook_group | empty caption tabs: none | file true | thumb true
+FINAL fb-2026-11-16-kid-tools | type facebook | due 2026-11-16 | tabs facebook_group | empty caption tabs: none | file true | thumb true
+FINAL x-2026-11-16-1 | type x | due 2026-11-16 | tabs x | empty caption tabs: none | file true | thumb true
+FINAL x-2026-11-16-2 | type x | due 2026-11-16 | tabs x | empty caption tabs: none | file https://t9018822343.p.clickup-attachments.com/t9018822343/cfc31878-7168-56f7-8ed5-50ce29499923/52_demis_hassabis_orbit_dial.mp4?view=open | thumb true
+FINAL x-2026-11-16-3 | type x | due 2026-11-16 | tabs x | empty caption tabs: none | file https://t9018822343.p.clickup-attachments.com/t9018822343/ae80060d-e52d-5ab1-9cf4-7b6bbf65b9cd/53_dartmouth_one_summer_paper_halftone.mp4?view=open | thumb true
+FINAL watchlist me.instagram shadab.do.ai | old key gone true
+FINAL board pieces 86
+COMMITTED
