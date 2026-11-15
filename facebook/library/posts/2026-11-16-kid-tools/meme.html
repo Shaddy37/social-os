@@ -1,0 +1,68 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- FB group meme, Nov 16: toys we had as kids vs the AI tools we use now. Drawn toys (CSS), real logos from brand/assets/logos. -->
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#FFF8EC;color:#17131F;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}
+.top{padding:60px 64px 0}
+.k{font:700 24px 'JetBrains Mono';letter-spacing:2px;color:#7C6F8E}
+h1{margin-top:14px;font:700 92px/0.98 'Space Grotesk';letter-spacing:-3.5px}
+h1 .g{background:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cols{display:grid;grid-template-columns:180px 46px 180px 1fr;gap:0 18px;padding:34px 64px 0;font:700 20px 'JetBrains Mono';letter-spacing:2px;color:#7C6F8E}
+.cols span{text-align:center}
+.rows{padding:12px 64px 0;display:flex;flex-direction:column;gap:20px}
+.row{display:grid;grid-template-columns:180px 46px 180px 1fr;gap:0 18px;align-items:center;height:196px}
+.tile{width:180px;height:180px;border-radius:28px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.then{background:#FFE7C2;border:3px dashed #E9B872}
+.now{background:#fff;border:3px solid #17131F;box-shadow:6px 6px 0 #17131F;flex-direction:column;gap:10px}
+.now img{width:84px;height:84px;object-fit:contain}
+.now em{font:700 17px 'JetBrains Mono';font-style:normal}
+.arr svg{width:46px;height:46px}
+.txt b{display:block;font:800 36px/1.1 'DM Sans';letter-spacing:-.6px}
+.txt p{margin-top:10px;font:500 27px/1.3 'DM Sans';color:#3E3748}
+/* magic 8 ball */
+.ball{width:136px;height:136px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#6b6b72 0,#1c1c22 38%,#000 72%);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 0 rgba(0,0,0,.12)}
+.win{width:64px;height:64px;border-radius:50%;background:#101a4d;display:flex;align-items:center;justify-content:center}
+.tri{width:44px;height:38px;background:#3550d6;clip-path:polygon(50% 100%,0 0,100% 0);display:flex;justify-content:center;padding-top:6px;font:800 11px 'DM Sans';color:#fff;letter-spacing:.5px}
+/* tamagotchi */
+.egg{width:120px;height:146px;border-radius:50% 50% 46% 46% / 58% 58% 42% 42%;background:linear-gradient(160deg,#F472B6,#C026D3);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;box-shadow:inset -8px -10px 0 rgba(0,0,0,.12)}
+.lcd{width:68px;height:56px;border-radius:10px;background:#C7D5A0;border:4px solid #7a2a73;position:relative}
+.px{position:absolute;background:#2e3a1c}
+.btns{display:flex;gap:10px}.btns i{width:13px;height:13px;border-radius:50%;background:#FDE68A;display:block}
+/* lego manual */
+.man{width:120px;height:146px;background:#fff;border-radius:8px;border:3px solid #17131F;position:relative;transform:rotate(-4deg)}
+.man .n{position:absolute;left:10px;top:6px;font:800 28px 'Space Grotesk'}
+.brick{position:absolute;height:26px;border-radius:4px}
+.brick:before{content:'';position:absolute;top:-8px;left:8px;width:12px;height:8px;border-radius:3px 3px 0 0;background:inherit;box-shadow:20px 0 0 var(--c),40px 0 0 var(--c)}
+/* encyclopedia */
+.books{display:flex;align-items:flex-end;gap:5px}
+.bk{width:26px;border-radius:4px 4px 2px 2px;display:flex;align-items:flex-start;justify-content:center;padding-top:10px;font:800 15px 'Space Grotesk';color:#FDE68A;border-top:6px solid #FDE68A}
+.mag svg{width:84px;height:84px}
+.foot{position:absolute;left:64px;right:64px;bottom:40px;display:flex;align-items:center;gap:16px}
+.ring{width:64px;height:64px;border-radius:50%;padding:4px;background:linear-gradient(135deg,#EA580C,#C026D3 50%,#6D28D9)}
+.ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 30%;border:3px solid #FFF8EC;display:block}
+.h{font:700 28px 'Space Grotesk'}
+.t{margin-left:auto;font:500 22px 'JetBrains Mono';color:#7C6F8E}
+</style></head><body>
+<div class="top"><div class="k">TOOLS WE HAD AS KIDS · TOOLS WE USE NOW</div><h1>Same toys.<br><span class="g">Bigger bills.</span></h1></div>
+<div class="cols"><span>THEN</span><span></span><span>NOW</span><span></span></div>
+<div class="rows">
+ <div class="row"><div class="tile then"><div class="ball"><div class="win"><div class="tri">YES</div></div></div></div><div class="arr" id="a1"></div>
+  <div class="tile now"><img src="https://local/brand/assets/logos/openai.svg"><em>ChatGPT</em></div>
+  <div class="txt" data-fit="t1"><b>Magic 8 Ball</b><p>Ask anything. Get a confident answer. Check it anyway.</p></div></div>
+ <div class="row"><div class="tile then"><div class="egg"><div class="lcd"><i class="px" style="left:24px;top:12px;width:14px;height:6px"></i><i class="px" style="left:20px;top:18px;width:22px;height:14px"></i><i class="px" style="left:22px;top:32px;width:6px;height:6px"></i><i class="px" style="left:34px;top:32px;width:6px;height:6px"></i><i class="px" style="left:48px;top:8px;width:5px;height:14px"></i><i class="px" style="left:48px;top:26px;width:5px;height:5px"></i></div><div class="btns"><i></i><i></i><i></i></div></div></div><div class="arr"></div>
+  <div class="tile now"><img src="https://local/brand/assets/logos/claudecode.svg"><em>Claude Code</em></div>
+  <div class="txt" data-fit="t2"><b>Tamagotchi</b><p>Look away for a minute and it's beeping for you again.</p></div></div>
+ <div class="row"><div class="tile then"><div class="man"><span class="n">1</span>
+   <i class="brick" style="--c:#DC2626;background:#DC2626;left:20px;top:100px;width:78px"></i>
+   <i class="brick" style="--c:#2563EB;background:#2563EB;left:32px;top:66px;width:58px"></i>
+   <i class="brick" style="--c:#FACC15;background:#FACC15;left:44px;top:32px;width:38px"></i></div></div><div class="arr"></div>
+  <div class="tile now"><img src="https://local/brand/assets/logos/claude.svg"><em>CLAUDE.md</em></div>
+  <div class="txt" data-fit="t3"><b>LEGO instructions</b><p>Skip one step and the whole build comes out wrong.</p></div></div>
+ <div class="row"><div class="tile then"><div class="books"><span class="bk" style="height:132px;background:#7F1D1D">A</span><span class="bk" style="height:132px;background:#1E3A8A">B</span><span class="bk" style="height:132px;background:#14532D">C</span><span class="bk" style="height:132px;background:#7F1D1D">D</span></div></div><div class="arr"></div>
+  <div class="tile now mag"><svg viewBox="0 0 24 24" fill="none" stroke="#17131F" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><em>Deep research</em></div>
+  <div class="txt" data-fit="t4"><b>Encyclopedia</b><p>Same answers. Now with 40 sources you'll never open.</p></div></div>
+</div>
+<div class="foot"><div class="ring"><img src="https://local/instagram/library/profile/profile-sticker.png"></div><div class="h">@shadab.do.ai</div><div class="t">which one did you have?</div></div>
+<script>const A='<svg viewBox="0 0 24 24" fill="none" stroke="#C026D3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>';document.querySelectorAll('.arr').forEach(e=>e.innerHTML=A);</script>
+</body></html>

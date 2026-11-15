@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- IG single, Nov 16: "Dev to English" translator meme. Render: node setup/missions/76/shoot.mjs <this> out.png -->
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#F6F3EE;color:#14121A;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{padding:66px 64px 0}
+.bar{display:flex;align-items:center;gap:18px}
+.lang{font:600 28px 'DM Sans';padding:14px 26px;border-radius:999px;background:#fff;border:2px solid #E4DED5}
+.lang.on{background:#14121A;color:#fff;border-color:#14121A}
+.swap{width:58px;height:58px;border-radius:50%;background:#fff;border:2px solid #E4DED5;display:flex;align-items:center;justify-content:center}
+.swap svg{width:28px;height:28px}
+h1{font:700 86px/1.0 'Space Grotesk';letter-spacing:-3px;margin-top:40px}
+h1 .g{background:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rows{margin-top:44px;display:flex;flex-direction:column;gap:16px}
+.row{display:grid;grid-template-columns:1fr 56px 1fr;align-items:stretch;height:146px}
+.src,.dst{border-radius:22px;padding:0 28px;display:flex;align-items:center}
+.src{background:#E9E4DC;font:500 27px/1.3 'JetBrains Mono';color:#3D3846;letter-spacing:-.3px}
+.dst{background:#fff;font:800 34px/1.18 'DM Sans';letter-spacing:-.1px;box-shadow:0 2px 0 #E4DED5}
+.arr{display:flex;align-items:center;justify-content:center}
+.arr svg{width:30px;height:30px}
+.foot{position:absolute;left:64px;right:64px;bottom:50px;display:flex;align-items:center;gap:18px}
+.ring{width:72px;height:72px;border-radius:50%;padding:4px;background:linear-gradient(135deg,#EA580C,#C026D3 50%,#6D28D9)}
+.ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 30%;border:3px solid #F6F3EE;display:block}
+.h{font:700 30px 'Space Grotesk';letter-spacing:-.5px}
+.t{margin-left:auto;font:500 24px 'JetBrains Mono';color:#8A8393}
+</style></head><body><div class="wrap">
+<div class="bar"><span class="lang on">Developer</span><span class="swap"><svg viewBox="0 0 24 24" fill="none" stroke="#14121A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></span><span class="lang">English</span></div>
+<h1>What devs say,<br><span class="g">what they mean.</span></h1>
+<div class="rows" id="rows"></div>
+</div>
+<div class="foot"><div class="ring"><img src="https://local/instagram/library/profile/profile-sticker.png"></div><div class="h">@shadab.do.ai</div><div class="t">auto-detected: lies</div></div>
+<script>
+const R=[["\"It's a one-line change.\"","I haven't opened the file."],["\"LGTM.\"","I read the title."],["\"Works on my machine.\"","Not my problem anymore."],["\"I'll add tests later.\"","There will be no tests."],["\"The AI wrote most of it.\"","Please don't ask how it works."]];
+const A='<svg viewBox="0 0 24 24" fill="none" stroke="#C026D3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+document.getElementById('rows').innerHTML=R.map((r,i)=>`<div class="row"><div class="src" data-fit="src${i}">${r[0]}</div><div class="arr">${A}</div><div class="dst" data-fit="dst${i}">${r[1]}</div></div>`).join('');
+</script></body></html>
