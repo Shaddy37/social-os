@@ -1,0 +1,13 @@
+HOW TO POST THE GUIDE (about 10 minutes)
+
+0. The pictures load from github.com/Shaddy37/kinetic-reels/docs/guide (pushed Nov 15), so they come with the paste.
+1. Open guide.html (ClickUp pack substack-guide-v3.zip) in Chrome.
+2. Click just before the title, scroll down, Shift+click after "Shadab". Copy.
+3. New post in Substack, paste into the body. The title and subtitle go into Substack's own title fields: cut them from the body and paste them there.
+4. Yellow boxes = add by hand, then delete the box:
+   - [VIDEO reference-reel-1...]: click the video button in the Substack toolbar, upload the reel 47 MP4.
+   - [VIDEO reference-reel-2...]: upload how-it-works.mp4 once the repo's voice test has made it (needs the GEMINI_API_KEY secret). Not ready yet? Delete the whole "Reference reel 2" section, the post still reads well.
+   - [YOUR SCREENSHOT A] and [YOUR SCREENSHOT B]: your two screenshots (blur the key in B).
+5. If any picture shows as a broken box: delete it and drag in the same file from img/ (the file names match the [IMAGE: ...] lines in guide.md).
+6. Settings: cover image img/01-cover.jpg (riso illustration, 1960x1400), SEO title + description from the board blocks.
+7. Preview on your phone before you send. GIFs play on their own in email and on the web.
