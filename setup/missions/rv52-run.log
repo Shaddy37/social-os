@@ -1,0 +1,38 @@
+MISSION rv52 RUN, 2026-11-15 16:40 UTC
+VOICE OK r52_hassabis gemini-3.8-flash-tts 2509468 bytes
+VOICE OK r53_dartmouth gemini-3.8-flash-tts 2474908 bytes
+total 4880
+drwxr-xr-x  2 runner runner    4096 Nov 15 16:40 .
+drwxrwxrwt 13 root   root      4096 Nov 15 16:40 ..
+-rw-r--r--  1 runner runner 2509468 Nov 15 16:40 r52_hassabis_vo.wav
+-rw-r--r--  1 runner runner 2474908 Nov 15 16:40 r53_dartmouth_vo.wav
+SHOT nobel-top
+SHOT nb_struct | “for protein structure prediction”
+SHOT nb_200 | In 2020, Demis Hassabis and John Jumper presented an AI model called AlphaFold2. With its help, they have been able to predict the structure of virtually all th
+SHOT afdb-top
+SHOT af_200 | Today, I’m incredibly excited to share the next stage of this journey. In partnership with EMBL’s European Bioinformatics Institute (EMBL-EBI), we’re now releas
+SHOT demiswiki-top
+SHOT dh_theme | Asked by Cambridge University to take a gap year owing to his young age,[24] Hassabis began his computer games career at Bullfrog Productions after entering an 
+SHOT dh_400 |  "Demis Hassabis: the secretive computer boffin with the £400 million brain". The Daily Telegraph. 28 January 2014. Archived from the original on 10 May 2018. R
+SHOT dprop-top
+SHOT dp_10man | We propose that a 2 month, 10 man study of artificial intelligence be carried out during the summer of 1956 at Dartmouth College in Hanover, New Hampshire. The 
+SHOT dp_summer | We propose that a 2 month, 10 man study of artificial intelligence be carried out during the summer of 1956 at Dartmouth College in Hanover, New Hampshire. The 
+SHOT dwiki-top
+SHOT dw_conv | The Dartmouth Summer Research Project on Artificial Intelligence was a 1956 summer workshop widely considered[1][2][3] to be the founding event of artificial in
+SHOT dw_full | Ray Solomonoff, Marvin Minsky, and John McCarthy were the only three who stayed for the full time. Trenchard took attendance during two weeks of his three-week 
+UPLOADED af_200.png
+UPLOADED afdb-top.png
+UPLOADED demiswiki-top.png
+UPLOADED dh_400.png
+UPLOADED dh_theme.png
+UPLOADED dp_10man.png
+UPLOADED dp_summer.png
+UPLOADED dprop-top.png
+UPLOADED dw_conv.png
+UPLOADED dw_full.png
+UPLOADED dwiki-top.png
+UPLOADED nb_200.png
+UPLOADED nb_struct.png
+UPLOADED nobel-top.png
+UPLOADED r52_hassabis_vo.wav
+UPLOADED r53_dartmouth_vo.wav
