@@ -4353,6 +4353,114 @@
    "thumb": "assets/thumbs/2026-11-14-51-vibe-coding.jpg",
    "duration": 33.6,
    "style": "Swiss Editorial"
+  },
+  {
+   "id": "substack-2026-11-14-kinetic-reels-guide",
+   "type": "substack",
+   "title": "Substack guide: I turned my coding agent into a reel studio. Here's the skill, free.",
+   "made": "2026-11-14",
+   "note": "Guide for the kinetic-reels skill (github.com/Shaddy37/kinetic-reels). Images in substack/issues/2026-11-14-kinetic-reels-guide/img. Add your 2 screenshots, then paste the link into the LinkedIn C1 and the SKILL reply.",
+   "format": "article",
+   "style": "Substack editorial",
+   "files": {
+    "main": "files/2026-11-14/substack-header.png",
+    "alt": "files/2026-11-14/substack-header-no-text.png"
+   },
+   "status": {
+    "substack": "draft"
+   },
+   "posted": {},
+   "copy": {
+    "substack": [
+     {
+      "label": "Title",
+      "text": "I turned my coding agent into a reel studio. Here's the skill, free."
+     },
+     {
+      "label": "Subtitle",
+      "text": "One topic in, a finished 40-second reel out. Voice, captions, real screenshots, music. Every step, from installing Claude Code to your first MP4."
+     },
+     {
+      "label": "Email preview text",
+      "text": "My reel got 120 views and a 3-second watch time. Here's what I built after that, and you can use it for free."
+     },
+     {
+      "label": "SEO title + description",
+      "text": "How to make Instagram reels with Claude Code: free skill, step by step\n\nA free, open source agent skill for Claude Code, Codex and OpenCode that makes a finished vertical reel from one topic: Gemini voiceover, word-by-word captions, real screenshots and CC0 music. Full setup guide."
+     },
+     {
+      "label": "Article body (or open guide.html, copy all, paste). Upload each IMAGE nn where it says so",
+      "text": "[IMAGE 01: 09-subA.png]\n\nA few weeks ago I posted a reel on a new Instagram account. It got 120 views. The average watch time was about 3 seconds.\n\nThree seconds. People saw it, gave it a moment, and left.\n\nSo I went back and watched it the way a stranger would. The hook opened on a dark screen, then everything flipped to a light theme. On my screen it looked fine. To someone scrolling, it looked like a second video starting, and the thumb moved on. My next reel had its own problems. In the first cut the music was too loud and the pace felt rushed, like I was trying to fit a lecture into a sneeze.\n\nNone of that was a content problem. It was a making problem. I was fixing every reel by hand and still getting the basics wrong.\n\nSo I stopped editing reels and started building the thing that makes them. I posted one of its reels on LinkedIn, said my agent made it in one shot, and promised to show the full process. This is that process, and the skill is free on GitHub so you can run it yourself.\n\n## What you get at the end\n\nThis is the reel the skill makes. Same files, same voice, same result every time you render it.\n\n[IMAGE 02: 04-frames.png]\n\nIt's 39 seconds long. Seven keycaps are already falling on the first frame. The seventh one is locked, and it only opens at the end, so you have a reason to stay. A small header counts 1/7, 2/7, 3/7 the whole way through. Every caption word shows up the moment it's spoken. When I say \"the real docs\", the real docs page is on screen with its link under it.\n\nYou don't open an editor at any point. You type one sentence to your agent and it does the rest.\n\n## How it works, in plain words\n\nEach reel is a single web page. That page can draw any moment of the video, say second 12.4, exactly the same way every time. A browser you never see takes a picture of each moment, 30 times per second, and ffmpeg stitches those pictures together with the voice and the music.\n\nBecause it's a page and not a timeline, your agent can read it, change one line, and check its own work. That last part matters more than it sounds. Before it renders anything, the skill checks the layout every 0.2 seconds: nothing off the edge of the screen, no two cards on top of each other, no text cut off inside a card.\n\n[IMAGE 03: 07-pipeline.png]\n\n## What it costs\n\nThe skill is free and open source.\n\nThe voice comes from Google's Gemini text-to-speech with your own API key. There's a free tier, and one reel is one request. If you ever go past the free limit, a 45-second voiceover costs about a cent.\n\nThe music is a CC0 track that ships with the skill. CC0 means no credit line and nobody can claim your video.\n\nYou do need an agent. Claude Code needs a paid Claude plan or API credits. Codex works with a ChatGPT plan. OpenCode is free and open source, and you plug in whatever model you like. The skill works in all three, and in Google's Antigravity too.\n\n## Step 1: Install your agent\n\nI use Claude Code, so that's what I'll show. If you already have Codex or OpenCode, skip to step 2.\n\n[IMAGE 04: 02-install.png]\n\nOpen a terminal and paste the line for your system. On a Mac or Linux:\n\n```\ncurl -fsSL https://claude.ai/install.sh | bash\n```\n\nOn Windows, in PowerShell:\n\n```\nirm https://claude.ai/install.ps1 | iex\n```\n\nThe installer doesn't show progress, so give it a minute. Then open a new terminal window and type `claude --version`. If you see a version number, you're set. Go into any folder you want to work in and type `claude` to sign in.\n\n[YOUR SCREENSHOT A: Claude Code open in your project folder, right after you sign in]\n\n## Step 2: Install the three tools it needs\n\nThe skill needs Node.js, Python and ffmpeg. You might have some of them already. Don't guess, the skill checks for you in step 3.\n\n- **Node.js 18 or newer:** download it from nodejs.org.\n- **Python 3:** from python.org. On Windows, tick \"Add Python to PATH\" in the installer. It's easy to miss and it saves you a headache later.\n- **ffmpeg:** on a Mac, `brew install ffmpeg`. On Windows, `winget install Gyan.FFmpeg`. On Linux, `sudo apt install ffmpeg`.\n\nClose the terminal and open a new one after installing, so it picks everything up.\n\nYou'll see people mention Remotion or HyperFrames for making videos with code. You don't need either here. This skill drives a browser directly through Playwright, which keeps the setup small. And there's no license to worry about if you use it for work.\n\n## Step 3: Add the skill\n\nIn your project folder, run:\n\n```\nnpx skills add Shaddy37/kinetic-reels\n```\n\nIt asks which agent you use and puts the skill where that agent looks for skills. If you're on Claude Code and prefer plugins, this works too:\n\n```\n/plugin marketplace add Shaddy37/kinetic-reels\n/plugin install kinetic-reels@kinetic-reels\n```\n\nThen run the setup once. It installs the renderer, a copy of Chromium and two small Python packages, then runs a check it calls the doctor:\n\n```\nnode .claude/skills/kinetic-reels/scripts/setup.mjs\n```\n\n(If your agent put the skill somewhere else, like `.agents/skills/`, use that path. Or just ask your agent to run the kinetic-reels setup. It knows where it put it.)\n\n[IMAGE 05: 03-doctor.png]\n\nEvery line should say PASS. If one says FIX, it tells you the exact command for your system. Run that command, run the doctor again, and move on when it says ALL GOOD.\n\n## Step 4: Get your free voice key\n\n1. Go to aistudio.google.com/apikey and sign in with your Google account.\n2. Click **Create API key** and copy it.\n3. In your project folder, make a file called `.env` with one line:\n\n```\nGEMINI_API_KEY=paste-your-key-here\n```\n\nThat's it. Never post that file anywhere and never commit it to GitHub.\n\n[YOUR SCREENSHOT B: the AI Studio API key page, with your key blurred out]\n\nThe voice I use is called Puck. It's quick and bright with a little grin in it, which suits short tech videos. You can pick another one (Kore, Charon, Fenrir, Aoede and more), but pick one and stick with it. People start to recognize your reels by ear before they see your name.\n\n## Step 5: Render the example first\n\nBefore you spend a single voice request, make sure the whole pipeline works on your machine. The skill comes with the reel from the top of this post, including its voice take. Tell your agent:\n\n> Render the kinetic-reels example and tell me if finish.py says PASS.\n\nOr run it yourself:\n\n[IMAGE 06: 06-render.png]\n\nOn the machine I tested it on, that's 1,176 frames in 79 seconds. A laptop might take a few minutes. When it says PASS, open `out/final.mp4`. You should get the same reel you saw above, frame for frame.\n\n## Step 6: Make your own\n\nNow the fun part. Open your agent in your project folder and type something like:\n\n> Use the kinetic-reels skill. Make a 40-second reel about the 5 Cursor shortcuts I use every day.\n\nThe first time, it asks for three things: your handle (that's the watermark), your name and a square photo for the end card. Then it shows you a plan before it builds anything: each scene, how long it runs, what's on screen and where every screenshot comes from.\n\nRead that plan. It's the cheapest moment to change your mind.\n\nIf it can't find something real, like a logo or a page to screenshot, it stops and asks you for it. That's on purpose. It will never invent a logo, fake a screenshot or generate a face. A reel that shows the real docs page earns more trust than one that shows a pretty mockup.\n\nThen it writes the script, makes the voice, times every caption to the voice, builds the scenes, checks them, adds the sound and renders. You get `reels/<name>/out/final.mp4` and a cover image.\n\n[IMAGE 07: 08-folder.png]\n\nEvery reel lives in its own folder, so you can come back a week later, change one word and render it again.\n\n## The check that saved me\n\nWhen I tested the starter template, I typed a long install command into a little terminal card. It looked fine in my head. The layout check disagreed:\n\n[IMAGE 08: 05-judge.png]\n\nThe command was wider than its card, so the end of it got cut off. On a phone you'd barely notice. But people do notice. A cut-off word makes a video feel cheap even when they can't say why. I shortened the command, ran the check again, and got LAYOUT PASS.\n\nYour agent does this loop on its own. It also takes stills from inside every scene and looks at them before it renders, the same way you'd scrub through a video before posting.\n\n## Making the voice sound right\n\nThe script lives in a small file called `tts.json`. It's split into parts (hook, body, payoff, sign-off) and each part gets its own direction. Here's the hook direction I use:\n\n> Young builder making a fast tech reel, straight into a phone mic. Leaning in close, punchy, a little smug like he's about to share a secret.\n\nYou can drop small tags into the text: `<short pause>` after the hook, `<chuckle>` after a line that's a bit ironic, `<gasp>` right before a surprising number. One tag every two or three lines is plenty. Any more and it starts sounding like a radio ad.\n\nTwo things I learned the hard way. Write numbers as words in the voice script (\"eighty-five thousand\") and as digits on screen. And always listen to the take before you build on it. Text-to-speech sometimes skips a line or says a product name wrong. Fix the text and make it again. It takes ten seconds.\n\nThe skill also trims every long pause down to a third of a second. A reel with dead air feels slow even when the content is good.\n\n## What I'd tell you before your first post\n\nThese came from posting and watching the numbers, not from a course.\n\n**Put the payoff in the first line.** \"Seven Claude Code shortcuts almost nobody uses\" works. \"Today I want to show you something cool\" doesn't. People decide in the first couple of seconds.\n\n**Move on frame zero.** The first frame should already have something in motion. A still first frame looks like a photo, and people scroll past photos.\n\n**Keep one look the whole way through.** This was my 3-second reel. Never switch from dark to light halfway, or from one style to another.\n\n**Give lists a counter.** A small \"3 of 7\" at the top tells people how much is left, and that's oddly calming. Add an open loop in the second line (\"and number seven saves me hours\") and pay it off at the end.\n\n**Keep the music quiet.** The voice should always sit on top. The skill's defaults are already set low because I got this wrong first.\n\n**Write a new ending every time.** Ask people to save it, send it to the friend it's for, or answer one real question. \"Follow for more\" is wallpaper.\n\n## If something goes wrong\n\nMost problems are one of these:\n\n- **\"ffmpeg not found\":** install it (step 2), then open a new terminal.\n- **Chromium won't start:** go into the skill folder and run `npx playwright install chromium`.\n- **The voice says 429:** you hit the free limit for now. Wait a bit, or turn on billing in AI Studio.\n- **A caption lands a little early or late:** ask your agent to nudge that word's timing. It's one number.\n\nThere's a longer list in the skill's `references/TROUBLESHOOTING.md`, and the doctor catches most setup problems before they bite.\n\n## Get it\n\nThe skill is free and open source: **github.com/Shaddy37/kinetic-reels**\n\nIf you make something with it, send it to me. I want to see what people make with this way more than I want another like. And if you get stuck, reply to this email and tell me which step. I'll fix the guide so the next person doesn't get stuck there.\n\nShadab"
+     },
+     {
+      "label": "Your 2 screenshots",
+      "text": "A. Claude Code open in a project folder right after you sign in.\nB. aistudio.google.com/apikey after Create API key, key blurred."
+     }
+    ]
+   },
+   "alt": "Editorial header: A free skill for your coding agent. One topic in. A finished reel out. By Shadab Shams, next to a phone showing a frame of the reel with the Shift + Tab keycaps.",
+   "thumb": "assets/thumbs/substack-2026-11-14-kinetic-reels-guide.png"
+  },
+  {
+   "id": "li-2026-11-15-20-animations",
+   "type": "linkedin",
+   "title": "LinkedIn GIF: 20 animations you can build with Claude Code",
+   "made": "2026-11-15",
+   "note": "Post today. GIF 1080x1350, 6 s loop, 4.3 MB (MP4 also in files). Post about 1030 characters, C1 at 60 s, C2 at 45 min.",
+   "format": "gif",
+   "style": "motion grid (20 code tiles)",
+   "files": {
+    "main": "files/2026-11-15/li-20-animations.gif",
+    "still": "files/2026-11-15/li-20-animations-still.png",
+    "video": "files/2026-11-15/li-20-animations.mp4"
+   },
+   "status": {
+    "linkedin": "ready",
+    "facebook": "ready",
+    "substack_note": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (paste as is)",
+      "text": "Stop keyframing motion graphics by hand.\n⠀\n20 animations. One 6-second loop. Zero keyframes.\n⠀\nEvery tile in this GIF is plain code: a canvas and a little math. And every one is something you can ask Claude Code for.\n⠀\nThe prompt that gets it right has 4 parts:\n⠀\n1. What moves: \"Particles pull into a star, then drift apart.\"\n2. How long: \"6 seconds, loops with no jump.\"\n3. The look: \"Dark background, violet to orange.\"\n4. The output: \"Render 1080x1350 frames with Playwright, stitch a GIF with ffmpeg.\"\n⠀\nMost people skip part 4. Then they get a pretty web page they can't post.\n⠀\nCopy one of these today:\n⠀\n→ \"A number rolls from 0 to 48,240 while a line chart draws under it.\"\n→ \"A Deploy button becomes a spinner, then a green Live badge.\"\n→ \"A ball bounces with squash, stretch and a soft shadow.\"\n⠀\nAsk for one tile first. Check a still. Then ask for the grid.\n⠀\nWhich tile would you post first? Reply with the number.\n⠀\nFollow me for one AI build a week.\nShare it with a designer who still keyframes by hand.\nRepost if it helped."
+     },
+     {
+      "label": "C1 (60 s after posting)",
+      "text": "Tomorrow on my Substack: a free skill that makes full reels with your coding agent, voice and captions included. Subscribe so it lands in your inbox: shadabdoai.substack.com"
+     },
+     {
+      "label": "C2 (45 min after)",
+      "text": "Know someone who still pays for stock motion graphics? Repost this for them."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "FB profile caption (post the MP4 or the GIF)",
+      "text": "20 animations, zero keyframes. Every tile here is plain code you can ask Claude Code for.\n⠀\nThe trick is a 4-part prompt: what moves, how long, the look, and the output (\"render it to a GIF with Playwright and ffmpeg\"). Skip the last part and you get a web page you can't post.\n⠀\nStart with one tile, then ask for the grid."
+     }
+    ],
+    "substack_note": [
+     {
+      "label": "Substack Note (attach the GIF)",
+      "text": "Every tile in this grid is code. Canvas, a little math, zero keyframes.\n⠀\nThe prompt that works: what moves, how long, the look, and the output. Most people forget the output line (\"render it to a GIF\") and end up with a page they can't post."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "20 motion graphics you can build with Claude Code (no After Effects)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Particles, glass cards, a 3D globe, kinetic type, confetti, liquid blobs and more: 20 looping animations made in plain code. Use a 4-part prompt in Claude Code (what moves, how long, the look, the output) and render the frames to a GIF with Playwright and ffmpeg. #ClaudeCode #MotionDesign #AIDesign"
+     }
+    ]
+   },
+   "alt": "Animated grid titled 20 animations you can build with Claude Code, with the middle word cycling through physics, particle, 3D, type, data and UI, by Shadab Shams. Twenty looping tiles drawn in code: particles forming a star, gradient flow, a glass card tilting, a dotted globe with arcs, a line chart drawing, a morphing blob, a dot grid wave, cards shuffling, a number rolling, a twisting ribbon, liquid blobs merging, layers exploding, rings orbiting, the words WRITE IT ONCE, a Deploy button turning into a Live badge, a confetti burst, text decoding, a bouncing ball, a terminal typing, and audio bars.",
+   "thumb": "assets/thumbs/li-2026-11-15-20-animations.png"
   }
  ],
  "labels": {

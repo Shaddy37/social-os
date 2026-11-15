@@ -71,3 +71,4 @@ fb32 · 2026-11-10 · Plain X versions of the 5 memes (render --bare, library/x/
 65 · 2026-11-14 · reels 48-51, four new styles, on the board
 65 · 2026-11-14 · Substack guide (kinetic-reels) on the board
 66 · 2026-11-15 · LinkedIn 20-animations GIF with captions (x-cards excluded)
+67 · 2026-11-15 · Substack guide v3 (riso) on the board
