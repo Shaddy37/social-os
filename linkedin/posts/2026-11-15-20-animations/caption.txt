@@ -1,0 +1,35 @@
+----- Post (paste as is) -----
+Stop keyframing motion graphics by hand.
+⠀
+20 animations. One 6-second loop. Zero keyframes.
+⠀
+Every tile in this GIF is plain code: a canvas and a little math. And every one is something you can ask Claude Code for.
+⠀
+The prompt that gets it right has 4 parts:
+⠀
+1. What moves: "Particles pull into a star, then drift apart."
+2. How long: "6 seconds, loops with no jump."
+3. The look: "Dark background, violet to orange."
+4. The output: "Render 1080x1350 frames with Playwright, stitch a GIF with ffmpeg."
+⠀
+Most people skip part 4. Then they get a pretty web page they can't post.
+⠀
+Copy one of these today:
+⠀
+→ "A number rolls from 0 to 48,240 while a line chart draws under it."
+→ "A Deploy button becomes a spinner, then a green Live badge."
+→ "A ball bounces with squash, stretch and a soft shadow."
+⠀
+Ask for one tile first. Check a still. Then ask for the grid.
+⠀
+Which tile would you post first? Reply with the number.
+⠀
+Follow me for one AI build a week.
+Share it with a designer who still keyframes by hand.
+Repost if it helped.
+
+----- C1 (60 s after posting) -----
+Tomorrow on my Substack: a free skill that makes full reels with your coding agent, voice and captions included. Subscribe so it lands in your inbox: shadabdoai.substack.com
+
+----- C2 (45 min after) -----
+Know someone who still pays for stock motion graphics? Repost this for them.

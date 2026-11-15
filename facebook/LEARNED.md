@@ -30,3 +30,5 @@ Shared lessons (voice, faces, logos, no repeats, the world audience) stay in bra
 - Enforced: PLAYBOOK.md, engine/check.mjs (reels and LinkedIn posts out of groups, the contrarian cap, the angle rotation, one caption per group), AGENTS.md law 29, /fb.
 
 - Nov 14: Arena cards (bingo, tier, keep-one) got zero likes. Owner paused the Arena look; x-card for every group piece for now.
+
+- Nov 15: owner rejected the x-card look for group posts ("very very bad"). Arena is paused too. Ask him for the next group design before making more.
