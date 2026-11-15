@@ -1,0 +1,14 @@
+MISSION 72 RUN, 2026-11-15 16:53 UTC
+EDITS 1 | test asks flagged: true | tool found: false
+SLOP SCAN linkedin/posts/2026-11-14-one-shot-reel/caption.txt: score 65 | red 2 | amber 1 | 990 chars | line 1 52 chars
+  RED   Arrow bullets everywhere [10 arrow lines] : Arrow bullets went 0.6% to 12.3% of posts: one short list max
+  RED   More than one ask [3 asks] : One ask per post: save OR repost OR one real question
+  AMBER Short for a build story [990 chars] : 1,300 to 2,000 earns more dwell when the material is there
+  ok    Line 1 length [52 chars, 12 words]
+  ok    Has a number
+SLOP SCAN linkedin/posts/2026-11-15-20-animations/caption.txt: score 65 | red 2 | amber 1 | 1029 chars | line 1 40 chars
+  RED   Burned opener in line 1 [Stop keyframing motion graphics by hand.] : Lead with what you did, saw or broke
+  RED   More than one ask [4 asks] : One ask per post: save OR repost OR one real question
+  AMBER Short for a build story [1029 chars] : 1,300 to 2,000 earns more dwell when the material is there
+  ok    Line 1 length [40 chars, 6 words]
+  ok    Has a number
