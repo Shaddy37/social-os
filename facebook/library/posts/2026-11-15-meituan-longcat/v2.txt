@@ -1,0 +1,11 @@
+The company that delivers your dinner in China just open-sourced a 1.6 trillion parameter AI model.
+
+Meituan's LongCat-2.5 never touched an Nvidia GPU. It was trained on Chinese chips, and the weights are free under the MIT license.
+
+It scores 88.4 on Terminal Bench 2.1. Meituan puts Claude Opus 5 at 89.1. (On the harder version, Opus 5 still leads 53.9 to 38.5, so it's not a clean win.)
+
+Unpopular opinion: the "which model is best" debate is getting less useful every month.
+
+The top models are bunching up. The winners will be the people who build good systems around whatever model is cheap and good enough this week.
+
+Are you loyal to one AI model, or do you switch when something cheaper shows up?

@@ -1,0 +1,13 @@
+Plot twist of the week: one of the strongest open AI models for coding agents comes from a food delivery app.
+
+Meituan released the weights for LongCat-2.5:
+1.6 trillion parameters, about 48 billion used per token
+Trained without Nvidia chips
+MIT license, free for commercial use
+It plugs into Claude Code, Codex and Hermes
+
+On Terminal Bench 2.1 it scores 88.4 against 89.1 that Meituan lists for Claude Opus 5. On the harder version Opus 5 still leads by a lot.
+
+My take: the model is turning into the cheap part. Your prompts, your tools and your workflow are where the real value sits now.
+
+Which would you trust with your codebase: the best model, or a free one that's nearly as good?

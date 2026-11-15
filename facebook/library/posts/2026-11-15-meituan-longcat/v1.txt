@@ -1,0 +1,13 @@
+A food delivery company just released an AI model that sits 0.7 points behind Claude Opus 5 on a coding test.
+
+Meituan, the Chinese app people use to order dinner, released LongCat-2.5 this week.
+
+1.6 trillion parameters. Trained on Chinese chips, not a single Nvidia GPU. Free weights under the MIT license, so anyone can use it, even commercially.
+
+On Terminal Bench 2.1 (coding agents working in a terminal) it scores 88.4. Meituan lists Claude Opus 5 at 89.1.
+
+To be fair: that's Meituan's own table, and on the harder version of the test Opus 5 still wins big, 53.9 to 38.5.
+
+My contrarian take: stop choosing your AI by the leaderboard. When a delivery app gets this close to the top, the model stops being anyone's edge. What you build on top of it is the part nobody can copy.
+
+Would you switch your coding agent to a free model if it was this close?
