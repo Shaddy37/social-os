@@ -1,10 +1,7 @@
 {"pages": [
- {"name": "thinking", "url": "https://platform.claude.com/docs/en/build-with-claude/thinking", "needles": [["th_billed", "billed as output tokens, even when"], ["th_omitted", "the default on many models"], ["th_cant", "can.t be turned off on these models"]]},
- {"name": "extthink", "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking", "needles": [["th_medium", "Haiku 5.5 default to"], ["th_usage", "thinking_tokens"]]},
- {"name": "pricing", "url": "https://platform.claude.com/docs/en/about-claude/pricing", "needles": [["pr_opus", "^Claude Opus 5\\.5$"]]},
- {"name": "arxiv", "url": "https://arxiv.org/abs/2503.23674", "needles": [["ax_title", "Large Language Models Pass the Turing Test"], ["ax_73", "judged to be the human 73%"]]},
- {"name": "cmi", "url": "https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence", "needles": [["cm_open", "I propose to consider the question"], ["cm_70", "70 per cent"]]},
- {"name": "gq4", "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2024/", "needles": [["g_seven", "seven products and platforms with over 2 billion users"]]},
- {"name": "gmaps", "url": "https://9to5google.com/2024/10/29/google-maps-2-billion/", "needles": [["g_list", "Search, Gmail, Android, Chrome, Play Store"]]},
- {"name": "bbcvibe", "url": "https://www.bbc.com/news/articles/cpd2y053nleo", "needles": [["v_title", "named word of the year by Collins"], ["v_coined", "coined in February by OpenAI co-founder"]]}
+ {"name": "nobel", "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/", "needles": [["nb_struct", "for protein structure prediction"], ["nb_200", "200 million"]]},
+ {"name": "afdb", "url": "https://deepmind.google/discover/blog/alphafold-reveals-the-structure-of-the-protein-universe/", "needles": [["af_200", "200 million"]]},
+ {"name": "demiswiki", "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "needles": [["dh_theme", "Theme Park"], ["dh_400", "400 million"]]},
+ {"name": "dprop", "url": "http://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html", "needles": [["dp_10man", "10 man study"], ["dp_summer", "carefully selected group"]]},
+ {"name": "dwiki", "url": "https://en.wikipedia.org/wiki/Dartmouth_workshop", "needles": [["dw_conv", "Constitutional Convention"], ["dw_full", "full time"]]}
 ]}
