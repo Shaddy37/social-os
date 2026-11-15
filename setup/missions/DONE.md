@@ -78,3 +78,4 @@ fb32 · 2026-11-10 · Plain X versions of the 5 memes (render --bare, library/x/
 rv52 · 2026-11-15 · VO reels 52-53 + source shots
 71 · 2026-11-15 · The Scroll page + slop scan wired into Pantheon
 72 · 2026-11-15 · slop scan fixes
+73 · 2026-11-15 · Monday LinkedIn post rewritten, board synced
