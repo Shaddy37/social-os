@@ -1,0 +1,17 @@
+MISSION 69 RUN, 2026-11-15 16:01 UTC
+PLAN set: instagram 4, facebook 5, facebook_group 2, linkedin 1, x 4, substack_note 1, tiktok 3, youtube 2, pinterest 5
+HELD FOR MON NOV 16: li-2026-11-14-one-shot-reel, substack-2026-11-14-kinetic-reels-guide
+EDIT dashboard/assets/app.js "const STATUS = ['ready', 'scheduled', 'posted'];"
+EDIT dashboard/assets/app.js "const allPosted = p => plats(p).length && done(p) "
+EDIT dashboard/assets/app.js "${p.status[k] === 'posted' ? ' ✓' : p.status[k] =="
+EDIT dashboard/assets/app.js "const nx = to || STATUS[(STATUS.indexOf(p.status[k"
+EDIT dashboard/assets/app.js "if (nx === 'posted') p.posted[k] = new Date(Date.n"
+EDIT region dashboard/assets/app.js function renderAgora() {
+EDIT dashboard/assets/app.js "/* ---------- ATELIER ---------- */"
+EDIT dashboard/assets/app.js "${STATUS.map(s => `<button class=\"${st === s ? 'on"
+EDIT dashboard/assets/app.js "h.push(`<div><span class=\"dot\"></span><span>Board:"
+EDIT dashboard/assets/app.js "function render() {\n  renderNav();"
+EDIT dashboard/index.html "</style>"
+EDIT dashboard/README.md "## Statues"
+SYNTAX OK
+SMOKE OK | rooms rendered | checklist boxes 46 | today {"need":27,"got":10,"left":[{"pl":"instagram","t":"reel","n":1},{"pl":"instagram","t":"carousel","n":1},{"pl":"instagram","t":"single","n":1},{"pl":"facebook","t":"carousel","n":1},{"pl":"facebook","t":"linkedin","n":1},{"pl":"facebook_group","t":"facebook","n":1},{"pl":"linkedin","t":"linkedin","n":1},{"pl":"x","t":"x","n":3},{"pl":"x","t":"linkedin","n":1},{"pl":"substack_note","t":"linkedin","n":1},{"pl":"tiktok","t":"carousel","n":1},{"pl":"pinterest","t":"reel","n":1},{"pl":"pinterest","t":"carousel","n":1},{"pl":"pinterest","t":"single","n":1},{"pl":"pinterest","t":"linkedin","n":1}]} | missed rows 57 | title (17 left) Pantheon · Social OS
