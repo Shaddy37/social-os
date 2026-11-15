@@ -4,7 +4,7 @@ trigger: always_on
 
 # Writing LinkedIn posts, Nov 2026 (agents: always on)
 
-Long reference with every number, hook type, skeleton and example: `dashboard/scroll.html` (Shadab reads the same page at localhost:4321/scroll before every post). Algorithm rules: `02-linkedin-2026.md`. Where these clash with gold examples or `brand/VOICE.md`, these win.
+Long reference with every number, hook type, skeleton and example: `dashboard/assets/scroll.html` (Shadab reads the same page at localhost:4321/assets/scroll.html before every post). Algorithm rules: `02-linkedin-2026.md`. Where these clash with gold examples or `brand/VOICE.md`, these win.
 
 ## Before you draft
 1. Interview Shadab, one question at a time: what happened (built, broke, tested, decided), when, which tool and version, the real numbers, what failed, what he chose, the result, what is still unsure.

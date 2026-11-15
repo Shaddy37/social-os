@@ -4,7 +4,7 @@ trigger: always_on
 
 # LinkedIn rules, Nov 2026 (always on for LinkedIn posts)
 
-Why: `linkedin/ALGORITHM-2026-11.md`. How to write: `03-writing-2026.md` and the dashboard page `dashboard/scroll.html`. Where these clash with `examples/_gold/caption.md`, `brand/VOICE.md` or `/caption`, these win.
+Why: `linkedin/ALGORITHM-2026-11.md`. How to write: `03-writing-2026.md` and the dashboard page `dashboard/assets/scroll.html`. Where these clash with `examples/_gold/caption.md`, `brand/VOICE.md` or `/caption`, these win.
 
 1. One pillar: Claude Code + AI agents, shown from my own builds. 80% of posts. SEO, YouTube lists, Obsidian, design takes only when tied to something I built.
 2. Story first. Lead with what I did, saw or broke this week, with the number. Advice or roundups max 2 a week. Never a pure link roundup.

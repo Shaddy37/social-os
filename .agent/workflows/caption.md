@@ -11,7 +11,7 @@ description: Write the LinkedIn post, the 2 comments, the X post, the Facebook p
 
 **LinkedIn** (rules in 02-linkedin-2026.md and 03-writing-2026.md)
 - Line 1 = the picked hook: a moment or result, 4 to 10 words. Lines 1 to 3 together under 210 characters, lines 1 + 2 under 140, the tool named in them.
-- Body: a skeleton from dashboard/scroll.html (build story by default). Short paragraphs: what I did, what broke or surprised me, the number, how I checked it, what I do now. At most one list block (✦ header + ↳ lines), optional.
+- Body: a skeleton from dashboard/assets/scroll.html (build story by default). Short paragraphs: what I did, what broke or surprised me, the number, how I checked it, what I do now. At most one list block (✦ header + ↳ lines), optional.
 - Name at least 3 tools or items from the graphic.
 - Proof from PROOF.md woven into the story, not a separate brag block.
 - One-line takeaway.
