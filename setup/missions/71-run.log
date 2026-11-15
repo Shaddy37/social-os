@@ -1,0 +1,97 @@
+MISSION 71 RUN, 2026-11-15 16:50 UTC
+EDITS 2 | server route true | sidebar link true
+SERVER SYNTAX OK
+SCANNER OK function score 95
+GET /scroll: 200 | marker: 1 | bytes: 50531
+GET /assets/slopscan.js: 200
+sidebar link on /: 1
+GET /api/board: 200
+--- slop scan on the latest LinkedIn captions ---
+SLOP SCAN linkedin/posts/2026-11-14-one-shot-reel/caption.txt: score 85 | red 1 | amber 0 | 1525 chars | line 1 30 chars
+  RED   Arrow bullets everywhere [10 arrow lines] : Arrow bullets went 0.6% to 12.3% of posts: one short list max
+  ok    Line 1 length [30 chars, 6 words]
+  ok    Length [1525 chars]
+  ok    Has a number
+--- raw linkedin/posts/2026-11-14-one-shot-reel/caption.txt ---
+----- Post (paste as is) -----
+Last post, I said Opus 5.5 made my reel in one shot.
+I promised the full process. Here it is.
+⠀
+10 steps, and what runs at each one:
+⠀
+→ Brief: one prompt with the repo link
+→ Facts: the GitHub API, every number with a source and a date
+→ Script: the payoff in the first line
+→ Voice: Gemini TTS, the Puck voice
+→ Timing: every word gets a timestamp
+→ Assets: real screenshots, real logos
+→ Build: the reel is one web page
+→ Check: the layout gets tested every 0.2 s
+→ Render: Chromium, 30 frames a second, ffmpeg
+→ Skill: all of it packed so your agent can run it
+⠀
+No editor. No timeline. No stock footage.
+⠀
+The part I like most is step 8. It caught a cut-off command in my own template before I ever saw it.
+⠀
+I made the skill free and open source. It works in Claude Code, Codex, OpenCode and Antigravity.
+⠀
+Comment SKILL and I'll send you the repo and the step-by-step guide.
+⠀
+♻️ Repost this for someone who still edits every reel by hand.
+➕ Follow Shadab Shams for AI systems you can copy.
+
+----- First comment C1 (add the Substack link) -----
+The full guide, from installing Claude Code to your first MP4, with every command: [SUBSTACK LINK]
+The skill: github.com/Shaddy37/kinetic-reels
+
+----- Second comment C2 -----
+If this saves you a weekend of editing, a repost helps more than a like.
+
+----- Reply to every SKILL comment -----
+Here you go: github.com/Shaddy37/kinetic-reels
+The step-by-step guide: [SUBSTACK LINK]
+Start with step 5 (render the example). If that says PASS, you're ready.
+
+SLOP SCAN linkedin/posts/2026-11-15-20-animations/caption.txt: score 85 | red 1 | amber 0 | 1379 chars | line 1 30 chars
+  RED   More than one ask [3 asks] : One ask per post: save OR repost OR one real question
+  ok    Line 1 length [30 chars, 6 words]
+  ok    Length [1379 chars]
+  ok    Has a number
+--- raw linkedin/posts/2026-11-15-20-animations/caption.txt ---
+----- Post (paste as is) -----
+Stop keyframing motion graphics by hand.
+⠀
+20 animations. One 6-second loop. Zero keyframes.
+⠀
+Every tile in this GIF is plain code: a canvas and a little math. And every one is something you can ask Claude Code for.
+⠀
+The prompt that gets it right has 4 parts:
+⠀
+1. What moves: "Particles pull into a star, then drift apart."
+2. How long: "6 seconds, loops with no jump."
+3. The look: "Dark background, violet to orange."
+4. The output: "Render 1080x1350 frames with Playwright, stitch a GIF with ffmpeg."
+⠀
+Most people skip part 4. Then they get a pretty web page they can't post.
+⠀
+Copy one of these today:
+⠀
+→ "A number rolls from 0 to 48,240 while a line chart draws under it."
+→ "A Deploy button becomes a spinner, then a green Live badge."
+→ "A ball bounces with squash, stretch and a soft shadow."
+⠀
+Ask for one tile first. Check a still. Then ask for the grid.
+⠀
+Which tile would you post first? Reply with the number.
+⠀
+Follow me for one AI build a week.
+Share it with a designer who still keyframes by hand.
+Repost if it helped.
+
+----- C1 (60 s after posting) -----
+Tomorrow on my Substack: a free skill that makes full reels with your coding agent, voice and captions included. Subscribe so it lands in your inbox: shadabdoai.substack.com
+
+----- C2 (45 min after) -----
+Know someone who still pays for stock motion graphics? Repost this for them.
+
