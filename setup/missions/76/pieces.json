@@ -1,0 +1,86 @@
+{
+ "singles": [
+  {
+   "slug": "dev-to-english",
+   "title": "IG single: What devs say, what they mean (Dev to English)",
+   "note": "Translator meme, light. 5 rows.",
+   "instagram": "Developer to English translator: what programmers really mean by LGTM, works on my machine and I'll add tests later.\n⠀\n→ \"It's a one-line change.\" I haven't opened the file.\n→ \"LGTM.\" I read the title.\n→ \"Works on my machine.\" Not my problem anymore.\n→ \"I'll add tests later.\" There will be no tests.\n→ \"The AI wrote most of it.\" Please don't ask how it works.\n⠀\nNumber 5 is the new one. Claude Code and Codex made it everyone's favorite line.\n⠀\nSend this to the dev who says it's a one-line change.\n⠀\n#programmerhumor #developerlife #codinghumor #softwareengineering #vibecoding",
+   "facebook": "What devs say vs what they mean.\n⠀\nNumber 5 is the one I hear most in 2026. Which one did you say this week?",
+   "pin_title": "Developer to English: what programmers really mean",
+   "pin_desc": "Programmer humor meme: LGTM, works on my machine, I'll add tests later, and the new one, the AI wrote most of it. Coding jokes for developers who use Claude Code, Codex and ChatGPT.",
+   "alt": "Translator-style meme titled What devs say, what they mean. Five rows: It's a one-line change means I haven't opened the file. LGTM means I read the title. Works on my machine means not my problem anymore. I'll add tests later means there will be no tests. The AI wrote most of it means please don't ask how it works.",
+   "motifs": "translator app panel (Developer / English pills + swap icon), 5 say-vs-mean rows (one-line change, LGTM, works on my machine, tests later, the AI wrote most of it), auto-detected: lies"
+  },
+  {
+   "slug": "prompt-libs",
+   "title": "IG single: Fill in 5 blanks, get a better answer (Prompt Libs)",
+   "note": "Fill-in-the-blanks prompt worksheet, dark.",
+   "instagram": "ChatGPT prompt template that works in Claude and Gemini too: fill in 5 blanks and get a better AI answer on the first try.\n⠀\nAct as a [job title].\nI need [the thing] for [who reads it].\nWhat you should know: [facts it can't guess].\nGive it to me as a [list, table or email].\nAsk me 3 questions before you start.\n⠀\nThe last line does the most work. The AI tells you what it's missing before it writes a word, so you fix the gaps first instead of fixing the answer after.\n⠀\nSave this and fill it in before your next prompt.\n⠀\n#chatgpt #promptengineering #claudeai #aitools #chatgptprompts",
+   "facebook": "The prompt template I paste into ChatGPT and Claude.\n⠀\nFill the 5 blanks. The last line is the one most people skip, and it's the one that fixes the answer.",
+   "pin_title": "ChatGPT prompt template: fill in 5 blanks",
+   "pin_desc": "Copy this AI prompt template for ChatGPT, Claude and Gemini: role, task, audience, context, format, plus the line that makes the AI ask you questions first. Save it for your next prompt.",
+   "alt": "Dark poster titled Fill in 5 blanks. Get a better answer. A cream worksheet called Prompt Libs with blanks: Act as a (job title). I need (the thing) for (who reads it). What you should know: (facts it can't guess). Give it to me as a (list, table or email). Circled line: Ask me 3 questions before you start. Note: this line does the most work.",
+   "motifs": "Prompt Libs worksheet (tilted cream sheet on dark, blank lines with small labels: job title, the thing, who reads it, facts it can't guess, list table or email), hand-drawn magenta circle, COPY · FILL · PASTE chip"
+  }
+ ],
+ "groups": [
+  {
+   "slug": "ai-slop-button",
+   "look": "x-card",
+   "title": "FB group X-card: LinkedIn's AI slop button, 40% fewer views",
+   "note": "X-card (light). Fact + contrarian take.",
+   "v": [
+    "LinkedIn added a \"Seems like AI slop\" button in August. Over 1 million people pressed it in two weeks, and posts LinkedIn classifies as slop now get 40% fewer views.\n⠀\nHot take: this is the best news of the year for anyone who still writes their own posts. AI can help you think. It can't have your opinions for you.\n⠀\nWould you press it on half your feed?",
+    "1 million people pressed LinkedIn's new \"Seems like AI slop\" button in 2 weeks. Slop now gets 40% fewer views.\n⠀\nEveryone is scared of AI detectors. The real detector was always your readers.\n⠀\nDo you write your own posts or let AI do it?",
+    "LinkedIn just put a number on AI slop: 40% fewer views once it's classified. Over a million people used the new button in two weeks.\n⠀\nDraft with Claude or ChatGPT if you want. Then rewrite it the way you'd say it out loud. That's the whole trick.\n⠀\nWhich AI tell do you spot first?"
+   ],
+   "comment": "Source, LinkedIn's own post (Sep 15, 2026): https://news.linkedin.com/2026/how-linkedin-is-tackling-ai-slop",
+   "alt": "X-style card from Shadab Shams: LinkedIn added a Seems like AI slop button in August. Over 1 million people pressed it in 2 weeks. Big number: 40% fewer views for posts LinkedIn classifies as AI slop.",
+   "motifs": "Seems like AI slop button, 1 million presses in 2 weeks, 40% fewer views number block, write your own posts"
+  },
+  {
+   "slug": "kid-tools",
+   "look": "meme",
+   "title": "FB group meme: Same toys, bigger bills (kid toys vs AI tools)",
+   "note": "Nostalgia meme, cream. Drawn toys + real logos.",
+   "v": [
+    "We never stopped playing with toys. They just started charging monthly.\n⠀\nMagic 8 Ball → ChatGPT\nTamagotchi → Claude Code\nLEGO instructions → CLAUDE.md\nEncyclopedia → Deep research\n⠀\nWhich one did you have as a kid?",
+    "Magic 8 Ball walked so ChatGPT could run.\n⠀\nBoth give you a confident answer in a second. Only one of them sends you a bill.\n⠀\nWhich toy would you add to this list?",
+    "The Tamagotchi was training.\n⠀\n30 years later I babysit Claude Code sessions that beep every time they need a yes.\n⠀\nWhich one of these did you own?"
+   ],
+   "comment": "Fun fact: a Magic 8 Ball has 20 answers. 10 of them are some kind of yes.",
+   "alt": "Meme titled Same toys. Bigger bills. Tools we had as kids next to tools we use now: Magic 8 Ball to ChatGPT (ask anything, get a confident answer, check it anyway), Tamagotchi to Claude Code (look away for a minute and it's beeping for you again), LEGO instructions to CLAUDE.md (skip one step and the whole build comes out wrong), Encyclopedia to Deep research (same answers, now with 40 sources you'll never open).",
+   "motifs": "drawn Magic 8 Ball with YES triangle, pink Tamagotchi egg with pixel critter, LEGO instruction booklet step 1 with 3 bricks, A B C D encyclopedia spines, magnifier Deep research tile, Same toys. Bigger bills."
+  }
+ ],
+ "x": [
+  {
+   "time": "19:00",
+   "media": "Monday LinkedIn GIF (li-2026-11-14-one-shot-reel)",
+   "main": "Opus 5.5 made my last reel in one shot.\nOne prompt in. A 58-second MP4 out. No editor, no timeline.\n⠀\n→ facts from the GitHub API\n→ Gemini TTS voice\n→ real screenshots and logos\n→ the agent checks its own frames every 0.2 s\n⠀\nI still pick the topic.",
+   "replies": [
+    "The skill is free and open source. Runs in Claude Code, Codex, OpenCode and Antigravity: github.com/Shaddy37/kinetic-reels",
+    "Honest catch: it won't pick the topic or tell you if the idea is good. I read every script before anything renders."
+   ]
+  },
+  {
+   "time": "21:00",
+   "media": "reel 52 Demis Hassabis (native MP4)",
+   "main": "He made a hit video game at 17.\nHe won a Nobel Prize at 48.\n⠀\nSame guy. Demis Hassabis.\n⠀\n→ Theme Park, 1994\n→ DeepMind, 2010\n→ AlphaGo beats Lee Sedol 4-1, 2016\n→ AlphaFold, 200M+ protein structures\n→ Nobel in Chemistry, 2024\n⠀\nHe just picked bigger boards.",
+   "replies": [
+    "Honest part: the 2024 Nobel was shared with John Jumper (DeepMind) and David Baker. AlphaFold took a whole team.",
+    "Source: nobelprize.org/prizes/chemistry/2024/summary/"
+   ]
+  },
+  {
+   "time": "23:00",
+   "media": "reel 53 Dartmouth 1956 (native MP4)",
+   "main": "AI was supposed to take one summer.\n⠀\nIn 1955, 4 scientists asked for \"a 2 month, 10 man study of artificial intelligence\".\n⠀\nThat proposal is the first time anyone wrote the words \"artificial intelligence\".\n⠀\nSummer 1956. 70 years later, still going.",
+   "replies": [
+    "The 4: John McCarthy, Marvin Minsky, Nathaniel Rochester and Claude Shannon. To be fair, they only promised \"a significant advance\".",
+    "The original proposal, hosted by Stanford: jmc.stanford.edu/articles/dartmouth/dartmouth.pdf",
+    "I write one plain-English AI note a week: https://shadabdoai.substack.com"
+   ]
+  }
+ ]
+}
