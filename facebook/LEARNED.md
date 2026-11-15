@@ -32,3 +32,5 @@ Shared lessons (voice, faces, logos, no repeats, the world audience) stay in bra
 - Nov 14: Arena cards (bingo, tier, keep-one) got zero likes. Owner paused the Arena look; x-card for every group piece for now.
 
 - Nov 15: owner rejected the x-card look for group posts ("very very bad"). Arena is paused too. Ask him for the next group design before making more.
+
+- Nov 15: owner asked for group posts as "crazy fact + contrarian take". Made as plain TEXT posts (no card), 3 versions each, source in first comment.
