@@ -80,3 +80,4 @@ rv52 · 2026-11-15 · VO reels 52-53 + source shots
 72 · 2026-11-15 · slop scan fixes
 73 · 2026-11-15 · Monday LinkedIn post rewritten, board synced
 74 · 2026-11-15 · planner: Plan buttons, week ahead, shelf, spread, reminders
+rv53 · 2026-11-15 · reels 52-53 on the board, due Mon Nov 16

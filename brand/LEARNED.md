@@ -234,3 +234,9 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - Puck (gemini-3.8-flash-tts) for EVERY reel, same voice across all styles.
 - Swiss style means the AFTER card only, full screen. The before/after frame was just a portfolio demo.
 - Four styles approved: Paper Halftone, Glass Fintech, Orbit Dial, Swiss Editorial (instagram/reels/four-styles/README.md).
+
+## 2026-11-15 · reels 52-53 (Orbit Dial v2, Paper Halftone v2)
+- Named styles are guides, not templates: 52 kept the Orbit Dial DNA (BW person, gradient orbit, dial) but every prop and move was new (age dial, orbit carousel, odometer, nested zoom). Do the same every time.
+- Gradient text breaks when a .grad parent is split into word spans. Put .grad on the span itself.
+- Proof screenshots must be readable on a phone: crop to the 2-3 lines that matter (OCR the boxes), never a full paragraph at 1000 px wide.
+- Zoom-outs through nested layers: strip text from the outer layers or it shows up huge at the screen edges.

@@ -44,3 +44,6 @@ Rules
 3. Gold references: Kinetic = `library/2026-11-13/r47_kinetic/` (list) and `library/2026-11-10/harness_kinetic/` (explainer). Orbit Dial = r50. Paper Halftone = r48. Glass Fintech = r49. Swiss Editorial = r51. Cream Cut = reel 45 v2 / reel 47 Cream. Highlight = reel 24. Classic = `library/2026-11-10/harness_explained_vo.py`. Meme = `library/2026-11-09/`.
 4. The same topic can exist in two styles. The one the owner approves is the one that ships.
 5. New style? It gets a name here, a gold file, a style guide and an owner yes before any agent uses it.
+
+## Nov 15 · second builds
+Orbit Dial v2 = r52 Demis Hassabis (age dial, orbit carousel, odometer, nested boards zoom). Paper Halftone v2 = r53 Dartmouth 1956 (flip calendar, sticky-note payoff, rubber stamps, chairs). Library: library/2026-11-15.

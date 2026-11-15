@@ -1,0 +1,314 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../lib/fonts.css"><script src="../lib/lib.js"></script><script src="../lib/map.js"></script>
+<style>
+body{background:#e9e3d8}
+#paper{position:absolute;left:-40px;top:-70px;width:1160px;height:2060px;object-fit:cover}
+#grain{position:absolute;inset:0;background:radial-gradient(circle,rgba(29,28,34,.06) 30%,transparent 34%) 0 0/7px 7px;mix-blend-mode:multiply}
+.layer{position:absolute;inset:0}
+.ink{color:#1d1c22}
+.wm{color:#1d1c22}
+.kick{position:absolute;left:0;right:0;text-align:center;font:700 30px JB;letter-spacing:7px;color:#2a2830}
+/* hook */
+#sun{position:absolute;left:190px;top:470px;width:700px;height:700px;border-radius:50%;
+ background:radial-gradient(circle,#C026D3 32%,transparent 36%) 0 0/22px 22px;
+ -webkit-mask-image:radial-gradient(circle,#000 0,#000 40%,rgba(0,0,0,.5) 60%,transparent 71%)}
+#sun2{position:absolute;left:190px;top:470px;width:700px;height:700px;border-radius:50%;background:linear-gradient(160deg,#6D28D9,#C026D3 50%,#EA580C);
+ -webkit-mask-image:radial-gradient(circle,#000 33%,transparent 34%);-webkit-mask-size:22px 22px;mix-blend-mode:multiply}
+#cal{position:absolute;left:290px;top:640px;width:500px;height:560px;perspective:1600px}
+.pg{position:absolute;inset:0;background:#f7f3ea;border-radius:18px;box-shadow:0 26px 50px rgba(40,30,20,.28);transform-origin:50% 0;backface-visibility:hidden;overflow:hidden}
+.pg .top{height:120px;background:#1d1c22;color:#f3eee4;font:800 54px JB;letter-spacing:12px;display:flex;align-items:center;justify-content:center}
+.pg .num{font:900 280px/1 IT;letter-spacing:-12px;text-align:center;color:#1d1c22;margin-top:40px}
+.pg .yr{font:700 40px JB;letter-spacing:10px;text-align:center;color:#55525a;margin-top:6px}
+.rings{position:absolute;left:0;right:0;top:-26px;display:flex;justify-content:space-around;padding:0 60px;z-index:9}
+.rings i{width:22px;height:56px;border-radius:12px;background:#2a2830;box-shadow:inset 0 0 0 5px #6b6873}
+#note{position:absolute;left:560px;top:1120px;width:440px;height:330px;background:#f1e7ff;box-shadow:0 20px 40px rgba(40,30,60,.25);transform-origin:50% 0;padding:36px 34px}
+#note:before{content:'';position:absolute;left:150px;top:-22px;width:140px;height:44px;background:rgba(255,255,255,.55);transform:rotate(-4deg);box-shadow:0 2px 6px rgba(0,0,0,.08)}
+#note .h{font:700 26px JB;letter-spacing:5px;color:#6b6873}
+.todo{display:flex;align-items:center;gap:20px;margin-top:22px;font:italic 400 60px IS;color:#1d1c22;white-space:nowrap;position:relative}
+.box{width:46px;height:46px;border:5px solid #1d1c22;border-radius:8px;flex:none;position:relative}
+#hd1{position:absolute;left:40px;right:40px;top:150px;text-align:center;font:400 64px/1.12 DM;color:#1d1c22}
+#hd2{position:absolute;left:0;right:0;top:290px;text-align:center;font:900 150px/1 IT;letter-spacing:-6px;color:#1d1c22}
+#ago{position:absolute;left:0;right:0;top:1500px;text-align:center}
+#ago .s{display:inline-block;font:900 120px/1 IT;letter-spacing:-4px;color:#1d1c22;border:10px solid #1d1c22;border-radius:22px;padding:14px 40px 22px;transform:rotate(-7deg);background:radial-gradient(circle,rgba(239,233,223,0) 40%,rgba(239,233,223,.85) 46%) 0 0/9px 9px}
+#ago .s b{background:linear-gradient(90deg,#6D28D9,#C026D3 52%,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent}
+#splat{position:absolute;left:0;top:0;width:1080px;height:1920px}
+/* proposal */
+.sheet{position:absolute;background:#fbfaf6;box-shadow:0 30px 60px rgba(40,30,20,.3);overflow:hidden}
+.sheet img{width:100%;display:block}
+.hl{position:absolute;background:linear-gradient(90deg,rgba(192,38,211,.28),rgba(234,88,12,.28));transform-origin:0 50%;mix-blend-mode:multiply;border-radius:4px}
+.bxx{position:absolute;border:5px solid #C026D3;border-radius:8px;transform-origin:0 50%}
+#dstamp{position:absolute;font:800 46px JB;letter-spacing:6px;color:#C026D3;border:6px solid #C026D3;border-radius:12px;padding:8px 22px;transform:rotate(-8deg);white-space:nowrap;background:rgba(251,250,246,.7)}
+/* founders */
+.ph{position:absolute;width:420px;height:520px;background:#f7f3ea;box-shadow:0 20px 40px rgba(40,30,20,.28);padding:18px 18px 0;transform-origin:50% 50%}
+.ph .im{width:384px;height:400px;overflow:hidden;position:relative;background:#efe9df}
+.ph .im img{position:absolute;left:0;top:0;width:100%}
+.ph .nm{font:800 34px IT;letter-spacing:-.5px;color:#1d1c22;margin-top:16px;text-align:center;white-space:nowrap}
+.ph .af{font:600 20px JB;letter-spacing:3px;color:#6b6873;text-align:center;margin-top:4px}
+.ph:before{content:'';position:absolute;left:140px;top:-18px;width:140px;height:40px;background:rgba(255,255,255,.6);transform:rotate(3deg);box-shadow:0 2px 6px rgba(0,0,0,.08);z-index:2}
+#fourK{top:150px}
+#fourH{position:absolute;left:0;right:0;top:195px;text-align:center;font:900 120px/1 IT;letter-spacing:-5px}
+/* 10 / 2 / Dartmouth */
+.bign{position:absolute;text-align:center;font:900 330px/1 IT;letter-spacing:-14px;color:#1d1c22}
+.bigl{position:absolute;text-align:center;font:800 54px JB;letter-spacing:12px;color:#1d1c22}
+#men{position:absolute;left:60px;top:700px;width:960px;height:220px}
+#weeks{position:absolute;left:90px;top:1180px;width:900px;display:flex;gap:10px}
+#weeks div{flex:1;height:90px;border:5px solid #1d1c22;border-radius:12px;font:700 26px JB;display:flex;align-items:center;justify-content:center;color:#1d1c22;background:#f7f3ea}
+#hall{position:absolute;left:0;top:1340px;width:1080px;height:560px;overflow:hidden}
+#hall img{position:absolute;left:0;top:20px;width:1080px}
+#hallL{position:absolute;left:0;right:0;top:1290px;text-align:center;font:700 28px JB;letter-spacing:6px;color:#1d1c22}
+/* quote */
+#qt{position:absolute;left:80px;right:80px;top:250px;text-align:center;font:italic 400 82px/1.14 IS;color:#1d1c22}
+#qt .g{background:linear-gradient(90deg,#6D28D9,#C026D3 52%,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent;font-style:italic}
+#qsrc{position:absolute;left:0;right:0;top:1000px;text-align:center;font:700 26px JB;letter-spacing:6px;color:#55525a}
+/* stamp AI */
+#aiS{position:absolute;left:90px;top:760px;width:900px;text-align:center;font:900 92px/1.02 IT;letter-spacing:-2px;color:#1d1c22;border:12px solid #1d1c22;border-radius:26px;padding:26px 20px 34px;transform-origin:50% 50%;background:radial-gradient(circle,rgba(251,250,246,0) 42%,rgba(251,250,246,.8) 48%) 0 0/8px 8px}
+#aiS .g{background:linear-gradient(90deg,#6D28D9,#C026D3 52%,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent}
+#aiK{position:absolute;left:0;right:0;top:1090px;text-align:center;font:700 30px JB;letter-spacing:8px;color:#1d1c22}
+/* attendance */
+#seats{position:absolute;left:40px;top:640px;width:1000px;height:700px}
+#cnt{position:absolute;left:0;right:0;top:170px;text-align:center}
+#cnt .n{font:900 240px/1 IT;letter-spacing:-10px}
+#cnt .l{font:700 34px JB;letter-spacing:7px;color:#1d1c22;margin-top:4px}
+#three{position:absolute;left:60px;width:960px;top:1440px}
+.sl{position:absolute;font:700 24px JB;letter-spacing:3px;color:#1d1c22;text-align:center;width:200px;margin-left:-100px}
+/* end */
+#yr{position:absolute;left:0;right:0;top:620px;text-align:center;font:900 300px/1 IT;letter-spacing:-12px;color:#1d1c22}
+#yrL{position:absolute;left:60px;right:60px;top:240px;text-align:center;font:400 66px/1.15 DM;color:#1d1c22}
+#yrL b{font-weight:800}
+#tl{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#cta{position:absolute;left:70px;right:70px;top:1110px;text-align:center;font:700 60px/1.16 DM;color:#1d1c22;letter-spacing:-.5px}
+</style></head><body>
+<img id="paper" src="paper.jpg"><div id="grain"></div>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="og" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6D28D9"/><stop offset=".5" stop-color="#C026D3"/><stop offset="1" stop-color="#EA580C"/></linearGradient>
+<pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="3.3" fill="#1d1c22"/></pattern>
+<pattern id="dotsG" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.8" fill="#C026D3"/></pattern>
+<symbol id="person" viewBox="0 0 80 160"><circle cx="40" cy="28" r="22"/><path d="M8 160 L8 86 C8 66 22 56 40 56 C58 56 72 66 72 86 L72 160 Z"/></symbol>
+<symbol id="chair" viewBox="0 0 100 140"><rect x="18" y="10" width="64" height="56" rx="8"/><rect x="10" y="70" width="80" height="16" rx="5"/><rect x="16" y="86" width="9" height="52"/><rect x="75" y="86" width="9" height="52"/></symbol>
+</defs></svg>
+
+<!-- A hook -->
+<div id="A" class="layer">
+ <div id="sun"></div>
+ <div id="hd1">Scientists once planned to <b>solve AI</b></div>
+ <div id="hd2">in <span class="grad">ONE summer.</span></div>
+ <div id="cal"><div class="rings"><i></i><i></i><i></i><i></i></div><div id="pages"></div></div>
+ <div id="note"><div class="h">TO DO · 1956</div><div class="todo" id="td1"><div class="box"></div><span>Solve AI</span></div><div class="todo" style="font-size:40px;color:#55525a;margin-top:14px">(by end of summer)</div></div>
+ <div id="ago"><div class="s"><b>70</b>&nbsp;YEARS AGO</div></div>
+ <svg id="splat" viewBox="0 0 1080 1920"></svg>
+</div>
+
+<!-- B proposal + C founders -->
+<div id="B" class="layer">
+ <div class="kick" id="bk" style="top:150px">THE PLAN · AUGUST 31, 1955</div>
+ <div class="sheet" id="sh1" style="left:40px;top:250px;width:1000px"><img src="prop_top.png">
+  <div class="hl" id="hlT" style="left:0.5%;top:4.6%;width:99%;height:14.7%"></div>
+  <div class="bxx" id="bxN" style="left:31%;top:22.8%;width:38%;height:14.2%"></div>
+  <div class="bxx" id="bxD" style="left:39%;top:39.6%;width:22%;height:4.4%"></div></div>
+ <div id="dstamp" style="left:560px;top:1050px">AUG 31 1955</div>
+</div>
+<div id="C" class="layer">
+ <div class="kick" id="fourK">THE FOUR WHO WROTE IT</div>
+ <div class="ph" id="ph0" style="left:90px;top:300px"><div class="im"><img src="mccarthy_ht.png" style="top:-30px"></div><div class="nm">John McCarthy</div><div class="af">DARTMOUTH</div></div>
+ <div class="ph" id="ph1" style="left:570px;top:340px"><div class="im"><img src="minsky_ht.png" style="top:-10px"></div><div class="nm">Marvin Minsky</div><div class="af">HARVARD</div></div>
+ <div class="ph" id="ph2" style="left:90px;top:900px"><div class="im"><img src="shannon_ht.png" style="top:-20px"></div><div class="nm">Claude Shannon</div><div class="af">BELL LABS</div></div>
+ <div class="ph" id="ph3" style="left:570px;top:940px"><div class="im"><img src="rochester_ht.png" style="top:-10px"></div><div class="nm">Nathaniel Rochester</div><div class="af">IBM</div></div>
+</div>
+
+<!-- D 10 men / 2 months / Dartmouth -->
+<div id="D" class="layer">
+ <div class="bign" id="n10" style="left:0;right:0;top:270px;font-size:280px;letter-spacing:-12px"><span class="grad">10</span> MEN</div>
+ <svg id="men" viewBox="0 0 960 220"></svg>
+ <div class="bign" id="n2" style="left:0;right:0;top:950px;font-size:170px;letter-spacing:-7px"><span class="grad">2</span> MONTHS</div>
+ <div id="weeks"></div>
+ <div id="hall"><img src="hall_ht.png"></div>
+ <div id="hallL">DARTMOUTH COLLEGE · HANOVER, NEW HAMPSHIRE</div>
+</div>
+
+<!-- E quote -->
+<div id="Eq" class="layer">
+ <div class="kick" style="top:160px">THEIR OWN WORDS</div>
+ <div id="qt">“A significant advance can be made if a carefully selected group of scientists work on it together <span class="g">for a summer.</span>”</div>
+ <div class="sheet" id="sh2" style="left:40px;top:1120px;width:1000px"><img src="prop_q.png"><div class="hl" id="hq1" style="left:22.9%;top:11.7%;width:26%;height:17%"></div><div class="hl" id="hq2" style="left:57.7%;top:41.2%;width:27.1%;height:17%"></div><div class="hl" id="hq3" style="left:25.3%;top:71%;width:25.5%;height:17%"></div></div>
+ <div id="qsrc" style="top:1300px">THE DARTMOUTH PROPOSAL · 1955</div>
+</div>
+
+<!-- F stamp -->
+<div id="F" class="layer">
+ <div class="sheet" id="sh3" style="left:110px;top:430px;width:860px;transform:rotate(2deg)"><img src="prop_top.png"></div>
+ <div class="kick" id="fK" style="top:200px">THE TERM WAS BORN HERE</div>
+ <div id="aiS">ARTIFICIAL<br><span class="g">INTELLIGENCE</span></div>
+ <div id="aiK">FIRST USED · 1955</div>
+</div>
+
+<!-- G/H attendance -->
+<div id="H" class="layer">
+ <div id="sun3" style="position:absolute;left:240px;top:520px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,#C026D3 32%,transparent 36%) 0 0/20px 20px;-webkit-mask-image:radial-gradient(circle,#000 0,#000 40%,rgba(0,0,0,.5) 60%,transparent 71%)"></div>
+ <div id="came" style="position:absolute;left:0;right:0;top:1200px;text-align:center"><div style="font:700 32px JB;letter-spacing:8px;color:#1d1c22">JUNE 18 · 1956</div><div class="grad" style="font:900 130px/1.05 IT;letter-spacing:-5px;margin-top:8px">The summer came.</div></div>
+ <div id="cnt"><div class="n grad" id="cn">10</div><div class="l" id="cnl">PEOPLE AT THE DAILY SESSIONS</div></div>
+ <svg id="seats" viewBox="0 0 1000 700"></svg>
+ <div id="slab"></div>
+ <div class="sheet" id="three"><img src="wiki_three2.png"><div class="hl" id="h3a" style="left:69.8%;top:10.9%;width:13%;height:17%"></div><div class="hl" id="h3b" style="left:1.1%;top:39.3%;width:28.7%;height:17%"></div><div class="hl" id="h3c" style="left:24.2%;top:72.7%;width:35.5%;height:17%"></div></div></div>
+</div>
+
+<!-- I todo payoff -->
+<div id="I" class="layer">
+ <div id="note2" style="position:absolute;left:110px;top:520px;width:860px;height:760px;background:#f1e7ff;box-shadow:0 30px 60px rgba(40,30,60,.28);padding:70px 70px">
+  <div style="position:absolute;left:340px;top:-26px;width:180px;height:54px;background:rgba(255,255,255,.55);transform:rotate(-3deg)"></div>
+  <div style="font:700 34px JB;letter-spacing:7px;color:#6b6873">TO DO · SUMMER 1956</div>
+  <div class="todo" style="font-size:96px;margin-top:50px;gap:34px"><div class="box" style="width:80px;height:80px;border-width:8px"></div><span id="s1">Solve AI</span></div>
+  <svg id="xs" viewBox="0 0 720 140" style="position:absolute;left:60px;top:150px;width:720px;height:140px;overflow:visible"><path id="xp" d="M10 80 C 120 40 240 110 360 70 C 480 30 600 100 710 60" fill="none" stroke="#EA580C" stroke-width="16" stroke-linecap="round"/></svg>
+  <div class="todo" style="font-size:96px;margin-top:70px;gap:34px"><div class="box" id="bx2" style="width:80px;height:80px;border-width:8px"><svg viewBox="0 0 80 80" style="position:absolute;left:-14px;top:-26px;width:110px;height:110px;overflow:visible"><path id="ck" d="M14 44 L34 64 L86 6" fill="none" stroke="url(#og)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span id="s2">Name it</span></div>
+  <div id="nmIt" style="margin-top:44px;font:900 76px/1.05 IT;letter-spacing:-2px" class="grad">“Artificial Intelligence”</div>
+ </div>
+ <div id="iH" style="position:absolute;left:0;right:0;top:200px;text-align:center;font:900 112px/1.02 IT;letter-spacing:-4px;color:#1d1c22">They didn't solve it.</div>
+ <div id="iH2" style="position:absolute;left:0;right:0;top:1360px;text-align:center;font:900 104px/1.02 IT;letter-spacing:-4px">But they <span class="grad">named it.</span></div>
+</div>
+
+<!-- J years + CTA -->
+<div id="J" class="layer">
+ <div id="yrL"><b>70 years later,</b> we're still working on <span class="grad" style="font-weight:800">that one summer.</span></div>
+ <div id="yr">1956</div>
+ <svg id="tl" viewBox="0 0 1080 1920" style="transform:translateY(-300px)"></svg>
+ <div id="cta">Send this to the friend who thinks <span class="grad">AI started with ChatGPT.</span></div>
+</div>
+<div class="wm" id="wm">@shadabdoai</div>
+<script>
+let seed=3;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647;};
+// calendar pages
+const PG=[['JUNE','18'],['JULY','4'],['AUGUST','17'],['SUMMER','1956']];
+$('#pages').innerHTML=PG.map((p,i)=>`<div class="pg" id="pg${i}" style="z-index:${10-i}"><div class="top">${p[0]}</div><div class="num" ${i==3?'style="font-size:210px;margin-top:70px"':''}>${p[1]}</div><div class="yr">${i==3?'':'1956'}</div></div>`).join('');
+// splat dots
+(function(){let s='';seed=7;for(let i=0;i<46;i++){const a=rnd()*Math.PI*2,r=180+rnd()*260;const x=540+Math.cos(a)*r*1.25,y=1560+Math.sin(a)*r*.55;s+=`<circle class="sp" data-d="${r}" cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(3+rnd()*11).toFixed(1)}" fill="${rnd()>.5?'#C026D3':'#1d1c22'}"/>`;}$('#splat').innerHTML=s;})();
+// men row
+(function(){let s='';for(let i=0;i<10;i++){s+=`<use class="mn" data-i="${i}" href="#person" x="${i*96+8}" y="20" width="80" height="190" fill="url(#dots)"/>`;}$('#men').innerHTML=s;})();
+$('#weeks').innerHTML=Array.from({length:8},(_,i)=>`<div id="wk${i}">W${i+1}</div>`).join('');
+// seats 10 (2 rows of 5)
+const SP=[];for(let r=0;r<2;r++)for(let c=0;c<5;c++)SP.push([60+c*190,40+r*330]);
+(function(){let s='';SP.forEach((p,i)=>{s+=`<g id="seat${i}" transform="translate(${p[0]},${p[1]})"><use href="#chair" x="0" y="110" width="150" height="200" fill="#bdb6a8"/><use class="occ" href="#person" x="30" y="0" width="90" height="200" fill="url(#dots)"/></g>`;});$('#seats').innerHTML=s;})();
+const STAY=[1,2,3];// indices of the three who stayed (front row center)
+$('#slab').innerHTML=['SOLOMONOFF','MINSKY','McCARTHY'].map((n,i)=>`<div class="sl" id="sl${i}" style="left:${40+SP[STAY[i]][0]+75}px;top:${640+SP[STAY[i]][1]+320}px">${n}</div>`).join('');
+// timeline
+$('#tl').innerHTML=`<line id="tlL" x1="140" y1="1180" x2="940" y2="1180" stroke="url(#og)" stroke-width="10" stroke-linecap="round"/>
+ <circle id="tlA" cx="140" cy="1180" r="26" fill="#1d1c22"/><circle id="tlB" cx="940" cy="1180" r="26" fill="#1d1c22"/>
+ <text id="tlAt" x="140" y="1270" text-anchor="middle" font-family="IT" font-weight="900" font-size="64" fill="#1d1c22">1956</text>
+ <text id="tlAs" x="140" y="1316" text-anchor="middle" font-family="JB" font-weight="700" font-size="24" letter-spacing="3" fill="#55525a">DARTMOUTH</text>
+ <text id="tlBt" x="940" y="1270" text-anchor="middle" font-family="IT" font-weight="900" font-size="64" fill="#1d1c22">2022</text>
+ <text id="tlBs" x="940" y="1316" text-anchor="middle" font-family="JB" font-weight="700" font-size="24" letter-spacing="3" fill="#55525a">ChatGPT</text>
+ <g id="tlArrow"><path d="M140 1090 L140 1140" stroke="#C026D3" stroke-width="8" stroke-linecap="round"/><path d="M120 1120 L140 1146 L160 1120" fill="none" stroke="#C026D3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="1070" text-anchor="start" font-family="JB" font-weight="800" font-size="30" letter-spacing="4" fill="#C026D3" transform="translate(-40,0)">AI STARTED HERE</text></g>`;
+const whd1=split('#hd1'),whd2=split('#hd2'),wqt=split('#qt'),wyrL=split('#yrL'),wcta=split('#cta');
+const LAY=['A','B','C','D','Eq','F','H','I','J'];
+function show(id,on){S('#'+id,{display:on?'block':'none'});}
+function inout(t,a,b,d=.3){return P(t,a,a+d,E.out3)*(1-P(t,b-d*.8,b,E.in2));}
+window.seek=function(t){
+ const W={A:[ -1,9.35],B:[9.2,12.6],C:[12.3,17.75],D:[17.6,20.8],Eq:[20.7,28.7],F:[28.5,32.9],H:[32.7,39.9],I:[39.7,43.6],J:[43.4,60]};
+ for(const k in W)show(k,t>=W[k][0]&&t<W[k][1]);
+ S('#paper',{transform:`translate(${Math.sin(t*.4)*8}px,${Math.cos(t*.3)*8}px) scale(1.02)`});
+ S('#wm',{opacity:.55});
+ // ---- A
+ if(t<9.35){
+  const su=P(t,-0.3,1.2,E.out3);S('#sun',{transform:`translateY(${(1-su)*300}px) scale(${.7+.3*su}) rotate(${t*6}deg)`,opacity:su});
+  // calendar flipping JUNE->JULY->AUGUST then SUMMER page; 1956 shown
+  const fl=[0.25,0.9,1.55];fl.forEach((f,i)=>{const p=P(t,f,f+.45,E.in3);S('#pg'+i,{transform:`rotateX(${p*-110}deg)`,opacity:p>.95?0:1});});
+  const ci=P(t,-0.3,0.3,E.back2);S('#cal',{transform:`scale(${.6+.4*ci}) rotate(${(1-ci)*-8}deg)`,opacity:clamp(ci*2)});
+  const ni=P(t,2.2,2.55,E.back2);S('#note',{opacity:clamp(ni*2),transform:`rotate(${-6+ (1-ni)*-20}deg) scale(${1.4-.4*ni})`});
+  pop(whd1,t,0.95,.13,.32,30,10);pop(whd2,t,4.3,.1,.3,40,14);
+  const hs=t>4.3&&t<4.9?Math.sin((t-4.3)*70)*10*(1-(t-4.3)/.6):0;S('#hd2',{transform:`translateX(${hs}px)`});
+  // 70 years ago stamp
+  const st=P(t,7.25,7.5,E.back);S('#ago',{opacity:t>7.25?clamp(st*2):0,transform:`scale(${2.4-1.4*st})`});
+  const sh=t>7.4&&t<7.9?Math.sin((t-7.4)*90)*14*(1-(t-7.4)/.5):0;S('#A',{transform:`translate(${sh}px,${sh*.4}px)`});
+  $$('.sp').forEach(c=>{const p=P(t,7.42,7.75,E.out5);c.setAttribute('opacity',t>7.42?1:0);const cx0=+c.getAttribute('cx');c.style.transform=`scale(${p})`;c.style.transformOrigin='540px 1560px';});
+  const ex=P(t,9.0,9.35,E.inexpo);S('#A',{opacity:1-ex,filter:ex?`blur(${ex*10}px)`:'none'});
+ }
+ // ---- B proposal
+ if(t>=9.2&&t<12.6){
+  const s=P(t,9.25,9.75,E.out5);S('#sh1',{transform:`translateY(${(1-s)*1500}px) rotate(${(1-s)*6-1}deg)`});
+  S('#bk',{opacity:P(t,9.6,9.9)});S('#hlT',{transform:`scaleX(${P(t,9.9,10.5,E.ioexpo)})`});
+  S('#bxN',{transform:`scaleX(${P(t,10.9,11.3,E.ioexpo)})`});S('#bxD',{transform:`scaleX(${P(t,9.5,9.8,E.ioexpo)})`});
+  const ds=P(t,10.35,10.6,E.back);S('#dstamp',{opacity:clamp(ds*2),transform:`rotate(-8deg) scale(${2.2-1.2*ds})`});
+  const zn=P(t,10.75,11.35,E.inout);const zz=P(t,11.9,12.5,E.inexpo);S('#B',{transform:`scale(${(1+zn*.0)*(1+zz*1.2)})`,transformOrigin:'540px 420px',opacity:1-P(t,12.2,12.6)});
+ }
+ // ---- C founders
+ if(t>=12.3&&t<17.75){
+  const FT=[12.49,13.51,14.57,15.57];
+  FT.forEach((f,i)=>{const p=P(t,f-.12,f+.28,E.back2);const r=[-4,3,2,-3][i];
+   S('#ph'+i,{opacity:clamp(p*3),transform:`translate(${(1-p)*(i%2?700:-700)}px,${(1-p)*-200}px) rotate(${r+(1-p)*(i%2?30:-30)}deg)`});
+   // dot-grow reveal: blur->sharp
+   const d=P(t,f,f+.6);S('#ph'+i+' .im img',{filter:`contrast(${1+ (1-d)*2}) blur(${(1-d)*6}px)`,transform:`scale(${1.15-.15*d})`});});
+  S('#fourK',{opacity:P(t,12.4,12.7)});
+  const ex=P(t,17.3,17.75,E.inexpo);S('#C',{opacity:1-ex,transform:`scale(${1-ex*.2})`});
+ }
+ // ---- D
+ if(t>=17.6&&t<20.8){
+  const a=P(t,17.7,17.95,E.back);S('#n10',{opacity:clamp(a*2),transform:`scale(${1.6-.6*a})`});
+  $$('.mn').forEach(m=>{const i=+m.dataset.i;const p=P(t,17.85+i*.05,18.1+i*.05,E.back2);m.setAttribute('opacity',p);m.style.transform=`translateY(${(1-p)*60}px)`;});
+  const b=P(t,18.55,18.8,E.back);S('#n2',{opacity:clamp(b*2),transform:`scale(${1.6-.6*b})`});
+  for(let i=0;i<8;i++){const p=P(t,18.7+i*.06,18.9+i*.06,E.back2);S('#wk'+i,{opacity:clamp(p*2),transform:`scale(${.5+.5*p})`,background:t>18.75+i*.06?(i%2?'#efe3ff':'#f7f3ea'):'#f7f3ea'});}
+  const h=P(t,19.4,19.8,E.out5);S('#hall',{clipPath:`inset(0 ${(1-h)*100}% 0 0)`});S('#hall img',{transform:`translateX(${-(t-19.4)*20}px) scale(1.06)`});
+  S('#hallL',{opacity:P(t,19.6,19.9)});
+  const ex=P(t,20.5,20.8,E.inexpo);S('#D',{opacity:1-ex});
+ }
+ // ---- E quote
+ if(t>=20.7&&t<28.7){
+  // words timed across 20.84..27.72
+  const n=wqt.length;wqt.forEach((w,i)=>{const t0=20.85+i*(5.6/(n-3));const tt=i>=n-3?26.64+(i-(n-3))*.28:t0;const p=P(t,tt,tt+.3,E.out3);w.style.opacity=.12+.88*p;w.style.transform=`translateY(${(1-p)*14}px)`;});
+  const sm=t>26.64&&t<27.4?1+.06*Math.sin((t-26.64)*Math.PI/.76):1;$$('#qt .g').forEach(g=>S(g,{display:'inline-block',transform:`scale(${sm})`}));
+  const s=P(t,21.0,21.5,E.out5);S('#sh2',{transform:`translateY(${(1-s)*900}px) rotate(${(1-s)*4-1}deg)`});
+  S('#hq1',{transform:`scaleX(${P(t,21.6,22.0,E.ioexpo)})`});S('#hq2',{transform:`scaleX(${P(t,23.9,24.4,E.ioexpo)})`});S('#hq3',{transform:`scaleX(${P(t,26.6,27.1,E.ioexpo)})`});
+  S('#qsrc',{opacity:P(t,21.5,21.8)});
+  const ex=P(t,28.3,28.7,E.inexpo);S('#Eq',{opacity:1-ex});
+ }
+ // ---- F stamp
+ if(t>=28.5&&t<32.9){
+  const s=P(t,28.55,29.0,E.out5);S('#sh3',{transform:`translateY(${(1-s)*1200}px) rotate(${2+(1-s)*5}deg)`,filter:`brightness(${t>30.35?.92:1})`});
+  S('#fK',{opacity:P(t,28.8,29.1)});
+  const a=P(t,30.3,30.55,E.back);S('#aiS',{opacity:t>30.3?clamp(a*2):0,transform:`rotate(-6deg) scale(${2.6-1.6*a})`});
+  const sh=t>30.45&&t<30.95?Math.sin((t-30.45)*90)*12*(1-(t-30.45)/.5):0;S('#F',{transform:`translate(${sh}px,${-sh*.5}px)`});
+  S('#aiK',{opacity:P(t,30.9,31.2)});
+  const ex=P(t,32.5,32.9,E.inexpo);S('#F',{opacity:1-ex});
+ }
+ // ---- H attendance
+ if(t>=32.7&&t<39.9){
+  const su=P(t,32.75,33.5,E.out3);const sOut=P(t,34.6,34.95);S('#sun3',{transform:`translateY(${(1-su)*380}px) rotate(${t*8}deg) scale(${1-sOut*.4})`,opacity:su*(1-sOut)});
+  const c=P(t,33.0,33.35,E.back2);S('#came',{opacity:clamp(c*2)*(1-sOut),transform:`scale(${.7+.3*c})`});
+  const on=t>34.7;S('#seats',{opacity:on?P(t,34.7,35.0):0});S('#cnt',{opacity:on?P(t,34.8,35.1):0});
+  // attendance flicker 35.3-37.6 between 3 and 8, then 3
+  let occ=10;if(t>35.3){const day=Math.floor((t-35.3)/0.42);seed=day*7+3;occ=t>37.95?3:3+Math.floor(rnd()*6);}
+  let list=[...Array(10).keys()];seed=Math.floor((t-35.3)/0.42)*13+5;const pick=new Set(STAY);while(pick.size<occ){pick.add(Math.floor(rnd()*10));}
+  for(let i=0;i<10;i++){const g=$('#seat'+i);const occd=t<35.3||pick.has(i);const finalStay=t>37.95&&STAY.includes(i);
+   g.querySelector('.occ').setAttribute('opacity',occd?1:0);g.querySelector('.occ').setAttribute('fill',finalStay?'url(#dotsG)':'url(#dots)');
+   g.setAttribute('opacity',t>38.3&&!STAY.includes(i)?.35:1);}
+  $('#cn').textContent=occ;$('#cnl').textContent=t>37.95?'STAYED THE WHOLE 8 WEEKS':'PEOPLE AT THE DAILY SESSIONS';
+  const cb=t>37.95?P(t,37.95,38.2,E.back):1;S('#cn',{transform:`scale(${t>37.95?1.5-.5*cb:1})`});
+  STAY.forEach((s,i)=>S('#sl'+i,{opacity:P(t,38.2+i*.1,38.45+i*.1)}));
+  const th=P(t,35.2,35.6,E.out3);S('#three',{opacity:th,transform:`translateY(${(1-th)*120}px) rotate(-1deg)`});
+  S('#h3a',{transform:`scaleX(${P(t,38.8,39.3,E.ioexpo)})`});S('#h3b',{transform:`scaleX(${P(t,39.0,39.4,E.ioexpo)})`});S('#h3c',{transform:`scaleX(${P(t,35.6,36.1,E.ioexpo)})`});
+  const ex=P(t,39.55,39.9,E.inexpo);S('#H',{opacity:1-ex});
+ }
+ // ---- I payoff
+ if(t>=39.7&&t<43.6){
+  const n=P(t,39.75,40.1,E.back2);S('#note2',{opacity:clamp(n*2),transform:`rotate(${-2+(1-n)*-10}deg) scale(${1.25-.25*n})`});
+  const ih=P(t,39.85,40.15,E.out3);S('#iH',{opacity:ih,transform:`translateY(${(1-ih)*24}px)`});
+  const xp=$('#xp');const L=760;xp.setAttribute('stroke-dasharray',L);xp.setAttribute('stroke-dashoffset',L*(1-P(t,40.25,40.65,E.inout)));
+  S('#s1',{opacity:t>40.6?.45:1});
+  const ck=$('#ck');ck.setAttribute('stroke-dasharray',110);ck.setAttribute('stroke-dashoffset',110*(1-P(t,41.9,42.15,E.out3)));
+  const nm=P(t,42.1,42.45,E.back2);S('#nmIt',{opacity:clamp(nm*2),transform:`scale(${.6+.4*nm})`,transformOrigin:'0 50%'});
+  const i2=P(t,41.1,41.45,E.back2);S('#iH2',{opacity:clamp(i2*2),transform:`scale(${.7+.3*i2})`});
+  const ex=P(t,43.25,43.6,E.inexpo);S('#I',{opacity:1-ex});
+ }
+ // ---- J years + CTA
+ if(t>=43.4){
+  pop(wyrL,t,43.5,.12,.32,24,10);
+  const yv=Math.round(lerp(1956,2026,E.inout(clamp((t-43.7)/2.6))));$('#yr').textContent=yv;
+  const yi=P(t,43.6,43.9,E.back2);const yo=P(t,48.0,48.4);S('#yr',{opacity:clamp(yi*2)*(1-yo),transform:`scale(${(.7+.3*yi)*(1+(t>46.3&&t<46.7?.06*Math.sin((t-46.3)*Math.PI/.4):0))})`});
+  S('#yrL',{opacity:1-P(t,48.0,48.4)});
+  const tl=P(t,48.45,49.2,E.inout);const L=$('#tlL');L.setAttribute('x2',140+800*tl);
+  S('#tl',{opacity:P(t,48.3,48.6),transform:'translateY(-300px)'});
+  ['#tlA','#tlAt','#tlAs'].forEach(i=>$(i).setAttribute('opacity',P(t,48.35,48.6)));
+  ['#tlB','#tlBt','#tlBs'].forEach(i=>$(i).setAttribute('opacity',P(t,49.1,49.35)));
+  const ar=P(t,49.6,49.9,E.back2);$('#tlArrow').setAttribute('opacity',clamp(ar*2));$('#tlArrow').style.transform=`translateY(${(1-ar)*-40}px)`;
+  pop(wcta,t,48.6,.07,.3,24,10);
+ }
+};
+useMap([[0.0, 0.18], [0.41, 0.59], [0.47, 0.79], [3.69, 4.01], [3.75, 4.14], [4.66, 5.05], [5.28, 5.67], [5.34, 6.18], [6.2, 7.04], [6.26, 7.16], [7.85, 8.75], [7.91, 9.18], [10.96, 12.23], [11.02, 12.37], [12.07, 13.42], [13.11, 14.46], [14.16, 15.51], [15.81, 17.16], [15.87, 17.61], [16.65, 18.39], [16.71, 18.45], [17.52, 19.26], [17.54, 19.28], [18.54, 20.28], [18.6, 20.72], [24.49, 26.61], [25.74, 27.86], [25.8, 28.5], [27.65, 30.35], [29.35, 32.05], [29.41, 32.71], [29.98, 33.28], [29.98, 33.28], [30.88, 34.18], [30.94, 34.75], [33.99, 37.8], [35.42, 39.23], [35.48, 39.71], [36.58, 40.81], [36.64, 40.89], [37.07, 41.32], [37.13, 41.69], [38.1, 42.66], [38.16, 43.37], [39.93, 45.14], [42.39, 47.6], [42.45, 48.41], [45.32, 51.28]]);
+boot();
+</script></body></html>

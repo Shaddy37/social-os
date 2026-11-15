@@ -1,0 +1,4 @@
+# 52 · Demis Hassabis, video game to Nobel (Orbit Dial)
+Puck VO (gemini-3.8-flash-tts, mission rv52), pauses tightened to 0.30 s, 47.2 s. Bed m_b88e (Music Inbox, CC0), SFX synth, -14 LUFS.
+Scenes: spinning age dial 17 > 48 (Theme Park card, gold Nobel medal) · SAME GUY. + BW cutout rising with 2 orbiting minis · DEMIS / HASSABIS letter cascade + DeepMind chip · 9-card orbit carousel round his portrait disc with an odometer year counter (1989, 1984, 1994, 2005, 2010, 2014, 2016, 2020, 2024) · THE BIG ONE. spin · real AlphaFold folding frames + 200,000,000 counter · Nobel medal + nobelprize.org laureate shot · nested boards zoom (chess > Theme Park > Go > protein) · end orbit + CTA.
+Sources: Wikipedia (Demis Hassabis, Lee Sedol), nobelprize.org Chemistry 2024 press release. Photos: Wikimedia Commons (Demis 2024 Nobel, Lee Sedol 2016, ZX Spectrum 48K), AlphaFold T1044 GIF (Commons).
