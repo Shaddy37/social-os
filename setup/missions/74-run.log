@@ -1,0 +1,5 @@
+MISSION 74 RUN, 2026-11-15 17:15 UTC
+EDITS 2 | shelf today (PKT 2026-11-15): 48 {"reel":42,"carousel":1,"single":3,"x":1,"facebook":1} | due today: li-2026-11-15-20-animations, fb-2026-11-15-korea-ai-exam, fb-2026-11-15-meituan-longcat
+PLAN.JS SYNTAX OK
+APP.JS SYNTAX OK
+GET /assets/plan.js: 200 | index loads it: 1 | /api/board: 200 | /scroll: 200
