@@ -74,3 +74,4 @@ fb32 · 2026-11-10 · Plain X versions of the 5 memes (render --bare, library/x/
 67 · 2026-11-15 · Substack guide v3 (riso) on the board
 68 · 2026-11-15 · 2 FB group text posts (Korea AI exam, Meituan LongCat)
 69 · 2026-11-15 · dashboard: daily checklist + missed posts (post today / move / skip)
+70 · 2026-11-15 · skipped every missed piece before Nov 15

@@ -4088,7 +4088,8 @@
     ]
    },
    "alt": "Animated infographic titled How Opus 5.5 made this reel in one shot, by Shadab Shams. Ten numbered step cards (Brief, Facts, Script, Voice, Timing, Assets, Build, Check, Render, Skill) light up one by one around a phone playing the real gstack reel. Below the phone: final.mp4, 58 s out, Opus 5.5, 1 shot, and a dark block: Free skill and full guide, make reels like this with your agent, Claude Code, Codex, OpenCode, Comment SKILL.",
-   "thumb": "assets/thumbs/li-2026-11-14-one-shot-reel.png"
+   "thumb": "assets/thumbs/li-2026-11-14-one-shot-reel.png",
+   "due": "2026-11-16"
   },
   {
    "id": "2026-11-14-48-turing-test-73-percent",
@@ -4430,7 +4431,8 @@
     ]
    },
    "alt": "Riso illustration in violet, magenta and orange on cream paper: a desk by a sunrise window, a laptop showing the real Claude Code, Codex and OpenCode logos, a film strip of blank reel frames flying out of the screen, a desk microphone, headphones, music notes and a coffee mug. No text.",
-   "thumb": "assets/thumbs/substack-2026-11-14-kinetic-reels-guide.jpg"
+   "thumb": "assets/thumbs/substack-2026-11-14-kinetic-reels-guide.jpg",
+   "due": "2026-11-16"
   },
   {
    "id": "li-2026-11-15-20-animations",
@@ -4583,5 +4585,45 @@
   "substack_note": "Substack Note",
   "substack": "Substack",
   "x": "X"
- }
+ },
+ "plan": {
+  "instagram": {
+   "reel": 2,
+   "carousel": 1,
+   "single": 1
+  },
+  "facebook": {
+   "reel": 2,
+   "carousel": 1,
+   "single": 1,
+   "linkedin": 1
+  },
+  "facebook_group": {
+   "facebook": 2
+  },
+  "linkedin": {
+   "linkedin": 1
+  },
+  "x": {
+   "x": 3,
+   "linkedin": 1
+  },
+  "substack_note": {
+   "linkedin": 1
+  },
+  "tiktok": {
+   "reel": 2,
+   "carousel": 1
+  },
+  "youtube": {
+   "reel": 2
+  },
+  "pinterest": {
+   "reel": 2,
+   "carousel": 1,
+   "single": 1,
+   "linkedin": 1
+  }
+ },
+ "manual": {}
 }
