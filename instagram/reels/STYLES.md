@@ -1,19 +1,36 @@
 # Reel styles: names, defaults, and what is on hold
 
-Owner's words (Shadab, Nov 13, 2026, 1:21 PM): "use kinetic style too i wanna see both version and set default style of this kinetic one". **Kinetic is the default again** (gold: reel 47 Kinetic, `library/2026-11-13/r47_kinetic/`). Nov 13, 1:59 PM: "i will choose kinetic reel the creame does not look good to me". **Cream Cut is ON HOLD.**
+Owner's words (Shadab, Nov 13, 2026, 1:21 PM): "use kinetic style too i wanna see both version and set default style of this kinetic one". **Kinetic is the default** (gold: reel 47 Kinetic, `library/2026-11-13/r47_kinetic/`). Nov 13, 1:59 PM: "i will choose kinetic reel the creame does not look good to me". **Cream Cut is ON HOLD.**
+Nov 15, 9:24 PM: "all reels were amazing especially the sundar pichai so i want you to save these styles not template the way and way better styles with there proper name and make kinetic default as it is". **Four named styles registered (below). Kinetic stays the default.**
 Earlier (Nov 12, 6:38 PM): Cream Cut replaced Kinetic as the default. (Nov 9, 9:23 AM): "convert this to gstack reel style and hold this style make it a name ...".
 
 | name | engine | status | when |
 |---|---|---|---|
-| **Kinetic** (F11, the gstack style: light canvas, corner logos turning, cards rise with blur, gradient keyword captions; list topics get the SHORTCUT n/7 header + dots + a locked #N key) | `kinetic/`, `gstack-light/` (HTML, browser render) | **DEFAULT for every voiceover reel** (from Nov 13) | Always, unless the owner names another style |
+| **Kinetic** (F11, the gstack style: light canvas, corner logos turning, cards rise with blur, gradient keyword captions; list topics get the SHORTCUT n/7 header + dots + a locked #N key) | `kinetic/`, `gstack-light/` (HTML, browser render) | **DEFAULT for every voiceover reel** | Always, unless the owner names another style |
+| **Orbit Dial** (owner's favorite, Nov 15: the Sundar reel) | `four-styles/engine/` (HTML, browser render) | **active, named style** | People, companies, "one thing, many parts" topics. Use when the owner names it, or when he asks for a non-Kinetic style. Guide: `four-styles/ORBIT-DIAL.md` |
+| **Paper Halftone** | `four-styles/engine/` | **active, named style** | History, origin stories, "he predicted it" topics, studies. Guide: `four-styles/PAPER-HALFTONE.md` |
+| **Glass Fintech** | `four-styles/engine/` | **active, named style** | Money, pricing, bills, settings, "the hidden cost" topics. Guide: `four-styles/GLASS-FINTECH.md` |
+| **Swiss Editorial** (the AFTER card only, full screen) | `four-styles/engine/` | **active, named style** | Big ideas, new words, manifestos, "a new era" topics. Guide: `four-styles/SWISS-EDITORIAL.md` |
 | **Cream Cut** (cream canvas, a new prop or window card every 1 to 2 s, word captions with serif italic keywords, hard cuts, foley) | `cream-cut/` (Python, PIL) | **ON HOLD** (owner: "does not look good", Nov 13) | Only if the owner names it again |
 | **Highlight** (live web pages + highlights) | `gstack-light/` or the Nov 12 Python port (reel 46) | active, on request | When the owner says "Highlight". Best for news and launches with a strong source page |
 | **Meme** | `engine/` (Python) | active | Every text-only reel (humor, no voice) |
 | **Classic** (F1 voiceover explainer, "the harness style") | `engine/` (Python) | **ON HOLD** | Only when the owner says "Classic" or "the harness style" |
 | News Frame (F2), Race (F3), Product (F9), Story (F10) | `engine/` (Python) | ON HOLD | Only when the owner names them |
 
-## Retention layer (applies to every style, Nov 13)
-One theme from frame 0 (never a dark hook flipping to light), motion on frame 0, open loop in line 1 paid off at the end, numbered n/N header for list topics, voice at tempo 1.0 with 0.34 s pauses, music bed quiet under the voice. Full lesson: `RETENTION-LIST-REEL.md`.
+## Retention layer (applies to every style)
+One theme from frame 0 (never a dark hook flipping to light), motion on frame 0, open loop in line 1 paid off at the end, numbered n/N header for list topics, Puck voice at tempo 1.0 with every pause cut to 0.30 s max (`four-styles/engine/tighten.py`, owner Nov 14: "too much silence and it feels boring"), music bed quiet under the voice. Person cutouts always show the full face with soft side and bottom fades. Full lesson: `RETENTION-LIST-REEL.md`.
+
+## The four named styles (registered Nov 14, approved as styles Nov 15)
+They are STYLES, not templates. A style is a visual language: canvas, type, motion grammar and a menu of signature moves. Every new reel in a style builds NEW scenes for its own topic from that menu, with new props, new numbers and a new order. Copying the scene list, props or layout of r48 to r51 is a repeat (USED.md rule 7) and is not allowed.
+
+| style | code | gold reel | guide |
+|---|---|---|---|
+| Orbit Dial | ORBIT | r50 Sundar Pichai, 7 products (`library/2026-11-14/r50_sundar/`) | `four-styles/ORBIT-DIAL.md` |
+| Paper Halftone | HALFTONE | r48 Turing test 73% (`library/2026-11-14/r48_turing/`) | `four-styles/PAPER-HALFTONE.md` |
+| Glass Fintech | GLASS | r49 Claude thinking bill (`library/2026-11-14/r49_thinking_bill/`) | `four-styles/GLASS-FINTECH.md` |
+| Swiss Editorial | SWISS | r51 Vibe coding (`library/2026-11-14/r51_vibe_coding/`) | `four-styles/SWISS-EDITORIAL.md` |
+
+Pipeline for all four: `four-styles/README.md`.
 
 ## Cream Cut (registered Nov 12, 2026, ON HOLD Nov 13)
 Gold: reel 45 Claude SEO v2 and reel 47 Cream Cut (`cream-cut/gold/r47_shortcuts.py`). Rules: `cream-cut/README.md`. Its sound mix (`r47_mix.py`, quiet bed) is still reused by Kinetic reels.
@@ -22,10 +39,8 @@ Gold: reel 45 Claude SEO v2 and reel 47 Cream Cut (`cream-cut/gold/r47_shortcuts
 Gold: reel 24 "Copilot on your own GPU". Also reels 27, 28, 38 and 46. The voice reads the story while the REAL source pages carry the picture, the spoken line boxed or highlighted as it is said. Full-width screenshots, real pages only, source named on screen, links in captions.
 
 Rules
-1. A voiceover reel is built in Kinetic unless the owner names Highlight or another style. Cream Cut is on hold. No agent picks a held style on its own.
-2. Gold references: Kinetic = `library/2026-11-13/r47_kinetic/` (list) and `library/2026-11-10/harness_kinetic/` (explainer). Cream Cut = reel 45 v2 / reel 47 Cream. Highlight = reel 24. Classic = `library/2026-11-10/harness_explained_vo.py`. Meme = `library/2026-11-09/`.
-3. The same topic can exist in two styles. The one the owner approves is the one that ships.
-4. New style? It gets a name here, a gold file, and an owner yes before any agent uses it.
-
-## Nov 14 · four new styles (approved by Shadab)
-Paper Halftone, Glass Fintech, Orbit Dial, Swiss Editorial (after card only). Recipes, engine and gold reels: instagram/reels/four-styles/README.md, library/2026-11-14/r48-r51. Rotate them; never the same style two reels in a row.
+1. A voiceover reel is built in Kinetic unless the owner names another style. Cream Cut is on hold. No agent picks a held style on its own.
+2. The four named styles (Orbit Dial, Paper Halftone, Glass Fintech, Swiss Editorial) are used when the owner names one, or when he asks for "one of the new styles". Then pick the style whose topic fit matches, and never use the same named style two reels in a row.
+3. Gold references: Kinetic = `library/2026-11-13/r47_kinetic/` (list) and `library/2026-11-10/harness_kinetic/` (explainer). Orbit Dial = r50. Paper Halftone = r48. Glass Fintech = r49. Swiss Editorial = r51. Cream Cut = reel 45 v2 / reel 47 Cream. Highlight = reel 24. Classic = `library/2026-11-10/harness_explained_vo.py`. Meme = `library/2026-11-09/`.
+4. The same topic can exist in two styles. The one the owner approves is the one that ships.
+5. New style? It gets a name here, a gold file, a style guide and an owner yes before any agent uses it.
