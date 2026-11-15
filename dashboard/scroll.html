@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Scroll · Pantheon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--marble:#F6F2EA;--marble2:#FBF9F4;--parch:#EFE8DA;--stone:#DDD5C5;--stone2:#C9BFAC;--ink:#1B2232;--ink2:#4A5163;--ink3:#7C8191;
+ --aegean:#1F4E8C;--aegeanbg:#E6EDF6;--gold:#B4842A;--gold2:#D8B25C;--goldbg:#F5ECD6;--terra:#B5562E;--terrabg:#F6E5DC;--olive:#55693A;--olivebg:#E7ECDD;
+ --serif:'Cinzel',Georgia,serif;--ital:'Cormorant Garamond',Georgia,serif;--sans:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;--r:14px;
+ --sh:0 1px 0 rgba(255,255,255,.7) inset,0 1px 2px rgba(27,34,50,.06),0 8px 24px -12px rgba(27,34,50,.18)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}body{margin:0;font:14.5px/1.6 var(--sans);color:var(--ink);background:var(--marble)}
+a{color:var(--aegean);text-decoration:none}a:hover{text-decoration:underline}
+.meander{height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M0 13H24V1H4V9H16V5H10' fill='none' stroke='%23B4842A' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x;opacity:.75}
+header{position:sticky;top:0;z-index:20;background:rgba(246,242,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--stone)}
+.hin{display:flex;align-items:center;gap:18px;padding:12px 30px}
+.back{font:600 12px var(--serif);letter-spacing:.12em;color:var(--ink2);border:1px solid var(--stone2);border-radius:999px;padding:6px 12px;background:#fff}
+.ttl b{font:700 22px var(--serif);letter-spacing:.08em}.ttl i{font:italic 500 18px var(--ital);color:var(--ink3);margin-left:10px}
+.prog{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--ink2);font-weight:600}
+.prog .bar{width:180px;height:8px;border-radius:9px;background:var(--parch);overflow:hidden}.prog .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--olive),#7FA36B);transition:.3s}
+.wrap{display:grid;grid-template-columns:230px minmax(0,1fr);gap:30px;max-width:1320px;margin:0 auto;padding:24px 30px 90px}
+.toc{position:sticky;top:96px;align-self:start;display:flex;flex-direction:column;gap:2px}
+.toc a{display:grid;grid-template-columns:36px 1fr;padding:8px 10px;border-radius:10px;color:var(--ink2);font-weight:600;font-size:13px}
+.toc a span{font:600 12px var(--serif);color:var(--gold)}.toc a:hover{background:var(--parch);text-decoration:none}.toc a.on{background:#fff;box-shadow:var(--sh);color:var(--ink)}
+.toc .note{margin-top:14px;font:italic 500 15px/1.35 var(--ital);color:var(--ink3);padding:0 10px}
+section{margin-bottom:46px}
+h2{font:700 16px var(--serif);letter-spacing:.14em;margin:0 0 4px;display:flex;align-items:center;gap:12px}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--stone2),transparent)}
+h3{font:700 13px var(--serif);letter-spacing:.12em;margin:0 0 8px}
+.sub{color:var(--ink3);margin:0 0 16px;font:italic 500 18px/1.35 var(--ital)}
+.card{background:var(--marble2);border:1px solid var(--stone);border-radius:var(--r);box-shadow:var(--sh);padding:16px 18px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.verdict{border-left:4px solid var(--gold);background:var(--goldbg);border-radius:12px;padding:14px 18px;margin-bottom:16px;font-size:15px}
+.verdict b{font-weight:700}
+.step{counter-reset:item}.step h3 small{font:italic 500 15px var(--ital);letter-spacing:0;color:var(--ink3);margin-left:6px;text-transform:none}
+.ck{display:grid;grid-template-columns:24px 1fr;gap:10px;padding:8px 0;border-top:1px dashed #E6DFD0;cursor:pointer;align-items:start}
+.ck:first-of-type{border-top:0}
+.ck input{appearance:none;width:20px;height:20px;border:2px solid var(--stone2);border-radius:6px;margin:2px 0 0;background:#fff;cursor:pointer;display:grid;place-items:center;transition:.15s}
+.ck input:checked{background:var(--olive);border-color:var(--olive)}.ck input:checked::after{content:"";width:6px;height:10px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.ck b{font-weight:650}.ck small{display:block;color:var(--ink3);font-size:12.5px;line-height:1.45;margin-top:1px}
+.ck input:checked + span b{color:var(--olive)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:14px 0 0}
+.wd{background:#fff;border:1px solid var(--stone);border-radius:12px;padding:9px 10px;font-size:12px;color:var(--ink2);line-height:1.35}
+.wd span{display:block;font:600 10.5px var(--serif);letter-spacing:.12em;color:var(--ink3);margin-bottom:3px}
+.wd.on{outline:2px solid var(--gold2);background:var(--goldbg);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--stone2);background:#fff;border-radius:999px;padding:6px 13px;font:600 12.5px var(--sans);color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--aegean);color:var(--aegean)}.btn.pri{background:var(--aegean);border-color:var(--aegean);color:#fff}
+textarea{width:100%;min-height:300px;border:1px solid var(--stone2);border-radius:12px;padding:14px;font:14px/1.55 var(--sans);background:#fff;resize:vertical;outline:none}
+textarea:focus{border-color:var(--aegean);box-shadow:0 0 0 3px var(--aegeanbg)}
+.chk{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}
+.score{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}.score b{font:700 38px var(--serif)}.score span{font:italic 500 17px var(--ital);color:var(--ink3)}
+.stats{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.pill{display:inline-flex;gap:5px;border-radius:999px;padding:2px 10px;font-size:11.5px;font-weight:600;background:#fff;border:1px solid var(--stone)}
+.res{list-style:none;margin:0;padding:0}.res li{display:grid;grid-template-columns:12px 1fr;gap:9px;padding:7px 0;border-top:1px dashed #E6DFD0}
+.res li i{width:10px;height:10px;border-radius:50%;margin-top:6px}.res .red i{background:var(--terra)}.res .amber i{background:#E0A53B}.res .ok i{background:#7FA36B}
+.res b{font-weight:650}.res small{display:block;color:var(--ink3);font-size:12.5px}.res em{font-style:normal;font-family:ui-monospace,Menlo,monospace;font-size:11.5px;color:var(--ink2);background:var(--parch);border-radius:5px;padding:0 5px}
+table{border-collapse:collapse;width:100%;background:var(--marble2);border:1px solid var(--stone);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+th{font:600 10.5px var(--serif);letter-spacing:.12em;color:var(--ink3);text-align:left;padding:9px 12px;border-bottom:1px solid var(--stone);background:#F3EEE3}
+td{padding:9px 12px;border-bottom:1px solid #ECE5D7;vertical-align:top;font-size:13.5px}tr:last-child td{border-bottom:0}
+td.q{font:italic 600 16px/1.35 var(--ital);color:var(--ink)}td.me{font-weight:600;color:var(--aegean)}
+ol.rules{margin:0;padding:0;list-style:none;counter-reset:r}ol.rules li{counter-increment:r;display:grid;grid-template-columns:34px 1fr;gap:8px;padding:9px 0;border-top:1px dashed #E6DFD0}
+ol.rules li:first-child{border-top:0}ol.rules li::before{content:counter(r);font:700 15px var(--serif);color:var(--gold);text-align:center}
+ol.rules small{display:block;color:var(--ink3);font-size:12.5px}
+details{background:var(--marble2);border:1px solid var(--stone);border-radius:12px;margin-bottom:10px;box-shadow:var(--sh)}
+summary{cursor:pointer;padding:12px 16px;font:700 13px var(--serif);letter-spacing:.1em;display:flex;align-items:center;gap:10px;list-style:none}
+summary::-webkit-details-marker{display:none}summary::before{content:"+";font:700 16px var(--sans);color:var(--gold);width:14px}details[open] summary::before{content:"\2212"}
+summary small{margin-left:auto;font:italic 500 15px var(--ital);letter-spacing:0;color:var(--ink3)}
+details .in{padding:0 18px 14px 40px}details ol{margin:0;padding-left:18px}details li{margin:3px 0}
+pre{white-space:pre-wrap;font:13.5px/1.6 var(--sans);background:#fff;border:1px solid var(--stone);border-radius:12px;padding:14px 16px;margin:0}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:14px}.ba .lab{font:600 10.5px var(--serif);letter-spacing:.14em;margin-bottom:6px}.ba .bad{color:var(--terra)}.ba .good{color:var(--olive)}
+.creator h3{display:flex;justify-content:space-between;align-items:baseline}.creator h3 small{font:italic 500 15px var(--ital);letter-spacing:0;color:var(--ink3)}
+.creator p{margin:4px 0}.creator .k{font:600 10.5px var(--serif);letter-spacing:.12em;color:var(--ink3);display:block;margin-top:8px}
+.creator q{font:italic 600 15.5px/1.35 var(--ital);display:block;margin:2px 0;quotes:none}
+.tag{font:600 10.5px var(--serif);letter-spacing:.12em;padding:2px 8px;border-radius:999px;background:var(--aegeanbg);color:var(--aegean)}
+.bank{display:flex;flex-wrap:wrap;gap:8px}.bank span{background:#fff;border:1px solid var(--stone);border-radius:999px;padding:5px 12px;font:italic 600 15px var(--ital)}
+.src li{margin:3px 0;font-size:13px}
+.warn{background:var(--terrabg);border:1px solid #E7C3B1;color:#6A2F17;border-radius:12px;padding:12px 16px}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:9px 16px;border-radius:999px;font-weight:600;opacity:0;transition:.25s;border:1px solid var(--gold);pointer-events:none}.toast.on{opacity:1}
+@media (max-width:1100px){.wrap{grid-template-columns:1fr}.toc{display:none}.grid3,.chk,.ba{grid-template-columns:1fr}.week{grid-template-columns:repeat(4,1fr)}}
+@media print{header .prog,.toc,.noprint,#checker{display:none}.wrap{display:block;padding:0}details{break-inside:avoid}details .in{display:block}body{background:#fff}.card,table,details{box-shadow:none}}
+</style>
+</head>
+<body>
+<header><div class="hin">
+ <a class="back" href="/">&larr; PANTHEON</a>
+ <div class="ttl"><b>THE SCROLL</b><i>read this before every LinkedIn post</i></div>
+ <div class="prog"><span id="pt">0 of 0 done today</span><div class="bar"><i id="pb"></i></div></div>
+</div><div class="meander"></div></header>
+
+<div class="wrap">
+<nav class="toc" id="toc">
+ <a href="#ritual"><span>I</span>Today's ritual</a>
+ <a href="#checker"><span>II</span>Post checker</a>
+ <a href="#hooks"><span>III</span>Hooks</a>
+ <a href="#skeletons"><span>IV</span>Skeletons</a>
+ <a href="#retention"><span>V</span>Read to the end</a>
+ <a href="#human"><span>VI</span>Sound human</a>
+ <a href="#creators"><span>VII</span>The creators</a>
+ <a href="#numbers"><span>VIII</span>The numbers</a>
+ <a href="#sources"><span>IX</span>Sources</a>
+ <div class="note">Every rule here comes from 2026 data or a creator's own 2026 post. Agents follow the same rules in .agent/rules/03-writing-2026.md.</div>
+</nav>
+
+<main>
+<!-- I -->
+<section id="ritual">
+ <h2>I · TODAY'S RITUAL</h2>
+ <p class="sub">Tick as you go. It resets every morning. About 1 hour 15 minutes from idea to the last reply.</p>
+ <div class="verdict"><b>The one thing to remember:</b> a post that could only come from you (something you built, broke or decided this week, with the real number) beats every formatting trick. Same-author data: first-hand posts +41%, story openings +31% over bold claims, AI-sounding posts -21%.</div>
+ <div class="grid3" id="ritualCards"></div>
+ <div class="card" style="margin-top:14px"><h3>THIS WEEK'S MIX <small style="font:italic 500 15px var(--ital);letter-spacing:0;color:var(--ink3)">one pillar, Claude Code and agents from your own builds</small></h3>
+  <div class="week" id="week"></div></div>
+ <p class="noprint" style="margin-top:10px"><button class="btn" id="resetBtn">Reset today's ticks</button></p>
+</section>
+
+<!-- II -->
+<section id="checker">
+ <h2>II · POST CHECKER</h2>
+ <p class="sub">Paste the LinkedIn post (body only, no comments). Fix every red dot before posting. Agents run the same scan with <code>node scripts/slop-scan.mjs</code>.</p>
+ <div class="chk">
+  <div><textarea id="post" placeholder="Paste the post here..."></textarea>
+   <p class="noprint" style="margin:8px 0 0;display:flex;gap:8px"><button class="btn pri" id="scanBtn">Scan</button><button class="btn" id="clearBtn">Clear</button></p></div>
+  <div class="card"><div class="score"><b id="sc">--</b><span id="scs">paste a post to scan</span></div><div class="stats" id="st"></div><ul class="res" id="res"></ul></div>
+ </div>
+ <p style="color:var(--ink3);font-size:12.5px;margin-top:8px">This is a checklist of known AI tells and LinkedIn mistakes. It is not an AI detector. A clean scan plus your real details is what gets you close to zero on detectors.</p>
+</section>
+
+<!-- III -->
+<section id="hooks">
+ <h2>III · HOOKS</h2>
+ <p class="sub">Line 1 stops the scroll. Line 2 makes them tap "see more". On mobile you get about 140 characters before the fold.</p>
+ <div class="grid2">
+ <div class="card"><h3>THE RULES THE DATA BACKS</h3>
+ <ol class="rules">
+  <li><div><b>Lead with something you did, saw, built or learned.</b><small>First-person first lines +19% reactions, lift for 69% of 1,734 creators (Flypost). First-hand experience +41% (Ligo).</small></div></li>
+  <li><div><b>A specific moment beats advice.</b><small>Story opening +31% over a bold claim (Ligo). Time-anchored story openers indexed 1.17, the best opener in NBK.</small></div></li>
+  <li><div><b>One concrete detail in line 1.</b><small>A number, name or example +15% (Flypost). Specifics +19% (Ligo).</small></div></li>
+  <li><div><b>Short line 1: 4 to 7 words, under 40 characters is the sweet spot.</b><small>Under 40 chars 1.13, over 140 chars 0.76. Over 20 words 0.82 (NBK, 74,119 posts).</small></div></li>
+  <li><div><b>Line 1 is one complete sentence. Line 2 adds the turn.</b><small>Two sentences on line 1 indexed 0.88 (NBK).</small></div></li>
+  <li><div><b>Never open with a question.</b><small>-17% reactions (Flypost), last place at 2.16% median engagement (AuthoredUp), 12 comments vs 23 for personal openers (GTM Brigade). Claim first, question later.</small></div></li>
+  <li><div><b>"I" over "you".</b><small>"You/your" openers -10% (Flypost). "I used Claude Code wrong for three weeks" beats "You are using Claude Code wrong".</small></div></li>
+  <li><div><b>Name the tool in the first 3 lines.</b><small>Charlie Hills measured 1.85x on his own export when the tool is named early.</small></div></li>
+  <li><div><b>Numbers as proof, never decoration.</b><small>Starting with a number is a small, unreliable lift. Use it when it is real.</small></div></li>
+  <li><div><b>The hook and the visual do different jobs.</b><small>Caption hook = context and tension. Image headline = the result or proof. Never the same sentence twice.</small></div></li>
+  <li><div><b>Cut the warm-up.</b><small>"I wanted to share", "Here are some thoughts", "Let's talk about": delete and start at the event (Kieran Drew).</small></div></li>
+  <li><div><b>Write 10, cut to 1.</b><small>Hills: 10 hooks, cut anything over 12 words, pick one, rehook line 2. Five word-swaps of one idea do not count as five hooks.</small></div></li>
+ </ol></div>
+ <div>
+ <div class="card" style="margin-bottom:14px"><h3>BURNED OPENERS</h3>
+ <table><tr><th>Opener</th><th>Why</th><th>Instead</th></tr>
+  <tr><td>Most people...</td><td>Top 5% only twice in 51 posts (Depost)</td><td class="me">I watched 20 devs use agents. Same failure every time.</td></tr>
+  <tr><td>99% of...</td><td>Unverifiable, borrowed authority</td><td class="me">A real count from your own work</td></tr>
+  <tr><td>Here's why...</td><td>1.3% to 9.6% of posts since 2023: an AI tell (Ligo)</td><td class="me">Give the reason itself</td></tr>
+  <tr><td>It's not X, it's Y</td><td>1.2% to 5.9% of posts, readers spot it</td><td class="me">"My agent got better when I stopped adding prompts and added files."</td></tr>
+  <tr><td>Unpopular opinion</td><td>-2%, coin flip (Flypost)</td><td class="me">Just make the claim</td></tr>
+  <tr><td>Stop doing X</td><td>Works only when narrow and backed</td><td class="me">"Don't give your agent production access on day one."</td></tr>
+  <tr><td>BREAKING</td><td>A label, not a hook</td><td class="me">Only for real news, then your take</td></tr>
+  <tr><td>Have you ever / What if</td><td>Question openers -17%</td><td class="me">The moment itself</td></tr>
+  <tr><td>I'm excited to announce</td><td>Delays the news</td><td class="me">"I shipped the first version of my agent."</td></tr>
+ </table></div>
+ <div class="card"><h3>60-SECOND HOOK CHECK</h3>
+  <label class="ck"><input type="checkbox" data-k="h1"><span><b>True, and the body delivers it</b></span></label>
+  <label class="ck"><input type="checkbox" data-k="h2"><span><b>One real detail</b><small>event, number, tool, failure, person or result</small></span></label>
+  <label class="ck"><input type="checkbox" data-k="h3"><span><b>First person, no question, no warm-up</b></span></label>
+  <label class="ck"><input type="checkbox" data-k="h4"><span><b>Lines 1 + 2 under ~140 characters</b><small>preview it on your phone</small></span></label>
+  <label class="ck"><input type="checkbox" data-k="h5"><span><b>Line 2 adds a turn, cost or conflict</b></span></label>
+  <label class="ck"><input type="checkbox" data-k="h6"><span><b>Not the same opener pattern as your last 3 posts</b></span></label>
+  <label class="ck"><input type="checkbox" data-k="h7"><span><b>You would say it out loud to a developer friend</b></span></label>
+ </div></div></div>
+
+ <h3 style="margin-top:22px">15 HOOK TYPES, WITH YOUR VERSION</h3>
+ <table>
+ <tr><th>Type</th><th>Use when</th><th>Real 2026 example</th><th>Your version</th></tr>
+ <tr><td><b>First-person moment</b></td><td>Default. Credibility plus story</td><td class="q">"I got fired 3 times before I even turned 28 years old." Justin Welsh, Oct 16</td><td class="me">I gave Claude Code one task and walked away.</td></tr>
+ <tr><td><b>Time-stamped cold open</b></td><td>The moment has a turn</td><td class="q">"The last 11 months, I've been raising two newborns:" Chris Donnelly, Oct 16</td><td class="me">At 2:13 a.m. my coding agent broke production.</td></tr>
+ <tr><td><b>Specific result</b></td><td>The result is verifiable</td><td class="q">"Since April, my posts have done 15.2+ million impressions." Charlie Hills, Oct 29</td><td class="me">I shipped a working app in 47 minutes with Claude Code.</td></tr>
+ <tr><td><b>Admission</b></td><td>You changed your mind</td><td class="q">"I absolutely hate AI writing. And my entire job is to write about AI." Ruben Hassid, Aug 13</td><td class="me">I trusted my agent's first pull request. Mistake.</td></tr>
+ <tr><td><b>Experiment</b></td><td>You tested something</td><td class="q">"I Made Codex and Claude Code Build the Same App. One Clearly Won." Nate Herk, Aug 14</td><td class="me">I ran 6 Claude agents on one feature. Five disagreed.</td></tr>
+ <tr><td><b>Contrarian with proof</b></td><td>Max 1 a week, proof in line 3</td><td class="q">"Using AI to comment is the worst LinkedIn advice." Ruben Hassid, Jun 26</td><td class="me">More agents did not make my app faster.</td></tr>
+ <tr><td><b>Before / after</b></td><td>Demos, workflow changes</td><td class="q">"My LinkedIn strategy hasn't changed in 5 years." Jasmin Alic, Oct 14</td><td class="me">I used to prompt Claude line by line. Now it ships the feature.</td></tr>
+ <tr><td><b>Tool reveal</b></td><td>The tool is central to a result</td><td class="q">"Claude Code (actually) edits my videos now." Charlie Hills, Oct 22</td><td class="me">Claude Code (actually) built the admin panel I kept postponing.</td></tr>
+ <tr><td><b>Behind the scenes</b></td><td>Show the system behind an output</td><td class="q">"Claude Code (actually) runs every LinkedIn post I make." Charlie Hills, Nov 6 (888 reactions, 271 comments)</td><td class="me">My app has no backend team. It has 4 agents and a review queue.</td></tr>
+ <tr><td><b>Sharp observation</b></td><td>You noticed something odd</td><td class="q">"Claude Code is now building airport departure boards." Andreas Horn, Nov 2 (2,978 reactions)</td><td class="me">Claude Code made my app faster to build and harder to understand.</td></tr>
+ <tr><td><b>Strong instruction</b></td><td>Backed by your own failure</td><td class="q">"Don't start your next company until you've written this list." Matt Gray, Oct 6</td><td class="me">Don't let an agent touch prod before it explains its plan.</td></tr>
+ <tr><td><b>Prediction</b></td><td>You can explain the mechanism</td><td class="q">"2027 AI prediction: Claude Code and Codex will be able to handle multi-hour computer workflows." Allie K. Miller, Oct 29 (292 reactions, 246 comments)</td><td class="me">By next year I'll manage agents, not write code. Here is the proof so far.</td></tr>
+ <tr><td><b>News plus your take</b></td><td>Real release, your test of it</td><td class="q">"OpenAI just released a new model called Astra today." Allie K. Miller, Sep 3</td><td class="me">Claude Code got mods. I already broke one.</td></tr>
+ <tr><td><b>Real question after a claim</b></td><td>The reader knows something you don't</td><td class="q">"What does Claude know about your brand when it can't search?" Chris Donnelly, Oct 6</td><td class="me">My agent passed every test but the one that mattered. What would you check next?</td></tr>
+ <tr><td><b>Reframe</b></td><td>A familiar worry, a concrete belief</td><td class="q">"The biggest barrier to changing your life:" Sahil Bloom, Sep 18</td><td class="me">The hardest part of agents is deciding what not to automate.</td></tr>
+ </table>
+</section>
+
+<!-- IV -->
+<section id="skeletons">
+ <h2>IV · SKELETONS</h2>
+ <p class="sub">Pick one before you write. Default length 1,300 to 2,000 characters; under 300 only when the visual carries it.</p>
+ <details open><summary>1 · BUILD STORY <small>default · 1,300 to 2,200 chars</small></summary><div class="in"><ol>
+  <li>Hook, 4 to 10 words: "I gave Claude Code one job."</li><li>Rehook, the turn: "It exposed a bigger problem."</li><li>Scene: when, and what you were building (1 to 2 lines)</li><li>Stakes: what breaks if it fails</li><li>The attempt</li><li>Midpoint rehook: "Then the first version shipped."</li><li>The failure or surprise</li><li>The fix, 1 to 4 numbered steps</li><li>Proof: time, cost, output or test</li><li>The lesson in one sentence</li><li>One ask</li></ol></div></details>
+ <details><summary>2 · MISTAKE AND LESSON <small>900 to 1,500 chars</small></summary><div class="in"><ol>
+  <li>"I trusted Claude Code too early."</li><li>"The code passed. The workflow failed."</li><li>What you assumed</li><li>What happened, with the exact consequence</li><li>What you changed</li><li>Your rules now (2 to 3, only as many as you have)</li><li>Lesson, one sentence</li><li>One ask</li></ol></div></details>
+ <details><summary>3 · TEARDOWN <small>1,300 to 2,400 chars</small></summary><div class="in"><ol>
+  <li>Name the object: "I tore down my agent stack."</li><li>Promise one unexpected finding</li><li>What it was supposed to do</li><li>Each part: its role and its result</li><li>What you removed, what stayed</li><li>Before / after number</li><li>Recommendation and one ask</li></ol></div></details>
+ <details><summary>4 · BEFORE / AFTER <small>700 to 1,300 chars</small></summary><div class="in"><ol>
+  <li>Hook with the measurable change</li><li>Rehook naming the hidden cause</li><li>Before</li><li>The one change</li><li>After</li><li>Why it worked, and its limit</li><li>Where to start, one ask</li></ol></div></details>
+ <details><summary>5 · CONTRARIAN TAKE <small>800 to 1,500 chars · max 1 a week</small></summary><div class="in"><ol>
+  <li>The claim</li><li>Narrow it on line 2</li><li>What people usually call the thing</li><li>What you saw instead, with a counterexample</li><li>A better test</li><li>Where your claim stops being true</li><li>The principle. A question only if you really want answers.</li></ol></div></details>
+ <details><summary>6 · TOOL BREAKDOWN <small>1,100 to 2,000 chars</small></summary><div class="in"><ol>
+  <li>Tool plus result</li><li>"The tool was the easy part." (the turn)</li><li>The use case you had</li><li>Setup in 3 to 5 steps (commands, files)</li><li>One failure mode and how you check for it</li><li>Who should use it, who should not</li><li>The prompt or checklist goes in C1</li></ol></div></details>
+ <details><summary>7 · WEEKLY BUILD RECAP <small>Sunday · 1,000 to 1,700 chars</small></summary><div class="in"><ol>
+  <li>"I shipped three agent upgrades this week."</li><li>"Only one made the system smarter."</li><li>The days, one line each: build, failure, fix, test, result</li><li>What you change next week</li><li>One ask</li></ol></div></details>
+ <h3 style="margin-top:18px">WORKED EXAMPLE (SHAPE ONLY, USE YOUR REAL DETAILS)</h3>
+<pre>I gave Claude Code one job.
+
+Build a small app that turns a messy voice note into a project brief.
+
+The first version looked impressive. It also missed the point. It built a dashboard, three agent roles and a long settings page, and none of that helped me decide what to build first.
+
+So I deleted the dashboard and kept one input box. Then I gave it three rules:
+
+1. Ask me questions before writing a plan.
+2. Separate the user's problem from the feature they asked for.
+3. End with one small version I can ship today.
+
+The second run looked much less impressive. It was far more useful.
+
+A five-minute voice note became the user and their pain, the smallest workflow worth testing, the files for version one, and three questions I had been avoiding.
+
+The biggest improvement came from removing work. I had been asking the agent to build before I had explained the decision.
+
+My rule for agent builds now: make it clarify the job before it touches the code.
+
+I put the prompt in the first comment.</pre>
+</section>
+
+<!-- V -->
+<section id="retention">
+ <h2>V · READ TO THE END</h2>
+ <p class="sub">LinkedIn's 2026 feed predicts long dwell and skips for every viewer. A post people finish travels further than a post people like.</p>
+ <div class="grid2">
+ <div class="card"><h3>THE ARC</h3><ol class="rules">
+  <li><div><b>A concrete moment</b><small>the first line</small></div></li>
+  <li><div><b>An open problem</b><small>line 2 withholds one important detail</small></div></li>
+  <li><div><b>Setup, short</b><small>only what the reader needs to care</small></div></li>
+  <li><div><b>Cost or tension</b><small>what was at risk, what went wrong</small></div></li>
+  <li><div><b>The attempt</b><small>what you tried</small></div></li>
+  <li><div><b>Midpoint rehook</b><small>attention drops here, so reset it</small></div></li>
+  <li><div><b>Proof</b><small>number, screenshot, diff, test</small></div></li>
+  <li><div><b>The lesson</b><small>one sentence, earned</small></div></li>
+  <li><div><b>One next step</b><small>the single ask</small></div></li>
+ </ol></div>
+ <div>
+ <div class="card" style="margin-bottom:14px"><h3>REHOOK BANK</h3><div class="bank">
+  <span>The failure was in my brief.</span><span>The expensive part came after the code worked.</span><span>Then the first version shipped.</span><span>That's when I deleted the best feature.</span><span>It passed every test. Users still hated it.</span><span>I only saw the real problem on day three.</span><span>The fix took 4 lines.</span><span>Then I opened the trace.</span></div></div>
+ <div class="card"><h3>SHAPE RULES</h3><ol class="rules">
+  <li><div><b>One idea per post.</b><small>Mixed topics confuse the topic matcher and the reader.</small></div></li>
+  <li><div><b>Most lines 35 to 75 characters, a blank line between units.</b><small>Lines under 60 chars 1.08, paragraph lines over 110 chars 0.85 (NBK). But a wall of fragments reads as AI.</small></div></li>
+  <li><div><b>Mix sentence lengths.</b><small>Under 8 words 1.09, over 18 words 0.87. Vary because the thought needs it.</small></div></li>
+  <li><div><b>Numbered steps only when the order matters.</b><small>How-to / numbered posts 1.13, comments 1.33 (NBK).</small></div></li>
+  <li><div><b>No emoji, no ALL CAPS in line 1.</b><small>0.92 and 0.84 (NBK). No Unicode bold as a crutch.</small></div></li>
+  <li><div><b>The last line closes the promise.</b><small>No summary that repeats the hook.</small></div></li>
+ </ol></div></div></div>
+ <div class="grid3" style="margin-top:14px">
+  <div class="card"><h3>ENDINGS</h3><p>Pick one: save the checklist, try the prompt in C1, or a specific question you want answered ("What would you let an agent handle first?").</p><p style="color:var(--ink3);font-size:13px">"What do you think?" endings: +5% comments, -7% total (Ligo). Question endings -7% reactions (Flypost). P.S. lines stopped adding lift after July (MagicPost).</p></div>
+  <div class="card"><h3>CAPTION + VISUAL</h3><p>Caption: why it mattered, what failed, what changed, one result. Visual: proof the thing exists, a before/after, one headline under 8 words. GIF only when motion proves the claim (a handoff, a test turning green).</p><p style="color:var(--ink3);font-size:13px">Images +35 to 36% (Flypost, Ligo). Portrait 1.13 vs square 0.93 (NBK). Documents only past 10 pages.</p></div>
+  <div class="card"><h3>COMMENTS</h3><p>C1 right after posting: the prompt, the link, or the step you left out. Reply to every early comment with a new detail, never just "thanks". Turn repeated questions into tomorrow's post.</p><p style="color:var(--ink3);font-size:13px">75% of comments land in the first 12 to 24 hours (Ligo). LinkedIn now hides AI comments from "Most relevant".</p></div>
+ </div>
+</section>
+
+<!-- VI -->
+<section id="human">
+ <h2>VI · SOUND HUMAN</h2>
+ <p class="sub">LinkedIn judges the result, not whether you used AI. Generic, recycled, no point of view = slop. Views of classified slop fell 40% (LinkedIn, Sep 15).</p>
+ <div class="warn" style="margin-bottom:14px"><b>The honest truth about "0% AI detection":</b> nobody can promise 0 on every detector, and short posts swing a lot. Pangram, GPTZero, Originality and Copyleaks now use trained classifiers that catch 98%+ of "humanizer" rewrites. What drops scores for real: your own first draft or voice note, real numbers and events, uneven rhythm, a real opinion. Humanizer tools changed or dropped a number, date or name in 35 to 65% of documents in a 2026 audit. Never use them.</div>
+ <div class="grid2">
+ <div><h3>WORDS TO SWAP</h3><table>
+  <tr><th>AI word</th><th>Say</th><th>AI word</th><th>Say</th></tr>
+  <tr><td>leverage, utilize, harness</td><td>use</td><td>delve, deep dive</td><td>look at, test</td></tr>
+  <tr><td>unlock</td><td>show, make possible</td><td>streamline</td><td>cut steps from</td></tr>
+  <tr><td>robust</td><td>the test result</td><td>seamless</td><td>what worked</td></tr>
+  <tr><td>game-changer</td><td>the number</td><td>transformative</td><td>what changed</td></tr>
+  <tr><td>landscape, ecosystem</td><td>name it</td><td>journey</td><td>the steps</td></tr>
+  <tr><td>navigate</td><td>handle</td><td>elevate</td><td>improve</td></tr>
+  <tr><td>crucial, pivotal</td><td>why it matters</td><td>ultimately, notably</td><td>delete</td></tr>
+  <tr><td>in today's fast-paced</td><td>start with the event</td><td>at the end of the day</td><td>delete</td></tr>
+  <tr><td>supercharge, revolutionize</td><td>the number</td><td>hope this helps</td><td>delete</td></tr>
+ </table></div>
+ <div><h3>STRUCTURES TO KILL</h3><table>
+  <tr><th>Tell</th><th>Do this</th></tr>
+  <tr><td>It's not X. It's Y. / Not just X, but Y</td><td>State the real claim</td></tr>
+  <tr><td>Here's why / Here's the thing / The real question is</td><td>Give the reason itself</td></tr>
+  <tr><td>"The secret?" then one word</td><td>A full sentence</td></tr>
+  <tr><td>Three of everything (fast, cheap, smart)</td><td>The number the idea needs</td></tr>
+  <tr><td>Arrow or emoji bullets on every line</td><td>One short list max, rest as sentences</td></tr>
+  <tr><td>Bold label + colon, five times</td><td>A paragraph with evidence</td></tr>
+  <tr><td>Stack of one-line fragments</td><td>Join lines that are one thought</td></tr>
+  <tr><td>Rhetorical question, instant answer</td><td>A real question or the claim</td></tr>
+  <tr><td>Ending that repeats the hook</td><td>The next decision, or stop</td></tr>
+ </table></div></div>
+ <div class="grid2" style="margin-top:14px">
+ <div class="card"><h3>CONTENT TELLS</h3><ol class="rules">
+  <li><div><b>No named project, tool, person, date or number</b></div></li>
+  <li><div><b>"Many", "often", "faster" with no measurement</b></div></li>
+  <li><div><b>No risk, mistake or tradeoff anywhere</b></div></li>
+  <li><div><b>Advice that fits every developer alive</b></div></li>
+  <li><div><b>A first-person story the model made up</b><small>The worst one. If it did not happen, it does not go in.</small></div></li>
+  <li><div><b>Polished, but no reason to believe you were there</b></div></li>
+ </ol></div>
+ <div class="card"><h3>THE HUMAN PASS, IN ORDER</h3><ol class="rules">
+  <li><div><b>Talk it first.</b><small>A 2-minute voice note or rough note, before any AI prose.</small></div></li>
+  <li><div><b>Name the point.</b><small>"After reading this, they will know that..."</small></div></li>
+  <li><div><b>List the evidence.</b><small>tool, version, date, number, error, decision, result, limit.</small></div></li>
+  <li><div><b>Let the agent interview you,</b><small>one question at a time. Draft from your answers, never from the topic.</small></div></li>
+  <li><div><b>Cut the opening until the first line is the event.</b></div></li>
+  <li><div><b>Run the checker. Zero red.</b></div></li>
+  <li><div><b>Read it aloud.</b><small>Keep your contractions, shorthand and asides. No fake typos.</small></div></li>
+  <li><div><b>Stranger test.</b><small>Could someone without your repo write this? Then add the detail only you have, or cut the line.</small></div></li>
+ </ol></div></div>
+ <h3 style="margin-top:18px">BEFORE AND AFTER</h3>
+ <div class="ba">
+ <div><div class="lab bad">AI DRAFT</div><pre>Claude Code is changing software development.
+
+It's not just a coding assistant. It's an intelligent teammate.
+
+Here are three ways it can transform your workflow:
+1. Automate repetitive tasks
+2. Improve code quality
+3. Accelerate productivity
+
+The real question is: are you ready to embrace the future?
+
+What do you think?</pre></div>
+ <div><div class="lab good">HUMAN (THE NUMBERS MUST BE YOURS)</div><pre>Claude Code did not save me time on Tuesday.
+
+It spent 18 minutes editing the wrong files because I gave it a vague task: "clean up the auth flow."
+
+I was ready to blame the model. Then I opened the trace. The agent had done exactly what I asked. "Auth flow" meant three different things in my head.
+
+Now every task names the files it may touch, the failing test, and what must not change.
+
+The next run took 4 minutes and changed 11 lines.
+
+My rule now: never give an agent a goal when you can give it a boundary.</pre></div></div>
+</section>
+
+<!-- VII -->
+<section id="creators">
+ <h2>VII · THE CREATORS</h2>
+ <p class="sub">What they do in late 2026, what to steal, what to leave. Your blend: Charlie Hills 40, Muhammad Ayan 30, Ruben Hassid 30.</p>
+ <div class="grid3">
+ <div class="card creator"><h3>CHARLIE HILLS <small>40%</small></h3>
+  <q>"Claude Code (actually) runs every LinkedIn post I make." Nov 6, 888 reactions</q>
+  <span class="k">SYSTEM</span><p>Single-image infographics (178 of 215 posts; 79K avg views vs 42K carousels). Visual first, caption second. Claude reads posts, voice, rules and past fixes. He picks every idea and presses publish himself. Logs a lesson after every post.</p>
+  <span class="k">STEAL</span><p>Tool named in the first 3 lines, "(actually)" asides, number on line 2, your own Claude Code system as content, a feedback loop.</p>
+  <span class="k">LEAVE</span><p>Cohort scarcity talk and reach claims you can't back yet.</p></div>
+ <div class="card creator"><h3>MUHAMMAD AYAN <small>30%</small></h3>
+  <q>"You're doing Claude Code the slow way (no shame)." Sep 22, 211 reactions, 75 comments</q>
+  <span class="k">SYSTEM</span><p>Saveable cheat-sheet images: shortcuts, commands, cost fixes. Claude drafts from his best posts and a "Never do" list; he picks the angle and the story. Exports his top 20 monthly.</p>
+  <span class="k">STEAL</span><p>Real commands and UI paths as proof, three buckets, a beginner-safe tone, an ending question about the reader's experience.</p>
+  <span class="k">LEAVE</span><p>Arrow-and-bold-label formatting on every line, generic daily tool roundups.</p></div>
+ <div class="card creator"><h3>RUBEN HASSID <small>30%</small></h3>
+  <q>"It's crazy how my entire LinkedIn feed is AI-slop content." Nov 8, 2,385 reactions, 431 comments</q>
+  <span class="k">SYSTEM</span><p>One topic (Claude), one format (single image, 78.7%), strong opinions. Three short files for Claude: about-me, my-voice, my-rules. Uses AI to edit, never to think or comment.</p>
+  <span class="k">STEAL</span><p>A sharp point of view, a personal "never do" list, copyable steps, reusable skills over long prompts.</p>
+  <span class="k">LEAVE</span><p>Disgust and "everyone is wrong" as the default mood.</p></div>
+ <div class="card creator"><h3>ANDREAS HORN</h3>
+  <q>"Claude Code is now building airport departure boards." Nov 2, 2,978 reactions</q>
+  <p>Calm, skeptical, explains the mechanism and the second-order effect. Steal the "what breaks?" lens and everyday observations as entry points. Leave the long essays every day.</p></div>
+ <div class="card creator"><h3>NATE HERK</h3>
+  <q>"I Made Codex and Claude Code Build the Same App. One Clearly Won." Aug 14</q>
+  <p>Controlled experiments with time, cost and tests (5.5 hours and $832 vs 61 hours and $2,932). Steal "same brief, two setups, report the numbers". Leave the expensive daily tests.</p></div>
+ <div class="card creator"><h3>PAWEL HURYN</h3>
+  <q>"How to build your own Claude Code, step by step." Nov 5, 307 reactions</q>
+  <p>Builds a real thing, then teaches its parts with a public repo. Steal "I built this, here are the parts" and showing guardrails. Leave benchmarks without the setup.</p></div>
+ </div>
+ <div class="card" style="margin-top:14px"><h3>WHAT THEY ALL DO</h3>
+  <p>Named object in the hook. One arguable claim above the fold. Proof in the body (data, a file, a command, a test). A useful thing at the end. One ask that matches the post. And a human decision point: every one of them uses AI heavily and keeps the final call. Charlie: "Claude can suggest. The call is always mine."</p></div>
+</section>
+
+<!-- VIII -->
+<section id="numbers">
+ <h2>VIII · THE NUMBERS</h2>
+ <p class="sub">Same-author studies (Ligo, Flypost, Postiv, NBK) are the strongest. Everything is correlation, so test on your own account.</p>
+ <table>
+ <tr><th>Lever</th><th>2026 result</th><th>Source</th></tr>
+ <tr><td>Baseline, under 1K followers</td><td>Median 165 impressions, p75 433, p90 1,118</td><td>TheShieldIndex, Apr</td></tr>
+ <tr><td>Strangers path</td><td>A post needs 1 like, comment or share from outside your network before Profile Relevance recommends it</td><td>LinkedIn Engineering, Nov 9</td></tr>
+ <tr><td>AI-sounding</td><td>-21% engagement, -19% comments; clearly human +33%</td><td>Ligo, 134,522 posts</td></tr>
+ <tr><td>Slop classifier</td><td>-40% views on classified slop; 1M+ reports in two weeks</td><td>LinkedIn Newsroom, Sep 15</td></tr>
+ <tr><td>Story vs advice</td><td>+38%; first-hand +41%; specifics +19%</td><td>Ligo</td></tr>
+ <tr><td>First line</td><td>Under 40 chars 1.13; over 140 chars 0.76; 4 to 7 words 1.11</td><td>NBK, 74,119 posts</td></tr>
+ <tr><td>Question opener</td><td>-17% reactions; "you" opener -10%; "I" opener +19%</td><td>Flypost, 116K posts</td></tr>
+ <tr><td>Image vs text</td><td>+36% (Ligo), +35% (Flypost); portrait 1.13 vs square 0.93</td><td>Ligo, Flypost, NBK</td></tr>
+ <tr><td>Length</td><td>Under 1K followers: 1,300 to 1,800 chars +15%, 2,400+ +18%; per follower 700 to 2,000 best</td><td>Ligo, NBK</td></tr>
+ <tr><td>Keyword bait</td><td>"Comment GUIDE" went from +13% to -24% after mid-July</td><td>Flypost</td></tr>
+ <tr><td>Link preview card</td><td>-15%; URL typed in body -4%; link in comment no real difference</td><td>Ligo, NBK</td></tr>
+ <tr><td>Spacing</td><td>Second post within 24h -10%; 20 to 30h gap 1.13</td><td>Ligo, NBK</td></tr>
+ <tr><td>Consistency</td><td>Posting in 75%+ of weeks: 2.7% follower growth a month vs 1.0%</td><td>Ligo</td></tr>
+ <tr><td>Tags</td><td>Tagging people really involved: +35% (1), +76% (2 to 3); under 1K followers +98%</td><td>Ligo</td></tr>
+ </table>
+</section>
+
+<!-- IX -->
+<section id="sources">
+ <h2>IX · SOURCES</h2>
+ <ul class="src">
+  <li><a href="https://www.linkedin.com/blog/engineering/feed/profile-relevance-boosting-feed-relevance-with-llms-at-linkedin" target="_blank">LinkedIn Engineering: Profile Relevance (Nov 9, 2026)</a></li>
+  <li><a href="https://www.linkedin.com/blog/engineering/feed/engineering-the-next-generation-of-linkedins-feed" target="_blank">LinkedIn Engineering: next generation Feed (Mar 12, 2026)</a></li>
+  <li><a href="https://news.linkedin.com/2026/how-linkedin-is-tackling-ai-slop" target="_blank">LinkedIn Newsroom: tackling AI slop (Sep 15, 2026)</a></li>
+  <li><a href="https://ligosocial.com/research/state-of-linkedin-2026" target="_blank">Ligo: State of LinkedIn 2026 (Sep 25)</a></li>
+  <li><a href="https://www.nbksocial.com/research/what-works-on-linkedin/" target="_blank">NBK Social: what works on LinkedIn (Oct 9)</a></li>
+  <li><a href="https://www.flypost.io/learn/linkedin-algorithm-study-data" target="_blank">Flypost: 116K-post study (Oct 13)</a></li>
+  <li><a href="https://gtmbrigade.com/blog/what-gets-comments-on-linkedin/" target="_blank">GTM Brigade: what gets comments (Nov 12)</a></li>
+  <li><a href="https://postiv.ai/blog/linkedin-post-study-2026" target="_blank">Postiv: 62,820 posts (Oct 22)</a></li>
+  <li><a href="https://www.pangram.com/blog/pangram-4-technical" target="_blank">Pangram 4 technical overview (Jul 2026)</a> · <a href="https://arxiv.org/abs/2611.00359" target="_blank">Humanized but Still True? (Oct 2026)</a></li>
+  <li><a href="https://www.linkedin.com/posts/charlie-hills_claude-code-actually-runs-every-linkedin-activity-7524426177961377792-4yb2" target="_blank">Charlie Hills, Nov 6</a> · <a href="https://www.linkedin.com/posts/charlie-hills_i-gave-claude-my-full-2026-linkedin-export-activity-7488533891515990016-zyZO" target="_blank">Jul 30 export</a></li>
+  <li><a href="https://www.linkedin.com/posts/ruben-hassid_its-crazy-how-my-entire-linkedin-feed-is-activity-7525074631817334784-sqo1" target="_blank">Ruben Hassid, Nov 8</a> · <a href="https://www.linkedin.com/posts/ruben-hassid_claude-linkedin-activity-7474325231394885632-UNsk" target="_blank">voice setup, Jun 21</a></li>
+  <li><a href="https://www.linkedin.com/posts/ai-ayan_youre-doing-claude-code-the-slow-way-no-activity-7508142803479113728-CgYh" target="_blank">Muhammad Ayan, Sep 22</a> · <a href="https://www.linkedin.com/posts/ai-ayan_the-claude-playbook-for-linkedin-growth-in-activity-7472968851593474048-AE7T" target="_blank">Claude playbook, Jun 17</a></li>
+  <li><a href="https://www.linkedin.com/posts/emollick_linkedin-should-let-us-all-mute-the-following-activity-7437596263673495552-YPkt" target="_blank">Ethan Mollick: AI cliches (Mar 11)</a></li>
+  <li><a href="https://www.linkedin.com/posts/andreashorn1_claude-code-is-now-building-airport-departure-activity-7523006117669457921-K-6F" target="_blank">Andreas Horn, Nov 2</a> · <a href="https://www.linkedin.com/posts/nateherkelman_i-made-codex-and-claude-code-build-the-same-activity-7494054015069134848-r_Qm" target="_blank">Nate Herk, Aug 14</a> · <a href="https://www.linkedin.com/posts/pawel-huryn_how-to-build-your-own-claude-code-step-by-activity-7524131596124483584-R_yT" target="_blank">Pawel Huryn, Nov 5</a></li>
+  <li>Full algorithm playbook: <code>linkedin/ALGORITHM-2026-11.md</code> in the repo.</li>
+ </ul>
+</section>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="/assets/slopscan.js"></script>
+<script>
+(function(){
+var RIT=[
+ ['A','FIND THE POST','before writing',[
+  ['a1','One real thing from this week','Something you built, broke, tested or decided. Write it as one sentence.'],
+  ['a2','Proof list ready','Tool name, 1 real number, 1 failure or tradeoff, 1 outcome. Missing one? Not a post yet.'],
+  ['a3','On pillar','Claude Code and agents from your own builds. Off pillar goes to X.'],
+  ['a4','Today\'s slot checked','See this week\'s mix below.']]],
+ ['B','WRITE','30 minutes',[
+  ['b1','10 hooks, 10 different types','Picked 1. First person, 4 to 10 words, no question.'],
+  ['b2','Line 2 is the turn','Lines 1 + 2 under ~140 characters.'],
+  ['b3','Skeleton picked, midpoint rehook in','Section IV.'],
+  ['b4','1,300 to 2,000 characters, one idea',''],
+  ['b5','Visual proves the hook','Portrait 4:5 or GIF. Headline differs from line 1.'],
+  ['b6','One ask only','Save, repost, or one real question.']]],
+ ['C','MAKE IT HUMAN','15 minutes',[
+  ['c1','Checker shows zero red','Section II, or node scripts/slop-scan.mjs.'],
+  ['c2','Read aloud','Every line sounds like you talking to a dev friend.'],
+  ['c3','Stranger test passed','One detail only you could know.'],
+  ['c4','Every number is true','From PROOF.md, facts.json or your own screen.']]],
+ ['D','BEFORE POSTING','20 minutes',[
+  ['d1','5 real comments on bigger AI builders','2+ sentences each, with a number or example. This is how strangers find you.'],
+  ['d2','Visibility: Anyone',''],
+  ['d3','12:00 to 13:00 PKT, 20+ hours since the last post',''],
+  ['d4','No link in the body, 0 to 3 hashtags','']]],
+ ['E','AFTER POSTING','60 minutes',[
+  ['e1','C1 posted right away','The prompt, link or the step you left out. Substack line here.'],
+  ['e2','Online for 60 minutes','Every real comment gets a new detail back, not "thanks".'],
+  ['e3','Ticked posted on the Agora','']]],
+ ['F','NEXT DAY','5 minutes',[
+  ['f1','Logged the numbers','Impressions, out-of-network %, saves, sends, profile viewers, followers gained.'],
+  ['f2','Checked analytics for an AI-slop tip',''],
+  ['f3','Repeated questions saved as post ideas','']]]
+];
+var WEEK=[['SUN','Weekly build recap'],['MON','Shortcut or setup card'],['TUE','Build log with GIF or screenshot'],['WED','Contrarian or anti-slop take'],['THU','Workflow teardown, 3 to 7 steps'],['FRI','Experiment or comparison with numbers'],['SAT','Build story or what changed in my work']];
+var d=new Date(),key='scroll-'+d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+var st={};try{st=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+document.getElementById('ritualCards').innerHTML=RIT.map(function(c){return '<div class="card step"><h3>'+c[0]+' · '+c[1]+'<small>'+c[2]+'</small></h3>'+c[3].map(function(i){return '<label class="ck"><input type="checkbox" data-k="'+i[0]+'"><span><b>'+esc(i[1])+'</b>'+(i[2]?'<small>'+esc(i[2])+'</small>':'')+'</span></label>'}).join('')+'</div>'}).join('');
+document.getElementById('week').innerHTML=WEEK.map(function(w,i){return '<div class="wd'+(i===d.getDay()?' on':'')+'"><span>'+w[0]+(i===d.getDay()?' · TODAY':'')+'</span>'+w[1]+'</div>'}).join('');
+var boxes=[].slice.call(document.querySelectorAll('.ck input'));
+function prog(){var r=boxes.filter(function(b){return /^[a-f]/.test(b.dataset.k)});var n=r.filter(function(b){return b.checked}).length;document.getElementById('pt').textContent=n+' of '+r.length+' done today';document.getElementById('pb').style.width=(100*n/r.length)+'%'}
+boxes.forEach(function(b){b.checked=!!st[b.dataset.k];b.addEventListener('change',function(){st[b.dataset.k]=b.checked;localStorage.setItem(key,JSON.stringify(st));prog()})});prog();
+document.getElementById('resetBtn').onclick=function(){st={};localStorage.removeItem(key);boxes.forEach(function(b){b.checked=false});prog();toast('Fresh start')};
+var ta=document.getElementById('post');ta.value=localStorage.getItem('scroll-draft')||'';
+function run(){var t=ta.value;localStorage.setItem('scroll-draft',t);if(!window.slopScan){document.getElementById('scs').textContent='scanner did not load';return}
+ if(!t.trim()){document.getElementById('sc').textContent='--';document.getElementById('scs').textContent='paste a post to scan';document.getElementById('st').innerHTML='';document.getElementById('res').innerHTML='';return}
+ var r=window.slopScan(t),order={red:0,amber:1,ok:2};r.items.sort(function(a,b){return order[a.level]-order[b.level]});
+ document.getElementById('sc').textContent=r.score;document.getElementById('sc').style.color=r.red?'var(--terra)':r.amber?'#9A6A0E':'var(--olive)';
+ document.getElementById('scs').textContent=r.red?(r.red+' red to fix before posting'):r.amber?'no red, '+r.amber+' to look at':'clean, now read it aloud';
+ var s=r.stats;document.getElementById('st').innerHTML=['<span class="pill">'+s.chars+' chars</span>','<span class="pill">line 1: '+s.line1Chars+' chars, '+s.line1Words+' words</span>','<span class="pill">fold: '+s.fold+' chars</span>','<span class="pill">'+s.lines+' lines</span>'].join('');
+ document.getElementById('res').innerHTML=r.items.map(function(i){return '<li class="'+i.level+'"><i></i><div><b>'+esc(i.label)+'</b>'+(i.hits?' <em>'+esc(i.hits)+'</em>':'')+(i.fix?'<small>'+esc(i.fix)+'</small>':'')+'</div></li>'}).join('')}
+var tm;ta.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(run,250)});document.getElementById('scanBtn').onclick=run;
+document.getElementById('clearBtn').onclick=function(){ta.value='';run()};run();
+function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1400)}
+var links=[].slice.call(document.querySelectorAll('.toc a'));var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+addEventListener('scroll',function(){var y=scrollY+120,on=0;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)on=i});links.forEach(function(a,i){a.classList.toggle('on',i===on)})},{passive:true});
+})();
+</script>
+</body>
+</html>

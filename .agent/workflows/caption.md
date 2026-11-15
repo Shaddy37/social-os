@@ -4,19 +4,19 @@ description: Write the LinkedIn post, the 2 comments, the X post, the Facebook p
 
 # /caption: LinkedIn + comments + X + Facebook + DM
 
-0. Read `brand/REJECTED.md` (11 to 13 are about captions and comments) and `.agent/rules/02-linkedin-2026.md` (it overrides the gold and the lines below where they clash).
-1. Open `examples/_gold/caption.md`. Copy its structure for X, Facebook and DM. For LinkedIn, follow 02-linkedin-2026.md first.
+0. Read `brand/REJECTED.md` (11 to 13 are about captions and comments), `.agent/rules/02-linkedin-2026.md` and `.agent/rules/03-writing-2026.md` (they override the gold and the lines below where they clash).
+1. Open `examples/_gold/caption.md`. Copy its structure for X, Facebook and DM. For LinkedIn, follow 02 and 03 first.
 2. Open `brand/VOICE.md` (sections "Line rules" and "Caption shape") and `posts/<folder>/hooks.md` (the PICKED hook).
 3. Start from `worlds/skeletons/caption.md`. Write `posts/<folder>/caption.md` with these sections: `## LinkedIn`, `## Comments`, `## X post`, `## Facebook`, `## DM`. A `## X thread` is optional.
 
-**LinkedIn** (rules 1 to 17 in 02-linkedin-2026.md)
-- Line 1 = the picked hook: a moment or result, 4 to 7 words. Lines 1 to 3 together under 210 characters, the tool named in them.
-- Body: short paragraphs. What I did, what broke or surprised me, the number, what I do now. At most one list block (✦ header + ↳ lines), optional.
+**LinkedIn** (rules in 02-linkedin-2026.md and 03-writing-2026.md)
+- Line 1 = the picked hook: a moment or result, 4 to 10 words. Lines 1 to 3 together under 210 characters, lines 1 + 2 under 140, the tool named in them.
+- Body: a skeleton from dashboard/scroll.html (build story by default). Short paragraphs: what I did, what broke or surprised me, the number, how I checked it, what I do now. At most one list block (✦ header + ↳ lines), optional.
 - Name at least 3 tools or items from the graphic.
 - Proof from PROOF.md woven into the story, not a separate brag block.
 - One-line takeaway.
 - Then ONE ask (law 24, posts teach, never pitch). Rotate: `Save this for your next build.` / a repost line / one real technical question. Never stack them, no Follow/Share/Repost footer, no "What do you think?". Trigger post (max 1 a week): the ask is `Want <gives>? Comment <WORD> and I'll send it.` Never "DM me BUILD", never a price.
-- 1,000 to 1,300 characters. Hashtags 0 to 3, specific.
+- 1,300 to 2,000 characters when the material is there, never padded. Hashtags 0 to 3, specific.
 - No links in the LinkedIn body. Links go in C1.
 - Weekly Recap (Sunday): under 200 words. One line per post this week, then the ending. The soft link (newsletter or the ApePublish waitlist) goes in C1, never in the body.
 
@@ -32,7 +32,8 @@ description: Write the LinkedIn post, the 2 comments, the X post, the Facebook p
 - Its image: `npm run render -- posts/<folder> --only <winner> --facebook` writes `out/facebook.png` (4:5, the feed size).
 
 **Clean pass (before /check)**
-- Run `.agents/skills/plain-words`, then `.agents/skills/anti-slop`, then `.agents/skills/humanizer` on LinkedIn, X and Facebook. They change words only, never numbers, names, links or facts.
+- Run `.agents/skills/plain-words`, then `.agents/skills/anti-slop`. Do NOT run a humanizer on LinkedIn: 2026 audits show humanizers change numbers, dates and names. They change words only, never numbers, names, links or facts.
+- Then `node scripts/slop-scan.mjs posts/<folder>/caption.md`: it must exit 0 (zero red).
 - Then the human test (rule 16 in 02-linkedin-2026.md): one thing only Shadab could say. If missing, rewrite the body, not just the words.
 
 **DM**
