@@ -37,7 +37,7 @@
     [/\b(buckle up|strap in|read that again)\b/i, 'Hype filler', 'Delete it']
   ];
   var OPENER = /^\s*(most (people|devs|developers|founders)|9\d% of|stop\b|here'?s\b|breaking|unpopular opinion|you need to|have you ever|what if|are you|do you|in today|i'?m (so )?excited|i wanted to share|let'?s talk|imagine\b|ever wondered)/i;
-  var ASKS = [/\bsave this\b/i, /\brepost\b/i, /\bfollow (me|for)\b/i, /\bshare (this|it) with\b/i, /\bcomment\s+["']?[A-Z]{3,}/];
+  var ASKS = [/\bsave this\b/i, /\brepost\b/i, /\bfollow (me|for)\b/i, /\bshare (this|it) with\b/i, /\b[Cc]omment\s+["']?[A-Z]{3,}\b/, /(^|\n)[^\w\n]{0,4}\s*follow\b/i];
 
   function lines(t) { return t.replace(/\r/g, '').split('\n'); }
   function words(s) { return (s.match(/[A-Za-z0-9'’$%.-]+/g) || []).length; }
