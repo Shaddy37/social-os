@@ -1,0 +1,141 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Post Day · LinkedIn timer</title>
+<!-- Post Day: the LinkedIn routine as a timer (Nov 16, 2026). Rules: .agent/rules/02-linkedin-2026.md, linkedin/ALGORITHM-2026-11.md. State lives in localStorage, per day. -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--mut:#6B6B76;--line:#ECECF0;--g:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);--ok:#16A34A;--warn:#EA580C}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;color:var(--ink);font:16px/1.5 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:32px 24px 80px}
+a{color:inherit}
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top a.back{font:500 14px 'DM Sans';color:var(--mut);text-decoration:none;border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+h1{font:800 44px/1.05 'DM Sans';letter-spacing:-1.5px;margin-top:18px}
+h1 span{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);margin-top:8px;font-size:17px}
+.now{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pill{border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.pill b{display:block;font:700 13px 'JetBrains Mono';letter-spacing:1px;color:var(--mut);text-transform:uppercase}
+.pill div{font:800 24px 'DM Sans';margin-top:4px;letter-spacing:-.5px}
+.pill.bad div{color:var(--warn)}.pill.good div{color:var(--ok)}
+.phases{display:flex;gap:8px;margin-top:26px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font:700 14px 'DM Sans';cursor:pointer;color:var(--mut)}
+.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tab.done{color:var(--ok);border-color:#BBF7D0}
+.card{margin-top:18px;border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 10px 30px rgba(17,17,17,.05)}
+.head{display:flex;align-items:flex-start;gap:20px;flex-wrap:wrap}
+.head h2{font:800 28px/1.1 'DM Sans';letter-spacing:-.8px}
+.head p{color:var(--mut);margin-top:6px;max-width:560px}
+.clock{margin-left:auto;text-align:right}
+.clock .t{font:700 64px/1 'JetBrains Mono';letter-spacing:-2px}
+.clock .t.run{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.clock .t.over{color:var(--warn)}
+.bar{height:8px;border-radius:8px;background:#F3F3F6;margin-top:18px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--g);transition:width .5s}
+.btns{display:flex;gap:8px;justify-content:flex-end;margin-top:10px}
+button.b{border:0;border-radius:12px;padding:10px 16px;font:700 14px 'DM Sans';cursor:pointer;background:var(--ink);color:#fff}
+button.b.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+ul.steps{list-style:none;margin-top:22px;display:flex;flex-direction:column;gap:10px}
+.step{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:14px 16px;cursor:pointer;user-select:none}
+.step.on{background:#F7FEF9;border-color:#BBF7D0}
+.box{flex:none;width:26px;height:26px;border-radius:8px;border:2px solid #D4D4DC;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.step.on .box{background:var(--ok);border-color:var(--ok)}.step.on .box:after{content:'';width:10px;height:6px;border:3px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.step .tx b{font:700 16px 'DM Sans'}.step .tx span{display:block;color:var(--mut);font-size:14.5px;margin-top:2px}
+.step.on .tx b{text-decoration:line-through;text-decoration-color:#86EFAC}
+.cnt{margin-left:auto;display:flex;align-items:center;gap:6px;flex:none}
+.cnt button{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);background:#fff;font:700 18px 'DM Sans';cursor:pointer}
+.cnt em{font:700 16px 'JetBrains Mono';font-style:normal;min-width:44px;text-align:center}
+.why{margin-top:18px;font-size:14px;color:var(--mut);border-top:1px dashed var(--line);padding-top:14px}
+.why b{color:var(--ink)}
+.form{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.form label{font:700 12px 'JetBrains Mono';letter-spacing:.8px;color:var(--mut);text-transform:uppercase}
+.form input{width:100%;margin-top:6px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:600 16px 'DM Sans'}
+table{width:100%;border-collapse:collapse;margin-top:18px;font-size:14px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{font:700 12px 'JetBrains Mono';color:var(--mut);text-transform:uppercase}
+.note{margin-top:12px;font-size:14px;color:var(--mut)}
+@media(max-width:700px){.now,.form{grid-template-columns:1fr 1fr}.clock{margin-left:0;text-align:left}}
+</style></head><body><div class="wrap">
+<div class="top"><a class="back" href="/">← Dashboard</a><a class="back" href="/assets/scroll.html">The Scroll</a></div>
+<h1>Post Day. <span>20 before, 60 after.</span></h1>
+<div class="sub">The LinkedIn routine as a timer. Post 12:00 to 13:00 PKT, 20+ hours after the last one, one ask, 0 red on the checker.</div>
+<div class="now"><div class="pill" id="pNow"><b>Now (PKT)</b><div>--:--</div></div><div class="pill" id="pWin"><b>Posting window</b><div>--</div></div><div class="pill" id="pGap"><b>Since last post</b><div>--</div></div></div>
+<div class="phases" id="tabs"></div>
+<div id="view"></div>
+<div class="card"><div class="head"><div><h2>24-hour scorecard</h2><p>Fill this in tomorrow at 11 AM from the post's analytics. Likes come last: out-of-network %, saves, sends and profile viewers tell you if strangers found it.</p></div></div>
+<div class="form" id="form"></div><div class="btns"><button class="b" id="saveScore">Save scorecard</button><button class="b ghost" id="csv">Export CSV</button></div>
+<table id="log"></table></div>
+</div>
+<script>
+const TZ='Asia/Karachi';
+const PH=[
+{id:'setup',name:'0 · One-time setup',mins:0,title:'Profile matches the posts',desc:'Do this once (and again if your topic changes). LinkedIn reads your headline, About and skills to decide which strangers see your posts.',steps:[
+ ['Headline says the topic','"I ship apps solo with Claude Code and AI agents | Building GoPickStack + ApePublish"'],
+ ['About: first 2 lines say the same thing','Claude Code, AI agents, shipping solo. Real products named.'],
+ ['Skills: Claude Code, AI agents, AI development',''],
+ ['Featured: best post + the Substack guide','The 722-like Claude Code post is the proof.'],
+ ['Post visibility: Anyone','Settings, Visibility, Posts.']],
+ why:'<b>Why:</b> since Nov 9 LinkedIn matches post text to viewers\' profiles (Profile Relevance). A profile that says something else breaks the match.'},
+{id:'before',name:'1 · 20 min before',mins:20,title:'Warm up: comment like a builder',desc:'Start at 11:40. The aim is one reaction from someone outside your network: LinkedIn needs that before it recommends a post to strangers.',steps:[
+ ['5 real comments on fresh posts (under 2 h old)','Charlie Hills, Ruben Hassid, Muhammad Ayan, Anthropic / Claude team posts, rising AI dev creators.',5],
+ ['Every comment: 2 to 3 sentences + your own number or experience','Never "Great post", never AI-written. Slop comments get cut too.'],
+ ['5 connection requests to relevant builders','AI engineers, dev tool founders, people commenting on Claude Code posts.',5],
+ ['Post draft: checker shows 0 red','The Scroll, Post checker. One ask, no link in the body, hook 4 to 10 words.'],
+ ['Every number checked against its source','Today: the reel is 39 s, not 58.']],
+ why:'<b>Why:</b> "a post needs 1 viral action from an unconnected member" (LinkedIn Engineering, Nov 9). Your comments put your name in front of their audience minutes before your post goes live.'},
+{id:'post',name:'2 · Post it',mins:5,title:'Publish between 12:00 and 13:00',desc:'Post by hand (scheduling is fine, but you need to be here for the next hour).',steps:[
+ ['Paste the post + the portrait image or GIF','Portrait beats square (1,204 vs 831 median impressions).'],
+ ['First comment C1 within 1 minute','Repo + Substack link go here, never in the body.'],
+ ['Tag only people who really worked on it','Never strangers. 1 real tag: +35%, under 1K followers up to +98%.'],
+ ['Save the time: next post not before +20 h','Press "Mark posted" below.']],
+ why:'<b>Why:</b> the link preview card in the body costs about 15%. A link in the first comment shows no real difference. Posts less than 24 h apart lose about 10%.'},
+{id:'after',name:'3 · 60 min after',mins:60,title:'Stay in the room',desc:'Never post and disappear. Every reply you write adds a new line to the thread.',steps:[
+ ['Reply to every real comment within minutes','Add something new: a detail, a number, a question back.',0],
+ ['SKILL comments: reply in the thread + send the repo by DM','Private sends are a hidden signal that LinkedIn counts.',0],
+ ['3 to 5 more comments on other creators\' posts','People who see you there come back to yours.',5],
+ ['No pods, no second account, no "engage pls" messages','LinkedIn detects and cuts these on purpose (Mar 2026).']],
+ why:'<b>Why:</b> 75% of comments land in the first 12 to 24 hours, and threads with author replies travel further. Skips count against you, so a quiet thread hurts.'},
+{id:'later',name:'4 · Later today',mins:0,title:'Evening sweep + tomorrow\'s check',desc:'Two short visits keep the post alive.',steps:[
+ ['8 to 9 PM: reply to late comments','A reminder fires at 20:00 if this page is open.'],
+ ['Note your best comment of the day','Your best comments become next week\'s posts.'],
+ ['Tomorrow 11:00: fill in the 24-hour scorecard below','Out-of-network %, saves, sends, profile viewers, followers gained.']],
+ why:'<b>Weekly:</b> post on Sunday (+9%), turn your best comment into a post, one collaboration post a month with a real builder (tag them), and every Friday copy what your top 3 posts have in common.'}
+];
+const day=()=>new Intl.DateTimeFormat('en-CA',{timeZone:TZ}).format(new Date());
+const hm=d=>new Intl.DateTimeFormat('en-GB',{timeZone:TZ,hour:'2-digit',minute:'2-digit'}).format(d);
+const K='postday:'+day();let S=JSON.parse(localStorage.getItem(K)||'{}');S.ticks=S.ticks||{};S.counts=S.counts||{};S.timers=S.timers||{};S.tab=S.tab||'before';
+const save=()=>localStorage.setItem(K,JSON.stringify(S));
+const lastPost=()=>Number(localStorage.getItem('postday:lastPost')||0);
+function beep(){try{const a=new AudioContext(),o=a.createOscillator(),g=a.createGain();o.connect(g);g.connect(a.destination);o.frequency.value=880;g.gain.value=.15;o.start();setTimeout(()=>{o.frequency.value=660},180);setTimeout(()=>o.stop(),420)}catch(e){}}
+function ping(t,b){beep();if('Notification'in window&&Notification.permission==='granted')new Notification(t,{body:b});}
+function tabs(){document.getElementById('tabs').innerHTML=PH.map(p=>{const done=p.steps.every((s,i)=>S.ticks[p.id+i]);return `<button class="tab ${S.tab===p.id?'on':''} ${done?'done':''}" data-t="${p.id}">${p.name}${done?' ✓':''}</button>`}).join('');
+ document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{S.tab=b.dataset.t;save();render()});}
+function left(p){const t=S.timers[p.id];if(!t)return p.mins*60;return Math.round((t+p.mins*60000-Date.now())/1000);}
+const fmt=s=>{const n=Math.abs(s),m=Math.floor(n/60),x=n%60;return (s<0?'+':'')+String(m).padStart(2,'0')+':'+String(x).padStart(2,'0')};
+function render(){tabs();const p=PH.find(x=>x.id===S.tab);
+ const clock=p.mins?`<div class="clock"><div class="t" id="t">${fmt(left(p))}</div><div class="btns"><button class="b" id="go">${S.timers[p.id]?'Restart':'Start '+p.mins+' min'}</button>${p.id==='post'?'<button class="b ghost" id="mark">Mark posted</button>':''}</div></div>`:(p.id==='post'?'':'');
+ document.getElementById('view').innerHTML=`<div class="card"><div class="head"><div><h2>${p.title}</h2><p>${p.desc}</p></div>${clock}</div>${p.mins?'<div class="bar"><i id="bar"></i></div>':''}
+ <ul class="steps">${p.steps.map((s,i)=>{const k=p.id+i,c=s[2]!==undefined;return `<li class="step ${S.ticks[k]?'on':''}" data-k="${k}"><div class="box"></div><div class="tx"><b>${s[0]}</b>${s[1]?`<span>${s[1]}</span>`:''}</div>${c?`<div class="cnt"><button data-c="${k}" data-d="-1">−</button><em>${S.counts[k]||0}${s[2]?' / '+s[2]:''}</em><button data-c="${k}" data-d="1">+</button></div>`:''}</li>`}).join('')}</ul><div class="why">${p.why}</div></div>`;
+ document.querySelectorAll('.step').forEach(li=>li.onclick=e=>{if(e.target.closest('.cnt'))return;S.ticks[li.dataset.k]=!S.ticks[li.dataset.k];save();render()});
+ document.querySelectorAll('.cnt button').forEach(b=>b.onclick=()=>{const k=b.dataset.c,st=PH.flatMap(x=>x.steps.map((s,i)=>[x.id+i,s])).find(z=>z[0]===k)[1];S.counts[k]=Math.max(0,(S.counts[k]||0)+Number(b.dataset.d));if(st[2]&&S.counts[k]>=st[2])S.ticks[k]=true;save();render()});
+ const go=document.getElementById('go');if(go)go.onclick=()=>{S.timers[p.id]=Date.now();S.fired=S.fired||{};delete S.fired[p.id];save();if('Notification'in window&&Notification.permission==='default')Notification.requestPermission();render()};
+ const mk=document.getElementById('mark');if(mk)mk.onclick=()=>{localStorage.setItem('postday:lastPost',Date.now());S.ticks.post3=true;S.tab='after';S.timers.after=Date.now();save();render();ping('Posted. 60 minutes start now','Reply to every comment within minutes.')};
+ tick();}
+function tick(){const now=new Date();const h=Number(new Intl.DateTimeFormat('en-GB',{timeZone:TZ,hour:'2-digit',hour12:false}).format(now)),m=now.getMinutes();
+ const set=(id,txt,cls)=>{const e=document.getElementById(id);e.className='pill '+(cls||'');e.lastElementChild.textContent=txt};
+ set('pNow',hm(now));
+ const mins=h*60+m;const dur=x=>x>=60?Math.floor(x/60)+' h '+(x%60)+' min':x+' min';set('pWin',mins<720?'opens in '+dur(720-mins):mins<780?'OPEN, '+(780-mins)+' min left':'closed, tomorrow 12:00',mins>=720&&mins<780?'good':mins<720?'':'bad');
+ const lp=lastPost();if(lp){const hrs=(Date.now()-lp)/3600000;set('pGap',hrs.toFixed(1)+' h'+(hrs<20?' · next after '+hm(new Date(lp+72e6)):' · ok to post'),hrs<20?'bad':'good')}else set('pGap','not logged yet');
+ const p=PH.find(x=>x.id===S.tab);if(p&&p.mins){const s=left(p),t=document.getElementById('t'),bar=document.getElementById('bar');if(t){t.textContent=fmt(s);t.className='t '+(S.timers[p.id]?(s<0?'over':'run'):'')}
+  if(bar)bar.style.width=S.timers[p.id]?Math.min(100,100*(1-s/(p.mins*60)))+'%':'0';}
+ S.fired=S.fired||{};for(const q of PH){if(q.mins&&S.timers[q.id]&&left(q)<=0&&!S.fired[q.id]){S.fired[q.id]=1;save();ping(q.id==='before'?'20 minutes done: post now':q.id==='after'?'60 minutes done':'Time',q.id==='before'?'Window is 12:00 to 13:00. Paste, add the GIF, then C1.':'Come back at 8 PM for late comments.')}}
+ if(h===20&&m===0&&!S.fired.evening){S.fired.evening=1;save();ping('Evening sweep','Reply to the late comments on today\'s post.')}}
+setInterval(tick,1000);
+// scorecard
+const F=[['date','Post date'],['impr','Impressions'],['oon','Out-of-network %'],['saves','Saves'],['sends','Sends'],['views','Profile viewers'],['foll','Followers gained'],['comm','Comments'],['likes','Reactions']];
+document.getElementById('form').innerHTML=F.map(f=>`<div><label>${f[1]}</label><input id="f_${f[0]}" ${f[0]==='date'?'type="date"':'inputmode="decimal"'}></div>`).join('');
+document.getElementById('f_date').value=day();
+const LOG=()=>JSON.parse(localStorage.getItem('postday:log')||'[]');
+function table(){const L=LOG();document.getElementById('log').innerHTML=L.length?'<tr>'+F.map(f=>`<th>${f[1]}</th>`).join('')+'</tr>'+L.slice().reverse().map(r=>'<tr>'+F.map(f=>`<td>${r[f[0]]||''}</td>`).join('')+'</tr>').join(''):'';}
+document.getElementById('saveScore').onclick=()=>{const r={};F.forEach(f=>r[f[0]]=document.getElementById('f_'+f[0]).value.trim());const L=LOG().filter(x=>x.date!==r.date);L.push(r);localStorage.setItem('postday:log',JSON.stringify(L));table()};
+document.getElementById('csv').onclick=()=>{const L=LOG();const c=[F.map(f=>f[1]).join(','),...L.map(r=>F.map(f=>r[f[0]]||'').join(','))].join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([c],{type:'text/csv'}));a.download='linkedin-scorecard.csv';a.click()};
+table();render();
+</script></body></html>
