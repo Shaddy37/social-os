@@ -1,0 +1,31 @@
+MISSION 83 RUN, 2026-11-16 14:54 UTC
+zip 10441613 bytes
+unzipped
+OK dashboard/files/2026-11-17/ig-ai-toolbox.png 525437 bytes
+OK dashboard/files/2026-11-17/ig-vibe-starter.png 318964 bytes
+OK dashboard/files/2026-11-17/carousel-ship-solo-2/01.png 1372648 bytes
+OK dashboard/files/2026-11-17/carousel-ship-solo-2/07.png 92210 bytes
+OK dashboard/files/2026-11-18/carousel-claude-md/01.png 96460 bytes
+OK dashboard/files/2026-11-18/carousel-claude-md/10.png 159870 bytes
+OK dashboard/assets/thumbs/ig-2026-11-17-ai-toolbox.png 49801 bytes
+OK dashboard/assets/thumbs/ig-2026-11-17-vibe-starter.png 43694 bytes
+OK dashboard/assets/thumbs/ig-2026-11-17-carousel-ship-solo-2.png 120155 bytes
+OK dashboard/assets/thumbs/ig-2026-11-18-carousel-claude-md.png 22646 bytes
+OK instagram/library/props/toolbox-open-red.png 712231 bytes
+OK brand/assets/logos/workers.svg 307 bytes
+FINAL ig-2026-11-17-ai-toolbox | type single | due 2026-11-17 | tabs instagram,facebook,pinterest | empty caption tabs: none | file true | thumb true
+FINAL ig-2026-11-17-vibe-starter | type single | due 2026-11-17 | tabs instagram,facebook,pinterest | empty caption tabs: none | file true | thumb true
+TEMPLATE carousel 2026-11-12-ig-carousel-certs ["slides","pin"]
+FINAL ig-2026-11-17-carousel-ship-solo-2 | type carousel | due 2026-11-17 | tabs instagram,tiktok,pinterest | empty caption tabs: none | file true | thumb true
+FINAL ig-2026-11-17-carousel-ship-solo-2 slides on disk 7 / 7
+FINAL ig-2026-11-18-carousel-claude-md | type carousel | due 2026-11-18 | tabs instagram,tiktok,pinterest | empty caption tabs: none | file true | thumb true
+FINAL ig-2026-11-18-carousel-claude-md slides on disk 10 / 10
+FINAL board pieces 96
+DUE 2026-11-17 | facebook | fb-2026-11-17-meme-debug-years | Meme: How I debug over the years (2016 / 2021 / 2026) | {"facebook_group":"ready","pinterest":"ready"}
+DUE 2026-11-17 | facebook | fb-2026-11-17-meme-app-vs-code | Meme: My app on the landing page vs my app's actual code | {"facebook_group":"ready","pinterest":"ready"}
+DUE 2026-11-17 | single | ig-2026-11-17-ai-toolbox | Single: What's actually in my AI toolbox | {"instagram":"ready","facebook":"ready","pinterest":"ready"}
+DUE 2026-11-17 | single | ig-2026-11-17-vibe-starter | Single: The vibe coder starter pack | {"instagram":"ready","facebook":"ready","pinterest":"ready"}
+DUE 2026-11-17 | carousel | ig-2026-11-17-carousel-ship-solo-2 | Carousel: 5 more tools I use to ship apps solo | {"instagram":"ready","tiktok":"ready","pinterest":"ready"}
+DUE 2026-11-18 | carousel | ig-2026-11-18-carousel-claude-md | Carousel: CLAUDE.md in 5 lines (stop explaining your project every mor | {"instagram":"ready","tiktok":"ready","pinterest":"ready"}
+FINAL SINGLES-STYLE override added
+COMMITTED
