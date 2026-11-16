@@ -148,3 +148,8 @@ Topics now used: Demis Hassabis life story, Dartmouth workshop 1956 / origin of 
 ### Nov 16 · 2 singles (made Nov 15)
 | single | 2026-11-16 | Dev to English | props: translator app panel (Developer / English pills + swap icon), 5 say-vs-mean rows (one-line change, LGTM, works on my machine, tests later, the AI wrote most of it), "auto-detected: lies" | CTA: Send this to the dev who says it's a one-line change. |
 | single | 2026-11-16 | Prompt Libs | props: tilted cream worksheet on dark, blank lines with labels (job title, the thing, who reads it, facts it can't guess, list table or email), magenta hand-drawn circle on "Ask me 3 questions before you start.", COPY · FILL · PASTE chip | CTA: Save this and fill it in before your next prompt. |
+
+### Nov 16 · 2 white singles (replace the rejected dev-to-english + prompt-libs)
+| single | 2026-11-16 | My team (object collage) | props: app-icon tiles Claude Code (senior engineer), Codex (code reviewer), OpenCode (night shift), GitHub (the paper trail), Supabase (remembers everything), laptop cutout (the whole office), black headphones cutout (meeting room), his face (approves the diffs), "headcount: 1." | CTA: Tag the solo dev with a team of zero humans. |
+| single | 2026-11-16 | Weekend SaaS (UI-card grid) | props: MRR $0.00 card, GitHub repo you/my-saas 1 star starred by you, waitlist 2 (you@ / you+test@), Claude Code terminal "production ready" + "are you sure? Yes.", Anthropic receipt notification $214.80, launch post 14 views, 100% uptime 0 users, Dad iMessage "when are you quitting your job?" | CTA: Tag the friend who's "almost done". |
+- Rejected the same day (do not count as used): dev-to-english, prompt-libs.

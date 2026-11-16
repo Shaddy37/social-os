@@ -1,0 +1,89 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- IG single (white, UI-card grid, serif italic headline): shipped a SaaS in a weekend. Render: node setup/missions/76/shoot.mjs <this> out.png -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#fff;color:#111;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
+h1{text-align:center;margin-top:64px;font:italic 400 74px/1.0 'DM Serif Display';letter-spacing:-2.5px}
+h1 .g{background:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:6px}
+.grid{position:absolute;left:44px;right:44px;top:282px}
+.row{display:flex;gap:26px;justify-content:center;margin-bottom:40px}
+.cell{display:flex;flex-direction:column;align-items:center}
+.card{background:#fff;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.10),0 1px 3px rgba(0,0,0,.08);overflow:hidden;position:relative}
+.cap{margin-top:16px;font:500 25px/1.2 Inter;letter-spacing:-.3px;text-align:center}
+/* MRR */
+.mrr{width:316px;height:186px;padding:18px 20px}
+.mrr .t{display:flex;align-items:center;gap:10px;font:600 20px Inter}
+.mrr .p{font:700 15px Inter;color:#6B7280;background:#F3F4F6;border-radius:8px;padding:3px 8px}
+.mrr .v{font:600 40px Inter;color:#635BFF;margin-top:8px;letter-spacing:-1px}
+.mrr svg{position:absolute;left:0;right:0;bottom:12px;width:100%;height:46px}
+/* github */
+.gh{width:316px;height:186px;padding:18px 20px}
+.gh .r{display:flex;align-items:center;gap:10px;font:600 19px Inter;color:#0969DA}
+.gh .r img{width:24px;height:24px}
+.gh .d{margin-top:8px;font:400 15px Inter;color:#57606A}
+.gh .s{position:absolute;left:20px;bottom:18px;display:flex;align-items:center;gap:10px;font:700 34px Inter}
+.gh .s svg{width:30px;height:30px}
+.gh .by{position:absolute;right:18px;bottom:24px;font:500 14px Inter;color:#57606A;background:#F6F8FA;border:1px solid #D0D7DE;border-radius:20px;padding:4px 10px}
+/* waitlist */
+.wl{width:316px;height:186px;padding:16px 18px}
+.wl .h{display:flex;justify-content:space-between;align-items:baseline;font:700 18px Inter}
+.wl .h b{font:800 34px Inter}
+.wl .e{margin-top:8px;font:500 14px 'JetBrains Mono';color:#374151;padding:8px 10px;border-radius:10px;background:#F9FAFB;border:1px solid #EEF0F2;margin-bottom:6px;display:flex;justify-content:space-between}
+.wl .e span{color:#9CA3AF}
+/* terminal */
+.term{width:478px;height:206px;background:#141414;padding:16px 20px;font:500 17px/1.55 'JetBrains Mono';color:#E5E5E5}
+.term .dots{display:flex;gap:7px;margin-bottom:10px}.term .dots i{width:11px;height:11px;border-radius:50%;background:#444;display:block}
+.term .u{color:#9CA3AF}.term .ok{color:#D97757}.term .w{color:#fff}
+.term .cl{position:absolute;right:18px;top:12px;width:26px;height:26px}
+/* notification */
+.nt{width:478px;height:206px;background:linear-gradient(160deg,#C9D6E3,#A9B9CC);padding:16px 18px}
+.nt .hd{font:500 24px Inter;color:#fff;margin-bottom:12px;padding-left:6px}
+.nt .b{background:rgba(255,255,255,.72);border-radius:18px;padding:14px 16px;display:flex;gap:14px;backdrop-filter:blur(6px)}
+.nt .b .ic{width:46px;height:46px;border-radius:11px;background:#D97757;display:flex;align-items:center;justify-content:center;flex:none}
+.nt .b .ic img{width:30px;height:30px;filter:brightness(0) invert(1)}
+.nt .ghost{height:14px;margin:0 14px;background:rgba(255,255,255,.5);border-radius:0 0 16px 16px}.nt .g2{margin:0 28px;background:rgba(255,255,255,.32)}.nt .more{margin-top:12px;text-align:center;font:500 15px Inter;color:#fff}
+.nt .b .tx{flex:1;font:400 17px/1.35 Inter;color:#111}
+.nt .b .tx b{display:flex;justify-content:space-between;font:600 17px Inter}.nt .b .tx b span{font-weight:400;color:#555;font-size:15px}
+/* chat */
+.chat{width:316px;height:236px;padding:16px 16px;background:#fff}
+.chat .who{text-align:center;font:600 14px Inter;color:#111;margin-bottom:10px}
+.chat .who i{display:block;width:34px;height:34px;border-radius:50%;background:#CBD5E1;margin:0 auto 4px}
+.bub{max-width:230px;font:400 15px/1.3 Inter;padding:8px 12px;border-radius:16px;margin-bottom:6px}
+.in{background:#E9E9EB;color:#111}
+.out{background:#0A84FF;color:#fff;margin-left:auto}
+/* uptime */
+.up{width:316px;height:236px;padding:18px 20px}
+.up .t{font:600 18px Inter;display:flex;align-items:center;gap:8px}.up .t i{width:12px;height:12px;border-radius:50%;background:#22C55E;display:block}
+.up .v{font:700 44px Inter;margin-top:8px;letter-spacing:-1px}
+.up .bars{position:absolute;left:20px;right:20px;bottom:22px;display:flex;gap:4px}.up .bars i{flex:1;height:34px;border-radius:3px;background:#22C55E;display:block}
+.up .sub{font:500 15px Inter;color:#6B7280}
+/* x post */
+.xp{width:316px;height:236px;padding:16px 18px}
+.xp .hd{display:flex;align-items:center;gap:10px}.xp .hd img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.xp .hd b{font:700 16px Inter}.xp .hd span{font:400 15px Inter;color:#536471}
+.xp .tx{margin-top:10px;font:400 18px/1.35 Inter}
+.xp .m{position:absolute;left:18px;right:18px;bottom:16px;display:flex;justify-content:space-between;font:500 15px Inter;color:#536471}
+.foot{position:absolute;left:60px;right:60px;bottom:40px;display:flex;align-items:center;font:500 26px Inter;color:#111}
+.foot svg{width:30px;height:30px;margin-right:12px}
+.foot .r{margin-left:auto;font:italic 400 30px 'DM Serif Display'}
+</style></head><body>
+<h1>shipped a SaaS in one weekend,<br><span class="g">now waiting to get rich</span></h1>
+<div class="grid">
+ <div class="row">
+  <div class="cell"><div class="card mrr"><div class="t">MRR <span class="p">+0.0%</span></div><div class="v">$0.00</div><div style="font:500 14px Inter;color:#6B7280;margin-top:4px">vs last month: $0.00</div><svg viewBox="0 0 316 46" preserveAspectRatio="none"><path d="M0 36 L316 36" stroke="#635BFF" stroke-width="3" fill="none"/><path d="M0 40 L316 40" stroke="#D1D5DB" stroke-width="2" fill="none"/></svg></div><div class="cap">Monthly Recurring Revenue</div></div>
+  <div class="cell"><div class="card gh"><div class="r"><img src="https://local/brand/assets/logos/github.svg">you / my-saas</div><div class="d">The AI tool everyone needs.</div><div class="s"><svg viewBox="0 0 24 24" fill="#E3B341"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>1</div><div class="by">starred by you</div></div><div class="cap">GitHub stars</div></div>
+  <div class="cell"><div class="card wl"><div class="h">Waitlist <b>2</b></div><div class="e">you@gmail.com<span>2m</span></div><div class="e">you+test@gmail.com<span>1m</span></div></div><div class="cap">Waitlist (both are you)</div></div>
+ </div>
+ <div class="row">
+  <div class="cell"><div class="card term"><div class="dots"><i></i><i></i><i></i></div><img class="cl" src="https://local/brand/assets/logos/claudecode.svg"><div class="u">&gt; make it production ready</div><div><span class="ok">●</span> <span class="w">Done. Your app is production</span></div><div class="w">&nbsp;&nbsp;ready.</div><div class="u">&gt; are you sure?</div><div><span class="ok">●</span> <span class="w">Yes.</span></div></div><div class="cap">Production ready (it said so)</div></div>
+  <div class="cell"><div class="card nt"><div class="hd">Notification Center</div><div class="b" style="position:relative;z-index:2"><div class="ic"><img src="https://local/brand/assets/logos/claude.svg"></div><div class="tx"><b>Anthropic <span>now</span></b>Your receipt: API usage this month, $214.80</div></div><div class="ghost"></div><div class="ghost g2"></div><div class="more">2 more from Anthropic</div></div><div class="cap">The only number going up</div></div>
+ </div>
+ <div class="row">
+  <div class="cell"><div class="card xp"><div class="hd"><i style="width:40px;height:40px;border-radius:50%;background:#CBD5E1;display:block"></i><div><b>you</b> <span>@you · 3d</span></div></div><div class="tx">Launching my SaaS today. Built it in one weekend.</div><div class="m"><span>0 replies</span><span>1 like</span><span>14 views</span></div></div><div class="cap">Launch day</div></div>
+  <div class="cell"><div class="card up"><div class="t"><i></i>All systems operational</div><div class="v">100%</div><div class="sub">uptime, 0 users</div><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="cap">Uptime (nobody to break it)</div></div>
+  <div class="cell"><div class="card chat"><div class="who"><i></i>Dad</div><div class="bub in">so when are you quitting your job?</div><div class="bub out">soon. it's basically done</div><div class="bub in">you said that in march</div></div><div class="cap">Family check-ins</div></div>
+ </div>
+</div>
+<div class="foot"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="#111" stroke="none"/></svg>@shadab.do.ai<span class="r">tag the friend who’s “almost done”</span></div>
+</body></html>
