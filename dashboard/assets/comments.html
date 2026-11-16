@@ -1,0 +1,144 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comment Studio · LinkedIn</title>
+<!-- Comment Studio (Nov 16, 2026): paste a post, get human comments in Shadab's voice, like / edit / reject them, and the engine learns. Engine: dashboard/comment-engine.mjs. Checker: assets/commentcheck.js. -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,800;1,9..40,400&family=DM+Serif+Display:ital@1&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--mut:#6B6B76;--line:#ECECF0;--soft:#F7F7F9;--g:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);--ok:#16A34A;--warn:#D97706;--bad:#DC2626}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;color:var(--ink);font:15.5px/1.5 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 24px 80px}
+.top{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.top a{font:500 14px 'DM Sans';color:var(--mut);text-decoration:none;border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+h1{font:italic 400 50px/1 'DM Serif Display';letter-spacing:-1.5px;margin-top:16px}h1 span{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:4px}
+.sub{color:var(--mut);margin-top:6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.st{font:700 12.5px 'JetBrains Mono';border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:var(--mut)}.st.ok{color:var(--ok);border-color:#BBF7D0}.st.no{color:var(--bad);border-color:#FECACA}
+.tabs{display:flex;gap:8px;margin-top:20px}.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font:700 14px 'DM Sans';cursor:pointer;color:var(--mut)}.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:420px 1fr;gap:22px;margin-top:18px;align-items:start}
+.card{border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 10px 30px rgba(17,17,17,.05);background:#fff}
+label.l{display:block;font:700 12px 'JetBrains Mono';letter-spacing:.8px;color:var(--mut);text-transform:uppercase;margin:14px 0 6px}
+label.l:first-child{margin-top:0}
+textarea,input,select{width:100%;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:500 15px 'DM Sans';color:var(--ink);background:#fff}
+textarea#post{height:220px;resize:vertical;line-height:1.45}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pre{display:flex;gap:6px;flex-wrap:wrap}.pre button,.pill{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:600 13.5px 'DM Sans';cursor:pointer}
+.pre button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mix{margin-top:10px;display:flex;flex-direction:column;gap:6px}
+.mixr{display:grid;grid-template-columns:1.2fr 1fr 1fr 28px;gap:6px}.mixr select{padding:7px 8px;font-size:13.5px;border-radius:10px}.mixr button{border:0;background:none;cursor:pointer;color:var(--mut);font-size:18px}
+.add{margin-top:6px;border:1px dashed #D4D4DC;background:#fff;border-radius:10px;padding:7px;font:600 13px 'DM Sans';cursor:pointer;color:var(--mut)}
+.tog{display:flex;align-items:center;gap:8px;margin-top:12px;font-weight:600;cursor:pointer}.tog input{width:auto}
+.go{margin-top:16px;width:100%;border:0;border-radius:14px;padding:14px;font:800 16px 'DM Sans';cursor:pointer;background:var(--ink);color:#fff}
+.go:disabled{opacity:.5;cursor:wait}
+.read{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.read div{background:var(--soft);border-radius:14px;padding:10px 12px}.read b{display:block;font:700 11.5px 'JetBrains Mono';color:var(--mut);letter-spacing:.6px;text-transform:uppercase}
+.out{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.c{border:1px solid var(--line);border-radius:18px;padding:16px 18px;background:#fff;transition:box-shadow .2s}.c:hover{box-shadow:0 10px 26px rgba(17,17,17,.07)}
+.c.liked{border-color:#BBF7D0;background:#FBFEFC}.c.gone{opacity:.45}
+.meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tag{font:700 11.5px 'JetBrains Mono';background:var(--soft);border-radius:999px;padding:3px 9px;color:#444}
+.sc{margin-left:auto;font:800 13px 'JetBrains Mono';border-radius:999px;padding:3px 10px}.sc.g{background:#DCFCE7;color:#166534}.sc.a{background:#FEF3C7;color:#92400E}.sc.r{background:#FEE2E2;color:#991B1B}
+.tx{margin-top:10px;font:500 17px/1.5 'DM Sans';white-space:pre-wrap;outline:none;border-radius:10px;padding:6px 8px;margin-left:-8px;margin-right:-8px}.tx:focus{background:var(--soft)}
+.why{margin-top:6px;font:italic 400 13.5px 'DM Sans';color:var(--mut)}
+.flags{margin-top:8px;display:flex;flex-direction:column;gap:3px;font-size:13px}.flags .red{color:var(--bad)}.flags .amber{color:var(--warn)}
+.acts{margin-top:12px;display:flex;gap:6px;flex-wrap:wrap}
+.acts button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 12px;font:700 13.5px 'DM Sans';cursor:pointer}
+.acts button.pri{background:var(--ink);color:#fff;border-color:var(--ink)}.acts button.like.on{background:#16A34A;color:#fff;border-color:#16A34A}
+.reasons{display:none;gap:6px;flex-wrap:wrap;margin-top:8px}.reasons.show{display:flex}.reasons button{border:1px solid #FECACA;color:#991B1B;background:#fff;border-radius:999px;padding:5px 10px;font:600 12.5px 'DM Sans';cursor:pointer}
+.empty{color:var(--mut);text-align:center;padding:60px 20px;border:1px dashed var(--line);border-radius:22px}
+.empty b{display:block;font:italic 400 28px 'DM Serif Display';color:var(--ink);margin-bottom:6px}
+.err{background:#FEF2F2;border:1px solid #FECACA;color:#991B1B;border-radius:14px;padding:12px 14px;margin-top:12px;display:none}
+.lib{margin-top:18px;display:grid;grid-template-columns:1fr 380px;gap:22px;align-items:start}
+.li{border-bottom:1px solid var(--line);padding:12px 0}.li .p{font-size:13px;color:var(--mut);margin-top:4px}
+pre.notes{white-space:pre-wrap;font:500 14px/1.55 'DM Sans';background:var(--soft);border-radius:14px;padding:14px;margin-top:10px;max-height:520px;overflow:auto}
+.spin{display:inline-block;width:16px;height:16px;border:2px solid #fff;border-right-color:transparent;border-radius:50%;animation:s 0.8s linear infinite;vertical-align:-3px;margin-right:8px}@keyframes s{to{transform:rotate(360deg)}}
+@media(max-width:980px){.grid,.lib{grid-template-columns:1fr}.read{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<div class="top"><a href="/">← Dashboard</a><a href="/assets/postday.html">Post Day timer</a><a href="/assets/scroll.html">The Scroll</a></div>
+<h1>Comment Studio. <span>Add, don't applaud.</span></h1>
+<div class="sub">Paste a post. Get comments that sound like you typed them, point at one real detail and give the author a reason to reply. Like, edit or reject, and it learns your taste.</div>
+<div class="chips" id="status"></div>
+<div class="tabs"><button class="tab on" data-v="write">Write comments</button><button class="tab" data-v="lib">Saved + taste</button></div>
+
+<div id="v-write"><div class="grid">
+ <div class="card">
+  <label class="l">The post</label><textarea id="post" placeholder="Paste the whole LinkedIn post here (text is enough)."></textarea>
+  <div class="row2"><div><label class="l">Author</label><input id="author" placeholder="e.g. Awa K. Penn"></div>
+   <div><label class="l">They are</label><select id="relation"><option value="a big creator with lots of comments">Big creator</option><option value="a creator about my size">Peer</option><option value="a small account">Small account</option><option value="someone I know">Someone I know</option><option value="a company page">Company page</option></select></div></div>
+  <label class="l">Your true angle (optional)</label><input id="angle" placeholder="e.g. I tried this yesterday and it broke on Windows">
+  <label class="l">Mix</label>
+  <div class="pre" id="presets"></div>
+  <div class="mix" id="mix"></div><button class="add" id="addrow">+ add a comment</button>
+  <label class="tog"><input type="checkbox" id="emoji"> allow one emoji when it fits</label>
+  <label class="l">Model (OpenRouter)</label><select id="model"><option>loading…</option></select>
+  <button class="go" id="go">Write comments</button>
+  <div class="err" id="err"></div>
+ </div>
+ <div>
+  <div id="readbox"></div>
+  <div class="out" id="out"><div class="empty"><b>Paste a post, pick a mix.</b>Best results: paste the full post, set who they are, and add your true angle when you have one.</div></div>
+ </div>
+</div></div>
+
+<div id="v-lib" style="display:none"><div class="lib">
+ <div class="card"><h3 style="font:800 20px 'DM Sans'">Saved and posted</h3><div id="saved"></div></div>
+ <div class="card"><h3 style="font:800 20px 'DM Sans'">Your taste, learned</h3><div class="sub" id="learnsub"></div><button class="go" id="learn" style="margin-top:12px">Learn from my reactions now</button><pre class="notes" id="notes"></pre></div>
+</div></div>
+</div>
+<script type="module">
+import { check } from '/assets/commentcheck.js';
+const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const api=async(u,b)=>{const r=await fetch(u,b?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}:{});const j=await r.json();if(!r.ok)throw new Error(j.error||r.status);return j};
+let OPT={types:{},tones:[],sizes:{}}, LAST=null;
+const PRE={
+ 'Best 6':[['wow','excited','short'],['tried-it','calm','medium'],['question','curious','short'],['add-step','warm','medium'],['funny','playful','one-liner'],['pushback','skeptical','medium']],
+ 'Quick 3':[['wow','excited','one-liner'],['question','curious','short'],['tried-it','calm','short']],
+ 'Big creator':[['wow','excited','one-liner'],['funny','playful','one-liner'],['question','curious','short'],['tried-it','blunt','short']],
+ 'Deep 4':[['story','warm','long'],['add-step','calm','medium'],['pushback','skeptical','medium'],['build-on','curious','medium']],
+ 'Funny 4':[['funny','playful','one-liner'],['funny','blunt','one-liner'],['relatable','playful','short'],['wow','amazed','short']],
+ 'Profile magnet':[['tried-it','honest','long'],['mini-post','nerdy','deep'],['add-step','calm','medium'],['story','warm','medium']],
+ 'Oh my god mode':[['wow','amazed','one-liner'],['wow','excited','short'],['relatable','playful','short'],['build-on','amazed','medium']]};
+let mix=PRE['Best 6'].map(x=>x.slice()), preset='Best 6';
+function drawPresets(){$('#presets').innerHTML=Object.keys(PRE).map(k=>`<button class="${k===preset?'on':''}" data-p="${k}">${k}</button>`).join('');document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{preset=b.dataset.p;mix=PRE[preset].map(x=>x.slice());drawPresets();drawMix()})}
+const sel=(arr,v,i,j)=>`<select data-i="${i}" data-j="${j}">${arr.map(o=>`<option ${o===v?'selected':''}>${o}</option>`).join('')}</select>`;
+function drawMix(){$('#mix').innerHTML=mix.map((m,i)=>`<div class="mixr">${sel(Object.keys(OPT.types),m[0],i,0)}${sel(OPT.tones,m[1],i,1)}${sel(Object.keys(OPT.sizes),m[2],i,2)}<button data-x="${i}" title="remove">×</button></div>`).join('');
+ document.querySelectorAll('.mixr select').forEach(s=>s.onchange=()=>{mix[s.dataset.i][s.dataset.j]=s.value;preset='';drawPresets()});
+ document.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{mix.splice(b.dataset.x,1);preset='';drawPresets();drawMix()})}
+$('#addrow').onclick=()=>{if(mix.length<10){mix.push(['question','curious','short']);preset='';drawPresets();drawMix()}};
+async function status(){try{const L=await api('/api/comment/library');$('#status').innerHTML=`<span class="st ${L.hasKey?'ok':'no'}">${L.hasKey?'OpenRouter key found':'no key: add OPENROUTER_API_KEY to .env, restart'}</span><span class="st ${L.hasResearch?'ok':''}">${L.hasResearch?'research loaded':'research: playbook v1'}</span><span class="st">${L.total} reactions learned from</span><span class="st ${L.learned?'ok':''}">${L.learned?'taste notes active':'taste notes: after 8 reactions'}</span>`;return L}catch(e){$('#status').innerHTML='<span class="st no">engine offline: restart npm run dashboard</span>'}}
+async function models(){try{const m=await api('/api/comment/models');const keep=localStorage.getItem('cm:model')||m.default;$('#model').innerHTML=m.models.slice(0,80).map(x=>`<option value="${esc(x.id)}" ${x.id===keep?'selected':''}>${esc(x.name||x.id)}</option>`).join('')||`<option>${esc(m.default)}</option>`;if(!m.models.some(x=>x.id===keep))$('#model').insertAdjacentHTML('afterbegin',`<option selected>${esc(keep)}</option>`)}catch(e){$('#model').innerHTML='<option value="">default</option>'}}
+$('#model').onchange=()=>localStorage.setItem('cm:model',$('#model').value);
+['post','author','relation','angle'].forEach(id=>{const e=$('#'+id);e.value=localStorage.getItem('cm:'+id)||e.value;e.oninput=e.onchange=()=>localStorage.setItem('cm:'+id,e.value)});
+function card(c,i){const k=c.check||{score:0,flags:[]},cls=k.flags.some(f=>f.level==='red')?'r':k.score<90?'a':'g';
+ return `<div class="c" id="c${i}"><div class="meta"><span class="tag">${esc(c.type)}</span><span class="tag">${esc(c.tone)}</span><span class="tag">${esc(c.size)}</span><span class="tag">${k.words||0} words</span>${c.repaired?'<span class="tag">auto-fixed</span>':''}<span class="sc ${cls}">${k.score}</span></div>
+ <div class="tx" contenteditable="true" spellcheck="true" data-i="${i}">${esc(c.text)}</div>${c.why?`<div class="why">${esc(c.why)}</div>`:''}
+ <div class="flags">${k.flags.map(f=>`<span class="${f.level}">${f.level==='red'?'✕':'!'} ${esc(f.why)}</span>`).join('')}</div>
+ <div class="acts"><button class="pri" data-a="copy" data-i="${i}">Copy</button><button class="like" data-a="like" data-i="${i}">Like</button><button data-a="no" data-i="${i}">Not me</button><button data-a="posted" data-i="${i}">I posted it</button><button data-a="again" data-i="${i}">New take</button></div>
+ <div class="reasons" id="r${i}">${['too AI','too long','too short','not true about me','cringe','too salesy','missed the point','too polite','too harsh'].map(r=>`<button data-r="${r}" data-i="${i}">${r}</button>`).join('')}</div></div>`}
+function draw(){const o=LAST;if(!o)return;$('#readbox').innerHTML=o.read&&o.read.point?`<div class="read"><div><b>Their point</b>${esc(o.read.point)}</div><div><b>Detail to hook</b>${esc(o.read.detail)}</div><div><b>What makes them reply</b>${esc(o.read.reply_hook)}</div></div>`:'';
+ $('#out').innerHTML=o.comments.map(card).join('')+`<div class="sub" style="text-align:right">model: ${esc(o.model)}</div>`;bind()}
+const ctx=()=>({post:$('#post').value,author:$('#author').value});
+const textOf=i=>document.querySelector(`.tx[data-i="${i}"]`).innerText.trim();
+async function fb(action,i,extra={}){const c=LAST.comments[i],now=textOf(i),edited=now!==c.text;
+ const r=await api('/api/comment/feedback',{action:edited&&action!=='dislike'?'edit':action,text:c.text,final:edited?now:undefined,type:c.type,tone:c.tone,size:c.size,...ctx(),...extra});
+ if(edited&&action==='posted')await api('/api/comment/feedback',{action:'posted',text:now,type:c.type,tone:c.tone,size:c.size,...ctx()});
+ if(r.learnDue)api('/api/comment/learn',{model:$('#model').value}).then(status).catch(()=>{});status();}
+function bump(){try{const d=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Karachi'}).format(new Date()),K='postday:'+d,S=JSON.parse(localStorage.getItem(K)||'{}');S.counts=S.counts||{};S.ticks=S.ticks||{};const k=S.tab==='after'?'after2':'before0';S.counts[k]=(S.counts[k]||0)+1;if(S.counts[k]>=5)S.ticks[k]=true;localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
+function bind(){
+ document.querySelectorAll('.tx').forEach(t=>t.oninput=()=>{const i=t.dataset.i,c=LAST.comments[i],k=check(t.innerText,{post:$('#post').value,length:c.size,emoji:$('#emoji').checked,author:$('#author').value});const s=t.parentElement.querySelector('.sc');s.textContent=k.score;s.className='sc '+(k.flags.some(f=>f.level==='red')?'r':k.score<90?'a':'g');t.parentElement.querySelector('.flags').innerHTML=k.flags.map(f=>`<span class="${f.level}">${f.level==='red'?'✕':'!'} ${esc(f.why)}</span>`).join('')});
+ document.querySelectorAll('[data-a]').forEach(b=>b.onclick=async()=>{const i=+b.dataset.i,a=b.dataset.a,box=$('#c'+i);
+  if(a==='copy'){await navigator.clipboard.writeText(textOf(i)).catch(()=>{});b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200)}
+  if(a==='like'){await fb('like',i);box.classList.add('liked');b.classList.add('on');b.textContent='Liked'}
+  if(a==='no')$('#r'+i).classList.toggle('show');
+  if(a==='posted'){await fb('posted',i);bump();box.classList.add('liked');b.textContent='Logged';await navigator.clipboard.writeText(textOf(i)).catch(()=>{})}
+  if(a==='again'){b.textContent='…';try{const c=LAST.comments[i];const r=await api('/api/comment/generate',{...payload(),mix:[{type:c.type,tone:c.tone,size:c.size}]});LAST.comments[i]=r.comments[0];draw()}catch(e){err(e)}}});
+ document.querySelectorAll('[data-r]').forEach(b=>b.onclick=async()=>{const i=+b.dataset.i;await fb('dislike',i,{reason:b.dataset.r});$('#c'+i).classList.add('gone');$('#r'+i).classList.remove('show')})}
+const payload=()=>({post:$('#post').value,author:$('#author').value,relation:$('#relation').value,angle:$('#angle').value,emoji:$('#emoji').checked,model:$('#model').value});
+function err(e){const x=$('#err');x.style.display='block';x.textContent=String(e.message||e)}
+$('#go').onclick=async()=>{$('#err').style.display='none';const g=$('#go');g.disabled=true;g.innerHTML='<span class="spin"></span>Reading the post and writing…';
+ try{LAST=await api('/api/comment/generate',{...payload(),mix:mix.map(m=>({type:m[0],tone:m[1],size:m[2]}))});draw()}catch(e){err(e)}g.disabled=false;g.textContent='Write comments'};
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t));$('#v-write').style.display=t.dataset.v==='write'?'':'none';$('#v-lib').style.display=t.dataset.v==='lib'?'':'none';if(t.dataset.v==='lib')lib()});
+async function lib(){const L=await status();if(!L)return;$('#saved').innerHTML=L.liked.length?L.liked.map(f=>`<div class="li"><span class="tag">${esc(f.action)}</span> <span class="tag">${esc(f.type||'')}</span><div style="margin-top:6px">${esc(f.final||f.text)}</div><div class="p">on: ${esc((f.post||'').slice(0,120))}…</div></div>`).join(''):'<div class="sub">Nothing saved yet. Like or post a comment and it shows here.</div>';
+ $('#learnsub').textContent=`${L.total} reactions so far (${L.disliked} rejected). It relearns by itself every 8 reactions.`;$('#notes').textContent=L.learned||'No taste notes yet.'}
+$('#learn').onclick=async()=>{const b=$('#learn');b.disabled=true;b.textContent='Learning…';try{const r=await api('/api/comment/learn',{model:$('#model').value});if(!r.ok)err(r.note);await lib()}catch(e){err(e)}b.disabled=false;b.textContent='Learn from my reactions now'};
+OPT=await api('/api/comment/options').catch(()=>({types:{wow:1,'tried-it':1,question:1,'add-step':1,funny:1,pushback:1,story:1,'build-on':1,'cheer-specific':1},tones:['excited','amazed','curious','calm','playful','skeptical','warm','blunt','honest','nerdy'],sizes:{'one-liner':1,short:1,medium:1,long:1,deep:1}}));
+drawPresets();drawMix();status();models();
+</script></body></html>

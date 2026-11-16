@@ -52,3 +52,9 @@ Every piece has a **Plan** button (Agora rows, the missed list, Atelier cards, t
 
 ## Post Day timer (Nov 16)
 Open `/assets/postday.html` (sidebar: Post Day timer, or the black button on The Scroll). 5 tabs: one-time setup, 20 min before (countdown + comment and connection counters), post it (Mark posted starts the 20 h gap), 60 min after, later today. Desktop ping + beep when a timer ends and at 20:00 for the evening sweep. 24-hour scorecard with CSV export. Everything is saved in the browser per day.
+
+## Comment Studio (Nov 16)
+Open `/assets/comments.html` (sidebar: Comment Studio). Paste a LinkedIn post, pick who they are, add your true angle if you have one, pick a mix (Best 6, Quick 3, Big creator, Deep 4, Funny 4, Profile magnet, Oh my god mode, or build your own: 11 types x 10 tones x 5 sizes) and hit Write comments.
+Each comment is scored by the same human-voice checker (`assets/commentcheck.js`, 0 red = safe). Edit it in place, then Copy, Like, Not me (pick a reason) or I posted it (copies it and bumps the Post Day counter). Every reaction lands in `comment/data/feedback.jsonl`; your liked and edited comments become examples for the next run, and every 8 reactions (or Learn now) it rewrites `comment/learned.md`, your taste notes.
+What it knows: `comment/profile.md` (you, true facts only: add stories here), `comment/playbook.md` (the rules), `comment/RESEARCH.md` (LinkedIn 2026 rules, creator playbooks, real examples, kill list).
+Setup once: put `OPENROUTER_API_KEY=sk-or-...` in the `.env` at the repo root, then restart `npm run dashboard`. Optional `COMMENT_MODEL=` to pin a model; otherwise the newest Claude Opus is used. Drafts only: you edit and post by hand (LinkedIn limits automated comments).

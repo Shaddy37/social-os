@@ -1,14 +1,17 @@
 // Social OS dashboard v2 ("Pantheon"). Run: npm run dashboard  ->  http://localhost:4321
 // No dependencies. Board = dashboard/board.json. Stats = data/me/study-*.json (rebuilt by the Apify pull + npm run study).
+// Comments (Nov 16): /assets/comments.html + /api/comment/* (comment-engine.mjs, OpenRouter key in the repo .env).
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import * as comments from './comment-engine.mjs';
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(dir, '..');
+comments.loadEnv(root);
 const BOARD = path.join(dir, 'board.json');
 const PORT = Number(process.env.PORT || 4321);
-const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.gif': 'image/gif', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.mp4': 'video/mp4', '.txt': 'text/plain', '.woff2': 'font/woff2', '.ttf': 'font/ttf' };
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.gif': 'image/gif', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.mp4': 'video/mp4', '.txt': 'text/plain', '.woff2': 'font/woff2', '.ttf': 'font/ttf' };
 const send = (res, code, body, type = 'application/json') => { res.writeHead(code, { 'Content-Type': type + (type.startsWith('text') || type.endsWith('json') ? '; charset=utf-8' : ''), 'Cache-Control': 'no-store' }); res.end(body); };
 const readJSON = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return null; } };
 
@@ -41,8 +44,10 @@ function serveFile(res, rel) {
 }
 http.createServer((req, res) => {
   const url = decodeURIComponent(req.url.split('?')[0]);
+  if (url.startsWith('/api/comment/')) return comments.handle(req, res, url, send);
   if (req.method === 'GET' && url === '/') return send(res, 200, fs.readFileSync(path.join(dir, 'index.html')), 'text/html');
   if (req.method === 'GET' && (url === '/scroll' || url === '/scroll/')) return send(res, 200, fs.readFileSync(path.join(dir, 'assets', 'scroll.html')), 'text/html');
+  if (req.method === 'GET' && (url === '/comments' || url === '/comments/')) return send(res, 200, fs.readFileSync(path.join(dir, 'assets', 'comments.html')), 'text/html');
   if (req.method === 'GET' && url === '/api/board') return send(res, 200, fs.readFileSync(BOARD));
   if (req.method === 'GET' && url === '/api/stats') return send(res, 200, JSON.stringify(stats()));
   if (req.method === 'GET' && url === '/api/statues') return send(res, 200, JSON.stringify(statues()));
@@ -55,4 +60,4 @@ http.createServer((req, res) => {
     }); return;
   }
   send(res, 404, '{"error":"not found"}');
-}).listen(PORT, () => console.log(`Social OS Pantheon: http://localhost:${PORT}`));
+}).listen(PORT, () => console.log(`Social OS Pantheon: http://localhost:${PORT}  ·  comments: http://localhost:${PORT}/assets/comments.html${process.env.OPENROUTER_API_KEY || process.env.OPENROUTER_KEY ? '' : '  (add OPENROUTER_API_KEY to .env)'}`));
