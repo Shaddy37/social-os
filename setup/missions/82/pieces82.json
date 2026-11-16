@@ -1,0 +1,23 @@
+{
+ "date": "2026-11-17",
+ "memes": [
+  {
+   "slug": "meme-debug-years",
+   "title": "Meme: How I debug over the years (2016 / 2021 / 2026)",
+   "note": "FB group meme for Tue Nov 17 (format 4: then vs now). Post in dev / AI groups.",
+   "group": "2016: 47 Stack Overflow tabs.\n2021: explaining my code to a rubber duck.\n2026: watching 3 AI agents argue while I drink tea ☕\n\nWhich year are you still stuck in?",
+   "pin_title": "How developers debug over the years meme",
+   "pin_desc": "Funny developer meme: debugging in 2016 with Stack Overflow tabs, 2021 with a rubber duck, and 2026 with AI coding agents like Claude Code and Codex arguing while you drink tea. Programmer humor, AI coding.",
+   "alt": "Cartoon meme titled How I Debug Over the Years. 2016: a developer stares at a screen full of tabs with a Stack Overflow page taped to the wall. 2021: he talks to a yellow rubber duck. 2026: he relaxes with tea while three laptops showing AI app logos argue in speech bubbles, and the rubber duck sits on a beach chair in sunglasses."
+  },
+  {
+   "slug": "meme-app-vs-code",
+   "title": "Meme: My app on the landing page vs my app's actual code",
+   "note": "FB group meme for Tue Nov 17 (format 5: side-by-side illustration). Post in SaaS / vibe coding groups.",
+   "group": "Landing page: \"10x faster\" ✨\nThe code: duct tape, 3 ladders and 14 prompts.\n\nBe honest, which side is your app on?",
+   "pin_title": "My app on the landing page vs the actual code meme",
+   "pin_desc": "Relatable SaaS and vibe coding meme: your app looks like a shiny glass tower on the landing page, but the actual code is held together with duct tape, ladders, a garden hose and 14 prompts. Startup humor, AI coding, indie hacker memes.",
+   "alt": "Side-by-side cartoon. Left, labelled My app on the landing page: a shiny glass tower with a banner saying 10x faster. Right, labelled My app's actual code: the same tower held up with duct tape, scaffolds, ladders, extension cords and a hose, sticky notes saying TODO and don't touch, a tired developer propping it up with a stick, and a sign saying built with 14 prompts."
+  }
+ ]
+}

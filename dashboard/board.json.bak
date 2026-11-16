@@ -5197,14 +5197,14 @@
    "title": "FB group X-card: LinkedIn's AI slop button, 40% fewer views",
    "made": "2026-11-15",
    "due": "2026-11-16",
-   "note": "X-card (light). Fact + contrarian take.",
+   "note": "REPLACED Nov 16 evening by the 2 memes (his meme refs). X-card (light). Fact + contrarian take.",
    "format": "image",
    "style": "x-card",
    "files": {
     "main": "files/2026-11-16/fb-ai-slop-button.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "skipped"
    },
    "posted": {},
    "copy": {
@@ -5237,14 +5237,14 @@
    "title": "FB group meme: Same toys, bigger bills (kid toys vs AI tools)",
    "made": "2026-11-15",
    "due": "2026-11-16",
-   "note": "Nostalgia meme, cream. Drawn toys + real logos.",
+   "note": "REPLACED Nov 16 evening by the 2 memes (his meme refs). Nostalgia meme, cream. Drawn toys + real logos.",
    "format": "image",
    "style": "meme",
    "files": {
     "main": "files/2026-11-16/fb-kid-tools.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "skipped"
    },
    "posted": {},
    "copy": {
@@ -5480,6 +5480,90 @@
    "alt": "White meme with an italic serif headline: shipped a SaaS in one weekend, now waiting to get rich. Eight app cards with captions: MRR $0.00, a GitHub repo with 1 star starred by you, a waitlist of 2 signups both your own emails, a Claude Code terminal saying the app is production ready, an Anthropic receipt notification for $214.80, a launch post with 14 views, 100% uptime with 0 users, and Dad asking when you are quitting your job.",
    "thumb": "assets/thumbs/ig-2026-11-16-weekend-saas.png",
    "skipped": {}
+  },
+  {
+   "id": "fb-2026-11-16-meme-claude-right",
+   "type": "facebook",
+   "title": "Meme: Me asking Claude to fix one bug / 40 minutes later",
+   "made": "2026-11-16",
+   "due": "2026-11-16",
+   "note": "FB group meme (Nov 16 meme style: 2-panel ink comic, Claude logo head). Post in AI / dev groups.",
+   "format": "image",
+   "style": "Meme (Nov 16 refs)",
+   "files": {
+    "main": "files/2026-11-16/fb-meme-claude-right.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Group caption",
+      "text": "Asked Claude to fix ONE bug.\nGot a rewrite, 4 new versions and a small fire 😅\n\nBe honest: how many times did you hear \"You're absolutely right!\" this week?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude AI meme: asking for one bug fix"
+     },
+     {
+      "label": "Description",
+      "text": "Funny Claude AI meme for developers: you ask Claude to fix one bug, and 40 minutes later it rebuilt everything and says \"You're absolutely right!\". AI coding humor, Claude Code, vibe coding, programmer memes."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: a man in a hoodie hands a sticky note to a figure with the Claude logo as its head, caption Me asking Claude to fix one bug. Bottom: the room is wrecked, laptop smoking, files named v2, v3, final, final_FINAL, and the Claude figure holds a sign saying You're absolutely right!, caption Claude, 40 minutes later.",
+   "thumb": "assets/thumbs/fb-2026-11-16-meme-claude-right.png"
+  },
+  {
+   "id": "fb-2026-11-16-meme-dev-logic",
+   "type": "facebook",
+   "title": "Meme: Developer logic (5 min task to 6 hour AI agent)",
+   "made": "2026-11-16",
+   "due": "2026-11-16",
+   "note": "FB group meme (Nov 16 meme style: Human logic arrow chain). Post in dev / automation groups.",
+   "format": "image",
+   "style": "Meme (Nov 16 refs)",
+   "files": {
+    "main": "files/2026-11-16/fb-meme-dev-logic.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Group caption",
+      "text": "5 minutes of work.\n6 hours building an agent for it.\n1 post about it.\nStill doing it by hand 😂\n\nWhat's the smallest task you ever automated?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Developer logic meme: automating a 5 minute task with AI"
+     },
+     {
+      "label": "Description",
+      "text": "Relatable developer meme: a 5 minute task, 6 hours building an AI agent, the agent breaks on day 2, you post about it anyway, then do the task by hand. AI agents, automation, programmer humor."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Arrow chain meme titled Developer logic. A 5 minute kitchen timer leads to a laptop at 3 AM captioned 6 hours building an AI agent, then a red error screen captioned Agent breaks on day 2, then a phone post saying I automated my whole workflow with AI captioned Posts about it anyway, then a hand writing on a sticky note captioned Does the 5 min task by hand.",
+   "thumb": "assets/thumbs/fb-2026-11-16-meme-dev-logic.png"
   }
  ],
  "labels": {

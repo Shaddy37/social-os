@@ -20,6 +20,8 @@ His 8 references live in `facebook/library/meme-refs/2026-11-16/`. These are the
 ## Made so far (never repeat the joke)
 - 2026-11-16 · "Me asking Claude to fix one bug" / "Claude, 40 minutes later" + "You're absolutely right!" sign (format 1)
 - 2026-11-16 · "Developer logic": 5 min task, 6 h agent, breaks day 2, posts anyway, does it by hand (format 3)
+- 2026-11-17 · "How I Debug Over the Years": 2016 Stack Overflow tabs, 2021 rubber duck, 2026 3 AI agents arguing + duck on a beach chair (format 4)
+- 2026-11-17 · "My app on the landing page" vs "My app's actual code": glass tower vs duct tape, ladders, "built with 14 prompts" (format 5)
 
 ## Rules
 - Generate with an image model in one focused prompt per meme, then check every word is spelled right before it goes on the board.

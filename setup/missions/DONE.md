@@ -89,3 +89,4 @@ rv53 · 2026-11-15 · reels 52-53 on the board, due Mon Nov 16
 80 · 2026-11-16 · Comment Studio: free models + fallback
 rv54 · 2026-11-16 · VO reel 54 + Craft Anything assets
 81 · 2026-11-16 · FB memes (Claude absolutely right, Developer logic) on the board + meme refs + MEMES.md
+82 · 2026-11-16 · Nov 17 FB memes (debug over the years, app vs code) on the board
