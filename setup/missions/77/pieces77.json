@@ -1,1 +1,28 @@
-PLACEHOLDER
+{
+ "singles": [
+  {
+   "slug": "my-team",
+   "title": "IG single: When I tell a client \"my team\" will do it (headcount: 1)",
+   "note": "White object collage (linkme look): app-icon tiles, laptop + headphones cutouts, his face. Replaces dev-to-english.",
+   "instagram": "AI agents as a dev team: Claude Code, Codex, OpenCode, GitHub and Supabase are who I mean when I tell a client \"my team will handle it\".\n⠀\n→ Claude Code: senior engineer\n→ Codex: code reviewer\n→ OpenCode: night shift\n→ GitHub: the paper trail\n→ Supabase: remembers everything\n→ Me: approves the diffs\n⠀\nI still read every diff before it ships. That part never gets handed off.\n⠀\nTag the solo dev with a team of zero humans.\n⠀\n#claudecode #aiagents #solodev #vibecoding #buildinpublic",
+   "facebook": "When I tell a client \"my team\" will handle it.\n⠀\nHeadcount: 1. Which AI is on your team?",
+   "pin_title": "My AI dev team: Claude Code, Codex, OpenCode",
+   "pin_desc": "Solo developer meme: the AI coding agents and tools that make up a one-person dev team. Claude Code, Codex, OpenCode, GitHub and Supabase. Headcount: 1.",
+   "alt": "White meme titled When I tell a client my team will do it. App icons with labels: Claude Code (senior engineer), Codex (code reviewer), OpenCode (night shift), GitHub (the paper trail), Supabase (remembers everything). A laptop in the middle labelled My laptop (the whole office), headphones (meeting room) and Shadab's photo labelled Me (approves the diffs). Bottom line: headcount: 1."
+  },
+  {
+   "slug": "weekend-saas",
+   "title": "IG single: Shipped a SaaS in one weekend, now waiting to get rich",
+   "note": "White UI-card grid (iampascio look), italic serif headline. Replaces prompt-libs.",
+   "instagram": "Built a SaaS in one weekend with AI coding agents. The dashboard after launch:\n⠀\n→ MRR: $0.00\n→ GitHub stars: 1 (mine)\n→ Waitlist: 2 (both me)\n→ Claude: \"production ready\"\n→ API bill: the only number going up\n⠀\nShipping fast is the easy part now. Getting one stranger to care is the real work.\n⠀\nTag the friend who's \"almost done\".\n⠀\n#vibecoding #saas #indiehacker #buildinpublic #claudecode",
+   "facebook": "Shipped a SaaS in one weekend. Now waiting to get rich.\n⠀\nWhich card looks like your dashboard right now?",
+   "pin_title": "Vibe coding meme: shipped a SaaS in one weekend",
+   "pin_desc": "Indie hacker humor: MRR $0.00, 1 GitHub star, a waitlist of 2, Claude says production ready, and the API bill is the only number going up. For builders using Claude Code, Codex and AI agents.",
+   "alt": "White meme with an italic serif headline: shipped a SaaS in one weekend, now waiting to get rich. Eight app cards with captions: MRR $0.00, a GitHub repo with 1 star starred by you, a waitlist of 2 signups both your own emails, a Claude Code terminal saying the app is production ready, an Anthropic receipt notification for $214.80, a launch post with 14 views, 100% uptime with 0 users, and Dad asking when you are quitting your job."
+  }
+ ],
+ "retire": [
+  "ig-2026-11-16-dev-to-english",
+  "ig-2026-11-16-prompt-libs"
+ ]
+}
