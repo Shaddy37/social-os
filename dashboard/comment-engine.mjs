@@ -85,20 +85,39 @@ let modelCache = null;
 export async function models() {
   if (modelCache && Date.now() - modelCache.at < 6 * 3600e3) return modelCache.list;
   const r = await fetch(BASE + '/models'); const j = await r.json();
-  const list = (j.data || []).filter(m => /^(anthropic|openai|google|x-ai|deepseek|moonshotai|qwen|meta-llama|mistralai)\//.test(m.id))
-    .sort((a, b) => (b.created || 0) - (a.created || 0)).map(m => ({ id: m.id, name: m.name, in: m.pricing && m.pricing.prompt, out: m.pricing && m.pricing.completion }));
+  const isFree = m => /:free$/.test(m.id) || (m.pricing && Number(m.pricing.prompt) === 0 && Number(m.pricing.completion) === 0);
+  const big = /^(anthropic|openai|google|x-ai|deepseek|moonshotai|qwen|meta-llama|mistralai)\//;
+  const list = (j.data || []).filter(m => !/^openrouter\/(auto|bodybuilder)/.test(m.id) && (isFree(m) ? (m.context_length || 32000) >= 16000 : big.test(m.id)))
+    .map(m => ({ id: m.id, name: m.name, free: !!isFree(m), ctx: m.context_length, in: m.pricing && m.pricing.prompt, out: m.pricing && m.pricing.completion, created: m.created || 0 }))
+    .sort((a, b) => (b.free - a.free) || (b.created - a.created));
   modelCache = { at: Date.now(), list }; return list;
 }
 export async function defaultModel() {
-  if (process.env.COMMENT_MODEL) return process.env.COMMENT_MODEL;
+  if (process.env.COMMENT_MODEL && process.env.COMMENT_MODEL !== 'free') return process.env.COMMENT_MODEL;
+  if (process.env.COMMENT_MODEL === 'free') { try { const f = (await models()).find(m => m.free); if (f) return f.id; } catch {} }
   try { const l = await models(); return (l.find(m => /anthropic\/claude.*opus/i.test(m.id)) || l.find(m => /anthropic\/claude/i.test(m.id)) || l[0]).id; } catch { return 'anthropic/claude-opus-4'; }
 }
 
+// free models get rate limited (429) or go down a lot: try the picked one, then up to 3 other free ones. Broken JSON gets one retry.
+async function askJSON(model, msgs, temp) {
+  let last;
+  for (let k = 0; k < 2; k++) { const txt = await chat(model, msgs, temp); try { return parse(txt.replace(/<think>[\s\S]*?<\/think>/g, '')); } catch (e) { last = e; } }
+  throw new Error(model + ' did not return clean JSON twice. Pick a bigger model.' + (last ? '' : ''));
+}
+async function withFallback(first, msgs, temp) {
+  let tried = [first], err;
+  try { return { model: first, out: await askJSON(first, msgs, temp) }; } catch (e) { err = e; }
+  const isFreePick = /:free$/.test(first) || /free/i.test(String(err && err.message));
+  if (!isFreePick && !/\b(429|502|503|504|404)\b/.test(String(err && err.message))) throw err;
+  let free = []; try { free = (await models()).filter(m => m.free && !tried.includes(m.id)).slice(0, 3); } catch {}
+  for (const m of free) { tried.push(m.id); try { return { model: m.id, out: await askJSON(m.id, msgs, temp), fellBack: first }; } catch (e) { err = e; } }
+  throw new Error(String(err && err.message || err) + ' (tried: ' + tried.join(', ') + ')');
+}
 export async function generate(o) {
-  const model = o.model || await defaultModel();
   const facts = rd('profile.md') + ' ' + (o.angle || '');
   const msgs = [{ role: 'system', content: system(o) }, { role: 'user', content: userMsg(o) }];
-  let out = parse(await chat(model, msgs, 0.95));
+  const got = await withFallback(o.model || await defaultModel(), msgs, 0.95);
+  const model = got.model; let out = got.out;
   let list = (out.comments || []).map((c, i) => ({ ...o.mix[i], ...c, text: tidy(c.text) }));
   list.forEach(c => { c.check = check(c.text, { post: o.post, length: c.size, emoji: o.emoji, facts, author: o.author }); });
   const bad = list.map((c, i) => [c, i]).filter(([c]) => c.check.flags.some(f => f.level === 'red'));
@@ -108,7 +127,7 @@ export async function generate(o) {
       for (const f of r.comments || []) { const c = list[f.i]; if (!c) continue; const t = tidy(f.text), k = check(t, { post: o.post, length: c.size, emoji: o.emoji, facts, author: o.author }); if (k.score > c.check.score) { c.text = t; c.check = k; c.repaired = true; } } } catch {}
   }
   list.sort((a, b) => b.check.score - a.check.score);
-  return { model, read: out.read || {}, comments: list };
+  return { model, fellBack: got.fellBack, read: out.read || {}, comments: list };
 }
 
 export function saveFeedback(b) {

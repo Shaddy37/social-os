@@ -86,3 +86,4 @@ rv53 · 2026-11-15 · reels 52-53 on the board, due Mon Nov 16
 77 · 2026-11-16 · white IG singles (my team, weekend SaaS) on the board, singles style rules
 78 · 2026-11-16 · Post Day timer page + links
 79 · 2026-11-16 · Comment Studio (OpenRouter) + links
+80 · 2026-11-16 · Comment Studio: free models + fallback
