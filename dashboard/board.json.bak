@@ -4406,7 +4406,7 @@
    },
    "status": {
     "linkedin": "draft",
-    "facebook": "draft",
+    "facebook": "ready",
     "substack_note": "draft",
     "pinterest": "draft"
    },
@@ -4451,7 +4451,8 @@
    },
    "alt": "Animated infographic titled How Opus 5.5 made this reel in one shot, by Shadab Shams. Ten numbered step cards (Brief, Facts, Script, Voice, Timing, Assets, Build, Check, Render, Skill) light up one by one around a phone playing the real gstack reel. Below the phone: final.mp4, 58 s out, Opus 5.5, 1 shot, and a dark block: Free skill and full guide, make reels like this with your agent, Claude Code, Codex, OpenCode, Comment SKILL.",
    "thumb": "assets/thumbs/li-2026-11-14-one-shot-reel.png",
-   "due": "2026-11-16"
+   "due": "2026-11-16",
+   "skipped": {}
   },
   {
    "id": "2026-11-14-48-turing-test-73-percent",
@@ -4764,9 +4765,11 @@
     "main": "files/2026-11-14/substack-cover-riso.jpg"
    },
    "status": {
-    "substack": "draft"
+    "substack": "posted"
    },
-   "posted": {},
+   "posted": {
+    "substack": "2026-11-16T10:24"
+   },
    "copy": {
     "substack": [
      {
@@ -4805,7 +4808,8 @@
    },
    "alt": "Riso illustration in violet, magenta and orange on cream paper: a desk by a sunrise window, a laptop showing the real Claude Code, Codex and OpenCode logos, a film strip of blank reel frames flying out of the screen, a desk microphone, headphones, music notes and a coffee mug. No text.",
    "thumb": "assets/thumbs/substack-2026-11-14-kinetic-reels-guide.jpg",
-   "due": "2026-11-16"
+   "due": "2026-11-16",
+   "skipped": {}
   },
   {
    "id": "li-2026-11-15-20-animations",
@@ -4960,13 +4964,18 @@
     "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/693eb79b-8f14-5ccc-9ab9-4b6f63312036/52_pin.jpg?view=open"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-16T09:32",
+    "facebook": "2026-11-16T09:32",
+    "youtube": "2026-11-16T09:37",
+    "tiktok": "2026-11-16T09:39"
+   },
    "copy": {
     "instagram": [
      {
@@ -5011,7 +5020,8 @@
    "thumb": "assets/thumbs/2026-11-15-52-demis-hassabis-video-game-to-nobel.jpg",
    "duration": 47.2,
    "style": "Orbit Dial",
-   "due": "2026-11-16"
+   "due": "2026-11-16",
+   "skipped": {}
   },
   {
    "id": "2026-11-15-53-dartmouth-1956-ai-in-one-summer",
@@ -5026,12 +5036,16 @@
    },
    "status": {
     "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "youtube": "2026-11-16T09:42",
+    "tiktok": "2026-11-16T09:43",
+    "facebook": "2026-11-16T09:48"
+   },
    "copy": {
     "instagram": [
      {
@@ -5076,7 +5090,8 @@
    "thumb": "assets/thumbs/2026-11-15-53-dartmouth-1956-ai-in-one-summer.jpg",
    "duration": 46.2,
    "style": "Paper Halftone",
-   "due": "2026-11-16"
+   "due": "2026-11-16",
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-16-dev-to-english",
@@ -5084,15 +5099,15 @@
    "title": "IG single: What devs say, what they mean (Dev to English)",
    "made": "2026-11-15",
    "due": "2026-11-16",
-   "note": "Translator meme, light. 5 rows.",
+   "note": "REJECTED Nov 16 (cream bg + flat drawn look). Replaced by the white singles. Translator meme, light. 5 rows.",
    "format": "image",
    "files": {
     "main": "files/2026-11-16/ig-dev-to-english.png"
    },
    "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "skipped",
+    "facebook": "skipped",
+    "pinterest": "skipped"
    },
    "posted": {},
    "copy": {
@@ -5132,15 +5147,15 @@
    "title": "IG single: Fill in 5 blanks, get a better answer (Prompt Libs)",
    "made": "2026-11-15",
    "due": "2026-11-16",
-   "note": "Fill-in-the-blanks prompt worksheet, dark.",
+   "note": "REJECTED Nov 16 (cream bg + flat drawn look). Replaced by the white singles. Fill-in-the-blanks prompt worksheet, dark.",
    "format": "image",
    "files": {
     "main": "files/2026-11-16/ig-prompt-libs.png"
    },
    "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "skipped",
+    "facebook": "skipped",
+    "pinterest": "skipped"
    },
    "posted": {},
    "copy": {
@@ -5356,6 +5371,104 @@
     ]
    },
    "thumb": "assets/thumbs/2026-11-15-53-dartmouth-1956-ai-in-one-summer.jpg"
+  },
+  {
+   "id": "ig-2026-11-16-my-team",
+   "type": "single",
+   "title": "IG single: When I tell a client \"my team\" will do it (headcount: 1)",
+   "made": "2026-11-16",
+   "due": "2026-11-16",
+   "note": "White object collage (linkme look): app-icon tiles, laptop + headphones cutouts, his face. Replaces dev-to-english.",
+   "format": "image",
+   "style": "White collage / UI cards",
+   "files": {
+    "main": "files/2026-11-16/ig-my-team.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "AI agents as a dev team: Claude Code, Codex, OpenCode, GitHub and Supabase are who I mean when I tell a client \"my team will handle it\".\n⠀\n→ Claude Code: senior engineer\n→ Codex: code reviewer\n→ OpenCode: night shift\n→ GitHub: the paper trail\n→ Supabase: remembers everything\n→ Me: approves the diffs\n⠀\nI still read every diff before it ships. That part never gets handed off.\n⠀\nTag the solo dev with a team of zero humans.\n⠀\n#claudecode #aiagents #solodev #vibecoding #buildinpublic"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "When I tell a client \"my team\" will handle it.\n⠀\nHeadcount: 1. Which AI is on your team?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "My AI dev team: Claude Code, Codex, OpenCode"
+     },
+     {
+      "label": "Description",
+      "text": "Solo developer meme: the AI coding agents and tools that make up a one-person dev team. Claude Code, Codex, OpenCode, GitHub and Supabase. Headcount: 1."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "White meme titled When I tell a client my team will do it. App icons with labels: Claude Code (senior engineer), Codex (code reviewer), OpenCode (night shift), GitHub (the paper trail), Supabase (remembers everything). A laptop in the middle labelled My laptop (the whole office), headphones (meeting room) and Shadab's photo labelled Me (approves the diffs). Bottom line: headcount: 1.",
+   "thumb": "assets/thumbs/ig-2026-11-16-my-team.png"
+  },
+  {
+   "id": "ig-2026-11-16-weekend-saas",
+   "type": "single",
+   "title": "IG single: Shipped a SaaS in one weekend, now waiting to get rich",
+   "made": "2026-11-16",
+   "due": "2026-11-16",
+   "note": "White UI-card grid (iampascio look), italic serif headline. Replaces prompt-libs.",
+   "format": "image",
+   "style": "White collage / UI cards",
+   "files": {
+    "main": "files/2026-11-16/ig-weekend-saas.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Built a SaaS in one weekend with AI coding agents. The dashboard after launch:\n⠀\n→ MRR: $0.00\n→ GitHub stars: 1 (mine)\n→ Waitlist: 2 (both me)\n→ Claude: \"production ready\"\n→ API bill: the only number going up\n⠀\nShipping fast is the easy part now. Getting one stranger to care is the real work.\n⠀\nTag the friend who's \"almost done\".\n⠀\n#vibecoding #saas #indiehacker #buildinpublic #claudecode"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Shipped a SaaS in one weekend. Now waiting to get rich.\n⠀\nWhich card looks like your dashboard right now?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Vibe coding meme: shipped a SaaS in one weekend"
+     },
+     {
+      "label": "Description",
+      "text": "Indie hacker humor: MRR $0.00, 1 GitHub star, a waitlist of 2, Claude says production ready, and the API bill is the only number going up. For builders using Claude Code, Codex and AI agents."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "White meme with an italic serif headline: shipped a SaaS in one weekend, now waiting to get rich. Eight app cards with captions: MRR $0.00, a GitHub repo with 1 star starred by you, a waitlist of 2 signups both your own emails, a Claude Code terminal saying the app is production ready, an Anthropic receipt notification for $214.80, a launch post with 14 views, 100% uptime with 0 users, and Dad asking when you are quitting your job.",
+   "thumb": "assets/thumbs/ig-2026-11-16-weekend-saas.png"
   }
  ],
  "labels": {
