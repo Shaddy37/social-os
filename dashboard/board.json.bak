@@ -4405,12 +4405,14 @@
     "still": "files/2026-11-14/li-one-shot-reel-still.png"
    },
    "status": {
-    "linkedin": "draft",
+    "linkedin": "posted",
     "facebook": "ready",
     "substack_note": "ready",
     "pinterest": "draft"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-11-16T12:01"
+   },
    "copy": {
     "linkedin": [
      {
@@ -5385,11 +5387,15 @@
     "main": "files/2026-11-16/ig-my-team.png"
    },
    "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-16T12:16",
+    "facebook": "2026-11-16T12:17",
+    "pinterest": "2026-11-16T12:18"
+   },
    "copy": {
     "instagram": [
      {
@@ -5419,7 +5425,8 @@
     ]
    },
    "alt": "White meme titled When I tell a client my team will do it. App icons with labels: Claude Code (senior engineer), Codex (code reviewer), OpenCode (night shift), GitHub (the paper trail), Supabase (remembers everything). A laptop in the middle labelled My laptop (the whole office), headphones (meeting room) and Shadab's photo labelled Me (approves the diffs). Bottom line: headcount: 1.",
-   "thumb": "assets/thumbs/ig-2026-11-16-my-team.png"
+   "thumb": "assets/thumbs/ig-2026-11-16-my-team.png",
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-16-weekend-saas",
@@ -5436,9 +5443,11 @@
    "status": {
     "instagram": "ready",
     "facebook": "ready",
-    "pinterest": "ready"
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "pinterest": "2026-11-16T12:19"
+   },
    "copy": {
     "instagram": [
      {
@@ -5468,7 +5477,8 @@
     ]
    },
    "alt": "White meme with an italic serif headline: shipped a SaaS in one weekend, now waiting to get rich. Eight app cards with captions: MRR $0.00, a GitHub repo with 1 star starred by you, a waitlist of 2 signups both your own emails, a Claude Code terminal saying the app is production ready, an Anthropic receipt notification for $214.80, a launch post with 14 views, 100% uptime with 0 users, and Dad asking when you are quitting your job.",
-   "thumb": "assets/thumbs/ig-2026-11-16-weekend-saas.png"
+   "thumb": "assets/thumbs/ig-2026-11-16-weekend-saas.png",
+   "skipped": {}
   }
  ],
  "labels": {
