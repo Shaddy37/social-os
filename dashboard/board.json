@@ -4405,12 +4405,14 @@
     "still": "files/2026-11-14/li-one-shot-reel-still.png"
    },
    "status": {
-    "linkedin": "draft",
+    "linkedin": "posted",
     "facebook": "ready",
-    "substack_note": "draft",
+    "substack_note": "ready",
     "pinterest": "draft"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-11-16T12:01"
+   },
    "copy": {
     "linkedin": [
      {
