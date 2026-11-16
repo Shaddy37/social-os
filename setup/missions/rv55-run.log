@@ -1,0 +1,112 @@
+MISSION rv55 RUN, 2026-11-16 14:17 UTC
+VOICE OK r55_pixelfx gemini-3.8-flash-tts 2488348 bytes
+GOT px_montage.gif 5534616
+GOT px_acts.gif 6221713
+GOT patch avatar
+MISS logo rust
+MISS logo githubcopilot
+MISS logo googlegemini
+MISS logo github
+REPO stars 7691 forks 1008 created 2026-10-30T06:43:25Z license MIT
+act.mjs build-gallery.mjs check.mjs compare.mjs index.mjs lib list.mjs montage.mjs new.mjs render.mjs serve.mjs sheets.mjs 
+RENDER OK fire/campfire
+RENDER OK ice/frost-nova
+RENDER OK lightning/lightning-strike
+RENDER OK pickups/coin-spin
+RENDER OK explosions/big-explosion
+RENDER OK arcane/magic-circle-cast
+RENDER OK torch blue
+ACT OK sword-slash
+./records/fire/campfire/campfire.png
+./records/fire/campfire/campfire.json
+./records/fire/campfire/contact.png
+./records/fire/torch/torch.png
+./records/fire/torch/torch.json
+./records/fire/torch/contact.png
+./records/explosions/big-explosion/big-explosion.json
+./records/explosions/big-explosion/big-explosion.png
+./records/explosions/big-explosion/contact.png
+./records/lightning/lightning-strike/lightning-strike.png
+./records/lightning/lightning-strike/lightning-strike.json
+./records/lightning/lightning-strike/contact.png
+./records/pickups/coin-spin/coin-spin.png
+./records/pickups/coin-spin/coin-spin.json
+./records/pickups/coin-spin/contact.png
+./records/arcane/magic-circle-cast/magic-circle-cast.png
+./records/arcane/magic-circle-cast/magic-circle-cast.json
+./records/arcane/magic-circle-cast/contact.png
+./records/act/melee-sword-slash.sheet.json
+./records/act/melee-sword-slash.sheet.png
+./records/ice/frost-nova/frost-nova.png
+./records/ice/frost-nova/frost-nova.json
+./records/ice/frost-nova/contact.png
+./package-lock.json
+total 24852
+drwxr-xr-x  2 runner runner    4096 Nov 16 14:21 .
+drwxrwxrwt 14 root   root      4096 Nov 16 14:20 ..
+-rw-r--r--  1 runner runner 6221713 Nov 16 14:20 px_acts.gif
+-rw-r--r--  1 runner runner 5534616 Nov 16 14:20 px_montage.gif
+-rw-r--r--  1 runner runner    1212 Nov 16 14:20 px_patch_avatar.png
+-rw-r--r--  1 runner runner   14616 Nov 16 14:21 pxr_package-lock.json
+-rw-r--r--  1 runner runner   18334 Nov 16 14:21 pxr_records_act_melee-sword-slash.sheet.json
+-rw-r--r--  1 runner runner  114459 Nov 16 14:21 pxr_records_act_melee-sword-slash.sheet.png
+-rw-r--r--  1 runner runner  198993 Nov 16 14:21 pxr_records_arcane_magic-circle-cast_contact.png
+-rw-r--r--  1 runner runner   38070 Nov 16 14:21 pxr_records_arcane_magic-circle-cast_magic-circle-cast.json
+-rw-r--r--  1 runner runner 1248047 Nov 16 14:21 pxr_records_arcane_magic-circle-cast_magic-circle-cast.png
+-rw-r--r--  1 runner runner   68860 Nov 16 14:21 pxr_records_explosions_big-explosion_big-explosion.json
+-rw-r--r--  1 runner runner 4844508 Nov 16 14:21 pxr_records_explosions_big-explosion_big-explosion.png
+-rw-r--r--  1 runner runner  322248 Nov 16 14:21 pxr_records_explosions_big-explosion_contact.png
+-rw-r--r--  1 runner runner   28232 Nov 16 14:20 pxr_records_fire_campfire_campfire.json
+-rw-r--r--  1 runner runner  950044 Nov 16 14:20 pxr_records_fire_campfire_campfire.png
+-rw-r--r--  1 runner runner  169667 Nov 16 14:20 pxr_records_fire_campfire_contact.png
+-rw-r--r--  1 runner runner  179420 Nov 16 14:21 pxr_records_fire_torch_contact.png
+-rw-r--r--  1 runner runner   18588 Nov 16 14:21 pxr_records_fire_torch_torch.json
+-rw-r--r--  1 runner runner  412446 Nov 16 14:21 pxr_records_fire_torch_torch.png
+-rw-r--r--  1 runner runner  165101 Nov 16 14:21 pxr_records_ice_frost-nova_contact.png
+-rw-r--r--  1 runner runner   34815 Nov 16 14:21 pxr_records_ice_frost-nova_frost-nova.json
+-rw-r--r--  1 runner runner  812850 Nov 16 14:21 pxr_records_ice_frost-nova_frost-nova.png
+-rw-r--r--  1 runner runner  194645 Nov 16 14:21 pxr_records_lightning_lightning-strike_contact.png
+-rw-r--r--  1 runner runner   29372 Nov 16 14:21 pxr_records_lightning_lightning-strike_lightning-strike.json
+-rw-r--r--  1 runner runner 1153307 Nov 16 14:21 pxr_records_lightning_lightning-strike_lightning-strike.png
+-rw-r--r--  1 runner runner   15025 Nov 16 14:21 pxr_records_pickups_coin-spin_coin-spin.json
+-rw-r--r--  1 runner runner   60292 Nov 16 14:21 pxr_records_pickups_coin-spin_coin-spin.png
+-rw-r--r--  1 runner runner   53997 Nov 16 14:21 pxr_records_pickups_coin-spin_contact.png
+-rw-r--r--  1 runner runner 2488348 Nov 16 14:20 r55_pixelfx_vo.wav
+SHOT pxrepo-top
+SHOT px_desc | 244 pixel art effects and animations, every one a small piece of code. Fire, explosions, magic, weather, UI, pickups, critters and more. Play them live, recolor
+SHOT px_skill | 244 pixel art effects and animations, every one a small piece of code. Fire, explosions, magic, weather, UI, pickups, critters and more. Play them live, recolor
+SHOT px_license | MIT, code and effects. Use them in anything, commercial included. Parts are adapted from Hugo Duprez's MIT effects and from Hollow Crown's MIT source, and the P
+SHOT pxgallery-top
+UPLOADED px_acts.gif
+UPLOADED px_desc.png
+UPLOADED px_license.png
+UPLOADED px_montage.gif
+UPLOADED px_patch_avatar.png
+UPLOADED px_skill.png
+UPLOADED pxgallery-top.png
+UPLOADED pxr_package-lock.json
+UPLOADED pxr_records_act_melee-sword-slash.sheet.json
+UPLOADED pxr_records_act_melee-sword-slash.sheet.png
+UPLOADED pxr_records_arcane_magic-circle-cast_contact.png
+UPLOADED pxr_records_arcane_magic-circle-cast_magic-circle-cast.json
+UPLOADED pxr_records_arcane_magic-circle-cast_magic-circle-cast.png
+UPLOADED pxr_records_explosions_big-explosion_big-explosion.json
+UPLOADED pxr_records_explosions_big-explosion_big-explosion.png
+UPLOADED pxr_records_explosions_big-explosion_contact.png
+UPLOADED pxr_records_fire_campfire_campfire.json
+UPLOADED pxr_records_fire_campfire_campfire.png
+UPLOADED pxr_records_fire_campfire_contact.png
+UPLOADED pxr_records_fire_torch_contact.png
+UPLOADED pxr_records_fire_torch_torch.json
+UPLOADED pxr_records_fire_torch_torch.png
+UPLOADED pxr_records_ice_frost-nova_contact.png
+UPLOADED pxr_records_ice_frost-nova_frost-nova.json
+UPLOADED pxr_records_ice_frost-nova_frost-nova.png
+UPLOADED pxr_records_lightning_lightning-strike_contact.png
+UPLOADED pxr_records_lightning_lightning-strike_lightning-strike.json
+UPLOADED pxr_records_lightning_lightning-strike_lightning-strike.png
+UPLOADED pxr_records_pickups_coin-spin_coin-spin.json
+UPLOADED pxr_records_pickups_coin-spin_coin-spin.png
+UPLOADED pxr_records_pickups_coin-spin_contact.png
+UPLOADED pxrepo-top.png
+UPLOADED r55_pixelfx_vo.wav
