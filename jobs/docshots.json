@@ -1,7 +1,3 @@
 {"pages": [
- {"name": "nobel", "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/", "needles": [["nb_struct", "for protein structure prediction"], ["nb_200", "200 million"]]},
- {"name": "afdb", "url": "https://deepmind.google/discover/blog/alphafold-reveals-the-structure-of-the-protein-universe/", "needles": [["af_200", "200 million"]]},
- {"name": "demiswiki", "url": "https://en.wikipedia.org/wiki/Demis_Hassabis", "needles": [["dh_theme", "Theme Park"], ["dh_400", "400 million"]]},
- {"name": "dprop", "url": "http://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html", "needles": [["dp_10man", "10 man study"], ["dp_summer", "carefully selected group"]]},
- {"name": "dwiki", "url": "https://en.wikipedia.org/wiki/Dartmouth_workshop", "needles": [["dw_conv", "Constitutional Convention"], ["dw_full", "full time"]]}
+ {"name": "carepo", "url": "https://github.com/storytold/craft-anything", "needles": [["ca_desc", "See how any website, app or game works"], ["ca_clean", "nothing inside the original is read"], ["ca_320", "320 tools, each one a CLI command"]]}
 ]}
