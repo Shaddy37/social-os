@@ -1,3 +1,4 @@
 {"pages": [
- {"name": "carepo", "url": "https://github.com/storytold/craft-anything", "needles": [["ca_desc", "See how any website, app or game works"], ["ca_clean", "nothing inside the original is read"], ["ca_320", "320 tools, each one a CLI command"]]}
+ {"name": "pxrepo", "url": "https://github.com/patch-gg/pixelfx", "needles": [["px_desc", "pixel art effects and animations, every one a small piece of code"], ["px_skill", "makes new ones the way a"], ["px_license", "MIT, code and effects"]]},
+ {"name": "pxgallery", "url": "https://patch-gg.github.io/pixelfx/", "needles": []}
 ]}
