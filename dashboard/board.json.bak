@@ -5441,12 +5441,13 @@
     "main": "files/2026-11-16/ig-weekend-saas.png"
    },
    "status": {
-    "instagram": "ready",
+    "instagram": "posted",
     "facebook": "ready",
     "pinterest": "posted"
    },
    "posted": {
-    "pinterest": "2026-11-16T12:19"
+    "pinterest": "2026-11-16T12:19",
+    "instagram": "2026-11-16T12:19"
    },
    "copy": {
     "instagram": [
