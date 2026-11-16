@@ -1,0 +1,34 @@
+MISSION rv54 RUN, 2026-11-16 13:53 UTC
+VOICE OK r54_craft_anything gemini-3.8-flash-tts 2140828 bytes
+GOT ca_project-website.png 390804
+GOT ca_make.png 329943
+GOT ca_project-game.png 313304
+GOT ca_workbench.png 420810
+GOT ca_ai.storyteller.craft-anything.png 41035
+GOT avatar
+REPO stars 34431 forks 6948 created 2026-10-31T14:50:00Z license Apache-2.0
+total 3580
+drwxr-xr-x  2 runner runner    4096 Nov 16 13:53 .
+drwxrwxrwt 13 root   root      4096 Nov 16 13:53 ..
+-rw-r--r--  1 runner runner   41035 Nov 16 13:53 ca_ai.storyteller.craft-anything.png
+-rw-r--r--  1 runner runner  329943 Nov 16 13:53 ca_make.png
+-rw-r--r--  1 runner runner  313304 Nov 16 13:53 ca_project-game.png
+-rw-r--r--  1 runner runner  390804 Nov 16 13:53 ca_project-website.png
+-rw-r--r--  1 runner runner    7110 Nov 16 13:53 ca_storytold_avatar.png
+-rw-r--r--  1 runner runner  420810 Nov 16 13:53 ca_workbench.png
+-rw-r--r--  1 runner runner 2140828 Nov 16 13:53 r54_craft_anything_vo.wav
+SHOT carepo-top
+SHOT ca_desc | See how any website, app or game works, then have AI build your own version; an open-source, clean-room engine in pure Rust. Point it at a target, say what you 
+SHOT ca_clean | Clean room (the default): nothing inside the original is read, not its code, files or page source. Craft Anything works from what you can see: pictures you add,
+SHOT ca_320 | 🤖 Agent-ready 320 tools, each one a CLI command and an MCP tool, so any agent can drive the same engine the app uses. No AI is needed to inspect.
+UPLOADED ca_320.png
+UPLOADED ca_ai.storyteller.craft-anything.png
+UPLOADED ca_clean.png
+UPLOADED ca_desc.png
+UPLOADED ca_make.png
+UPLOADED ca_project-game.png
+UPLOADED ca_project-website.png
+UPLOADED ca_storytold_avatar.png
+UPLOADED ca_workbench.png
+UPLOADED carepo-top.png
+UPLOADED r54_craft_anything_vo.wav
