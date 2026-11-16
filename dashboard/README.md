@@ -49,3 +49,6 @@ Every piece has a **Plan** button (Agora rows, the missed list, Atelier cards, t
 - **Spread them out**: when a day has more pieces of one type than the plan posts (2 carousels, plan says 1), one click moves the extras to the next free days.
 - **The shelf**: everything from the last 60 days that never went out, skipped ones included. Reuse before you build new.
 - **Desktop reminders**: turn on in The week ahead. At 11 AM, 5 PM and 8 PM, while the dashboard is open, you get a notification with what is still due.
+
+## Post Day timer (Nov 16)
+Open `/assets/postday.html` (sidebar: Post Day timer, or the black button on The Scroll). 5 tabs: one-time setup, 20 min before (countdown + comment and connection counters), post it (Mark posted starts the 20 h gap), 60 min after, later today. Desktop ping + beep when a timer ends and at 20:00 for the evening sweep. 24-hour scorecard with CSV export. Everything is saved in the browser per day.

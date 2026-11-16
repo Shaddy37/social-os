@@ -84,3 +84,4 @@ rv53 · 2026-11-15 · reels 52-53 on the board, due Mon Nov 16
 75 · 2026-11-15 · The Scroll moved to /assets/scroll.html
 76 · 2026-11-15 · IG switch to shadab.do.ai, cert carousel to Nov 16, 2 IG singles, 2 FB group posts, 3 X posts
 77 · 2026-11-16 · white IG singles (my team, weekend SaaS) on the board, singles style rules
+78 · 2026-11-16 · Post Day timer page + links
