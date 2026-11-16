@@ -1,0 +1,27 @@
+MISSION 79 RUN, 2026-11-16 06:54 UTC
+ZIP 45272 bytes
+FILE dashboard/comment-engine.mjs 14814
+FILE dashboard/server.mjs 5065
+FILE dashboard/assets/comments.html 19496
+FILE dashboard/assets/commentcheck.js 6436
+FILE dashboard/comment/profile.md 2436
+FILE dashboard/comment/playbook.md 4192
+FILE dashboard/comment/RESEARCH.md 62573
+FINAL syntax ok
+FINAL sidebar link added: <a class="scroll-link" href="/assets/comments.html" title="Read this before every LinkedIn post"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D8B25C" stroke-width="1.6" aria-hi
+FINAL dashboard/assets/scroll.html button added true
+FINAL dashboard/assets/postday.html button added true
+FINAL .env.example updated
+FINAL checker: slop=0 human=100
+Social OS Pantheon: http://localhost:4321  ·  comments: http://localhost:4321/assets/comments.html  (add OPENROUTER_API_KEY to .env)
+GET /assets/comments.html 200
+GET /comments 200
+GET /assets/commentcheck.js 200
+GET /api/comment/options 200
+GET /api/comment/library 200
+GET /assets/scroll.html 200
+GET /assets/postday.html 200
+GET / 200
+MODELS {"models":[{"id":"qwen/qwen4-max","name":"Qwen: Qwen4 Max","in":"0.0000015","out":"0.0000045"},{"id":"google/gemini-4-hydrogen","name":"Google: Gemini 4 Hydrogen","in":"0.0000015","out":"0.0000075"},{"id":"google/gemini-4-hydrogen:batch","name":"Google: Gemini 4 Hydrogen (batch)","in":"0.00000075","
+NOKEY {"error":"No OpenRouter key. Add OPENROUTER_API_KEY=... to the .env file in the repo root, then restart npm run dashboard."}
+COMMITTED
