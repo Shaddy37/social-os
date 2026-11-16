@@ -1,0 +1,15 @@
+MISSION 77 RUN, 2026-11-16 05:47 UTC
+zip 2246397 bytes
+unzipped
+IMG dashboard/files/2026-11-16/ig-my-team.png 1080x1350
+IMG dashboard/files/2026-11-16/ig-weekend-saas.png 1080x1350
+IMG dashboard/assets/thumbs/ig-2026-11-16-my-team.png 432x540
+IMG dashboard/assets/thumbs/ig-2026-11-16-weekend-saas.png 432x540
+IMG instagram/library/props/laptop-open-dark.png 900x675
+IMG instagram/library/props/headphones-black.png 900x900
+FINAL RETIRED ig-2026-11-16-dev-to-english {"instagram":"skipped","facebook":"skipped","pinterest":"skipped"}
+FINAL RETIRED ig-2026-11-16-prompt-libs {"instagram":"skipped","facebook":"skipped","pinterest":"skipped"}
+FINAL ig-2026-11-16-my-team | tabs instagram,facebook,pinterest | empty caption tabs: none | file true | thumb true
+FINAL ig-2026-11-16-weekend-saas | tabs instagram,facebook,pinterest | empty caption tabs: none | file true | thumb true
+FINAL board pieces 88
+COMMITTED
