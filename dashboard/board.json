@@ -5648,6 +5648,225 @@
    },
    "alt": "Side-by-side cartoon. Left, labelled My app on the landing page: a shiny glass tower with a banner saying 10x faster. Right, labelled My app's actual code: the same tower held up with duct tape, scaffolds, ladders, extension cords and a hose, sticky notes saying TODO and don't touch, a tired developer propping it up with a stick, and a sign saying built with 14 prompts.",
    "thumb": "assets/thumbs/fb-2026-11-17-meme-app-vs-code.png"
+  },
+  {
+   "id": "ig-2026-11-17-ai-toolbox",
+   "type": "single",
+   "title": "Single: What's actually in my AI toolbox",
+   "made": "2026-11-16",
+   "due": "2026-11-17",
+   "note": "White labelled photo (pascio desk-setup family). Real toolbox photo, italic serif labels + hand-drawn arrows.",
+   "format": "image",
+   "style": "White single (SINGLES-STYLE)",
+   "files": {
+    "main": "files/2026-11-17/ig-ai-toolbox.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "My AI coding toolbox, labelled: Claude Code, Codex, tests, CLAUDE.md and git diff.\n⠀\nEvery tool has one job.\nClaude Code does the heavy edits.\nCodex reviews and finds the loose screw.\nTests measure before you merge.\nCLAUDE.md keeps the agent from wandering off.\ngit diff shows what it really changed.\nThe plan gets written before any prompt.\nAnd the API bill is always at the bottom.\n⠀\nSave this before your next repo.\n⠀\n#claudecode #aicoding #aitools #developers #codex"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "My AI coding toolbox, labelled 🧰\n⠀\nClaude Code does the heavy edits, Codex checks the work, tests measure before you merge, and git diff shows what really changed.\n⠀\nThe API bill? Always at the bottom.\n⠀\nWhat's the one tool you'd add?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "My AI coding toolbox: Claude Code, Codex, tests, git diff"
+     },
+     {
+      "label": "Description",
+      "text": "An AI developer's toolbox, labelled: Claude Code for heavy edits, Codex for reviews, tests before merging, CLAUDE.md to keep agents on track, git diff to see what changed, and the plan before any prompt. AI coding tools, vibe coding, developer workflow."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Photo of an open red toolbox on white. Labels with arrows: hammer = Claude Code (hits every file in the repo), screwdriver = Codex (finds the loose screw), tape measure = Tests (measure before you merge), yellow note = The plan (written before any prompt), zip ties = CLAUDE.md (stops it wandering off), flashlight = git diff (shows what it really changed), receipt = The API bill (always at the bottom). Bottom line: pick the tool, then type the prompt.",
+   "thumb": "assets/thumbs/ig-2026-11-17-ai-toolbox.png"
+  },
+  {
+   "id": "ig-2026-11-17-vibe-starter",
+   "type": "single",
+   "title": "Single: The vibe coder starter pack",
+   "made": "2026-11-16",
+   "due": "2026-11-17",
+   "note": "White starter-pack collage: real photo cutouts (iced coffee, blue-light glasses, dying succulent, USB-C hub) + UI cards (Notes 47 ideas, 14 domains, localhost:3000) + his face.",
+   "format": "image",
+   "style": "White single (SINGLES-STYLE)",
+   "files": {
+    "main": "files/2026-11-17/ig-vibe-starter.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "The vibe coder starter pack: iced coffee, 47 app ideas, 14 domains and an app that only lives on localhost:3000.\n⠀\nBe honest, how many of these are on your desk right now?\n⠀\nTag the friend with 14 domains.\n⠀\n#vibecoding #indiehacker #buildinpublic #developerhumor #aicoding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "The vibe coder starter pack ☕\n⠀\n47 app ideas. 14 domains. 0 apps live.\nStill launching next week.\n⠀\nHow many of these do you own?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "The vibe coder starter pack meme"
+     },
+     {
+      "label": "Description",
+      "text": "Funny vibe coding starter pack: iced coffee, a notes app with 47 app ideas, blue-light glasses, 14 domains on auto-renew, a dying desk plant, a USB-C hub where 1 port works, and an app that only runs on localhost:3000. Indie hacker and developer humor."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Starter pack collage on white titled the vibe coder starter pack: iced coffee (breakfast, lunch, dinner), Notes app with 47 app ideas (0 started), blue-light glasses (for the aesthetic), a domains card with 14 domains on auto-renew (0 apps on them), the creator's face (CEO, intern and QA), a dying succulent (last watered at launch), a tangled USB-C hub (9 ports, 1 works), a terminal running npm run dev on localhost:3000 (the only place it's live). Bottom line: launching next week. (again)",
+   "thumb": "assets/thumbs/ig-2026-11-17-vibe-starter.png"
+  },
+  {
+   "id": "ig-2026-11-17-carousel-ship-solo-2",
+   "type": "carousel",
+   "title": "Carousel: 5 more tools I use to ship apps solo",
+   "made": "2026-11-16",
+   "due": "2026-11-17",
+   "note": "Same format as the posted carousel 04 (his reference): dark photo cover with a glass logo dock + cursor, 5 tool slides (app tile, big name, browser window with the REAL homepage screenshot taken Nov 16, one bold line with a gradient phrase, grey line), Substack notes end slide with his signature. Inter only, no italics.",
+   "format": "carousel",
+   "slides": 7,
+   "style": "White carousel",
+   "files": {
+    "main": "files/2026-11-17/carousel-ship-solo-2/01.png",
+    "slides": [
+     "files/2026-11-17/carousel-ship-solo-2/01.png",
+     "files/2026-11-17/carousel-ship-solo-2/02.png",
+     "files/2026-11-17/carousel-ship-solo-2/03.png",
+     "files/2026-11-17/carousel-ship-solo-2/04.png",
+     "files/2026-11-17/carousel-ship-solo-2/05.png",
+     "files/2026-11-17/carousel-ship-solo-2/06.png",
+     "files/2026-11-17/carousel-ship-solo-2/07.png"
+    ]
+   },
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "5 more tools I use to ship apps solo: Claude Code, Codex, OpenCode, TanStack Start and Cloudflare Workers.\n⠀\n1. Claude Code: hand it a bug, it ships the fix\n2. Codex: a second AI checks the first one\n3. OpenCode: free models or 200+ providers\n4. TanStack Start: full-stack React, GoPickStack is built on it\n5. Cloudflare Workers: live in 335+ cities, where GoPickStack runs\n⠀\nNo team. Just these and a lot of prompts.\n⠀\nSave this for your first solo launch.\n⠀\n#claudecode #solofounder #buildinpublic #aicoding #developers"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "5 more tools I use to ship apps solo 🚀\n⠀\nClaude Code, Codex, OpenCode, TanStack Start, Cloudflare Workers. Total team: 1.\n⠀\n#claudecode #solofounder #aicoding #buildinpublic"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "5 tools to ship apps solo: Claude Code, Codex, OpenCode, TanStack Start, Cloudflare Workers"
+     },
+     {
+      "label": "Description",
+      "text": "A solo developer's AI coding stack: Claude Code fixes bugs and builds features, Codex reviews the code, OpenCode runs free models or 200+ providers, TanStack Start is the full-stack React framework, and Cloudflare Workers deploys to 335+ cities in seconds. AI coding tools for solo founders."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "7-slide carousel. Cover: hands typing on a laptop at night with the headline 5 more tools I use to ship apps solo and a dock of 5 app icons. Slides 1 to 5 show each tool's real homepage in a browser window: Claude Code (Hand it a bug, it ships the fix), Codex (A second AI checks the first one), OpenCode (Free models or 200+ providers), TanStack Start (Full-stack React, type-safe routing, GoPickStack is built on it), Cloudflare Workers (Live in 335+ cities, in seconds). Last slide: 3 times a week I send free notes on what I built, what broke, what I'd use again, link in bio, signed Shadab.",
+   "thumb": "assets/thumbs/ig-2026-11-17-carousel-ship-solo-2.png"
+  },
+  {
+   "id": "ig-2026-11-18-carousel-claude-md",
+   "type": "carousel",
+   "title": "Carousel: CLAUDE.md in 5 lines (stop explaining your project every morning)",
+   "made": "2026-11-16",
+   "due": "2026-11-18",
+   "note": "White, 10 slides. Cover, what CLAUDE.md is (+ /init shortcut), lines 1-5 with vague vs clear, the whole file, 2 rules, end slide with his face.",
+   "format": "carousel",
+   "slides": 10,
+   "style": "White carousel",
+   "files": {
+    "main": "files/2026-11-18/carousel-claude-md/01.png",
+    "slides": [
+     "files/2026-11-18/carousel-claude-md/01.png",
+     "files/2026-11-18/carousel-claude-md/02.png",
+     "files/2026-11-18/carousel-claude-md/03.png",
+     "files/2026-11-18/carousel-claude-md/04.png",
+     "files/2026-11-18/carousel-claude-md/05.png",
+     "files/2026-11-18/carousel-claude-md/06.png",
+     "files/2026-11-18/carousel-claude-md/07.png",
+     "files/2026-11-18/carousel-claude-md/08.png",
+     "files/2026-11-18/carousel-claude-md/09.png",
+     "files/2026-11-18/carousel-claude-md/10.png"
+    ]
+   },
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "CLAUDE.md in 5 lines: stop explaining your project to Claude Code every session.\n⠀\nClaude Code reads CLAUDE.md at the start of every session. Put these 5 lines in it:\n1. What the project is\n2. How to run and test it\n3. Your rules (be specific)\n4. What it must never touch\n5. How you want answers\n⠀\nSwipe for the full file to copy. Shortcut: type /init and Claude drafts a first version.\n⠀\nSave this, then write yours tonight.\n⠀\n#claudecode #claudeai #aicoding #developers #vibecoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "CLAUDE.md in 5 lines so Claude Code stops forgetting your project 🧠\n⠀\nWhat it is, how to run it, your rules, what not to touch, how you want answers. Full file on slide 8.\n⠀\n#claudecode #aicoding #codingtips #vibecoding"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "CLAUDE.md in 5 lines: a Claude Code setup guide"
+     },
+     {
+      "label": "Description",
+      "text": "How to write a CLAUDE.md file for Claude Code in 5 lines: what the project is, how to run and test it, your coding rules, what it must never touch, and how you want answers. Copy-paste example included. AI coding tips for developers and vibe coders."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "10-slide carousel. Slide 1: Stop explaining your project every morning, one file, 5 lines. Slides 3 to 7 build a CLAUDE.md line by line with vague vs clear examples. Slide 8 shows the whole file. Slide 9: keep it short, and add a line when Claude repeats a mistake.",
+   "thumb": "assets/thumbs/ig-2026-11-18-carousel-claude-md.png"
   }
  ],
  "labels": {

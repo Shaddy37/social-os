@@ -245,3 +245,6 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - His words: "single images you generated are very very bad ... never ever use creame bg my color is white ... i want something like these for ig" + 5 references (iampascio, theconsumptions, linkme, alexandernhorner) + @rammonfrost. Then: "good learn from it and make sure never do mistake again".
 - The rules: (1) white #FFFFFF only, never cream. (2) Real logos, photoreal cut-outs, real-looking UI cards, his face; no flat drawings. (3) Formats: object collage, UI-card grid with italic serif headline, labelled photo. (4) One idea per image; when he asks for many things at once, make them one at a time and show each before moving on.
 - Enforced: instagram/SINGLES-STYLE.md, gold examples in instagram/library/singles/2026-11-16/.
+
+## Nov 16 evening (Shadab): "why you are suddenly shifting to the italic font. Make sure to use the default font."
+- Never italics on any visual. Default font = Inter. Tools carousels use the carousel 04 format with real homepage screenshots.
