@@ -5622,7 +5622,8 @@
    },
    "status": {
     "facebook_group": "posted",
-    "pinterest": "posted"
+    "pinterest": "posted",
+    "x": "ready"
    },
    "posted": {
     "facebook_group": "2026-11-17T18:45",
@@ -5648,6 +5649,12 @@
       "label": "Link",
       "text": "https://shadabdoai.substack.com"
      }
+    ],
+    "x": [
+     {
+      "label": "X post 20:00 PKT (attach the PNG)",
+      "text": "3 eras of debugging. I'm firmly in the third one.\n⠀\n2016: 47 Stack Overflow tabs\n2021: explaining my code to a rubber duck\n2026: watching 3 AI agents argue while I drink tea"
+     }
     ]
    },
    "alt": "Cartoon meme titled How I Debug Over the Years. 2016: a developer stares at a screen full of tabs with a Stack Overflow page taped to the wall. 2021: he talks to a yellow rubber duck. 2026: he relaxes with tea while three laptops showing AI app logos argue in speech bubbles, and the rubber duck sits on a beach chair in sunglasses.",
@@ -5668,7 +5675,8 @@
    },
    "status": {
     "facebook_group": "posted",
-    "pinterest": "posted"
+    "pinterest": "posted",
+    "x": "ready"
    },
    "posted": {
     "facebook_group": "2026-11-17T08:33",
@@ -5693,6 +5701,12 @@
      {
       "label": "Link",
       "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "X post 23:00 PKT (attach the PNG)",
+      "text": "14 prompts and duct tape hold up every 10x app.\n⠀\nLanding page: a shiny glass tower that says \"10x faster\"\nThe code: 3 ladders, a garden hose and a sticky note that says don't touch"
      }
     ]
    },
