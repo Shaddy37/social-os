@@ -5947,7 +5947,7 @@
    "title": "LinkedIn: 27 Claude Code use cases (6 fact-checked)",
    "made": "2026-11-17",
    "due": "2026-11-17",
-   "note": "Post 12:00-13:00 PKT. GIF 1080x1350, 13.5 s, 30 fps (MP4 for X/FB). C1 within 60 s (video credit + sources). Topic: Oleg Melnikov's 27 Claude use cases video.",
+   "note": "Post 12:00-13:00 PKT. GIF 1080x1350, 13.5 s, 30 fps (MP4 for X/FB). C1 within 60 s (video credit + sources). Topic: Oleg Melnikov's 27 Claude use cases video. · Skipped Nov 17: owner not happy with the topic, swapping it for one of his own builds.",
    "format": "gif",
    "style": "White use-case sheet GIF",
    "files": {
@@ -5956,11 +5956,11 @@
     "still": "files/2026-11-17/li-use-cases-still.png"
    },
    "status": {
-    "linkedin": "ready",
-    "facebook": "ready",
-    "substack_note": "ready",
-    "pinterest": "ready",
-    "x": "ready"
+    "linkedin": "skipped",
+    "facebook": "skipped",
+    "substack_note": "skipped",
+    "pinterest": "skipped",
+    "x": "skipped"
    },
    "posted": {},
    "copy": {
@@ -6012,7 +6012,14 @@
     ]
    },
    "alt": "A white infographic titled \"27 Claude Code use cases.\" The use cases sit in five labeled groups: Hardware hacks, Apps + tools, Science + health, Games + creative, and Home + building. Each row has a number, a bold name and a one-line detail, like \"1994 Jeep smog fix: a $3 Arduino, Claude reads the ECU.\" Six rows carry stamps: four say TRUE, one says TWIST and one says NO SOURCE. A black bar at the bottom sums up the fact-check: 4 true, 1 twist, 1 no source.",
-   "thumb": "assets/thumbs/li-2026-11-17-use-cases.png"
+   "thumb": "assets/thumbs/li-2026-11-17-use-cases.png",
+   "skipped": {
+    "linkedin": "2026-11-17 18:54",
+    "facebook": "2026-11-17 18:54",
+    "substack_note": "2026-11-17 18:54",
+    "pinterest": "2026-11-17 18:54",
+    "x": "2026-11-17 18:54"
+   }
   },
   {
    "id": "2026-11-16-54-craft-anything-rebuilds-any-site",
