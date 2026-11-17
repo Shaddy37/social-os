@@ -5913,14 +5913,15 @@
     "linkedin": "ready",
     "facebook": "ready",
     "substack_note": "ready",
-    "pinterest": "ready"
+    "pinterest": "ready",
+    "x": "ready"
    },
    "posted": {},
    "copy": {
     "linkedin": [
      {
       "label": "Post (paste as is)",
-      "text": "I fact-checked 6 viral Claude builds.\n⠀\nA video with 27 \"illegal to know\" Claude use cases is everywhere right now. Robot arms, a 1994 Jeep, a Maya city, a Steam game.\n⠀\nI build with Claude Code and Codex every day, so I wanted to know which ones are real. I picked the 6 wildest and went looking for receipts.\n⠀\n4 held up:\n⠀\n→ Steam game: first commit Sep 29, Steam demo Oct 23. 4,558 commits with Godot and Claude Code. The dev says the agents can't tell what's fun. The jokes are his.\n→ Free Mac cleaner: 14.6 GB freed by 8 agents. One agent's only job was safety, and it blocked a bad file path.\n→ 3D shooter from one prompt: an Anthropic engineer ran it for about 8 hours. Cost: about $550. Without caching, about $3,560.\n→ 1994 Jeep smog test: a $3 Arduino. Claude read the ECU, Codex patched the chip.\n⠀\n1 had a twist. 48 agents found a \"new\" Maya site in NASA lidar in under 72 hours. Archaeologists had already mapped it in 2025. Still a great build. The headline was wrong.\n⠀\n1 I couldn't confirm: the kidney scan. No study, no hospital. I marked it grey on purpose.\n⠀\nThe 4 true ones have the same shape. A person picked one narrow job, gave the agent real data, and checked what came back. The taste, the safety and the final call stayed human.\n⠀\nThat's my bar for any AI demo now. Find the commit, the bill or the paper before you share it.\n⠀\nThe list stops at 27. Tell me in the comments the use case you'd add as #28.\n⠀\nFollow me for how I really use AI.\n⠀\n#ClaudeCode #AIAgents"
+      "text": "I fact-checked 6 viral Claude builds.\n⠀\nA video of 27 \"illegal to know\" Claude use cases is everywhere.\n⠀\nI build with Claude Code and Codex every day, so I wanted to know which ones are real. I picked the 6 wildest and went looking for receipts.\n⠀\n4 held up:\n⠀\n→ Steam game: first commit Sep 29, Steam demo Oct 23. 4,558 commits with Godot and Claude Code. The dev says the agents can't tell what's fun. The jokes are his.\n→ Free Mac cleaner: 14.6 GB freed by 8 agents. One agent's only job was safety, and it blocked a bad file path.\n→ 3D shooter from one prompt: an Anthropic engineer ran it for about 8 hours. Cost: about $550. Without caching, about $3,560.\n→ 1994 Jeep smog test: a $3 Arduino. Claude read the ECU, Codex patched the chip.\n⠀\n1 had a twist. 48 agents found a \"new\" Maya site in NASA lidar in under 72 hours. Archaeologists had already mapped it in 2025. Still a great build. The headline was wrong.\n⠀\n1 I couldn't confirm: the kidney scan. No study, no hospital. I marked it grey on purpose.\n⠀\nThe 4 true ones have the same shape. A person picked one narrow job, gave the agent real data, and checked what came back. The taste, the safety and the final call stayed human.\n⠀\nThat's my bar for any AI demo now. Find the commit, the bill or the paper before you share it.\n⠀\nThe list stops at 27. Tell me in the comments the use case you'd add as #28.\n⠀\n#ClaudeCode #AIAgents"
      },
      {
       "label": "C1 (60 s after posting)",
@@ -5955,6 +5956,12 @@
      {
       "label": "Link",
       "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "X post (attach the MP4)",
+      "text": "I fact-checked 6 viral Claude builds.\n⠀\n4 true. 1 twist. 1 no source.\n⠀\nThe twist: the \"new\" Maya site 48 agents found in NASA lidar was already mapped in 2025.\n⠀\nThe best one: a $3 Arduino, Claude reading a 1994 Jeep's ECU, Codex patching it."
      }
     ]
    },
