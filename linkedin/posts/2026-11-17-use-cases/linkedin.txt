@@ -1,24 +1,20 @@
-I fact-checked 6 viral Claude builds.
+I fact-checked 6 viral Claude builds. One fooled everyone.
 ⠀
-A video of 27 "illegal to know" Claude use cases is everywhere.
+48 AI agents "found" a hidden Maya site. It was already mapped.
 ⠀
-I build with Claude Code and Codex every day, so I wanted to know which ones are real. I picked the 6 wildest and went looking for receipts.
+They scanned free NASA lidar in under 72 hours, and a 2025 study had it first. Smart build, wrong headline. I only caught it because I went looking for receipts on the 6 wildest Claude Code use cases going around right now.
 ⠀
-4 held up:
+4 had real proof. Each one hides a trick you can copy this week:
 ⠀
-→ Steam game: first commit Sep 29, Steam demo Oct 23. 4,558 commits with Godot and Claude Code. The dev says the agents can't tell what's fun. The jokes are his.
-→ Free Mac cleaner: 14.6 GB freed by 8 agents. One agent's only job was safety, and it blocked a bad file path.
-→ 3D shooter from one prompt: an Anthropic engineer ran it for about 8 hours. Cost: about $550. Without caching, about $3,560.
-→ 1994 Jeep smog test: a $3 Arduino. Claude read the ECU, Codex patched the chip.
+→ A $3 Arduino let Claude read a 1994 Jeep's engine computer, and the car passed its smog test. Copy it: plug an old gadget into your laptop and ask Claude Code how it talks.
+→ 8 agents built a free Mac cleaner that cleared 14.6 GB. One agent's only job was safety, and it caught a path that would have binned the whole Documents folder. Copy it: give one agent the job of attacking every delete.
+→ One prompt ran about 8 hours and shipped a 3D shooter for about $550. Without caching, about $3,560. Copy it: check caching before any long run.
+→ One developer reached a Steam demo in 24 days with 4,558 commits. The agents wrote the code. He wrote every joke. Copy it: keep the taste, hand off the typing.
 ⠀
-1 had a twist. 48 agents found a "new" Maya site in NASA lidar in under 72 hours. Archaeologists had already mapped it in 2025. Still a great build. The headline was wrong.
+The 6th, a kidney scan Claude supposedly caught, had no study and no hospital behind it. I marked it grey.
 ⠀
-1 I couldn't confirm: the kidney scan. No study, no hospital. I marked it grey on purpose.
+All 4 real ones share one pattern: a narrow job, real data, and a human checking what came back.
 ⠀
-The 4 true ones have the same shape. A person picked one narrow job, gave the agent real data, and checked what came back. The taste, the safety and the final call stayed human.
-⠀
-That's my bar for any AI demo now. Find the commit, the bill or the paper before you share it.
-⠀
-The list stops at 27. Tell me in the comments the use case you'd add as #28.
+Which one are you copying first: the Jeep, the cleaner, the caching or the taste split?
 ⠀
 #ClaudeCode #AIAgents
