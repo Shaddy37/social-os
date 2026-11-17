@@ -1,0 +1,8 @@
+MISSION 86 RUN, 2026-11-17 03:43 UTC
+FINAL updated linkedin,facebook,substack_note,x | chars 1447 | L1 9 words 58 chars | L1+L2 121 | mentions video false
+SLOP SCAN linkedin/posts/2026-11-17-use-cases/linkedin.txt: score 100 | red 0 | amber 0 | 1439 chars | line 1 58 chars
+  ok    Line 1 length [58 chars, 9 words]
+  ok    Length [1439 chars]
+  ok    Has a number
+slop-scan exit 0
+COMMITTED
