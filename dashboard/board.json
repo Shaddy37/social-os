@@ -4895,7 +4895,7 @@
     "main": "files/2026-11-15/fb-korea-ai-exam.svg"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "skipped"
    },
    "posted": {},
    "copy": {
@@ -4920,7 +4920,10 @@
    },
    "alt": "Text post: South Korea tax exam top scorer, 397.5 of 400, admits AI cheating",
    "thumb": "assets/thumbs/fb-2026-11-15-korea-ai-exam.svg",
-   "how": "Plain TEXT post, no image. Post V1 in one group, V2 in the next, V3 in the third. Source goes in the first comment only where links are allowed. Reply to every comment in the first hour."
+   "how": "Plain TEXT post, no image. Post V1 in one group, V2 in the next, V3 in the third. Source goes in the first comment only where links are allowed. Reply to every comment in the first hour.",
+   "skipped": {
+    "facebook_group": "2026-11-17T08:36"
+   }
   },
   {
    "id": "fb-2026-11-15-meituan-longcat",
@@ -4934,7 +4937,7 @@
     "main": "files/2026-11-15/fb-meituan-longcat.svg"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "skipped"
    },
    "posted": {},
    "copy": {
@@ -4959,7 +4962,10 @@
    },
    "alt": "Text post: Meituan LongCat-2.5, 1.6T parameters, no Nvidia GPUs, MIT license",
    "thumb": "assets/thumbs/fb-2026-11-15-meituan-longcat.svg",
-   "how": "Plain TEXT post, no image. Post V1 in one group, V2 in the next, V3 in the third. Source goes in the first comment only where links are allowed. Reply to every comment in the first hour."
+   "how": "Plain TEXT post, no image. Post V1 in one group, V2 in the next, V3 in the third. Source goes in the first comment only where links are allowed. Reply to every comment in the first hour.",
+   "skipped": {
+    "facebook_group": "2026-11-17T08:36"
+   }
   },
   {
    "id": "2026-11-15-52-demis-hassabis-video-game-to-nobel",
@@ -5513,7 +5519,7 @@
    "type": "facebook",
    "title": "Meme: Me asking Claude to fix one bug / 40 minutes later",
    "made": "2026-11-16",
-   "due": "2026-11-16",
+   "due": "2026-11-18",
    "note": "FB group meme (Nov 16 meme style: 2-panel ink comic, Claude logo head). Post in AI / dev groups.",
    "format": "image",
    "style": "Meme (Nov 16 refs)",
@@ -5548,14 +5554,19 @@
     ]
    },
    "alt": "Two-panel ink comic. Top: a man in a hoodie hands a sticky note to a figure with the Claude logo as its head, caption Me asking Claude to fix one bug. Bottom: the room is wrecked, laptop smoking, files named v2, v3, final, final_FINAL, and the Claude figure holds a sign saying You're absolutely right!, caption Claude, 40 minutes later.",
-   "thumb": "assets/thumbs/fb-2026-11-16-meme-claude-right.png"
+   "thumb": "assets/thumbs/fb-2026-11-16-meme-claude-right.png",
+   "moved": {
+    "from": "2026-11-16",
+    "at": "2026-11-17T08:36"
+   },
+   "planned": "2026-11-17T08:36"
   },
   {
    "id": "fb-2026-11-16-meme-dev-logic",
    "type": "facebook",
    "title": "Meme: Developer logic (5 min task to 6 hour AI agent)",
    "made": "2026-11-16",
-   "due": "2026-11-16",
+   "due": "2026-11-18",
    "note": "FB group meme (Nov 16 meme style: Human logic arrow chain). Post in dev / automation groups.",
    "format": "image",
    "style": "Meme (Nov 16 refs)",
@@ -5590,7 +5601,12 @@
     ]
    },
    "alt": "Arrow chain meme titled Developer logic. A 5 minute kitchen timer leads to a laptop at 3 AM captioned 6 hours building an AI agent, then a red error screen captioned Agent breaks on day 2, then a phone post saying I automated my whole workflow with AI captioned Posts about it anyway, then a hand writing on a sticky note captioned Does the 5 min task by hand.",
-   "thumb": "assets/thumbs/fb-2026-11-16-meme-dev-logic.png"
+   "thumb": "assets/thumbs/fb-2026-11-16-meme-dev-logic.png",
+   "moved": {
+    "from": "2026-11-16",
+    "at": "2026-11-17T08:36"
+   },
+   "planned": "2026-11-17T08:36"
   },
   {
    "id": "fb-2026-11-17-meme-debug-years",
@@ -5647,10 +5663,12 @@
     "main": "files/2026-11-17/fb-meme-app-vs-code.png"
    },
    "status": {
-    "facebook_group": "ready",
+    "facebook_group": "posted",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-17T08:33"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -5674,7 +5692,8 @@
     ]
    },
    "alt": "Side-by-side cartoon. Left, labelled My app on the landing page: a shiny glass tower with a banner saying 10x faster. Right, labelled My app's actual code: the same tower held up with duct tape, scaffolds, ladders, extension cords and a hose, sticky notes saying TODO and don't touch, a tired developer propping it up with a stick, and a sign saying built with 14 prompts.",
-   "thumb": "assets/thumbs/fb-2026-11-17-meme-app-vs-code.png"
+   "thumb": "assets/thumbs/fb-2026-11-17-meme-app-vs-code.png",
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-17-ai-toolbox",
@@ -5730,7 +5749,7 @@
    "type": "single",
    "title": "Single: The vibe coder starter pack",
    "made": "2026-11-16",
-   "due": "2026-11-17",
+   "due": "2026-11-18",
    "note": "White starter-pack collage: real photo cutouts (iced coffee, blue-light glasses, dying succulent, USB-C hub) + UI cards (Notes 47 ideas, 14 domains, localhost:3000) + his face.",
    "format": "image",
    "style": "White single (SINGLES-STYLE)",
@@ -5772,7 +5791,12 @@
     ]
    },
    "alt": "Starter pack collage on white titled the vibe coder starter pack: iced coffee (breakfast, lunch, dinner), Notes app with 47 app ideas (0 started), blue-light glasses (for the aesthetic), a domains card with 14 domains on auto-renew (0 apps on them), the creator's face (CEO, intern and QA), a dying succulent (last watered at launch), a tangled USB-C hub (9 ports, 1 works), a terminal running npm run dev on localhost:3000 (the only place it's live). Bottom line: launching next week. (again)",
-   "thumb": "assets/thumbs/ig-2026-11-17-vibe-starter.png"
+   "thumb": "assets/thumbs/ig-2026-11-17-vibe-starter.png",
+   "moved": {
+    "from": "2026-11-17",
+    "at": "2026-11-17T08:35"
+   },
+   "planned": "2026-11-17T08:35"
   },
   {
    "id": "ig-2026-11-17-carousel-ship-solo-2",
