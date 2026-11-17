@@ -248,3 +248,5 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 
 ## Nov 16 evening (Shadab): "why you are suddenly shifting to the italic font. Make sure to use the default font."
 - Never italics on any visual. Default font = Inter. Tools carousels use the carousel 04 format with real homepage screenshots.
+
+## Nov 17 morning (Shadab): periodic table rejected ("not a perfect thing"). Headline must say what the post is in his words ("27 Claude Code use cases"). Use a grouped use-case sheet, not a gimmick structure.

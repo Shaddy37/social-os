@@ -93,3 +93,4 @@ rv54 · 2026-11-16 · VO reel 54 + Craft Anything assets
 rv55 · 2026-11-16 · VO reel 55 pixelfx + renders + logos
 rv56 · 2026-11-16 · logos for r54
 83 · 2026-11-16 · IG Nov 17 (2 singles + 5 more tools carousel) + Nov 18 CLAUDE.md carousel, no italics
+84 · 2026-11-17 · LinkedIn Nov 17: 27 Claude Code use cases GIF (6 fact-checked) + all captions

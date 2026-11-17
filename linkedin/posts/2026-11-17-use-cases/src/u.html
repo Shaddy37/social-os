@@ -1,0 +1,77 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;background:#fff;overflow:hidden}
+body{font-family:Inter,sans-serif;color:#0B0B0F;position:relative;-webkit-font-smoothing:antialiased}
+.g{background:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent}
+#top{position:absolute;left:48px;right:48px;top:44px;display:flex;justify-content:space-between;align-items:center}
+.pill{display:flex;align-items:center;gap:10px;font:700 15px Inter;letter-spacing:.14em;color:#6B6B76;text-transform:uppercase}
+.pill img{width:26px;height:26px}
+.ed{font:600 15px Inter;color:#8A8A94}
+h1{position:absolute;left:46px;top:88px;font:900 78px/1.0 Inter;letter-spacing:-3px}
+#sub{position:absolute;left:48px;top:262px;font:500 24px/1.3 Inter;color:#4B4B55;letter-spacing:-.2px}
+#sub b{color:#0B0B0F;font-weight:700}
+.col{position:absolute;top:318px;width:480px}
+#L{left:48px}#R{left:552px}
+.card{border:1.5px solid #ECECF0;border-radius:18px;margin-bottom:14px;overflow:hidden;background:#fff}
+.ch{display:flex;align-items:center;justify-content:space-between;height:42px;padding:0 16px;font:800 14px Inter;letter-spacing:.12em;text-transform:uppercase}
+.ch span{font:700 13px Inter;letter-spacing:.04em;opacity:.8}
+.r{position:relative;display:flex;align-items:center;height:52px;padding:0 14px;border-top:1px solid #F2F2F5;gap:12px}
+.num{width:34px;height:30px;flex:none;border-radius:8px;display:flex;align-items:center;justify-content:center;font:800 14px Inter;position:relative}
+.tx{min-width:0;flex:1;position:relative}
+.nm{font:700 17px/1.15 Inter;letter-spacing:-.3px;white-space:nowrap}
+.dt{font:500 13.5px/1.25 Inter;color:#6B6B76;white-space:nowrap;margin-top:2px}
+.tag{display:inline-block;font:700 11px Inter;letter-spacing:.04em;color:#55555F;background:#F1F1F4;border-radius:5px;padding:2px 6px;margin-left:6px;vertical-align:2px}
+.st{flex:none;position:relative;font:800 11.5px Inter;letter-spacing:.08em;color:#fff;padding:6px 9px;border-radius:7px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.14);opacity:0}
+.hl{position:absolute;inset:0;opacity:0;pointer-events:none}
+#mag{position:absolute;left:0;top:0;width:80px;height:80px;opacity:0;filter:drop-shadow(0 10px 18px rgba(0,0,0,.22))}
+#sum{position:absolute;left:48px;right:48px;top:1196px;height:62px;border-radius:16px;background:#0B0B0F;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 22px;opacity:0}
+#sum .a{font:800 14px Inter;letter-spacing:.14em;color:#A1A1AA}
+#sum .b{display:flex;gap:10px;align-items:center;font:700 18px Inter}
+#sum .b i{font-style:normal;display:inline-block;padding:5px 10px;border-radius:7px;font:800 13px Inter;letter-spacing:.08em}
+#ft{position:absolute;left:48px;right:48px;top:1284px;display:flex;justify-content:space-between;align-items:center}
+#ft .h{display:flex;align-items:center;gap:12px;font:700 19px Inter}
+#ft .h img{width:42px;height:42px;display:block}
+#ft .c{display:flex;align-items:center;gap:10px;font:600 18px Inter;color:#2C2C34}
+</style></head><body>
+<div id="top"><div class="pill"><img src="as/claude.svg">From one viral video · 2026</div><div class="ed">6 fact-checked</div></div>
+<h1>27 Claude Code<br><span class="g">use cases.</span></h1>
+<div id="sub">Real builds people shipped this year. <b>I fact-checked the 6 wildest.</b></div>
+<div class="col" id="L"></div><div class="col" id="R"></div>
+<div id="sum"><div class="a">THE FACT-CHECK</div><div class="b"><i style="background:#16A34A">4 TRUE</i><i style="background:#D97706">1 TWIST</i><i style="background:#6B7280">1 NO SOURCE</i><span style="font:600 15px Inter;color:#A1A1AA;margin-left:6px">sources in comment 1</span></div></div>
+<div id="ft"><div class="h"><img src="as/avatar-ring.png">@shadabdoai</div><div class="c">save this for your next build
+<svg width="18" height="22" viewBox="0 0 18 22"><path d="M2 2h14v18l-7-5-7 5z" fill="none" stroke="#2C2C34" stroke-width="2.2" stroke-linejoin="round"/></svg></div></div>
+<svg id="mag" viewBox="0 0 96 96"><circle cx="40" cy="40" r="28" fill="rgba(255,255,255,.25)" stroke="#0B0B0F" stroke-width="7"/><path d="M61 61l24 24" stroke="#0B0B0F" stroke-width="11" stroke-linecap="round"/><path d="M26 30a17 17 0 0 1 12-10" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/></svg>
+<script>
+const CAT=[
+ ['L','Hardware hacks','#EA580C','#FFF3EA',[[10,'CarPlay on a bicycle','A bike screen with Apple maps','Codex'],[13,'Robot arm plays checkers','62 moves, fixed its own 7 mm sag'],[16,'Dead label printer revived','Claude worked out how to talk to it'],[19,'Robot arm paints a tree','Mixed its own leaf color at 4 AM'],[21,'Radar reads your heartbeat','Antennas and radio waves, no camera'],[23,'MacBook logo lights to music','Blinks when Claude needs you'],[26,'1994 Jeep smog fix','A $3 Arduino, Claude reads the ECU',null,'T'],[27,'Chess help through smart glasses','The camera reads the board']]],
+ ['L','Apps + tools','#6D28D9','#F3EEFE',[[3,'Steam game in 24 days','4,558 commits, Godot + Claude Code',null,'T'],[7,'One mouse for Mac and PC','Shared clipboard too'],[14,'Free Mac cleaner','14.6 GB freed in one tap',null,'T'],[17,'3D shooter from one prompt','About 8 hours and $550',null,'T'],[18,'Run your phone by text','"Order an Uber" and it does'],[25,'AirDrop between Mac and Windows','Rebuilt from scratch, free']]],
+ ['R','Science + health','#0E9F6E','#E9F8F1',[[5,'AI models fly a jet in a canyon','Claude Opus refused to fly it'],[20,'Kidney scan second look','No study or hospital found',null,'N'],[22,'Squat form coach','Lines and angles on every joint'],[24,'Maya site in NASA lidar','48 agents, 72 h. Mapped in 2025',null,'W']]],
+ ['R','Games + creative','#C026D3','#FCEDF8',[[1,'CG history in one lighthouse','The same scene, 1980s to 2026'],[2,'Tel Aviv as a 3D map','36,000 buildings','GPT Image'],[8,'D&D game master for kids','Maps, a tavern and a dragon'],[9,'Claude\u2019s dream video','4 minutes, pop-up book style'],[11,'Starry Night as a game','Ride a bike through the painting'],[15,'Ancient Babylon in 3D','8 hours of research, then renders']]],
+ ['R','Home + building','#2563EB','#EBF1FE',[[4,'Floor plan to airflow model','Open a window, watch the air move'],[6,'Hand sketch to permit drawings','12 minutes','Codex'],[12,'Floor plan PDF to 3D tour','Furniture and real light']]]];
+const V={T:['TRUE','#16A34A'],W:['TWIST','#D97706'],N:['NO SOURCE','#6B7280']};
+CAT.forEach((c,ci)=>{const col=document.getElementById(c[0]);const card=document.createElement('div');card.className='card';card.id='c'+ci;
+ card.innerHTML=`<div class="ch" style="background:${c[3]};color:${c[2]}">${c[1]}<span>${c[4].length}</span></div>`;
+ c[4].forEach(r=>{const d=document.createElement('div');d.className='r';d.id='r'+r[0];
+  d.innerHTML=`<div class="hl" style="background:${r[4]?V[r[4]][1]+'14':'transparent'}"></div><div class="num" style="background:${c[3]};color:${c[2]}">${r[0]}</div><div class="tx"><div class="nm">${r[1]}${r[3]?`<span class="tag">${r[3]}</span>`:''}</div><div class="dt">${r[2]}</div></div>`+(r[4]?`<div class="st" style="background:${V[r[4]][1]}">${V[r[4]][0]}</div>`:'');
+  card.appendChild(d)});col.appendChild(card)});
+const order=[3,14,17,20,24,26];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-x,3),eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const A0=3.3,STEP=0.95,MOVE=.55;
+let C={};
+window.R=function(t){
+ CAT.forEach((c,ci)=>{const card=document.getElementById('c'+ci);const t0=ci*0.42;const p=eo(cl((t-t0)/0.4));card.style.opacity=p;card.style.transform=`translateY(${(1-p)*22}px)`;
+  c[4].forEach((r,j)=>{const d=document.getElementById('r'+r[0]);const q=eo(cl((t-t0-0.12-j*0.075)/0.32));d.style.opacity=q;d.style.transform=`translateX(${(1-q)*-16}px)`})});
+ const m=document.getElementById('mag');let mx,my,mo;const start=[540,1230];
+ order.forEach((n,k)=>{const A=A0+k*STEP;const st=document.querySelector('#r'+n+' .st'),hl=document.querySelector('#r'+n+' .hl');const sp=cl((t-A)/0.24);
+  st.style.opacity=sp>0?1:0;st.style.transform=`rotate(-5deg) scale(${sp>0?1+0.8*(1-eo(sp)):1})`;hl.style.opacity=sp>0?Math.min(1,sp*1.5):0;
+  if(!C[n])return;const from=k===0?start:C[order[k-1]],to=C[n];if(t>=A-MOVE&&(t<A+STEP-MOVE||k===order.length-1)){const p=eio(cl((t-(A-MOVE))/MOVE));mx=from[0]+(to[0]-from[0])*p;my=from[1]+(to[1]-from[1])*p-Math.sin(p*Math.PI)*28}});
+ if(t<A0-MOVE){const p=eo(cl((t-(A0-MOVE-0.35))/0.35));mx=start[0];my=start[1]+(1-p)*30;mo=p}else mo=1-cl((t-(A0+5*STEP+0.4))/0.3);
+ if(mx===undefined){if(!C[26])return;mx=C[26][0];my=C[26][1]}
+ const s0=document.getElementById("sum");if(!C[26]){s0.style.opacity=1;return}
+ m.style.opacity=mo;m.style.transform=`translate(${mx-30}px,${my-26}px)`;
+ const s=document.getElementById('sum');const sp=eo(cl((t-(A0+5*STEP+0.55))/0.4));s.style.opacity=sp;s.style.transform=`translateY(${(1-sp)*16}px)`;
+};
+document.fonts.ready.then(()=>{window.R(99);order.forEach(n=>{const r=document.querySelector('#r'+n+' .st').getBoundingClientRect();C[n]=[r.left+r.width/2,r.top+r.height/2]});window.R(0);window.READY=1});
+</script></body></html>

@@ -5894,6 +5894,72 @@
    },
    "alt": "10-slide carousel. Slide 1: Stop explaining your project every morning, one file, 5 lines. Slides 3 to 7 build a CLAUDE.md line by line with vague vs clear examples. Slide 8 shows the whole file. Slide 9: keep it short, and add a line when Claude repeats a mistake.",
    "thumb": "assets/thumbs/ig-2026-11-18-carousel-claude-md.png"
+  },
+  {
+   "id": "li-2026-11-17-use-cases",
+   "type": "linkedin",
+   "title": "LinkedIn: 27 Claude Code use cases (6 fact-checked)",
+   "made": "2026-11-17",
+   "due": "2026-11-17",
+   "note": "Post 12:00-13:00 PKT. GIF 1080x1350, 13.5 s, 30 fps (MP4 for X/FB). C1 within 60 s (video credit + sources). Topic: Oleg Melnikov's 27 Claude use cases video.",
+   "format": "gif",
+   "style": "White use-case sheet GIF",
+   "files": {
+    "main": "files/2026-11-17/li-use-cases.gif",
+    "mp4": "files/2026-11-17/li-use-cases.mp4",
+    "still": "files/2026-11-17/li-use-cases-still.png"
+   },
+   "status": {
+    "linkedin": "ready",
+    "facebook": "ready",
+    "substack_note": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (paste as is)",
+      "text": "I fact-checked 6 viral Claude builds.\n⠀\nA video with 27 \"illegal to know\" Claude use cases is everywhere right now. Robot arms, a 1994 Jeep, a Maya city, a Steam game.\n⠀\nI build with Claude Code and Codex every day, so I wanted to know which ones are real. I picked the 6 wildest and went looking for receipts.\n⠀\n4 held up:\n⠀\n→ Steam game: first commit Sep 29, Steam demo Oct 23. 4,558 commits with Godot and Claude Code. The dev says the agents can't tell what's fun. The jokes are his.\n→ Free Mac cleaner: 14.6 GB freed by 8 agents. One agent's only job was safety, and it blocked a bad file path.\n→ 3D shooter from one prompt: an Anthropic engineer ran it for about 8 hours. Cost: about $550. Without caching, about $3,560.\n→ 1994 Jeep smog test: a $3 Arduino. Claude read the ECU, Codex patched the chip.\n⠀\n1 had a twist. 48 agents found a \"new\" Maya site in NASA lidar in under 72 hours. Archaeologists had already mapped it in 2025. Still a great build. The headline was wrong.\n⠀\n1 I couldn't confirm: the kidney scan. No study, no hospital. I marked it grey on purpose.\n⠀\nThe 4 true ones have the same shape. A person picked one narrow job, gave the agent real data, and checked what came back. The taste, the safety and the final call stayed human.\n⠀\nThat's my bar for any AI demo now. Find the commit, the bill or the paper before you share it.\n⠀\nThe list stops at 27. Tell me in the comments the use case you'd add as #28.\n⠀\nFollow me for how I really use AI.\n⠀\n#ClaudeCode #AIAgents"
+     },
+     {
+      "label": "C1 (60 s after posting)",
+      "text": "Credit for the list: Oleg Melnikov, \"27 Claude Use Cases That Feel Illegal to Know\": https://www.youtube.com/watch?v=IDDb4PTdEZ8\n\nWhere I checked: Tom's Hardware (Jeep), The Verge (Maya site), The New Stack (the $550 shooter).\n\nI write up how I check and build with agents, free: shadabdoai.substack.com"
+     },
+     {
+      "label": "C2 (45 min after)",
+      "text": "Know someone who shares every AI demo before checking it? Send them the receipts."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "FB profile caption (post the MP4 or the GIF)",
+      "text": "27 Claude Code use cases from one viral video. I fact-checked the 6 wildest.\n⠀\n4 true: a Steam game in 24 days (4,558 commits), a free Mac cleaner that freed 14.6 GB, a 3D shooter from one prompt for about $550, and a 1994 Jeep smog fix where Claude read the ECU.\n⠀\n1 twist: the \"new\" Maya site 48 agents found in NASA lidar was already mapped in 2025.\n⠀\n1 I couldn't confirm: the kidney scan.\n⠀\nBefore you share an AI demo, find the commit, the bill or the paper."
+     }
+    ],
+    "substack_note": [
+     {
+      "label": "Substack Note (attach the GIF)",
+      "text": "27 Claude Code use cases from one viral video. I fact-checked the 6 wildest.\n⠀\n4 were true, 1 had a twist (the \"new\" Maya site was mapped in 2025), and 1 I couldn't find any source for.\n⠀\nThe true ones all had a person pick one narrow job, feed the agent real data, and check the result. That's the part demos skip."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "27 Claude Code use cases (6 fact-checked)"
+     },
+     {
+      "label": "Description",
+      "text": "27 things people built with Claude Code in 2026, from a Steam game in 24 days to a 1994 Jeep smog fix and a free Mac cleaner. I fact-checked the 6 wildest: 4 true, 1 twist, 1 with no source. #ClaudeCode #AIAgents #AIProjects"
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "A white infographic titled \"27 Claude Code use cases.\" The use cases sit in five labeled groups: Hardware hacks, Apps + tools, Science + health, Games + creative, and Home + building. Each row has a number, a bold name and a one-line detail, like \"1994 Jeep smog fix: a $3 Arduino, Claude reads the ECU.\" Six rows carry stamps: four say TRUE, one says TWIST and one says NO SOURCE. A black bar at the bottom sums up the fact-check: 4 true, 1 twist, 1 no source.",
+   "thumb": "assets/thumbs/li-2026-11-17-use-cases.png"
   }
  ],
  "labels": {
