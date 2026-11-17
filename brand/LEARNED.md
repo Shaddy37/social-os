@@ -250,3 +250,10 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - Never italics on any visual. Default font = Inter. Tools carousels use the carousel 04 format with real homepage screenshots.
 
 ## Nov 17 morning (Shadab): periodic table rejected ("not a perfect thing"). Headline must say what the post is in his words ("27 Claude Code use cases"). Use a grouped use-case sheet, not a gimmick structure.
+
+## 2026-11-16 · reels 54-55 (Kinetic repo reels)
+- Owner: "avoid these emojis cards they look bad use real assets". Replace every emoji tile with a crop of the product's own UI (r54 used the Make screen's buttons and Clean room / Deep cards) or a real logo (simple-icons via raw.githubusercontent.com; cdn.simpleicons.org is blocked from Actions).
+- Watermark stays @shadabdoai (owner, Nov 16).
+- Any class with position:relative on an animated .abs element knocks it back into page flow. .abs uses position:absolute!important.
+- Visual repos: run the repo's own tools in the mission (render.mjs --sheet, act.mjs) and animate the real sprite sheets by time. Real, crisp and nothing to fake.
+- README paragraph shots flash too fast in a 1-2 s beat. Crop to the one line and box it, or skip it.

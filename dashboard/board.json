@@ -5960,6 +5960,144 @@
    },
    "alt": "A white infographic titled \"27 Claude Code use cases.\" The use cases sit in five labeled groups: Hardware hacks, Apps + tools, Science + health, Games + creative, and Home + building. Each row has a number, a bold name and a one-line detail, like \"1994 Jeep smog fix: a $3 Arduino, Claude reads the ECU.\" Six rows carry stamps: four say TRUE, one says TWIST and one says NO SOURCE. A black bar at the bottom sums up the fact-check: 4 true, 1 twist, 1 no source.",
    "thumb": "assets/thumbs/li-2026-11-17-use-cases.png"
+  },
+  {
+   "id": "2026-11-16-54-craft-anything-rebuilds-any-site",
+   "type": "reel",
+   "title": "54 Craft Anything rebuilds any site",
+   "made": "2026-11-16",
+   "note": "Kinetic, Puck VO, 42 s. Repo reel: storytold/craft-anything. Post: Tue Nov 17, lunch (post first)",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/6d0edaab-4163-50b6-9735-458ae68b958c/54_craft_anything_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/93997a3e-f00a-51bf-9d96-85ada2d48c96/54_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/03c4e27a-aa6d-5207-b371-72a676b48d09/54_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Craft Anything is a free open source tool that studies any website, app or game, then has AI build your own version.\n⠀\n34,431 GitHub stars in 16 days (repo created Oct 31, 2026).\n⠀\nHow it works:\n1. Study: inspects every page at phone, tablet and desktop width\n2. Build: Claude Code writes a brand new project\n3. Check: compares your build and lists what doesn't match\n4. Ready: open it, play it, or ask for changes\n⠀\nUnder the hood: 320 tools, each one a CLI command and an MCP tool your agent can drive. Pure Rust, MIT or Apache-2.0.\n⠀\nKeep it on Clean room mode. It never reads the original's code, files or page source. Only what a visitor sees.\n⠀\nHeads up: it's early alpha, so expect rough edges.\n⠀\nSave this for the next site you wish you'd built.\n⠀\nRepo: github.com/storytold/craft-anything\nOne AI tool a week in plain English: shadabdoai.substack.com\n⠀\n#OpenSource #ClaudeCode #MCP #AItools #GitHub"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "This Free AI Tool Rebuilds Any Website, App or Game (Craft Anything) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Craft Anything (storytold/craft-anything) studies any website, app or game, then has AI build your own version. 34,431 GitHub stars in its first 16 days.\n⠀\n4 steps: Study (every page at phone, tablet and desktop width), Build (Claude Code writes a new project), Check (lists what doesn't match), Ready (open it, play it, ask for changes).\n⠀\n320 tools, each a CLI command and an MCP tool. Pure Rust, MIT or Apache-2.0. Clean room mode only uses what a visitor sees, never the original's code. Early alpha.\n⠀\nRepo: https://github.com/storytold/craft-anything\nOne AI tool a week in plain English: https://shadabdoai.substack.com\n⠀\n#opensource #claudecode #mcp #aitools #shorts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "This free open source tool studies any website, app or game, then AI builds your own version. Craft Anything: 34,431 GitHub stars in 16 days.\n⠀\nStudy, Build, Check, Ready. 320 tools, each one also an MCP tool. Clean room mode never reads the original's code, only what a visitor sees. Early alpha.\n⠀\nSave this for the next site you wish you'd built.\n⠀\nRepo: github.com/storytold/craft-anything\nNewsletter: shadabdoai.substack.com\n⠀\n#opensource #claudecode #aitools #github #coding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "This free tool studies any website, app or game, then AI builds you your own version.\n⠀\nIt's called Craft Anything. 34,431 GitHub stars in 16 days.\n⠀\nStudy. Build. Check. Ready. Claude Code does the building, and it lists what still doesn't match the original.\n⠀\nKeep it on Clean room mode: it never reads the code, only what a visitor sees. It's early alpha, so expect rough edges.\n⠀\nSave this for the next site you wish you'd built.\n⠀\nRepo: https://github.com/storytold/craft-anything\nNewsletter: https://shadabdoai.substack.com"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Craft Anything: free AI tool that rebuilds any website, app or game"
+     },
+     {
+      "label": "Description",
+      "text": "Craft Anything is an open source tool (34,431 GitHub stars in 16 days) that studies any website, app or game, then has Claude Code build your own version. 4 steps: Study, Build, Check, Ready. 320 tools, each one an MCP tool. Clean room mode only uses what a visitor sees. Pure Rust, MIT or Apache-2.0, early alpha."
+     },
+     {
+      "label": "Link",
+      "text": "https://github.com/storytold/craft-anything"
+     }
+    ]
+   },
+   "alt": "Vertical video on a light grid background. Cards pop in for Website, App and Game, then a gradient card reads Your version. A counter climbs to 34,431 GitHub stars with Oct 31 to Nov 16, 16 days. The storytold craft-anything repo card appears, then the real Make screen with a link typed in and Start pressed. Four step cards: Study, Build, Check, Ready. Phone, tablet and desktop outlines get scanned. A Claude Code window creates new files. The real project page highlights differences, then a finished snake game screen. A counter hits 320 tools and a terminal runs craft-anything-cli mcp next to Claude Code, Copilot CLI, Gemini CLI and opencode. A toggle switches to Clean room, its code is struck out, what a visitor can see is checked. Ends on a browser card reading The site you wish you'd built with a Save this stamp. Watermark @shadabdoai.",
+   "thumb": "assets/thumbs/2026-11-16-54-craft-anything-rebuilds-any-site.jpg",
+   "duration": 42.3,
+   "style": "Kinetic",
+   "due": "2026-11-17"
+  },
+  {
+   "id": "2026-11-16-55-pixelfx-244-effects-made-of-code",
+   "type": "reel",
+   "title": "55 pixelfx 244 effects made of code",
+   "made": "2026-11-16",
+   "note": "Kinetic, Puck VO, 45 s. Repo reel: patch-gg/pixelfx. Post: Tue Nov 17, evening",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/c0fbd8dd-5385-5099-a84c-545a01df08a0/55_pixelfx_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/e04ffb1a-3f1e-5733-903d-a594495be980/55_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/04c4dfc3-18ba-5c5f-b220-f9ac7766f962/55_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "pixelfx is a free, open source library of 244 pixel art effects, and not one of them is an image. Every effect is a small piece of code.\n⠀\nFire, explosions, ice, lightning, magic, weather, UI, pickups, critters. 21 categories.\n⠀\nWhat you can do with it:\n1. Play them live and recolor any effect with one palette\n2. Drop them into a browser game (canvas, Phaser, PixiJS, three.js)\n3. Godot, Unity or GameMaker? node tools/render.mjs exports a sprite sheet + JSON\n4. Every hit is acted out: wind-up, release, a 0.14 s freeze on contact, the target reacts\n⠀\nThe wild part: it ships a Claude Code skill that makes new effects the way a picky pixel artist would. Draft, render, look, refine.\n⠀\nMIT licensed, so you can use it in anything, commercial games included. 7,691 GitHub stars since Oct 30.\n⠀\nEvery effect in this reel was rendered with the repo's own tools.\n⠀\nSave this for the game you keep saying you'll make.\n⠀\nRepo: github.com/patch-gg/pixelfx\nGallery: patch-gg.github.io/pixelfx\nOne AI tool a week in plain English: shadabdoai.substack.com\n⠀\n#PixelArt #GameDev #IndieDev #ClaudeCode #OpenSource"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "244 Free Pixel Art Effects Made of Code (pixelfx + Claude Code) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "pixelfx (patch-gg/pixelfx) is an MIT licensed library of 244 pixel art effects, every one a small piece of code. Play them live, recolor them with a palette, drop them into a browser game, or export sprite sheets for Godot, Unity and GameMaker.\n⠀\nEvery hit is acted out (wind-up, release, freeze on contact, target reaction), and a Claude Code skill makes new effects: draft, render, look, refine. Every effect in this video was rendered with the repo's own tools.\n⠀\nRepo: https://github.com/patch-gg/pixelfx\nGallery: https://patch-gg.github.io/pixelfx/\nOne AI tool a week in plain English: https://shadabdoai.substack.com\n⠀\n#pixelart #gamedev #claudecode #opensource #shorts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "244 free pixel art effects and not one is an image. pixelfx turns fire, explosions, magic and lightning into small pieces of code you can recolor, drop into a browser game, or export as sprite sheets for Godot and Unity.\n⠀\nPlus a Claude Code skill that makes new effects: draft, render, look, refine. MIT licensed.\n⠀\nSave this for the game you keep saying you'll make.\n⠀\nRepo: github.com/patch-gg/pixelfx\n⠀\n#pixelart #gamedev #indiedev #claudecode #opensource"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "244 free pixel art effects, and not one of them is an image.\n⠀\npixelfx makes fire, explosions, magic and lightning out of small pieces of code. Recolor any of them, drop them into a browser game, or export sprite sheets for Godot or Unity. It even ships a Claude Code skill that makes new effects for you.\n⠀\nMIT licensed, so commercial games are fine.\n⠀\nSave this for the game you keep saying you'll make.\n⠀\nRepo: https://github.com/patch-gg/pixelfx\nNewsletter: https://shadabdoai.substack.com"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "pixelfx: 244 free pixel art effects made of code (Godot, Unity, browser games)"
+     },
+     {
+      "label": "Description",
+      "text": "pixelfx is an MIT licensed library of 244 pixel art effects (fire, explosions, ice, lightning, magic, weather, UI, pickups) where every effect is code, not an image. Recolor with a palette, export sprite sheets for Godot or Unity, and make new effects with its Claude Code skill. Free game dev assets for indie devs."
+     },
+     {
+      "label": "Link",
+      "text": "https://github.com/patch-gg/pixelfx"
+     }
+    ]
+   },
+   "alt": "Vertical video on a light grid background. A dark card plays the pixelfx montage of pixel art effects (campfire, skull, waterfall, plasma ball, portal). A campfire.png chip gets struck out and a gradient campfire.js chip appears. A counter climbs to 244 with two sliding rows of category chips and the path src/fx/fire/campfire.js. The real patch-gg/pixelfx GitHub page appears, then four dark tiles play a campfire, a big explosion, a magic circle cast and a lightning strike. The gallery page, a blue torch next to a six-colour palette, a game.js code card with createFx(frostNova) and a frost nova playing in a game tile. Godot and Unity chips, a terminal running node tools/render.mjs ice/frost-nova --sheet, and the real sprite sheet grid. A sword slash act plays in slow motion with labels WIND-UP, LET GO, FREEZE 0.14 s, TARGET TAKES THE HIT. A Claude Code terminal types /plugin install pixelfx@pixelfx, then a spinning coin sits inside a ring of Draft, Render, Look, Refine. A big MIT card, the README license line boxed and a Commercial games: allowed chip. Ends on a pixel SAVE GAME? dialog where a cursor clicks YES and it turns to GAME SAVED. Watermark @shadabdoai.",
+   "thumb": "assets/thumbs/2026-11-16-55-pixelfx-244-effects-made-of-code.jpg",
+   "duration": 44.8,
+   "style": "Kinetic",
+   "due": "2026-11-17"
   }
  ],
  "labels": {

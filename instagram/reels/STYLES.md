@@ -47,3 +47,6 @@ Rules
 
 ## Nov 15 · second builds
 Orbit Dial v2 = r52 Demis Hassabis (age dial, orbit carousel, odometer, nested boards zoom). Paper Halftone v2 = r53 Dartmouth 1956 (flip calendar, sticky-note payoff, rubber stamps, chairs). Library: library/2026-11-15.
+
+## Nov 16 · Kinetic repo reels
+r54 Craft Anything + r55 pixelfx = Kinetic applied to GitHub repos: real app crops as cards, numbered steps, counter heroes, real renders in dark tiles. No emoji cards. Library: library/2026-11-16/.

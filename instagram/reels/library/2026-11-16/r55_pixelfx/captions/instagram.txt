@@ -1,0 +1,23 @@
+pixelfx is a free, open source library of 244 pixel art effects, and not one of them is an image. Every effect is a small piece of code.
+⠀
+Fire, explosions, ice, lightning, magic, weather, UI, pickups, critters. 21 categories.
+⠀
+What you can do with it:
+1. Play them live and recolor any effect with one palette
+2. Drop them into a browser game (canvas, Phaser, PixiJS, three.js)
+3. Godot, Unity or GameMaker? node tools/render.mjs exports a sprite sheet + JSON
+4. Every hit is acted out: wind-up, release, a 0.14 s freeze on contact, the target reacts
+⠀
+The wild part: it ships a Claude Code skill that makes new effects the way a picky pixel artist would. Draft, render, look, refine.
+⠀
+MIT licensed, so you can use it in anything, commercial games included. 7,691 GitHub stars since Oct 30.
+⠀
+Every effect in this reel was rendered with the repo's own tools.
+⠀
+Save this for the game you keep saying you'll make.
+⠀
+Repo: github.com/patch-gg/pixelfx
+Gallery: patch-gg.github.io/pixelfx
+One AI tool a week in plain English: shadabdoai.substack.com
+⠀
+#PixelArt #GameDev #IndieDev #ClaudeCode #OpenSource

@@ -1,0 +1,4 @@
+# r55 pixelfx (Kinetic, 44.8 s)
+Repo: github.com/patch-gg/pixelfx. Facts read Nov 16, 2026 from README + GitHub API: 7,691 stars, 1,008 forks, created Oct 30 2026, MIT (code and effects), 244 effects in 21 categories, render.mjs --sheet exports sprite sheet + Aseprite-style JSON, acts with wind-up / freeze (sword-slash freeze 0.14 s from its JSON), Claude Code skill (/plugin marketplace add patch-gg/pixelfx, /plugin install pixelfx@pixelfx).
+Every effect on screen was rendered by the repo's own tools in mission rv55 (campfire, big-explosion, magic-circle-cast, lightning-strike, blue-palette torch, frost-nova, coin-spin, sword-slash act) plus the README montage GIF (as a 60-frame sheet). Sprites animate by time via background-position, image-rendering: pixelated.
+Voice: Gemini Puck (rv55), 51.68 s tightened to 43.87 s. Build in ORIGINAL voice time with r55_map.json. Bed m_0bf6 (CC0) at -20 dB. Mix config r55.json.

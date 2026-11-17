@@ -1,0 +1,22 @@
+Craft Anything is a free open source tool that studies any website, app or game, then has AI build your own version.
+⠀
+34,431 GitHub stars in 16 days (repo created Oct 31, 2026).
+⠀
+How it works:
+1. Study: inspects every page at phone, tablet and desktop width
+2. Build: Claude Code writes a brand new project
+3. Check: compares your build and lists what doesn't match
+4. Ready: open it, play it, or ask for changes
+⠀
+Under the hood: 320 tools, each one a CLI command and an MCP tool your agent can drive. Pure Rust, MIT or Apache-2.0.
+⠀
+Keep it on Clean room mode. It never reads the original's code, files or page source. Only what a visitor sees.
+⠀
+Heads up: it's early alpha, so expect rough edges.
+⠀
+Save this for the next site you wish you'd built.
+⠀
+Repo: github.com/storytold/craft-anything
+One AI tool a week in plain English: shadabdoai.substack.com
+⠀
+#OpenSource #ClaudeCode #MCP #AItools #GitHub
