@@ -261,3 +261,5 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 ## Nov 17 (Shadab): "why your hooks are always bad". Hook = 8 to 10 words WITH a number. Never mention "a video" or the source in the hook. Line 2 must rehook (a twist, cost or surprise). Body gives the reader something to copy, keeps them to the last line.
 
 ## Nov 17 evening (Shadab): "i am not satisfied with this topic for linkedin". A fact-check of someone else's viral list did not land. LinkedIn topics come from his own builds (rule 2), not other creators' videos, unless he asks.
+
+## Nov 17 evening (Shadab), REPLACES the note above: "linkedin topics comes from anywhere from anywhere no need to focus on myself anymore". Topics can be news, other builders, tools, research or viral demos. Credit the source in C1, never in the hook. And "i am not posting reels to the x anymore": X = LinkedIn rewrite + IG singles + memes/news.
