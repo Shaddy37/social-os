@@ -1,0 +1,36 @@
+# X Radar phone alerts (Nov 17): scans the free sources every hour and pings your phone through ntfy when a new model or hot AI story shows up,
+# with a ready X draft if OPENROUTER_API_KEY is a repo secret. Costs nothing until you set it up:
+#   1. Install the ntfy app (Android / iOS), subscribe to a long random topic name (it works like a password).
+#   2. GitHub repo > Settings > Secrets and variables > Actions > Variables: NTFY_TOPIC = that name.
+#   3. Optional, for drafts in the ping: Secrets: OPENROUTER_API_KEY. Optional variable X_MODEL (default: best free model).
+# The job is skipped (0 minutes used) while NTFY_TOPIC is empty. What it has seen is kept in the Actions cache, never committed.
+name: x-radar
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: x-radar
+  cancel-in-progress: true
+jobs:
+  scan:
+    if: ${{ vars.NTFY_TOPIC != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/cache@v4
+        with:
+          path: dashboard/radar/data
+          key: x-radar-${{ github.run_id }}
+          restore-keys: x-radar-
+      - name: scan and ping
+        env:
+          NTFY_TOPIC: ${{ vars.NTFY_TOPIC }}
+          NTFY_SERVER: ${{ vars.NTFY_SERVER }}
+          X_MODEL: ${{ vars.X_MODEL }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: node dashboard/radar-cli.mjs --print
