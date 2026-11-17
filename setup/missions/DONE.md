@@ -97,3 +97,4 @@ rv56 · 2026-11-16 · logos for r54
 rv57 · 2026-11-17 · reels 54-55 on the board, due Tue Nov 17
 85 · 2026-11-17 · LinkedIn Nov 17 caption: one ask, shorter fold, X tab
 86 · 2026-11-17 · LinkedIn Nov 17 rewrite: new hook + rehook + copy-this tricks
+87 · 2026-11-17 · Nov 17 IG singles on X too (X tabs)
