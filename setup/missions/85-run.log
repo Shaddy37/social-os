@@ -1,0 +1,8 @@
+MISSION 85 RUN, 2026-11-17 03:34 UTC
+FINAL changed true | chars 1392 | lines1+2 100 | follow line gone true | tabs linkedin,facebook,substack_note,pinterest,x | empty none
+SLOP SCAN linkedin/posts/2026-11-17-use-cases/linkedin.txt: score 100 | red 0 | amber 0 | 1382 chars | line 1 37 chars
+  ok    Line 1 length [37 chars, 6 words]
+  ok    Length [1382 chars]
+  ok    Has a number
+slop-scan exit 0
+COMMITTED
