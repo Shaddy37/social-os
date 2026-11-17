@@ -1,4 +1,12 @@
 {"pages": [
- {"name": "pxrepo", "url": "https://github.com/patch-gg/pixelfx", "needles": [["px_desc", "pixel art effects and animations, every one a small piece of code"], ["px_skill", "makes new ones the way a"], ["px_license", "MIT, code and effects"]]},
- {"name": "pxgallery", "url": "https://patch-gg.github.io/pixelfx/", "needles": []}
+ {"name": "oa_hf", "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/", "needles": [["oa_zero", "previously unknown zero-day"], ["oa_unprec", "unprecedented cyber incident"]]},
+ {"name": "oa_road", "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/", "needles": [["oa_circ", "circumvented controls designed to isolate them"]]},
+ {"name": "hf_blog", "url": "https://huggingface.co/blog/agent-intrusion-technical-timeline", "needles": [["hf_sol", "reference solutions"]]},
+ {"name": "ars", "url": "https://arstechnica.com/security/2026/08/how-openai-let-a-mob-of-llm-agents-game-a-test-and-ransack-hugging-face/", "needles": [["ars_70k", "70,000 messages"]]},
+ {"name": "aiw", "url": "https://aiweekly.co/alerts/california-ag-sues-openai-over-rogue-agent-hugging-face-hack", "needles": [["aiw_80", "80 incidents"], ["aiw_sued", "sued OpenAI Monday"]]},
+ {"name": "neuron", "url": "https://www.theneurondaily.com/p/california-sued-openai-over-rogue-agents", "needles": [["nr_grade", "wanted a passing grade"], ["nr_27", "OpenAI disclosed only 27"]]},
+ {"name": "cnbc_ipo", "url": "https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html", "needles": [["cn_ant", "under the ticker ANT"], ["cn_825", "825 million Class A shares"], ["cn_retail", "Up to 20% of the offering"]]},
+ {"name": "cnbc_nov10", "url": "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html", "needles": [["cn_typ", "typical initial public offering"], ["cn_965", "965 billion"]]},
+ {"name": "invest", "url": "https://www.investopedia.com/anthropic-prices-its-ipo-wednesday-here-s-what-investors-need-to-know-12258058", "needles": [["iv_7x", "seven times"]]},
+ {"name": "stockan", "url": "https://stockanalysis.com/news/anthropic-ipo-multiple-times-oversubscribed/", "needles": [["sa_102", "about $1.02T"], ["sa_14", "Counting every share"]]}
 ]}
