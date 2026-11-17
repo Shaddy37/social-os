@@ -1,0 +1,28 @@
+MISSION 84 RUN, 2026-11-17 03:31 UTC
+zip 5120268 bytes
+unzipped
+OK dashboard/files/2026-11-17/li-use-cases.gif 1557059 bytes
+OK dashboard/files/2026-11-17/li-use-cases.mp4 732823 bytes
+OK dashboard/files/2026-11-17/li-use-cases-still.png 262768 bytes
+OK dashboard/assets/thumbs/li-2026-11-17-use-cases.png 142033 bytes
+OK linkedin/posts/2026-11-17-use-cases/linkedin.txt 1524 bytes
+OK linkedin/posts/2026-11-17-use-cases/c1.txt 304 bytes
+OK setup/missions/84/piece84.json 4618 bytes
+OK setup/missions/84/apply84.cjs 2592 bytes
+TEMPLATE li-2026-11-14-one-shot-reel | type linkedin | tabs linkedin,facebook,substack_note,pinterest | files keys ["main","still"]
+FINAL li-2026-11-17-use-cases | type linkedin | due 2026-11-17 | tabs linkedin,facebook,substack_note,pinterest | empty caption tabs: none | gif true | mp4 true | thumb true | post chars 1493
+FINAL board pieces 97
+DUE 2026-11-17 | facebook | fb-2026-11-17-meme-debug-years | Meme: How I debug over the years (2016 / 2021 / 2026) | {"facebook_group":"ready","pinterest":"ready"}
+DUE 2026-11-17 | facebook | fb-2026-11-17-meme-app-vs-code | Meme: My app on the landing page vs my app's actual code | {"facebook_group":"ready","pinterest":"ready"}
+DUE 2026-11-17 | single | ig-2026-11-17-ai-toolbox | Single: What's actually in my AI toolbox | {"instagram":"ready","facebook":"ready","pinterest":"ready"}
+DUE 2026-11-17 | single | ig-2026-11-17-vibe-starter | Single: The vibe coder starter pack | {"instagram":"ready","facebook":"ready","pinterest":"ready"}
+DUE 2026-11-17 | carousel | ig-2026-11-17-carousel-ship-solo-2 | Carousel: 5 more tools I use to ship apps solo | {"instagram":"ready","tiktok":"ready","pinterest":"ready"}
+DUE 2026-11-17 | linkedin | li-2026-11-17-use-cases | LinkedIn: 27 Claude Code use cases (6 fact-checked) | {"linkedin":"ready","facebook":"ready","substack_note":"ready","pinterest":"ready"}
+SLOP SCAN linkedin/posts/2026-11-17-use-cases/linkedin.txt: score 80 | red 1 | amber 1 | 1482 chars | line 1 37 chars
+  RED   More than one ask [2 asks] : One ask per post: save OR repost OR one real question
+  AMBER Lines 1 + 2 run past the mobile fold [165 chars] : Keep both under ~140 characters
+  ok    Line 1 length [37 chars, 6 words]
+  ok    Length [1482 chars]
+  ok    Has a number
+slop-scan exit 1
+COMMITTED
