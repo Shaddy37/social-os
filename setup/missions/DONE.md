@@ -101,3 +101,4 @@ rv57 · 2026-11-17 · reels 54-55 on the board, due Tue Nov 17
 88 · 2026-11-17 · Nov 17 LinkedIn skipped (topic swap tomorrow)
 89 · 2026-11-17 · rules: LinkedIn topics from anywhere, 8-10 word hooks with a number, no reels on X
 90 · 2026-11-17 · Nov 17 FB memes on X too (X tabs)
+rv58 · 2026-11-17 · VO reels 56-57 + sources

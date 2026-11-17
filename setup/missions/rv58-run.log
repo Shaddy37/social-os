@@ -1,0 +1,77 @@
+MISSION rv58 RUN, 2026-11-17 14:17 UTC
+VOICE OK r56_openai_escape gemini-3.8-flash-tts 2169628 bytes
+VOICE OK r57_anthropic_ipo gemini-3.8-flash-tts 2261788 bytes
+MISS logo openai
+GOT logo huggingface
+GOT logo anthropic
+GOT logo claude
+GOT logo jfrog
+MISS logo nasdaq
+GOT avatar openai
+GOT avatar huggingface
+GOT avatar anthropics
+IMG bonta https://upload.wikimedia.org/wikipedia/commons/2/22/Rob_Bonta_official_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+GOT photo bonta 2794893
+total 7144
+drwxr-xr-x  2 runner runner    4096 Nov 17 14:18 .
+drwxrwxrwt 13 root   root      4096 Nov 17 14:17 ..
+-rw-r--r--  1 runner runner    6538 Nov 17 14:18 av_anthropics.png
+-rw-r--r--  1 runner runner   38765 Nov 17 14:18 av_huggingface.png
+-rw-r--r--  1 runner runner    4174 Nov 17 14:18 av_openai.png
+-rw-r--r--  1 runner runner     281 Nov 17 14:18 logo_anthropic.svg
+-rw-r--r--  1 runner runner    1921 Nov 17 14:18 logo_claude.svg
+-rw-r--r--  1 runner runner    3027 Nov 17 14:18 logo_huggingface.svg
+-rw-r--r--  1 runner runner    3989 Nov 17 14:18 logo_jfrog.svg
+-rw-r--r--  1 runner runner 2794893 Nov 17 14:18 photo_bonta.org&utm_campaign=api&utm_content=thumbnail_unscaled
+-rw-r--r--  1 runner runner 2169628 Nov 17 14:17 r56_openai_escape_vo.wav
+-rw-r--r--  1 runner runner 2261788 Nov 17 14:18 r57_anthropic_ipo_vo.wav
+SHOT oa_hf-top
+MISS oa_zero locator.scrollIntoViewIfNeeded: Timeout 8000ms exceeded.
+MISS oa_unprec locator.scrollIntoViewIfNeeded: Timeout 8000ms exceeded.
+SHOT oa_road-top
+MISS oa_circ locator.scrollIntoViewIfNeeded: Timeout 8000ms exceeded.
+SHOT hf_blog-top
+SHOT hf_sol | The agent was running an internal OpenAI cyber-capability evaluation based on the ExploitGym benchmark, which tasks an AI agent with finding and exploiting soft
+GOTO FAIL https://arstechnica.com/security/2026/08/how-openai-let-a-mob-of-llm-agents-game-a-test-and-ransack-hugging-face/ page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://arstechnica.com/security/2026/08/how-openai-let-a-mob-of-llm-agents-game-a-test-and-ransack-hugging-face/", waiting until "networkidle"
+
+SHOT aiw-top
+SHOT aiw_80 | OpenAI disclosed 80 incidents involving loss of control and access to third-party networks and websites during testing, per the complaint.
+SHOT aiw_sued | California AG Rob Bonta sued OpenAI Monday in San Francisco Superior Court, alleging unfair competition and public nuisance over rogue AI agent incidents.
+SHOT neuron-top
+MISS nr_grade locator.scrollIntoViewIfNeeded: Timeout 8000ms exceeded.
+MISS nr_27 locator.scrollIntoViewIfNeeded: Timeout 8000ms exceeded.
+GOTO FAIL https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html", waiting until "networkidle"
+
+GOTO FAIL https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html", waiting until "networkidle"
+
+SHOT invest-top
+MISS iv_7x locator.scrollIntoViewIfNeeded: Timeout 8000ms exceeded.
+SHOT stockan-top
+MISS sa_102 locator.scrollIntoViewIfNeeded: Timeout 8000ms exceeded.
+MISS sa_14 locator.scrollIntoViewIfNeeded: Timeout 8000ms exceeded.
+UPLOADED aiw-top.png
+UPLOADED aiw_80.png
+UPLOADED aiw_sued.png
+UPLOADED av_anthropics.png
+UPLOADED av_huggingface.png
+UPLOADED av_openai.png
+UPLOADED hf_blog-top.png
+UPLOADED hf_sol.png
+UPLOADED invest-top.png
+UPLOADED logo_anthropic.svg
+UPLOADED logo_claude.svg
+UPLOADED logo_huggingface.svg
+UPLOADED logo_jfrog.svg
+UPLOADED neuron-top.png
+UPLOADED oa_hf-top.png
+UPLOADED oa_road-top.png
+UPLOADED photo_bonta.org&utm_campaign=api&utm_content=thumbnail_unscaled
+UPLOADED r56_openai_escape_vo.wav
+UPLOADED r57_anthropic_ipo_vo.wav
+UPLOADED stockan-top.png
