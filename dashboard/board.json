@@ -5621,10 +5621,13 @@
     "main": "files/2026-11-17/fb-meme-debug-years.png"
    },
    "status": {
-    "facebook_group": "ready",
-    "pinterest": "ready"
+    "facebook_group": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-17T18:45",
+    "pinterest": "2026-11-17T18:46"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -5648,7 +5651,8 @@
     ]
    },
    "alt": "Cartoon meme titled How I Debug Over the Years. 2016: a developer stares at a screen full of tabs with a Stack Overflow page taped to the wall. 2021: he talks to a yellow rubber duck. 2026: he relaxes with tea while three laptops showing AI app logos argue in speech bubbles, and the rubber duck sits on a beach chair in sunglasses.",
-   "thumb": "assets/thumbs/fb-2026-11-17-meme-debug-years.png"
+   "thumb": "assets/thumbs/fb-2026-11-17-meme-debug-years.png",
+   "skipped": {}
   },
   {
    "id": "fb-2026-11-17-meme-app-vs-code",
@@ -5664,10 +5668,11 @@
    },
    "status": {
     "facebook_group": "posted",
-    "pinterest": "ready"
+    "pinterest": "posted"
    },
    "posted": {
-    "facebook_group": "2026-11-17T08:33"
+    "facebook_group": "2026-11-17T08:33",
+    "pinterest": "2026-11-17T18:44"
    },
    "copy": {
     "facebook_group": [
@@ -6033,13 +6038,19 @@
     "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/03c4e27a-aa6d-5207-b371-72a676b48d09/54_pin.jpg?view=open"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "youtube": "2026-11-17T08:58",
+    "tiktok": "2026-11-17T08:58",
+    "facebook": "2026-11-17T09:00",
+    "instagram": "2026-11-17T18:51",
+    "pinterest": "2026-11-17T18:51"
+   },
    "copy": {
     "instagram": [
      {
@@ -6088,7 +6099,8 @@
    "thumb": "assets/thumbs/2026-11-16-54-craft-anything-rebuilds-any-site.jpg",
    "duration": 42.3,
    "style": "Kinetic",
-   "due": "2026-11-17"
+   "due": "2026-11-17",
+   "skipped": {}
   },
   {
    "id": "2026-11-16-55-pixelfx-244-effects-made-of-code",
@@ -6102,13 +6114,19 @@
     "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/04c4dfc3-18ba-5c5f-b220-f9ac7766f962/55_pin.jpg?view=open"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-17T08:49",
+    "facebook": "2026-11-17T08:51",
+    "pinterest": "2026-11-17T08:51",
+    "youtube": "2026-11-17T08:54",
+    "tiktok": "2026-11-17T08:55"
+   },
    "copy": {
     "instagram": [
      {
@@ -6157,7 +6175,8 @@
    "thumb": "assets/thumbs/2026-11-16-55-pixelfx-244-effects-made-of-code.jpg",
    "duration": 44.8,
    "style": "Kinetic",
-   "due": "2026-11-17"
+   "due": "2026-11-17",
+   "skipped": {}
   }
  ],
  "labels": {
