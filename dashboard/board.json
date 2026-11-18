@@ -5789,8 +5789,7 @@
    "status": {
     "instagram": "ready",
     "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
+    "pinterest": "ready"
    },
    "posted": {},
    "copy": {
@@ -5818,16 +5817,6 @@
      {
       "label": "Link",
       "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "X post 23:00 PKT (attach the PNG)",
-      "text": "47 app ideas, 14 domains, 0 apps live. Sound familiar?\n⠀\nThe vibe coder starter pack:\n→ iced coffee for every meal\n→ blue-light glasses for the aesthetic\n→ a USB-C hub where 1 of 9 ports works\n→ an app that only lives on localhost:3000\n⠀\nLaunching next week. Again."
-     },
-     {
-      "label": "Reply 1 (right after)",
-      "text": "I write about actually shipping with AI agents, free: https://shadabdoai.substack.com"
      }
     ]
    },
@@ -6265,6 +6254,177 @@
    "alt": "Infographic with the Grok Bot logo, titled 630 ready-made Grok Bots, $26,128 if you bought them. Stats: 20 GitHub repos, 630 ready bots, 82 skills, $0 to copy any of them. Note: marketplace price $39 a bot and $19 a skill, Grok Bot plan not included. A grid of 20 numbered repo cards in five colour groups (teams and templates, crews, life admin, inbox and growth, control room), each with an app icon (Grok, Gmail, X, Chrome, Claude and Codex where they apply), the repo name, what it does, the GitHub owner and a tag. Three cards are marked asks first. Bottom bar: Start with 2, not 20. One team template and one bot that saves you an hour today.",
    "thumb": "assets/thumbs/li-2026-11-18-grok-bots.png",
    "notes": "HOOK OPTIONS (swap lines 1 and 2 of the post if you like another one)\n1. Paid marketplaces charge $39 per bot. GitHub charges $0.\n   20 repos now ship 630 Grok Bots. I'd install only 2.   <- in the post now\n2. 20 GitHub repos just made 630 Grok Bots free.\n   That's $26,128 at marketplace prices. I'd install 2.\n3. I'd skip 628 of these 630 free Grok Bots.\n   Start with 2. The trick is picking which 2.\n4. 630 Grok Bots, 82 skills, $0. Only 3 ask first.\n   That's the one thing I check before I install any bot.\n5. $26,128 worth of Grok Bots, free on GitHub today.\n   Marketplaces still charge $39 a bot and $19 a skill."
+  },
+  {
+   "id": "ig-2026-11-18-bot-manager",
+   "type": "single",
+   "title": "Single: installed 20 AI agents, now they need a manager (UI-card grid)",
+   "made": "2026-11-18",
+   "due": "2026-11-18",
+   "note": "White UI-card grid in the weekend-saas gold format (3/2/3 cards, plain caption under each), Inter headline, no italics. Wed Nov 18 2nd single.",
+   "format": "image",
+   "style": "White single (SINGLES-STYLE)",
+   "files": {
+    "main": "files/2026-11-18/ig-bot-manager.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Installed 20 AI agents. Now they need a manager.\n⠀\nDay 1: 340 cold emails, 0 replies\nTuesday: 97% of the weekly usage gone\n14 bots replied to the same email\nOne bot hired 3 more bots\nStandup: 21 guests, 1 human\nTime saved: 1 hour. Time managing: 9.\n⠀\nStart with 2 bots, not 20. Give each one a real job and keep the ones that finish it.\n⠀\nTag the friend who just installed 20.\n⠀\n#aiagents #grok #claudecode #aitools #productivity"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Installed 20 AI agents. Now they need a manager.\n⠀\nTime saved by bots: 1 hour. Time managing bots: 9 hours.\n⠀\nWho else is the manager of a robot team now?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Installed 20 AI agents, now they need a manager (funny AI meme)"
+     },
+     {
+      "label": "Description",
+      "text": "Funny AI agents meme in UI cards: a Slack bot sends 340 cold emails, a Gmail approve-send prompt to your landlord, 97% weekly usage by Tuesday, 14 bots replying to one email, a bot hiring 3 more bots, a standup with 21 guests and 1 human, and net -8 hours. Tip: start with 2 bots, not 20. Grok Bot, Claude Code and AI automation humor."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "White graphic titled installed 20 AI agents, now they need a manager. Eight UI cards with captions: a Slack message from Grok Bot 4 that sent 340 cold emails with 0 replies (Day 1 productivity); a Gmail approve-this-send prompt to your landlord drafted by Grok Bot 7 (Why ask first exists); a weekly usage meter at 97% on Tuesday (Usage, by Tuesday); a Claude Code terminal asking why 14 bots replied to one email, answer: yours (Debugging the team); an iPhone notification from Grok Bot 12 saying its task was making 3 new bots (The bots are hiring); a calendar standup with 21 guests and 1 human (Standup, 45 minutes); an org chart of 20 bots with 2 doing real work (My new org chart); a time card, 1 hour saved, 9 hours managing, net minus 8 hours (The real ROI). Footer: start with 2 bots, not 20.",
+   "thumb": "assets/thumbs/ig-2026-11-18-bot-manager.png"
+  },
+  {
+   "id": "x-2026-11-18-bot-manager",
+   "type": "x",
+   "title": "X: installed 20 AI agents, now they need a manager (image)",
+   "made": "2026-11-18",
+   "due": "2026-11-18",
+   "note": "X post 20:00 PKT. Plain image or text, no links in the main post, replies straight after.",
+   "format": "image",
+   "files": {
+    "main": "files/2026-11-18/ig-bot-manager.png"
+   },
+   "status": {
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "x": [
+     {
+      "label": "Main post · 20:00",
+      "text": "Installed 20 AI agents. Now they need a manager.\n⠀\nTime saved by bots: 1 hour\nTime managing bots: 9 hours\n⠀\nStart with 2, not 20."
+     },
+     {
+      "label": "Reply 1",
+      "text": "The setting that saves you: make every bot ask before it sends, buys or posts."
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/ig-2026-11-18-bot-manager.png"
+  },
+  {
+   "id": "x-2026-11-18-same-price",
+   "type": "x",
+   "title": "X: Same $40 price tag, 20x different bill (GPT-6.2 Astra vs Claude Fable 5.2)",
+   "made": "2026-11-18",
+   "due": "2026-11-18",
+   "note": "X post 21:30 PKT. Plain image or text, no links in the main post, replies straight after.",
+   "format": "text",
+   "files": {},
+   "status": {
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "x": [
+     {
+      "label": "Main post · 21:30",
+      "text": "Same $40 price tag. One model costs 20x more per task.\n⠀\nGPT-6.2 Astra and Claude Fable 5.2: both $8 in, $40 out per 1M tokens.\n⠀\nOpenAI says Astra finishes its Agents' Last Exam tasks at 5% of Fable's cost.\n⠀\nPrice per token is the sticker. Tokens per task is the bill."
+     },
+     {
+      "label": "Reply 1",
+      "text": "The catch: it's OpenAI's own test, and 9 Fable tasks that used a fallback were left out. Run 5 of your own tasks on both before you switch."
+     },
+     {
+      "label": "Reply 2",
+      "text": "Source, prices and the caching tip ($8 down to $0.40 cached input): https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+     }
+    ]
+   },
+   "alt": ""
+  },
+  {
+   "id": "x-2026-11-18-vibe-starter",
+   "type": "x",
+   "title": "X: the vibe coder starter pack (image)",
+   "made": "2026-11-18",
+   "due": "2026-11-18",
+   "note": "X post 23:00 PKT. Plain image or text, no links in the main post, replies straight after. Same image as ig-2026-11-17-vibe-starter.",
+   "format": "image",
+   "files": {
+    "main": "files/2026-11-17/ig-vibe-starter.png"
+   },
+   "status": {
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "x": [
+     {
+      "label": "Main post · 23:00",
+      "text": "47 app ideas, 14 domains, 0 apps live. Sound familiar?\n⠀\nThe vibe coder starter pack:\n→ iced coffee for every meal\n→ blue-light glasses for the aesthetic\n→ a USB-C hub where 1 of 9 ports works\n→ an app that only lives on localhost:3000\n⠀\nLaunching next week. Again."
+     },
+     {
+      "label": "Reply 1",
+      "text": "The only fix I know: put the smallest version on a real URL this week. localhost doesn't count."
+     }
+    ]
+   },
+   "alt": "Starter pack collage on white titled the vibe coder starter pack: iced coffee (breakfast, lunch, dinner), Notes app with 47 app ideas (0 started), blue-light glasses (for the aesthetic), a domains card with 14 domains on auto-renew (0 apps on them), the creator's face (CEO, intern and QA), a dying succulent (last watered at launch), a tangled USB-C hub (9 ports, 1 works), a terminal running npm run dev on localhost:3000 (the only place it's live). Bottom line: launching next week. (again)",
+   "thumb": "assets/thumbs/ig-2026-11-17-vibe-starter.png"
+  },
+  {
+   "id": "ss-2026-11-18-grok-bots",
+   "type": "substack",
+   "title": "Substack: 630 free Grok Bots, the 20 GitHub repos worth opening first",
+   "made": "2026-11-18",
+   "due": "2026-11-18",
+   "note": "Publish BEFORE the LinkedIn post (12:00), then paste its link into LinkedIn C1 and the X reply. Image: the LinkedIn repo sheet works as the in-article map.",
+   "format": "article",
+   "words": 1166,
+   "files": {
+    "main": "files/2026-11-18/li-grok-bots.png"
+   },
+   "status": {
+    "substack": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "substack": [
+     {
+      "label": "Title + subtitle",
+      "text": "TITLE:\n630 free Grok Bots: the 20 GitHub repos worth opening first\nSUBTITLE:\nEvery repo, what it does, the 3 that ask before they act, and the 2 I'd install on day one."
+     },
+     {
+      "label": "Article",
+      "text": "Paid bot marketplaces charge $39 for a bot and $19 for a skill. Twenty open GitHub repos now ship 630 Grok Bots and 82 skills for $0. At marketplace prices that's $26,128 of bots.\n\nYou don't need 630. You need 2. This post gives you all 20 repos with links, sorted by the job they do, plus the one check I'd run before any bot touches your inbox, your card or your money.\n\nQuick honesty note before the list: I haven't run all 20. I opened the repos, checked they're real, and read what each one says it does. Treat this as a map, not a review.\n\nSubscribe if you want one note like this every few days on how I really use AI. It's free.\n\n## First, what Grok Bot is\n\nGrok Bot is SpaceXAI's team of always-on agents. Version 1.0 shipped last week. Each bot gets its own computer, signs into the tools you connect, and keeps working 24/7. It works inside tools like Slack, and it needs a paid plan, so Grok Bot itself is not free. The bots and skills in these repos are.\n\nA \"bot\" here is a ready-made role: a name, a job, instructions and the tools it may use. A \"skill\" is a smaller ability you add to a bot, like triaging email or checking a claim. These repos let you copy a role in instead of writing one from scratch. Open the README of any repo first: each one explains how its bots or skills get added.\n\n## The 20 repos, sorted by job\n\n### Teams and templates (start here)\n\n**01. awesome-grok-bot (Anil-matcha)**: 182 ready bots for sales, marketing, ops and your personal life. The biggest general list.\nhttps://github.com/Anil-matcha/awesome-grok-bot\n\n**02. awesome-grok-bot (majiayu000)**: 268 live shared bots you can add in one click. Good for browsing what other people actually run.\nhttps://github.com/majiayu000/awesome-grok-bot\n\n**03. awesome-grokbot (mergisi)**: 56 copy-paste bot profiles and 3 starter teams. Smaller, easier to read in one sitting.\nhttps://github.com/mergisi/awesome-grokbot\n\n**04. grok-bot-templates (cobusgreyling)**: 49 bots, 10 teams and 47 skills. It says every stable one scores 100/100 on its Bot Ready check. If you only open one repo, open this one.\nhttps://github.com/cobusgreyling/grok-bot-templates\n\n**05. agent-org-chart (serenakeyitan)**: 11 ready org charts with 58 roles, for founders, sales, support and even a game studio. Useful for seeing how roles split before you build a team.\nhttps://github.com/serenakeyitan/agent-org-chart\n\n### Crews that do one job together\n\n**06. grokbot-outreach-agent-team (novusordos666)**: 5 bots that find leads, qualify them, write the message and book the call.\nhttps://github.com/novusordos666/grokbot-outreach-agent-team\n\n**07. hypergrok-trading-desk (galleonlabs)**: a 7-bot trading desk where you approve every trade by ticket. Asks first.\nhttps://github.com/galleonlabs/hypergrok-trading-desk\n\n**08. grok-bot-second-brain (mKay00)**: 5 bots that capture, sort and remember everything in one vault.\nhttps://github.com/mKay00/grok-bot-second-brain\n\n### Life admin\n\n**09. unlist (shawnyeager)**: your bot pulls you off Spokeo, Whitepages and 6 more people-search sites.\nhttps://github.com/shawnyeager/unlist\n\n**10. PhoneZero (function1st)**: books a restaurant table by phone when there's no online booking.\nhttps://github.com/function1st/PhoneZero\n\n**11. grok-bot-shopping (steve228uk)**: tests discount codes on a Shopify cart before you pay.\nhttps://github.com/steve228uk/grok-bot-shopping\n\n**12. grokbot-imessage-skill (jeffhuber)**: triages your iMessages and drafts replies. Nothing sends without your click. Asks first.\nhttps://github.com/jeffhuber/grokbot-imessage-skill\n\n### Inbox and growth\n\n**13. grok-bot-super (AgentMindCloud)**: 8 skills for email triage, follow-ups, standups, weekly reviews and X threads.\nhttps://github.com/AgentMindCloud/grok-bot-super\n\n**14. grokbot-x (YannisKiefer)**: finds posts with 20x more views than followers, drafts yours and learns every night.\nhttps://github.com/YannisKiefer/grokbot-x\n\n**15. permission-slip for Gmail (supersuit-tech)**: your bot reads mail freely, but every send waits for your ok. Asks first.\nhttps://github.com/supersuit-tech/permission-slip-grokbot-skill-gmail\n\n**16. grok-bot-skills (ofershap)**: 18 skills, including short answers, claim checks and root-cause debugging.\nhttps://github.com/ofershap/grok-bot-skills\n\n### Control room\n\n**17. foreman (Archive228)**: a board for your bot crew. It flags stalled work and checks every \"done\".\nhttps://github.com/Archive228/foreman\n\n**18. grok-bot-gateway (dimpurr)**: Claude Code and Codex send tasks to your Grok Bots through one webhook. Handy if you already code with agents.\nhttps://github.com/dimpurr/grok-bot-gateway\n\n**19. grokbot-queue (ShuhangGe)**: run tasks on 4 to 8 bots at once from your terminal.\nhttps://github.com/ShuhangGe/grokbot-queue\n\n**20. OpenGrokBot (wolfqing)**: a self-hosted Grok Bot. Any model, and every bot gets its own browser.\nhttps://github.com/wolfqing/OpenGrokBot\n\nIf this list saved you an hour of searching, share it with one friend who's about to install 20 bots this weekend.\n\n## The one check before any bot goes in\n\nAsk one question: what can this bot send, buy or trade without me?\n\nA bot with its own computer and your logins can do real things. That's the point, and it's also the risk. Three repos on this list build the brake in:\n\n- **07 hypergrok-trading-desk**: no trade happens until you approve the ticket.\n- **12 grokbot-imessage-skill**: it drafts, you click send.\n- **15 permission-slip for Gmail**: reading is free, every send waits for your ok.\n\nUse those as your bar. If a bot can email, pay or post on its own, read its instructions line by line first, and start it on a test account.\n\nThree more quick checks before you trust any community repo:\n\n1. **Last commit.** A repo nobody touched in months may not match how Grok Bot works today.\n2. **License.** Make sure you're allowed to use it the way you plan to.\n3. **What it connects to.** Only give a bot the tools its job needs. An outreach bot doesn't need your bank.\n\n## The 2 I'd install first\n\nStart with 2, not 20. Every extra bot eats into the same usage, and most of them will sit idle.\n\n**Bot 1: one team template.** I'd take a team from 04 grok-bot-templates. It's the most complete repo here and it gives you a shape to copy: which roles exist, how they hand work to each other, what each one is allowed to touch.\n\n**Bot 2: one bot that saves you an hour today.** Pick the job that eats your time. For most people that's email, so I'd start with 15 permission-slip for Gmail. It reads everything, drafts replies, and still waits for you before anything leaves.\n\nThen give each one a single real task this week. Keep the ones that finish it. Delete the rest. Next week, add one more.\n\n## Quick answers\n\n**Are these bots official?** No. They're community repos on GitHub. SpaceXAI ships Grok Bot itself; these are roles and skills people built for it.\n\n**Is Grok Bot free?** No, it needs a paid plan. The repos are free.\n\n**Where did $26,128 come from?** 630 bots at $39 plus 82 skills at $19, the prices paid marketplaces charge. It's what the list would cost you there, not a price anyone pays.\n\n**Which repo is best for beginners?** 03 awesome-grokbot is the easiest to read in one sitting. 04 grok-bot-templates is the best to copy from.\n\n## Your turn\n\nWhich one job would you give your first bot? Reply or leave a comment. I read every one, and the best answers shape my next note.\n\nSubscribe so the next one lands in your inbox: I'm breaking down how I really use AI, three free notes a week.\n\nP.S. If you know someone still running one bot for everything, restack this so they see it.\n\nMuhammad Shadab Shams\n"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/li-2026-11-18-grok-bots.png"
   }
  ],
  "labels": {
