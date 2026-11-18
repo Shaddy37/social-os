@@ -1,7 +1,8 @@
-MISSION rv61 RUN, 2026-11-18 07:16 UTC
-try 1: sha eb9e4f8df789182af601263a0abaabd4c638b8ef39821cad2d84948752bffbcd
-try 2: sha eb9e4f8df789182af601263a0abaabd4c638b8ef39821cad2d84948752bffbcd
-try 3: sha eb9e4f8df789182af601263a0abaabd4c638b8ef39821cad2d84948752bffbcd
-try 4: sha eb9e4f8df789182af601263a0abaabd4c638b8ef39821cad2d84948752bffbcd
-try 5: sha eb9e4f8df789182af601263a0abaabd4c638b8ef39821cad2d84948752bffbcd
+MISSION rv61 RUN (retry), 2026-11-18 07:19 UTC
+try 1: 274482 bytes, HTML document, ASCII text, with very long lines (65536), wit
+try 2: 274482 bytes, HTML document, ASCII text, with very long lines (65536), wit
+try 3: 274482 bytes, HTML document, ASCII text, with very long lines (65536), wit
+try 4: 274482 bytes, HTML document, ASCII text, with very long lines (65536), wit
+try 5: 274482 bytes, HTML document, ASCII text, with very long lines (65536), wit
 ZIP FAILED, nothing installed
+<!doctype html><html dir="ltr" lang="en-US"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self' https://app-cdn.clickup.com; base-uri 'self' https://app-cdn.clickup.com; script-src 'self' blob: 'wasm-unsafe-eval' https://apis.google.com https://accounts
