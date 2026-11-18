@@ -49,7 +49,7 @@ const closed = (p, k) => p.status[k] === 'posted' || p.status[k] === 'skipped';
 const allPosted = p => plats(p).length && plats(p).every(k => closed(p, k));
 const dueOf = p => p.due || p.made; // the day a piece is planned for (moves when you reschedule a missed post)
 const piece = id => B.pieces.find(p => p.id === id);
-const thumbOf = p => p.thumb || (p.slides || [])[0] || '';
+const thumbOf = p => p.thumb || (Array.isArray(p.slides) ? p.slides : [])[0] || '';
 const firstLine = p => { const c = Object.values(p.copy || {})[0]; return c ? clean(c[0].text).split('\n').find(l => l.trim()) || '' : ''; };
 
 /* ---------- chips ---------- */
@@ -275,7 +275,7 @@ function openPiece(id, pl) {
   const p = piece(id); if (!p) return; cur = id;
   const ps = plats(p); curPl = pl && ps.includes(pl) ? pl : (ps.find(k => p.status[k] !== 'posted') || ps[0]);
   const list = visibleList(), idx = list.findIndex(x => x.id === id);
-  const files = Object.entries(p.files || {}).map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${fileIcon(k, u)} ${fileLabel(k, u)}</a>`).join('') + (p.slide_files ? p.slide_files.map((u, i) => `<a href="${u}" target="_blank">🖼 Slide ${i + 1} (full size)</a>`).join('') : '');
+  const files = Object.entries(p.files || {}).flatMap(([k, u]) => Array.isArray(u) ? u.map((x, i) => [k === 'slides' ? 'Slide ' + (i + 1) : k, String(x)]) : [[k, String(u ?? '')]]).map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${fileIcon(k, u)} ${fileLabel(k, u)}</a>`).join('') + (p.slide_files ? p.slide_files.map((u, i) => `<a href="${u}" target="_blank">🖼 Slide ${i + 1} (full size)</a>`).join('') : '');
   $('#drawer').innerHTML = `
    <div class="dhead"><div><div class="m">${TYPES[p.type]} · made ${nice(p.made)}${p.format ? ' · ' + esc(p.format) : ''}${p.duration ? ' · ' + p.duration + ' s' : ''}${p.style ? ' · ' + esc(p.style) : ''}</div><h3>${esc(p.title)}</h3></div>
     <div class="x"><button class="btn" id="pprev" ${idx <= 0 ? 'disabled' : ''}>‹ Prev</button><button class="btn" id="pnext" ${idx < 0 || idx >= list.length - 1 ? 'disabled' : ''}>Next ›</button><button class="btn" id="pall">All posted</button><button class="btn" id="pclose">Close ✕</button></div></div>
@@ -292,7 +292,7 @@ function openPiece(id, pl) {
   $('#pall').onclick = () => { ps.forEach(k => { if (p.status[k] !== 'posted') { p.status[k] = 'posted'; (p.posted = p.posted || {})[k] = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 16); } }); save('Every platform marked posted'); render(); openPiece(id, curPl); };
   $$('#drawer [data-st]').forEach(b => b.onclick = () => cycle(id, curPl, b.dataset.st));
   $$('#drawer .more').forEach(m => m.onclick = () => { m.parentElement.querySelector('.rest').style.display = 'inline'; m.remove(); });
-  let si = 0; const sl = p.slides || []; const img = $('#drawer #slide');
+  let si = 0; const sl = (Array.isArray(p.slides) ? p.slides : []); const img = $('#drawer #slide');
   const upd = () => { img.src = sl[si]; $$('#drawer .dotsr i').forEach((d, j) => d.classList.toggle('on', j === si)); };
   $('#drawer #sprev') && ($('#drawer #sprev').onclick = () => { si = (si - 1 + sl.length) % sl.length; upd(); });
   $('#drawer #snext') && ($('#drawer #snext').onclick = () => { si = (si + 1) % sl.length; upd(); });
@@ -335,7 +335,7 @@ function mock(p, pl) {
   const img = media(p, pl);
   if (p.type === 'reel' && ['instagram', 'tiktok', 'youtube', 'facebook'].includes(pl)) return phone(p, pl);
   if (pl === 'instagram' || pl === 'tiktok') {
-    const sl = p.slides || [];
+    const sl = (Array.isArray(p.slides) ? p.slides : []);
     return `<div class="mock ig"><div class="row hd"><img class="av" src="${AV}"><div><b>shadabdoai</b><div style="font-size:12px;color:#737373">${pl === 'tiktok' ? 'TikTok photo mode' : 'Original'}</div></div><span style="margin-left:auto">•••</span></div>
      <div style="position:relative">${sl.length ? `<img class="media" id="slide" src="${sl[0]}"><button class="carnav" id="sprev" style="left:8px">‹</button><button class="carnav" id="snext" style="right:8px">›</button>` : `<img class="media" src="${img}">`}</div>
      ${sl.length ? `<div class="dotsr">${sl.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>` : ''}

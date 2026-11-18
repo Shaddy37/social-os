@@ -1,0 +1,49 @@
+{
+ "linkedin": [
+  {
+   "label": "Post (12:00 to 1:00 PM, attach the PNG)",
+   "text": "630 free Grok Bots on GitHub. Marketplaces charge $39 each.\n⠀\nThat's $26,128 of bots. I'd install 2 of them.\n⠀\nGrok Bot is SpaceXAI's team of always-on agents. Each bot gets its own computer, signs into your tools and keeps working 24/7. Version 1.0 shipped last week.\n⠀\nPaid marketplaces sell a bot for $39 and a skill for $19. 20 open GitHub repos now ship 630 bots and 82 skills for $0. You copy a bot profile in instead of writing one from scratch.\n⠀\nThe 5 I'd open first, one per job:\n⠀\n→ Teams: grok-bot-templates. 49 bots, 10 teams and 47 skills in one repo.\n→ Crews: grokbot-outreach-agent-team. 5 bots find leads, qualify them, write the message and book the call.\n→ Life admin: unlist. Your bot pulls you off Spokeo, Whitepages and 6 more people-search sites.\n→ Inbox: permission-slip for Gmail. The bot reads your mail freely, but every send waits for your ok.\n→ Control room: foreman. A board for your bot crew that flags stalled work and checks every \"done\".\n⠀\nBefore you paste any bot in, check one thing: what can it send, buy or trade without you? The best repos on this list ask first. The trading desk one makes you approve every trade by ticket.\n⠀\nThen start with 2, not 20. One team template and one bot that saves you an hour today. Give each one a real task this week. Keep the ones that finish it and delete the rest. Every extra bot eats into the same usage.\n⠀\nAll 20 repos, with links and what each one does, are in my Substack. It's in the first comment.\n⠀\nSave this for the day you set up your first bot crew.\n⠀\n#GrokBot #AIAgents"
+  },
+  {
+   "label": "C1 (within 60 s, paste the Substack link first)",
+   "text": "All 20 Grok Bot repos with links, what each one does and the 2 I'd start with: [PASTE SUBSTACK ARTICLE LINK]"
+  },
+  {
+   "label": "C2 (45 min later)",
+   "text": "Know someone still running one bot for everything? Send this to them."
+  }
+ ],
+ "facebook": [
+  {
+   "label": "FB profile (attach the PNG)",
+   "text": "630 free Grok Bots on GitHub. Marketplaces charge $39 each.\n⠀\n20 open repos ship 630 bots and 82 skills for $0: sales crews, a people-search remover, a Gmail bot that asks before every send, and a board that checks your bots' work.\n⠀\nMy advice: start with 2, not 20. One team template and one bot that saves you an hour today."
+  }
+ ],
+ "substack_note": [
+  {
+   "label": "Substack Note (attach the PNG)",
+   "text": "630 free Grok Bots on GitHub. Marketplaces charge $39 each.\n⠀\nThat's $26,128 of bots across 20 open repos. Before you paste any of them in, check what it can send, buy or trade without you. Then start with 2, not 20."
+  }
+ ],
+ "x": [
+  {
+   "label": "X post 19:00 PKT (attach the PNG)",
+   "text": "630 free Grok Bots on GitHub. Marketplaces charge $39 each.\n⠀\n20 repos. 82 skills. $0.\n⠀\nStart with 2, not 20: one team template and one bot that saves you an hour today.\n⠀\nAll 20 links in the reply."
+  },
+  {
+   "label": "Reply 1 (right after, paste the Substack link)",
+   "text": "All 20 repos with links and what each one does: [PASTE SUBSTACK ARTICLE LINK]"
+  }
+ ],
+ "pinterest": [
+  {
+   "label": "Pin title",
+   "text": "630 free Grok Bots: 20 GitHub repos of ready-made AI agents and skills"
+  },
+  {
+   "label": "Pin description",
+   "text": "20 free GitHub repos for Grok Bot by SpaceXAI: 630 ready-made AI bots and 82 skills worth $26,128 at marketplace prices. Bot templates, sales outreach crews, a trading desk that asks before every trade, a people-search remover, Gmail and iMessage bots, and tools to manage your AI agent team. AI agents, automation, open source."
+  }
+ ],
+ "alt": "Infographic with the Grok Bot logo, titled 630 ready-made Grok Bots, $26,128 if you bought them. Stats: 20 GitHub repos, 630 ready bots, 82 skills, $0 to copy any of them. Note: marketplace price $39 a bot and $19 a skill, Grok Bot plan not included. A grid of 20 numbered repo cards in five colour groups (teams and templates, crews, life admin, inbox and growth, control room), each with an app icon (Grok, Gmail, X, Chrome, Claude and Codex where they apply), the repo name, what it does, the GitHub owner and a tag. Three cards are marked asks first. Bottom bar: Start with 2, not 20. One team template and one bot that saves you an hour today."
+}

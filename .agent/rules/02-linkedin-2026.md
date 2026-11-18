@@ -23,3 +23,6 @@ Why: `linkedin/ALGORITHM-2026-11.md`. How to write: `03-writing-2026.md` and the
 15. Visibility = Anyone. Check it on scheduled posts too.
 16. Human test before shipping: `node scripts/slop-scan.mjs` shows zero red, and the post holds one thing the reader can't get elsewhere (a checked number, a twist, a step to copy). After posting, check analytics for an AI-slop tip.
 17. Judge posts by out-of-network %, saves, sends, profile viewers, followers gained. Likes last.
+
+## Hook menu (owner, Nov 18)
+Every LinkedIn post ships with **5 hook options**: line 1 is 8 to 10 words with a number, never names the source (no "I found a tweet / a video"), and each comes with its own line 2 rehook. The strongest goes in the post; all 5 go in the piece notes on the board and in hooks.txt next to the caption.
