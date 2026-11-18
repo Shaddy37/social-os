@@ -8,6 +8,9 @@ Owner's words (Nov 10): "gave a meme version without tweeter card style to post 
 3. If a slot is still free: a meme (plain image, `facebook/library/x/`), a carousel's strongest slide, or a short take on big AI news.
 Default slots (Asia/Karachi): 19:00, 21:00, 23:00, or the free slots of the day.
 
+## X Radar (Nov 17)
+News and new-model posts come from the dashboard's X Radar (`/assets/radar.html`): it finds what is breaking, pings you, and drafts posts under 280 characters. Posting one there logs it on the board.
+
 ## Rules
 - Main post under 280 characters (count a link as 23, an emoji as 2). Hook in line 1: 8 to 10 words with a number (HOOKS #1). Short lines, `→` for lists.
 - **No links in the main post.** Links, install commands and sources go in replies posted right after the main post.

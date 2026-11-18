@@ -60,3 +60,13 @@ What it knows: `comment/profile.md` (you, true facts only: add stories here), `c
 Setup once: put `OPENROUTER_API_KEY=sk-or-...` in the `.env` at the repo root, then restart `npm run dashboard`. Optional `COMMENT_MODEL=` to pin a model; otherwise the newest Claude Opus is used. Drafts only: you edit and post by hand (LinkedIn limits automated comments).
 
 Free models (Nov 16, mission 80): the model picker shows every free OpenRouter model in its own group at the top (models under 16k context are hidden, the prompt is big). If a free model is rate limited or down, it tries up to 3 other free ones and tells you which one wrote the comments. Put `COMMENT_MODEL=free` in .env to start on the newest free model.
+
+## X Radar (Nov 17)
+
+Open `/assets/radar.html` (sidebar: X Radar). While `npm run dashboard` runs it scans free, keyless sources every 10 minutes: OpenRouter's model list (a new model shows up there the hour it goes live), Hugging Face trending, Hacker News, Reddit AI subs, Google News for every watch term, lab blogs and GitHub release feeds. It groups the same story across sources, scores it (how big the lab, how many sources, upvotes, how fresh) and sorts it into Breaking (<6 h), Today and Since yesterday.
+
+- **Alerts:** turn on Desktop alerts (keep the tab open, pinned is fine). Score 60+ = hot: a ping and a sound. Score 75+ also pings your phone if `NTFY_TOPIC` is set. With the dashboard closed, the hourly `x-radar` workflow does the phone pings (set the repo variable `NTFY_TOPIC`).
+- **Missed a trend?** Type it in the search bar ("Jensen Huang"). It pulls the last 3 days from Google News and Hacker News (plus SearXNG if you run one) and makes it a story you can draft from.
+- **Drafts:** Draft X posts reads the headlines and up to 2 articles (direct, then the free r.jina.ai reader) and writes posts in 8 shapes: first, take, explain, one-liner, cost, try it, compare, list. Every draft is checked: 280 characters (links count 23, emoji 2), no links, no dashes, banned words, and every number must appear in the sources. Post on X opens the X composer with the text.
+- **It learns:** Like, Not me (with a reason), edit then Copy, or I posted it (logs it on the board as an X post). Every 8 reactions it rewrites `radar/learned.md`.
+- Settings: watch terms and the hot score live in `radar/config.json` (also editable on the page). Free search beyond this: run SearXNG yourself (`docker run -p 8888:8080 searxng/searxng`, enable the json format) and set `SEARXNG_URL=http://localhost:8888`.

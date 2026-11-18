@@ -1,0 +1,151 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>X Radar · Pantheon</title>
+<style>
+:root{--ink:#0B0B0F;--ink2:#4B4B55;--ink3:#8A8A94;--line:#ECECF0;--bg:#FAFAFB;--v:#6D28D9;--m:#C026D3;--o:#EA580C;--g:#16A34A;--a:#D97706;--r:#DC2626}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,"DM Sans",system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}button{font:inherit;cursor:pointer}
+.wrap{max-width:1060px;margin:0 auto;padding:26px 22px 80px}
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.back{font-size:13px;color:var(--ink3);text-decoration:none}.back:hover{color:var(--v)}
+h1{margin:6px 0 2px;font:900 40px/1 Inter,system-ui,sans-serif;letter-spacing:-1.5px}
+h1 span{background:linear-gradient(90deg,var(--v),var(--m) 55%,var(--o));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--ink2);margin:6px 0 0;max-width:620px}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:flex-end}
+.btn{border:1px solid #E2E2E8;background:#fff;color:var(--ink);padding:8px 14px;border-radius:999px;font-weight:600;font-size:13.5px;transition:.15s}
+.btn:hover{border-color:var(--v);color:var(--v)}.btn.pri{background:var(--ink);color:#fff;border-color:var(--ink)}.btn.pri:hover{background:var(--v);border-color:var(--v);color:#fff}
+.btn.on{background:#F3EEFE;border-color:#D9C9FB;color:var(--v)}.btn.sm{padding:5px 11px;font-size:12.5px}
+.status{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:18px 0 14px;font-size:13px;color:var(--ink2)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:1px}
+.srcs span{margin-right:10px;white-space:nowrap}
+.search{display:flex;gap:8px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px;margin-bottom:14px}
+.search input{flex:1;border:0;outline:0;font:inherit;font-size:15px;padding:6px 10px;background:transparent}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+.tab{border:1px solid #E2E2E8;background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;color:var(--ink2)}
+.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}.tab i{font-style:normal;opacity:.6;margin-left:4px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-bottom:12px;display:grid;grid-template-columns:58px 1fr;gap:14px}
+.card.hot{border-color:#F5C7A9;box-shadow:0 0 0 3px #FFF1E6}
+.heat{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font:800 19px Inter,system-ui;color:#fff}
+.heat small{display:block;font:700 9px Inter,system-ui;letter-spacing:.1em;opacity:.85;margin-top:-6px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:4px}
+.chip{font:800 10.5px Inter,system-ui;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:#F1F1F4;color:var(--ink2)}
+.chip.model{background:#F3EEFE;color:var(--v)}.chip.news{background:#EBF1FE;color:#2563EB}.chip.release{background:#E9F8F1;color:#0E9F6E}.chip.search{background:#FCEDF8;color:var(--m)}
+.chip.first{background:#FFF1E6;color:var(--o)}
+.ttl{font:700 18px/1.3 Inter,system-ui;letter-spacing:-.3px;text-decoration:none}.ttl:hover{color:var(--v)}
+.meta{font-size:13px;color:var(--ink3);margin-top:4px}
+.items{margin:10px 0 0;padding:0;list-style:none;font-size:13.5px}
+.items li{padding:4px 0;border-top:1px dashed var(--line);color:var(--ink2)}.items li b{color:var(--ink);font-weight:600}
+.items a{text-decoration:none}.items a:hover{color:var(--v)}
+.acts{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.drafts{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.kinds{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.kinds label{font-size:12.5px;border:1px solid #E2E2E8;border-radius:999px;padding:4px 10px;cursor:pointer;user-select:none}
+.kinds input{display:none}.kinds label:has(input:checked){background:var(--ink);color:#fff;border-color:var(--ink)}
+.angle{width:100%;border:1px solid #E2E2E8;border-radius:12px;padding:9px 12px;font:inherit;font-size:14px;margin-bottom:8px}
+.dr{border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-top:10px;background:#FCFCFD}
+.dr textarea{width:100%;border:0;background:transparent;font:500 15.5px/1.45 Inter,system-ui;resize:vertical;outline:0;min-height:64px;color:var(--ink)}
+.drh{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--ink3);margin-bottom:4px}
+.cnt{font:700 12.5px Inter,system-ui}.cnt.ok{color:var(--g)}.cnt.warn{color:var(--a)}.cnt.bad{color:var(--r)}
+.flags{font-size:12px;color:var(--r);margin:2px 0 6px}.flags .am{color:var(--a)}
+.why{font-size:12.5px;color:var(--ink3);margin:2px 0 8px}
+.facts{font-size:12.5px;color:var(--ink2);background:#F6F6F8;border-radius:10px;padding:8px 10px;margin-top:8px}
+.empty{padding:40px;text-align:center;color:var(--ink3);background:#fff;border:1px dashed #E2E2E8;border-radius:18px}
+.set{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-bottom:14px;display:none}
+.set.open{display:block}.set textarea{width:100%;min-height:90px;border:1px solid #E2E2E8;border-radius:12px;padding:10px;font:inherit;font-size:13.5px}
+.set .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px;font-size:13.5px}
+.set input[type=number]{width:80px;border:1px solid #E2E2E8;border-radius:8px;padding:6px 8px;font:inherit}
+.help{font-size:13px;color:var(--ink2);line-height:1.55}.help code{background:#F1F1F4;border-radius:5px;padding:1px 5px;font-size:12.5px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:.2s;pointer-events:none;z-index:9}.toast.show{opacity:1}
+select.btn{appearance:none;max-width:250px}
+</style></head><body><div class="wrap">
+<div class="top"><div><a class="back" href="/">&larr; Pantheon</a><h1>X <span>Radar</span></h1>
+<p class="sub">New AI models and trending AI news from free sources, checked every few minutes. When something is hot you get a ping, then one click drafts posts that fit the free X plan (280 characters).</p></div>
+<div class="ctl"><button class="btn pri" id="refresh">Scan now</button><button class="btn" id="alerts">Desktop alerts: off</button><button class="btn" id="setbtn">Settings</button></div></div>
+<div class="status" id="status">Loading...</div>
+<div class="set" id="set">
+ <b>Watch terms</b> <span class="help">(one per line: labs, models, people, tools. Google News is checked for each one.)</span>
+ <textarea id="watch"></textarea>
+ <div class="row">Hot from score <input type="number" id="hot" min="20" max="150"> <button class="btn sm pri" id="savew">Save</button>
+  <span style="flex:1"></span>Model <select class="btn sm" id="model"></select> <button class="btn sm" id="learn">Learn from my reactions</button></div>
+ <div class="row help" id="phone"></div>
+</div>
+<div class="search"><input id="q" placeholder="Trending since yesterday and not here? Type the topic: Jensen Huang, Claude Fable 5.2 price, DeepSeek..."><button class="btn pri" id="find">Find it</button></div>
+<div class="tabs" id="tabs"></div>
+<div id="list"></div>
+</div><div class="toast" id="toast"></div>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const EDIT={};let S=null,tab=localStorage.getItem('radar-tab')||'all',open=new Set(),busy=new Set(),KINDS={},MODEL=localStorage.getItem('radar-model')||'';
+const DEF=['first','take','explain','oneliner','cost','tryit'];
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._);t._=setTimeout(()=>t.classList.remove('show'),2600)};
+const api=async(u,b)=>{const r=await fetch(u,b===undefined?{}:{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(b)});const j=await r.json();if(j.error)throw new Error(j.error);return j};
+const ago=ms=>{if(!ms)return'?';const m=Math.round((Date.now()-ms)/6e4);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'};
+const xlen=t=>{let n=0;for(const ch of String(t).replace(/https?:\/\/\S+/g,'x'.repeat(23))){const c=ch.codePointAt(0);n+=(c>=0x1100&&c<=0x115F)||(c>=0x2E80&&c<=0xA4CF)||(c>=0xAC00&&c<=0xD7A3)||(c>=0xF900&&c<=0xFAFF)||(c>=0xFF00&&c<=0xFF60)||c>=0x1F000?2:1}return n};
+const heatCol=s=>s>=100?'linear-gradient(135deg,#EA580C,#C026D3)':s>=75?'#EA580C':s>=S.hotScore?'#D97706':s>=35?'#6D28D9':'#A1A1AA';
+function beep(){try{const a=new AudioContext(),o=a.createOscillator(),g=a.createGain();o.connect(g);g.connect(a.destination);o.frequency.value=880;g.gain.setValueAtTime(.0001,a.currentTime);g.gain.exponentialRampToValueAtTime(.25,a.currentTime+.02);g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+.5);o.start();o.stop(a.currentTime+.55)}catch{}}
+function alertsOn(){return localStorage.getItem('radar-alerts')==='on'&&'Notification'in window&&Notification.permission==='granted'}
+function notifyNew(){const last=+(localStorage.getItem('radar-last-hot')||0),hot=S.clusters.filter(x=>x.hotAt&&x.hotAt>last).sort((a,b)=>b.score-a.score);
+ const mx=Math.max(last,...S.clusters.map(x=>x.hotAt||0));localStorage.setItem('radar-last-hot',mx);if(!last||!hot.length)return;
+ document.title=`(${hot.length}) X Radar · Pantheon`;if(!alertsOn())return;beep();
+ for(const x of hot.slice(0,3)){const n=new Notification((x.kind==='model'?'New model: ':'Hot now: ')+x.title.slice(0,90),{body:`Score ${x.score} · ${x.sources} sources · started ${ago(x.born)}. Be first: open X Radar to draft.`,tag:'radar-'+x.id});n.onclick=()=>{window.focus();open.add(x.id);render();n.close()}}}
+function status(){const h=S.health||{},names={openrouter:'OpenRouter',huggingface:'Hugging Face',hackernews:'Hacker News',reddit:'Reddit',googlenews:'Google News',feeds:'Lab blogs'};
+ const ok=Object.values(h).filter(v=>v.ok).length,next=S.updated?Math.max(0,Math.round((S.updated+S.every*6e4-Date.now())/6e4)):0;
+ $('#status').innerHTML=`<span><b>${S.updated?'Scanned '+ago(S.updated):'First scan running...'}</b>${S.updated?` · next in ${next} min`:''}</span><span class="srcs">${Object.entries(names).map(([k,n])=>h[k]?`<span title="${esc(h[k].err||'')}"><i class="dot" style="background:${h[k].ok?'#16A34A':'#DC2626'}"></i>${n} ${h[k].ok?h[k].n:'down'}</span>`:'').join('')}</span><span>${ok}/${Object.keys(h).length||6} sources up</span>${S.hasKey?'':'<span style="color:#DC2626">No OpenRouter key: drafting is off</span>'}`;
+ $('#alerts').textContent='Desktop alerts: '+(alertsOn()?'on':'off');$('#alerts').classList.toggle('on',alertsOn());
+ $('#phone').innerHTML=S.ntfy?`<span><i class="dot" style="background:#16A34A"></i><b>Phone alerts on</b> (ntfy). Stories from score ${S.ntfyScore} also ping your phone.</span><button class="btn sm" id="ntest">Send a test</button>`:`<span><b>Phone alerts are off.</b> Free: install the ntfy app, subscribe to a long random topic name, then add <code>NTFY_TOPIC=that-name</code> to the repo <code>.env</code> and restart. For pings while the dashboard is closed, also add it as the repo variable <code>NTFY_TOPIC</code> on GitHub (Settings, Secrets and variables, Actions, Variables) and the hourly X Radar workflow takes over.</span>`;
+ const nt=$('#ntest');if(nt)nt.onclick=async()=>{const r=await api('/api/radar/ntfy-test',{});toast(r.ok?'Sent. Check your phone.':'Push failed')};
+ if(!$('#watch').dataset.done){$('#watch').value=(S.watch||[]).join('\n');$('#hot').value=S.hotScore;$('#watch').dataset.done=1}}
+const TABS=[['all','All'],['breaking','Breaking <6h'],['today','Today'],['yesterday','Since yesterday'],['model','New models'],['search','My searches']];
+const inTab=(x,t)=>t==='all'?true:t==='model'?x.kind==='model':t==='search'?x.kind==='search':x.bucket===t&&x.kind!=='search';
+function render(){if(!S)return;status();
+ $('#tabs').innerHTML=TABS.map(([k,l])=>`<button class="tab ${tab===k?'on':''}" data-tab="${k}">${l}<i>${S.clusters.filter(x=>inTab(x,k)).length}</i></button>`).join('');
+ const L=S.clusters.filter(x=>inTab(x,tab));
+ $('#list').innerHTML=L.length?L.slice(0,80).map(card).join(''):`<div class="empty">${S.updated?'Nothing here right now. Try another tab or search a topic above.':'First scan is running, give it a minute.'}</div>`;
+ for(const id of open)wire(id)}
+function card(x){const hot=x.score>=S.hotScore,first=x.hotAt&&Date.now()-x.born<3*36e5;
+ const it=x.items.slice(0,5).map(i=>`<li><b>${esc(i.src)}${i.pub?' · '+esc(i.pub):''}</b> <a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a> <span style="color:#A1A1AA">${ago(i.at)}</span>${i.disc&&i.disc!==i.url?` · <a href="${esc(i.disc)}" target="_blank" rel="noopener">thread</a>`:''}</li>`).join('');
+ return `<div class="card ${hot?'hot':''}" id="c-${x.id}"><div class="heat" style="background:${heatCol(x.score)}">${x.score}<small>${hot?'HOT':'SCORE'}</small></div><div>
+ <div class="chips"><span class="chip ${x.kind}">${x.kind==='model'?'new model':x.kind}</span>${first?'<span class="chip first">be first</span>':''}${x.stale?'<span class="chip">cooling</span>':''}</div>
+ <a class="ttl" href="${esc((x.items[0]||{}).url||'#')}" target="_blank" rel="noopener">${esc(x.title)}</a>
+ <div class="meta">Started ${ago(x.born)} · on the radar since ${ago(x.firstSeen)} · ${x.sources} source${x.sources===1?'':'s'}${x.drafts?' · drafted':''}</div>
+ <ul class="items">${it}</ul>
+ <div class="acts"><button class="btn sm ${open.has(x.id)?'on':'pri'}" data-open="${x.id}">${open.has(x.id)?'Hide drafts':'Draft X posts'}</button><button class="btn sm" data-dis="${x.id}">Not interested</button></div>
+ ${open.has(x.id)?drafts(x):''}</div></div>`}
+function drafts(x){const d=x.drafts,sel=JSON.parse(localStorage.getItem('radar-kinds')||'null')||DEF;
+ return `<div class="drafts"><div class="kinds">${Object.keys(KINDS).map(k=>`<label title="${esc(KINDS[k])}"><input type="checkbox" value="${k}" ${sel.includes(k)?'checked':''}>${k}</label>`).join('')}</div>
+ <input class="angle" placeholder="Your own angle (optional, must be true): e.g. I switched my reels to it last week" id="ang-${x.id}">
+ <button class="btn sm pri" data-gen="${x.id}">${busy.has(x.id)?'Reading the sources and writing...':d?'Write a fresh set':'Write posts'}</button>
+ ${d?`<span class="help" style="margin-left:8px">${esc(d.model)}${d.fellBack?' (fell back from '+esc(d.fellBack)+')':''} · ${ago(d.at)}</span>`:''}
+ ${d&&d.facts&&d.facts.length?`<div class="facts"><b>Facts it used:</b> ${d.facts.map(esc).join(' · ')}</div>`:''}
+ ${d?d.posts.map((p,i)=>post(x,p,i)).join(''):''}</div>`}
+function post(x,p,i){const tx=EDIT[x.id+':'+i]??p.text,n=xlen(tx),c=n>280?'bad':n>250?'warn':'ok',fl=(p.check&&p.check.flags)||[];
+ return `<div class="dr" data-x="${x.id}" data-i="${i}"><div class="drh"><span class="chip">${esc(p.kind)}</span><span class="cnt ${c}" data-cnt>${n}/280</span></div>
+ <textarea data-ta>${esc(tx)}</textarea>${fl.length?`<div class="flags">${fl.map(f=>`<span class="${f.level==='amber'?'am':''}">${esc(f.why)}</span>`).join(' · ')}</div>`:''}${p.why?`<div class="why">${esc(p.why)}</div>`:''}
+ <div class="acts" style="margin-top:4px"><button class="btn sm pri" data-act="x">Post on X</button><button class="btn sm" data-act="copy">Copy</button><button class="btn sm" data-act="like">Like</button><button class="btn sm" data-act="dislike">Not me</button><button class="btn sm" data-act="posted">I posted it</button></div></div>`}
+function wire(id){const el=document.getElementById('c-'+id);if(!el)return;const fit=t=>{t.style.height='auto';t.style.height=(t.scrollHeight+4)+'px'};el.querySelectorAll('[data-ta]').forEach(t=>{fit(t);t.addEventListener('input',()=>fit(t))});el.querySelectorAll('[data-ta]').forEach(t=>t.oninput=()=>{const dr=t.closest('.dr');EDIT[dr.dataset.x+':'+dr.dataset.i]=t.value;const n=xlen(t.value),c=t.parentElement.querySelector('[data-cnt]');c.textContent=n+'/280';c.className='cnt '+(n>280?'bad':n>250?'warn':'ok')})}
+async function load(){try{const n=await api('/api/radar/items');if(S)for(const x of n.clusters){const o=S.clusters.find(c=>c.id===x.id);if(o&&o.drafts&&!x.drafts)x.drafts=o.drafts}S=n;if(document.activeElement&&document.activeElement.matches('textarea,input'))return status();render();notifyNew()}catch(e){$('#status').textContent='Radar not reachable: '+e.message}}
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.tab){tab=b.dataset.tab;localStorage.setItem('radar-tab',tab);render();return}
+ if(b.dataset.open){const id=b.dataset.open;open.has(id)?open.delete(id):open.add(id);render();return}
+ if(b.dataset.dis){await api('/api/radar/dismiss',{id:b.dataset.dis});S.clusters=S.clusters.filter(x=>x.id!==b.dataset.dis);render();toast('Hidden');return}
+ if(b.dataset.gen){const id=b.dataset.gen,box=document.getElementById('c-'+id),kinds=[...box.querySelectorAll('.kinds input:checked')].map(i=>i.value);localStorage.setItem('radar-kinds',JSON.stringify(kinds));
+  busy.add(id);render();try{const d=await api('/api/radar/draft',{id,kinds,angle:document.getElementById('ang-'+id)?.value||'',model:MODEL||undefined});const x=S.clusters.find(c=>c.id===id);if(x)x.drafts=d;Object.keys(EDIT).filter(k=>k.startsWith(id+':')).forEach(k=>delete EDIT[k]);toast(d.posts.length+' drafts ready')}catch(err){toast(err.message)}busy.delete(id);render();return}
+ if(b.dataset.act){const dr=b.closest('.dr'),x=S.clusters.find(c=>c.id===dr.dataset.x),p=x.drafts.posts[+dr.dataset.i],txt=dr.querySelector('[data-ta]').value.trim(),edited=txt!==p.text,a=b.dataset.act;
+  if(xlen(txt)>280&&(a==='x'||a==='posted')){toast('Over 280 characters: trim it first');return}
+  const fb=async(action,extra={})=>api('/api/radar/feedback',{action,text:p.text,final:edited?txt:undefined,kind:p.kind,story:x.title,...extra});
+  if(a==='copy'){await navigator.clipboard.writeText(txt);toast('Copied');if(edited)fb('edit').catch(()=>{})}
+  if(a==='x'){window.open('https://x.com/intent/post?text='+encodeURIComponent(txt),'_blank');if(edited)fb('edit').catch(()=>{})}
+  if(a==='like'){const r=await fb(edited?'edit':'like');toast('Saved. It learns from this.'+(r.learnDue?' Learning now...':''));if(r.learnDue)api('/api/radar/learn',{model:MODEL||undefined}).catch(()=>{})}
+  if(a==='dislike'){const reason=prompt('What is off? (optional: too long, sounds like AI, wrong fact, boring hook...)')||'';const r=await fb('dislike',{reason});dr.style.opacity=.45;toast('Got it, it will avoid that.');if(r.learnDue)api('/api/radar/learn',{model:MODEL||undefined}).catch(()=>{})}
+  if(a==='posted'){const r=await fb('posted');b.textContent='On the board';b.disabled=true;toast(r.board?'Logged on your board as an X post':'Saved')}
+  return}
+});
+$('#refresh').onclick=async()=>{$('#refresh').textContent='Scanning...';try{S=await api('/api/radar/refresh',{});render();notifyNew();toast('Scan done: '+S.clusters.length+' stories')}catch(e){toast(e.message)}$('#refresh').textContent='Scan now'};
+$('#alerts').onclick=async()=>{if(alertsOn()){localStorage.removeItem('radar-alerts');render();return}if(!('Notification'in window))return toast('This browser has no notifications');const r=await Notification.requestPermission();if(r==='granted'){localStorage.setItem('radar-alerts','on');beep();toast('Alerts on. Keep this tab open (pinned is fine).')}else toast('Allow notifications for localhost first');render()};
+$('#setbtn').onclick=()=>$('#set').classList.toggle('open');
+$('#savew').onclick=async()=>{const r=await api('/api/radar/watch',{watch:$('#watch').value.split('\n'),hotScore:+$('#hot').value});S.watch=r.watch;S.hotScore=r.hotScore;toast('Saved. The next scan uses them.');render()};
+$('#learn').onclick=async()=>{toast('Learning...');try{const r=await api('/api/radar/learn',{model:MODEL||undefined});toast(r.ok?'Taste notes updated':r.note)}catch(e){toast(e.message)}};
+$('#find').onclick=async()=>{const q=$('#q').value.trim();if(!q)return;$('#find').textContent='Searching...';try{const x=await api('/api/radar/topic',{q});S.clusters=[x,...S.clusters.filter(c=>c.id!==x.id)];tab='search';open.add(x.id);render();toast(x.items.length+' sources found')}catch(e){toast(e.message)}$('#find').textContent='Find it'};
+$('#q').onkeydown=e=>{if(e.key==='Enter')$('#find').click()};
+(async()=>{try{const m=await api('/api/radar/models');KINDS=m.kinds;$('#model').innerHTML=m.models.slice(0,80).map(x=>`<option value="${esc(x.id)}" ${x.id===(MODEL||m.default)?'selected':''}>${x.free?'FREE · ':''}${esc(x.name||x.id)}</option>`).join('');$('#model').onchange=e=>{MODEL=e.target.value;localStorage.setItem('radar-model',MODEL);toast('Model: '+MODEL)}}catch{KINDS={first:'',take:'',explain:'',oneliner:'',cost:'',tryit:'',compare:'',list:''}}
+ await load();setInterval(load,60e3)})();
+</script></body></html>

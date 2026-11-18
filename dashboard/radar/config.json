@@ -1,0 +1,17 @@
+{
+ "everyMin": 10,
+ "hotScore": 60,
+ "ntfyScore": 75,
+ "watch": ["Anthropic", "Claude", "Claude Code", "OpenAI", "ChatGPT", "Codex", "Gemini", "Google DeepMind", "Nvidia", "Jensen Huang", "DeepSeek", "Qwen", "Meta AI", "Llama", "xAI", "Grok", "Mistral", "Hugging Face", "Cursor", "OpenRouter", "AI agents", "open source model", "Sam Altman", "Dario Amodei", "Elon Musk AI"],
+ "labs": ["anthropic", "openai", "google", "meta-llama", "deepseek", "qwen", "mistralai", "x-ai", "moonshotai", "z-ai", "nvidia", "microsoft", "amazon", "minimax", "cohere", "baidu", "tencent", "bytedance"],
+ "subreddits": ["LocalLLaMA", "ClaudeAI", "OpenAI", "singularity", "artificial", "ChatGPT", "ClaudeCode", "Bard"],
+ "feeds": [
+  { "name": "OpenAI", "url": "https://openai.com/news/rss.xml", "kind": "release", "w": 35 },
+  { "name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml", "kind": "release", "w": 28 },
+  { "name": "Google AI blog", "url": "https://blog.google/technology/ai/rss/", "kind": "release", "w": 20 },
+  { "name": "Hugging Face blog", "url": "https://huggingface.co/blog/feed.xml", "kind": "release", "w": 12 },
+  { "name": "Claude Code releases", "url": "https://github.com/anthropics/claude-code/releases.atom", "kind": "release", "w": 8 },
+  { "name": "Codex releases", "url": "https://github.com/openai/codex/releases.atom", "kind": "release", "w": 6 },
+  { "name": "OpenCode releases", "url": "https://github.com/sst/opencode/releases.atom", "kind": "release", "w": 6 }
+ ]
+}

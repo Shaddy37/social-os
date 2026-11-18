@@ -1,11 +1,13 @@
 // Social OS dashboard v2 ("Pantheon"). Run: npm run dashboard  ->  http://localhost:4321
 // No dependencies. Board = dashboard/board.json. Stats = data/me/study-*.json (rebuilt by the Apify pull + npm run study).
 // Comments (Nov 16): /assets/comments.html + /api/comment/* (comment-engine.mjs, OpenRouter key in the repo .env).
+// X Radar (Nov 17): /assets/radar.html + /api/radar/* (radar-engine.mjs). Scans free sources every 10 min while this runs (RADAR=off to stop).
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as comments from './comment-engine.mjs';
+import * as radar from './radar-engine.mjs';
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(dir, '..');
 comments.loadEnv(root);
@@ -45,9 +47,11 @@ function serveFile(res, rel) {
 http.createServer((req, res) => {
   const url = decodeURIComponent(req.url.split('?')[0]);
   if (url.startsWith('/api/comment/')) return comments.handle(req, res, url, send);
+  if (url.startsWith('/api/radar/')) return radar.handle(req, res, url, send);
   if (req.method === 'GET' && url === '/') return send(res, 200, fs.readFileSync(path.join(dir, 'index.html')), 'text/html');
   if (req.method === 'GET' && (url === '/scroll' || url === '/scroll/')) return send(res, 200, fs.readFileSync(path.join(dir, 'assets', 'scroll.html')), 'text/html');
   if (req.method === 'GET' && (url === '/comments' || url === '/comments/')) return send(res, 200, fs.readFileSync(path.join(dir, 'assets', 'comments.html')), 'text/html');
+  if (req.method === 'GET' && (url === '/radar' || url === '/radar/')) return send(res, 200, fs.readFileSync(path.join(dir, 'assets', 'radar.html')), 'text/html');
   if (req.method === 'GET' && url === '/api/board') return send(res, 200, fs.readFileSync(BOARD));
   if (req.method === 'GET' && url === '/api/stats') return send(res, 200, JSON.stringify(stats()));
   if (req.method === 'GET' && url === '/api/statues') return send(res, 200, JSON.stringify(statues()));
@@ -60,4 +64,4 @@ http.createServer((req, res) => {
     }); return;
   }
   send(res, 404, '{"error":"not found"}');
-}).listen(PORT, () => console.log(`Social OS Pantheon: http://localhost:${PORT}  ·  comments: http://localhost:${PORT}/assets/comments.html${process.env.OPENROUTER_API_KEY || process.env.OPENROUTER_KEY ? '' : '  (add OPENROUTER_API_KEY to .env)'}`));
+}).listen(PORT, () => { console.log(`Social OS Pantheon: http://localhost:${PORT}  ·  comments: http://localhost:${PORT}/assets/comments.html  ·  X Radar: http://localhost:${PORT}/assets/radar.html${process.env.OPENROUTER_API_KEY || process.env.OPENROUTER_KEY ? '' : '  (add OPENROUTER_API_KEY to .env)'}`); radar.start(); });
