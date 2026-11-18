@@ -1,0 +1,18 @@
+MISSION 94 RUN, 2026-11-18 05:18 UTC
+zip 11488317 bytes
+unzipped
+OK dashboard/files/2026-11-18/substack-grok-bots/01-ARTICLE-READING-COPY.html 1717867 bytes
+OK dashboard/files/2026-11-18/substack-grok-bots/02-ARTICLE-TO-PASTE.html 1717629 bytes
+OK dashboard/files/2026-11-18/substack-grok-bots/03-ARTICLE-COPY.txt 7836 bytes
+OK dashboard/files/2026-11-18/substack-grok-bots/04-TITLE-AND-SUBTITLE.txt 178 bytes
+OK dashboard/files/2026-11-18/substack-grok-bots/images/cover.jpg 680809 bytes
+OK dashboard/files/2026-11-18/substack-grok-bots/images/repo-map.png 599535 bytes
+OK dashboard/files/2026-11-18/substack-grok-bots/substack-grok-bots-kit.zip 3814032 bytes
+OK substack/issues/2026-11-18-grok-bots/02-ARTICLE-TO-PASTE.html 1717629 bytes
+OK dashboard/assets/thumbs/ss-2026-11-18-grok-bots.jpg 34481 bytes
+OK setup/missions/94/apply94.cjs 2752 bytes
+OK setup/missions/94/copy94.json 8030 bytes
+FINAL ss-2026-11-18-grok-bots | files 9 | missing none | tables 0 | github links 20 | images embedded 2 | words 1221
+FINAL LEARNING.json example added
+No errors detected in compressed data of substack-grok-bots-kit.zip.
+COMMITTED
