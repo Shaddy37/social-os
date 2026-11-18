@@ -5622,7 +5622,8 @@
    },
    "status": {
     "facebook_group": "posted",
-    "pinterest": "posted"
+    "pinterest": "posted",
+    "x": "ready"
    },
    "posted": {
     "facebook_group": "2026-11-17T18:45",
@@ -5648,6 +5649,12 @@
       "label": "Link",
       "text": "https://shadabdoai.substack.com"
      }
+    ],
+    "x": [
+     {
+      "label": "X post 20:00 PKT (attach the PNG)",
+      "text": "3 eras of debugging. I'm firmly in the third one.\n⠀\n2016: 47 Stack Overflow tabs\n2021: explaining my code to a rubber duck\n2026: watching 3 AI agents argue while I drink tea"
+     }
     ]
    },
    "alt": "Cartoon meme titled How I Debug Over the Years. 2016: a developer stares at a screen full of tabs with a Stack Overflow page taped to the wall. 2021: he talks to a yellow rubber duck. 2026: he relaxes with tea while three laptops showing AI app logos argue in speech bubbles, and the rubber duck sits on a beach chair in sunglasses.",
@@ -5668,7 +5675,8 @@
    },
    "status": {
     "facebook_group": "posted",
-    "pinterest": "posted"
+    "pinterest": "posted",
+    "x": "ready"
    },
    "posted": {
     "facebook_group": "2026-11-17T08:33",
@@ -5694,6 +5702,12 @@
       "label": "Link",
       "text": "https://shadabdoai.substack.com"
      }
+    ],
+    "x": [
+     {
+      "label": "X post 23:00 PKT (attach the PNG)",
+      "text": "14 prompts and duct tape hold up every 10x app.\n⠀\nLanding page: a shiny glass tower that says \"10x faster\"\nThe code: 3 ladders, a garden hose and a sticky note that says don't touch"
+     }
     ]
    },
    "alt": "Side-by-side cartoon. Left, labelled My app on the landing page: a shiny glass tower with a banner saying 10x faster. Right, labelled My app's actual code: the same tower held up with duct tape, scaffolds, ladders, extension cords and a hose, sticky notes saying TODO and don't touch, a tired developer propping it up with a stick, and a sign saying built with 14 prompts.",
@@ -5715,7 +5729,8 @@
    "status": {
     "instagram": "ready",
     "facebook": "ready",
-    "pinterest": "ready"
+    "pinterest": "ready",
+    "x": "ready"
    },
    "posted": {},
    "copy": {
@@ -5744,6 +5759,16 @@
       "label": "Link",
       "text": "https://shadabdoai.substack.com"
      }
+    ],
+    "x": [
+     {
+      "label": "X post 21:00 PKT (attach the PNG)",
+      "text": "7 tools in my AI coding toolbox, one job each.\n⠀\n→ Claude Code: heavy edits\n→ Codex: finds the loose screw\n→ Tests: measure, then merge\n→ CLAUDE.md: stops the wandering\n→ git diff: what really changed\n→ The plan: before any prompt\n→ The API bill: always at the bottom"
+     },
+     {
+      "label": "Reply 1 (right after)",
+      "text": "Pick the tool first, then type the prompt."
+     }
     ]
    },
    "alt": "Photo of an open red toolbox on white. Labels with arrows: hammer = Claude Code (hits every file in the repo), screwdriver = Codex (finds the loose screw), tape measure = Tests (measure before you merge), yellow note = The plan (written before any prompt), zip ties = CLAUDE.md (stops it wandering off), flashlight = git diff (shows what it really changed), receipt = The API bill (always at the bottom). Bottom line: pick the tool, then type the prompt.",
@@ -5764,7 +5789,8 @@
    "status": {
     "instagram": "ready",
     "facebook": "ready",
-    "pinterest": "ready"
+    "pinterest": "ready",
+    "x": "ready"
    },
    "posted": {},
    "copy": {
@@ -5792,6 +5818,16 @@
      {
       "label": "Link",
       "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "X post 23:00 PKT (attach the PNG)",
+      "text": "47 app ideas, 14 domains, 0 apps live. Sound familiar?\n⠀\nThe vibe coder starter pack:\n→ iced coffee for every meal\n→ blue-light glasses for the aesthetic\n→ a USB-C hub where 1 of 9 ports works\n→ an app that only lives on localhost:3000\n⠀\nLaunching next week. Again."
+     },
+     {
+      "label": "Reply 1 (right after)",
+      "text": "I write about actually shipping with AI agents, free: https://shadabdoai.substack.com"
      }
     ]
    },
@@ -5930,7 +5966,7 @@
    "title": "LinkedIn: 27 Claude Code use cases (6 fact-checked)",
    "made": "2026-11-17",
    "due": "2026-11-17",
-   "note": "Post 12:00-13:00 PKT. GIF 1080x1350, 13.5 s, 30 fps (MP4 for X/FB). C1 within 60 s (video credit + sources). Topic: Oleg Melnikov's 27 Claude use cases video.",
+   "note": "Post 12:00-13:00 PKT. GIF 1080x1350, 13.5 s, 30 fps (MP4 for X/FB). C1 within 60 s (video credit + sources). Topic: Oleg Melnikov's 27 Claude use cases video. · Skipped Nov 17: owner not happy with the topic, swapping it for one of his own builds.",
    "format": "gif",
    "style": "White use-case sheet GIF",
    "files": {
@@ -5939,18 +5975,18 @@
     "still": "files/2026-11-17/li-use-cases-still.png"
    },
    "status": {
-    "linkedin": "ready",
-    "facebook": "ready",
-    "substack_note": "ready",
-    "pinterest": "ready",
-    "x": "ready"
+    "linkedin": "skipped",
+    "facebook": "skipped",
+    "substack_note": "skipped",
+    "pinterest": "skipped",
+    "x": "skipped"
    },
    "posted": {},
    "copy": {
     "linkedin": [
      {
       "label": "Post (paste as is)",
-      "text": "I fact-checked 6 viral Claude builds.\n⠀\nA video of 27 \"illegal to know\" Claude use cases is everywhere.\n⠀\nI build with Claude Code and Codex every day, so I wanted to know which ones are real. I picked the 6 wildest and went looking for receipts.\n⠀\n4 held up:\n⠀\n→ Steam game: first commit Sep 29, Steam demo Oct 23. 4,558 commits with Godot and Claude Code. The dev says the agents can't tell what's fun. The jokes are his.\n→ Free Mac cleaner: 14.6 GB freed by 8 agents. One agent's only job was safety, and it blocked a bad file path.\n→ 3D shooter from one prompt: an Anthropic engineer ran it for about 8 hours. Cost: about $550. Without caching, about $3,560.\n→ 1994 Jeep smog test: a $3 Arduino. Claude read the ECU, Codex patched the chip.\n⠀\n1 had a twist. 48 agents found a \"new\" Maya site in NASA lidar in under 72 hours. Archaeologists had already mapped it in 2025. Still a great build. The headline was wrong.\n⠀\n1 I couldn't confirm: the kidney scan. No study, no hospital. I marked it grey on purpose.\n⠀\nThe 4 true ones have the same shape. A person picked one narrow job, gave the agent real data, and checked what came back. The taste, the safety and the final call stayed human.\n⠀\nThat's my bar for any AI demo now. Find the commit, the bill or the paper before you share it.\n⠀\nThe list stops at 27. Tell me in the comments the use case you'd add as #28.\n⠀\n#ClaudeCode #AIAgents"
+      "text": "I fact-checked 6 viral Claude builds. One fooled everyone.\n⠀\n48 AI agents \"found\" a hidden Maya site. It was already mapped.\n⠀\nThey scanned free NASA lidar in under 72 hours, and a 2025 study had it first. Smart build, wrong headline. I only caught it because I went looking for receipts on the 6 wildest Claude Code use cases going around right now.\n⠀\n4 had real proof. Each one hides a trick you can copy this week:\n⠀\n→ A $3 Arduino let Claude read a 1994 Jeep's engine computer, and the car passed its smog test. Copy it: plug an old gadget into your laptop and ask Claude Code how it talks.\n→ 8 agents built a free Mac cleaner that cleared 14.6 GB. One agent's only job was safety, and it caught a path that would have binned the whole Documents folder. Copy it: give one agent the job of attacking every delete.\n→ One prompt ran about 8 hours and shipped a 3D shooter for about $550. Without caching, about $3,560. Copy it: check caching before any long run.\n→ One developer reached a Steam demo in 24 days with 4,558 commits. The agents wrote the code. He wrote every joke. Copy it: keep the taste, hand off the typing.\n⠀\nThe 6th, a kidney scan Claude supposedly caught, had no study and no hospital behind it. I marked it grey.\n⠀\nAll 4 real ones share one pattern: a narrow job, real data, and a human checking what came back.\n⠀\nWhich one are you copying first: the Jeep, the cleaner, the caching or the taste split?\n⠀\n#ClaudeCode #AIAgents"
      },
      {
       "label": "C1 (60 s after posting)",
@@ -5964,13 +6000,13 @@
     "facebook": [
      {
       "label": "FB profile caption (post the MP4 or the GIF)",
-      "text": "27 Claude Code use cases from one viral video. I fact-checked the 6 wildest.\n⠀\n4 true: a Steam game in 24 days (4,558 commits), a free Mac cleaner that freed 14.6 GB, a 3D shooter from one prompt for about $550, and a 1994 Jeep smog fix where Claude read the ECU.\n⠀\n1 twist: the \"new\" Maya site 48 agents found in NASA lidar was already mapped in 2025.\n⠀\n1 I couldn't confirm: the kidney scan.\n⠀\nBefore you share an AI demo, find the commit, the bill or the paper."
+      "text": "I fact-checked 6 viral Claude builds. One fooled everyone.\n⠀\n48 AI agents \"found\" a hidden Maya site in NASA lidar. A 2025 study had already mapped it.\n⠀\nThe 4 with real proof: a $3 Arduino got a 1994 Jeep through its smog test, 8 agents built a free Mac cleaner that cleared 14.6 GB, one prompt made a 3D shooter for about $550, and one developer hit a Steam demo in 24 days.\n⠀\nThe 6th, a kidney scan claim, had no source at all.\n⠀\nSame pattern every time: one narrow job, real data, a human check."
      }
     ],
     "substack_note": [
      {
       "label": "Substack Note (attach the GIF)",
-      "text": "27 Claude Code use cases from one viral video. I fact-checked the 6 wildest.\n⠀\n4 were true, 1 had a twist (the \"new\" Maya site was mapped in 2025), and 1 I couldn't find any source for.\n⠀\nThe true ones all had a person pick one narrow job, feed the agent real data, and check the result. That's the part demos skip."
+      "text": "I fact-checked 6 viral Claude builds. One fooled everyone.\n⠀\n48 AI agents \"found\" a hidden Maya site. A 2025 study had already mapped it.\n⠀\nThe 4 real ones (a 1994 Jeep through smog, a free Mac cleaner, a $550 shooter, a Steam demo in 24 days) all had one narrow job, real data and a human checking the result."
      }
     ],
     "pinterest": [
@@ -5989,13 +6025,20 @@
     ],
     "x": [
      {
-      "label": "X post (attach the MP4)",
-      "text": "I fact-checked 6 viral Claude builds.\n⠀\n4 true. 1 twist. 1 no source.\n⠀\nThe twist: the \"new\" Maya site 48 agents found in NASA lidar was already mapped in 2025.\n⠀\nThe best one: a $3 Arduino, Claude reading a 1994 Jeep's ECU, Codex patching it."
+      "label": "X post 19:00 PKT (attach the MP4)",
+      "text": "I fact-checked 6 viral Claude builds. One fooled everyone.\n⠀\n48 AI agents \"found\" a hidden Maya site. A 2025 study had already mapped it.\n⠀\n4 had real proof, like a $3 Arduino that let Claude get a 1994 Jeep through smog.\n⠀\n1 had no source at all."
      }
     ]
    },
    "alt": "A white infographic titled \"27 Claude Code use cases.\" The use cases sit in five labeled groups: Hardware hacks, Apps + tools, Science + health, Games + creative, and Home + building. Each row has a number, a bold name and a one-line detail, like \"1994 Jeep smog fix: a $3 Arduino, Claude reads the ECU.\" Six rows carry stamps: four say TRUE, one says TWIST and one says NO SOURCE. A black bar at the bottom sums up the fact-check: 4 true, 1 twist, 1 no source.",
-   "thumb": "assets/thumbs/li-2026-11-17-use-cases.png"
+   "thumb": "assets/thumbs/li-2026-11-17-use-cases.png",
+   "skipped": {
+    "linkedin": "2026-11-17 18:54",
+    "facebook": "2026-11-17 18:54",
+    "substack_note": "2026-11-17 18:54",
+    "pinterest": "2026-11-17 18:54",
+    "x": "2026-11-17 18:54"
+   }
   },
   {
    "id": "2026-11-16-54-craft-anything-rebuilds-any-site",
@@ -6013,13 +6056,14 @@
     "youtube": "posted",
     "tiktok": "posted",
     "facebook": "posted",
-    "pinterest": "ready"
+    "pinterest": "posted"
    },
    "posted": {
     "youtube": "2026-11-17T08:58",
     "tiktok": "2026-11-17T08:58",
     "facebook": "2026-11-17T09:00",
-    "instagram": "2026-11-17T18:51"
+    "instagram": "2026-11-17T18:51",
+    "pinterest": "2026-11-17T18:51"
    },
    "copy": {
     "instagram": [
