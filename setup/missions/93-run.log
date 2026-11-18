@@ -1,0 +1,27 @@
+MISSION 93 RUN, 2026-11-18 05:07 UTC
+zip 1990409 bytes
+unzipped
+OK dashboard/files/2026-11-18/ig-bot-manager.png 568208 bytes
+OK dashboard/files/2026-11-18/li-grok-bots.png 644307 bytes
+OK dashboard/assets/thumbs/ig-2026-11-18-bot-manager.png 106809 bytes
+OK substack/articles/2026-11-18-grok-bots.md 7805 bytes
+OK setup/missions/93/apply93.cjs 4550 bytes
+OK setup/missions/93/pieces93.json 12322 bytes
+FINAL ig-2026-11-18-bot-manager | type single | due 2026-11-18 | tabs instagram,facebook,pinterest | empty none | file true | thumb true
+FINAL x-2026-11-18-bot-manager | type x | due 2026-11-18 | tabs x | empty none | file true | thumb true
+FINAL x-2026-11-18-same-price | type x | due 2026-11-18 | tabs x | empty none | file text only | thumb none
+FINAL moved X tab off ig-2026-11-17-vibe-starter
+FINAL x-2026-11-18-vibe-starter | type x | due 2026-11-18 | tabs x | empty none | file true | thumb true
+FINAL due today by type {"facebook":2,"single":2,"carousel":1,"linkedin":1,"x":3} | goal {"linkedin":1,"reel":2,"carousel":1,"single":2,"facebook":2,"x":3}
+DUE facebook | fb-2026-11-16-meme-claude-right | {"facebook_group":"ready","pinterest":"ready"}
+DUE facebook | fb-2026-11-16-meme-dev-logic | {"facebook_group":"ready","pinterest":"ready"}
+DUE single | ig-2026-11-17-vibe-starter | {"instagram":"ready","facebook":"ready","pinterest":"ready"}
+DUE carousel | ig-2026-11-18-carousel-claude-md | {"instagram":"ready","tiktok":"ready","pinterest":"ready"}
+DUE linkedin | li-2026-11-18-grok-bots | {"linkedin":"ready","facebook":"ready","substack_note":"ready","pinterest":"ready","x":"ready"}
+DUE single | ig-2026-11-18-bot-manager | {"instagram":"ready","facebook":"ready","pinterest":"ready"}
+DUE x | x-2026-11-18-bot-manager | {"x":"ready"}
+DUE x | x-2026-11-18-same-price | {"x":"ready"}
+DUE x | x-2026-11-18-vibe-starter | {"x":"ready"}
+FINAL USED row added
+FINAL ss-2026-11-18-grok-bots | words 1166 | links 20 | file true
+COMMITTED
