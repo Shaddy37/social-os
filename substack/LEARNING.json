@@ -3,30 +3,244 @@
   "updated_at": "2026-11-08",
   "current_handoff": "substack/HANDOFF-2026-11-06-mvp-v2.md",
   "current_handoff_status": "Historical setup handoff. The November 8 direct brief and latest confirmed records supersede its tutorial quality/readiness status.",
-  "current_work": {"id":"2026-11-08-reference-first-graphics","title":"Make AI graphics that explain the idea","status":"new_draft_for_user_review","delivery_task":"https://app.clickup.com/t/z8ygbxw89m","publication_status":"not_published","full_issue_repo_sync":"not_done","note":"New Sunday reference-first design article, not another version of the rejected app tutorial. No user approval or completed paste/email/device preview implied."},
-  "identity_sources": ["brand/VOICE.md", "brand/PROOF.md", "brand/POSITIONING.md", "brand/PROFILE.md"],
+  "current_work": {
+    "id": "2026-11-08-reference-first-graphics",
+    "title": "Make AI graphics that explain the idea",
+    "status": "new_draft_for_user_review",
+    "delivery_task": "https://app.clickup.com/t/z8ygbxw89m",
+    "publication_status": "not_published",
+    "full_issue_repo_sync": "not_done",
+    "note": "New Sunday reference-first design article, not another version of the rejected app tutorial. No user approval or completed paste/email/device preview implied."
+  },
+  "identity_sources": [
+    "brand/VOICE.md",
+    "brand/PROOF.md",
+    "brand/POSITIONING.md",
+    "brand/PROFILE.md"
+  ],
   "records": [
-    {"id":"system-not-one-article","kind":"preference","scope":"substack","status":"confirmed","date":"2026-11-06","quote":"I want a total system in my os for the sub stack","source":"Direct user correction in the November 6 Substack OS conversation","rule":"Every fresh agent loads identity, long-form voice, reader research, visual taste, examples and scoped learning from the repo, without this chat.","targets":["substack/README.md",".agent/workflows/substack.md",".agents/skills/substack-editor/SKILL.md"],"supersedes":["article-bundle-equals-system"]},
-    {"id":"reader-first","kind":"preference","scope":"substack","status":"confirmed","date":"2026-11-06","quote":"instead of focusing more on myself for substack I am focusing on delivering something valuable to the audience","source":"Direct user words preserved in brand/LEARNED.md","rule":"Teach the audience; no mandatory personal story. Personal words and research are distinct inputs.","targets":["substack/PLAYBOOK.md","substack/VOICE.md"]},
-    {"id":"his-brand","kind":"preference","scope":"substack","status":"confirmed","date":"2026-11-06","quote":"make sure to use the my accent color and use proper font of me these are existing as default","source":"Direct user correction preserved in brand/LEARNED.md","rule":"Use his brand, not SF Pro and Substack orange defaults.","targets":["substack/PROFILE.md","substack/VISUALS.md"]},
-    {"id":"no-repeated-cta","kind":"preference","scope":"substack","status":"confirmed","date":"2026-11-06","quote":"do not repeat same cta always like free ai guides","source":"Direct user correction preserved in brand/LEARNED.md","rule":"Choose a specific ending from this issue, different from the recent one.","targets":["substack/PLAYBOOK.md","substack/VOICE.md"]},
-    {"id":"no-writing-blockers","kind":"correction","scope":"substack","status":"confirmed","date":"2026-11-06","quote":"actually i want you tocover all this by using the real data from web i am confuse","source":"User requested sourced research; subsequent requests to continue writing","rule":"Missing personal answers and screenshots do not block research-based drafting. No invented firsthand story to fill the gap.","targets":["substack/PLAYBOOK.md"],"supersedes":["mandatory-personal-interview"]},
-    {"id":"both-covers-liked","kind":"approval","scope":"issue:2026-11-11-issue-1","status":"confirmed","date":"2026-11-06","quote":"i am kinda confuse in the dark photo and the riso both are good","source":"Direct user cover feedback","rule":"Both visual families were liked. Riso is a working choice only.","targets":["substack/VISUALS.md"],"supersedes":[]},
-    {"id":"mvp-baseline","kind":"approval","scope":"issue:2026-11-11-issue-1","status":"superseded","date":"2026-11-06","quote":"ok looks good for now add assets and more things to make it best first mvp is good","source":"Direct user response to issue 1 draft","rule":"Historical reaction only: the first draft was temporarily called a good MVP, never published gold or proof of a completed tutorial. The November 8 whole-article rejection supersedes it as a current quality/voice baseline.","targets":["substack/VOICE.md"],"superseded_by":"prior-tutorial-rejected-for-publication-nov8"},
-    {"id":"issue-1-interior-assets-rejected","kind":"correction","scope":"issue:2026-11-11-issue-1","status":"confirmed","date":"2026-11-06","quote":"ok the images the assets within the articles are not good they are bad looking can you improve them way more better","source":"Direct user feedback on the three interior graphics in issue 1, November 6, 2026; delivery task: https://app.clickup.com/t/z8ygbxw89m","rule":"The original three interior graphics were rejected and must not be reused as approved visual examples. The article text remains an MVP baseline. Rebuild the visual treatment substantially, not just cosmetic edits. The replacement v3 set is proposed only, not user-approved. Do not infer a global ban on diagrams, permanent approval of 3D/acrylic art, a cover decision or completed tutorial tests.","targets":["substack/VISUALS.md","substack/issues/2026-11-11-issue-1/ASSETS.json"],"supersedes":["issue-v2-interiors-treated-as-approved"],"later_scope_correction":"The article-text-as-MVP sentence above records the November 6 state only. The November 8 whole-article rejection supersedes it for current quality/publication status."},
-    {"id":"issue-1-charlie-structure-direction","kind":"correction","scope":"issue:2026-11-11-issue-1","status":"confirmed","date":"2026-11-06","quote":"make them more like charlie hills","source":"Direct user response to the v3 interior art, November 6, 2026; delivery task: https://app.clickup.com/t/z8ygbxw89m","rule":"Use the saved Charlie Hills references for the instructional visual structure: r19 numbered workflow, r25 split comparison and r17 grouped reference rows. Replace glossy 3D/acrylic still lifes with information-first layouts, concrete actions, readable hierarchy, thin rules and useful connections. Keep Shadab's words, Space Grotesk/DM Sans/JetBrains Mono and violet-magenta-orange gradient, not Charlie's blue/SF Pro or persona. The user's requested direction is confirmed; the new v4 exports are still for review, not approved gold. No cover change or tutorial test approval is implied.","targets":["substack/VISUALS.md"],"supersedes":["v3-glossy-interiors-as-preferred-direction"]},
-    {"id":"prior-tutorial-rejected-for-publication-nov8","kind":"rejection","scope":"issue:2026-11-11-issue-1","status":"confirmed","date":"2026-11-08","quote":"I did not publish the last one because its quality that quality was very very bad.","source":"Direct November 8 Sunday-article request; delivery task: https://app.clickup.com/t/z8ygbxw89m","rule":"The earlier app tutorial remains unpublished and is rejected as a publication-quality example. Do not call its text, illustrated versions or later interior rebuilds the current approved baseline. Retain historical reactions with their dates; latest direct feedback wins. This does not ban the topic, diagrams or a visual family globally.","targets":["substack/LEARNING.json","substack/VOICE.md"],"supersedes":["mvp-baseline","tutorial-text-as-current-approved-baseline"]},
-    {"id":"sunday-reference-first-quality-brief-nov8","kind":"preference","scope":"issue:2026-11-08-reference-first-graphics","status":"confirmed","date":"2026-11-08","quote":"Try to do after and befores. There are a lot of references in the repo.","source":"Direct November 8 commission for the first publishable Sunday article","rule":"Build a new reader-first article from actual creator references and own design history, with meaningful before/later comparisons and useful assets. Trace inspiration into an own-brand decision. Keep rejected, proposed, approved-design and verified-published statuses separate. Review content and exported assets independently. This request is not final approval, publication permission, a controlled test result or evidence that a prompt was run.","targets":["substack/VOICE.md","substack/LEARNING.json"]}
+    {
+      "id": "system-not-one-article",
+      "kind": "preference",
+      "scope": "substack",
+      "status": "confirmed",
+      "date": "2026-11-06",
+      "quote": "I want a total system in my os for the sub stack",
+      "source": "Direct user correction in the November 6 Substack OS conversation",
+      "rule": "Every fresh agent loads identity, long-form voice, reader research, visual taste, examples and scoped learning from the repo, without this chat.",
+      "targets": [
+        "substack/README.md",
+        ".agent/workflows/substack.md",
+        ".agents/skills/substack-editor/SKILL.md"
+      ],
+      "supersedes": [
+        "article-bundle-equals-system"
+      ]
+    },
+    {
+      "id": "reader-first",
+      "kind": "preference",
+      "scope": "substack",
+      "status": "confirmed",
+      "date": "2026-11-06",
+      "quote": "instead of focusing more on myself for substack I am focusing on delivering something valuable to the audience",
+      "source": "Direct user words preserved in brand/LEARNED.md",
+      "rule": "Teach the audience; no mandatory personal story. Personal words and research are distinct inputs.",
+      "targets": [
+        "substack/PLAYBOOK.md",
+        "substack/VOICE.md"
+      ]
+    },
+    {
+      "id": "his-brand",
+      "kind": "preference",
+      "scope": "substack",
+      "status": "confirmed",
+      "date": "2026-11-06",
+      "quote": "make sure to use the my accent color and use proper font of me these are existing as default",
+      "source": "Direct user correction preserved in brand/LEARNED.md",
+      "rule": "Use his brand, not SF Pro and Substack orange defaults.",
+      "targets": [
+        "substack/PROFILE.md",
+        "substack/VISUALS.md"
+      ]
+    },
+    {
+      "id": "no-repeated-cta",
+      "kind": "preference",
+      "scope": "substack",
+      "status": "confirmed",
+      "date": "2026-11-06",
+      "quote": "do not repeat same cta always like free ai guides",
+      "source": "Direct user correction preserved in brand/LEARNED.md",
+      "rule": "Choose a specific ending from this issue, different from the recent one.",
+      "targets": [
+        "substack/PLAYBOOK.md",
+        "substack/VOICE.md"
+      ]
+    },
+    {
+      "id": "no-writing-blockers",
+      "kind": "correction",
+      "scope": "substack",
+      "status": "confirmed",
+      "date": "2026-11-06",
+      "quote": "actually i want you tocover all this by using the real data from web i am confuse",
+      "source": "User requested sourced research; subsequent requests to continue writing",
+      "rule": "Missing personal answers and screenshots do not block research-based drafting. No invented firsthand story to fill the gap.",
+      "targets": [
+        "substack/PLAYBOOK.md"
+      ],
+      "supersedes": [
+        "mandatory-personal-interview"
+      ]
+    },
+    {
+      "id": "both-covers-liked",
+      "kind": "approval",
+      "scope": "issue:2026-11-11-issue-1",
+      "status": "confirmed",
+      "date": "2026-11-06",
+      "quote": "i am kinda confuse in the dark photo and the riso both are good",
+      "source": "Direct user cover feedback",
+      "rule": "Both visual families were liked. Riso is a working choice only.",
+      "targets": [
+        "substack/VISUALS.md"
+      ],
+      "supersedes": []
+    },
+    {
+      "id": "mvp-baseline",
+      "kind": "approval",
+      "scope": "issue:2026-11-11-issue-1",
+      "status": "superseded",
+      "date": "2026-11-06",
+      "quote": "ok looks good for now add assets and more things to make it best first mvp is good",
+      "source": "Direct user response to issue 1 draft",
+      "rule": "Historical reaction only: the first draft was temporarily called a good MVP, never published gold or proof of a completed tutorial. The November 8 whole-article rejection supersedes it as a current quality/voice baseline.",
+      "targets": [
+        "substack/VOICE.md"
+      ],
+      "superseded_by": "prior-tutorial-rejected-for-publication-nov8"
+    },
+    {
+      "id": "issue-1-interior-assets-rejected",
+      "kind": "correction",
+      "scope": "issue:2026-11-11-issue-1",
+      "status": "confirmed",
+      "date": "2026-11-06",
+      "quote": "ok the images the assets within the articles are not good they are bad looking can you improve them way more better",
+      "source": "Direct user feedback on the three interior graphics in issue 1, November 6, 2026; delivery task: https://app.clickup.com/t/z8ygbxw89m",
+      "rule": "The original three interior graphics were rejected and must not be reused as approved visual examples. The article text remains an MVP baseline. Rebuild the visual treatment substantially, not just cosmetic edits. The replacement v3 set is proposed only, not user-approved. Do not infer a global ban on diagrams, permanent approval of 3D/acrylic art, a cover decision or completed tutorial tests.",
+      "targets": [
+        "substack/VISUALS.md",
+        "substack/issues/2026-11-11-issue-1/ASSETS.json"
+      ],
+      "supersedes": [
+        "issue-v2-interiors-treated-as-approved"
+      ],
+      "later_scope_correction": "The article-text-as-MVP sentence above records the November 6 state only. The November 8 whole-article rejection supersedes it for current quality/publication status."
+    },
+    {
+      "id": "issue-1-charlie-structure-direction",
+      "kind": "correction",
+      "scope": "issue:2026-11-11-issue-1",
+      "status": "confirmed",
+      "date": "2026-11-06",
+      "quote": "make them more like charlie hills",
+      "source": "Direct user response to the v3 interior art, November 6, 2026; delivery task: https://app.clickup.com/t/z8ygbxw89m",
+      "rule": "Use the saved Charlie Hills references for the instructional visual structure: r19 numbered workflow, r25 split comparison and r17 grouped reference rows. Replace glossy 3D/acrylic still lifes with information-first layouts, concrete actions, readable hierarchy, thin rules and useful connections. Keep Shadab's words, Space Grotesk/DM Sans/JetBrains Mono and violet-magenta-orange gradient, not Charlie's blue/SF Pro or persona. The user's requested direction is confirmed; the new v4 exports are still for review, not approved gold. No cover change or tutorial test approval is implied.",
+      "targets": [
+        "substack/VISUALS.md"
+      ],
+      "supersedes": [
+        "v3-glossy-interiors-as-preferred-direction"
+      ]
+    },
+    {
+      "id": "prior-tutorial-rejected-for-publication-nov8",
+      "kind": "rejection",
+      "scope": "issue:2026-11-11-issue-1",
+      "status": "confirmed",
+      "date": "2026-11-08",
+      "quote": "I did not publish the last one because its quality that quality was very very bad.",
+      "source": "Direct November 8 Sunday-article request; delivery task: https://app.clickup.com/t/z8ygbxw89m",
+      "rule": "The earlier app tutorial remains unpublished and is rejected as a publication-quality example. Do not call its text, illustrated versions or later interior rebuilds the current approved baseline. Retain historical reactions with their dates; latest direct feedback wins. This does not ban the topic, diagrams or a visual family globally.",
+      "targets": [
+        "substack/LEARNING.json",
+        "substack/VOICE.md"
+      ],
+      "supersedes": [
+        "mvp-baseline",
+        "tutorial-text-as-current-approved-baseline"
+      ]
+    },
+    {
+      "id": "sunday-reference-first-quality-brief-nov8",
+      "kind": "preference",
+      "scope": "issue:2026-11-08-reference-first-graphics",
+      "status": "confirmed",
+      "date": "2026-11-08",
+      "quote": "Try to do after and befores. There are a lot of references in the repo.",
+      "source": "Direct November 8 commission for the first publishable Sunday article",
+      "rule": "Build a new reader-first article from actual creator references and own design history, with meaningful before/later comparisons and useful assets. Trace inspiration into an own-brand decision. Keep rejected, proposed, approved-design and verified-published statuses separate. Review content and exported assets independently. This request is not final approval, publication permission, a controlled test result or evidence that a prompt was run.",
+      "targets": [
+        "substack/VOICE.md",
+        "substack/LEARNING.json"
+      ]
+    }
   ],
   "examples": [
-    {"path":"substack/issues/2026-11-11-issue-1/issue.md","status":"rejected_for_publication","provenance":"Historical November 6 temporary MVP reaction superseded by the user's November 8 whole-article quality rejection. Unpublished; not current voice gold. Preserve as history, not a target."},
-    {"path":"substack/issues/2026-11-11-issue-1/issue-v2.md","status":"rejected_for_publication","provenance":"Original interiors rejected November 6; whole prior article rejected for publication November 8. Later visual rebuilds were not automatic user approval. No completed personal tutorial test or publication."},
-    {"path":"substack/issues/2026-11-11-issue-1/images/cover-1.gif","status":"provisional","provenance":"Dark-photo family liked; no permanent series approval."},
-    {"path":"substack/issues/2026-11-11-issue-1/images/cover-3.gif","status":"provisional","provenance":"Riso family liked; working layout, not permanent series approval."},
-    {"path":"substack/issues/2026-11-11-issue-1/images/01-folder-to-public-link.png","status":"rejected","provenance":"Direct user feedback: the interior assets are bad-looking and need a substantial improvement, November 6, 2026. Rejection is issue-specific, not a ban on all diagrams."},
-    {"path":"substack/issues/2026-11-11-issue-1/images/02-same-link-separate-data.png","status":"rejected","provenance":"Direct user feedback: the interior assets are bad-looking and need a substantial improvement, November 6, 2026. Rejection is issue-specific, not a ban on all diagrams."},
-    {"path":"substack/issues/2026-11-11-issue-1/images/03-before-you-share.png","status":"rejected","provenance":"Direct user feedback: the interior assets are bad-looking and need a substantial improvement, November 6, 2026. Rejection is issue-specific, not a ban on all diagrams."}
+    {
+      "path": "substack/issues/2026-11-11-issue-1/issue.md",
+      "status": "rejected_for_publication",
+      "provenance": "Historical November 6 temporary MVP reaction superseded by the user's November 8 whole-article quality rejection. Unpublished; not current voice gold. Preserve as history, not a target."
+    },
+    {
+      "path": "substack/issues/2026-11-11-issue-1/issue-v2.md",
+      "status": "rejected_for_publication",
+      "provenance": "Original interiors rejected November 6; whole prior article rejected for publication November 8. Later visual rebuilds were not automatic user approval. No completed personal tutorial test or publication."
+    },
+    {
+      "path": "substack/issues/2026-11-11-issue-1/images/cover-1.gif",
+      "status": "provisional",
+      "provenance": "Dark-photo family liked; no permanent series approval."
+    },
+    {
+      "path": "substack/issues/2026-11-11-issue-1/images/cover-3.gif",
+      "status": "provisional",
+      "provenance": "Riso family liked; working layout, not permanent series approval."
+    },
+    {
+      "path": "substack/issues/2026-11-11-issue-1/images/01-folder-to-public-link.png",
+      "status": "rejected",
+      "provenance": "Direct user feedback: the interior assets are bad-looking and need a substantial improvement, November 6, 2026. Rejection is issue-specific, not a ban on all diagrams."
+    },
+    {
+      "path": "substack/issues/2026-11-11-issue-1/images/02-same-link-separate-data.png",
+      "status": "rejected",
+      "provenance": "Direct user feedback: the interior assets are bad-looking and need a substantial improvement, November 6, 2026. Rejection is issue-specific, not a ban on all diagrams."
+    },
+    {
+      "path": "substack/issues/2026-11-11-issue-1/images/03-before-you-share.png",
+      "status": "rejected",
+      "provenance": "Direct user feedback: the interior assets are bad-looking and need a substantial improvement, November 6, 2026. Rejection is issue-specific, not a ban on all diagrams."
+    },
+    {
+      "id": "2026-11-18-grok-bots",
+      "status": "provisional",
+      "date": "2026-11-18",
+      "note": "Requested by Shadab (\"make article too\", \"html format copy paste ready\", \"proper substack os\"). One-shot kit per SHIPPING.md, riso cover with real Grok mark composited. Not yet published.",
+      "path": "substack/issues/2026-11-18-grok-bots/"
+    }
   ],
-  "cta_history": [{"issue":"2026-11-11-issue-1","status":"retired_unpublished_draft","text":"If a step breaks, reply with three things: the step number, what you expected, and what happened instead.","source":"substack/issues/2026-11-11-issue-1/stats.md"}],
-  "voice_corpus_status":"No user-edited or published Substack corpus supplied yet. The previous tutorial is rejected for publication; the new November 8 article is a proposal awaiting Shadab's wording review. Do not treat generated output as approval."
+  "cta_history": [
+    {
+      "issue": "2026-11-11-issue-1",
+      "status": "retired_unpublished_draft",
+      "text": "If a step breaks, reply with three things: the step number, what you expected, and what happened instead.",
+      "source": "substack/issues/2026-11-11-issue-1/stats.md"
+    }
+  ],
+  "voice_corpus_status": "No user-edited or published Substack corpus supplied yet. The previous tutorial is rejected for publication; the new November 8 article is a proposal awaiting Shadab's wording review. Do not treat generated output as approval."
 }
