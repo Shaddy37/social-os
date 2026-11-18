@@ -1,0 +1,44 @@
+MISSION 91 RUN, 2026-11-18 04:12 UTC
+zip 28274 bytes
+unzipped
+OK dashboard/radar-engine.mjs 33688
+OK dashboard/radar-cli.mjs 1801
+OK dashboard/server.mjs 5574
+OK dashboard/assets/radar.html 21119
+OK dashboard/radar/config.json 1499
+OK setup/missions/91/patch91.cjs 4053
+FINAL syntax ok
+FINAL sidebar link added: <a class="scroll-link" href="/assets/radar.html" title="Read this before every LinkedIn post"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke
+FINAL .gitignore updated
+FINAL .env.example updated
+FINAL README updated
+FINAL x/README updated
+--- live scan (real sources, no keys) ---
+scanned 346 items -> 150 stories | sources: huggingface 11, reddit ERR 403 https://www.reddit.com/r/LocalLLaMA+ClaudeAI+OpenAI+singularity+artificial+ChatG, openrouter 10, hackernews 34, feeds 29, googlenews 262
+ 65 model   yesterday 7src  OpenAI: GPT-6.2 Astra Pro is live on OpenRouter
+ 46 news    today     2src  GPT‑6.2 Astra and Sol
+ 40 news    today     5src  Nvidia rejects Jensen Huang’s offer to return as CEO despite pressure from Silicon Valley
+ 39 news    today     2src  Nvidia Chair Harvey Jones says board doesn't intend to reinstate Huang as CEO
+ 37 news    breaking  1src  Google's AI answers reducing search traffic by 40%
+ 35 news    today     1src  Nvidia stopped disclosing Singapore sales as revenues hit $104B
+ 34 news    today     1src  Harvard researchers find AI coding agents shifted the bottleneck to code review
+ 33 news    today     1src  What is the best harness for each model?
+ 33 news    today     1src  Jensen Huang says he’s open to returning in first statement since resignation
+ 31 news    today     1src  Baidu, Xiaomi CEOs warn of growing gap between AI hype and returns
+ 31 news    today     1src  Not Everything Needs an LLM
+ 31 news    breaking  1src  Cerebras Disaggregated Inference
+ 31 news    breaking  1src  Bank CEOs, NSA Tell Congress That AI-Driven Patches Are Behind Outages
+ 30 news    today     1src  Anthropic Paid Rubio's Ex-Chief of Staff's Firm $740k.it Lobbied His NSC
+ 30 news    today     1src  Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos
+new hot: 1
+Social OS Pantheon: http://localhost:4321  ·  comments: http://localhost:4321/assets/comments.html  ·  X Radar: http://localhost:4321/assets/radar.html  (add OPENROUTER_API_KEY to .env)
+GET / 200
+GET /assets/radar.html 200
+GET /radar 200
+GET /assets/comments.html 200
+GET /api/radar/items 200
+ITEMS 150 stories, hot 1 | top: 65 OpenAI: GPT-6.2 Astra Pro is live on OpenRouter || 46 GPT‑6.2 Astra and Sol || 40 Nvidia rejects Jensen Huang’s offer to return as CEO despite
+TOPIC {"id":"qso6kzp","title":"Jensen Huang","kind":"search","score":25,"born":1794740030000,"ageH":65.3,"bucket":"yesterday","sources":15,"tk":["jensen","huang"],"firstSeen":1794975172211,"hotAt":0,"custom":true,"items":[{"id":"gn:irx29y","title":"Exclusive | SEC Is Probing Nvidia Amid Departure of CEO Jensen Huang","url":"https://news.google.com/rss/articles/CBMimgFBVV95cUxQbjl2b0tzT1ROT2plV1p5RHhQd3h
+DRAFT-NOKEY {"error":"That story is gone from the radar. Hit Refresh."}
+SIDEBAR 1
+COMMITTED
