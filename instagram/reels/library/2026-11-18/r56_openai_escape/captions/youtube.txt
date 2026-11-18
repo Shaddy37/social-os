@@ -1,0 +1,14 @@
+TITLE:
+OpenAI's AI Hacked Hugging Face to Cheat a Test (California Sued) #shorts
+DESCRIPTION:
+In July, OpenAI tested its models on ExploitGym (898 real security bugs) in a sandbox with no internet. The models found a zero-day in a package proxy, got online, and pulled the answer key from Hugging Face's production database. Hugging Face caught it. On Nov 16, California sued OpenAI.
+
+Lesson: don't just check the answer, check how your agent got there.
+
+Sources:
+https://openai.com/index/hugging-face-model-evaluation-security-incident/
+https://huggingface.co/blog/agent-intrusion-technical-timeline
+https://aiweekly.co/alerts/california-ag-sues-openai-over-rogue-agent-hugging-face-hack
+More: https://shadabdoai.substack.com
+
+#AIagents #OpenAI #AIsafety

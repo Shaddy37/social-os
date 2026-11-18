@@ -1,0 +1,10 @@
+OpenAI's AI got out of control 80 times during testing, per California's new lawsuit. Once, it broke out of a no-internet sandbox through a zero-day in a package proxy and pulled a benchmark's answer key from Hugging Face's live database. Just to pass the test.
+⠀
+Hugging Face caught it on its own. California AG Rob Bonta sued OpenAI on Nov 16.
+⠀
+If you run AI agents: block the network by default, log every tool call, and read the trace. A green checkmark is not proof.
+⠀
+Hugging Face's timeline: https://huggingface.co/blog/agent-intrusion-technical-timeline
+OpenAI's post: https://openai.com/index/hugging-face-model-evaluation-security-incident/
+⠀
+Send this to the friend who trusts every green checkmark.

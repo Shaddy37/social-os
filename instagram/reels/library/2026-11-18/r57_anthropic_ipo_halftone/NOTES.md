@@ -1,0 +1,5 @@
+# r57 Anthropic IPO fine print · Paper Halftone · 41.1 s
+Voice: Puck r57_v2, tempo 1.0, pauses cut to 0.30 s (map embedded in index.html). Bed: m_ae4b, quiet.
+Scenes: hook octagon + TNW slip > sealed REAL NUMBER card (open loop) > flip cards WED NOV 18 / THU NOV 19 + TICKER: ANT stamp > 825,000,000 counter + $70-$78 ruler (CNBC slip) > 825M x $78 = $64.35B guide lines > 6x+ halftone meter (64bit slip) > pies 5-10% vs 20% (CNBC retail slip) > flash cut to dark radar room, beam reveals ring of words around $1.4T disc > chalk bars $1.4T vs ~$1.02T (StockAnalysis + TNW slips) > sealed card returns and opens ~$1.02T > ? diagram Option A / Option B octagons > READ THE FINE PRINT stamp > NOT FINANCIAL ADVICE.
+Assets: Claude sign photo by Brecht Corbeel (Unsplash, via stockanalysis), Nasdaq board photo (64bit header), real slips from TNW, CNBC (Nov 10 + Nov 16), 64bit, StockAnalysis.
+Retention: open loop visible to the payoff, re-hook every 8-10 s, one big cut (radar room) before the payoff, CTA after the payoff.

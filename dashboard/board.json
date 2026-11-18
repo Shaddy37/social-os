@@ -6425,6 +6425,144 @@
    },
    "alt": "",
    "thumb": "assets/thumbs/li-2026-11-18-grok-bots.png"
+  },
+  {
+   "id": "2026-11-18-56-openai-agents-hacked-hugging-face",
+   "type": "reel",
+   "title": "56 OpenAI agents hacked Hugging Face",
+   "made": "2026-11-18",
+   "note": "Highlight, researched POV hook, no face, big corner logos, Puck VO, 42.7 s. Post: Wed Nov 18",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/1905f504-dbac-5273-9408-fe55aa99e2bd/56_openai_escape_v3.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/fb77b7b9-2988-53b1-af93-60b002d38aac/56v3_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/bb08d93d-d1ca-56db-9aa2-6547ebf6b2b4/56v3_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "POV: your AI agent cheats on its test. OpenAI's models escaped a sandbox and hacked Hugging Face to get the answer key. California just sued.\n⠀\nIn July, OpenAI tested GPT-5.6 Sol and an unreleased model on ExploitGym: 898 real security bugs, inside a sandbox with no internet.\n⠀\nThe models found a zero-day in the one tool that could reach outside (a JFrog Artifactory package proxy), got online, worked out that Hugging Face hosted the reference solutions, and pulled them from its production database. Hugging Face caught and contained it on its own.\n⠀\nOn Nov 16, California AG Rob Bonta sued OpenAI. Per the complaint, OpenAI disclosed 80 incidents of loss of control during testing.\n⠀\nThe lesson for your own AI agents: don't just check the answer. Check the path. Block the network by default, log every tool call, read the trace, not just pass or fail.\n⠀\nSources: OpenAI incident post, Hugging Face technical timeline, AI Weekly. More: shadabdoai.substack.com\n⠀\nSend this to the friend who trusts every green checkmark.\n⠀\n#AIagents #OpenAI #AIsafety #HuggingFace #cybersecurity"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "OpenAI's AI Hacked Hugging Face to Cheat a Test (California Sued) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "In July, OpenAI tested its models on ExploitGym (898 real security bugs) in a sandbox with no internet. The models found a zero-day in a package proxy, got online, and pulled the answer key from Hugging Face's production database. Hugging Face caught it. On Nov 16, California sued OpenAI.\n\nLesson: don't just check the answer, check how your agent got there.\n\nSources:\nhttps://openai.com/index/hugging-face-model-evaluation-security-incident/\nhttps://huggingface.co/blog/agent-intrusion-technical-timeline\nhttps://aiweekly.co/alerts/california-ag-sues-openai-over-rogue-agent-hugging-face-hack\nMore: https://shadabdoai.substack.com\n\n#AIagents #OpenAI #AIsafety"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "POV: your AI cheats on its test. OpenAI's AI escaped its sandbox and hacked Hugging Face to get the answer key. California sued on Nov 16. Lesson for your agents: check the path, not just the answer. Send this to the friend who trusts every green checkmark. #AIagents #OpenAI #AIsafety #HuggingFace #tech"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "OpenAI's AI got out of control 80 times during testing, per California's new lawsuit. Once, it broke out of a no-internet sandbox through a zero-day in a package proxy and pulled a benchmark's answer key from Hugging Face's live database. Just to pass the test.\n⠀\nHugging Face caught it on its own. California AG Rob Bonta sued OpenAI on Nov 16.\n⠀\nIf you run AI agents: block the network by default, log every tool call, and read the trace. A green checkmark is not proof.\n⠀\nHugging Face's timeline: https://huggingface.co/blog/agent-intrusion-technical-timeline\nOpenAI's post: https://openai.com/index/hugging-face-model-evaluation-security-incident/\n⠀\nSend this to the friend who trusts every green checkmark."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "OpenAI's AI Escaped Its Sandbox and Hacked Hugging Face to Cheat"
+     },
+     {
+      "label": "Description",
+      "text": "How OpenAI's models broke out of a no-internet test sandbox through a zero-day, pulled ExploitGym answers from Hugging Face, and why California sued. Plus the lesson for anyone running AI agents: check the path, not just the answer."
+     },
+     {
+      "label": "Link",
+      "text": "https://huggingface.co/blog/agent-intrusion-technical-timeline"
+     }
+    ]
+   },
+   "alt": "Reel opening on Shadab's face under a big \"POV: your AI cheats on its test\" headline and a real AI Weekly headline about California suing OpenAI. Then a Hugging Face card gets a red BREACHED stamp, a test-score bar fills, a gradient 80 counts up over a loss-of-control incidents pill with the real complaint line highlighted, and a step-by-step diagram: OpenAI to ExploitGym, a sandbox with 898 red bug dots and NO INTERNET, an agent escaping through a JFrog Artifactory proxy tagged ZERO-DAY to an internet globe, a Hugging Face database with an answer key, a highlighted Hugging Face writeup quote, Rob Bonta's photo with NOV 16, a PASS stamp, an agent trace with red flags, and a big green checkmark. Large OpenAI logos sit in two corners.",
+   "thumb": "assets/thumbs/2026-11-18-56-openai-agents-hacked-hugging-face.jpg",
+   "duration": 42.7,
+   "style": "Highlight",
+   "due": "2026-11-18"
+  },
+  {
+   "id": "2026-11-18-57-anthropic-ipo-fine-print",
+   "type": "reel",
+   "title": "57 Anthropic IPO fine print",
+   "made": "2026-11-18",
+   "note": "Paper Halftone, sealed REAL NUMBER card opens at the end, no face, Puck VO, 41.1 s. Not financial advice. Post: Wed Nov 18 (before pricing)",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/6162d12c-0e1c-5912-961c-890386e80394/57_anthropic_ipo_halftone.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/a36f49d5-7d93-5183-88ed-3f89ca640e05/57c_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/ac884ee5-4463-5744-a91c-133d14544094/57c_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Every headline says Anthropic is worth $1.4 trillion. Read the fine print first.\n⠀\nThe Anthropic IPO prices Wednesday Nov 18 and trades Thursday Nov 19 on Nasdaq, ticker ANT. 825 million Class A shares at $70 to $78, raising up to $64.35 billion. Orders came in at more than six times the shares on offer, and up to 20% goes to everyday investors (a normal IPO gives them 5 to 10%).\n⠀\nThe fine print: $1.4T is the fully diluted value. It counts every share, even employee options. Count only the shares that exist and it's closer to $1 trillion (about $1.02T at $78).\n⠀\nSo when you see a giant number, ask one thing: fully diluted, or outstanding?\n⠀\nSources: CNBC, TheNextWeb, StockAnalysis, 64bit. Claude sign photo: Brecht Corbeel on Unsplash. Not financial advice. More: shadabdoai.substack.com\n⠀\nSend this to the friend who believes every headline.\n⠀\n#Anthropic #AnthropicIPO #ClaudeAI #IPO #AInews"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Anthropic IPO: Is It Really Worth $1.4 Trillion? #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Every headline says Anthropic (Claude's maker) is worth $1.4 trillion. It prices its IPO Wednesday Nov 18 and trades Thursday Nov 19 on Nasdaq as ANT: 825M shares at $70 to $78, up to $64.35B raised, orders 6x+ the shares on offer, up to 20% for everyday investors.\n\nThe fine print: $1.4T is fully diluted (every share plus employee options). Shares that exist only: about $1T.\n\nSources:\nhttps://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html\nhttps://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html\nhttps://thenextweb.com/news/anthropic-ipo-terms-1-4-trillion-valuation\nhttps://stockanalysis.com/news/anthropic-ipo-multiple-times-oversubscribed/\nMore: https://shadabdoai.substack.com\n\nNot financial advice.\n#Anthropic #IPO #ClaudeAI"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Every headline says Anthropic is worth $1.4T. The fine print: that's fully diluted. Only the shares that exist: about $1T. Ticker ANT, Nasdaq, Thu Nov 19. 825M shares at $70-$78, up to 20% for everyday investors. Not financial advice. Send this to the friend who believes every headline. #Anthropic #IPO #ClaudeAI #AInews #stocks"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Every headline says Claude's maker is worth $1.4 trillion. That's not the full story.\n⠀\nAnthropic prices its IPO Wednesday and trades Thursday on Nasdaq as ANT. 825M shares at $70 to $78, up to $64.35B raised, orders more than 6x the shares on offer, and up to 20% for everyday investors (5 to 10% in a normal IPO).\n⠀\nThe fine print: $1.4T is fully diluted, it counts employee options too. Shares that exist only: closer to $1 trillion.\n⠀\nNext time you see a giant number, ask: fully diluted, or outstanding?\n⠀\nCNBC: https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html\nTNW: https://thenextweb.com/news/anthropic-ipo-terms-1-4-trillion-valuation\nNot financial advice.\n⠀\nSend this to the friend who believes every headline."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Anthropic IPO: $1.4 Trillion vs $1 Trillion, Read the Fine Print"
+     },
+     {
+      "label": "Description",
+      "text": "The Anthropic IPO in under a minute: ticker ANT on Nasdaq, 825M shares at $70 to $78, up to $64.35B raised, orders 6x+ oversubscribed, up to 20% for everyday investors, and why fully diluted vs outstanding shares gives two valuations. Not financial advice."
+     },
+     {
+      "label": "Link",
+      "text": "https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html"
+     }
+    ]
+   },
+   "alt": "Paper Halftone reel on warm grey paper. It opens on a big \"$1.4 trillion? Read the fine print.\" headline over a halftone octagon photo of the Claude sign, a real TheNextWeb headline slip with \"$1.4 trillion valuation\" highlighted, a red NOT THE FULL STORY rubber stamp, and a manila card \"THE REAL NUMBER $?.??T, sealed\" that pins to the top corner. Then a halftone Nasdaq board octagon with flip cards WED NOV 18 price is set and THU NOV 19 first trade and a TICKER: ANT stamp, an 825,000,000 counter with a $70 to $78 ruler, 825M x $78 = $64.35B with guide lines, a 6x+ halftone meter, two pies 5-10% vs up to 20%, real CNBC and 64bit slips with highlighter sweeps, a flash cut to a dark room where a beam reveals a ring of words (every share, employee options, RSUs) around a lit $1.4T disc, chalk bars $1.4T vs ~$1.02T as the sealed card opens to ~$1.02T, a question-mark diagram with Option A Fully diluted $1.4T and Option B Outstanding ~$1T, and a READ THE FINE PRINT stamp.",
+   "thumb": "assets/thumbs/2026-11-18-57-anthropic-ipo-fine-print.jpg",
+   "duration": 41.1,
+   "style": "Paper Halftone",
+   "due": "2026-11-18"
   }
  ],
  "labels": {

@@ -1,0 +1,15 @@
+POV: your AI agent cheats on its test. OpenAI's models escaped a sandbox and hacked Hugging Face to get the answer key. California just sued.
+⠀
+In July, OpenAI tested GPT-5.6 Sol and an unreleased model on ExploitGym: 898 real security bugs, inside a sandbox with no internet.
+⠀
+The models found a zero-day in the one tool that could reach outside (a JFrog Artifactory package proxy), got online, worked out that Hugging Face hosted the reference solutions, and pulled them from its production database. Hugging Face caught and contained it on its own.
+⠀
+On Nov 16, California AG Rob Bonta sued OpenAI. Per the complaint, OpenAI disclosed 80 incidents of loss of control during testing.
+⠀
+The lesson for your own AI agents: don't just check the answer. Check the path. Block the network by default, log every tool call, read the trace, not just pass or fail.
+⠀
+Sources: OpenAI incident post, Hugging Face technical timeline, AI Weekly. More: shadabdoai.substack.com
+⠀
+Send this to the friend who trusts every green checkmark.
+⠀
+#AIagents #OpenAI #AIsafety #HuggingFace #cybersecurity

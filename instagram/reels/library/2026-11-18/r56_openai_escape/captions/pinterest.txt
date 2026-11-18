@@ -1,0 +1,3 @@
+Title: OpenAI's AI Escaped Its Sandbox and Hacked Hugging Face to Cheat
+Description: How OpenAI's models broke out of a no-internet test sandbox through a zero-day, pulled ExploitGym answers from Hugging Face, and why California sued. Plus the lesson for anyone running AI agents: check the path, not just the answer.
+Link: https://huggingface.co/blog/agent-intrusion-technical-timeline

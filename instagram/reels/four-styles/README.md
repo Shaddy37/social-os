@@ -9,7 +9,6 @@ Each one copies the animation language of a reference reel in our gradient theme
 |---|---|---|---|---|---|
 | **Orbit Dial** (favorite) | ORBIT | light grey keynote, blur-slam name, person rising inside a tilted logo orbit, metal coin dial flipping through the parts | people, companies, one thing with many parts | `../library/2026-11-14/r50_sundar` | `ORBIT-DIAL.md` |
 | **Paper Halftone** | HALFTONE | paper dossier, halftone octagon cards that split open, eyeball, dark radar room, chalk charts | history, predictions, studies, then vs now | `../library/2026-11-14/r48_turing` | `PAPER-HALFTONE.md` |
-| **Glass Fintech** | GLASS | near-black glass UI, pocket cards, cursor clicks, Y-flips to a cream world with bars and receipts | money, pricing, hidden costs, settings | `../library/2026-11-14/r49_thinking_bill` | `GLASS-FINTECH.md` |
 | **Swiss Editorial** | SWISS | white magazine spread, huge black type, gradient blocks, statues and art, slide pushes (after card only) | big ideas, new words, manifestos, rules | `../library/2026-11-14/r51_vibe_coding` | `SWISS-EDITORIAL.md` |
 
 ## Pipeline (same for all four)
@@ -20,3 +19,6 @@ Each one copies the animation language of a reference reel in our gradient theme
 5. `engine/mix.py`: voice, ducked bed (-20 dB under voice), synth SFX on every beat (`engine/sfx.py`), loudnorm -14 LUFS.
 6. QA: a watch-through check for cut-off text, covered faces, dead air and sync. Fix, re-render.
 7. Cover 1080x1920 with all text inside the 3:4 grid crop, 2:3 Pinterest pin, captions for every platform tab, then the board in the same push.
+
+**Retired Nov 18, 2026 (owner):** Glass Fintech. Its guide and gold folder are deleted. Never use it or its moves.
+Second Paper Halftone gold: `../library/2026-11-18/r57_anthropic_ipo_halftone` (news with a big number, sealed-card open loop).

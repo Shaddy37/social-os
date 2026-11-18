@@ -106,3 +106,4 @@ rv58 · 2026-11-17 · VO reels 56-57 + sources
 rv59 · 2026-11-18 · new hooks VO + IPO sources + glass audit
 92 · 2026-11-18 · LinkedIn Nov 18: 630 free Grok Bots (static PNG) + 5 hook options + carousel drawer fix
 93 · 2026-11-18 · Nov 18: single bot-manager, 3 X pieces, Substack Grok repos article
+rv60 · 2026-11-18 · reels 56-57 on the board, due Wed Nov 18; Glass Fintech retired; REEL-HOOKS
