@@ -1,0 +1,102 @@
+MISSION rv59 RUN, 2026-11-18 04:14 UTC
+VOICE OK r56_hook2 gemini-3.8-flash-tts 432028 bytes
+VOICE OK r57_v2 gemini-3.8-flash-tts 2050588 bytes
+GOT face brand/assets/face.png 1351398
+GOT face ./instagram/library/profile/profile-sticker.png 1351398
+GOT logo anthropic
+GOT logo claude
+--- GLASS FINTECH MENTIONS (file:line) ---
+./brand/LEARNED.md:236:- Four styles approved: Paper Halftone, Glass Fintech, Orbit Dial, Swiss Editorial (instagram/reels/four-styles/README.md).
+./dashboard/board.json:4545:   "note": "Glass Fintech, Puck VO, 41 s. Post: Sat Nov 14",
+./dashboard/board.json:4606:   "style": "Glass Fintech",
+./instagram/USED.md:139:| 49 | 2026-11-14 | Claude hidden thinking bill (Glass Fintech) | props: frosted Claude response card with blurred hidden thinking bars + HIDDEN chip + floating +$0.02 tags + BILLED counter, docs 
+./instagram/reels/four-styles/README.md:12:| **Glass Fintech** | GLASS | near-black glass UI, pocket cards, cursor clicks, Y-flips to a cream world with bars and receipts | money, pricing, hidden costs, settings | `../li
+./instagram/reels/four-styles/GLASS-FINTECH.md:1:# Glass Fintech (code GLASS)
+./instagram/reels/library/2026-11-14/r49_thinking_bill/NOTES.md:1:# Reel 49 Claude thinking bill (Glass Fintech)
+./instagram/reels/STYLES.md:12:| **Glass Fintech** | `four-styles/engine/` | **active, named style** | Money, pricing, bills, settings, "the hidden cost" topics. Guide: `four-styles/GLASS-FINTECH.md` |
+./instagram/reels/STYLES.md:30:| Glass Fintech | GLASS | r49 Claude thinking bill (`library/2026-11-14/r49_thinking_bill/`) | `four-styles/GLASS-FINTECH.md` |
+./instagram/reels/STYLES.md:43:2. The four named styles (Orbit Dial, Paper Halftone, Glass Fintech, Swiss Editorial) are used when the owner names one, or when he asks for "one of the new styles". Then pick the style who
+./instagram/reels/STYLES.md:44:3. Gold references: Kinetic = `library/2026-11-13/r47_kinetic/` (list) and `library/2026-11-10/harness_kinetic/` (explainer). Orbit Dial = r50. Paper Halftone = r48. Glass Fintech = r49. Sw
+--- END MENTIONS ---
+NOTES.md
+captions
+cover.jpg
+hook.md
+index.html
+pin.jpg
+SHOT cnbc16-top | Anthropic IPO guide: The price range, date and more
+SHOT cn_ant
+SHOT cn_825
+SHOT cn_retail
+SHOT cn_1405
+SHOT cnbc10-top | Anthropic sets price range of $70 to $78 in upcoming IPO
+SHOT cn_typ
+SHOT cn_dil
+SHOT tnw-top | Anthropic’s IPO seeks up to $64.4B at a $1.4 trillion valuation
+SHOT tnw_1t
+SHOT stockan-top | Anthropic's IPO is said to be multiple times oversubscribed at $70 to $78 a share
+SHOT sa_102
+SHOT sa_every
+SHOT invest-top | 
+MISS iv_7x locator.scrollIntoViewIfNeeded: Timeout 7000ms exceeded.
+SHOT guardian-top | Anthropic IPO: how can I buy shares, and is it worth it? | Anthropic | The Guardian
+SHOT gd_825
+SHOT bit64-top | Anthropic set to price its IPO on Wednesday as books run six times oversubscribed | 64bit
+SHOT b64_6x
+SHOT ialpha-top | Anthropic's IPO order book is set to close as the Claude maker prepares to price on Wednes
+SHOT ia_26b
+total 15196
+drwxr-xr-x  2 runner runner    4096 Nov 18 04:17 .
+drwxrwxrwt 13 root   root      4096 Nov 18 04:17 ..
+-rw-r--r--  1 runner runner   55290 Nov 18 04:17 b64_6x.png
+-rw-r--r--  1 runner runner 1532556 Nov 18 04:17 bit64-top.png
+-rw-r--r--  1 runner runner   70759 Nov 18 04:15 cn_1405.png
+-rw-r--r--  1 runner runner   38390 Nov 18 04:15 cn_825.png
+-rw-r--r--  1 runner runner   38390 Nov 18 04:15 cn_ant.png
+-rw-r--r--  1 runner runner   39852 Nov 18 04:15 cn_dil.png
+-rw-r--r--  1 runner runner   38390 Nov 18 04:15 cn_retail.png
+-rw-r--r--  1 runner runner   47253 Nov 18 04:15 cn_typ.png
+-rw-r--r--  1 runner runner  716344 Nov 18 04:15 cnbc10-top.png
+-rw-r--r--  1 runner runner 1052854 Nov 18 04:15 cnbc16-top.png
+-rw-r--r--  1 runner runner 1351398 Nov 18 04:15 face_face.png
+-rw-r--r--  1 runner runner 1351398 Nov 18 04:15 face_profile-sticker.png
+-rw-r--r--  1 runner runner   55582 Nov 18 04:16 gd_825.png
+-rw-r--r--  1 runner runner 1267214 Nov 18 04:16 guardian-top.png
+-rw-r--r--  1 runner runner   30686 Nov 18 04:17 ia_26b.png
+-rw-r--r--  1 runner runner 1760092 Nov 18 04:17 ialpha-top.png
+-rw-r--r--  1 runner runner   72912 Nov 18 04:16 invest-top.png
+-rw-r--r--  1 runner runner     281 Nov 18 04:15 logo2_anthropic.svg
+-rw-r--r--  1 runner runner    1921 Nov 18 04:15 logo2_claude.svg
+-rw-r--r--  1 runner runner  432028 Nov 18 04:14 r56_hook2_vo.wav
+-rw-r--r--  1 runner runner 2050588 Nov 18 04:15 r57_v2_vo.wav
+-rw-r--r--  1 runner runner   73804 Nov 18 04:16 sa_102.png
+-rw-r--r--  1 runner runner   73804 Nov 18 04:16 sa_every.png
+-rw-r--r--  1 runner runner 1420461 Nov 18 04:16 stockan-top.png
+-rw-r--r--  1 runner runner 1892236 Nov 18 04:16 tnw-top.png
+-rw-r--r--  1 runner runner   36037 Nov 18 04:16 tnw_1t.png
+UPLOADED b64_6x.png
+UPLOADED bit64-top.png
+UPLOADED cn_1405.png
+UPLOADED cn_825.png
+UPLOADED cn_ant.png
+UPLOADED cn_dil.png
+UPLOADED cn_retail.png
+UPLOADED cn_typ.png
+UPLOADED cnbc10-top.png
+UPLOADED cnbc16-top.png
+UPLOADED face_face.png
+UPLOADED face_profile-sticker.png
+UPLOADED gd_825.png
+UPLOADED guardian-top.png
+UPLOADED ia_26b.png
+UPLOADED ialpha-top.png
+UPLOADED invest-top.png
+UPLOADED logo2_anthropic.svg
+UPLOADED logo2_claude.svg
+UPLOADED r56_hook2_vo.wav
+UPLOADED r57_v2_vo.wav
+UPLOADED sa_102.png
+UPLOADED sa_every.png
+UPLOADED stockan-top.png
+UPLOADED tnw-top.png
+UPLOADED tnw_1t.png
