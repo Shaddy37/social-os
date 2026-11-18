@@ -68,6 +68,13 @@
       "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b"
     },
     {
+      "name": "rea-video",
+      "repo": "JuneYaooo/rea-video",
+      "path": "skills/rea-video",
+      "commit": "56dd8f99a43abd0d5c69ae1d972dfd887e50a81a",
+      "note": "CLI via setup/install-rea-video.sh (lives in ~/.rea-video-src). OS wrapper: .agents/skills/rea-video/SKILL.md"
+    },
+    {
       "name": "skill-creator",
       "repo": "anthropics/skills",
       "path": "skills/skill-creator",
