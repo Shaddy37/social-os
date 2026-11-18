@@ -5727,12 +5727,14 @@
     "main": "files/2026-11-17/ig-ai-toolbox.png"
    },
    "status": {
-    "instagram": "ready",
+    "instagram": "posted",
     "facebook": "ready",
     "pinterest": "ready",
     "x": "ready"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-18T09:28"
+   },
    "copy": {
     "instagram": [
      {
@@ -5772,7 +5774,8 @@
     ]
    },
    "alt": "Photo of an open red toolbox on white. Labels with arrows: hammer = Claude Code (hits every file in the repo), screwdriver = Codex (finds the loose screw), tape measure = Tests (measure before you merge), yellow note = The plan (written before any prompt), zip ties = CLAUDE.md (stops it wandering off), flashlight = git diff (shows what it really changed), receipt = The API bill (always at the bottom). Bottom line: pick the tool, then type the prompt.",
-   "thumb": "assets/thumbs/ig-2026-11-17-ai-toolbox.png"
+   "thumb": "assets/thumbs/ig-2026-11-17-ai-toolbox.png",
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-17-vibe-starter",
