@@ -1,0 +1,24 @@
+MISSION 92 RUN, 2026-11-18 04:47 UTC
+zip 1416454 bytes
+unzipped
+OK dashboard/files/2026-11-18/li-grok-bots.png 642905 bytes
+OK dashboard/assets/thumbs/li-2026-11-18-grok-bots.png 166512 bytes
+OK setup/missions/92/apply92.cjs 2553 bytes
+OK setup/missions/92/copy92.json 4395 bytes
+FINAL li-2026-11-18-grok-bots | tabs linkedin,facebook,substack_note,pinterest,x | empty none | li chars 1557
+FILE files/2026-11-18/li-grok-bots.png ok
+FILE assets/thumbs/li-2026-11-18-grok-bots.png ok
+DUE 2026-11-18 5 | facebook:fb-2026-11-16-meme-claude-right, facebook:fb-2026-11-16-meme-dev-logic, single:ig-2026-11-17-vibe-starter, carousel:ig-2026-11-18-carousel-claude-md, linkedin:li-2026-11-18-grok-bots
+FINAL hook | blocks changed 4 | line1 "Paid marketplaces charge $39 per bot. GitHub charges $0." | words 9 | chars 1527 | old hook left false
+FINAL carousels fixed 2 | ig-2026-11-17-carousel-ship-solo-2 (7 slides, on disk 7), ig-2026-11-18-carousel-claude-md (10 slides, on disk 10)
+FINAL pieces with odd file shapes left 0 
+FINAL app.js patched true | files guard true | slides guard 3
+FINAL rule added
+app.js syntax OK
+SLOP SCAN linkedin/posts/2026-11-18-grok-bots/alt.txt: score 60 | red 2 | amber 2 | 648 chars | line 1 648 chars
+  RED   Line 1 over 140 characters [648 chars] : Cut it to one idea, 4 to 10 words
+  RED   No first person : Write what you did: "I built", "my agent"
+  AMBER Lines 1 + 2 run past the mobile fold [648 chars] : Keep both under ~140 characters
+  AMBER Very short [648 chars] : Under ~300 is weak unless the visual carries it
+  ok    Has a number
+COMMITTED
