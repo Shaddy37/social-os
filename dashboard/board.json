@@ -6574,6 +6574,71 @@
    "duration": 41.1,
    "style": "Paper Halftone",
    "due": "2026-11-18"
+  },
+  {
+   "id": "reel-58",
+   "type": "reel",
+   "title": "58 Jensen Huang, dishwasher to $5 trillion",
+   "made": "2026-11-18",
+   "note": "Editorial Poster (NEW), Puck VO, 50 s, gradient accents, real Commons photos credited in the caption",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/65e70b39-0880-5bdc-857a-7030a5dcf649/r58_jensen_final_v2voice.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/11d8d286-3311-5a2d-92e4-01204c1388c4/r58_cover.jpg",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/3eb85a4c-8dae-5383-8a28-5f416bd05471/r58_pin_1000x1500.jpg"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Jensen Huang went from washing dishes at Denny's to running Nvidia, the first company ever worth $5 trillion.\n\nRIVA 128, the GPU, CUDA, AlexNet, the first DGX-1 for OpenAI. 33 years of Nvidia in 50 seconds.\n\nSend this to the friend who thinks their first job decides everything.\n\nPhotos: Wikimedia Commons (Presidential Office of Taiwan CC BY 2.0, NVIDIA Taiwan CC BY 2.0, Anders Eidesvik CC BY-SA 4.0, RIVA 128 public domain).\n\n#jensenhuang #nvidia #ai #techhistory #gpu"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "From Denny's dishwasher to the first $5 trillion company #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Jensen Huang washed dishes at Denny's at 15, then planned Nvidia in one of its booths. Thirty days from broke, the RIVA 128, the GPU, CUDA, AlexNet, the first DGX-1 for OpenAI, and the $5 trillion day on October 29, 2025.\n\nSend this to the friend who thinks their first job decides everything.\n\nPhotos: Wikimedia Commons (CC BY 2.0, CC BY-SA 4.0, public domain).\n#jensenhuang #nvidia #ai"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Jensen Huang: Denny's dishwasher to the first $5 trillion company. Nvidia's whole story in 50 seconds. Send this to the friend who thinks their first job decides everything. #jensenhuang #nvidia #ai #techhistory"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "At 15, Jensen Huang was washing dishes at Denny's. Then he planned Nvidia in one of its booths.\n\nThree years in they were 30 days from going broke. One chip saved them. Then CUDA, AlexNet, the first DGX-1 for OpenAI, and on October 29, 2025, the first company ever worth $5 trillion.\n\nSend this to the friend who thinks their first job decides everything."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Jensen Huang: from Denny's dishwasher to the first $5 trillion company"
+     },
+     {
+      "label": "Description",
+      "text": "Nvidia's story in 50 seconds: the Denny's booth, 30 days from broke, the RIVA 128, the GPU, CUDA, AlexNet, the first DGX-1 for OpenAI and the $5 trillion day. AI history, tech founders, Jensen Huang."
+     }
+    ]
+   },
+   "alt": "Black and white editorial reel: a cutout of Jensen Huang in his leather jacket under the words \"Dishwasher to $5 trillion.\" in a violet to orange gradient, followed by a 30 days left calendar, the RIVA 128 chip, a GPU dictionary card, a CUDA code window, two GTX 580 cards training AlexNet, the DGX-1 note to OpenAI, a ChatGPT card with chips piling up, a framed portrait, and a newspaper front page reading NVIDIA HITS $5 TRILLION.",
+   "thumb": "assets/thumbs/reel-58.jpg",
+   "duration": 50,
+   "style": "Editorial Poster",
+   "due": "2026-11-19"
   }
  ],
  "labels": {

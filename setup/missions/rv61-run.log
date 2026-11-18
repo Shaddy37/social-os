@@ -1,8 +1,18 @@
-MISSION rv61 RUN (retry), 2026-11-18 07:19 UTC
-try 1: 274482 bytes, HTML document, ASCII text, with very long lines (65536), wit
-try 2: 274482 bytes, HTML document, ASCII text, with very long lines (65536), wit
-try 3: 274482 bytes, HTML document, ASCII text, with very long lines (65536), wit
-try 4: 274482 bytes, HTML document, ASCII text, with very long lines (65536), wit
-try 5: 274482 bytes, HTML document, ASCII text, with very long lines (65536), wit
-ZIP FAILED, nothing installed
-<!doctype html><html dir="ltr" lang="en-US"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self' https://app-cdn.clickup.com; base-uri 'self' https://app-cdn.clickup.com; script-src 'self' blob: 'wasm-unsafe-eval' https://apis.google.com https://accounts
+MISSION rv61 RUN (retry), 2026-11-18 07:23 UTC
+try 1: 311992 bytes, Zip archive data, made by v3.0 UNIX, extract using at least 
+ZIP OK (6 caption files)
+ADDED reel-58 (instagram, youtube, tiktok, facebook, pinterest) with captions for instagram, youtube, tiktok, facebook, pinterest
+tab instagram: 1 caption blocks
+tab youtube: 2 caption blocks
+tab tiktok: 1 caption blocks
+tab facebook: 1 caption blocks
+tab pinterest: 2 caption blocks
+thumb assets/thumbs/reel-58.jpg exists=true
+main https://t9018822343.p.clickup-attachments.com/t9018822343/65e70b39-0880-5bdc-857a-7030a5dcf649/r58_jensen_final_v2voice.mp4?view=open
+alt 432 chars
+due 2026-11-19
+CHECKS PASS
+USED.md row added
+STYLES.md entry added
+engine v2 saved
+library folder saved

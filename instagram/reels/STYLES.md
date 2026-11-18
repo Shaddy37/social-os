@@ -55,3 +55,6 @@ r54 Craft Anything + r55 pixelfx = Kinetic applied to GitHub repos: real app cro
 - **Hooks + retention:** every reel follows instagram/reels/REEL-HOOKS.md (1-8 word on-screen hook that is not the voice line, recognition shapes, voice at 0 s, open loop visible until the payoff, re-hook every 8-10 s).
 - **Corner logos:** big (about 250-300 px, fixed corners) or none. Tiny 90 px corner logos are banned (owner: "very odd a tiny size").
 - Gold for the open loop: library/2026-11-18/r57_anthropic_ipo_halftone (sealed REAL NUMBER card opens at the end).
+
+## Editorial Poster (NEW, Nov 18, r58, approved by Shadab: "push this to dashboard")
+Reverse engineered with rea-video from the gozmotion "Vito Corleone" tribute (the playing video only, never the "Comment X" wrapper). Grey poster card + grain, BW photo cutouts with soft shadows, serif setup lines + bold sans punch words, ONE accent = the brand gradient (#6D28D9 > #C026D3 > #EA580C), words appear ghost-grey and blur into ink on their spoken word, a dashed gradient selection box with handles on the first punch word, props pop with a back ease (framed photo cards, drawn UI cards, a tilted newspaper for the payoff), gradient year chip at the top as the re-hook. No italics. Guide + engine: instagram/reels/editorial-poster/ (v2 engine syncs to any VO: engine/v2/timing.py).
