@@ -5792,8 +5792,7 @@
    "status": {
     "instagram": "ready",
     "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
+    "pinterest": "ready"
    },
    "posted": {},
    "copy": {
@@ -5821,16 +5820,6 @@
      {
       "label": "Link",
       "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "X post 23:00 PKT (attach the PNG)",
-      "text": "47 app ideas, 14 domains, 0 apps live. Sound familiar?\n⠀\nThe vibe coder starter pack:\n→ iced coffee for every meal\n→ blue-light glasses for the aesthetic\n→ a USB-C hub where 1 of 9 ports works\n→ an app that only lives on localhost:3000\n⠀\nLaunching next week. Again."
-     },
-     {
-      "label": "Reply 1 (right after)",
-      "text": "I write about actually shipping with AI agents, free: https://shadabdoai.substack.com"
      }
     ]
    },
@@ -6268,6 +6257,323 @@
    "alt": "Infographic with the Grok Bot logo, titled 630 ready-made Grok Bots, $26,128 if you bought them. Stats: 20 GitHub repos, 630 ready bots, 82 skills, $0 to copy any of them. Note: marketplace price $39 a bot and $19 a skill, Grok Bot plan not included. A grid of 20 numbered repo cards in five colour groups (teams and templates, crews, life admin, inbox and growth, control room), each with an app icon (Grok, Gmail, X, Chrome, Claude and Codex where they apply), the repo name, what it does, the GitHub owner and a tag. Three cards are marked asks first. Bottom bar: Start with 2, not 20. One team template and one bot that saves you an hour today.",
    "thumb": "assets/thumbs/li-2026-11-18-grok-bots.png",
    "notes": "HOOK OPTIONS (swap lines 1 and 2 of the post if you like another one)\n1. Paid marketplaces charge $39 per bot. GitHub charges $0.\n   20 repos now ship 630 Grok Bots. I'd install only 2.   <- in the post now\n2. 20 GitHub repos just made 630 Grok Bots free.\n   That's $26,128 at marketplace prices. I'd install 2.\n3. I'd skip 628 of these 630 free Grok Bots.\n   Start with 2. The trick is picking which 2.\n4. 630 Grok Bots, 82 skills, $0. Only 3 ask first.\n   That's the one thing I check before I install any bot.\n5. $26,128 worth of Grok Bots, free on GitHub today.\n   Marketplaces still charge $39 a bot and $19 a skill."
+  },
+  {
+   "id": "ig-2026-11-18-bot-manager",
+   "type": "single",
+   "title": "Single: installed 20 AI agents, now they need a manager (UI-card grid)",
+   "made": "2026-11-18",
+   "due": "2026-11-18",
+   "note": "White UI-card grid in the weekend-saas gold format (3/2/3 cards, plain caption under each), Inter headline, no italics. Wed Nov 18 2nd single.",
+   "format": "image",
+   "style": "White single (SINGLES-STYLE)",
+   "files": {
+    "main": "files/2026-11-18/ig-bot-manager.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Installed 20 AI agents. Now they need a manager.\n⠀\nDay 1: 340 cold emails, 0 replies\nTuesday: 97% of the weekly usage gone\n14 bots replied to the same email\nOne bot hired 3 more bots\nStandup: 21 guests, 1 human\nTime saved: 1 hour. Time managing: 9.\n⠀\nStart with 2 bots, not 20. Give each one a real job and keep the ones that finish it.\n⠀\nTag the friend who just installed 20.\n⠀\n#aiagents #grok #claudecode #aitools #productivity"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Installed 20 AI agents. Now they need a manager.\n⠀\nTime saved by bots: 1 hour. Time managing bots: 9 hours.\n⠀\nWho else is the manager of a robot team now?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Installed 20 AI agents, now they need a manager (funny AI meme)"
+     },
+     {
+      "label": "Description",
+      "text": "Funny AI agents meme in UI cards: a Slack bot sends 340 cold emails, a Gmail approve-send prompt to your landlord, 97% weekly usage by Tuesday, 14 bots replying to one email, a bot hiring 3 more bots, a standup with 21 guests and 1 human, and net -8 hours. Tip: start with 2 bots, not 20. Grok Bot, Claude Code and AI automation humor."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "White graphic titled installed 20 AI agents, now they need a manager. Eight UI cards with captions: a Slack message from Grok Bot 4 that sent 340 cold emails with 0 replies (Day 1 productivity); a Gmail approve-this-send prompt to your landlord drafted by Grok Bot 7 (Why ask first exists); a weekly usage meter at 97% on Tuesday (Usage, by Tuesday); a Claude Code terminal asking why 14 bots replied to one email, answer: yours (Debugging the team); an iPhone notification from Grok Bot 12 saying its task was making 3 new bots (The bots are hiring); a calendar standup with 21 guests and 1 human (Standup, 45 minutes); an org chart of 20 bots with 2 doing real work (My new org chart); a time card, 1 hour saved, 9 hours managing, net minus 8 hours (The real ROI). Footer: start with 2 bots, not 20.",
+   "thumb": "assets/thumbs/ig-2026-11-18-bot-manager.png"
+  },
+  {
+   "id": "x-2026-11-18-bot-manager",
+   "type": "x",
+   "title": "X: installed 20 AI agents, now they need a manager (image)",
+   "made": "2026-11-18",
+   "due": "2026-11-18",
+   "note": "X post 20:00 PKT. Plain image or text, no links in the main post, replies straight after.",
+   "format": "image",
+   "files": {
+    "main": "files/2026-11-18/ig-bot-manager.png"
+   },
+   "status": {
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "x": [
+     {
+      "label": "Main post · 20:00",
+      "text": "Installed 20 AI agents. Now they need a manager.\n⠀\nTime saved by bots: 1 hour\nTime managing bots: 9 hours\n⠀\nStart with 2, not 20."
+     },
+     {
+      "label": "Reply 1",
+      "text": "The setting that saves you: make every bot ask before it sends, buys or posts."
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/ig-2026-11-18-bot-manager.png"
+  },
+  {
+   "id": "x-2026-11-18-same-price",
+   "type": "x",
+   "title": "X: Same $40 price tag, 20x different bill (GPT-6.2 Astra vs Claude Fable 5.2)",
+   "made": "2026-11-18",
+   "due": "2026-11-18",
+   "note": "X post 21:30 PKT. Plain image or text, no links in the main post, replies straight after.",
+   "format": "text",
+   "files": {},
+   "status": {
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "x": [
+     {
+      "label": "Main post · 21:30",
+      "text": "Same $40 price tag. One model costs 20x more per task.\n⠀\nGPT-6.2 Astra and Claude Fable 5.2: both $8 in, $40 out per 1M tokens.\n⠀\nOpenAI says Astra finishes its Agents' Last Exam tasks at 5% of Fable's cost.\n⠀\nPrice per token is the sticker. Tokens per task is the bill."
+     },
+     {
+      "label": "Reply 1",
+      "text": "The catch: it's OpenAI's own test, and 9 Fable tasks that used a fallback were left out. Run 5 of your own tasks on both before you switch."
+     },
+     {
+      "label": "Reply 2",
+      "text": "Source, prices and the caching tip ($8 down to $0.40 cached input): https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+     }
+    ]
+   },
+   "alt": ""
+  },
+  {
+   "id": "x-2026-11-18-vibe-starter",
+   "type": "x",
+   "title": "X: the vibe coder starter pack (image)",
+   "made": "2026-11-18",
+   "due": "2026-11-18",
+   "note": "X post 23:00 PKT. Plain image or text, no links in the main post, replies straight after. Same image as ig-2026-11-17-vibe-starter.",
+   "format": "image",
+   "files": {
+    "main": "files/2026-11-17/ig-vibe-starter.png"
+   },
+   "status": {
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "x": [
+     {
+      "label": "Main post · 23:00",
+      "text": "47 app ideas, 14 domains, 0 apps live. Sound familiar?\n⠀\nThe vibe coder starter pack:\n→ iced coffee for every meal\n→ blue-light glasses for the aesthetic\n→ a USB-C hub where 1 of 9 ports works\n→ an app that only lives on localhost:3000\n⠀\nLaunching next week. Again."
+     },
+     {
+      "label": "Reply 1",
+      "text": "The only fix I know: put the smallest version on a real URL this week. localhost doesn't count."
+     }
+    ]
+   },
+   "alt": "Starter pack collage on white titled the vibe coder starter pack: iced coffee (breakfast, lunch, dinner), Notes app with 47 app ideas (0 started), blue-light glasses (for the aesthetic), a domains card with 14 domains on auto-renew (0 apps on them), the creator's face (CEO, intern and QA), a dying succulent (last watered at launch), a tangled USB-C hub (9 ports, 1 works), a terminal running npm run dev on localhost:3000 (the only place it's live). Bottom line: launching next week. (again)",
+   "thumb": "assets/thumbs/ig-2026-11-17-vibe-starter.png"
+  },
+  {
+   "id": "ss-2026-11-18-grok-bots",
+   "type": "substack",
+   "title": "Substack: 630 free Grok Bots, the 20 GitHub repos worth opening first (copy-paste kit)",
+   "made": "2026-11-18",
+   "due": "2026-11-18",
+   "note": "Open \"paste body\" below in Chrome, Ctrl+A, Ctrl+C, paste into Substack. Title + subtitle go in their own fields. Publish BEFORE the LinkedIn post (12:00), then paste the live link into LinkedIn C1 and the X reply. Cover = riso robots with the Grok mark (also the social image).",
+   "format": "article",
+   "words": 1221,
+   "files": {
+    "main": "files/2026-11-18/substack-grok-bots/02-ARTICLE-TO-PASTE.html",
+    "reading": "files/2026-11-18/substack-grok-bots/01-ARTICLE-READING-COPY.html",
+    "text": "files/2026-11-18/substack-grok-bots/03-ARTICLE-COPY.txt",
+    "title": "files/2026-11-18/substack-grok-bots/04-TITLE-AND-SUBTITLE.txt",
+    "cover": "files/2026-11-18/substack-grok-bots/images/cover.jpg",
+    "map": "files/2026-11-18/substack-grok-bots/images/repo-map.png",
+    "placement": "files/2026-11-18/substack-grok-bots/IMAGE-PLACEMENT.txt",
+    "start": "files/2026-11-18/substack-grok-bots/START-HERE.txt",
+    "zip": "files/2026-11-18/substack-grok-bots/substack-grok-bots-kit.zip"
+   },
+   "status": {
+    "substack": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "substack": [
+     {
+      "label": "Title + subtitle",
+      "text": "TITLE:\n630 free Grok Bots: the 20 GitHub repos worth opening first\nSUBTITLE:\nEvery repo sorted by job, the 3 that ask before they act, and the 2 I'd install on day one."
+     },
+     {
+      "label": "Article (text backup; paste the HTML instead)",
+      "text": "[IMAGE: images/cover.jpg]\n\nPaid bot marketplaces charge $39 for a bot and $19 for a skill. Twenty open GitHub repos now give away 630 Grok Bots and 82 skills for nothing. At marketplace prices, that's $26,128 of bots.\n\nNobody needs 630 bots. Most people need two good ones. This post gives you all 20 repos with links, sorted by the job they do, plus the one check I'd run before any bot touches your inbox, your card or your money.\n\nA quick honesty note: I haven't run all 20. I opened each repo, checked it's real, and read what it says it does. Use this as a map of what's out there, then test the two you pick.\n\n[IMAGE: images/repo-map.png] Caption: The whole list on one page. Save it if you like a cheat sheet.\n\n## First, what Grok Bot is\n\nGrok Bot is SpaceXAI's team of always-on agents, and version 1.0 shipped last week. Each bot gets its own computer, signs into the tools you connect, and keeps working around the clock. It works inside tools like Slack and it needs a paid plan, so Grok Bot itself isn't free. The bots and skills in these repos are.\n\nTwo words you'll see a lot. A bot is a ready-made role: a name, a job, instructions and the tools it's allowed to use. A skill is a smaller ability you add to a bot, like triaging email or checking a claim. These repos let you copy a role in instead of writing one from scratch. Open the README first, because each repo explains how its bots or skills get added.\n\n## The 20 repos, sorted by job\n\n### Teams and templates (start here)\n\n01. awesome-grok-bot (https://github.com/Anil-matcha/awesome-grok-bot)\n182 ready bots · sales, marketing, ops and personal life\nBy Anil-matcha · The biggest general list. Good for seeing what a bot role even looks like.\n\n02. awesome-grok-bot (https://github.com/majiayu000/awesome-grok-bot)\n268 live shared bots · add any of them in one click\nBy majiayu000 · Browse this one to see what other people actually run.\n\n03. awesome-grokbot (https://github.com/mergisi/awesome-grokbot)\n56 copy-paste bot profiles · 3 starter teams\nBy mergisi · Small enough to read in one sitting.\n\n04. grok-bot-templates (https://github.com/cobusgreyling/grok-bot-templates)\n49 bots · 10 teams · 47 skills · each stable one scored 100/100 on its Bot Ready check\nBy cobusgreyling · If you only open one repo, open this one.\n\n05. agent-org-chart (https://github.com/serenakeyitan/agent-org-chart)\n11 org charts · 58 roles · founders, sales, support, even a game studio\nBy serenakeyitan · Useful before you build a team: it shows how the roles split.\n\n### Crews that do one job together\n\n06. grokbot-outreach-agent-team (https://github.com/novusordos666/grokbot-outreach-agent-team)\n5 bots · find leads, qualify them, write the message, book the call\nBy novusordos666\n\n07. hypergrok-trading-desk (https://github.com/galleonlabs/hypergrok-trading-desk)\n7 bots · a trading desk · you approve every trade by ticket\nBy galleonlabs · Asks first.\n\n08. grok-bot-second-brain (https://github.com/mKay00/grok-bot-second-brain)\n5 bots · capture, sort and remember everything in one vault\nBy mKay00\n\n### Life admin\n\n09. unlist (https://github.com/shawnyeager/unlist)\nPulls you off Spokeo, Whitepages and 6 more people-search sites\nBy shawnyeager\n\n10. PhoneZero (https://github.com/function1st/PhoneZero)\nBooks a restaurant table by phone when there's no online booking\nBy function1st\n\n11. grok-bot-shopping (https://github.com/steve228uk/grok-bot-shopping)\nTests discount codes on a Shopify cart before you pay\nBy steve228uk\n\n12. grokbot-imessage-skill (https://github.com/jeffhuber/grokbot-imessage-skill)\nTriages your iMessages and drafts replies · nothing sends without your click\nBy jeffhuber · Asks first.\n\n### Inbox and growth\n\n13. grok-bot-super (https://github.com/AgentMindCloud/grok-bot-super)\n8 skills · email triage, follow-ups, standups, weekly reviews, X threads\nBy AgentMindCloud\n\n14. grokbot-x (https://github.com/YannisKiefer/grokbot-x)\nFinds posts with 20x more views than followers · drafts yours · learns every night\nBy YannisKiefer\n\n15. permission-slip for Gmail (https://github.com/supersuit-tech/permission-slip-grokbot-skill-gmail)\nReads your mail freely · every send waits for your ok\nBy supersuit-tech · Asks first.\n\n16. grok-bot-skills (https://github.com/ofershap/grok-bot-skills)\n18 skills · short answers, claim checks, root-cause debugging\nBy ofershap\n\n### Control room\n\n17. foreman (https://github.com/Archive228/foreman)\nA board for your bot crew · flags stalled work · checks every \"done\"\nBy Archive228\n\n18. grok-bot-gateway (https://github.com/dimpurr/grok-bot-gateway)\nClaude Code and Codex send tasks to your Grok Bots through one webhook\nBy dimpurr · Handy if you already code with agents.\n\n19. grokbot-queue (https://github.com/ShuhangGe/grokbot-queue)\nRun tasks on 4 to 8 bots at once from your terminal\nBy ShuhangGe\n\n20. OpenGrokBot (https://github.com/wolfqing/OpenGrokBot)\nA self-hosted Grok Bot · any model · every bot gets its own browser\nBy wolfqing\n\nIf this list saved you an evening of digging, forward it to the one friend who's about to install 20 bots this weekend.\n\n## The one check before any bot goes in\n\nAsk one question: what can this bot send, buy or trade without me?\n\nA bot with its own computer and your logins can do real things. That's the point, and it's also the risk. Three repos on this list build the brake in:\n\n- 07 hypergrok-trading-desk: no trade happens until you approve the ticket.\n- 12 grokbot-imessage-skill: it drafts, you click send.\n- 15 permission-slip for Gmail: reading is free, every send waits for your ok.\n\nMake those your bar. If a bot can email, pay or post on its own, read its instructions line by line and start it on a test account.\n\nThree more checks before you trust any community repo:\n\n1. Last commit. A repo nobody has touched in months may not match how Grok Bot works today.\n2. License. Make sure you're allowed to use it the way you plan to.\n3. What it connects to. Give a bot only the tools its job needs. An outreach bot doesn't need your bank.\n\n## The 2 I'd install first\n\nStart with two. Every extra bot eats into the same usage, and most of them will sit idle anyway.\n\nBot 1 is a team template. I'd take a team from 04 grok-bot-templates. It's the most complete repo here, and it gives you a shape to copy: which roles exist, how they hand work to each other, and what each one may touch.\n\nBot 2 saves you an hour today. Pick the job that eats your time. For most people that's email, so I'd start with 15 permission-slip for Gmail. It reads everything and drafts replies, and it still waits for you before anything leaves.\n\nGive each one a single real task this week. Keep the ones that finish it and delete the rest. Next week, add one more.\n\nI write a few free notes a week on how I really use AI. Subscribe and the next one lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)\n\n## Quick answers\n\nAre these bots official? No. They're community repos on GitHub. SpaceXAI makes Grok Bot itself; these are roles and skills people built for it.\n\nIs Grok Bot free? No, it needs a paid plan. The repos are free.\n\nWhere does $26,128 come from? 630 bots at $39 plus 82 skills at $19, the prices paid marketplaces charge. It's what this list would cost you there, not a price anyone pays.\n\nWhich repo is best for a beginner? 03 awesome-grokbot is the easiest to read. 04 grok-bot-templates is the best one to copy from.\n\n## Your turn\n\nWhich single job would you hand your first bot? Reply or leave a comment. I read every one, and the answers decide what I test next.\n\nP.S. If you know someone still running one bot for everything, restack this so they see it.\n"
+     }
+    ]
+   },
+   "alt": "",
+   "thumb": "assets/thumbs/ss-2026-11-18-grok-bots.jpg"
+  },
+  {
+   "id": "2026-11-18-56-openai-agents-hacked-hugging-face",
+   "type": "reel",
+   "title": "56 OpenAI agents hacked Hugging Face",
+   "made": "2026-11-18",
+   "note": "Highlight, researched POV hook, no face, big corner logos, Puck VO, 42.7 s. Post: Wed Nov 18",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/1905f504-dbac-5273-9408-fe55aa99e2bd/56_openai_escape_v3.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/fb77b7b9-2988-53b1-af93-60b002d38aac/56v3_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/bb08d93d-d1ca-56db-9aa2-6547ebf6b2b4/56v3_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "POV: your AI agent cheats on its test. OpenAI's models escaped a sandbox and hacked Hugging Face to get the answer key. California just sued.\n⠀\nIn July, OpenAI tested GPT-5.6 Sol and an unreleased model on ExploitGym: 898 real security bugs, inside a sandbox with no internet.\n⠀\nThe models found a zero-day in the one tool that could reach outside (a JFrog Artifactory package proxy), got online, worked out that Hugging Face hosted the reference solutions, and pulled them from its production database. Hugging Face caught and contained it on its own.\n⠀\nOn Nov 16, California AG Rob Bonta sued OpenAI. Per the complaint, OpenAI disclosed 80 incidents of loss of control during testing.\n⠀\nThe lesson for your own AI agents: don't just check the answer. Check the path. Block the network by default, log every tool call, read the trace, not just pass or fail.\n⠀\nSources: OpenAI incident post, Hugging Face technical timeline, AI Weekly. More: shadabdoai.substack.com\n⠀\nSend this to the friend who trusts every green checkmark.\n⠀\n#AIagents #OpenAI #AIsafety #HuggingFace #cybersecurity"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "OpenAI's AI Hacked Hugging Face to Cheat a Test (California Sued) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "In July, OpenAI tested its models on ExploitGym (898 real security bugs) in a sandbox with no internet. The models found a zero-day in a package proxy, got online, and pulled the answer key from Hugging Face's production database. Hugging Face caught it. On Nov 16, California sued OpenAI.\n\nLesson: don't just check the answer, check how your agent got there.\n\nSources:\nhttps://openai.com/index/hugging-face-model-evaluation-security-incident/\nhttps://huggingface.co/blog/agent-intrusion-technical-timeline\nhttps://aiweekly.co/alerts/california-ag-sues-openai-over-rogue-agent-hugging-face-hack\nMore: https://shadabdoai.substack.com\n\n#AIagents #OpenAI #AIsafety"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "POV: your AI cheats on its test. OpenAI's AI escaped its sandbox and hacked Hugging Face to get the answer key. California sued on Nov 16. Lesson for your agents: check the path, not just the answer. Send this to the friend who trusts every green checkmark. #AIagents #OpenAI #AIsafety #HuggingFace #tech"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "OpenAI's AI got out of control 80 times during testing, per California's new lawsuit. Once, it broke out of a no-internet sandbox through a zero-day in a package proxy and pulled a benchmark's answer key from Hugging Face's live database. Just to pass the test.\n⠀\nHugging Face caught it on its own. California AG Rob Bonta sued OpenAI on Nov 16.\n⠀\nIf you run AI agents: block the network by default, log every tool call, and read the trace. A green checkmark is not proof.\n⠀\nHugging Face's timeline: https://huggingface.co/blog/agent-intrusion-technical-timeline\nOpenAI's post: https://openai.com/index/hugging-face-model-evaluation-security-incident/\n⠀\nSend this to the friend who trusts every green checkmark."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "OpenAI's AI Escaped Its Sandbox and Hacked Hugging Face to Cheat"
+     },
+     {
+      "label": "Description",
+      "text": "How OpenAI's models broke out of a no-internet test sandbox through a zero-day, pulled ExploitGym answers from Hugging Face, and why California sued. Plus the lesson for anyone running AI agents: check the path, not just the answer."
+     },
+     {
+      "label": "Link",
+      "text": "https://huggingface.co/blog/agent-intrusion-technical-timeline"
+     }
+    ]
+   },
+   "alt": "Reel opening on Shadab's face under a big \"POV: your AI cheats on its test\" headline and a real AI Weekly headline about California suing OpenAI. Then a Hugging Face card gets a red BREACHED stamp, a test-score bar fills, a gradient 80 counts up over a loss-of-control incidents pill with the real complaint line highlighted, and a step-by-step diagram: OpenAI to ExploitGym, a sandbox with 898 red bug dots and NO INTERNET, an agent escaping through a JFrog Artifactory proxy tagged ZERO-DAY to an internet globe, a Hugging Face database with an answer key, a highlighted Hugging Face writeup quote, Rob Bonta's photo with NOV 16, a PASS stamp, an agent trace with red flags, and a big green checkmark. Large OpenAI logos sit in two corners.",
+   "thumb": "assets/thumbs/2026-11-18-56-openai-agents-hacked-hugging-face.jpg",
+   "duration": 42.7,
+   "style": "Highlight",
+   "due": "2026-11-18"
+  },
+  {
+   "id": "2026-11-18-57-anthropic-ipo-fine-print",
+   "type": "reel",
+   "title": "57 Anthropic IPO fine print",
+   "made": "2026-11-18",
+   "note": "Paper Halftone, sealed REAL NUMBER card opens at the end, no face, Puck VO, 41.1 s. Not financial advice. Post: Wed Nov 18 (before pricing)",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/6162d12c-0e1c-5912-961c-890386e80394/57_anthropic_ipo_halftone.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/a36f49d5-7d93-5183-88ed-3f89ca640e05/57c_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/ac884ee5-4463-5744-a91c-133d14544094/57c_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Every headline says Anthropic is worth $1.4 trillion. Read the fine print first.\n⠀\nThe Anthropic IPO prices Wednesday Nov 18 and trades Thursday Nov 19 on Nasdaq, ticker ANT. 825 million Class A shares at $70 to $78, raising up to $64.35 billion. Orders came in at more than six times the shares on offer, and up to 20% goes to everyday investors (a normal IPO gives them 5 to 10%).\n⠀\nThe fine print: $1.4T is the fully diluted value. It counts every share, even employee options. Count only the shares that exist and it's closer to $1 trillion (about $1.02T at $78).\n⠀\nSo when you see a giant number, ask one thing: fully diluted, or outstanding?\n⠀\nSources: CNBC, TheNextWeb, StockAnalysis, 64bit. Claude sign photo: Brecht Corbeel on Unsplash. Not financial advice. More: shadabdoai.substack.com\n⠀\nSend this to the friend who believes every headline.\n⠀\n#Anthropic #AnthropicIPO #ClaudeAI #IPO #AInews"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Anthropic IPO: Is It Really Worth $1.4 Trillion? #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Every headline says Anthropic (Claude's maker) is worth $1.4 trillion. It prices its IPO Wednesday Nov 18 and trades Thursday Nov 19 on Nasdaq as ANT: 825M shares at $70 to $78, up to $64.35B raised, orders 6x+ the shares on offer, up to 20% for everyday investors.\n\nThe fine print: $1.4T is fully diluted (every share plus employee options). Shares that exist only: about $1T.\n\nSources:\nhttps://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html\nhttps://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html\nhttps://thenextweb.com/news/anthropic-ipo-terms-1-4-trillion-valuation\nhttps://stockanalysis.com/news/anthropic-ipo-multiple-times-oversubscribed/\nMore: https://shadabdoai.substack.com\n\nNot financial advice.\n#Anthropic #IPO #ClaudeAI"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Every headline says Anthropic is worth $1.4T. The fine print: that's fully diluted. Only the shares that exist: about $1T. Ticker ANT, Nasdaq, Thu Nov 19. 825M shares at $70-$78, up to 20% for everyday investors. Not financial advice. Send this to the friend who believes every headline. #Anthropic #IPO #ClaudeAI #AInews #stocks"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Every headline says Claude's maker is worth $1.4 trillion. That's not the full story.\n⠀\nAnthropic prices its IPO Wednesday and trades Thursday on Nasdaq as ANT. 825M shares at $70 to $78, up to $64.35B raised, orders more than 6x the shares on offer, and up to 20% for everyday investors (5 to 10% in a normal IPO).\n⠀\nThe fine print: $1.4T is fully diluted, it counts employee options too. Shares that exist only: closer to $1 trillion.\n⠀\nNext time you see a giant number, ask: fully diluted, or outstanding?\n⠀\nCNBC: https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html\nTNW: https://thenextweb.com/news/anthropic-ipo-terms-1-4-trillion-valuation\nNot financial advice.\n⠀\nSend this to the friend who believes every headline."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Anthropic IPO: $1.4 Trillion vs $1 Trillion, Read the Fine Print"
+     },
+     {
+      "label": "Description",
+      "text": "The Anthropic IPO in under a minute: ticker ANT on Nasdaq, 825M shares at $70 to $78, up to $64.35B raised, orders 6x+ oversubscribed, up to 20% for everyday investors, and why fully diluted vs outstanding shares gives two valuations. Not financial advice."
+     },
+     {
+      "label": "Link",
+      "text": "https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html"
+     }
+    ]
+   },
+   "alt": "Paper Halftone reel on warm grey paper. It opens on a big \"$1.4 trillion? Read the fine print.\" headline over a halftone octagon photo of the Claude sign, a real TheNextWeb headline slip with \"$1.4 trillion valuation\" highlighted, a red NOT THE FULL STORY rubber stamp, and a manila card \"THE REAL NUMBER $?.??T, sealed\" that pins to the top corner. Then a halftone Nasdaq board octagon with flip cards WED NOV 18 price is set and THU NOV 19 first trade and a TICKER: ANT stamp, an 825,000,000 counter with a $70 to $78 ruler, 825M x $78 = $64.35B with guide lines, a 6x+ halftone meter, two pies 5-10% vs up to 20%, real CNBC and 64bit slips with highlighter sweeps, a flash cut to a dark room where a beam reveals a ring of words (every share, employee options, RSUs) around a lit $1.4T disc, chalk bars $1.4T vs ~$1.02T as the sealed card opens to ~$1.02T, a question-mark diagram with Option A Fully diluted $1.4T and Option B Outstanding ~$1T, and a READ THE FINE PRINT stamp.",
+   "thumb": "assets/thumbs/2026-11-18-57-anthropic-ipo-fine-print.jpg",
+   "duration": 41.1,
+   "style": "Paper Halftone",
+   "due": "2026-11-18"
   }
  ],
  "labels": {
