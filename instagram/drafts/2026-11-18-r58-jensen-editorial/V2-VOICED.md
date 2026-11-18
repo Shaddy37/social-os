@@ -5,7 +5,7 @@ Owner asked: 50+ s, remove the "WHO IS HE? NAME AT THE END" pill, use the brand 
 - **Final MP4 (65.7 s, voiced):** https://t9018822343.p.clickup-attachments.com/t9018822343/02da4d69-0332-5033-9efd-72b0bbdfa6af/r58_jensen_final_voiced.mp4?view=open
 - Text-only 53 s preview (before VO): https://t9018822343.p.clickup-attachments.com/t9018822343/4c736f9b-6328-5d7b-a9d8-4bc10791f887/r58_jensen_v2_53s_gradient.mp4?view=open
 - VO script file: https://t9018822343.p.clickup-attachments.com/t9018822343/4563cfd7-9e82-5312-8c44-92280482dd04/r58_jensen_VO_script.txt?view=open
-- Owner VO take (raw 71.6 s, Puck, gemini-3.8-flash-tts): https://attachment-70
+- Owner VO take: "Generated Audio November 18, 2026 - 10_39AM.wav" (raw 71.6 s, Puck, gemini-3.8-flash-tts), sent to Brain in ClickUp chat.
 
 ## What changed from v1 (19 s)
 - Accent color: Nvidia green replaced by the brand gradient #6D28D9 -> #C026D3 -> #EA580C (same as kinetic gk.css). Used on accent words, the DISHES dashed box, year chips, the CUDA bar, the GPU letterforms and the $5 TRILLION stamp.
