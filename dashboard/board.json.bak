@@ -6692,6 +6692,612 @@
    "style": "Editorial Poster",
    "due": "2026-11-19",
    "skipped": {}
+  },
+  {
+   "id": "fb-2026-11-19-comment-ai-grok-list",
+   "type": "facebook",
+   "title": "FB group: comment \"AI\" for the free Grok Bot repo list (lead magnet)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Comment-trigger post, same play as the certificates post that worked. Reply to every \"AI\" comment with the Substack article link (publish it first). Groups that allow links only in comments: reply there; else DM.",
+   "files": {
+    "main": "files/2026-11-19/fb-comment-ai-grok-list.png"
+   },
+   "thumb": "assets/thumbs/fb-2026-11-19-comment-ai-grok-list.png",
+   "status": {
+    "facebook_group": "posted",
+    "pinterest": "posted"
+   },
+   "posted": {
+    "facebook_group": "2026-11-19T10:24",
+    "pinterest": "2026-11-19T10:24"
+   },
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Group caption (paste with the PNG)",
+      "text": "630 AI bots are free on GitHub right now. Paid marketplaces charge $39 for one.\n\nI went through 20 open repos and wrote down what every bot does, which 3 ask before they email, buy or trade, and the 2 I'd install first.\n\nComment \"AI\" and I'll send you the full list 👇"
+     },
+     {
+      "label": "Reply to each \"AI\" comment",
+      "text": "Here you go 👉 [paste the Substack article link]\n\nStart with 2, not 20. One team template and one bot that saves you an hour."
+     },
+     {
+      "label": "If someone asks \"what is Grok Bot?\"",
+      "text": "SpaceXAI's always-on agents. Each bot gets its own computer and keeps working 24/7. Version 1.0 came out last week. The bots in these repos are free, the Grok Bot plan itself is paid."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "630 free AI bots on GitHub: the Grok Bot repo list"
+     },
+     {
+      "label": "Pin description",
+      "text": "20 free GitHub repos with 630 ready-made Grok Bots and 82 skills: what each bot does, which ones ask before they act, and the 2 to install first. AI agents, AI automation, free AI tools."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Grok Bot graphic. A black hero card shows the Grok Bot logo, the name Grok Bot by SpaceXAI, 630 ready bots free on GitHub, and plug-in icons for Slack, Gmail, X, GitHub and Chrome. Headline: 630 free Grok Bots. Copy a bot in. Skip the build. A GitHub list card titled The Grok Bot repo list shows awesome-grok-bot (182 bots) and grok-bot-templates (10 teams), with more repos blurred behind a lock that says 18 more repos in the full list. A gradient button says Comment AI and I will send you all 20 repos for free. Footer: Shadab Shams.",
+   "skipped": {}
+  },
+  {
+   "id": "fb-2026-11-19-gemini-neon-take",
+   "type": "facebook",
+   "title": "FB group: Gemini 4 Neon take (x-card, score vs price)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Newsjack, Gemini 4 Neon launched Nov 18. Facts: Google blog + Artificial Analysis (Neon 61, Fable 5.2 65, Astra 62), prices $3/$15 vs $8/$40.",
+   "files": {
+    "main": "files/2026-11-19/fb-gemini-neon-take.png"
+   },
+   "thumb": "assets/thumbs/fb-2026-11-19-gemini-neon-take.png",
+   "status": {
+    "facebook_group": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Group caption (paste with the PNG)",
+      "text": "Gemini 4 Neon dropped yesterday.\n\n61 on the Artificial Analysis index. $3 in, $15 out per million tokens.\nFable 5.2 still scores higher (65), but it costs almost 3x more.\n\nWhich one are you using for everyday work?"
+     },
+     {
+      "label": "If someone asks for the source",
+      "text": "Google's launch post (blog.google, \"Introducing Gemini 4 Neon\") and the Artificial Analysis Intelligence Index."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Gemini 4 Neon vs Claude Fable 5.2 vs GPT-6.2 Astra: score and price"
+     },
+     {
+      "label": "Pin description",
+      "text": "Gemini 4 Neon scores 61 on the Artificial Analysis Intelligence Index for $3 in and $15 out per million tokens. Claude Fable 5.2 scores 65 and GPT-6.2 Astra 62, both at $8 and $40. AI model comparison, LLM pricing."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "X-style post card by Shadab Shams saying Gemini 4 Neon should be most people's default model: it scores 61 vs Claude Fable 5.2 at 65 and GPT-6.2 Astra at 62, but costs $3 in and $15 out vs $8 and $40. 4 points less, 62% cheaper. Below, a bar chart with the Claude, OpenAI and Gemini logos, Neon highlighted in a violet to orange gradient."
+  },
+  {
+   "id": "fb-2026-11-19-meme-chemistry-class",
+   "type": "facebook",
+   "title": "Meme: Chemistry class in 2026 (Gemini model names)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Ink comic, 2 panels (Nov 16 meme refs). Gemini 4 lineup is Hydrogen, Carbon, Argon, Neon. Real Gemini logo on the laptop.",
+   "files": {
+    "main": "files/2026-11-19/fb-meme-chemistry-class.png"
+   },
+   "thumb": "assets/thumbs/fb-2026-11-19-meme-chemistry-class.png",
+   "status": {
+    "facebook_group": "posted",
+    "pinterest": "posted"
+   },
+   "posted": {
+    "facebook_group": "2026-11-19T10:46",
+    "pinterest": "2026-11-19T10:50"
+   },
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Group caption (paste with the PNG)",
+      "text": "Google is naming AI models off the periodic table now 😅\n\nHydrogen, Carbon, Argon, and now Neon.\n\nWhich element comes next?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Chemistry class in 2026: Gemini model names meme"
+     },
+     {
+      "label": "Pin description",
+      "text": "Funny AI meme: a chemistry teacher asks for 4 elements and the student answers Hydrogen, Carbon, Argon, Neon, thinking of the 4 Gemini models. AI humor, Google Gemini, tech memes."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel black ink comic titled Chemistry class in 2026. Panel 1: a teacher at a periodic table says Name 4 elements. Panel 2: a smiling student with a laptop showing the Gemini logo answers Hydrogen, Carbon, Argon, Neon, thinking the 4 Gemini models. Below, a strip with the Gemini logo and four periodic-table tiles H Hydrogen, C Carbon, Ar Argon and Ne Neon, Neon highlighted as the new one.",
+   "skipped": {}
+  },
+  {
+   "id": "ig-2026-11-19-desk-explained",
+   "type": "single",
+   "title": "Single: every AI builder's desk, explained (labelled photo)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Labelled photo family (pascio desk setup). White bg, photoreal flat-lay, Inter labels + grey asides, hand-drawn arrows.",
+   "format": "image",
+   "style": "White single (SINGLES-STYLE)",
+   "files": {
+    "main": "files/2026-11-19/ig-desk-explained.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Every AI builder's desk, explained 😅\n⠀\nThe laptop runs 3 agents. The phone says Claude finished 40 minutes ago. The keyboard mostly presses Enter now.\n⠀\nAnd the plant is the only thing nobody automated.\n⠀\nWhich one is on your desk right now?\n⠀\n#aiagents #claudecode #developerlife #codinghumor #aitools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Every AI builder's desk, explained 😅\n\nThe plant is the only thing nobody automated. Which one is on your desk right now?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Every AI builder's desk, explained (funny labelled photo)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Funny labelled desk setup for AI builders and developers: a laptop running 3 agents, a phone where Claude finished 40 minutes ago, a sticky note with the API key, and the only plant nobody automated. Coding humor, AI agents, desk setup."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Top-down photo of a white desk with labels and hand-drawn arrows. Headline: every AI builder's desk, explained. Headphones (lo-fi on, agents doing the work), laptop (3 agents running, fans at 100%), phone (Claude finished 40 min ago), the plant (the only thing here not automated), water (poured at 9 AM, still full), sticky note (the API key I swore I'd move), notebook (the 3 prompts that actually work), mechanical keyboard (bought to type, now I mostly press Enter).",
+   "thumb": "assets/thumbs/ig-2026-11-19-desk-explained.png"
+  },
+  {
+   "id": "ig-2026-11-19-ai-replaced",
+   "type": "single",
+   "title": "Single: what AI quietly replaced (old app vs AI tool cards)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Logo-card list, real logos only (Stack Overflow, Claude Code, Figma, v0, Chrome, Perplexity, Google Drive, NotebookLM). Replaces the Gemini Neon single he rejected (Nov 19 09:38).",
+   "format": "image",
+   "style": "White single (SINGLES-STYLE)",
+   "files": {
+    "main": "files/2026-11-19/ig-ai-replaced.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "What AI quietly replaced: the busywork, app by app.\n⠀\nStuck on a bug: Stack Overflow → Claude Code\nFirst UI draft: Figma → v0 (Figma still does the polish)\nQuick research: 40 open tabs → Perplexity\nReading a 300-page report: the PDF → NotebookLM\n⠀\nSame job. Way less busywork.\n⠀\nWhich swap have you already made?\n⠀\n#aitools #claudecode #perplexity #notebooklm #productivity"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "What AI quietly replaced, app by app.\n\nSame job. Way less busywork. Which swap have you already made?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "What AI quietly replaced: 4 app swaps that kill busywork"
+     },
+     {
+      "label": "Pin description",
+      "text": "4 AI tool swaps: Stack Overflow to Claude Code for bugs, Figma to v0 for the first UI draft, 40 browser tabs to Perplexity for research, and long PDFs to NotebookLM. AI tools, productivity, developer tools."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "White graphic titled what AI quietly replaced, with four cards. Each shows a faded crossed-out old app, an arrow, and the AI tool that replaced it: Stack Overflow to Claude Code (stuck on a bug, and nobody marks it duplicate), Figma to v0 (the first UI draft, Figma still does the polish), 40 open tabs to Perplexity (quick research, sources included, tabs closed), the 300-page PDF to NotebookLM (reading the report, ask it questions instead of skimming). Bottom line: Same job. Way less busywork.",
+   "thumb": "assets/thumbs/ig-2026-11-19-ai-replaced.png"
+  },
+  {
+   "id": "2026-11-19-59-anthropic-record-ipo-side-deal",
+   "type": "reel",
+   "title": "59 Anthropic record IPO side deal",
+   "made": "2026-11-19",
+   "note": "Paper Halftone, redacted SIDE DEAL file opens at the end, no face, Puck VO, 46.2 s. Not financial advice. Post: Thu Nov 19, before the US open (7:30 PM PKT)",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/1003d53e-14a6-52ff-acb4-728e73079165/59_anthropic_record_ipo.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/87787959-b42b-53e1-bc97-f00f5057ec25/59_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/46ff3b96-549f-5f55-a9e2-c6e05eec06df/59_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Anthropic IPO: $81.3 billion, the biggest IPO ever. The side deal is the part to watch.\n⠀\nClaude's maker priced its IPO at $83 a share last night, above the $70 to $78 range. The plan was 825 million shares. It sold 980 million. That raised $81.3 billion, ahead of SpaceX's $75 billion IPO in June.\n⠀\nOn paper (fully diluted, counting options and restricted stock) that's about $1.5 trillion. Count only the shares that exist and Reuters puts it near $1.1 trillion.\n⠀\nThe side deal: $26 billion more in a private placement at the same $83, from investors including Nvidia, Google and Microsoft. The companies that sell Anthropic its chips and its cloud now own a piece of it.\n⠀\nTicker ANT trades on Nasdaq from today, Nov 19.\n⠀\nSources: Anthropic, NPR, Reuters, Axios, The Guardian. Phone photo: Idrees Mohammed/AFP via Getty Images (halftone). Not financial advice. More: shadabdoai.substack.com\n⠀\nSave this, then check ANT after the opening bell.\n⠀\n#Anthropic #AnthropicIPO #ClaudeAI #IPO #AInews"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Anthropic Just Broke the IPO Record. Watch the Side Deal. #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Claude's maker Anthropic priced its IPO at $83 a share on Nov 18, above the $70 to $78 range. It sold 980 million shares (the plan was 825 million) and raised $81.3 billion, ahead of SpaceX's $75 billion IPO in June.\n\nValuation: about $1.5T fully diluted, near $1.1T counting only shares that exist (Reuters).\n\nThe side deal: a $26B private placement at the same $83 from investors including Nvidia, Google and Microsoft. Ticker ANT trades on Nasdaq from Nov 19.\n\nSources:\nhttps://www.anthropic.com/news/anthropic-prices-initial-public-offering\nhttps://www.npr.org/2026/11/18/nx-s1-6046212/anthropic-record-ipo-price\nhttps://www.investing.com/news/stock-market-news/anthropic-prices-blockbuster-ipo-at-83-a-share-source-says-5037110\nhttps://www.axios.com/2026/11/18/anthropic-ipo-1-trillion\nhttps://www.theguardian.com/technology/2026/nov/18/anthropic-share-price-stock-market-ipo\nMore: https://shadabdoai.substack.com\n\nNot financial advice.\n#Anthropic #IPO #ClaudeAI"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Anthropic IPO priced at $83, above the $70-$78 range. 980M shares, $81.3B raised, bigger than SpaceX's $75B. The side deal: $26B more from investors including Nvidia, Google and Microsoft, the companies that sell Anthropic its chips and cloud. Ticker ANT, Nasdaq, Nov 19. Not financial advice. Save this and check ANT after the opening bell. #Anthropic #IPO #ClaudeAI #AInews #stocks"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Last night, Claude's maker raised more money than any IPO in history.\n⠀\nAnthropic priced at $83 a share, above its $70 to $78 range, and sold 980 million shares instead of 825 million. Total: $81.3 billion, ahead of SpaceX's $75 billion in June.\n⠀\nAbout $1.5 trillion on paper (fully diluted). Closer to $1.1 trillion counting only shares that exist.\n⠀\nThe part most people missed: $26 billion more at the same $83, from investors including Nvidia, Google and Microsoft. The companies that sell Anthropic its chips and cloud now own a piece of it.\n⠀\nAnthropic: https://www.anthropic.com/news/anthropic-prices-initial-public-offering\nNPR: https://www.npr.org/2026/11/18/nx-s1-6046212/anthropic-record-ipo-price\nNot financial advice.\n⠀\nSave this, then check the ticker ANT after the opening bell."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Anthropic IPO: $81.3B Record, $83 a Share, and the $26B Side Deal"
+     },
+     {
+      "label": "Description",
+      "text": "Anthropic's IPO in under a minute: priced at $83 (above $70 to $78), 980M shares, $81.3B raised (beating SpaceX's $75B), about $1.5T fully diluted vs ~$1.1T non-diluted, plus a $26B private placement from investors including Nvidia, Google and Microsoft. Ticker ANT on Nasdaq. Not financial advice."
+     },
+     {
+      "label": "Link",
+      "text": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+     }
+    ]
+   },
+   "alt": "Paper Halftone reel on warm grey paper. It opens on \"$81.3B Biggest IPO ever.\" over a halftone octagon photo of a hand holding a phone with the Anthropic AI logo, and a record-book card where \"#1 SPACEX JUN 2026 $75B\" is struck through in red under \"#1 ANTHROPIC NOV 2026 $81.3B\". A real NPR headline slip \"Anthropic IPO raises record $81.3 billion\" gets highlighted, and a paper-clipped SIDE DEAL file with black redaction bars and a CONFIDENTIAL stamp pins to the top corner. Then an IPO terms memo where red pen strikes 825,000,000 to 980,000,000 and $70 to $78 to $83 with a +19% circle and an ABOVE THE RANGE stamp, real Anthropic, NPR and Guardian slips, two halftone paper towers $81.3B Anthropic vs $75B SpaceX with a RECORD GONE stamp, a $1.5T fully diluted number with stock options and restricted stock tags under a magnifying lens that reads ~$1.1T shares that exist, a flash cut to a dark room where the redaction bars slide off to reveal $26B, $83 per share, Nvidia, Google and Microsoft, a chalk diagram of chips and cloud flowing to Anthropic and $26B in shares flowing back, and a ticket \"Ticker ANT, Nasdaq first trade Nov 19\" with a ringing bell.",
+   "thumb": "assets/thumbs/2026-11-19-59-anthropic-record-ipo-side-deal.jpg",
+   "duration": 46.2,
+   "style": "Paper Halftone",
+   "due": "2026-11-19"
+  },
+  {
+   "id": "2026-11-19-60-lisa-su-2-billion-to-1-trillion",
+   "type": "reel",
+   "title": "60 Lisa Su 2 billion to 1 trillion",
+   "made": "2026-11-19",
+   "note": "Editorial Poster (r58 Jensen style), text on animated cards, BW cutouts + gradient accent, no name pill, no Shadab face, Puck VO, 38.5 s. Post: Fri Nov 20",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/d638ac5f-0f30-5a1a-95f8-b10fd0772c7f/60_lisa_su_cards.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/b0dbd826-1fe4-5370-803a-f539dc3664b4/60b_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/bc0a2767-55f8-5b17-b396-2864ee8fcf27/60b_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Lisa Su took AMD from $2 billion to $1 trillion. Her mentors told her not to take the job.\n⠀\nLisa Su became AMD's CEO in October 2014. The company was worth about $2 billion, the stock was under $3, and Intel was worth about 90 times more. She bet on one new chip design, Zen, which shipped as Ryzen in 2017. Today AMD chips power the PlayStation 5 and the Xbox Series X|S. In 2022 AMD passed Intel in market value.\n⠀\nThe twist: her biggest rival is family. Nvidia's Jensen Huang is her first cousin, once removed.\n⠀\nIn September 2026, AMD became the first company led by a woman to be worth $1 trillion.\n⠀\nSources: CNBC, Fortune, Business Insider, AMD. Photos (Wikimedia Commons): Fuzheado CC BY 4.0, Deepon CC BY-SA 4.0, Gene Wang CC BY 2.0, Office of the President ROC CC BY 2.0, Michael Wolf CC BY-SA 3.0, Osh33m CC BY-SA 4.0. More: shadabdoai.substack.com\n⠀\nSend this to the friend who's scared to take the hard job.\n⠀\n#LisaSu #AMD #Nvidia #JensenHuang #TechHistory"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "She Took AMD From $2 Billion to $1 Trillion #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Lisa Su became AMD's CEO in October 2014, when the company was worth about $2 billion and its stock was under $3. Her mentors told her not to take the job. She bet on the Zen chip design (Ryzen, 2017), AMD chips went into the PlayStation 5 and Xbox Series X|S, AMD passed Intel in market value in 2022, and in September 2026 AMD became the first woman-led company worth $1 trillion. Her biggest rival, Nvidia's Jensen Huang, is her first cousin once removed.\n\nSources:\nhttps://www.cnbc.com/2025/03/20/amds-lisa-su-has-already-beaten-intel-now-comes-nvidia.html\nhttps://fortune.com/2026/09/28/amd-trillion-dollar-market-cap-stock-lisa-su-woman-led-company/\nhttps://www.businessinsider.com/meet-lisa-su-jensen-huangs-cousin-amd-ceo-2026-11\nhttps://ir.amd.com/news-events/press-releases/detail/568/amd-appoints-dr-lisa-su-as-president-and-chief-executive-officer\nPhotos via Wikimedia Commons: Fuzheado (CC BY 4.0), Deepon (CC BY-SA 4.0), Gene Wang (CC BY 2.0), Office of the President ROC (CC BY 2.0), Michael Wolf (CC BY-SA 3.0), Osh33m (CC BY-SA 4.0).\nMore: https://shadabdoai.substack.com\n#LisaSu #AMD #TechHistory"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Lisa Su took over AMD in 2014 when it was worth $2B and the stock was under $3. Her mentors said don't take it. She bet on Zen (Ryzen), AMD passed Intel in 2022, and in Sept 2026 it became the first woman-led company worth $1 trillion. Her rival? Her cousin Jensen Huang. Send this to the friend who's scared to take the hard job. #LisaSu #AMD #Nvidia #techhistory #AI"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "In 2014, she took over a chip company worth just $2 billion. Her mentors told her not to take the job.\n⠀\nThe stock was under $3. Intel was worth 90 times more. She bet on one new chip design, Zen. AMD passed Intel in 2022, and in September 2026 it became the first company led by a woman to be worth $1 trillion.\n⠀\nHer biggest rival? Her own cousin, Jensen Huang.\n⠀\nHer name is Lisa Su.\n⠀\nCNBC: https://www.cnbc.com/2025/03/20/amds-lisa-su-has-already-beaten-intel-now-comes-nvidia.html\nFortune: https://fortune.com/2026/09/28/amd-trillion-dollar-market-cap-stock-lisa-su-woman-led-company/\n⠀\nSend this to the friend who's scared to take the hard job."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Lisa Su: How She Took AMD From $2 Billion to $1 Trillion"
+     },
+     {
+      "label": "Description",
+      "text": "Lisa Su's AMD story in 38 seconds: CEO in 2014 with AMD worth $2B and the stock under $3, the Zen (Ryzen) bet, chips in PlayStation 5 and Xbox, passing Intel in 2022, the first woman-led $1 trillion company in 2026, and the twist that Nvidia's Jensen Huang is her cousin."
+     },
+     {
+      "label": "Link",
+      "text": "https://fortune.com/2026/09/28/amd-trillion-dollar-market-cap-stock-lisa-su-woman-led-company/"
+     }
+    ]
+   },
+   "alt": "Black and white editorial reel about Lisa Su on off-white paper. It opens on \"$2 billion to $1 trillion.\" over a smiling cutout of Lisa Su, with every line of text on white cards that slide in, tilt and float as the words reveal and a gradient dashed box around $2. Then she slides left beside \"Her mentors said don't take the job. She took it anyway.\", an AMD October 2014 stock card counting down from $3.35 to $2.80, a balance scale with AMD $2B high and Intel $180B low, a framed Ryzen chip photo with \"Zen.\", a framed PlayStation 5 photo shrinking to a corner as a full-body Lisa Su cutout enters, a market value bar race where AMD passes Intel in 2022, a framed portrait of Jensen Huang with sparkles and \"Her own cousin.\", and a tilted newspaper BREAKING NEWS, AMD HITS $1 TRILLION with a gradient stamp, before \"Her name? Lisa Su.\"",
+   "thumb": "assets/thumbs/2026-11-19-60-lisa-su-2-billion-to-1-trillion.jpg",
+   "duration": 38.5,
+   "style": "Editorial Poster",
+   "due": "2026-11-20"
+  },
+  {
+   "id": "ig-2026-11-19-carousel-pick-a-model",
+   "type": "carousel",
+   "title": "Carousel: 5 questions before you pick an AI model (9 slides)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Educational, evergreen-ish. Facts: Artificial Analysis index (Fable 65, Astra 62, Neon 61), OpenAI GPT-6.2 page (Astra $8/$40, cached $0.40, 5% claim, Sol $2/$10), Google Neon post ($3/$15, cached $0.15, 1M context).",
+   "files": {
+    "main": "files/2026-11-19/carousel-pick-a-model/s01.png",
+    "slides": "files/2026-11-19/carousel-pick-a-model/"
+   },
+   "slides": [
+    "files/2026-11-19/carousel-pick-a-model/s01.png",
+    "files/2026-11-19/carousel-pick-a-model/s02.png",
+    "files/2026-11-19/carousel-pick-a-model/s03.png",
+    "files/2026-11-19/carousel-pick-a-model/s04.png",
+    "files/2026-11-19/carousel-pick-a-model/s05.png",
+    "files/2026-11-19/carousel-pick-a-model/s06.png",
+    "files/2026-11-19/carousel-pick-a-model/s07.png",
+    "files/2026-11-19/carousel-pick-a-model/s08.png",
+    "files/2026-11-19/carousel-pick-a-model/s09.png"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-19-carousel-pick-a-model.png",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "5 questions to ask before you pick an AI model in 2026 (Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon).\n⠀\n1. How hard is the job?\n2. What does one finished task cost?\n3. Can you cache it?\n4. How much does it need to read?\n5. Should it act, or just answer?\nBonus: try it free first with OpenRouter or Ollama.\n⠀\nThe cheat sheet is on slide 8. Save this before your next API bill.\n⠀\n#aimodels #claudeai #chatgpt #gemini #aitools"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "5 questions before you pick an AI model. Slide 8 is the cheat sheet. #aimodels #claude #chatgpt #gemini #aitools"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "How to pick an AI model in 2026: 5 questions + cheat sheet"
+     },
+     {
+      "label": "Pin description",
+      "text": "Pick the right AI model for the job: Claude Fable 5.2 vs GPT-6.2 Astra vs Gemini 4 Neon. Cost per task, prompt caching, context window, agents vs chat, and free options like OpenRouter and Ollama. AI tools cheat sheet."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "9-slide white carousel titled 5 questions before you pick an AI model. Slides: how hard is the job (Fable 5.2 scores 65, GPT-6.2 Astra 62, Gemini 4 Neon 61), what one finished task costs (both $8 and $40 per 1M tokens, OpenAI says Astra did its test at 5% of Fable cost), can you cache it (Astra $8 to $0.40, Neon $3 to $0.15), how much it needs to read (Neon 1,000,000 tokens), act or answer (chat vs Claude Code and Codex), try it free first (OpenRouter, Ollama), a which model for which job cheat sheet, and the same free-notes end card as the earlier carousels (avatar, 3 times a week I send free notes, signature)."
+  },
+  {
+   "id": "x-2026-11-19-desk",
+   "type": "x",
+   "title": "X: 8 things on every AI builder's desk (desk single)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Uses the IG desk single image.",
+   "format": "image",
+   "files": {
+    "main": "files/2026-11-19/ig-desk-explained.png"
+   },
+   "status": {
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "x": [
+     {
+      "label": "Main post (19:00 PKT, attach the image)",
+      "text": "8 things on every AI builder's desk, explained.\n⠀\nThe laptop runs 3 agents.\nThe phone says Claude finished 40 min ago.\nThe sticky note holds the API key I swore I'd move.\n⠀\nThe plant is the only thing nobody automated."
+     },
+     {
+      "label": "Reply 1",
+      "text": "Which one is on your desk right now? Mine is the sticky note."
+     }
+    ]
+   },
+   "alt": "Top-down photo of a white desk with handwritten labels: headphones, laptop, phone, plant, water, sticky note, notebook, mechanical keyboard.",
+   "thumb": "assets/thumbs/ig-2026-11-19-desk-explained.png"
+  },
+  {
+   "id": "x-2026-11-19-ai-replaced",
+   "type": "x",
+   "title": "X: 4 apps AI quietly replaced (AI replaced single)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Uses the IG what-AI-replaced single.",
+   "format": "image",
+   "files": {
+    "main": "files/2026-11-19/ig-ai-replaced.png"
+   },
+   "status": {
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "x": [
+     {
+      "label": "Main post (21:00 PKT, attach the image)",
+      "text": "4 apps AI quietly replaced, and 1 it didn't.\n⠀\nStack Overflow → Claude Code\n40 open tabs → Perplexity\nThe 300-page PDF → NotebookLM\nFigma → v0, for the first draft only\n⠀\nFigma still does the polish."
+     },
+     {
+      "label": "Reply 1",
+      "text": "Which swap did you make first?"
+     }
+    ]
+   },
+   "alt": "Four cards showing a crossed-out old app and the AI tool that replaced it: Stack Overflow to Claude Code, Figma to v0, 40 open tabs to Perplexity, the 300-page PDF to NotebookLM.",
+   "thumb": "assets/thumbs/ig-2026-11-19-ai-replaced.png"
+  },
+  {
+   "id": "x-2026-11-19-neon-vs-fable",
+   "type": "x",
+   "title": "X: Gemini 4 Neon 61 vs Fable 5.2 65 (carousel cheat sheet image)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Uses slide 8 (cheat sheet) of the pick-a-model carousel.",
+   "format": "image",
+   "files": {
+    "main": "files/2026-11-19/carousel-pick-a-model/s08.png"
+   },
+   "status": {
+    "x": "skipped"
+   },
+   "posted": {},
+   "copy": {
+    "x": [
+     {
+      "label": "Main post (23:00 PKT, attach the image)",
+      "text": "Gemini 4 Neon scores 61. Fable 5.2 scores 65.\n⠀\nNeon: $3 in, $15 out per 1M tokens.\nFable: $8 in, $40 out.\n⠀\n4 points for 62% less money. For everyday work, I'd take that deal.\n⠀\nWhich model for which job:"
+     },
+     {
+      "label": "Reply 1",
+      "text": "Scores: Artificial Analysis Intelligence Index. Prices: Google's Gemini 4 Neon launch post and Anthropic's Fable 5.2 pricing."
+     }
+    ]
+   },
+   "alt": "Cheat sheet card: hardest bug Claude Fable 5.2, everyday default Gemini 4 Neon $3/$15, cheap coding GPT-6.2 Sol $2/$10, real code changes Claude Code or Codex, free experiments OpenRouter or Ollama.",
+   "thumb": "assets/thumbs/ig-2026-11-19-carousel-pick-a-model.png",
+   "skipped": {
+    "x": "2026-11-19T10:50"
+   }
+  },
+  {
+   "id": "li-2026-11-19-10-repos",
+   "type": "linkedin",
+   "title": "LinkedIn: 10 GitHub repos that make Claude videos look expensive (animated)",
+   "made": "2026-11-19",
+   "note": "Thu Nov 19 · animated before/after (GIF + MP4 + still). Upload the MP4 to LinkedIn 12:00 to 1:00 PM PKT, drop C1 (all 10 links) within 60 s. Hook menu in the second block, pick #3. FB profile + Substack Note + Pinterest get the still PNG, X gets the MP4. Never name the source.",
+   "format": "gif",
+   "style": "motion grid (20 code tiles)",
+   "files": {
+    "main": "files/2026-11-19/li-10-repos.gif",
+    "still": "files/2026-11-19/li-10-repos-still.png",
+    "video": "files/2026-11-19/li-10-repos.mp4"
+   },
+   "status": {
+    "linkedin": "ready",
+    "facebook": "ready",
+    "substack_note": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (12:00 to 1:00 PM, upload the MP4)",
+      "text": "10 free GitHub repos make Claude videos look expensive.\nSame prompt, same model. The only change is what Claude can reach.\n⠀\nClaude already writes motion graphics as code. What it lacks is taste: a style, a real 3D engine, a finish, and timing. Each of these repos fills one gap.\n⠀\nSTYLE\n1. Lemo Opuscar: 99 film styles, from ink wash to pixel RPG. Name one, get a whole film.\n2. pixelfx: 244 pixel-art effects (fire, lightning, weather).\n3. Awesome Opus 5.5 Videos: 703 prompts people already shipped.\n4. Claude Animation Base: a hand-painted Clawd with 31 emotions.\n⠀\n3D\n5. three.js: flat bar charts become 3D scenes with a moving camera.\n6. MCP for Blender: Claude drives Blender. Save your scene first, it runs Python.\n⠀\nPOLISH\n7. React Three Rapier: real physics. The dominoes actually fall.\n8. React Postprocessing: bloom, depth of field, grain. The filmed look.\n⠀\nTIMING\n9. librosa: finds the beats so every cut lands on the music.\n10. Video ShotCraft: 124 shot recipes for product launch videos.\n⠀\nThe stack I'd start with today:\n→ Lemo Opuscar for the look\n→ three.js + React Postprocessing for the hero shot\n→ ShotCraft + librosa for the cut\n⠀\n4 installs, one afternoon. Your next launch video stops looking like a slide deck.\n⠀\nWhich one are you installing first?\n⠀\nAll 10 links are in the first comment."
+     },
+     {
+      "label": "5 hook options (swap lines 1 and 2; pick: #3)",
+      "text": "5 HOOK OPTIONS (line 1 + line 2). Swap the first 2 lines of linkedin.txt.\n⠀\n1) 10 free GitHub repos make Claude videos look expensive.\nSame prompt, same model. The only change is what Claude can reach.\n⠀\n2) Claude's default charts look cheap. 10 repos fix that.\nEach one does a single job, and they stack.\n⠀\n3) 99 film styles, 244 pixel effects, 124 shot recipes. Free.\nAll on GitHub. All plug straight into Claude Code.\n⠀\n4) Stop paying for motion graphics. These 10 repos are free.\nClaude writes the code. The repos bring the taste.\n⠀\n5) Your AI launch video looks AI-made. 10 repos change that.\nFlat bars become 3D cash stacks, and cuts land on the beat."
+     },
+     {
+      "label": "C1 (within 60 s, all 10 links)",
+      "text": "All 10, in order:\n1. github.com/lemomo-ai/lemo-opuscar\n2. github.com/mrdoob/three.js\n3. github.com/patch-gg/pixelfx\n4. github.com/ahujasid/mcp-for-blender\n5. github.com/yihui-dev/awesome-opus5-5-videos\n6. github.com/JohnHeibel/ClaudeAnimationBase\n7. github.com/pmndrs/react-three-rapier\n8. github.com/pmndrs/react-postprocessing\n9. github.com/librosa/librosa\n10. github.com/Vincentwei1021/video-shotcraft"
+     },
+     {
+      "label": "C2 (45 min later)",
+      "text": "One tip before you install MCP for Blender: it can run any Python inside Blender. Duplicate your .blend file first."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "FB profile (attach the still PNG)",
+      "text": "10 free GitHub repos that make Claude videos look expensive.\n⠀\nStyle: Lemo Opuscar (99 film styles), pixelfx (244 pixel effects), Awesome Opus 5.5 Videos (703 prompts), Claude Animation Base.\n3D: three.js, MCP for Blender.\nPolish: React Three Rapier (physics), React Postprocessing (bloom, depth of field).\nTiming: librosa (beat sync), Video ShotCraft (124 shot recipes).\n⠀\nStart with 4: Lemo Opuscar, three.js, React Postprocessing, ShotCraft.\n⠀\nSave this for your next launch video."
+     }
+    ],
+    "substack_note": [
+     {
+      "label": "Substack Note (attach the still PNG)",
+      "text": "Claude writes motion graphics as code. What it lacks is taste.\n\n10 free GitHub repos fix that: Lemo Opuscar for 99 film styles, three.js for real 3D, React Postprocessing for the filmed look, librosa so cuts land on the beat, and Video ShotCraft for 124 launch-video shot recipes.\n\nMy starting stack is 4 installs and one afternoon."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "10 Free GitHub Repos That Make Claude AI Videos Look Expensive"
+     },
+     {
+      "label": "Pin description (use the still PNG)",
+      "text": "Make AI motion graphics look premium with Claude Code: Lemo Opuscar (99 film styles), three.js 3D, pixelfx pixel effects, MCP for Blender, React Three Rapier physics, React Postprocessing bloom, librosa beat sync and Video ShotCraft (124 shot recipes). All free on GitHub. #ClaudeCode #MotionGraphics #AIVideo #GitHub"
+     }
+    ],
+    "x": [
+     {
+      "label": "X post (attach the MP4)",
+      "text": "10 free GitHub repos that make Claude videos look expensive.\n\nLemo Opuscar: 99 film styles\nthree.js: real 3D\nReact Postprocessing: bloom + depth of field\nlibrosa: cuts on the beat\nVideo ShotCraft: 124 shot recipes\n\nStart with those 4. Full list below."
+     },
+     {
+      "label": "Reply 1 (right after)",
+      "text": "Full 10, plus links: pixelfx, MCP for Blender, Awesome Opus 5.5 Videos, Claude Animation Base, React Three Rapier. github.com/lemomo-ai/lemo-opuscar"
+     }
+    ]
+   },
+   "alt": "Animated infographic. Headline: 10 GitHub repos that make Claude videos look expensive, with the last word cycling through cinematic, hand-made and premium. A before and after slider compares a flat blue default bar chart labelled Claude alone with a 3D render of cash stacks labelled Claude plus 10 repos. Below, 10 image tiles name each repo: Lemo Opuscar 99 film styles, three.js, pixelfx 244 pixel effects, MCP for Blender, Awesome Opus 5.5 Videos 703 prompts, Claude Animation Base 31 emotions, React Three Rapier, React Postprocessing, librosa beat sync, Video ShotCraft 124 shot recipes. Footer: Muhammad Shadab Shams.",
+   "thumb": "assets/thumbs/li-2026-11-19-10-repos.png",
+   "due": "2026-11-19",
+   "skipped": {}
   }
  ],
  "labels": {

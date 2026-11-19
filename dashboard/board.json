@@ -6705,10 +6705,13 @@
    },
    "thumb": "assets/thumbs/fb-2026-11-19-comment-ai-grok-list.png",
    "status": {
-    "facebook_group": "ready",
-    "pinterest": "ready"
+    "facebook_group": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-19T10:24",
+    "pinterest": "2026-11-19T10:24"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -6739,7 +6742,8 @@
      }
     ]
    },
-   "alt": "Grok Bot graphic. A black hero card shows the Grok Bot logo, the name Grok Bot by SpaceXAI, 630 ready bots free on GitHub, and plug-in icons for Slack, Gmail, X, GitHub and Chrome. Headline: 630 free Grok Bots. Copy a bot in. Skip the build. A GitHub list card titled The Grok Bot repo list shows awesome-grok-bot (182 bots) and grok-bot-templates (10 teams), with more repos blurred behind a lock that says 18 more repos in the full list. A gradient button says Comment AI and I will send you all 20 repos for free. Footer: Shadab Shams."
+   "alt": "Grok Bot graphic. A black hero card shows the Grok Bot logo, the name Grok Bot by SpaceXAI, 630 ready bots free on GitHub, and plug-in icons for Slack, Gmail, X, GitHub and Chrome. Headline: 630 free Grok Bots. Copy a bot in. Skip the build. A GitHub list card titled The Grok Bot repo list shows awesome-grok-bot (182 bots) and grok-bot-templates (10 teams), with more repos blurred behind a lock that says 18 more repos in the full list. A gradient button says Comment AI and I will send you all 20 repos for free. Footer: Shadab Shams.",
+   "skipped": {}
   },
   {
    "id": "fb-2026-11-19-gemini-neon-take",
@@ -6797,10 +6801,13 @@
    },
    "thumb": "assets/thumbs/fb-2026-11-19-meme-chemistry-class.png",
    "status": {
-    "facebook_group": "ready",
-    "pinterest": "ready"
+    "facebook_group": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-19T10:46",
+    "pinterest": "2026-11-19T10:50"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -6823,7 +6830,8 @@
      }
     ]
    },
-   "alt": "Two-panel black ink comic titled Chemistry class in 2026. Panel 1: a teacher at a periodic table says Name 4 elements. Panel 2: a smiling student with a laptop showing the Gemini logo answers Hydrogen, Carbon, Argon, Neon, thinking the 4 Gemini models. Below, a strip with the Gemini logo and four periodic-table tiles H Hydrogen, C Carbon, Ar Argon and Ne Neon, Neon highlighted as the new one."
+   "alt": "Two-panel black ink comic titled Chemistry class in 2026. Panel 1: a teacher at a periodic table says Name 4 elements. Panel 2: a smiling student with a laptop showing the Gemini logo answers Hydrogen, Carbon, Argon, Neon, thinking the 4 Gemini models. Below, a strip with the Gemini logo and four periodic-table tiles H Hydrogen, C Carbon, Ar Argon and Ne Neon, Neon highlighted as the new one.",
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-19-desk-explained",
@@ -7192,7 +7200,7 @@
     "main": "files/2026-11-19/carousel-pick-a-model/s08.png"
    },
    "status": {
-    "x": "ready"
+    "x": "skipped"
    },
    "posted": {},
    "copy": {
@@ -7208,7 +7216,10 @@
     ]
    },
    "alt": "Cheat sheet card: hardest bug Claude Fable 5.2, everyday default Gemini 4 Neon $3/$15, cheap coding GPT-6.2 Sol $2/$10, real code changes Claude Code or Codex, free experiments OpenRouter or Ollama.",
-   "thumb": "assets/thumbs/ig-2026-11-19-carousel-pick-a-model.png"
+   "thumb": "assets/thumbs/ig-2026-11-19-carousel-pick-a-model.png",
+   "skipped": {
+    "x": "2026-11-19T10:50"
+   }
   },
   {
    "id": "li-2026-11-19-10-repos",
@@ -7285,7 +7296,8 @@
    },
    "alt": "Animated infographic. Headline: 10 GitHub repos that make Claude videos look expensive, with the last word cycling through cinematic, hand-made and premium. A before and after slider compares a flat blue default bar chart labelled Claude alone with a 3D render of cash stacks labelled Claude plus 10 repos. Below, 10 image tiles name each repo: Lemo Opuscar 99 film styles, three.js, pixelfx 244 pixel effects, MCP for Blender, Awesome Opus 5.5 Videos 703 prompts, Claude Animation Base 31 emotions, React Three Rapier, React Postprocessing, librosa beat sync, Video ShotCraft 124 shot recipes. Footer: Muhammad Shadab Shams.",
    "thumb": "assets/thumbs/li-2026-11-19-10-repos.png",
-   "due": "2026-11-19"
+   "due": "2026-11-19",
+   "skipped": {}
   }
  ],
  "labels": {
