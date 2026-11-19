@@ -1,0 +1,53 @@
+{
+ "linkedin": [
+  {
+   "label": "Post (12:00 to 1:00 PM, upload the MP4)",
+   "text": "10 free GitHub repos make Claude videos look expensive.\nSame prompt, same model. The only change is what Claude can reach.\n⠀\nClaude already writes motion graphics as code. What it lacks is taste: a style, a real 3D engine, a finish, and timing. Each of these repos fills one gap.\n⠀\nSTYLE\n1. Lemo Opuscar: 99 film styles, from ink wash to pixel RPG. Name one, get a whole film.\n2. pixelfx: 244 pixel-art effects (fire, lightning, weather).\n3. Awesome Opus 5.5 Videos: 703 prompts people already shipped.\n4. Claude Animation Base: a hand-painted Clawd with 31 emotions.\n⠀\n3D\n5. three.js: flat bar charts become 3D scenes with a moving camera.\n6. MCP for Blender: Claude drives Blender. Save your scene first, it runs Python.\n⠀\nPOLISH\n7. React Three Rapier: real physics. The dominoes actually fall.\n8. React Postprocessing: bloom, depth of field, grain. The filmed look.\n⠀\nTIMING\n9. librosa: finds the beats so every cut lands on the music.\n10. Video ShotCraft: 124 shot recipes for product launch videos.\n⠀\nThe stack I'd start with today:\n→ Lemo Opuscar for the look\n→ three.js + React Postprocessing for the hero shot\n→ ShotCraft + librosa for the cut\n⠀\n4 installs, one afternoon. Your next launch video stops looking like a slide deck.\n⠀\nWhich one are you installing first?\n⠀\nAll 10 links are in the first comment."
+  },
+  {
+   "label": "5 hook options (swap lines 1 and 2; pick: #3)",
+   "text": "5 HOOK OPTIONS (line 1 + line 2). Swap the first 2 lines of linkedin.txt.\n⠀\n1) 10 free GitHub repos make Claude videos look expensive.\nSame prompt, same model. The only change is what Claude can reach.\n⠀\n2) Claude's default charts look cheap. 10 repos fix that.\nEach one does a single job, and they stack.\n⠀\n3) 99 film styles, 244 pixel effects, 124 shot recipes. Free.\nAll on GitHub. All plug straight into Claude Code.\n⠀\n4) Stop paying for motion graphics. These 10 repos are free.\nClaude writes the code. The repos bring the taste.\n⠀\n5) Your AI launch video looks AI-made. 10 repos change that.\nFlat bars become 3D cash stacks, and cuts land on the beat."
+  },
+  {
+   "label": "C1 (within 60 s, all 10 links)",
+   "text": "All 10, in order:\n1. github.com/lemomo-ai/lemo-opuscar\n2. github.com/mrdoob/three.js\n3. github.com/patch-gg/pixelfx\n4. github.com/ahujasid/mcp-for-blender\n5. github.com/yihui-dev/awesome-opus5-5-videos\n6. github.com/JohnHeibel/ClaudeAnimationBase\n7. github.com/pmndrs/react-three-rapier\n8. github.com/pmndrs/react-postprocessing\n9. github.com/librosa/librosa\n10. github.com/Vincentwei1021/video-shotcraft"
+  },
+  {
+   "label": "C2 (45 min later)",
+   "text": "One tip before you install MCP for Blender: it can run any Python inside Blender. Duplicate your .blend file first."
+  }
+ ],
+ "facebook": [
+  {
+   "label": "FB profile (attach the still PNG)",
+   "text": "10 free GitHub repos that make Claude videos look expensive.\n⠀\nStyle: Lemo Opuscar (99 film styles), pixelfx (244 pixel effects), Awesome Opus 5.5 Videos (703 prompts), Claude Animation Base.\n3D: three.js, MCP for Blender.\nPolish: React Three Rapier (physics), React Postprocessing (bloom, depth of field).\nTiming: librosa (beat sync), Video ShotCraft (124 shot recipes).\n⠀\nStart with 4: Lemo Opuscar, three.js, React Postprocessing, ShotCraft.\n⠀\nSave this for your next launch video."
+  }
+ ],
+ "substack_note": [
+  {
+   "label": "Substack Note (attach the still PNG)",
+   "text": "Claude writes motion graphics as code. What it lacks is taste.\n\n10 free GitHub repos fix that: Lemo Opuscar for 99 film styles, three.js for real 3D, React Postprocessing for the filmed look, librosa so cuts land on the beat, and Video ShotCraft for 124 launch-video shot recipes.\n\nMy starting stack is 4 installs and one afternoon."
+  }
+ ],
+ "x": [
+  {
+   "label": "X post (attach the MP4)",
+   "text": "10 free GitHub repos that make Claude videos look expensive.\n\nLemo Opuscar: 99 film styles\nthree.js: real 3D\nReact Postprocessing: bloom + depth of field\nlibrosa: cuts on the beat\nVideo ShotCraft: 124 shot recipes\n\nStart with those 4. Full list below."
+  },
+  {
+   "label": "Reply 1 (right after)",
+   "text": "Full 10, plus links: pixelfx, MCP for Blender, Awesome Opus 5.5 Videos, Claude Animation Base, React Three Rapier. github.com/lemomo-ai/lemo-opuscar"
+  }
+ ],
+ "pinterest": [
+  {
+   "label": "Pin title",
+   "text": "10 Free GitHub Repos That Make Claude AI Videos Look Expensive"
+  },
+  {
+   "label": "Pin description (use the still PNG)",
+   "text": "Make AI motion graphics look premium with Claude Code: Lemo Opuscar (99 film styles), three.js 3D, pixelfx pixel effects, MCP for Blender, React Three Rapier physics, React Postprocessing bloom, librosa beat sync and Video ShotCraft (124 shot recipes). All free on GitHub. #ClaudeCode #MotionGraphics #AIVideo #GitHub"
+  }
+ ],
+ "alt": "Animated infographic. Headline: 10 GitHub repos that make Claude videos look expensive, with the last word cycling through cinematic, hand-made and premium. A before and after slider compares a flat blue default bar chart labelled Claude alone with a 3D render of cash stacks labelled Claude plus 10 repos. Below, 10 image tiles name each repo: Lemo Opuscar 99 film styles, three.js, pixelfx 244 pixel effects, MCP for Blender, Awesome Opus 5.5 Videos 703 prompts, Claude Animation Base 31 emotions, React Three Rapier, React Postprocessing, librosa beat sync, Video ShotCraft 124 shot recipes. Footer: Muhammad Shadab Shams."
+}

@@ -1,0 +1,33 @@
+10 free GitHub repos make Claude videos look expensive.
+Same prompt, same model. The only change is what Claude can reach.
+⠀
+Claude already writes motion graphics as code. What it lacks is taste: a style, a real 3D engine, a finish, and timing. Each of these repos fills one gap.
+⠀
+STYLE
+1. Lemo Opuscar: 99 film styles, from ink wash to pixel RPG. Name one, get a whole film.
+2. pixelfx: 244 pixel-art effects (fire, lightning, weather).
+3. Awesome Opus 5.5 Videos: 703 prompts people already shipped.
+4. Claude Animation Base: a hand-painted Clawd with 31 emotions.
+⠀
+3D
+5. three.js: flat bar charts become 3D scenes with a moving camera.
+6. MCP for Blender: Claude drives Blender. Save your scene first, it runs Python.
+⠀
+POLISH
+7. React Three Rapier: real physics. The dominoes actually fall.
+8. React Postprocessing: bloom, depth of field, grain. The filmed look.
+⠀
+TIMING
+9. librosa: finds the beats so every cut lands on the music.
+10. Video ShotCraft: 124 shot recipes for product launch videos.
+⠀
+The stack I'd start with today:
+→ Lemo Opuscar for the look
+→ three.js + React Postprocessing for the hero shot
+→ ShotCraft + librosa for the cut
+⠀
+4 installs, one afternoon. Your next launch video stops looking like a slide deck.
+⠀
+Which one are you installing first?
+⠀
+All 10 links are in the first comment.
