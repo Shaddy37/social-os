@@ -112,3 +112,4 @@ rv61 · 2026-11-18 · reel 58 Jensen (Editorial Poster) on the board, due Thu No
 rv62 · 2026-11-19 · reel 59 VO + record IPO sources
 95 · 2026-11-19 · Nov 19 FB groups: comment-AI Grok list, Gemini Neon x-card, chemistry meme
 rv64 · 2026-11-19 · reel 60 Lisa Su VO + Commons photos
+rv65 · 2026-11-19 · reel 60 VO v2 + Commons photos
