@@ -110,3 +110,4 @@ rv60 · 2026-11-18 · reels 56-57 on the board, due Wed Nov 18; Glass Fintech re
 94 · 2026-11-18 · Substack Grok Bots article kit (one-shot paste)
 rv61 · 2026-11-18 · reel 58 Jensen (Editorial Poster) on the board, due Thu Nov 19
 rv62 · 2026-11-19 · reel 59 VO + record IPO sources
+95 · 2026-11-19 · Nov 19 FB groups: comment-AI Grok list, Gemini Neon x-card, chemistry meme

@@ -27,3 +27,6 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 - Nov 14 x-cards: Gemini 4 Hydrogen vs GPT-6.1 Sol (Gemini | OpenAI split), keeping Claude Code (Gemini | Claude split).
 | 2026-11-16 | ai-slop-button | x-card | contrarian | Seems like AI slop button, 1 million presses in 2 weeks, 40% fewer views number block |
 | 2026-11-16 | kid-tools | meme (html) | humor | drawn Magic 8 Ball (YES), Tamagotchi egg, LEGO booklet step 1, A B C D encyclopedia spines, Deep research magnifier, Same toys. Bigger bills. |
+| 2026-11-19 | comment-ai-grok-list | lead-magnet card | ask | black Grok Bot hero card with big Grok logo, plugs into Slack Gmail X GitHub Chrome, 630 free Grok Bots, Copy a bot in Skip the build, blurred GitHub repo list with lock, 18 more repos, Comment AI gradient button |
+| 2026-11-19 | gemini-neon-take | x-card | contrarian | Gemini 4 Neon default model, 61 vs 65 vs 62 bar chart with Claude OpenAI Gemini logos, $3/$15 vs $8/$40, 4 points less 62% cheaper |
+| 2026-11-19 | meme-chemistry-class | meme (ink comic) | humor | Chemistry class in 2026, teacher at periodic table, NAME 4 ELEMENTS, Hydrogen Carbon Argon Neon, the 4 Gemini models, Gemini logo on laptop, Gemini 4 element tiles strip H C Ar Ne |

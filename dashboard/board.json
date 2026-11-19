@@ -6686,6 +6686,138 @@
    "style": "Editorial Poster",
    "due": "2026-11-19",
    "skipped": {}
+  },
+  {
+   "id": "fb-2026-11-19-comment-ai-grok-list",
+   "type": "facebook",
+   "title": "FB group: comment \"AI\" for the free Grok Bot repo list (lead magnet)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Comment-trigger post, same play as the certificates post that worked. Reply to every \"AI\" comment with the Substack article link (publish it first). Groups that allow links only in comments: reply there; else DM.",
+   "files": {
+    "main": "files/2026-11-19/fb-comment-ai-grok-list.png"
+   },
+   "thumb": "assets/thumbs/fb-2026-11-19-comment-ai-grok-list.png",
+   "status": {
+    "facebook_group": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Group caption (paste with the PNG)",
+      "text": "630 AI bots are free on GitHub right now. Paid marketplaces charge $39 for one.\n\nI went through 20 open repos and wrote down what every bot does, which 3 ask before they email, buy or trade, and the 2 I'd install first.\n\nComment \"AI\" and I'll send you the full list 👇"
+     },
+     {
+      "label": "Reply to each \"AI\" comment",
+      "text": "Here you go 👉 [paste the Substack article link]\n\nStart with 2, not 20. One team template and one bot that saves you an hour."
+     },
+     {
+      "label": "If someone asks \"what is Grok Bot?\"",
+      "text": "SpaceXAI's always-on agents. Each bot gets its own computer and keeps working 24/7. Version 1.0 came out last week. The bots in these repos are free, the Grok Bot plan itself is paid."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "630 free AI bots on GitHub: the Grok Bot repo list"
+     },
+     {
+      "label": "Pin description",
+      "text": "20 free GitHub repos with 630 ready-made Grok Bots and 82 skills: what each bot does, which ones ask before they act, and the 2 to install first. AI agents, AI automation, free AI tools."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Grok Bot graphic. A black hero card shows the Grok Bot logo, the name Grok Bot by SpaceXAI, 630 ready bots free on GitHub, and plug-in icons for Slack, Gmail, X, GitHub and Chrome. Headline: 630 free Grok Bots. Copy a bot in. Skip the build. A GitHub list card titled The Grok Bot repo list shows awesome-grok-bot (182 bots) and grok-bot-templates (10 teams), with more repos blurred behind a lock that says 18 more repos in the full list. A gradient button says Comment AI and I will send you all 20 repos for free. Footer: Shadab Shams."
+  },
+  {
+   "id": "fb-2026-11-19-gemini-neon-take",
+   "type": "facebook",
+   "title": "FB group: Gemini 4 Neon take (x-card, score vs price)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Newsjack, Gemini 4 Neon launched Nov 18. Facts: Google blog + Artificial Analysis (Neon 61, Fable 5.2 65, Astra 62), prices $3/$15 vs $8/$40.",
+   "files": {
+    "main": "files/2026-11-19/fb-gemini-neon-take.png"
+   },
+   "thumb": "assets/thumbs/fb-2026-11-19-gemini-neon-take.png",
+   "status": {
+    "facebook_group": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Group caption (paste with the PNG)",
+      "text": "Gemini 4 Neon dropped yesterday.\n\n61 on the Artificial Analysis index. $3 in, $15 out per million tokens.\nFable 5.2 still scores higher (65), but it costs almost 3x more.\n\nWhich one are you using for everyday work?"
+     },
+     {
+      "label": "If someone asks for the source",
+      "text": "Google's launch post (blog.google, \"Introducing Gemini 4 Neon\") and the Artificial Analysis Intelligence Index."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Gemini 4 Neon vs Claude Fable 5.2 vs GPT-6.2 Astra: score and price"
+     },
+     {
+      "label": "Pin description",
+      "text": "Gemini 4 Neon scores 61 on the Artificial Analysis Intelligence Index for $3 in and $15 out per million tokens. Claude Fable 5.2 scores 65 and GPT-6.2 Astra 62, both at $8 and $40. AI model comparison, LLM pricing."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "X-style post card by Shadab Shams saying Gemini 4 Neon should be most people's default model: it scores 61 vs Claude Fable 5.2 at 65 and GPT-6.2 Astra at 62, but costs $3 in and $15 out vs $8 and $40. 4 points less, 62% cheaper. Below, a bar chart with the Claude, OpenAI and Gemini logos, Neon highlighted in a violet to orange gradient."
+  },
+  {
+   "id": "fb-2026-11-19-meme-chemistry-class",
+   "type": "facebook",
+   "title": "Meme: Chemistry class in 2026 (Gemini model names)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Ink comic, 2 panels (Nov 16 meme refs). Gemini 4 lineup is Hydrogen, Carbon, Argon, Neon. Real Gemini logo on the laptop.",
+   "files": {
+    "main": "files/2026-11-19/fb-meme-chemistry-class.png"
+   },
+   "thumb": "assets/thumbs/fb-2026-11-19-meme-chemistry-class.png",
+   "status": {
+    "facebook_group": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Group caption (paste with the PNG)",
+      "text": "Google is naming AI models off the periodic table now 😅\n\nHydrogen, Carbon, Argon, and now Neon.\n\nWhich element comes next?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Chemistry class in 2026: Gemini model names meme"
+     },
+     {
+      "label": "Pin description",
+      "text": "Funny AI meme: a chemistry teacher asks for 4 elements and the student answers Hydrogen, Carbon, Argon, Neon, thinking of the 4 Gemini models. AI humor, Google Gemini, tech memes."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel black ink comic titled Chemistry class in 2026. Panel 1: a teacher at a periodic table says Name 4 elements. Panel 2: a smiling student with a laptop showing the Gemini logo answers Hydrogen, Carbon, Argon, Neon, thinking the 4 Gemini models. Below, a strip with the Gemini logo and four periodic-table tiles H Hydrogen, C Carbon, Ar Argon and Ne Neon, Neon highlighted as the new one."
   }
  ],
  "labels": {
