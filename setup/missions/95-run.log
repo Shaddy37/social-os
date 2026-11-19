@@ -1,0 +1,22 @@
+MISSION 95 RUN, 2026-11-19 04:25 UTC
+zip 6102774 bytes
+unzipped
+OK dashboard/files/2026-11-19/fb-comment-ai-grok-list.png 385088 bytes
+OK dashboard/files/2026-11-19/fb-gemini-neon-take.png 318836 bytes
+OK dashboard/files/2026-11-19/fb-meme-chemistry-class.png 2054103 bytes
+OK setup/missions/95/apply95.cjs 2405 bytes
+OK setup/missions/95/pieces95.json 5443 bytes
+FINAL fb-2026-11-19-comment-ai-grok-list | file true | thumb true | tabs facebook_group,pinterest | empty none
+FINAL fb-2026-11-19-gemini-neon-take | file true | thumb true | tabs facebook_group,pinterest | empty none
+FINAL fb-2026-11-19-meme-chemistry-class | file true | thumb true | tabs facebook_group,pinterest | empty none
+FINAL USED rows 3
+DAY 2026-11-18 | pieces 12 | still open 3
+  OPEN linkedin li-2026-11-18-grok-bots {"linkedin":"posted","facebook":"ready","substack_note":"ready","pinterest":"ready","x":"ready"}
+  OPEN single ig-2026-11-18-bot-manager {"instagram":"ready","facebook":"ready","pinterest":"ready"}
+  OPEN reel 2026-11-18-57-anthropic-ipo-fine-print {"instagram":"ready","youtube":"posted","tiktok":"posted","facebook":"posted","pinterest":"ready"}
+DAY 2026-11-19 | pieces 4 | still open 4
+  OPEN reel reel-58 {"instagram":"ready","youtube":"ready","tiktok":"ready","facebook":"ready","pinterest":"ready"}
+  OPEN facebook fb-2026-11-19-comment-ai-grok-list {"facebook_group":"ready","pinterest":"ready"}
+  OPEN facebook fb-2026-11-19-gemini-neon-take {"facebook_group":"ready","pinterest":"ready"}
+  OPEN facebook fb-2026-11-19-meme-chemistry-class {"facebook_group":"ready","pinterest":"ready"}
+COMMITTED
