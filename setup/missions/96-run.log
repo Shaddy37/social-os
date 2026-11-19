@@ -1,0 +1,15 @@
+MISSION 96 RUN, 2026-11-19 04:54 UTC
+zip 4579280 bytes
+unzipped
+OK dashboard/files/2026-11-19/ig-desk-explained.png 1786287 bytes
+OK dashboard/files/2026-11-19/ig-ai-replaced.png 326023 bytes
+OK dashboard/assets/thumbs/ig-2026-11-19-desk-explained.png 193837 bytes
+OK dashboard/assets/thumbs/ig-2026-11-19-ai-replaced.png 74292 bytes
+OK setup/missions/96/apply96.cjs 2317 bytes
+OK setup/missions/96/pieces96.json 3947 bytes
+FINAL ig-2026-11-19-desk-explained | file true | thumb true | tabs instagram,facebook,pinterest | empty none
+FINAL ig-2026-11-19-ai-replaced | file true | thumb true | tabs instagram,facebook,pinterest | empty none
+FINAL USED rows 2
+FINAL due today by type {"reel":1,"facebook":3,"single":2}
+PAUSE 2026-12-19 | brain.yml guard 4
+COMMITTED
