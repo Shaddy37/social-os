@@ -1,0 +1,30 @@
+{
+ "pieces": [
+  {
+   "id": "ig-2026-11-19-desk-explained",
+   "file": "ig-desk-explained.png",
+   "title": "Single: every AI builder's desk, explained (labelled photo)",
+   "note": "Labelled photo family (pascio desk setup). White bg, photoreal flat-lay, Inter labels + grey asides, hand-drawn arrows.",
+   "ig": "Every AI builder's desk, explained 😅\n⠀\nThe laptop runs 3 agents. The phone says Claude finished 40 minutes ago. The keyboard mostly presses Enter now.\n⠀\nAnd the plant is the only thing nobody automated.\n⠀\nWhich one is on your desk right now?\n⠀\n#aiagents #claudecode #developerlife #codinghumor #aitools",
+   "fb": "Every AI builder's desk, explained 😅\n\nThe plant is the only thing nobody automated. Which one is on your desk right now?",
+   "pin_title": "Every AI builder's desk, explained (funny labelled photo)",
+   "pin_desc": "Funny labelled desk setup for AI builders and developers: a laptop running 3 agents, a phone where Claude finished 40 minutes ago, a sticky note with the API key, and the only plant nobody automated. Coding humor, AI agents, desk setup.",
+   "alt": "Top-down photo of a white desk with labels and hand-drawn arrows. Headline: every AI builder's desk, explained. Headphones (lo-fi on, agents doing the work), laptop (3 agents running, fans at 100%), phone (Claude finished 40 min ago), the plant (the only thing here not automated), water (poured at 9 AM, still full), sticky note (the API key I swore I'd move), notebook (the 3 prompts that actually work), mechanical keyboard (bought to type, now I mostly press Enter)."
+  },
+  {
+   "id": "ig-2026-11-19-ai-replaced",
+   "file": "ig-ai-replaced.png",
+   "title": "Single: what AI quietly replaced (old app vs AI tool cards)",
+   "note": "Logo-card list, real logos only (Stack Overflow, Claude Code, Figma, v0, Chrome, Perplexity, Google Drive, NotebookLM). Replaces the Gemini Neon single he rejected (Nov 19 09:38).",
+   "ig": "What AI quietly replaced: the busywork, app by app.\n⠀\nStuck on a bug: Stack Overflow → Claude Code\nFirst UI draft: Figma → v0 (Figma still does the polish)\nQuick research: 40 open tabs → Perplexity\nReading a 300-page report: the PDF → NotebookLM\n⠀\nSame job. Way less busywork.\n⠀\nWhich swap have you already made?\n⠀\n#aitools #claudecode #perplexity #notebooklm #productivity",
+   "fb": "What AI quietly replaced, app by app.\n\nSame job. Way less busywork. Which swap have you already made?",
+   "pin_title": "What AI quietly replaced: 4 app swaps that kill busywork",
+   "pin_desc": "4 AI tool swaps: Stack Overflow to Claude Code for bugs, Figma to v0 for the first UI draft, 40 browser tabs to Perplexity for research, and long PDFs to NotebookLM. AI tools, productivity, developer tools.",
+   "alt": "White graphic titled what AI quietly replaced, with four cards. Each shows a faded crossed-out old app, an arrow, and the AI tool that replaced it: Stack Overflow to Claude Code (stuck on a bug, and nobody marks it duplicate), Figma to v0 (the first UI draft, Figma still does the polish), 40 open tabs to Perplexity (quick research, sources included, tabs closed), the 300-page PDF to NotebookLM (reading the report, ask it questions instead of skimming). Bottom line: Same job. Way less busywork."
+  }
+ ],
+ "used": [
+  "| 2026-11-19 | desk-explained | labelled photo | humor | top-down white desk flat-lay, headphones lo-fi agents doing the work, laptop 3 agents fans at 100%, phone Claude finished 40 min ago, plant only thing not automated, water poured at 9 AM, sticky note API key, notebook 3 prompts that work, keyboard mostly press Enter |",
+  "| 2026-11-19 | ai-replaced | logo-card list | knowledge | what AI quietly replaced, crossed-out old app tile arrow AI tile, Stack Overflow to Claude Code nobody marks it duplicate, Figma to v0 Figma still does the polish, 40 open tabs to Perplexity, 300-page PDF to NotebookLM, Same job Way less busywork |"
+ ]
+}

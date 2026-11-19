@@ -264,3 +264,5 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 
 ## Nov 17 evening (Shadab), REPLACES the note above: "linkedin topics comes from anywhere from anywhere no need to focus on myself anymore". Topics can be news, other builders, tools, research or viral demos. Credit the source in C1, never in the hook. And "i am not posting reels to the x anymore": X = LinkedIn rewrite + IG singles + memes/news.
 - Nov 18: Reels 54-55 got almost no views. Owner: tiny corner logos looked odd, remove Glass Fintech, research hooks, then "stop adding myself there", "keep curiosity so people stay till end". Done: REEL-HOOKS.md (Trender 231k, Aubrium 240k, Refluenced, OpusClip), Glass Fintech retired, logos big or none, no face in reels, sealed-card open loop (r57). Owner liked the new hooks.
+
+## Nov 19 (Shadab): Instagram showed "we detected bot activity". No Apify Instagram scraping until 2026-12-19 (jobs/pause.json). Rejected the Gemini Neon card-grid single; replaced with "what AI quietly replaced".

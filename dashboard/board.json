@@ -6818,6 +6818,104 @@
     ]
    },
    "alt": "Two-panel black ink comic titled Chemistry class in 2026. Panel 1: a teacher at a periodic table says Name 4 elements. Panel 2: a smiling student with a laptop showing the Gemini logo answers Hydrogen, Carbon, Argon, Neon, thinking the 4 Gemini models. Below, a strip with the Gemini logo and four periodic-table tiles H Hydrogen, C Carbon, Ar Argon and Ne Neon, Neon highlighted as the new one."
+  },
+  {
+   "id": "ig-2026-11-19-desk-explained",
+   "type": "single",
+   "title": "Single: every AI builder's desk, explained (labelled photo)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Labelled photo family (pascio desk setup). White bg, photoreal flat-lay, Inter labels + grey asides, hand-drawn arrows.",
+   "format": "image",
+   "style": "White single (SINGLES-STYLE)",
+   "files": {
+    "main": "files/2026-11-19/ig-desk-explained.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Every AI builder's desk, explained 😅\n⠀\nThe laptop runs 3 agents. The phone says Claude finished 40 minutes ago. The keyboard mostly presses Enter now.\n⠀\nAnd the plant is the only thing nobody automated.\n⠀\nWhich one is on your desk right now?\n⠀\n#aiagents #claudecode #developerlife #codinghumor #aitools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Every AI builder's desk, explained 😅\n\nThe plant is the only thing nobody automated. Which one is on your desk right now?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Every AI builder's desk, explained (funny labelled photo)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Funny labelled desk setup for AI builders and developers: a laptop running 3 agents, a phone where Claude finished 40 minutes ago, a sticky note with the API key, and the only plant nobody automated. Coding humor, AI agents, desk setup."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Top-down photo of a white desk with labels and hand-drawn arrows. Headline: every AI builder's desk, explained. Headphones (lo-fi on, agents doing the work), laptop (3 agents running, fans at 100%), phone (Claude finished 40 min ago), the plant (the only thing here not automated), water (poured at 9 AM, still full), sticky note (the API key I swore I'd move), notebook (the 3 prompts that actually work), mechanical keyboard (bought to type, now I mostly press Enter).",
+   "thumb": "assets/thumbs/ig-2026-11-19-desk-explained.png"
+  },
+  {
+   "id": "ig-2026-11-19-ai-replaced",
+   "type": "single",
+   "title": "Single: what AI quietly replaced (old app vs AI tool cards)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Logo-card list, real logos only (Stack Overflow, Claude Code, Figma, v0, Chrome, Perplexity, Google Drive, NotebookLM). Replaces the Gemini Neon single he rejected (Nov 19 09:38).",
+   "format": "image",
+   "style": "White single (SINGLES-STYLE)",
+   "files": {
+    "main": "files/2026-11-19/ig-ai-replaced.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "What AI quietly replaced: the busywork, app by app.\n⠀\nStuck on a bug: Stack Overflow → Claude Code\nFirst UI draft: Figma → v0 (Figma still does the polish)\nQuick research: 40 open tabs → Perplexity\nReading a 300-page report: the PDF → NotebookLM\n⠀\nSame job. Way less busywork.\n⠀\nWhich swap have you already made?\n⠀\n#aitools #claudecode #perplexity #notebooklm #productivity"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "What AI quietly replaced, app by app.\n\nSame job. Way less busywork. Which swap have you already made?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "What AI quietly replaced: 4 app swaps that kill busywork"
+     },
+     {
+      "label": "Pin description",
+      "text": "4 AI tool swaps: Stack Overflow to Claude Code for bugs, Figma to v0 for the first UI draft, 40 browser tabs to Perplexity for research, and long PDFs to NotebookLM. AI tools, productivity, developer tools."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "White graphic titled what AI quietly replaced, with four cards. Each shows a faded crossed-out old app, an arrow, and the AI tool that replaced it: Stack Overflow to Claude Code (stuck on a bug, and nobody marks it duplicate), Figma to v0 (the first UI draft, Figma still does the polish), 40 open tabs to Perplexity (quick research, sources included, tabs closed), the 300-page PDF to NotebookLM (reading the report, ask it questions instead of skimming). Bottom line: Same job. Way less busywork.",
+   "thumb": "assets/thumbs/ig-2026-11-19-ai-replaced.png"
   }
  ],
  "labels": {
