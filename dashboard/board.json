@@ -6633,13 +6633,19 @@
     "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/3eb85a4c-8dae-5383-8a28-5f416bd05471/r58_pin_1000x1500.jpg"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-19T10:14",
+    "youtube": "2026-11-19T10:15",
+    "tiktok": "2026-11-19T10:15",
+    "facebook": "2026-11-19T10:16",
+    "pinterest": "2026-11-19T10:18"
+   },
    "copy": {
     "instagram": [
      {
