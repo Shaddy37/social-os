@@ -1,0 +1,21 @@
+MISSION 97 RUN, 2026-11-19 05:13 UTC
+zip 3184853 bytes
+unzipped
+END CARD copied from instagram/carousels/2026-11-17-ship-solo-2/s07.png (91236 bytes)
+OK dashboard/files/2026-11-19/carousel-pick-a-model/s01.png 198755 bytes
+OK dashboard/files/2026-11-19/carousel-pick-a-model/s08.png 208713 bytes
+OK dashboard/files/2026-11-19/carousel-pick-a-model/s09.png 91236 bytes
+OK dashboard/assets/thumbs/ig-2026-11-19-carousel-pick-a-model.png 66927 bytes
+OK dashboard/files/2026-11-19/ig-desk-explained.png 1786287 bytes
+OK dashboard/files/2026-11-19/ig-ai-replaced.png 326023 bytes
+OK setup/missions/97/apply97.cjs 2541 bytes
+OK setup/missions/97/applyx97.cjs 1878 bytes
+OK setup/missions/97/copy97.json 1878 bytes
+OK setup/missions/97/x97.json 2461 bytes
+FINAL ig-2026-11-19-carousel-pick-a-model | slides 9 | on disk 9 | thumb true | tabs instagram,tiktok,pinterest | empty none
+FINAL due today by type {"reel":2,"facebook":3,"single":2,"carousel":1}
+FINAL x-2026-11-19-desk | x weighted 220 | file true | thumb true
+FINAL x-2026-11-19-ai-replaced | x weighted 205 | file true | thumb true
+FINAL x-2026-11-19-neon-vs-fable | x weighted 208 | file true | thumb true
+FINAL due today by type {"reel":2,"facebook":3,"single":2,"carousel":1,"x":3}
+COMMITTED
