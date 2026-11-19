@@ -3,6 +3,8 @@
 # It runs ONLY when Shadab asks (his rule, 4 Nov): Brain pushes jobs/run.json with a "tasks" list (see jobs/README.md),
 # or Shadab presses Run workflow on GitHub. No schedule.
 # Every paid Apify run goes through the budget guard (scripts/lib/apify.mjs, data/apify.json "budget"): $2 a month, $0.25 a run (Shadab, 5 Nov).
+# INSTAGRAM PAUSE (Nov 19): jobs/pause.json apify_instagram_until. Until that date every Instagram scrape task is skipped
+# (scrape:instagram*, history:*, slides:*) and trends-social runs as free-only trends. Reason: IG flagged "bot activity" on his account.
 # Results: data/trends.md, data/trends.json, data/winners.md, data/brain-log.md, data/apify-spend.*, data/study-*.* on main,
 # and instagram/study/<handle>/ (numbered image sheets of a creator's posts, from the sheets task),
 # and data/me/ (Shadab's own account: study-me:instagram, history-study:me, sheets:shadabdoai:me).
@@ -57,7 +59,16 @@ jobs:
           LOG=data/brain-log.md
           echo "# brain log, $(date -u +'%Y-%m-%d %H:%M') UTC (${{ github.event_name }})" > $LOG
           if [ -z "$APIFY_TOKEN" ]; then echo "WARNING: no APIFY_TOKEN secret. Add it in Settings, Secrets and variables, Actions. Free sources only." >> $LOG; fi
+          IG_PAUSE_UNTIL=$(node -e 'try{console.log(require("./jobs/pause.json").apify_instagram_until||"")}catch(e){console.log("")}')
+          TODAY=$(date -u +%F)
+          if [ -n "$IG_PAUSE_UNTIL" ] && [[ "$TODAY" < "$IG_PAUSE_UNTIL" ]]; then echo "- INSTAGRAM PAUSE ON until $IG_PAUSE_UNTIL (jobs/pause.json)" >> $LOG; else IG_PAUSE_UNTIL=""; fi
           for t in ${{ steps.t.outputs.tasks }}; do
+            if [ -n "$IG_PAUSE_UNTIL" ]; then
+              case "$t" in
+                scrape:instagram*|history:*|slides:*) echo "- PAUSED (Instagram, until $IG_PAUSE_UNTIL): $t" >> $LOG; continue ;;
+                trends-social) echo "- trends-social ran as free-only trends (Instagram pause)" >> $LOG; t=trends ;;
+              esac
+            fi
             case "$t" in
               trends) cmd="node scripts/trends.mjs" ;;
               trends-social) if [ -n "$APIFY_TOKEN" ]; then cmd="node scripts/trends.mjs --social"; else cmd="node scripts/trends.mjs"; fi ;;

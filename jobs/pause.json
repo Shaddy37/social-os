@@ -1,0 +1,5 @@
+{
+  "apify_instagram_until": "2026-12-19",
+  "why": "Nov 19, 2026: Instagram showed Shadab 'we detected bot activity on your account'. He paused all Instagram scraping through Apify for one month. brain.yml skips scrape:instagram*, history:* and slides:* until this date and runs trends-social as free-only trends.",
+  "after": "On or after 2026-12-19 the guard switches itself off. Ask Shadab before the first Instagram scrape anyway."
+}
