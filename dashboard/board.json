@@ -5685,11 +5685,12 @@
    "status": {
     "facebook_group": "posted",
     "pinterest": "posted",
-    "x": "ready"
+    "x": "posted"
    },
    "posted": {
     "facebook_group": "2026-11-17T08:33",
-    "pinterest": "2026-11-17T18:44"
+    "pinterest": "2026-11-17T18:44",
+    "x": "2026-11-19T12:32"
    },
    "copy": {
     "facebook_group": [
@@ -5818,7 +5819,7 @@
     "facebook": [
      {
       "label": "Profile caption",
-      "text": "The vibe coder starter pack ☕\n⠀\n47 app ideas. 14 domains. 0 apps live.\nStill launching next week.\n⠀\nHow many of these do you own?"
+      "text": "The vibe coder starter pack ���\n⠀\n47 app ideas. 14 domains. 0 apps live.\nStill launching next week.\n⠀\nHow many of these do you own?"
      }
     ],
     "pinterest": [
@@ -6757,10 +6758,13 @@
    },
    "thumb": "assets/thumbs/fb-2026-11-19-gemini-neon-take.png",
    "status": {
-    "facebook_group": "ready",
-    "pinterest": "ready"
+    "facebook_group": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-19T12:25",
+    "pinterest": "2026-11-19T12:25"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -6787,7 +6791,8 @@
      }
     ]
    },
-   "alt": "X-style post card by Shadab Shams saying Gemini 4 Neon should be most people's default model: it scores 61 vs Claude Fable 5.2 at 65 and GPT-6.2 Astra at 62, but costs $3 in and $15 out vs $8 and $40. 4 points less, 62% cheaper. Below, a bar chart with the Claude, OpenAI and Gemini logos, Neon highlighted in a violet to orange gradient."
+   "alt": "X-style post card by Shadab Shams saying Gemini 4 Neon should be most people's default model: it scores 61 vs Claude Fable 5.2 at 65 and GPT-6.2 Astra at 62, but costs $3 in and $15 out vs $8 and $40. 4 points less, 62% cheaper. Below, a bar chart with the Claude, OpenAI and Gemini logos, Neon highlighted in a violet to orange gradient.",
+   "skipped": {}
   },
   {
    "id": "fb-2026-11-19-meme-chemistry-class",
@@ -6846,11 +6851,15 @@
     "main": "files/2026-11-19/ig-desk-explained.png"
    },
    "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook": "2026-11-19T12:02",
+    "instagram": "2026-11-19T12:03",
+    "pinterest": "2026-11-19T12:10"
+   },
    "copy": {
     "instagram": [
      {
@@ -6880,7 +6889,8 @@
     ]
    },
    "alt": "Top-down photo of a white desk with labels and hand-drawn arrows. Headline: every AI builder's desk, explained. Headphones (lo-fi on, agents doing the work), laptop (3 agents running, fans at 100%), phone (Claude finished 40 min ago), the plant (the only thing here not automated), water (poured at 9 AM, still full), sticky note (the API key I swore I'd move), notebook (the 3 prompts that actually work), mechanical keyboard (bought to type, now I mostly press Enter).",
-   "thumb": "assets/thumbs/ig-2026-11-19-desk-explained.png"
+   "thumb": "assets/thumbs/ig-2026-11-19-desk-explained.png",
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-19-ai-replaced",
@@ -6895,9 +6905,9 @@
     "main": "files/2026-11-19/ig-ai-replaced.png"
    },
    "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "skipped",
+    "facebook": "skipped",
+    "pinterest": "skipped"
    },
    "posted": {},
    "copy": {
@@ -6929,7 +6939,12 @@
     ]
    },
    "alt": "White graphic titled what AI quietly replaced, with four cards. Each shows a faded crossed-out old app, an arrow, and the AI tool that replaced it: Stack Overflow to Claude Code (stuck on a bug, and nobody marks it duplicate), Figma to v0 (the first UI draft, Figma still does the polish), 40 open tabs to Perplexity (quick research, sources included, tabs closed), the 300-page PDF to NotebookLM (reading the report, ask it questions instead of skimming). Bottom line: Same job. Way less busywork.",
-   "thumb": "assets/thumbs/ig-2026-11-19-ai-replaced.png"
+   "thumb": "assets/thumbs/ig-2026-11-19-ai-replaced.png",
+   "skipped": {
+    "instagram": "2026-11-19T12:10",
+    "facebook": "2026-11-19T12:10",
+    "pinterest": "2026-11-19T12:10"
+   }
   },
   {
    "id": "2026-11-19-59-anthropic-record-ipo-side-deal",
@@ -7140,9 +7155,11 @@
     "main": "files/2026-11-19/ig-desk-explained.png"
    },
    "status": {
-    "x": "ready"
+    "x": "posted"
    },
-   "posted": {},
+   "posted": {
+    "x": "2026-11-19T12:10"
+   },
    "copy": {
     "x": [
      {
@@ -7156,7 +7173,8 @@
     ]
    },
    "alt": "Top-down photo of a white desk with handwritten labels: headphones, laptop, phone, plant, water, sticky note, notebook, mechanical keyboard.",
-   "thumb": "assets/thumbs/ig-2026-11-19-desk-explained.png"
+   "thumb": "assets/thumbs/ig-2026-11-19-desk-explained.png",
+   "skipped": {}
   },
   {
    "id": "x-2026-11-19-ai-replaced",
@@ -7235,13 +7253,17 @@
     "video": "files/2026-11-19/li-10-repos.mp4"
    },
    "status": {
-    "linkedin": "ready",
+    "linkedin": "posted",
     "facebook": "ready",
-    "substack_note": "ready",
+    "substack_note": "posted",
     "pinterest": "ready",
-    "x": "ready"
+    "x": "posted"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-11-19T12:00",
+    "substack_note": "2026-11-19T12:13",
+    "x": "2026-11-19T12:28"
+   },
    "copy": {
     "linkedin": [
      {
