@@ -269,3 +269,5 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 - Nov 19: follow-up news reel the morning after a big event works as a sequel (r57 fine print, r59 record + side deal). Open loop prop must be new each reel: r57 sealed card, r59 redacted file (receipts are banned with Glass Fintech).
 - Nov 19: owner asked for "the Jensen Huang style animation" on a new topic. Editorial Poster now has 2 builds (r58 Jensen, r60 Lisa Su); engine copy in library/2026-11-19/r60_lisa_su_editorial/engine. Wikimedia Commons rate-limits fast downloads (HTTP 429): sleep 4-5 s between files.
 - Nov 19: owner: "SKIP AND NEVER USE WHO IS SHE NAME AT END AND FOCUS ON MORE ANIMATION, TEXT IS ON THE CARDS". Rule: no "who is he/she, name at the end" pill in any reel, ever. Editorial Poster text now lives on white cards that slide in, tilt and float (r60 v2 engine TCard).
+
+## Nov 19 (Shadab): carousel end slide = the approved free-notes card (ship-solo-2 s07: avatar.png + sig.png), never an old headshot. Reuse it unchanged on every carousel.

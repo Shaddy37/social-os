@@ -7054,6 +7054,155 @@
    "duration": 38.5,
    "style": "Editorial Poster",
    "due": "2026-11-20"
+  },
+  {
+   "id": "ig-2026-11-19-carousel-pick-a-model",
+   "type": "carousel",
+   "title": "Carousel: 5 questions before you pick an AI model (9 slides)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Educational, evergreen-ish. Facts: Artificial Analysis index (Fable 65, Astra 62, Neon 61), OpenAI GPT-6.2 page (Astra $8/$40, cached $0.40, 5% claim, Sol $2/$10), Google Neon post ($3/$15, cached $0.15, 1M context).",
+   "files": {
+    "main": "files/2026-11-19/carousel-pick-a-model/s01.png",
+    "slides": "files/2026-11-19/carousel-pick-a-model/"
+   },
+   "slides": [
+    "files/2026-11-19/carousel-pick-a-model/s01.png",
+    "files/2026-11-19/carousel-pick-a-model/s02.png",
+    "files/2026-11-19/carousel-pick-a-model/s03.png",
+    "files/2026-11-19/carousel-pick-a-model/s04.png",
+    "files/2026-11-19/carousel-pick-a-model/s05.png",
+    "files/2026-11-19/carousel-pick-a-model/s06.png",
+    "files/2026-11-19/carousel-pick-a-model/s07.png",
+    "files/2026-11-19/carousel-pick-a-model/s08.png",
+    "files/2026-11-19/carousel-pick-a-model/s09.png"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-19-carousel-pick-a-model.png",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "5 questions to ask before you pick an AI model in 2026 (Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon).\n⠀\n1. How hard is the job?\n2. What does one finished task cost?\n3. Can you cache it?\n4. How much does it need to read?\n5. Should it act, or just answer?\nBonus: try it free first with OpenRouter or Ollama.\n⠀\nThe cheat sheet is on slide 8. Save this before your next API bill.\n⠀\n#aimodels #claudeai #chatgpt #gemini #aitools"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "5 questions before you pick an AI model. Slide 8 is the cheat sheet. #aimodels #claude #chatgpt #gemini #aitools"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "How to pick an AI model in 2026: 5 questions + cheat sheet"
+     },
+     {
+      "label": "Pin description",
+      "text": "Pick the right AI model for the job: Claude Fable 5.2 vs GPT-6.2 Astra vs Gemini 4 Neon. Cost per task, prompt caching, context window, agents vs chat, and free options like OpenRouter and Ollama. AI tools cheat sheet."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "9-slide white carousel titled 5 questions before you pick an AI model. Slides: how hard is the job (Fable 5.2 scores 65, GPT-6.2 Astra 62, Gemini 4 Neon 61), what one finished task costs (both $8 and $40 per 1M tokens, OpenAI says Astra did its test at 5% of Fable cost), can you cache it (Astra $8 to $0.40, Neon $3 to $0.15), how much it needs to read (Neon 1,000,000 tokens), act or answer (chat vs Claude Code and Codex), try it free first (OpenRouter, Ollama), a which model for which job cheat sheet, and the same free-notes end card as the earlier carousels (avatar, 3 times a week I send free notes, signature)."
+  },
+  {
+   "id": "x-2026-11-19-desk",
+   "type": "x",
+   "title": "X: 8 things on every AI builder's desk (desk single)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Uses the IG desk single image.",
+   "format": "image",
+   "files": {
+    "main": "files/2026-11-19/ig-desk-explained.png"
+   },
+   "status": {
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "x": [
+     {
+      "label": "Main post (19:00 PKT, attach the image)",
+      "text": "8 things on every AI builder's desk, explained.\n⠀\nThe laptop runs 3 agents.\nThe phone says Claude finished 40 min ago.\nThe sticky note holds the API key I swore I'd move.\n⠀\nThe plant is the only thing nobody automated."
+     },
+     {
+      "label": "Reply 1",
+      "text": "Which one is on your desk right now? Mine is the sticky note."
+     }
+    ]
+   },
+   "alt": "Top-down photo of a white desk with handwritten labels: headphones, laptop, phone, plant, water, sticky note, notebook, mechanical keyboard.",
+   "thumb": "assets/thumbs/ig-2026-11-19-desk-explained.png"
+  },
+  {
+   "id": "x-2026-11-19-ai-replaced",
+   "type": "x",
+   "title": "X: 4 apps AI quietly replaced (AI replaced single)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Uses the IG what-AI-replaced single.",
+   "format": "image",
+   "files": {
+    "main": "files/2026-11-19/ig-ai-replaced.png"
+   },
+   "status": {
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "x": [
+     {
+      "label": "Main post (21:00 PKT, attach the image)",
+      "text": "4 apps AI quietly replaced, and 1 it didn't.\n⠀\nStack Overflow → Claude Code\n40 open tabs → Perplexity\nThe 300-page PDF → NotebookLM\nFigma → v0, for the first draft only\n⠀\nFigma still does the polish."
+     },
+     {
+      "label": "Reply 1",
+      "text": "Which swap did you make first?"
+     }
+    ]
+   },
+   "alt": "Four cards showing a crossed-out old app and the AI tool that replaced it: Stack Overflow to Claude Code, Figma to v0, 40 open tabs to Perplexity, the 300-page PDF to NotebookLM.",
+   "thumb": "assets/thumbs/ig-2026-11-19-ai-replaced.png"
+  },
+  {
+   "id": "x-2026-11-19-neon-vs-fable",
+   "type": "x",
+   "title": "X: Gemini 4 Neon 61 vs Fable 5.2 65 (carousel cheat sheet image)",
+   "made": "2026-11-19",
+   "due": "2026-11-19",
+   "note": "Uses slide 8 (cheat sheet) of the pick-a-model carousel.",
+   "format": "image",
+   "files": {
+    "main": "files/2026-11-19/carousel-pick-a-model/s08.png"
+   },
+   "status": {
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "x": [
+     {
+      "label": "Main post (23:00 PKT, attach the image)",
+      "text": "Gemini 4 Neon scores 61. Fable 5.2 scores 65.\n⠀\nNeon: $3 in, $15 out per 1M tokens.\nFable: $8 in, $40 out.\n⠀\n4 points for 62% less money. For everyday work, I'd take that deal.\n⠀\nWhich model for which job:"
+     },
+     {
+      "label": "Reply 1",
+      "text": "Scores: Artificial Analysis Intelligence Index. Prices: Google's Gemini 4 Neon launch post and Anthropic's Fable 5.2 pricing."
+     }
+    ]
+   },
+   "alt": "Cheat sheet card: hardest bug Claude Fable 5.2, everyday default Gemini 4 Neon $3/$15, cheap coding GPT-6.2 Sol $2/$10, real code changes Claude Code or Codex, free experiments OpenRouter or Ollama.",
+   "thumb": "assets/thumbs/ig-2026-11-19-carousel-pick-a-model.png"
   }
  ],
  "labels": {

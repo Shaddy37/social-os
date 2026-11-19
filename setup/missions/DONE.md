@@ -115,3 +115,4 @@ rv64 · 2026-11-19 · reel 60 Lisa Su VO + Commons photos
 rv65 · 2026-11-19 · reel 60 VO v2 + Commons photos
 96 · 2026-11-19 · Nov 19 IG singles (desk explained, AI replaced) + Instagram scraping paused to Dec 19
 rv66 · 2026-11-19 · reels 59-60 on the board (59 due Thu Nov 19, 60 due Fri Nov 20); no name pill rule
+97 · 2026-11-19 · Nov 19 carousel pick-a-model + 3 X posts

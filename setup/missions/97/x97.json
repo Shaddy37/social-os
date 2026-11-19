@@ -1,0 +1,43 @@
+{
+ "posts": [
+  {
+   "id": "x-2026-11-19-desk",
+   "title": "X: 8 things on every AI builder's desk (desk single)",
+   "file": "ig-desk-explained.png",
+   "thumb": "assets/thumbs/ig-2026-11-19-desk-explained.png",
+   "slot": "19:00",
+   "note": "Uses the IG desk single image.",
+   "main": "8 things on every AI builder's desk, explained.\n⠀\nThe laptop runs 3 agents.\nThe phone says Claude finished 40 min ago.\nThe sticky note holds the API key I swore I'd move.\n⠀\nThe plant is the only thing nobody automated.",
+   "replies": [
+    "Which one is on your desk right now? Mine is the sticky note."
+   ],
+   "alt": "Top-down photo of a white desk with handwritten labels: headphones, laptop, phone, plant, water, sticky note, notebook, mechanical keyboard."
+  },
+  {
+   "id": "x-2026-11-19-ai-replaced",
+   "title": "X: 4 apps AI quietly replaced (AI replaced single)",
+   "file": "ig-ai-replaced.png",
+   "thumb": "assets/thumbs/ig-2026-11-19-ai-replaced.png",
+   "slot": "21:00",
+   "note": "Uses the IG what-AI-replaced single.",
+   "main": "4 apps AI quietly replaced, and 1 it didn't.\n⠀\nStack Overflow → Claude Code\n40 open tabs → Perplexity\nThe 300-page PDF → NotebookLM\nFigma → v0, for the first draft only\n⠀\nFigma still does the polish.",
+   "replies": [
+    "Which swap did you make first?"
+   ],
+   "alt": "Four cards showing a crossed-out old app and the AI tool that replaced it: Stack Overflow to Claude Code, Figma to v0, 40 open tabs to Perplexity, the 300-page PDF to NotebookLM."
+  },
+  {
+   "id": "x-2026-11-19-neon-vs-fable",
+   "title": "X: Gemini 4 Neon 61 vs Fable 5.2 65 (carousel cheat sheet image)",
+   "file": "carousel-pick-a-model/s08.png",
+   "thumb": "assets/thumbs/ig-2026-11-19-carousel-pick-a-model.png",
+   "slot": "23:00",
+   "note": "Uses slide 8 (cheat sheet) of the pick-a-model carousel.",
+   "main": "Gemini 4 Neon scores 61. Fable 5.2 scores 65.\n⠀\nNeon: $3 in, $15 out per 1M tokens.\nFable: $8 in, $40 out.\n⠀\n4 points for 62% less money. For everyday work, I'd take that deal.\n⠀\nWhich model for which job:",
+   "replies": [
+    "Scores: Artificial Analysis Intelligence Index. Prices: Google's Gemini 4 Neon launch post and Anthropic's Fable 5.2 pricing."
+   ],
+   "alt": "Cheat sheet card: hardest bug Claude Fable 5.2, everyday default Gemini 4 Neon $3/$15, cheap coding GPT-6.2 Sol $2/$10, real code changes Claude Code or Codex, free experiments OpenRouter or Ollama."
+  }
+ ]
+}
