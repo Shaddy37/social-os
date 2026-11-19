@@ -1,0 +1,9 @@
+{"pages": [
+ {"name": "anth", "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering", "needles": [["an_83", "at $83.00 per share"], ["an_ant", "under the symbol"], ["an_green", "147,000,000 shares"]]},
+ {"name": "ap", "url": "https://apnews.com/article/anthropic-ipo-pricing-70b660ddf900d90bbf484ecdf1fb441c", "needles": [["ap_big", "biggest Wall Street debut of all time"], ["ap_spx", "ahead of SpaceX"]]},
+ {"name": "reut", "url": "https://www.investing.com/news/stock-market-news/anthropic-prices-blockbuster-ipo-at-83-a-share-source-says-5037110", "needles": [["rt_spx", "eclipsing SpaceX"], ["rt_19", "upsized by about 19%"], ["rt_26", "private placement at the IPO price"], ["rt_nd", "non-diluted basis"]]},
+ {"name": "npr", "url": "https://www.npr.org/2026/11/18/nx-s1-6046212/anthropic-record-ipo-price", "needles": [["np_825", "825 million shares"], ["np_over", "was oversubscribed"], ["np_956", "956 million shares"]]},
+ {"name": "axios", "url": "https://www.axios.com/2026/11/18/anthropic-ipo-1-trillion", "needles": [["ax_26", "Nvidia, Google and Microsoft"]]},
+ {"name": "cbc", "url": "https://www.cbc.ca/news/business/anthropic-ipo-share-price-nasdaq-9.7426856", "needles": [["cb_opt", "unvested employee stock options"], ["cb_mkt", "actual market price"]]},
+ {"name": "guard", "url": "https://www.theguardian.com/technology/2026/nov/18/anthropic-share-price-stock-market-ipo", "needles": [["gu_83", "above expected range"]]}
+]}
