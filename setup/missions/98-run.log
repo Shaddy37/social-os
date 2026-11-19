@@ -1,0 +1,23 @@
+MISSION 98 RUN, 2026-11-19 06:39 UTC
+zip 19429671 bytes
+unzipped
+OK dashboard/files/2026-11-19/li-10-repos.gif 6811928 bytes
+OK dashboard/files/2026-11-19/li-10-repos.mp4 5165838 bytes
+OK dashboard/files/2026-11-19/li-10-repos-still.png 3622565 bytes
+OK dashboard/assets/thumbs/li-2026-11-19-10-repos.png 261355 bytes
+OK setup/missions/98/apply98.cjs 2846 bytes
+OK setup/missions/98/copy98.json 5609 bytes
+OK linkedin/posts/2026-11-19-10-repos/linkedin.txt 1339 bytes
+TEMPLATE li-2026-11-15-20-animations
+FINAL li-2026-11-19-10-repos | tabs linkedin,facebook,substack_note,pinterest,x | empty none | li chars 1315
+FILE files/2026-11-19/li-10-repos.gif ok
+FILE files/2026-11-19/li-10-repos-still.png ok
+FILE files/2026-11-19/li-10-repos.mp4 ok
+FILE assets/thumbs/li-2026-11-19-10-repos.png ok
+DUE 2026-11-19 12 | reel:reel-58, facebook:fb-2026-11-19-comment-ai-grok-list, facebook:fb-2026-11-19-gemini-neon-take, facebook:fb-2026-11-19-meme-chemistry-class, single:ig-2026-11-19-desk-explained, single:ig-2026-11-19-ai-replaced, reel:2026-11-19-59-anthropic-record-ipo-side-deal, carousel:ig-2026-11-19-carousel-pick-a-model, x:x-2026-11-19-desk, x:x-2026-11-19-ai-replaced, x:x-2026-11-19-neon-vs-fable, linkedin:li-2026-11-19-10-repos
+board.json valid
+SLOP SCAN linkedin/posts/2026-11-19-10-repos/linkedin.txt: score 100 | red 0 | amber 0 | 1306 chars | line 1 55 chars
+  ok    Line 1 length [55 chars, 9 words]
+  ok    Length [1306 chars]
+  ok    Has a number
+COMMITTED
