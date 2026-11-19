@@ -5527,10 +5527,13 @@
     "main": "files/2026-11-16/fb-meme-claude-right.png"
    },
    "status": {
-    "facebook_group": "ready",
-    "pinterest": "ready"
+    "facebook_group": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-18T10:56",
+    "pinterest": "2026-11-18T11:00"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -5559,7 +5562,8 @@
     "from": "2026-11-16",
     "at": "2026-11-17T08:36"
    },
-   "planned": "2026-11-17T08:36"
+   "planned": "2026-11-17T08:36",
+   "skipped": {}
   },
   {
    "id": "fb-2026-11-16-meme-dev-logic",
@@ -5574,10 +5578,12 @@
     "main": "files/2026-11-16/fb-meme-dev-logic.png"
    },
    "status": {
-    "facebook_group": "ready",
-    "pinterest": "ready"
+    "facebook_group": "skipped",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "pinterest": "2026-11-18T11:00"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -5606,7 +5612,10 @@
     "from": "2026-11-16",
     "at": "2026-11-17T08:36"
    },
-   "planned": "2026-11-17T08:36"
+   "planned": "2026-11-17T08:36",
+   "skipped": {
+    "facebook_group": "2026-11-18T11:01"
+   }
   },
   {
    "id": "fb-2026-11-17-meme-debug-years",
@@ -5790,11 +5799,15 @@
     "main": "files/2026-11-17/ig-vibe-starter.png"
    },
    "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook": "2026-11-18T11:08",
+    "pinterest": "2026-11-18T11:08",
+    "instagram": "2026-11-18T11:09"
+   },
    "copy": {
     "instagram": [
      {
@@ -5829,7 +5842,8 @@
     "from": "2026-11-17",
     "at": "2026-11-17T08:35"
    },
-   "planned": "2026-11-17T08:35"
+   "planned": "2026-11-17T08:35",
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-17-carousel-ship-solo-2",
@@ -5916,9 +5930,9 @@
     "slides": "files/2026-11-18/carousel-claude-md/"
    },
    "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
+    "instagram": "skipped",
+    "tiktok": "skipped",
+    "pinterest": "skipped"
    },
    "posted": {},
    "copy": {
@@ -5950,7 +5964,12 @@
     ]
    },
    "alt": "10-slide carousel. Slide 1: Stop explaining your project every morning, one file, 5 lines. Slides 3 to 7 build a CLAUDE.md line by line with vague vs clear examples. Slide 8 shows the whole file. Slide 9: keep it short, and add a line when Claude repeats a mistake.",
-   "thumb": "assets/thumbs/ig-2026-11-18-carousel-claude-md.png"
+   "thumb": "assets/thumbs/ig-2026-11-18-carousel-claude-md.png",
+   "skipped": {
+    "instagram": "2026-11-18T10:58",
+    "tiktok": "2026-11-18T10:58",
+    "pinterest": "2026-11-18T10:58"
+   }
   },
   {
    "id": "li-2026-11-17-use-cases",
@@ -6199,13 +6218,15 @@
     "still": "files/2026-11-18/li-grok-bots.png"
    },
    "status": {
-    "linkedin": "ready",
+    "linkedin": "posted",
     "facebook": "ready",
     "substack_note": "ready",
     "pinterest": "ready",
     "x": "ready"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-11-18T12:02"
+   },
    "copy": {
     "linkedin": [
      {
@@ -6256,7 +6277,8 @@
    },
    "alt": "Infographic with the Grok Bot logo, titled 630 ready-made Grok Bots, $26,128 if you bought them. Stats: 20 GitHub repos, 630 ready bots, 82 skills, $0 to copy any of them. Note: marketplace price $39 a bot and $19 a skill, Grok Bot plan not included. A grid of 20 numbered repo cards in five colour groups (teams and templates, crews, life admin, inbox and growth, control room), each with an app icon (Grok, Gmail, X, Chrome, Claude and Codex where they apply), the repo name, what it does, the GitHub owner and a tag. Three cards are marked asks first. Bottom bar: Start with 2, not 20. One team template and one bot that saves you an hour today.",
    "thumb": "assets/thumbs/li-2026-11-18-grok-bots.png",
-   "notes": "HOOK OPTIONS (swap lines 1 and 2 of the post if you like another one)\n1. Paid marketplaces charge $39 per bot. GitHub charges $0.\n   20 repos now ship 630 Grok Bots. I'd install only 2.   <- in the post now\n2. 20 GitHub repos just made 630 Grok Bots free.\n   That's $26,128 at marketplace prices. I'd install 2.\n3. I'd skip 628 of these 630 free Grok Bots.\n   Start with 2. The trick is picking which 2.\n4. 630 Grok Bots, 82 skills, $0. Only 3 ask first.\n   That's the one thing I check before I install any bot.\n5. $26,128 worth of Grok Bots, free on GitHub today.\n   Marketplaces still charge $39 a bot and $19 a skill."
+   "notes": "HOOK OPTIONS (swap lines 1 and 2 of the post if you like another one)\n1. Paid marketplaces charge $39 per bot. GitHub charges $0.\n   20 repos now ship 630 Grok Bots. I'd install only 2.   <- in the post now\n2. 20 GitHub repos just made 630 Grok Bots free.\n   That's $26,128 at marketplace prices. I'd install 2.\n3. I'd skip 628 of these 630 free Grok Bots.\n   Start with 2. The trick is picking which 2.\n4. 630 Grok Bots, 82 skills, $0. Only 3 ask first.\n   That's the one thing I check before I install any bot.\n5. $26,128 worth of Grok Bots, free on GitHub today.\n   Marketplaces still charge $39 a bot and $19 a skill.",
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-18-bot-manager",
@@ -6319,9 +6341,11 @@
     "main": "files/2026-11-18/ig-bot-manager.png"
    },
    "status": {
-    "x": "ready"
+    "x": "posted"
    },
-   "posted": {},
+   "posted": {
+    "x": "2026-11-18T11:01"
+   },
    "copy": {
     "x": [
      {
@@ -6335,7 +6359,8 @@
     ]
    },
    "alt": "",
-   "thumb": "assets/thumbs/ig-2026-11-18-bot-manager.png"
+   "thumb": "assets/thumbs/ig-2026-11-18-bot-manager.png",
+   "skipped": {}
   },
   {
    "id": "x-2026-11-18-same-price",
@@ -6347,7 +6372,7 @@
    "format": "text",
    "files": {},
    "status": {
-    "x": "ready"
+    "x": "skipped"
    },
    "posted": {},
    "copy": {
@@ -6366,7 +6391,10 @@
      }
     ]
    },
-   "alt": ""
+   "alt": "",
+   "skipped": {
+    "x": "2026-11-18T11:03"
+   }
   },
   {
    "id": "x-2026-11-18-vibe-starter",
@@ -6380,9 +6408,11 @@
     "main": "files/2026-11-17/ig-vibe-starter.png"
    },
    "status": {
-    "x": "ready"
+    "x": "posted"
    },
-   "posted": {},
+   "posted": {
+    "x": "2026-11-18T11:03"
+   },
    "copy": {
     "x": [
      {
@@ -6396,7 +6426,8 @@
     ]
    },
    "alt": "Starter pack collage on white titled the vibe coder starter pack: iced coffee (breakfast, lunch, dinner), Notes app with 47 app ideas (0 started), blue-light glasses (for the aesthetic), a domains card with 14 domains on auto-renew (0 apps on them), the creator's face (CEO, intern and QA), a dying succulent (last watered at launch), a tangled USB-C hub (9 ports, 1 works), a terminal running npm run dev on localhost:3000 (the only place it's live). Bottom line: launching next week. (again)",
-   "thumb": "assets/thumbs/ig-2026-11-17-vibe-starter.png"
+   "thumb": "assets/thumbs/ig-2026-11-17-vibe-starter.png",
+   "skipped": {}
   },
   {
    "id": "ss-2026-11-18-grok-bots",
@@ -6419,9 +6450,11 @@
     "zip": "files/2026-11-18/substack-grok-bots/substack-grok-bots-kit.zip"
    },
    "status": {
-    "substack": "ready"
+    "substack": "posted"
    },
-   "posted": {},
+   "posted": {
+    "substack": "2026-11-18T11:41"
+   },
    "copy": {
     "substack": [
      {
@@ -6435,7 +6468,8 @@
     ]
    },
    "alt": "",
-   "thumb": "assets/thumbs/ss-2026-11-18-grok-bots.jpg"
+   "thumb": "assets/thumbs/ss-2026-11-18-grok-bots.jpg",
+   "skipped": {}
   },
   {
    "id": "2026-11-18-56-openai-agents-hacked-hugging-face",
@@ -6449,13 +6483,19 @@
     "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/bb08d93d-d1ca-56db-9aa2-6547ebf6b2b4/56v3_pin.jpg?view=open"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook": "2026-11-18T10:43",
+    "instagram": "2026-11-18T10:43",
+    "pinterest": "2026-11-18T10:43",
+    "tiktok": "2026-11-18T10:50",
+    "youtube": "2026-11-18T10:51"
+   },
    "copy": {
     "instagram": [
      {
@@ -6504,7 +6544,8 @@
    "thumb": "assets/thumbs/2026-11-18-56-openai-agents-hacked-hugging-face.jpg",
    "duration": 42.7,
    "style": "Highlight",
-   "due": "2026-11-18"
+   "due": "2026-11-18",
+   "skipped": {}
   },
   {
    "id": "2026-11-18-57-anthropic-ipo-fine-print",
@@ -6519,12 +6560,16 @@
    },
    "status": {
     "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "facebook": "2026-11-18T10:45",
+    "youtube": "2026-11-18T10:54",
+    "tiktok": "2026-11-18T10:55"
+   },
    "copy": {
     "instagram": [
      {
@@ -6573,7 +6618,74 @@
    "thumb": "assets/thumbs/2026-11-18-57-anthropic-ipo-fine-print.jpg",
    "duration": 41.1,
    "style": "Paper Halftone",
-   "due": "2026-11-18"
+   "due": "2026-11-18",
+   "skipped": {}
+  },
+  {
+   "id": "reel-58",
+   "type": "reel",
+   "title": "58 Jensen Huang, dishwasher to $5 trillion",
+   "made": "2026-11-18",
+   "note": "Editorial Poster (NEW), Puck VO, 50 s, gradient accents, real Commons photos credited in the caption",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/65e70b39-0880-5bdc-857a-7030a5dcf649/r58_jensen_final_v2voice.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/11d8d286-3311-5a2d-92e4-01204c1388c4/r58_cover.jpg",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/3eb85a4c-8dae-5383-8a28-5f416bd05471/r58_pin_1000x1500.jpg"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Jensen Huang went from washing dishes at Denny's to running Nvidia, the first company ever worth $5 trillion.\n\nRIVA 128, the GPU, CUDA, AlexNet, the first DGX-1 for OpenAI. 33 years of Nvidia in 50 seconds.\n\nSend this to the friend who thinks their first job decides everything.\n\nPhotos: Wikimedia Commons (Presidential Office of Taiwan CC BY 2.0, NVIDIA Taiwan CC BY 2.0, Anders Eidesvik CC BY-SA 4.0, RIVA 128 public domain).\n\n#jensenhuang #nvidia #ai #techhistory #gpu"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "From Denny's dishwasher to the first $5 trillion company #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Jensen Huang washed dishes at Denny's at 15, then planned Nvidia in one of its booths. Thirty days from broke, the RIVA 128, the GPU, CUDA, AlexNet, the first DGX-1 for OpenAI, and the $5 trillion day on October 29, 2025.\n\nSend this to the friend who thinks their first job decides everything.\n\nPhotos: Wikimedia Commons (CC BY 2.0, CC BY-SA 4.0, public domain).\n#jensenhuang #nvidia #ai"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Jensen Huang: Denny's dishwasher to the first $5 trillion company. Nvidia's whole story in 50 seconds. Send this to the friend who thinks their first job decides everything. #jensenhuang #nvidia #ai #techhistory"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "At 15, Jensen Huang was washing dishes at Denny's. Then he planned Nvidia in one of its booths.\n\nThree years in they were 30 days from going broke. One chip saved them. Then CUDA, AlexNet, the first DGX-1 for OpenAI, and on October 29, 2025, the first company ever worth $5 trillion.\n\nSend this to the friend who thinks their first job decides everything."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Jensen Huang: from Denny's dishwasher to the first $5 trillion company"
+     },
+     {
+      "label": "Description",
+      "text": "Nvidia's story in 50 seconds: the Denny's booth, 30 days from broke, the RIVA 128, the GPU, CUDA, AlexNet, the first DGX-1 for OpenAI and the $5 trillion day. AI history, tech founders, Jensen Huang."
+     }
+    ]
+   },
+   "alt": "Black and white editorial reel: a cutout of Jensen Huang in his leather jacket under the words \"Dishwasher to $5 trillion.\" in a violet to orange gradient, followed by a 30 days left calendar, the RIVA 128 chip, a GPU dictionary card, a CUDA code window, two GTX 580 cards training AlexNet, the DGX-1 note to OpenAI, a ChatGPT card with chips piling up, a framed portrait, and a newspaper front page reading NVIDIA HITS $5 TRILLION.",
+   "thumb": "assets/thumbs/reel-58.jpg",
+   "duration": 50,
+   "style": "Editorial Poster",
+   "due": "2026-11-19",
+   "skipped": {}
   }
  ],
  "labels": {
