@@ -1,0 +1,4 @@
+# r59 Anthropic record IPO + side deal · Paper Halftone · 46.2 s
+Voice: Puck r59_ipo_record, tempo 1.0, pauses cut to 0.30 s (map in index.html). Bed: m_ae4b, quiet.
+Scenes: hook octagon + record book (SpaceX struck) + NPR headline slip > redacted SIDE DEAL file pins > IPO terms memo, red pen 825M to 980M and $70-$78 to $83, +19% circle, ABOVE THE RANGE stamp (NPR, Anthropic, Guardian slips) > halftone paper towers $81.3B vs $75B + RECORD GONE stamp (NPR SpaceX slip) > $1.5T fully diluted + option/restricted stock tags + magnifying lens ~$1.1T (Reuters) > flash cut to dark spotlight, redaction bars slide off: $26B, $83, Nvidia, Google, Microsoft > chalk diagram chips/cloud in, $26B in shares out > ticket Ticker ANT + ringing bell > NOT FINANCIAL ADVICE.
+Sources: anthropic.com press release, NPR, Reuters (investing.com), Axios, The Guardian. Phone photo: Idrees Mohammed/AFP via Getty (NPR), halftoned.

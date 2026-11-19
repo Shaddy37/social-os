@@ -23,7 +23,7 @@ Tribute / legend / origin-story reels about one person or one company: "from X t
 Exits: scale up + blur + fade in 0.26 s. Beat every 2.2 to 2.6 s.
 
 ## Retention layer
-Frame 0: a 1-8 word hook that is not the voice line, plus the hero already on screen. Open-loop pill ("WHO IS HE? NAME AT THE END") from beat 2 until the reveal. Re-hooks: countdown at about 5 s, newspaper at about 14 s.
+Frame 0: a 1-8 word hook on a white card, plus the hero already on screen. NEVER a "who is he/she, name at the end" pill (owner Nov 19). Every text line sits on an animated card (slide in, tilt, float); props float and sway. Re-hooks: countdown at about 5 s, newspaper at about 14 s.
 
 ## Sound
 Puck, directed as a low trailer narrator (VOICE-GEMINI.md), pauses 0.30 s max. Bed: sub drone + 80 BPM heartbeat kick + whooshes on beat changes + countdown ticks + riser into a boom on the newspaper (engine/audio.py, synthesized, no licence needed). Loudness -16 LUFS.

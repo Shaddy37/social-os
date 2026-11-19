@@ -52,3 +52,5 @@ Real moment on frame 0 (no Shadab face) · open loop visible · on-screen text 1
 - OpusClip, 13.5M clips, Apr 2026: https://www.opus.pro/research/how-to-go-viral-instagram-reels
 - Skip rate definition: https://ethosengine.io/insights/three-second-hook-rule-what-platforms-measure
 All of these are correlations from other creators' data. Track our own skip rate per reel in the board and keep what works.
+
+- Owner, Nov 19: never use a "who is he/she, name at the end" pill. Put on-screen text on animated cards instead.
