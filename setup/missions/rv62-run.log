@@ -1,0 +1,80 @@
+MISSION rv62 RUN, 2026-11-19 04:04 UTC
+VOICE OK r59_ipo_record gemini-3.8-flash-tts 2317468 bytes
+GOT logo nvidia
+GOT logo google
+NO logo microsoft
+GOT logo spacex
+NO logo nasdaq
+GOT logo anthropic
+GOT logo claude
+GOT logo microsoft wikimedia
+GOT logo nvidia wikimedia
+GOT logo google wikimedia
+SHOT anth-top | Anthropic prices initial public offering \ Anthropic
+SHOT an_83
+SHOT an_ant
+SHOT an_green
+SHOT ap-top | Just a moment...
+MISS ap_big locator.scrollIntoViewIfNeeded: Timeout 7000ms exceeded.
+MISS ap_spx locator.scrollIntoViewIfNeeded: Timeout 7000ms exceeded.
+SHOT reut-top | 
+MISS rt_spx locator.scrollIntoViewIfNeeded: Timeout 7000ms exceeded.
+MISS rt_19 locator.scrollIntoViewIfNeeded: Timeout 7000ms exceeded.
+MISS rt_26 locator.scrollIntoViewIfNeeded: Timeout 7000ms exceeded.
+MISS rt_nd locator.scrollIntoViewIfNeeded: Timeout 7000ms exceeded.
+SHOT npr-top | Anthropic IPO raises record $81.3 billion on strong AI demand : NPR
+SHOT np_825
+SHOT np_over
+SHOT np_956
+SHOT axios-top | Just a moment...
+MISS ax_26 locator.scrollIntoViewIfNeeded: Timeout 7000ms exceeded.
+GOTO FAIL https://www.cbc.ca/news/business/anthropic-ipo-share-price-nasdaq-9.7426856 page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.cbc.ca/news/business/anthropic-ipo-share-price-nasdaq-9.7426856
+SHOT guard-top | Anthropic sets share price at $83 for stock market debut, above expected range | Anthropic
+SHOT gu_83
+total 6176
+drwxr-xr-x  2 runner runner    4096 Nov 19 04:06 .
+drwxrwxrwt 13 root   root      4096 Nov 19 04:06 ..
+-rw-r--r--  1 runner runner   55949 Nov 19 04:04 an_83.png
+-rw-r--r--  1 runner runner   55748 Nov 19 04:04 an_ant.png
+-rw-r--r--  1 runner runner   55748 Nov 19 04:04 an_green.png
+-rw-r--r--  1 runner runner  353491 Nov 19 04:04 anth-top.png
+-rw-r--r--  1 runner runner  110152 Nov 19 04:05 ap-top.png
+-rw-r--r--  1 runner runner  111794 Nov 19 04:06 axios-top.png
+-rw-r--r--  1 runner runner   36860 Nov 19 04:06 gu_83.png
+-rw-r--r--  1 runner runner 1498276 Nov 19 04:06 guard-top.png
+-rw-r--r--  1 runner runner     281 Nov 19 04:04 logo3_anthropic.svg
+-rw-r--r--  1 runner runner    1921 Nov 19 04:04 logo3_claude.svg
+-rw-r--r--  1 runner runner     457 Nov 19 04:04 logo3_google.svg
+-rw-r--r--  1 runner runner    1906 Nov 19 04:04 logo3_google_wm.svg
+-rw-r--r--  1 runner runner     272 Nov 19 04:04 logo3_microsoft_wm.svg
+-rw-r--r--  1 runner runner     881 Nov 19 04:04 logo3_nvidia.svg
+-rw-r--r--  1 runner runner     665 Nov 19 04:04 logo3_nvidia_wm.svg
+-rw-r--r--  1 runner runner     323 Nov 19 04:04 logo3_spacex.svg
+-rw-r--r--  1 runner runner   27206 Nov 19 04:06 np_825.png
+-rw-r--r--  1 runner runner   36718 Nov 19 04:06 np_956.png
+-rw-r--r--  1 runner runner  853606 Nov 19 04:06 np_over.png
+-rw-r--r--  1 runner runner  724714 Nov 19 04:06 npr-top.png
+-rw-r--r--  1 runner runner 2317468 Nov 19 04:04 r59_ipo_record_vo.wav
+-rw-r--r--  1 runner runner   25953 Nov 19 04:05 reut-top.png
+UPLOADED an_83.png
+UPLOADED an_ant.png
+UPLOADED an_green.png
+UPLOADED anth-top.png
+UPLOADED ap-top.png
+UPLOADED axios-top.png
+UPLOADED gu_83.png
+UPLOADED guard-top.png
+UPLOADED logo3_anthropic.svg
+UPLOADED logo3_claude.svg
+UPLOADED logo3_google.svg
+UPLOADED logo3_google_wm.svg
+UPLOADED logo3_microsoft_wm.svg
+UPLOADED logo3_nvidia.svg
+UPLOADED logo3_nvidia_wm.svg
+UPLOADED logo3_spacex.svg
+UPLOADED np_825.png
+UPLOADED np_956.png
+UPLOADED np_over.png
+UPLOADED npr-top.png
+UPLOADED r59_ipo_record_vo.wav
+UPLOADED reut-top.png
