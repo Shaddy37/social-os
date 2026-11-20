@@ -204,3 +204,10 @@ Topics now used: Gemini 4 Neon vs GPT-6.2 Astra launch comparison; Linus Torvald
 Topics now used: Transformer paper authors and where they went; Claude Code subagents (context, .claude/agents, tools, model, worktree, description).
 | 63 | 2026-11-20 | Geoffrey Hinton's 2012 DNNresearch auction, Room 731 to Nobel (Paper Halftone, PIL port) | props: halftone Harrah's octagon, ROOM 731 key tag, Hinton 2013 halftone octagon + LOT 1 stamp, real NIPS 2012 ImageNet paper author line + page 1 slip with 9 PAGES stamp, DNNresearch file card (3 employees, 0 products), dark radar room with HIGH BID disc $12M to $44M, ring text, Baidu/Google/Microsoft/DeepMind seats, Gmail envelopes, chalk X dropouts, chalk blueprint of laptop on upside-down trash can, chalk clock near midnight, SOLD stamp, dashed diagram to OpenAI octagon, QUIT stamp, flip to Nobel 2024 halftone + ribbon | CTA: Send this to the friend who says one paper can't change anything. |
 Topics also used: Hinton DNNresearch auction (Room 731, $44M, Google), Ilya to OpenAI, Hinton quits Google 2023, Nobel 2024.
+
+### Nov 20 · reels 64 + 65 (Comment Magnet, NEW, no voice, music only)
+| # | made | topic (style) | props | CTA |
+|---|---|---|---|---|
+| 64 | 2026-11-20 | 10 animation styles, one rocket (Comment Magnet: Style Index) | props: "10 animation styles" title, numbered list 1-10, phone card with a rocket lift-off rendered in Blueprint, Synthwave, Pixel Art, Paper Cutout, Isometric, Ink Wash, Watercolor, Pop Art, Low Poly, ASCII, "Follow + comment PROMPTS" pill, scrolling strips end card | CTA: Follow, then comment PROMPTS for all 10 prompts. |
+| 65 | 2026-11-20 | 6 GitHub repos for animation (Comment Magnet: Style Index) | props: real GitHub OG cards for remotion-dev/remotion, mrdoob/three.js, greensock/GSAP, motion-canvas/motion-canvas, anthropics/skills, airbnb/lottie-web, each with a live mini demo, "Follow + comment REPOS" pill | CTA: Follow, then comment REPOS for all 6 links. |
+Topics now used: "10 animation styles" rocket; "6 GitHub repos for animation".

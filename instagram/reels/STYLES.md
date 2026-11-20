@@ -70,3 +70,6 @@ Kinetic default for tool breakdowns. White dot grid, 5-segment gradient progress
 
 ## Paper Halftone: PIL port (Nov 20, r63)
 Same Paper Halftone language rebuilt in Python so it renders without a browser: paper with corner crosshairs, octagon halftone cards, key tag + stamps, real paper slips with highlighter, a dark radar room where the beam sweeps a bid disc and logos sit on a ring, chalk drawings (blueprint, clock, X marks), dashed diagram lines with travelling dots, flip card to the ending photo. Engine: instagram/reels/four-styles/engine-pil/ (half.py + timing.py).
+
+## Comment Magnet (NEW, Nov 20, r64 + r65)
+No-voice keyword reels that play on mute: the reel shows universal, famous results (styles, tools, repos), the only way to get them is "Follow + comment [KEYWORD]", Shadab DMs the freebie. Formats: Style Index (numbered list + phone card) and Toggle Flip. Light grey dot grid, one phone card, gradient on the number, bar and keyword. Guide: instagram/reels/comment-magnet/COMMENT-MAGNET.md. Freebies: comment-magnet/freebies/.
