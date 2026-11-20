@@ -1,0 +1,456 @@
+{
+ "reel-64": [
+  {
+   "label": "How to run this pack",
+   "text": "1. Pin the comment below the moment the reel goes live.\n2. Every time someone comments PROMPTS: reply in public with one of the 6 replies (rotate them, never the same one twice in a row).\n3. Open their profile. Following you? Send DM A, then the 4 freebie parts in order. Not following? Send DM B.\n4. When they reply \"done\", send DM C, then the freebie parts.\n5. Next day, send the follow-up to everyone who got it.\nReply within the first hour if you can, fast replies push the reel."
+  },
+  {
+   "label": "Pinned comment",
+   "text": "Comment PROMPTS and I'll DM you all 10 animation style prompts. Follow me first so it doesn't land in your message requests."
+  },
+  {
+   "label": "Public replies (rotate these)",
+   "text": "1. Sent! Check your DMs\n2. Just sent it, check your inbox\n3. Done, it's in your DMs\n4. On its way, check your messages\n5. Sent you all 10 animation style prompts\n6. In your DMs now, enjoy"
+  },
+  {
+   "label": "DM A: they already follow",
+   "text": "Hey! Thanks for commenting PROMPTS. Here are all 10 animation style prompts from the reel (a rocket lifting off in 10 styles). Sending it in 4 messages below."
+  },
+  {
+   "label": "DM B: not following yet",
+   "text": "Hey! Happy to send you all 10 animation style prompts. Give me a quick follow first and reply \"done\", then I'll send everything right here."
+  },
+  {
+   "label": "DM C: after they reply done",
+   "text": "Thank you! Here it is, 4 messages coming up."
+  },
+  {
+   "label": "Freebie part 1 of 4",
+   "text": "10 animation style prompts (DM for keyword PROMPTS)\n\nPaste into Claude (or ChatGPT) and ask for \"a single HTML file, 9:16, looping animation\". Swap the rocket for your subject.\n\n1. Blueprint: A rocket lifting off drawn as a technical blueprint. Deep blue background with a fine white grid and a bolder grid every 5 cells. White 2 px outlines only, a dashed trajectory line, a dimension line with \"H 42.0 m\", a counting \"ALT\" readout in yellow mono text and a title block box in the corner.\n\n2. Synthwave: A rocket launching into a 1980s synthwave sunset. Purple to hot pink sky, a striped yellow to pink sun, dark mountain silhouettes, a magenta perspective grid scrolling toward the viewer, the rocket as a glowing cyan neon outline with a pink light trail and bloom."
+  },
+  {
+   "label": "Freebie part 2 of 4",
+   "text": "3. Pixel Art: A rocket launch in 16-bit pixel art. Render at low resolution and scale up with nearest neighbor. Twinkling pixel stars, a crescent moon, green ground, a grey pad, a white and red pixel rocket with a 2-frame flickering flame and pixel smoke puffs.\n\n4. Paper Cutout: A rocket launch made of layered paper cutouts. Warm peach sky, three layers of torn-paper hills, clouds drifting, every layer with a soft drop shadow and paper grain, big white cutout smoke clouds at the base.\n\n5. Isometric: A rocket lifting off a small floating isometric island. Grass top with dirt sides, a launch pad, a red tower, little cube trees, three-tone shading on every face, a shadow that shrinks as the rocket rises, the island gently bobbing."
+  },
+  {
+   "label": "Freebie part 3 of 4",
+   "text": "6. Ink Wash: A rocket launch as a Chinese ink wash painting. Rice paper texture, misty grey mountain layers fading upward, a red sun, the rocket drawn in thick black brush strokes, ink smoke that blooms and spreads, a red seal stamp in the corner.\n\n7. Watercolor: A rocket launch painted in watercolor. Paper grain, blotchy sky washes, darker pigment pooling at the edges of each shape, soft orange flame bleeding into the paper, a few paint splatters.\n\n8. Pop Art: A rocket launch in Roy Lichtenstein pop art. Yellow background with red Ben-Day dots, white speed lines bursting from the rocket, thick black outlines, flat red, white and blue fills, a comic burst that pops in with \"WHOOSH!\".\n\n9. Low Poly: A rocket launch in low poly style. A triangulated sunset sky, faceted green mountains, a rocket built from flat-shaded triangles (light side and dark side), a triangle flame that flickers."
+  },
+  {
+   "label": "Freebie part 4 of 4",
+   "text": "10. ASCII: A rocket launch drawn only with ASCII characters on a black terminal. Map brightness to the ramp \" .:-=+*#%@\", green characters, orange characters for the flame, faint scanlines, random characters flickering in the exhaust."
+  },
+  {
+   "label": "Follow-up (next day)",
+   "text": "Did you try one yet? If you make something with it, send it to me, I might share it in my stories."
+  },
+  {
+   "label": "Reply to \"how did you make this?\"",
+   "text": "I build these with AI writing the code, frame by frame. Comment PROMPTS and I'll send you all 10 animation style prompts."
+  }
+ ],
+ "reel-65": [
+  {
+   "label": "How to run this pack",
+   "text": "1. Pin the comment below the moment the reel goes live.\n2. Every time someone comments REPOS: reply in public with one of the 6 replies (rotate them, never the same one twice in a row).\n3. Open their profile. Following you? Send DM A, then the 1 freebie part in order. Not following? Send DM B.\n4. When they reply \"done\", send DM C, then the freebie parts.\n5. Next day, send the follow-up to everyone who got it.\nReply within the first hour if you can, fast replies push the reel."
+  },
+  {
+   "label": "Pinned comment",
+   "text": "Comment REPOS and I'll DM you all 6 repo links. Follow me first so it doesn't land in your message requests."
+  },
+  {
+   "label": "Public replies (rotate these)",
+   "text": "1. Sent! Check your DMs\n2. Just sent it, check your inbox\n3. Done, it's in your DMs\n4. On its way, check your messages\n5. Sent you all 6 repo links\n6. In your DMs now, enjoy"
+  },
+  {
+   "label": "DM A: they already follow",
+   "text": "Hey! Thanks for commenting REPOS. Here are all 6 repo links from the reel (6 animation repos). Sending it in 1 message below."
+  },
+  {
+   "label": "DM B: not following yet",
+   "text": "Hey! Happy to send you all 6 repo links. Give me a quick follow first and reply \"done\", then I'll send everything right here."
+  },
+  {
+   "label": "DM C: after they reply done",
+   "text": "Thank you! Here it is, 1 message coming up."
+  },
+  {
+   "label": "Freebie part 1 of 1",
+   "text": "6 GitHub repos for animation (DM for keyword REPOS)\n\n1. Remotion: make videos programmatically with React. https://github.com/remotion-dev/remotion\n\n2. three.js: the JavaScript 3D library. https://github.com/mrdoob/three.js\n\n3. GSAP: the GreenSock animation platform for the web. https://github.com/greensock/GSAP\n\n4. Motion Canvas: visualize your ideas with code. https://github.com/motion-canvas/motion-canvas\n\n5. anthropics/skills: Anthropic's public Agent Skills repo (algorithmic-art, canvas-design, slack-gif-creator and more). https://github.com/anthropics/skills\n\n6. Lottie: render After Effects animations on web, iOS and Android. https://github.com/airbnb/lottie-web"
+  },
+  {
+   "label": "Follow-up (next day)",
+   "text": "Did you try one yet? If you make something with it, send it to me, I might share it in my stories."
+  },
+  {
+   "label": "Reply to \"how did you make this?\"",
+   "text": "I build these with AI writing the code, frame by frame. Comment REPOS and I'll send you all 6 repo links."
+  }
+ ],
+ "reel-66": [
+  {
+   "label": "How to run this pack",
+   "text": "1. Pin the comment below the moment the reel goes live.\n2. Every time someone comments ART: reply in public with one of the 6 replies (rotate them, never the same one twice in a row).\n3. Open their profile. Following you? Send DM A, then the 3 freebie parts in order. Not following? Send DM B.\n4. When they reply \"done\", send DM C, then the freebie parts.\n5. Next day, send the follow-up to everyone who got it.\nReply within the first hour if you can, fast replies push the reel."
+  },
+  {
+   "label": "Pinned comment",
+   "text": "Comment ART and I'll DM you all 10 art movement prompts. Follow me first so it doesn't land in your message requests."
+  },
+  {
+   "label": "Public replies (rotate these)",
+   "text": "1. Sent! Check your DMs\n2. Just sent it, check your inbox\n3. Done, it's in your DMs\n4. On its way, check your messages\n5. Sent you all 10 art movement prompts\n6. In your DMs now, enjoy"
+  },
+  {
+   "label": "DM A: they already follow",
+   "text": "Hey! Thanks for commenting ART. Here are all 10 art movement prompts from the reel (a sailboat in 10 art movements). Sending it in 3 messages below."
+  },
+  {
+   "label": "DM B: not following yet",
+   "text": "Hey! Happy to send you all 10 art movement prompts. Give me a quick follow first and reply \"done\", then I'll send everything right here."
+  },
+  {
+   "label": "DM C: after they reply done",
+   "text": "Thank you! Here it is, 3 messages coming up."
+  },
+  {
+   "label": "Freebie part 1 of 3",
+   "text": "10 art movements, one subject (the ART freebie)\nPaste any prompt into Claude, ChatGPT or Gemini. Swap \"a sailboat at sea\" for your own subject. Ask for \"a looping animated SVG\" or \"a single HTML file with CSS animation\" if you want motion like the reel.\n\n1. Ukiyo-e: A sailboat at sea in the style of an Edo-period Japanese woodblock print. Prussian blue and beige paper, a towering curling wave with white claw-like foam, a small snow-capped mountain, a red sun, flat color areas with thin dark outlines, a red seal stamp in the corner.\n\n2. Bauhaus: A sailboat at sea as a Bauhaus poster. Only circles, triangles and rectangles in red, yellow, blue and black on cream. A big red circle sun, blue half-circle waves, a yellow triangle sail, thick black bars, no gradients."
+  },
+  {
+   "label": "Freebie part 2 of 3",
+   "text": "3. De Stijl: A sailboat at sea in the style of De Stijl. Only horizontal and vertical lines, thick black grid lines, flat rectangles of primary red, yellow and blue on white. Build the sail and hull from rectangles.\n\n4. Art Deco: A sailboat at sea as a 1920s Art Deco travel poster. Black background, gold sunburst rays, stepped symmetrical waves, a geometric sail with fine parallel lines, a double gold border with fan corners.\n\n5. Pointillism: A sailboat at sea painted in Pointillism. Build everything from small dots of pure color placed side by side, warm sunset sky, blue and green dotted sea, no outlines.\n\n6. Cubism: A sailboat at sea in Analytical Cubism. Break the scene into angular facets, show the boat from slightly different angles in each facet, muted ochres, browns and grey-blues, dark facet edges."
+  },
+  {
+   "label": "Freebie part 3 of 3",
+   "text": "7. Constructivism: A sailboat at sea as a Russian Constructivist poster. Red, black and off-white only, a huge red diagonal wedge, a black circle, bold diagonal lines, a red flag on the mast, strong dynamic angles.\n\n8. Memphis: A sailboat at sea in the 1980s Memphis Group style. Pastel pink background, confetti triangles, squiggles and dot grids, teal zigzag waves, thick black outlines, playful clashing colors.\n\n9. Art Nouveau: A sailboat at sea as an Art Nouveau poster. Flowing whiplash curves, an ornamental frame, a golden sun with wavy rays, curling teal waves, muted greens, creams and golds.\n\n10. Post-Impressionism: A sailboat at sea at night in a swirling Post-Impressionist style. Short thick brush strokes that follow swirling currents, a glowing yellow moon with rings, deep blues, a dark boat silhouette."
+  },
+  {
+   "label": "Follow-up (next day)",
+   "text": "Did you try one yet? If you make something with it, send it to me, I might share it in my stories."
+  },
+  {
+   "label": "Reply to \"how did you make this?\"",
+   "text": "I build these with AI writing the code, frame by frame. Comment ART and I'll send you all 10 art movement prompts."
+  }
+ ],
+ "reel-67": [
+  {
+   "label": "How to run this pack",
+   "text": "1. Pin the comment below the moment the reel goes live.\n2. Every time someone comments SKILLS: reply in public with one of the 6 replies (rotate them, never the same one twice in a row).\n3. Open their profile. Following you? Send DM A, then the 2 freebie parts in order. Not following? Send DM B.\n4. When they reply \"done\", send DM C, then the freebie parts.\n5. Next day, send the follow-up to everyone who got it.\nReply within the first hour if you can, fast replies push the reel."
+  },
+  {
+   "label": "Pinned comment",
+   "text": "Comment SKILLS and I'll DM you the 6 skills and how to install them. Follow me first so it doesn't land in your message requests."
+  },
+  {
+   "label": "Public replies (rotate these)",
+   "text": "1. Sent! Check your DMs\n2. Just sent it, check your inbox\n3. Done, it's in your DMs\n4. On its way, check your messages\n5. Sent you the 6 skills and how to install them\n6. In your DMs now, enjoy"
+  },
+  {
+   "label": "DM A: they already follow",
+   "text": "Hey! Thanks for commenting SKILLS. Here are the 6 skills and how to install them from the reel (6 Claude skills). Sending it in 2 messages below."
+  },
+  {
+   "label": "DM B: not following yet",
+   "text": "Hey! Happy to send you the 6 skills and how to install them. Give me a quick follow first and reply \"done\", then I'll send everything right here."
+  },
+  {
+   "label": "DM C: after they reply done",
+   "text": "Thank you! Here it is, 2 messages coming up."
+  },
+  {
+   "label": "Freebie part 1 of 2",
+   "text": "6 free Claude skills (the SKILLS freebie)\nAll from Anthropic's open repo: https://github.com/anthropics/skills\n\n1. frontend-design: distinctive UI that avoids the generic AI look. https://github.com/anthropics/skills/tree/main/skills/frontend-design\n\n2. algorithmic-art: generative art in p5.js with seeds and sliders. https://github.com/anthropics/skills/tree/main/skills/algorithmic-art\n\n3. canvas-design: posters and art as PNG or PDF. https://github.com/anthropics/skills/tree/main/skills/canvas-design\n\n4. slack-gif-creator: animated GIFs sized for Slack (128x128 emoji, 10-30 fps). https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator\n\n5. theme-factory: 10 ready color and font themes for slides, docs and pages. https://github.com/anthropics/skills/tree/main/skills/theme-factory\n\n6. skill-creator: build, test and improve your own skills. https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+  },
+  {
+   "label": "Freebie part 2 of 2",
+   "text": "Install in Claude Code\n\n1. Run: /plugin marketplace add anthropics/skills\n\n2. Run: /plugin install example-skills@anthropic-agent-skills\n\n3. Use one by mentioning it, for example: \"Use the algorithmic-art skill to make a flow field of ocean waves.\"\n\nClaude.ai\nThese example skills are already available on paid plans. Setup guide: https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+  },
+  {
+   "label": "Follow-up (next day)",
+   "text": "Did you try one yet? If you make something with it, send it to me, I might share it in my stories."
+  },
+  {
+   "label": "Reply to \"how did you make this?\"",
+   "text": "I build these with AI writing the code, frame by frame. Comment SKILLS and I'll send you the 6 skills and how to install them."
+  }
+ ],
+ "reel-68": [
+  {
+   "label": "How to run this pack",
+   "text": "1. Pin the comment below the moment the reel goes live.\n2. Every time someone comments WORLDS: reply in public with one of the 6 replies (rotate them, never the same one twice in a row).\n3. Open their profile. Following you? Send DM A, then the 4 freebie parts in order. Not following? Send DM B.\n4. When they reply \"done\", send DM C, then the freebie parts.\n5. Next day, send the follow-up to everyone who got it.\nReply within the first hour if you can, fast replies push the reel."
+  },
+  {
+   "label": "Pinned comment",
+   "text": "Comment WORLDS and I'll DM you all 10 world prompts. Follow me first so it doesn't land in your message requests."
+  },
+  {
+   "label": "Public replies (rotate these)",
+   "text": "1. Sent! Check your DMs\n2. Just sent it, check your inbox\n3. Done, it's in your DMs\n4. On its way, check your messages\n5. Sent you all 10 world prompts\n6. In your DMs now, enjoy"
+  },
+  {
+   "label": "DM A: they already follow",
+   "text": "Hey! Thanks for commenting WORLDS. Here are all 10 world prompts from the reel (a paper plane through 10 worlds). Sending it in 4 messages below."
+  },
+  {
+   "label": "DM B: not following yet",
+   "text": "Hey! Happy to send you all 10 world prompts. Give me a quick follow first and reply \"done\", then I'll send everything right here."
+  },
+  {
+   "label": "DM C: after they reply done",
+   "text": "Thank you! Here it is, 4 messages coming up."
+  },
+  {
+   "label": "Freebie part 1 of 4",
+   "text": "10 animation worlds: copy-paste prompts (reel 68, keyword WORLDS)\n\nPaste one prompt into Claude or ChatGPT. Replace [SUBJECT] with your own thing (a paper plane, a cat, your logo). Ask for one HTML file, open it in Chrome, screen record.\n\nBase (add to every prompt): \"Build one self-contained HTML file with a 1080x1920 canvas and a 10-second seamless loop at 30 fps. No libraries. [SUBJECT] moves across the scene with a gentle wave. Put the style name as a title at the top in the same style, plus a small progress pill.\"\n\n1. Chalkboard: \"Dark green board with soft smudges and a wooden ledge. Everything drawn as white chalk lines with a grainy, broken edge. Chalk clouds, hills and little crosses for stars scroll left. [SUBJECT] is a chalk outline with a dashed chalk trail.\""
+  },
+  {
+   "label": "Freebie part 2 of 4",
+   "text": "2. Neon Sign: \"Dark brick wall. Every shape is a glowing neon tube with a white core and a coloured blur. Tubes flicker on one by one at the start. Cyan zigzag ground, yellow crescent moon, mint stars, [SUBJECT] in hot pink.\"\n\n3. Stained Glass: \"The whole frame is Voronoi glass cells with thick black lead lines: blue and violet sky, green hills, a gold sun. Slow diagonal light shafts sweep across. [SUBJECT] is pale gold glass with lead outlines. Title on a cream plaque.\"\n\n4. Origami: \"Soft peach paper background. Mountains and hills are folded triangles, each with a light half and a dark half. Hexagon paper clouds. [SUBJECT] is folded paper in two tones with a soft drop shadow. Title on a paper ribbon banner.\""
+  },
+  {
+   "label": "Freebie part 3 of 4",
+   "text": "5. Game Boy: \"Render at 180x320 and scale up with nearest neighbour. Use only 4 greens: #0F380F #306230 #8BAC0F #9BBC0F. Scrolling ground tiles, pipes, pixel clouds, [SUBJECT] as a sprite, pixel font title that types on, faint LCD grid.\"\n\n6. Risograph: \"Cream paper with grain. Only two inks: fluorescent pink #FF48B0 and blue #0078BF, multiplied where they overlap. Each ink layer is speckled and slightly misregistered, wobbling a few pixels. Big pink sun, blue hills, [SUBJECT] in blue with a pink offset.\"\n\n7. Toy Bricks: \"A green baseplate with round studs, towers of red, yellow, blue and white bricks with studs and shading, brick clouds. Build [SUBJECT] from small bricks that follow its outline. Title made of coloured bricks that builds left to right.\""
+  },
+  {
+   "label": "Freebie part 4 of 4",
+   "text": "8. Thermal Camera: \"A heat map using an inferno palette (black, purple, red, orange, yellow, white). Cool sky, warm buildings, [SUBJECT] is the hottest blob with a fading heat trail. HUD on top: corner brackets, a live temperature, a MAX/MIN colour bar and a blinking REC dot.\"\n\n9. Cross-Stitch: \"Aida fabric texture with a fine grid. Rasterise the scene into 24 px cells and draw each cell as an X stitch in thread colours, with a darker under-stitch. Hills, clouds, sun and [SUBJECT] all stitched. Title stitched in red.\"\n\n10. Pencil Sketch: \"Off-white paper with grain. Wobbly graphite outlines that redraw slightly every few frames, hatching on the shaded side, light speed lines behind [SUBJECT]. Title writes on left to right.\"\n\nTip: ask for \"one change at a time\" when you tweak it, so the loop stays seamless."
+  },
+  {
+   "label": "Follow-up (next day)",
+   "text": "Did you try one yet? If you make something with it, send it to me, I might share it in my stories."
+  },
+  {
+   "label": "Reply to \"how did you make this?\"",
+   "text": "I build these with AI writing the code, frame by frame. Comment WORLDS and I'll send you all 10 world prompts."
+  }
+ ],
+ "reel-58": [
+  {
+   "label": "How to run this pack",
+   "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+  },
+  {
+   "label": "Pinned comment",
+   "text": "What was your first job? Sources are in the caption."
+  },
+  {
+   "label": "Reply: \"source?\"",
+   "text": "Sources are in the caption: NVIDIA's own corporate timeline, photos from Wikimedia Commons. Want the full list? I'll DM it."
+  },
+  {
+   "label": "DM: full source list",
+   "text": "Here are the sources for the reel:\n\nPhotos: Wikimedia Commons (Presidential Office of Taiwan CC BY 2.0, NVIDIA Taiwan CC BY 2.0, Anders Eidesvik CC BY-SA 4.0, RIVA 128 public domain). Company history: NVIDIA corporate timeline, nvidia.com."
+  },
+  {
+   "label": "Reply: \"wow / insane / didn't know this\"",
+   "text": "Right? I had the same reaction when I found it. Who would you send this to?"
+  },
+  {
+   "label": "Reply: someone disagrees",
+   "text": "Fair point, thanks for adding it. I went with the published numbers from the sources in the caption, happy to be corrected if you have a newer one."
+  },
+  {
+   "label": "Reply: \"how did you make this?\"",
+   "text": "I make these with AI voice and code-built animation, no editing app. Follow along, I share the prompts on my other reels."
+  },
+  {
+   "label": "Reply: \"make more like this\"",
+   "text": "Noted! What topic should I do next?"
+  },
+  {
+   "label": "Reply: tags a friend",
+   "text": "Haha, they needed this one."
+  }
+ ],
+ "reel-59": [
+  {
+   "label": "How to run this pack",
+   "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+  },
+  {
+   "label": "Pinned comment",
+   "text": "Which one are you using right now, Neon or Astra? Sources are in the caption."
+  },
+  {
+   "label": "Reply: \"source?\"",
+   "text": "Sources are in the caption: the Google and OpenAI launch posts (Nov 17 and 18) plus Artificial Analysis. Want the full list? I'll DM it."
+  },
+  {
+   "label": "DM: full source list",
+   "text": "Here are the sources for the reel:\n\nPrices: Google Gemini 4 Neon launch post (Nov 18) and OpenAI GPT-6.2 post (Nov 17). Scores, cost per task, speed and tokens: Artificial Analysis."
+  },
+  {
+   "label": "Reply: \"wow / insane / didn't know this\"",
+   "text": "Right? I had the same reaction when I found it. Who would you send this to?"
+  },
+  {
+   "label": "Reply: someone disagrees",
+   "text": "Fair point, thanks for adding it. I went with the published numbers from the sources in the caption, happy to be corrected if you have a newer one."
+  },
+  {
+   "label": "Reply: \"how did you make this?\"",
+   "text": "The numbers are from Artificial Analysis and the two launch posts. I build the animation with code. Follow along, I share the prompts on my other reels."
+  },
+  {
+   "label": "Reply: \"make more like this\"",
+   "text": "Noted! What topic should I do next?"
+  },
+  {
+   "label": "Reply: tags a friend",
+   "text": "Haha, they needed this one."
+  }
+ ],
+ "reel-60": [
+  {
+   "label": "How to run this pack",
+   "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+  },
+  {
+   "label": "Pinned comment",
+   "text": "What side project are you working on right now? Sources are in the caption."
+  },
+  {
+   "label": "Reply: \"source?\"",
+   "text": "Sources are in the caption: The Linux Foundation and linux.com. Want the full list? I'll DM it."
+  },
+  {
+   "label": "DM: full source list",
+   "text": "Here are the sources for the reel:\n\nLinux history: The Linux Foundation and linux.com. Photos: Krd (CC BY-SA 3.0), Beraldo Leal (CC BY 2.0), Konstantin Lanzet (CC BY-SA 3.0), NASA (public domain). Tux by Larry Ewing, Git logo by Jason Long (CC BY 3.0)."
+  },
+  {
+   "label": "Reply: \"wow / insane / didn't know this\"",
+   "text": "Right? I had the same reaction when I found it. Who would you send this to?"
+  },
+  {
+   "label": "Reply: someone disagrees",
+   "text": "Fair point, thanks for adding it. I went with the published numbers from the sources in the caption, happy to be corrected if you have a newer one."
+  },
+  {
+   "label": "Reply: \"how did you make this?\"",
+   "text": "I make these with AI voice and code-built animation. Follow along, I share the prompts on my other reels."
+  },
+  {
+   "label": "Reply: \"make more like this\"",
+   "text": "Noted! What topic should I do next?"
+  },
+  {
+   "label": "Reply: tags a friend",
+   "text": "Haha, they needed this one."
+  }
+ ],
+ "reel-61": [
+  {
+   "label": "How to run this pack",
+   "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+  },
+  {
+   "label": "Pinned comment",
+   "text": "Which of the 8 companies surprised you most? Sources are in the caption."
+  },
+  {
+   "label": "Reply: \"source?\"",
+   "text": "Sources are in the caption: the arXiv paper 1706.03762 and Wired. Want the full list? I'll DM it."
+  },
+  {
+   "label": "DM: full source list",
+   "text": "Here are the sources for the reel:\n\nPaper: Vaswani et al., \"Attention Is All You Need\", arXiv 1706.03762 (2017). Where the authors went: Wired (2024) and company announcements."
+  },
+  {
+   "label": "Reply: \"wow / insane / didn't know this\"",
+   "text": "Right? I had the same reaction when I found it. Who would you send this to?"
+  },
+  {
+   "label": "Reply: someone disagrees",
+   "text": "Fair point, thanks for adding it. I went with the published numbers from the sources in the caption, happy to be corrected if you have a newer one."
+  },
+  {
+   "label": "Reply: \"how did you make this?\"",
+   "text": "The page in the reel is the real arXiv PDF. I animate it with code. Follow along, I share the prompts on my other reels."
+  },
+  {
+   "label": "Reply: \"make more like this\"",
+   "text": "Noted! What topic should I do next?"
+  },
+  {
+   "label": "Reply: tags a friend",
+   "text": "Haha, they needed this one."
+  }
+ ],
+ "reel-62": [
+  {
+   "label": "How to run this pack",
+   "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+  },
+  {
+   "label": "Pinned comment",
+   "text": "What job would you hand to a subagent first? Sources are in the caption."
+  },
+  {
+   "label": "Reply: \"source?\"",
+   "text": "Sources are in the caption: the official Claude Code docs, Create custom subagents. Want the full list? I'll DM it."
+  },
+  {
+   "label": "DM: full source list",
+   "text": "Here are the sources for the reel:\n\nClaude Code docs, \"Create custom subagents\": code.claude.com/docs/en/sub-agents"
+  },
+  {
+   "label": "Reply: \"wow / insane / didn't know this\"",
+   "text": "Right? I had the same reaction when I found it. Who would you send this to?"
+  },
+  {
+   "label": "Reply: someone disagrees",
+   "text": "Fair point, thanks for adding it. I went with the published numbers from the sources in the caption, happy to be corrected if you have a newer one."
+  },
+  {
+   "label": "Reply: \"how did you make this?\"",
+   "text": "The screenshots are the real Claude Code docs. Everything else is built with code. Follow along, I share the prompts on my other reels."
+  },
+  {
+   "label": "Reply: \"make more like this\"",
+   "text": "Noted! What topic should I do next?"
+  },
+  {
+   "label": "Reply: tags a friend",
+   "text": "Haha, they needed this one."
+  }
+ ],
+ "reel-63": [
+  {
+   "label": "How to run this pack",
+   "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+  },
+  {
+   "label": "Pinned comment",
+   "text": "Would you have sold to Google or Baidu? Sources are in the caption."
+  },
+  {
+   "label": "Reply: \"source?\"",
+   "text": "Sources are in the caption: Cade Metz's book Genius Makers and Wired. Want the full list? I'll DM it."
+  },
+  {
+   "label": "DM: full source list",
+   "text": "Here are the sources for the reel:\n\nStory: Cade Metz, \"Genius Makers\" (2021) and Wired. Paper: Krizhevsky, Sutskever, Hinton, NIPS 2012. Nobel: nobelprize.org (Physics 2024). Photos: Eviatar Bach (CC BY-SA 3.0), Arthur Petron (CC BY-SA 4.0), Dietmar Rabich (CC BY-SA 4.0)."
+  },
+  {
+   "label": "Reply: \"wow / insane / didn't know this\"",
+   "text": "Right? I had the same reaction when I found it. Who would you send this to?"
+  },
+  {
+   "label": "Reply: someone disagrees",
+   "text": "Fair point, thanks for adding it. I went with the published numbers from the sources in the caption, happy to be corrected if you have a newer one."
+  },
+  {
+   "label": "Reply: \"how did you make this?\"",
+   "text": "Real photos from Wikimedia Commons and the real 2012 paper, animated with code. Follow along, I share the prompts on my other reels."
+  },
+  {
+   "label": "Reply: \"make more like this\"",
+   "text": "Noted! What topic should I do next?"
+  },
+  {
+   "label": "Reply: tags a friend",
+   "text": "Haha, they needed this one."
+  }
+ ]
+}

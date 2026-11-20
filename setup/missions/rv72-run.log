@@ -1,0 +1,38 @@
+MISSION rv72 RUN, 2026-11-20 09:26 UTC
+reel-64 12 blocks all DM parts under 1000
+reel-65 9 blocks all DM parts under 1000
+reel-66 11 blocks all DM parts under 1000
+reel-67 10 blocks all DM parts under 1000
+reel-68 12 blocks all DM parts under 1000
+reel-58 9 blocks all DM parts under 1000
+reel-59 9 blocks all DM parts under 1000
+reel-60 9 blocks all DM parts under 1000
+reel-61 9 blocks all DM parts under 1000
+reel-62 9 blocks all DM parts under 1000
+reel-63 9 blocks all DM parts under 1000
+PACK reel-64 | 64 10 animation styles (comment PROMPTS) | 12 blocks | pdf yes | DM over 1000: 0
+PACK reel-65 | 65 6 GitHub repos for animation (comment REPOS) | 9 blocks | pdf yes | DM over 1000: 0
+PACK reel-66 | 66 10 art movements (comment ART) | 11 blocks | pdf yes | DM over 1000: 0
+PACK reel-67 | 67 6 Claude skills to install (comment SKILLS) | 10 blocks | pdf yes | DM over 1000: 0
+PACK reel-68 | 68 10 worlds, one paper plane (VO, comment WORLDS) | 12 blocks | pdf yes | DM over 1000: 0
+PACK reel-58 | 58 Jensen Huang, dishwasher to $5 trillion | 9 blocks | pdf no | DM over 1000: 0
+PACK reel-59 | 59 Gemini 4 Neon vs GPT-6.2 Astra | 9 blocks | pdf no | DM over 1000: 0
+PACK reel-60 | 60 Linus Torvalds, just a hobby | 9 blocks | pdf no | DM over 1000: 0
+PACK reel-61 | 61 The 8 authors of Attention Is All You Need | 9 blocks | pdf no | DM over 1000: 0
+PACK reel-62 | 62 Claude Code subagents, 5 ways | 9 blocks | pdf no | DM over 1000: 0
+PACK reel-63 | 63 Room 731: Hinton's $44M auction | 9 blocks | pdf no | DM over 1000: 0
+reel-68 youtube split into title + description
+index.html: DM PACK panel added
+PACK CHECKS PASS
+reels on board 58-68: 11, with pack: 11
+reel-58 due 2026-11-19 pack 9 txt true
+reel-59 due 2026-11-20 pack 9 txt true
+reel-60 due 2026-11-20 pack 9 txt true
+reel-61 due 2026-11-21 pack 9 txt true
+reel-62 due 2026-11-21 pack 9 txt true
+reel-63 due 2026-11-21 pack 9 txt true
+reel-64 due 2026-11-22 pack 12 txt true
+reel-65 due 2026-11-22 pack 9 txt true
+reel-66 due 2026-11-23 pack 11 txt true
+reel-67 due 2026-11-23 pack 10 txt true
+reel-68 due 2026-11-24 pack 12 txt true

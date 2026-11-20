@@ -1,0 +1,64 @@
+REEL-67 · 67 6 Claude skills to install (comment SKILLS)
+============================================================
+
+## How to run this pack  (482 chars)
+1. Pin the comment below the moment the reel goes live.
+2. Every time someone comments SKILLS: reply in public with one of the 6 replies (rotate them, never the same one twice in a row).
+3. Open their profile. Following you? Send DM A, then the 2 freebie parts in order. Not following? Send DM B.
+4. When they reply "done", send DM C, then the freebie parts.
+5. Next day, send the follow-up to everyone who got it.
+Reply within the first hour if you can, fast replies push the reel.
+
+## Pinned comment  (129 chars)
+Comment SKILLS and I'll DM you the 6 skills and how to install them. Follow me first so it doesn't land in your message requests.
+
+## Public replies (rotate these)  (193 chars)
+1. Sent! Check your DMs
+2. Just sent it, check your inbox
+3. Done, it's in your DMs
+4. On its way, check your messages
+5. Sent you the 6 skills and how to install them
+6. In your DMs now, enjoy
+
+## DM A: they already follow  (145 chars)
+Hey! Thanks for commenting SKILLS. Here are the 6 skills and how to install them from the reel (6 Claude skills). Sending it in 2 messages below.
+
+## DM B: not following yet  (145 chars)
+Hey! Happy to send you the 6 skills and how to install them. Give me a quick follow first and reply "done", then I'll send everything right here.
+
+## DM C: after they reply done  (44 chars)
+Thank you! Here it is, 2 messages coming up.
+
+## Freebie part 1 of 2  (933 chars)
+6 free Claude skills (the SKILLS freebie)
+All from Anthropic's open repo: https://github.com/anthropics/skills
+
+1. frontend-design: distinctive UI that avoids the generic AI look. https://github.com/anthropics/skills/tree/main/skills/frontend-design
+
+2. algorithmic-art: generative art in p5.js with seeds and sliders. https://github.com/anthropics/skills/tree/main/skills/algorithmic-art
+
+3. canvas-design: posters and art as PNG or PDF. https://github.com/anthropics/skills/tree/main/skills/canvas-design
+
+4. slack-gif-creator: animated GIFs sized for Slack (128x128 emoji, 10-30 fps). https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator
+
+5. theme-factory: 10 ready color and font themes for slides, docs and pages. https://github.com/anthropics/skills/tree/main/skills/theme-factory
+
+6. skill-creator: build, test and improve your own skills. https://github.com/anthropics/skills/tree/main/skills/skill-creator
+
+## Freebie part 2 of 2  (401 chars)
+Install in Claude Code
+
+1. Run: /plugin marketplace add anthropics/skills
+
+2. Run: /plugin install example-skills@anthropic-agent-skills
+
+3. Use one by mentioning it, for example: "Use the algorithmic-art skill to make a flow field of ocean waves."
+
+Claude.ai
+These example skills are already available on paid plans. Setup guide: https://support.claude.com/en/articles/12512180-using-skills-in-claude
+
+## Follow-up (next day)  (98 chars)
+Did you try one yet? If you make something with it, send it to me, I might share it in my stories.
+
+## Reply to "how did you make this?"  (126 chars)
+I build these with AI writing the code, frame by frame. Comment SKILLS and I'll send you the 6 skills and how to install them.
