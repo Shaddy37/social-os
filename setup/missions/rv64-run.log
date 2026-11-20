@@ -1,53 +1,51 @@
-MISSION rv64 RUN, 2026-11-19 04:46 UTC
-VOICE OK r60_lisa_su gemini-3.8-flash-tts 1576348 bytes
-CATEGORY Lisa Su: 23
-PHOTO su00.jpg | File:2019-P02877 (47812083662).jpg | 3000 x 2000 | CC BY 2.0 | <a rel="nofollow" class="external text" href="https://www.flickr.com/people/37940997@N05">Oak Ridge National Laboratory</a> | 391428
-PHOTO su01.jpg | File:2019-P02894 (32920152847).jpg | 3000 x 2000 | CC BY 2.0 | <a rel="nofollow" class="external text" href="https://www.flickr.com/people/37940997@N05">Oak Ridge National Laboratory</a> | 490440
-PHOTO su02.jpg | File:2019-P02901 (32920152797).jpg | 3000 x 2400 | CC BY 2.0 | <a rel="nofollow" class="external text" href="https://www.flickr.com/people/37940997@N05">Oak Ridge National Laboratory</a> | 619256
-Traceback (most recent call last):
-  File "/tmp/commons.py", line 22, in <module>
-    for n,t in enumerate(files): get(t,'su%02d.jpg'%n)
-                                 ~~~^^^^^^^^^^^^^^^^^^
-  File "/tmp/commons.py", line 16, in get
-    data=urllib.request.urlopen(urllib.request.Request(i['url'],headers=UA),timeout=60).read()
-         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
-    return opener.open(url, data, timeout)
-           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/urllib/request.py", line 493, in open
-    response = meth(req, response)
-  File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response
-    response = self.parent.error(
-        'http', request, response, code, msg, hdrs)
-  File "/usr/lib/python3.14/urllib/request.py", line 531, in error
-    return self._call_chain(*args)
-           ~~~~~~~~~~~~~~~~^^^^^^^
-  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
-    result = func(*args)
-  File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
-    raise HTTPError(req.full_url, code, msg, hdrs, fp)
-urllib.error.HTTPError: HTTP Error 429: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this message. (daab851)
-GOT logo amd
-GOT logo intel
-GOT logo nvidia
-GOT logo playstation
-NO logo xbox
-total 3036
-drwxr-xr-x  2 runner runner    4096 Nov 19 04:46 .
-drwxrwxrwt 13 root   root      4096 Nov 19 04:46 ..
--rw-r--r--  1 runner runner     567 Nov 19 04:46 logo4_amd.svg
--rw-r--r--  1 runner runner    1817 Nov 19 04:46 logo4_intel.svg
--rw-r--r--  1 runner runner     881 Nov 19 04:46 logo4_nvidia.svg
--rw-r--r--  1 runner runner     781 Nov 19 04:46 logo4_playstation.svg
--rw-r--r--  1 runner runner 1576348 Nov 19 04:46 r60_lisa_su_vo.wav
--rw-r--r--  1 runner runner  391428 Nov 19 04:46 su00.jpg
--rw-r--r--  1 runner runner  490440 Nov 19 04:46 su01.jpg
--rw-r--r--  1 runner runner  619256 Nov 19 04:46 su02.jpg
-UPLOADED logo4_amd.svg
-UPLOADED logo4_intel.svg
-UPLOADED logo4_nvidia.svg
-UPLOADED logo4_playstation.svg
-UPLOADED r60_lisa_su_vo.wav
-UPLOADED su00.jpg
-UPLOADED su01.jpg
-UPLOADED su02.jpg
+MISSION rv64 RUN, 2026-11-20 04:26 UTC
+VOICE OK r61_transformer8 gemini-3.8-flash-tts 2924188 bytes
+GOT avatar cohere-ai 10742
+GOT avatar character-ai 9314
+GOT avatar Essential-AI 3249
+GOT avatar SakanaAI 23458
+GOT avatar near 8571
+GOT avatar openai 4174
+GOT avatar google 15099
+MISS avatar inceptive-ai
+MISS avatar inceptivebio
+GOT avatar anthropics 11331
+GOT avatar google-gemini 3559
+GOT si google
+GOT si near
+GOT si anthropic
+GOT si claude
+GOT si googlegemini
+total 2988
+drwxr-xr-x  2 runner runner    4096 Nov 20 04:26 .
+drwxrwxrwt 14 root   root      4096 Nov 20 04:26 ..
+-rw-r--r--  1 runner runner 2924188 Nov 20 04:26 r61_transformer8_vo.wav
+-rw-r--r--  1 runner runner    3249 Nov 20 04:26 r61av_Essential-AI.png
+-rw-r--r--  1 runner runner   23458 Nov 20 04:26 r61av_SakanaAI.png
+-rw-r--r--  1 runner runner   11331 Nov 20 04:26 r61av_anthropics.png
+-rw-r--r--  1 runner runner    9314 Nov 20 04:26 r61av_character-ai.png
+-rw-r--r--  1 runner runner   10742 Nov 20 04:26 r61av_cohere-ai.png
+-rw-r--r--  1 runner runner    3559 Nov 20 04:26 r61av_google-gemini.png
+-rw-r--r--  1 runner runner   15099 Nov 20 04:26 r61av_google.png
+-rw-r--r--  1 runner runner    8571 Nov 20 04:26 r61av_near.png
+-rw-r--r--  1 runner runner    4174 Nov 20 04:26 r61av_openai.png
+-rw-r--r--  1 runner runner     281 Nov 20 04:26 r61si_anthropic.svg
+-rw-r--r--  1 runner runner    1921 Nov 20 04:26 r61si_claude.svg
+-rw-r--r--  1 runner runner     457 Nov 20 04:26 r61si_google.svg
+-rw-r--r--  1 runner runner     401 Nov 20 04:26 r61si_googlegemini.svg
+-rw-r--r--  1 runner runner     544 Nov 20 04:26 r61si_near.svg
+UPLOADED r61_transformer8_vo.wav
+UPLOADED r61av_Essential-AI.png
+UPLOADED r61av_SakanaAI.png
+UPLOADED r61av_anthropics.png
+UPLOADED r61av_character-ai.png
+UPLOADED r61av_cohere-ai.png
+UPLOADED r61av_google-gemini.png
+UPLOADED r61av_google.png
+UPLOADED r61av_near.png
+UPLOADED r61av_openai.png
+UPLOADED r61si_anthropic.svg
+UPLOADED r61si_claude.svg
+UPLOADED r61si_google.svg
+UPLOADED r61si_googlegemini.svg
+UPLOADED r61si_near.svg
