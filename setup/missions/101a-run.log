@@ -1,0 +1,86 @@
+MISSION 101a RUN, 2026-11-20 08:17 UTC
+REPO {"r":"github/github-mcp-server","stars":34605,"archived":false,"pushed":"2026-11-19T18:56:49Z","desc":"GitHub's official MCP Server"}
+AV github 6324
+REPO {"r":"upstash/context7","stars":65156,"archived":false,"pushed":"2026-11-20T07:43:13Z","desc":"Context7 Platform -- Up-to-date docs for AI agents"}
+AV upstash 8369
+REPO {"r":"microsoft/playwright-mcp","stars":39918,"archived":false,"pushed":"2026-11-18T18:50:37Z","desc":"Playwright MCP server"}
+AV microsoft 794
+REPO {"r":"ChromeDevTools/chrome-devtools-mcp","stars":58432,"archived":false,"pushed":"2026-11-20T05:14:01Z","desc":"Chrome DevTools for coding agents"}
+AV ChromeDevTools 16661
+REPO {"r":"getsentry/toolkit","stars":970,"archived":false,"pushed":"2026-11-20T07:43:14Z","desc":"Agentic tooling for Sentry"}
+AV getsentry 96709
+REPO {"r":"supabase/mcp","stars":3020,"archived":false,"pushed":"2026-11-20T07:59:57Z","desc":"Connect Supabase to your AI assistants"}
+AV supabase-community 2944
+REPO {"r":"mongodb-js/mongodb-mcp-server","stars":1163,"archived":false,"pushed":"2026-11-20T01:06:34Z","desc":"A Model Context Protocol server to connect to MongoDB databases and MongoDB Atlas Clusters."}
+AV mongodb-js 4106
+REPO {"r":"googleapis/mcp-toolbox","stars":16913,"archived":false,"pushed":"2026-11-20T02:26:39Z","desc":"MCP Toolbox for Databases is an open source MCP server for databases."}
+AV googleapis 10534
+REPO {"r":"stripe/ai","stars":2075,"archived":false,"pushed":"2026-11-20T00:28:45Z","desc":"One-stop shop for building AI-powered products and businesses with Stripe."}
+AV stripe 1627
+REPO {"r":"awslabs/mcp","stars":9938,"archived":false,"pushed":"2026-11-20T04:24:59Z","desc":"Open source MCP Servers for AWS"}
+AV awslabs 10378
+REPO {"r":"firecrawl/firecrawl-mcp-server","stars":7867,"archived":false,"pushed":"2026-11-19T16:47:38Z","desc":"Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP"}
+AV firecrawl 4829
+REPO {"r":"exa-labs/exa-mcp-server","stars":5246,"archived":false,"pushed":"2026-11-19T20:39:59Z","desc":"Exa MCP for web search and web crawling!"}
+AV exa-labs 5193
+REPO {"r":"tavily-ai/tavily-mcp","stars":2498,"archived":false,"pushed":"2026-11-18T12:15:06Z","desc":"Production ready MCP server with real-time search, extract, map & crawl."}
+AV tavily-ai 94460
+REPO {"r":"browserbase/mcp-server-browserbase","stars":3398,"archived":true,"pushed":"2026-07-20T21:48:14Z","desc":"Allow LLMs to control a browser with Browserbase and Stagehand"}
+AV browserbase 1602
+REPO {"r":"apify/apify-mcp-server","stars":17089,"archived":false,"pushed":"2026-11-20T08:15:39Z","desc":"The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of r"}
+AV apify 4438
+REPO {"r":"makenotion/notion-mcp-server","stars":4718,"archived":false,"pushed":"2026-10-29T16:10:22Z","desc":"Official Notion MCP Server"}
+AV makenotion 7208
+REPO {"r":"GLips/Figma-Context-MCP","stars":16266,"archived":false,"pushed":"2026-11-15T22:22:42Z","desc":"MCP server to provide Figma layout information to AI coding agents like Cursor"}
+AV GLips 7935
+REPO {"r":"korotovsky/slack-mcp-server","stars":1903,"archived":false,"pushed":"2026-07-16T17:14:22Z","desc":"The most powerful MCP Slack Server with no permission requirements, Apps support, GovSlack, DMs, Group DMs and smart history fetch logic."}
+AV korotovsky 8601
+REPO {"r":"taylorwilsdon/google_workspace_mcp","stars":3555,"archived":false,"pushed":"2026-11-19T23:11:56Z","desc":"Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool"}
+AV taylorwilsdon 10255
+REPO {"r":"elevenlabs/elevenlabs-mcp","stars":1557,"archived":true,"pushed":"2026-08-20T17:12:11Z","desc":"The official ElevenLabs MCP server"}
+AV elevenlabs 1084
+REPO {"r":"DayuanJiang/next-ai-draw-io","stars":37085,"archived":false,"pushed":"2026-11-19T06:50:47Z","desc":"Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code."}
+AV DayuanJiang 9786
+REPO {"r":"wonderwhy-er/DesktopCommanderMCP","stars":10372,"archived":false,"pushed":"2026-11-18T14:32:01Z","desc":"This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities"}
+AV wonderwhy-er 12836
+REPO {"r":"hangwin/mcp-chrome","stars":12551,"archived":false,"pushed":"2026-01-06T13:05:39Z","desc":"Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, e"}
+AV hangwin 6707
+REPO {"r":"idosal/git-mcp","stars":8530,"archived":false,"pushed":"2026-05-08T14:21:24Z","desc":"Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project"}
+AV idosal 8662
+REPO {"r":"mobile-next/mobile-mcp","stars":10753,"archived":false,"pushed":"2026-11-18T11:54:15Z","desc":"Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any "}
+AV mobile-next 22502
+REPO {"r":"czlonkowski/n8n-mcp","stars":23290,"archived":false,"pushed":"2026-11-19T07:33:11Z","desc":"MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance"}
+AV czlonkowski 20754
+REPO {"r":"cloudflare/mcp-server-cloudflare","stars":4479,"archived":false,"pushed":"2026-10-22T15:21:16Z","desc":"Product specific Cloudflare MCP servers"}
+AV cloudflare 3571
+REPO {"r":"vercel/next-devtools-mcp","stars":838,"archived":false,"pushed":"2026-09-15T00:32:28Z","desc":"Next.js Development for Coding Agent"}
+AV vercel 1970
+REPO_FAIL linear/linear-mcp
+AV linear 21853
+REPO {"r":"hashicorp/terraform-mcp-server","stars":1562,"archived":false,"pushed":"2026-11-19T21:28:19Z","desc":"The Terraform MCP Server provides seamless integration with Terraform ecosystem, enabling advanced automation and interaction capabilities for Infrastructure as"}
+AV hashicorp 4726
+SI figma 1093
+SI slack 1123
+SI google 457
+SI gmail 339
+SI googledrive 599
+SI notion 978
+SI github 822
+SI supabase 303
+SI stripe 588
+SI mongodb 527
+SI cloudflare 1178
+SI vercel 132
+SI linear 453
+SI sentry 686
+SI playwright 1000
+SI googlechrome 535
+SI elevenlabs 158
+SI anthropic 281
+SI claude 1921
+SI terraform 253
+SI amazonwebservices 3165
+SI diagramsdotnet 750
+SI n8n 673
+zip 426521 bytes
+UPLOADED logos-101a.zip https://t9018822343.p.clickup-attachments.com/t9018822343/de13d825-a99e-4336-918f-a739b0a9b125/logos-101a.zip
