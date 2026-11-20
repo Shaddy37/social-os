@@ -1,0 +1,7 @@
+MISSION rv70 RUN, 2026-11-20 08:28 UTC
+VOICE OK r68_ten_worlds gemini-3.8-flash-tts 2419228 bytes
+total 2372
+drwxr-xr-x  2 runner runner    4096 Nov 20 08:29 .
+drwxrwxrwt 13 root   root      4096 Nov 20 08:28 ..
+-rw-r--r--  1 runner runner 2419228 Nov 20 08:29 r68_ten_worlds_vo.wav
+UPLOADED r68_ten_worlds_vo.wav
