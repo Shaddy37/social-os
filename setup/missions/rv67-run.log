@@ -1,0 +1,25 @@
+MISSION rv67 RUN, 2026-11-20 04:59 UTC
+VOICE OK r63_hinton_auction gemini-3.8-flash-tts 2457628 bytes
+GOT avatar baidu 10675
+GOT avatar microsoft 1393
+GOT avatar google-deepmind 15219
+GOT avatar deepmind 15219
+GOT si baidu
+GOT si gmail
+total 2468
+drwxr-xr-x  2 runner runner    4096 Nov 20 04:59 .
+drwxrwxrwt 13 root   root      4096 Nov 20 04:59 ..
+-rw-r--r--  1 runner runner 2457628 Nov 20 04:59 r63_hinton_auction_vo.wav
+-rw-r--r--  1 runner runner   10675 Nov 20 04:59 r63av_baidu.png
+-rw-r--r--  1 runner runner   15219 Nov 20 04:59 r63av_deepmind.png
+-rw-r--r--  1 runner runner   15219 Nov 20 04:59 r63av_google-deepmind.png
+-rw-r--r--  1 runner runner    1393 Nov 20 04:59 r63av_microsoft.png
+-rw-r--r--  1 runner runner    1391 Nov 20 04:59 r63si_baidu.svg
+-rw-r--r--  1 runner runner     339 Nov 20 04:59 r63si_gmail.svg
+UPLOADED r63_hinton_auction_vo.wav
+UPLOADED r63av_baidu.png
+UPLOADED r63av_deepmind.png
+UPLOADED r63av_google-deepmind.png
+UPLOADED r63av_microsoft.png
+UPLOADED r63si_baidu.svg
+UPLOADED r63si_gmail.svg
