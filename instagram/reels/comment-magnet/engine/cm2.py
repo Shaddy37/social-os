@@ -35,8 +35,15 @@ A=dict(title=[('10',True),('animation styles',False)],tsize=96,sub='Same rocket,
 B=dict(title=[('6',True),('GitHub repos for animation',False)],tsize=74,sub='Free, open source, all real',word='REPOS',rest='for all 6 links',seg=2.6,gap=86,fs=34,y0=500,
   end=['Follow first, then comment.',"I'll DM you all 6 links."],
   items=[dict(clip='r_remotion',short='Remotion',name='Remotion',sub='Videos in React'),dict(clip='r_three',short='three.js',name='three.js',sub='3D in the browser'),dict(clip='r_gsap',short='GSAP',name='GSAP',sub='Smooth web animation'),dict(clip='r_motioncanvas',short='Motion Canvas',name='Motion Canvas',sub='Animate with code'),dict(clip='r_skills',short='Claude Skills',name='anthropics/skills',sub='Skills like algorithmic-art'),dict(clip='r_lottie',short='Lottie',name='Lottie',sub='After Effects on the web')])
+C=dict(title=[('10',True),('art movements',False)],tsize=100,sub='Same sailboat, ten masters',word='ART',rest='for all 10 prompts',seg=2.0,gap=72,fs=32,y0=480,nx=126,
+  end=['Follow first, then comment.',"I'll DM you all 10 prompts."],
+  items=[dict(clip=c,short=s,name=('Post-Impressionism' if s=='Post-Imp.' else s),sub=sub) for c,s,sub in [('a_ukiyoe','Ukiyo-e','Japan, 1600s'),('a_bauhaus','Bauhaus','Germany, 1919'),('a_destijl','De Stijl','Netherlands, 1917'),('a_deco','Art Deco','Paris, 1920s'),('a_pointil','Pointillism','France, 1886'),('a_cubism','Cubism','Paris, 1907'),('a_constructiv','Constructivism','Russia, 1915'),('a_memphis','Memphis','Milan, 1981'),('a_nouveau','Art Nouveau','Europe, 1890s'),('a_swirl','Post-Imp.','France, 1880s')]])
+D=dict(title=[('6',True),('Claude skills to install',False)],tsize=80,sub='Free, from Anthropic on GitHub',word='SKILLS',rest='for the install steps',seg=2.6,gap=86,fs=34,y0=500,
+  end=['Follow first, then comment.',"I'll DM you how to install all 6."],
+  items=[dict(clip=c,short=s,name=s,sub=sub) for c,s,sub in [('s_frontend','frontend-design','UI that skips the AI look'),('s_algo','algorithmic-art','Generative art in p5.js'),('s_canvas','canvas-design','Posters as PNG or PDF'),('s_gif','slack-gif-creator','GIFs sized for Slack'),('s_theme','theme-factory','10 ready themes'),('s_creator','skill-creator','Build and test your own')]])
+CFGS={'a':A,'b':B,'c':C,'d':D}
 if __name__=='__main__':
-    which=sys.argv[1]; fn,D,END=list_reel(A if which=='a' else B); mode=sys.argv[2]
+    which=sys.argv[1]; fn,D,END=list_reel(CFGS[which]); mode=sys.argv[2]
     if mode=='dur': print(D,END)
     elif mode=='stills':
         ts=[float(x) for x in sys.argv[3].split(',')]; ims=[fn(t).resize((360,640)) for t in ts]; cols=min(6,len(ims)); rows=math.ceil(len(ims)/cols)

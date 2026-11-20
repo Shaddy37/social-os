@@ -211,3 +211,10 @@ Topics also used: Hinton DNNresearch auction (Room 731, $44M, Google), Ilya to O
 | 64 | 2026-11-20 | 10 animation styles, one rocket (Comment Magnet: Style Index) | props: "10 animation styles" title, numbered list 1-10, phone card with a rocket lift-off rendered in Blueprint, Synthwave, Pixel Art, Paper Cutout, Isometric, Ink Wash, Watercolor, Pop Art, Low Poly, ASCII, "Follow + comment PROMPTS" pill, scrolling strips end card | CTA: Follow, then comment PROMPTS for all 10 prompts. |
 | 65 | 2026-11-20 | 6 GitHub repos for animation (Comment Magnet: Style Index) | props: real GitHub OG cards for remotion-dev/remotion, mrdoob/three.js, greensock/GSAP, motion-canvas/motion-canvas, anthropics/skills, airbnb/lottie-web, each with a live mini demo, "Follow + comment REPOS" pill | CTA: Follow, then comment REPOS for all 6 links. |
 Topics now used: "10 animation styles" rocket; "6 GitHub repos for animation".
+
+### Nov 20 · reels 66 + 67 (Comment Magnet, no voice, music only)
+| # | made | topic (style) | props | CTA |
+|---|---|---|---|---|
+| 66 | 2026-11-20 | 10 art movements, one sailboat (Comment Magnet: Style Index) | props: "10 art movements" title, numbered list 1-10, phone card with an animated sailboat in Ukiyo-e, Bauhaus, De Stijl, Art Deco, Pointillism, Cubism, Constructivism, Memphis, Art Nouveau, Post-Impressionism, movement place and decade labels, "Follow + comment ART" pill, scrolling strips end card | CTA: Follow, then comment ART for all 10 prompts. |
+| 67 | 2026-11-20 | 6 Claude skills to install (Comment Magnet: Style Index) | props: real SKILL.md frontmatter from anthropics/skills for frontend-design, algorithmic-art, canvas-design, slack-gif-creator, theme-factory, skill-creator, each with a live demo, "Follow + comment SKILLS" pill | CTA: Follow, then comment SKILLS for the install steps. |
+Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
