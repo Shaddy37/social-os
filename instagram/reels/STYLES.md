@@ -61,3 +61,12 @@ Reverse engineered with rea-video from the gozmotion "Vito Corleone" tribute (th
 
 ## Fight Card (NEW, Nov 20, r59)
 For head-to-head model or tool comparisons. White dot-grid canvas, the two real logos face off big with a gradient VS, then shrink into a live scoreboard bar at the top whose scores pop when a round is won. Each round is one white card with gradient bars or price tags (winner in the brand gradient, loser in grey), a gradient round chip as the re-hook, captions in bold sans synced to the spoken word, stamps (TIE, NO TOOL) for pattern breaks, verdict cards + a rule card at the end. Engine: instagram/reels/fight-card/engine/ (fight.py, synced with timing.py).
+
+## Paper Trail (NEW, Nov 20, r61)
+For history and "where are they now" stories that start from a real document. Warm paper-grain canvas, the real source page (arXiv PDF, filing, blog post) is the set: the camera pans and zooms across it, a violet to orange highlighter draws over the exact words the voice reads, then props pop off the page (note cards, flip cards that turn a name into a company logo, a deal counter, stamps). A gradient chip is the re-hook (date or n/8 counter). Engine: instagram/reels/paper-trail/engine/ (paper.py + timing.py).
+
+## Kinetic List: one growing file (Nov 20, r62)
+Kinetic default for tool breakdowns. White dot grid, 5-segment gradient progress bar, locked #N counter with a short label, the tool's logo spinning slowly in the corner. One hero prop (here a code file) builds line by line across the whole reel, so every tip adds to the same object. Each tip gets one animated UI card plus one real docs crop with the gradient highlighter as proof. Engine: instagram/reels/kinetic-list/engine/ (sub.py + timing.py).
+
+## Paper Halftone: PIL port (Nov 20, r63)
+Same Paper Halftone language rebuilt in Python so it renders without a browser: paper with corner crosshairs, octagon halftone cards, key tag + stamps, real paper slips with highlighter, a dark radar room where the beam sweeps a bid disc and logos sit on a ring, chalk drawings (blueprint, clock, X marks), dashed diagram lines with travelling dots, flip card to the ending photo. Engine: instagram/reels/four-styles/engine-pil/ (half.py + timing.py).

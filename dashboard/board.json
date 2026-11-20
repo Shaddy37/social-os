@@ -7638,6 +7638,201 @@
     "gives": "all 30 Claude Code add-ons with links, sorted by team, plus the 5 to install first",
     "file": "instagram/carousels/2026-11-20-30-things/AGENT.txt"
    }
+  },
+  {
+   "id": "reel-61",
+   "type": "reel",
+   "title": "61 The 8 authors of Attention Is All You Need",
+   "made": "2026-11-20",
+   "note": "Paper Trail (NEW), real arXiv page as the set, Puck VO from the Google API, 60 s",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/4e39e651-cbaf-595f-9710-7829584f9f32/r61_final.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/0c87053c-ade5-5a86-9748-105f1326cab4/r61_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/91c6d7eb-3f7d-525a-a63d-4ffabf373d5a/r61_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Attention Is All You Need: the 2017 Google paper behind the Transformer, the T in ChatGPT. All 8 authors left Google, then built Cohere, Character.AI, Sakana AI, Essential AI, Inceptive and NEAR, and one joined OpenAI.\n\nSend this to the friend who thinks the big company always wins.\n\nSource: arXiv 1706.03762 (Vaswani et al., 2017).\n\n#transformer #chatgpt #aihistory #google #openai"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "8 Google researchers invented the T in ChatGPT. All 8 left. #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "In 2017 eight people at Google published \"Attention Is All You Need\" and introduced the Transformer. The footnote says the listing order is random. Then all eight left Google: Cohere, Character.AI, Essential AI, Sakana AI, Inceptive, NEAR and OpenAI. In 2024 Google paid about $2.7 billion to bring Noam Shazeer back. In 2026 he left again, for OpenAI.\n\nSend this to the friend who thinks the big company always wins.\n\nSource: arXiv 1706.03762.\n#transformer #chatgpt #aihistory"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "The Transformer paper had 8 authors at Google. All 8 left and built Cohere, Character.AI, Sakana AI, Essential AI, Inceptive and NEAR. Google wrote the paper, everyone else built the companies. Send this to the friend who thinks the big company always wins. #transformer #chatgpt #aihistory #google"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "In 2017, eight people at Google published one paper: \"Attention Is All You Need.\" It introduced the Transformer, the T in ChatGPT, and it sits inside Gemini, Claude and almost every AI you use today.\n\nThen all eight left Google. Aidan Gomez started Cohere. Noam Shazeer co-founded Character.AI. Ashish Vaswani and Niki Parmar started Essential AI. Llion Jones built Sakana AI in Tokyo. Jakob Uszkoreit went into biology with Inceptive. Illia Polosukhin built NEAR. Lukasz Kaiser joined OpenAI.\n\nIn 2024 Google paid about $2.7 billion to bring Noam back. In 2026 he left again, for OpenAI.\n\nSend this to the friend who thinks the big company always wins."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Attention Is All You Need: where the 8 Transformer authors went"
+     },
+     {
+      "label": "Description",
+      "text": "The 2017 Google paper that created the Transformer behind ChatGPT, Gemini and Claude, and the companies its 8 authors built after leaving: Cohere, Character.AI, Sakana AI, Essential AI, Inceptive, NEAR, OpenAI. AI history."
+     }
+    ]
+   },
+   "alt": "Warm paper-textured reel built on the real first page of the arXiv paper \"Attention Is All You Need\": the camera moves over the title with a violet to orange highlighter, a note card about the Beatles song, the Figure 1 Transformer diagram with a scan line, a ChatGPT card with the T boxed in gradient next to Gemini and Claude logos, the \"listing order is random\" footnote highlighted, eight author cards that flip one by one to Cohere, Character.AI, Essential AI, Sakana AI, Inceptive, NEAR and OpenAI with a \"LEFT GOOGLE\" counter, a $2.7B deal card, a \"LEFT AGAIN\" stamp and a wall of the companies they built.",
+   "thumb": "assets/thumbs/reel-61.jpg",
+   "duration": 60,
+   "style": "Paper Trail",
+   "due": "2026-11-21"
+  },
+  {
+   "id": "reel-62",
+   "type": "reel",
+   "title": "62 Claude Code subagents, 5 ways",
+   "made": "2026-11-20",
+   "note": "Kinetic List, Tool Breakdown, real Claude Code docs crops, Puck VO from the Google API, 48 s",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/739981a4-a5f1-5b49-b86c-edfe3c0daa93/r62_subagents_final.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/9397c4ad-302e-542b-8011-7e2c25dffa4a/r62_cover_v2.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/fc464a42-f1ab-5caa-ab7c-24a3abc0c2ea/r62_pin_v2.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Code subagents: 5 ways to stop flooding your main chat. Own context window, one Markdown file in .claude/agents, read-only tools (Read, Grep, Glob), model: haiku for cheap jobs, and isolation: worktree for safe edits.\n\nSend this to the friend whose Claude chat is one giant scroll.\n\nSource: Claude Code docs, \"Create custom subagents.\"\n\n#claudecode #claude #aicoding #aiagents #developer"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Claude Code subagents: 5 ways to keep your chat clean #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Claude Code subagents run in their own context window and hand back only the summary. Five ways to use them: own context, one Markdown file in .claude/agents with a name, description and tools, read-only tools (Read, Grep, Glob), model: haiku for boring jobs like searching your codebase, and isolation: worktree so it works on its own copy of your repo. Bonus: keep the description short and clear, Claude uses it to decide when to delegate.\n\nSend this to the friend whose Claude chat is one giant scroll.\n\nSource: Claude Code docs, Create custom subagents.\n#claudecode #claude #aicoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Claude Code subagents, 5 ways: own context window, a Markdown file in .claude/agents, read-only tools, model: haiku, isolation: worktree. Bonus: the description decides when Claude calls it. Send this to the friend whose Claude chat is one giant scroll. #claudecode #claude #aicoding #aiagents"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Your Claude Code chat gets messy as it fills up. Subagents fix that. Five ways to use them:\n\n1. Every subagent gets its own context window. It reads the logs and files and hands back only the summary.\n2. A subagent is just a Markdown file in .claude/agents, with a name, a description and the tools it can use.\n3. Lock it down: give a reviewer only Read, Grep and Glob. It can look at everything and change nothing.\n4. Set model: haiku for boring jobs like searching your codebase.\n5. Add isolation: worktree and it works on its own copy of your repo.\n\nKeep the description short and clear. That's how Claude decides when to call it.\n\nSend this to the friend whose Claude chat is one giant scroll."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Code subagents: 5 ways to use them (with the YAML)"
+     },
+     {
+      "label": "Description",
+      "text": "How Claude Code subagents work: own context window, a Markdown file in .claude/agents, read-only tools Read, Grep and Glob, model haiku to save money, isolation worktree for safe edits, and why the description matters. AI coding tips for developers."
+     }
+    ]
+   },
+   "alt": "White dot-grid reel with a 5-part progress bar, a big gradient #1 to #5 counter and a spinning Claude logo in the corner. It opens on a Claude Code chat scrolling out of control with a context bar filling to 96% under \"Stop flooding your main chat.\" and a SUBAGENTS stamp. Then: a main chat card staying at 12% while an Explore subagent card fills up with file chips and sends back a gradient summary pill; a code-reviewer.md file typing its YAML (name, description, tools, model: haiku, isolation: worktree); tool chips with Read, Grep and Glob lit and Write, Edit and Bash struck out under a padlock and a READ ONLY stamp; a model picker sliding to haiku; two folder cards showing edits only in the worktree copy; and real Claude Code docs lines highlighted in violet to orange.",
+   "thumb": "assets/thumbs/reel-62.jpg",
+   "duration": 48,
+   "style": "Kinetic List",
+   "due": "2026-11-21"
+  },
+  {
+   "id": "reel-63",
+   "type": "reel",
+   "title": "63 Room 731: Hinton's $44M auction",
+   "made": "2026-11-20",
+   "note": "Paper Halftone (PIL port), dark radar auction room, real Commons photos + NIPS 2012 paper, Puck VO from the Google API, 50 s",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/6d935e58-6841-5bfe-98ab-c967e6bddc12/r63_room731_final.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/d47721b7-b2f8-5690-a26c-784fe66d6985/r63_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/4b8a0a88-ca07-5dbb-bc7f-7b8f812dc1f7/r63_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Geoffrey Hinton auction, 2012: Hinton, Alex Krizhevsky and Ilya Sutskever sold their 3-person startup DNNresearch from Room 731 at Harrah's, Lake Tahoe. Baidu, Google, Microsoft and DeepMind bid by Gmail. Google won at $44 million. Ilya went on to co-found OpenAI, and Hinton won the 2024 Nobel Prize in Physics.\n\nSend this to the friend who says one paper can't change anything.\n\nPhotos: Eviatar Bach (CC BY-SA 3.0), Arthur Petron (CC BY-SA 4.0), Dietmar Rabich (CC BY-SA 4.0). Paper: Krizhevsky, Sutskever, Hinton, NIPS 2012. Story: Cade Metz, Genius Makers.\n\n#geoffreyhinton #aihistory #openai #deeplearning #google"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Google paid $44M for 3 people in a hotel room #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "December 2012, Room 731 at Harrah's in Lake Tahoe. Geoffrey Hinton and his students Alex Krizhevsky and Ilya Sutskever auctioned DNNresearch, a company with no product and one nine-page paper. Baidu opened at $12 million, then Google, Microsoft and DeepMind joined. Bids came in by Gmail. At $44 million Hinton stopped the auction and picked Google. Ilya later co-founded OpenAI, Hinton quit Google in 2023 to speak about AI risks, and won the 2024 Nobel Prize in Physics.\n\nSend this to the friend who says one paper can't change anything.\n\nPhotos: Wikimedia Commons (CC BY-SA 3.0 / 4.0). Source: Cade Metz, Genius Makers (Wired, 2021).\n#geoffreyhinton #aihistory #openai"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "3 people, 0 products, 1 paper. In 2012 Geoffrey Hinton auctioned his startup from a Lake Tahoe hotel room, bids by Gmail, and Google won at $44 million. Send this to the friend who says one paper can't change anything. #geoffreyhinton #aihistory #openai #deeplearning"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "December 2012, Room 731 at Harrah's in Lake Tahoe. Three people put themselves up for auction: Geoffrey Hinton and his two students, Alex Krizhevsky and Ilya Sutskever.\n\nTheir company had no product. Just one nine-page paper that taught computers to see. Baidu opened at $12 million. Google, Microsoft and DeepMind joined in, and the bids arrived by Gmail. Hinton read them on a laptop sitting on an upside-down trash can, so he could type standing up.\n\nDeepMind dropped out. Then Microsoft. At $44 million, close to midnight, Hinton stopped the auction and picked Google.\n\nThree years later Ilya co-founded OpenAI. In 2023 Hinton quit Google to speak freely about AI's risks. In 2024 he won the Nobel Prize in Physics.\n\nSend this to the friend who says one paper can't change anything."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "The $44M hotel room auction that started the AI race (Geoffrey Hinton, 2012)"
+     },
+     {
+      "label": "Description",
+      "text": "How Geoffrey Hinton, Alex Krizhevsky and Ilya Sutskever auctioned DNNresearch from Room 731 in Lake Tahoe: Baidu, Google, Microsoft and DeepMind bidding by Gmail, Google winning at $44 million, then OpenAI and a Nobel Prize. AI history, deep learning."
+     }
+    ]
+   },
+   "alt": "Museum-dossier reel on warm grey paper with technical guide lines: a halftone photo of Harrah's Lake Tahoe in an octagon frame under \"$44M for 3 people.\" with \"$44M\" in a violet to orange gradient, a ROOM 731 key tag, a halftone octagon portrait of Geoffrey Hinton with a LOT 1 stamp, the real author line of the 2012 ImageNet paper with Krizhevsky, Sutskever and Hinton highlighted, a DNNresearch file card showing 3 employees and 0 products, the paper's first page with a 9 PAGES stamp, then a dark room with a radar beam sweeping around a glowing HIGH BID disc counting from $12M to $44M as Baidu, Google, Microsoft and DeepMind logos join, chalk X marks for dropouts, a chalk drawing of a laptop on an upside-down trash can, a chalk clock near midnight and a SOLD stamp on Google, then a dashed-line diagram to an OpenAI octagon, a QUIT stamp on Google, and a flip to a 2024 Nobel portrait with a NOBEL PRIZE IN PHYSICS ribbon.",
+   "thumb": "assets/thumbs/reel-63.jpg",
+   "duration": 50,
+   "style": "Paper Halftone",
+   "due": "2026-11-21"
   }
  ],
  "labels": {

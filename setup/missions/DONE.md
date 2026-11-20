@@ -124,3 +124,4 @@ rv64 · 2026-11-20 · VO r61 + logos
 rv65 · 2026-11-20 · VO r62 + subagent docs shots
 rv67 · 2026-11-20 · VO r63 + bidder logos
 100 · 2026-11-20 · Nov 20 IG singles (screen time, AI wrapped) + carousel 30 things (MP4/still/LI PDF, Comment AGENT)
+rv66 · 2026-11-20 · reels 61 (Paper Trail) + 62 (Kinetic List) + 63 (Paper Halftone) on the board, due Sat Nov 21

@@ -1,0 +1,2 @@
+Title: Claude Code subagents: 5 ways to use them (with the YAML)
+Description: How Claude Code subagents work: own context window, a Markdown file in .claude/agents, read-only tools Read, Grep and Glob, model haiku to save money, isolation worktree for safe edits, and why the description matters. AI coding tips for developers.

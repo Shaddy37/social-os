@@ -1,0 +1,11 @@
+Your Claude Code chat gets messy as it fills up. Subagents fix that. Five ways to use them:
+
+1. Every subagent gets its own context window. It reads the logs and files and hands back only the summary.
+2. A subagent is just a Markdown file in .claude/agents, with a name, a description and the tools it can use.
+3. Lock it down: give a reviewer only Read, Grep and Glob. It can look at everything and change nothing.
+4. Set model: haiku for boring jobs like searching your codebase.
+5. Add isolation: worktree and it works on its own copy of your repo.
+
+Keep the description short and clear. That's how Claude decides when to call it.
+
+Send this to the friend whose Claude chat is one giant scroll.

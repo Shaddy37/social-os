@@ -1,0 +1,9 @@
+TITLE:
+Claude Code subagents: 5 ways to keep your chat clean #shorts
+DESCRIPTION:
+Claude Code subagents run in their own context window and hand back only the summary. Five ways to use them: own context, one Markdown file in .claude/agents with a name, description and tools, read-only tools (Read, Grep, Glob), model: haiku for boring jobs like searching your codebase, and isolation: worktree so it works on its own copy of your repo. Bonus: keep the description short and clear, Claude uses it to decide when to delegate.
+
+Send this to the friend whose Claude chat is one giant scroll.
+
+Source: Claude Code docs, Create custom subagents.
+#claudecode #claude #aicoding
