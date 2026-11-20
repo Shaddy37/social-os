@@ -5819,7 +5819,7 @@
     "facebook": [
      {
       "label": "Profile caption",
-      "text": "The vibe coder starter pack ���\n⠀\n47 app ideas. 14 domains. 0 apps live.\nStill launching next week.\n⠀\nHow many of these do you own?"
+      "text": "The vibe coder starter pack ����\n⠀\n47 app ideas. 14 domains. 0 apps live.\nStill launching next week.\n⠀\nHow many of these do you own?"
      }
     ],
     "pinterest": [
@@ -6958,13 +6958,19 @@
     "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/46ff3b96-549f-5f55-a9e2-c6e05eec06df/59_pin.jpg?view=open"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-19T21:40",
+    "youtube": "2026-11-19T21:43",
+    "tiktok": "2026-11-19T21:44",
+    "pinterest": "2026-11-19T21:44",
+    "facebook": "2026-11-19T22:00"
+   },
    "copy": {
     "instagram": [
      {
@@ -7013,7 +7019,8 @@
    "thumb": "assets/thumbs/2026-11-19-59-anthropic-record-ipo-side-deal.jpg",
    "duration": 46.2,
    "style": "Paper Halftone",
-   "due": "2026-11-19"
+   "due": "2026-11-19",
+   "skipped": {}
   },
   {
    "id": "2026-11-19-60-lisa-su-2-billion-to-1-trillion",
@@ -7108,9 +7115,9 @@
    ],
    "thumb": "assets/thumbs/ig-2026-11-19-carousel-pick-a-model.png",
    "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
+    "instagram": "skipped",
+    "tiktok": "skipped",
+    "pinterest": "skipped"
    },
    "posted": {},
    "copy": {
@@ -7141,7 +7148,12 @@
      }
     ]
    },
-   "alt": "9-slide white carousel titled 5 questions before you pick an AI model. Slides: how hard is the job (Fable 5.2 scores 65, GPT-6.2 Astra 62, Gemini 4 Neon 61), what one finished task costs (both $8 and $40 per 1M tokens, OpenAI says Astra did its test at 5% of Fable cost), can you cache it (Astra $8 to $0.40, Neon $3 to $0.15), how much it needs to read (Neon 1,000,000 tokens), act or answer (chat vs Claude Code and Codex), try it free first (OpenRouter, Ollama), a which model for which job cheat sheet, and the same free-notes end card as the earlier carousels (avatar, 3 times a week I send free notes, signature)."
+   "alt": "9-slide white carousel titled 5 questions before you pick an AI model. Slides: how hard is the job (Fable 5.2 scores 65, GPT-6.2 Astra 62, Gemini 4 Neon 61), what one finished task costs (both $8 and $40 per 1M tokens, OpenAI says Astra did its test at 5% of Fable cost), can you cache it (Astra $8 to $0.40, Neon $3 to $0.15), how much it needs to read (Neon 1,000,000 tokens), act or answer (chat vs Claude Code and Codex), try it free first (OpenRouter, Ollama), a which model for which job cheat sheet, and the same free-notes end card as the earlier carousels (avatar, 3 times a week I send free notes, signature).",
+   "skipped": {
+    "instagram": "2026-11-19T21:45",
+    "tiktok": "2026-11-19T21:45",
+    "pinterest": "2026-11-19T21:45"
+   }
   },
   {
    "id": "x-2026-11-19-desk",
@@ -7188,7 +7200,7 @@
     "main": "files/2026-11-19/ig-ai-replaced.png"
    },
    "status": {
-    "x": "ready"
+    "x": "skipped"
    },
    "posted": {},
    "copy": {
@@ -7204,7 +7216,10 @@
     ]
    },
    "alt": "Four cards showing a crossed-out old app and the AI tool that replaced it: Stack Overflow to Claude Code, Figma to v0, 40 open tabs to Perplexity, the 300-page PDF to NotebookLM.",
-   "thumb": "assets/thumbs/ig-2026-11-19-ai-replaced.png"
+   "thumb": "assets/thumbs/ig-2026-11-19-ai-replaced.png",
+   "skipped": {
+    "x": "2026-11-19T21:45"
+   }
   },
   {
    "id": "x-2026-11-19-neon-vs-fable",
@@ -7256,13 +7271,14 @@
     "linkedin": "posted",
     "facebook": "ready",
     "substack_note": "posted",
-    "pinterest": "ready",
+    "pinterest": "posted",
     "x": "posted"
    },
    "posted": {
     "linkedin": "2026-11-19T12:00",
     "substack_note": "2026-11-19T12:13",
-    "x": "2026-11-19T12:28"
+    "x": "2026-11-19T12:28",
+    "pinterest": "2026-11-19T22:00"
    },
    "copy": {
     "linkedin": [
