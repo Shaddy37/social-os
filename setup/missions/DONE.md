@@ -121,3 +121,4 @@ rv66 · 2026-11-19 · reels 59-60 on the board (59 due Thu Nov 19, 60 due Fri No
 rv62 · 2026-11-20 · VO r59 + r60, r59 logos
 rv63 · 2026-11-20 · reels 59 (Fight Card) + 60 (Linus) on the board, due Fri Nov 20
 rv64 · 2026-11-20 · VO r61 + logos
+rv65 · 2026-11-20 · VO r62 + subagent docs shots
