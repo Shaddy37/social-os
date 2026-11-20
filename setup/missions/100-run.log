@@ -1,9 +1,23 @@
-MISSION 100 RUN, 2026-11-20 04:10 UTC
-zip 413209 bytes
-MISSING dashboard/files/2026-11-20/ig-screen-time.png
-MISSING dashboard/files/2026-11-20/ig-make-it-better.png
-MISSING dashboard/assets/thumbs/ig-2026-11-20-screen-time.png
-MISSING dashboard/assets/thumbs/ig-2026-11-20-make-it-better.png
-MISSING setup/missions/100/apply100.cjs
-MISSING setup/missions/100/pieces100.json
-NOT COMMITTED
+MISSION 100 RUN, 2026-11-20 05:13 UTC
+zip 15839930 bytes
+unzipped
+OK dashboard/files/2026-11-20/ig-screen-time.png 124580 bytes
+OK dashboard/files/2026-11-20/ig-ai-wrapped.png 203266 bytes
+OK dashboard/assets/thumbs/ig-2026-11-20-screen-time.png 59283 bytes
+OK dashboard/assets/thumbs/ig-2026-11-20-ai-wrapped.png 101592 bytes
+OK dashboard/assets/thumbs/ig-2026-11-20-carousel-30-things.png 95292 bytes
+OK dashboard/files/2026-11-20/carousel-30-things/s01.png 307950 bytes
+OK dashboard/files/2026-11-20/carousel-30-things/s08.png 105046 bytes
+OK dashboard/files/2026-11-20/carousel-30-things/mp4/s01.mp4 263581 bytes
+OK dashboard/files/2026-11-20/carousel-30-things/mp4/s08.mp4 188643 bytes
+OK dashboard/files/2026-11-20/carousel-30-things/30-things-to-install-in-claude.pdf 1358066 bytes
+OK instagram/carousels/2026-11-20-30-things/AGENT.txt 2513 bytes
+OK setup/missions/100/apply100.cjs 3576 bytes
+OK setup/missions/100/pieces100.json 10473 bytes
+FINAL ig-2026-11-20-screen-time | file true | thumb true | tabs instagram,facebook,pinterest | empty none
+FINAL ig-2026-11-20-ai-wrapped | file true | thumb true | tabs instagram,facebook,pinterest | empty none
+FINAL ig-2026-11-20-carousel-30-things | file true | thumb true | tabs instagram,tiktok,pinterest,linkedin | empty none
+FINAL ig-2026-11-20-carousel-30-things | png on disk 8 / 8 | mp4 on disk 8 / 8 | pdf true
+FINAL USED rows 3
+FINAL due today by type {"reel":3,"single":2,"carousel":1}
+COMMITTED
