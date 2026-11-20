@@ -1,0 +1,37 @@
+{"teams":[
+ {"name":"The build team","sub":"plans it, then ships it","line":"Give Claude a plan before it writes a single line.","rows":[
+  ["mattpocock","Matt Pocock Skills","senior dev","A real engineer's skills, ready to copy.",328259],
+  ["obra","Superpowers","planner","Plans first, then builds in small steps.",322216],
+  ["DietrichGebert","Ponytail","minimalist","Writes the least code that gets it done.",194970],
+  ["msitarzewski","Agency Agents","whole crew","A specialist agent for every job.",169391],
+  ["garrytan","gstack","manager","23 tools that act like a startup team.",142155],
+  ["addyosmani","Addy Osmani Skills","tech lead","Tests, reviews and clean commits.",119215]]},
+ {"name":"The design team","sub":"makes it look good","line":"No more pages that look like every other AI page.","rows":[
+  ["nextlevelbuilder","UI UX Pro Max","designer","A pro designer's eye for apps and sites.",151845],
+  ["Leonxlnx","Taste","art director","Real art direction, not generic layouts.",118974],
+  ["pbakaus","Impeccable","design critic","Reviews the design, catches AI slop.",113566],
+  ["nexu-io","Open Design","prototyper","Prototypes, sites and slides in one place.",108556],
+  ["tt-a1i","Archify","map maker","Turns any idea into a clean diagram.",98103],
+  ["Nutlope","Hallmark","polisher","One skill that kills the AI look.",58136]]},
+ {"name":"The research team","sub":"finds the answers","line":"It reads the web, your files and any app for you.","rows":[
+  ["morluto","REA","detective","Works out how any app was built.",470258],
+  ["firecrawl","Firecrawl","web reader","Turns any website into clean data.",204409],
+  ["Graphify-Labs","Graphify","librarian","Your codebase as a map you can ask.",150714],
+  ["browser-use","Browser Use","browser pilot","Lets the agent click through real sites.",121539],
+  ["Panniantong","Agent Reach","scout","Reads X, Reddit and YouTube, no API fees.",113372],
+  ["Egonex-AI","Understand Anything","teacher","Explains any code with a clickable map.",93340]]},
+ {"name":"The content team","sub":"makes real files","line":"Real decks, videos and docs. Not just chat replies.","rows":[
+  ["anthropics","Skills by Anthropic","file maker","Real Word, Excel, PowerPoint and PDF files.",197763],
+  ["heygen-com","HyperFrames","video editor","Describe a video, get an editable project.",87105],
+  ["OpenMontageInc","OpenMontage","producer","A full video studio your agent runs.",81789],
+  ["hugohe3","PPT Master","slide maker","Real PowerPoint decks with motion.",78675],
+  ["coreyhaines31","Marketing Skills","marketer","Copywriting, SEO and growth, built in.",61550],
+  ["obsidianmd","Obsidian Skills","note keeper","Writes straight into your Obsidian vault.",53259]]},
+ {"name":"The office team","sub":"keeps Claude sharp","line":"Better memory, fewer tokens, smaller bills.","rows":[
+  ["affaan-m","ECC","ops manager","Skills, memory and security in one tune-up.",307364],
+  ["multica-ai","Karpathy Skills","rule keeper","One CLAUDE.md that fixes bad habits.",234540],
+  ["JuliusBrussee","Caveman","saver","Short answers, so your limit lasts longer.",121606],
+  ["thedotmack","Claude-Mem","memory","Remembers what you did last session.",118480],
+  ["rtk-ai","RTK","budget","Cuts tokens on everyday dev commands.",87215],
+  ["colbymchenry","CodeGraph","indexer","A code map, so it reads less to find more.",78158]]}
+]}

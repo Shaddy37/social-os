@@ -1,0 +1,10 @@
+@font-face{font-family:Inter;src:url("file:///opt/sd-google-fonts/inter/Inter%5Bopsz,wght%5D.ttf");font-weight:100 900}
+@font-face{font-family:JBM;src:url("file:///opt/sd-google-fonts/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf");font-weight:100 800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#fff;color:#0B0B0F;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;position:relative}
+h1{position:absolute;left:0;right:0;top:58px;text-align:center;font:900 82px/1.02 Inter;letter-spacing:-3.2px}
+h1 .g{background:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.punch{position:absolute;left:0;right:0;text-align:center;font:900 40px Inter;letter-spacing:-1.2px}
+.punch span{color:#6E6E7A;font-weight:700}
+.foot{position:absolute;left:52px;right:52px;bottom:36px;display:flex;align-items:center;gap:10px;font:700 22px Inter}
+.foot span{margin-left:auto;font:600 21px Inter;color:#6E6E7A}
