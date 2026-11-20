@@ -23,6 +23,9 @@ His 8 references live in `facebook/library/meme-refs/2026-11-16/`. These are the
 - 2026-11-17 · "How I Debug Over the Years": 2016 Stack Overflow tabs, 2021 rubber duck, 2026 3 AI agents arguing + duck on a beach chair (format 4)
 - 2026-11-17 · "My app on the landing page" vs "My app's actual code": glass tower vs duct tape, ladders, "built with 14 prompts" (format 5)
 
+- 2026-11-20 · "Production is down" (calm, coffee) vs "Claude Code: Compacting conversation..." (meltdown) (format 2)
+- 2026-11-20 · "Claude Code with 1 skill" (sprinting robot) vs "after I installed all 30" (robot crushed under boxes) (format 1)
+
 ## Rules
 - Generate with an image model in one focused prompt per meme, then check every word is spelled right before it goes on the board.
 - Caption: 2 to 4 short lines, 1 to 2 emoji max, one easy question. No links (C1 only if a group allows it).

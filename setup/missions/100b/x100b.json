@@ -1,0 +1,30 @@
+[
+ {
+  "id": "ig-2026-11-20-carousel-30-things",
+  "slot": "19:00",
+  "main": "30 things to install in Claude Code. All free.\n⠀\n→ Build: Superpowers, gstack, Ponytail\n→ Design: Impeccable, Taste, Hallmark\n→ Research: Firecrawl, Browser Use\n→ Content: Skills by Anthropic, HyperFrames\n→ Office: Caveman, Claude-Mem\n⠀\nDon't install all 30. Start with 5.",
+  "replies": [
+   "The 5 I'd start with:\n→ Superpowers, so it plans before it codes\n→ Impeccable, so it stops looking like AI\n→ Firecrawl, so it reads any website\n→ Skills by Anthropic, for real Office files\n→ Caveman, so your limit lasts longer",
+   "Honest catch: every extra skill is one more thing Claude reads before it starts. Add one, use it a week, then decide.",
+   "Reply AGENT and I'll DM you all 30 links, sorted by team. Follow first so the DM reaches you."
+  ]
+ },
+ {
+  "id": "ig-2026-11-20-screen-time",
+  "slot": "21:00",
+  "main": "My screen time this week, honestly.\n⠀\n→ Claude: 4h 52m (watching it think)\n→ Codex: 2h 10m (checking Claude's homework)\n→ GitHub: 1h 26m (reading code I didn't write)\n→ Gym app: 0m\n⠀\nProductive? Technically.",
+  "replies": [
+   "Daily average 9h 41m. 214 pickups, and every single one was the same question: is the agent done yet?",
+   "What's at the top of yours?"
+  ]
+ },
+ {
+  "id": "ig-2026-11-20-ai-wrapped",
+  "slot": "23:00",
+  "main": "My AI Wrapped for this year just dropped.\n⠀\n→ Top model: Claude, 1,284 hours together\n→ Most typed prompt: \"no, the other file.\" (612 times)\n→ Personality: The 2 AM Shipper\n⠀\nAccurate, sadly.",
+  "replies": [
+   "Runner-up prompts: \"make it work\", \"undo that\" and \"why?\"\n⠀\nWhat would be at the top of yours?",
+   "I send free notes on how I build with AI, 3 times a week: https://shadabdoai.substack.com"
+  ]
+ }
+]

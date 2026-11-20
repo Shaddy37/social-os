@@ -7466,7 +7466,8 @@
    "status": {
     "instagram": "ready",
     "facebook": "ready",
-    "pinterest": "ready"
+    "pinterest": "ready",
+    "x": "ready"
    },
    "posted": {},
    "copy": {
@@ -7495,6 +7496,20 @@
       "label": "Link",
       "text": "https://shadabdoai.substack.com"
      }
+    ],
+    "x": [
+     {
+      "label": "Main post (21:00 PKT, same image)",
+      "text": "My screen time this week, honestly.\n⠀\n→ Claude: 4h 52m (watching it think)\n→ Codex: 2h 10m (checking Claude's homework)\n→ GitHub: 1h 26m (reading code I didn't write)\n→ Gym app: 0m\n⠀\nProductive? Technically."
+     },
+     {
+      "label": "Reply 1",
+      "text": "Daily average 9h 41m. 214 pickups, and every single one was the same question: is the agent done yet?"
+     },
+     {
+      "label": "Reply 2",
+      "text": "What's at the top of yours?"
+     }
     ]
    },
    "alt": "White graphic titled my screen time, honestly. A large iPhone-style Screen Time card: daily average 9h 41m, up 38% from last week, with a weekly bar chart. Most used: Claude 4h 52m (watching it think), Codex 2h 10m (checking Claude's homework), GitHub 1h 26m (reading code I didn't write), YouTube 31m (tutorials saved for later), Gym app 0m (downloaded in January). Pickups 214 (is the agent done yet?), first pickup 6:58 AM (same question). Bottom line: productive? technically.",
@@ -7515,7 +7530,8 @@
    "status": {
     "instagram": "ready",
     "facebook": "ready",
-    "pinterest": "ready"
+    "pinterest": "ready",
+    "x": "ready"
    },
    "posted": {},
    "copy": {
@@ -7543,6 +7559,20 @@
      {
       "label": "Link",
       "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "Main post (23:00 PKT, same image)",
+      "text": "My AI Wrapped for this year just dropped.\n⠀\n→ Top model: Claude, 1,284 hours together\n→ Most typed prompt: \"no, the other file.\" (612 times)\n→ Personality: The 2 AM Shipper\n⠀\nAccurate, sadly."
+     },
+     {
+      "label": "Reply 1",
+      "text": "Runner-up prompts: \"make it work\", \"undo that\" and \"why?\"\n⠀\nWhat would be at the top of yours?"
+     },
+     {
+      "label": "Reply 2",
+      "text": "I send free notes on how I build with AI, 3 times a week: https://shadabdoai.substack.com"
      }
     ]
    },
@@ -7587,7 +7617,8 @@
     "instagram": "ready",
     "tiktok": "ready",
     "pinterest": "ready",
-    "linkedin": "ready"
+    "linkedin": "ready",
+    "x": "ready"
    },
    "posted": {},
    "copy": {
@@ -7629,6 +7660,24 @@
      {
       "label": "C2 repost ask",
       "text": "Know someone setting up Claude Code this week? Repost this so they skip the 25 add-ons they don't need."
+     }
+    ],
+    "x": [
+     {
+      "label": "Main post (19:00 PKT, same image)",
+      "text": "30 things to install in Claude Code. All free.\n⠀\n→ Build: Superpowers, gstack, Ponytail\n→ Design: Impeccable, Taste, Hallmark\n→ Research: Firecrawl, Browser Use\n→ Content: Skills by Anthropic, HyperFrames\n→ Office: Caveman, Claude-Mem\n⠀\nDon't install all 30. Start with 5."
+     },
+     {
+      "label": "Reply 1",
+      "text": "The 5 I'd start with:\n→ Superpowers, so it plans before it codes\n→ Impeccable, so it stops looking like AI\n→ Firecrawl, so it reads any website\n→ Skills by Anthropic, for real Office files\n→ Caveman, so your limit lasts longer"
+     },
+     {
+      "label": "Reply 2",
+      "text": "Honest catch: every extra skill is one more thing Claude reads before it starts. Add one, use it a week, then decide."
+     },
+     {
+      "label": "Reply 3",
+      "text": "Reply AGENT and I'll DM you all 30 links, sorted by team. Follow first so the DM reaches you."
      }
     ]
    },
@@ -7833,6 +7882,74 @@
    "duration": 50,
    "style": "Paper Halftone",
    "due": "2026-11-21"
+  },
+  {
+   "id": "fb-2026-11-20-compacting-panic",
+   "type": "facebook",
+   "title": "FB group meme: Production is down vs Claude Code compacting",
+   "made": "2026-11-20",
+   "note": "Format 2 (calm vs meltdown), same dev. Art generated with no text, captions + real Claude logo added in HTML so every word is exact.",
+   "format": "image",
+   "style": "ink comic, 2 panels",
+   "files": {
+    "main": "files/2026-11-20/fb-compacting-panic.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Prod down? Coffee first ☕\nClaude compacting mid-task? Full panic.\nWhich one makes you sweat more?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Nothing scares me like those two words.\n\"Compacting conversation...\" 😅\nWhat was it about to finish when it hit you?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Bugs I can fix. Lost context I can't.\nAnyone else hold their breath on this one?"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic on white. Top, captioned Production is down: a developer leans back with his feet on the desk sipping coffee from an orange mug while his laptop shows a warning sign. Bottom, captioned Claude Code: Compacting conversation..., with the Claude logo: the same developer grabs his hair and screams at a laptop showing a loading spinner, coffee spilled.",
+   "thumb": "assets/thumbs/fb-2026-11-20-compacting-panic.png"
+  },
+  {
+   "id": "fb-2026-11-20-thirty-skills",
+   "type": "facebook",
+   "title": "FB group meme: Claude Code with 1 skill vs after all 30",
+   "made": "2026-11-20",
+   "note": "Format 1 ink comic, ties to the 30 things carousel without a link. Art generated with no text, captions + real Claude logo in HTML.",
+   "format": "image",
+   "style": "ink comic, 2 panels",
+   "files": {
+    "main": "files/2026-11-20/fb-thirty-skills.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Installed every Claude skill I found this week.\nClaude: 😮‍💨\nHow many are you running right now?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "1 skill: sprinting. 30 skills: crawling.\nWhat's the one plugin you'd never uninstall?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Me after one skills list on my feed 😅\nAt what number does it start slowing down for you?"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic on white. Top, captioned Claude Code with 1 skill, with the Claude logo: a small happy robot sprints carrying one box. Bottom, captioned Claude Code after I installed all 30: the same robot crawls, exhausted, under a giant swaying tower of boxes, toolboxes, backpacks and plugs.",
+   "thumb": "assets/thumbs/fb-2026-11-20-thirty-skills.png"
   }
  ],
  "labels": {

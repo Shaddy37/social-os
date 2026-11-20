@@ -1,0 +1,22 @@
+[
+ {
+  "folder": "2026-11-20-compacting-panic",
+  "id": "fb-2026-11-20-compacting-panic",
+  "file": "fb-compacting-panic.png",
+  "made": "2026-11-20",
+  "title": "FB group meme: Production is down vs Claude Code compacting",
+  "style": "ink comic, 2 panels",
+  "note": "Format 2 (calm vs meltdown), same dev. Art generated with no text, captions + real Claude logo added in HTML so every word is exact.",
+  "alt": "Two-panel ink comic on white. Top, captioned Production is down: a developer leans back with his feet on the desk sipping coffee from an orange mug while his laptop shows a warning sign. Bottom, captioned Claude Code: Compacting conversation..., with the Claude logo: the same developer grabs his hair and screams at a laptop showing a loading spinner, coffee spilled."
+ },
+ {
+  "folder": "2026-11-20-thirty-skills",
+  "id": "fb-2026-11-20-thirty-skills",
+  "file": "fb-thirty-skills.png",
+  "made": "2026-11-20",
+  "title": "FB group meme: Claude Code with 1 skill vs after all 30",
+  "style": "ink comic, 2 panels",
+  "note": "Format 1 ink comic, ties to the 30 things carousel without a link. Art generated with no text, captions + real Claude logo in HTML.",
+  "alt": "Two-panel ink comic on white. Top, captioned Claude Code with 1 skill, with the Claude logo: a small happy robot sprints carrying one box. Bottom, captioned Claude Code after I installed all 30: the same robot crawls, exhausted, under a giant swaying tower of boxes, toolboxes, backpacks and plugs."
+ }
+]

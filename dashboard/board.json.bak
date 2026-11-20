@@ -7320,6 +7320,519 @@
    "thumb": "assets/thumbs/li-2026-11-19-10-repos.png",
    "due": "2026-11-19",
    "skipped": {}
+  },
+  {
+   "id": "reel-59",
+   "type": "reel",
+   "title": "59 Gemini 4 Neon vs GPT-6.2 Astra",
+   "made": "2026-11-20",
+   "note": "Fight Card (NEW), news, Puck VO from the Google API, 62 s",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/42bb1064-020a-5637-98ab-fb553910e9d0/r59_final.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/803d6d02-7721-510f-9e2b-4a4a2e6b71b1/r59_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/5b611324-b516-59b9-a6f8-e32c48aa78bb/r59_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Gemini 4 Neon vs GPT-6.2 Astra: Neon is 2.7x cheaper per token, but Astra costs less per task ($4.00 vs $6.44 on the Artificial Analysis test).\n\n4 rounds: brains, price, speed, legal. Final score Astra 2, Neon 1, one tie. Prices from Google and OpenAI, Nov 17 and 18.\n\nSend this to the friend who picks AI models by price per token.\n\n#gemini #openai #chatgpt #ai #aitools"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Gemini 4 Neon vs GPT-6.2 Astra: the cheaper AI costs more #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Neon is $3 per million input tokens, Astra is $8. But Neon used 283M tokens on the Artificial Analysis test and Astra used 66M, so the real bill per task is Astra $4.00, Neon $6.44. Astra also finishes tasks faster (13.8 vs 21.5 min). Neon wins legal and finance.\n\nSend this to the friend who picks AI models by price per token.\n#gemini #openai #ai"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Gemini 4 Neon vs GPT-6.2 Astra in 4 rounds. Neon is 2.7x cheaper per token, Astra is cheaper per task. Send this to the friend who picks AI models by price per token. #gemini #openai #chatgpt #ai"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Google and OpenAI shipped new models one day apart: Gemini 4 Neon (Nov 18) and GPT-6.2 Astra (Nov 17).\n\nNeon costs $3 per million input tokens, Astra $8. Looks like an easy win for Neon. But Neon thinks a lot more: 283 million tokens to finish the Artificial Analysis test vs 66 million for Astra. Real bill per task: Astra $4.00, Neon $6.44.\n\nMy pick: Astra for coding and everyday agent work, Neon for contracts and spreadsheets.\n\nSend this to the friend who picks AI models by price per token."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Gemini 4 Neon vs GPT-6.2 Astra: price per token vs cost per task"
+     },
+     {
+      "label": "Description",
+      "text": "Head to head in 4 rounds: Intelligence Index 62 vs 61, $3 vs $8 per million input tokens, $4.00 vs $6.44 per task, speed and legal work. Which AI model to use for coding, agents, contracts and spreadsheets."
+     }
+    ]
+   },
+   "alt": "White fight-card reel: the OpenAI logo and the Gemini sparkle face off under \"The cheaper AI costs more.\" with a live score at the top, then round cards with gradient bars: Intelligence Index 62 vs 61 with a TIE stamp, $3 vs $8 price tags, token towers 283M vs 66M, real bill $4.00 vs $6.44 per task, speed 110 vs 50 tokens per second and 13.8 vs 21.5 minutes per task, legal 64 vs 59 and finance 65 vs 61, two verdict cards and a \"check the cost per task\" rule card with the final score Astra 2, Neon 1.",
+   "thumb": "assets/thumbs/reel-59.jpg",
+   "duration": 62,
+   "style": "Fight Card",
+   "due": "2026-11-20"
+  },
+  {
+   "id": "reel-60",
+   "type": "reel",
+   "title": "60 Linus Torvalds, just a hobby",
+   "made": "2026-11-20",
+   "note": "Editorial Poster, Puck VO from the Google API, 53 s, real Commons photos credited in the caption",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/a9b108b3-25e5-5a25-9130-54cf1bb474a5/r60_final.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/b1fe19c4-f24c-5cc9-a566-9791a98bafb5/r60_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/8eab5142-76a3-533c-afb1-d8b76df1c402/r60_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Linus Torvalds called Linux \"just a hobby\" in 1991. Today it runs all 500 of the world's top supercomputers, the ISS and every Android phone. Then he wrote Git in about 10 days.\n\nSend this to the friend who says their side project will never be big.\n\nPhotos: Krd (CC BY-SA 3.0), Beraldo Leal (CC BY 2.0), Konstantin Lanzet (CC BY-SA 3.0), NASA (public domain). Tux by Larry Ewing, Git logo by Jason Long (CC BY 3.0).\n\n#linux #linustorvalds #git #opensource #programming"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Linux was \"just a hobby.\" Now it runs the world #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "In 1991 a 21-year-old student named Linus posted that his free OS was \"just a hobby, won't be big and professional.\" Today every TOP500 supercomputer, the ISS and Android run Linux. In 2005 he wrote Git in about 10 days.\n\nSend this to the friend who says their side project will never be big.\n\nPhotos: Wikimedia Commons (CC BY-SA 3.0, CC BY 2.0), NASA (public domain).\n#linux #git #opensource"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Linus Torvalds said Linux was \"just a hobby.\" It now runs every top supercomputer, the ISS and your Android phone. Then he built Git in 10 days. Send this to the friend who says their side project will never be big. #linux #git #opensource #programming"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "August 25, 1991: a 21-year-old student in Helsinki posts that he is making a free operating system. \"Just a hobby, won't be big and professional.\"\n\nHe wanted to call it Freax. The server admin named the folder Linux instead. Today all 500 of the world's top supercomputers run it, so does the ISS and the Android phone in your pocket. In 2005 he wrote Git in about 10 days, and more than 90% of developers use it now.\n\nSend this to the friend who says their side project will never be big."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Linus Torvalds: the \"just a hobby\" that became Linux and Git"
+     },
+     {
+      "label": "Description",
+      "text": "The 1991 Usenet post, the Freax name that never stuck, the TOP500 supercomputers, the ISS, Android, and Git written in about 10 days. Open source history, programming, Linux."
+     }
+    ]
+   },
+   "alt": "Black and white editorial reel: a smiling cutout of Linus Torvalds under \"A hobby that runs the world.\" in a violet to orange gradient, followed by his 1991 comp.os.minix post with \"just a hobby, won't be big and professional\" highlighted, an Intel 386 chip card, an ftp.funet.fi folder list with freax crossed out and linux in gradient, Tux, a 500 supercomputers counter, the ISS photo next to an Android phone card, a BitKeeper card with a NO TOOL stamp, a DAY 1 to DAY 10 counter turning into the Git logo, his \"I name all my projects after myself\" quote, a git dictionary card, a 90%+ developers bar, a framed portrait with a Signed-off-by line, and a full-body cutout.",
+   "thumb": "assets/thumbs/reel-60.jpg",
+   "duration": 53,
+   "style": "Editorial Poster",
+   "due": "2026-11-20"
+  },
+  {
+   "id": "ig-2026-11-20-screen-time",
+   "type": "single",
+   "title": "Single: my screen time, honestly (iOS Screen Time card)",
+   "made": "2026-11-20",
+   "due": "2026-11-20",
+   "note": "Hero UI card (iOS Screen Time panel, grey asides). Real logos: Claude, Codex, GitHub, YouTube. Humor. v2: Terminal swapped for Codex (Shadab, Nov 20).",
+   "format": "image",
+   "style": "White single (SINGLES-STYLE)",
+   "files": {
+    "main": "files/2026-11-20/ig-screen-time.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "My screen time this week, honestly 😅\n⠀\n4h 52m in Claude, watching it think. 2h 10m in Codex, checking Claude's homework. 1h 26m on GitHub, reading code I didn't write.\n⠀\nThe gym app is still on 0m.\n⠀\nWhat's at the top of yours?\n⠀\n#claudecode #codex #aiagents #developerlife #codinghumor"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "My screen time this week, honestly 😅\n\nClaude 4h 52m (watching it think). Codex 2h 10m (checking Claude's homework). Gym app 0m.\n\nWhat's at the top of yours?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "My screen time as an AI developer, honestly (funny)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny, honest iPhone Screen Time for AI builders: hours in Claude watching it think, Codex checking Claude's homework, GitHub reading code you didn't write, YouTube tutorials saved for later, and a gym app on 0 minutes. Coding humor, AI agents, developer life. Save this for your next break."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "White graphic titled my screen time, honestly. A large iPhone-style Screen Time card: daily average 9h 41m, up 38% from last week, with a weekly bar chart. Most used: Claude 4h 52m (watching it think), Codex 2h 10m (checking Claude's homework), GitHub 1h 26m (reading code I didn't write), YouTube 31m (tutorials saved for later), Gym app 0m (downloaded in January). Pickups 214 (is the agent done yet?), first pickup 6:58 AM (same question). Bottom line: productive? technically.",
+   "thumb": "assets/thumbs/ig-2026-11-20-screen-time.png"
+  },
+  {
+   "id": "ig-2026-11-20-ai-wrapped",
+   "type": "single",
+   "title": "Single: my AI wrapped, this year (3 story cards)",
+   "made": "2026-11-20",
+   "due": "2026-11-20",
+   "note": "Wrapped-style story cards fanned on white (new layout). Joke numbers inside an obvious joke. Real Claude logo only. Replaces the prompt-redline single (Shadab, Nov 20: looked the same).",
+   "format": "image",
+   "style": "White single (SINGLES-STYLE)",
+   "files": {
+    "main": "files/2026-11-20/ig-ai-wrapped.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "My AI wrapped, this year 😅\n⠀\nTop model: Claude, 1,284 hours together.\nMost typed prompt: \"no, the other file.\" 612 times.\nAI personality: The 2 AM Shipper.\n⠀\nSee you next year. Same bugs.\n⠀\nWhat would your top prompt be?\n⠀\n#claudeai #aiwrapped #developerlife #codinghumor #aitools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "My AI wrapped, this year 😅\n\nMost typed prompt: \"no, the other file.\" 612 times.\n\nWhat would yours say?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "My AI Wrapped: a funny year in review for AI developers"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny AI year in review for developers who code with AI: top model Claude, most typed prompt \"no, the other file\", and the 2 AM Shipper personality with a peak hour of 2:13 AM. Coding humor, Claude, AI tools, developer life. Save this for your year-end recap."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "White graphic titled my AI wrapped, this year, with three tilted story cards. Navy card: your top model, the Claude logo, Claude, #2 Codex, #3 GitHub, 1,284 hours together, more than any human this year. Lime card: your most typed prompt, \"no, the other file.\", runner-ups make it work, undo that, why?, 612 times and counting. Pink card: your AI personality, The 2 AM Shipper, a bar chart peaking at 2 AM, top 1% of people who type continue, peak hour 2:13 AM. Captions: the real relationship, every single day, accurate sadly. Bottom line: see you next year, same bugs.",
+   "thumb": "assets/thumbs/ig-2026-11-20-ai-wrapped.png"
+  },
+  {
+   "id": "ig-2026-11-20-carousel-30-things",
+   "type": "carousel",
+   "title": "Carousel (MP4 + still): 30 things to install in Claude Code (8 slides, Comment AGENT)",
+   "made": "2026-11-20",
+   "due": "2026-11-20",
+   "note": "Rebuilt a 3rd time in Shadab's own look (white, Inter, violet to magenta to orange on one phrase, Orbit Dial cover with a full clock-hand turn, real GitHub avatars from mission 100a). Slide 8 = comment trigger AGENT (new standing rule: every carousel ends with a comment trigger; they follow, Shadab DMs). Gift + DM versions: instagram/carousels/2026-11-20-30-things/AGENT.txt. Stars from GitHub Nov 20 (4,586,522). Rejected earlier today: red flags (UI cards), Claude is one dev (slop hook, letter tiles), the reference copy (grid paper + blue highlighter).",
+   "files": {
+    "main": "files/2026-11-20/carousel-30-things/s01.png",
+    "slides": "files/2026-11-20/carousel-30-things/",
+    "mp4": "files/2026-11-20/carousel-30-things/mp4/",
+    "linkedin_pdf": "files/2026-11-20/carousel-30-things/30-things-to-install-in-claude.pdf"
+   },
+   "slides": [
+    "files/2026-11-20/carousel-30-things/s01.png",
+    "files/2026-11-20/carousel-30-things/s02.png",
+    "files/2026-11-20/carousel-30-things/s03.png",
+    "files/2026-11-20/carousel-30-things/s04.png",
+    "files/2026-11-20/carousel-30-things/s05.png",
+    "files/2026-11-20/carousel-30-things/s06.png",
+    "files/2026-11-20/carousel-30-things/s07.png",
+    "files/2026-11-20/carousel-30-things/s08.png"
+   ],
+   "mp4": [
+    "files/2026-11-20/carousel-30-things/mp4/s01.mp4",
+    "files/2026-11-20/carousel-30-things/mp4/s02.mp4",
+    "files/2026-11-20/carousel-30-things/mp4/s03.mp4",
+    "files/2026-11-20/carousel-30-things/mp4/s04.mp4",
+    "files/2026-11-20/carousel-30-things/mp4/s05.mp4",
+    "files/2026-11-20/carousel-30-things/mp4/s06.mp4",
+    "files/2026-11-20/carousel-30-things/mp4/s07.mp4",
+    "files/2026-11-20/carousel-30-things/mp4/s08.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-20-carousel-30-things.png",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready",
+    "linkedin": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "30 things to install in Claude Code, all free, sorted into 5 teams by the job they do.\n⠀\nBuild: Matt Pocock Skills, Superpowers, Ponytail, Agency Agents, gstack, Addy Osmani Skills\nDesign: UI UX Pro Max, Taste, Impeccable, Open Design, Archify, Hallmark\nResearch: REA, Firecrawl, Graphify, Browser Use, Agent Reach, Understand Anything\nContent: Skills by Anthropic, HyperFrames, OpenMontage, PPT Master, Marketing Skills, Obsidian Skills\nOffice: ECC, Karpathy Skills, Caveman, Claude-Mem, RTK, CodeGraph\n⠀\nTogether they have over 4.5 million GitHub stars. Don't install all 30: slide 7 has the 5 I'd start with.\n⠀\nComment AGENT and I'll DM you all 30 links. Follow me first so the DM reaches you.\n⠀\n#claudecode #claudeai #aitools #github #vibecoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "30 things to install in Claude Code, all free. Comment AGENT for all 30 links. #claudecode #claudeai #aitools #github #vibecoding"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "30 things to install in Claude Code (free add-ons, sorted into 5 teams)"
+     },
+     {
+      "label": "Pin description",
+      "text": "The 30 most-starred free add-ons and skills for Claude Code: build (Superpowers, gstack, Matt Pocock Skills), design (Impeccable, Taste, UI UX Pro Max), research (Firecrawl, Browser Use, Graphify), content (Skills by Anthropic, HyperFrames) and memory (Caveman, Claude-Mem, CodeGraph). Plus the 5 to install first."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "linkedin": [
+     {
+      "label": "Post (pick 1 hook for line 1)",
+      "text": "HOOK (pick one):\n30 things to install in Claude Code. All free.\n30 free Claude Code add-ons, sorted by the job they do.\nThe 30 most-starred Claude add-ons, sorted into 5 teams.\n30 things to install in Claude. Start with these 5.\n4.5 million GitHub stars. 30 add-ons. One Claude setup.\n⠀\nI sorted the most-starred free add-ons for Claude Code into the 5 jobs every app needs. Together they have over 4.5 million GitHub stars.\n⠀\nThink of it as hiring, not installing. Each one does one job well.\n⠀\nThe build team plans it, then ships it.\nMatt Pocock Skills, Superpowers, Ponytail, Agency Agents, gstack, Addy Osmani Skills.\n⠀\nThe design team makes it look good.\nUI UX Pro Max, Taste, Impeccable, Open Design, Archify, Hallmark.\n⠀\nThe research team finds the answers.\nREA, Firecrawl, Graphify, Browser Use, Agent Reach, Understand Anything.\n⠀\nThe content team makes real files.\nSkills by Anthropic, HyperFrames, OpenMontage, PPT Master, Marketing Skills, Obsidian Skills.\n⠀\nThe office team keeps Claude sharp.\nECC, Karpathy Skills, Caveman, Claude-Mem, RTK, CodeGraph.\n⠀\nThe honest part: don't install all 30. Most add-ons just sit there once they're in, and every extra skill is one more thing Claude reads before it starts.\n⠀\nIf I started from zero, I'd install 5:\n→ Superpowers, so it plans before it codes\n→ Impeccable, so it stops looking like AI\n→ Firecrawl, so it can read any website\n→ Skills by Anthropic, for real Office files\n→ Caveman, so your limit lasts longer\n⠀\nThen add one more only when you feel the gap.\n⠀\nComment AGENT and I'll send you all 30 links. Follow me first so the message reaches you."
+     },
+     {
+      "label": "C1 links",
+      "text": "Comment AGENT and I'll send you all 30 links, sorted by team, plus the 5 I'd install first. Follow me first so the message doesn't land in requests."
+     },
+     {
+      "label": "C2 repost ask",
+      "text": "Know someone setting up Claude Code this week? Repost this so they skip the 25 add-ons they don't need."
+     }
+    ]
+   },
+   "alt": "8-slide white carousel titled 30 things to install in Claude Code. Cover: an orbit dial, a clock hand sweeps a full turn around the Claude logo while 30 real GitHub avatars light up on the orbit, 30/30 add-ons installed. Slides 2 to 6, one team each with 6 add-ons, their job and GitHub stars: The build team: Matt Pocock Skills (328k), Superpowers (322k), Ponytail (194k), Agency Agents (169k), gstack (142k), Addy Osmani Skills (119k); The design team: UI UX Pro Max (151k), Taste (118k), Impeccable (113k), Open Design (108k), Archify (98k), Hallmark (58k); The research team: REA (470k), Firecrawl (204k), Graphify (150k), Browser Use (121k), Agent Reach (113k), Understand Anything (93k); The content team: Skills by Anthropic (197k), HyperFrames (87k), OpenMontage (81k), PPT Master (78k), Marketing Skills (61k), Obsidian Skills (53k); The office team: ECC (307k), Karpathy Skills (234k), Caveman (121k), Claude-Mem (118k), RTK (87k), CodeGraph (78k). Slide 7: don't install all 30, the starter five: Superpowers, Impeccable, Firecrawl, Skills by Anthropic, Caveman. Slide 8: Comment AGENT, a comment box types AGENT, I'll DM you all 30 add-ons in one list, the link to every repo, the 5 I'd install first. Follow @shadabdoai first.",
+   "trigger": {
+    "word": "AGENT",
+    "gives": "all 30 Claude Code add-ons with links, sorted by team, plus the 5 to install first",
+    "file": "instagram/carousels/2026-11-20-30-things/AGENT.txt"
+   }
+  },
+  {
+   "id": "reel-61",
+   "type": "reel",
+   "title": "61 The 8 authors of Attention Is All You Need",
+   "made": "2026-11-20",
+   "note": "Paper Trail (NEW), real arXiv page as the set, Puck VO from the Google API, 60 s",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/4e39e651-cbaf-595f-9710-7829584f9f32/r61_final.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/0c87053c-ade5-5a86-9748-105f1326cab4/r61_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/91c6d7eb-3f7d-525a-a63d-4ffabf373d5a/r61_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Attention Is All You Need: the 2017 Google paper behind the Transformer, the T in ChatGPT. All 8 authors left Google, then built Cohere, Character.AI, Sakana AI, Essential AI, Inceptive and NEAR, and one joined OpenAI.\n\nSend this to the friend who thinks the big company always wins.\n\nSource: arXiv 1706.03762 (Vaswani et al., 2017).\n\n#transformer #chatgpt #aihistory #google #openai"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "8 Google researchers invented the T in ChatGPT. All 8 left. #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "In 2017 eight people at Google published \"Attention Is All You Need\" and introduced the Transformer. The footnote says the listing order is random. Then all eight left Google: Cohere, Character.AI, Essential AI, Sakana AI, Inceptive, NEAR and OpenAI. In 2024 Google paid about $2.7 billion to bring Noam Shazeer back. In 2026 he left again, for OpenAI.\n\nSend this to the friend who thinks the big company always wins.\n\nSource: arXiv 1706.03762.\n#transformer #chatgpt #aihistory"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "The Transformer paper had 8 authors at Google. All 8 left and built Cohere, Character.AI, Sakana AI, Essential AI, Inceptive and NEAR. Google wrote the paper, everyone else built the companies. Send this to the friend who thinks the big company always wins. #transformer #chatgpt #aihistory #google"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "In 2017, eight people at Google published one paper: \"Attention Is All You Need.\" It introduced the Transformer, the T in ChatGPT, and it sits inside Gemini, Claude and almost every AI you use today.\n\nThen all eight left Google. Aidan Gomez started Cohere. Noam Shazeer co-founded Character.AI. Ashish Vaswani and Niki Parmar started Essential AI. Llion Jones built Sakana AI in Tokyo. Jakob Uszkoreit went into biology with Inceptive. Illia Polosukhin built NEAR. Lukasz Kaiser joined OpenAI.\n\nIn 2024 Google paid about $2.7 billion to bring Noam back. In 2026 he left again, for OpenAI.\n\nSend this to the friend who thinks the big company always wins."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Attention Is All You Need: where the 8 Transformer authors went"
+     },
+     {
+      "label": "Description",
+      "text": "The 2017 Google paper that created the Transformer behind ChatGPT, Gemini and Claude, and the companies its 8 authors built after leaving: Cohere, Character.AI, Sakana AI, Essential AI, Inceptive, NEAR, OpenAI. AI history."
+     }
+    ]
+   },
+   "alt": "Warm paper-textured reel built on the real first page of the arXiv paper \"Attention Is All You Need\": the camera moves over the title with a violet to orange highlighter, a note card about the Beatles song, the Figure 1 Transformer diagram with a scan line, a ChatGPT card with the T boxed in gradient next to Gemini and Claude logos, the \"listing order is random\" footnote highlighted, eight author cards that flip one by one to Cohere, Character.AI, Essential AI, Sakana AI, Inceptive, NEAR and OpenAI with a \"LEFT GOOGLE\" counter, a $2.7B deal card, a \"LEFT AGAIN\" stamp and a wall of the companies they built.",
+   "thumb": "assets/thumbs/reel-61.jpg",
+   "duration": 60,
+   "style": "Paper Trail",
+   "due": "2026-11-21"
+  },
+  {
+   "id": "reel-62",
+   "type": "reel",
+   "title": "62 Claude Code subagents, 5 ways",
+   "made": "2026-11-20",
+   "note": "Kinetic List, Tool Breakdown, real Claude Code docs crops, Puck VO from the Google API, 48 s",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/739981a4-a5f1-5b49-b86c-edfe3c0daa93/r62_subagents_final.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/9397c4ad-302e-542b-8011-7e2c25dffa4a/r62_cover_v2.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/fc464a42-f1ab-5caa-ab7c-24a3abc0c2ea/r62_pin_v2.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Code subagents: 5 ways to stop flooding your main chat. Own context window, one Markdown file in .claude/agents, read-only tools (Read, Grep, Glob), model: haiku for cheap jobs, and isolation: worktree for safe edits.\n\nSend this to the friend whose Claude chat is one giant scroll.\n\nSource: Claude Code docs, \"Create custom subagents.\"\n\n#claudecode #claude #aicoding #aiagents #developer"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Claude Code subagents: 5 ways to keep your chat clean #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Claude Code subagents run in their own context window and hand back only the summary. Five ways to use them: own context, one Markdown file in .claude/agents with a name, description and tools, read-only tools (Read, Grep, Glob), model: haiku for boring jobs like searching your codebase, and isolation: worktree so it works on its own copy of your repo. Bonus: keep the description short and clear, Claude uses it to decide when to delegate.\n\nSend this to the friend whose Claude chat is one giant scroll.\n\nSource: Claude Code docs, Create custom subagents.\n#claudecode #claude #aicoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Claude Code subagents, 5 ways: own context window, a Markdown file in .claude/agents, read-only tools, model: haiku, isolation: worktree. Bonus: the description decides when Claude calls it. Send this to the friend whose Claude chat is one giant scroll. #claudecode #claude #aicoding #aiagents"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Your Claude Code chat gets messy as it fills up. Subagents fix that. Five ways to use them:\n\n1. Every subagent gets its own context window. It reads the logs and files and hands back only the summary.\n2. A subagent is just a Markdown file in .claude/agents, with a name, a description and the tools it can use.\n3. Lock it down: give a reviewer only Read, Grep and Glob. It can look at everything and change nothing.\n4. Set model: haiku for boring jobs like searching your codebase.\n5. Add isolation: worktree and it works on its own copy of your repo.\n\nKeep the description short and clear. That's how Claude decides when to call it.\n\nSend this to the friend whose Claude chat is one giant scroll."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Code subagents: 5 ways to use them (with the YAML)"
+     },
+     {
+      "label": "Description",
+      "text": "How Claude Code subagents work: own context window, a Markdown file in .claude/agents, read-only tools Read, Grep and Glob, model haiku to save money, isolation worktree for safe edits, and why the description matters. AI coding tips for developers."
+     }
+    ]
+   },
+   "alt": "White dot-grid reel with a 5-part progress bar, a big gradient #1 to #5 counter and a spinning Claude logo in the corner. It opens on a Claude Code chat scrolling out of control with a context bar filling to 96% under \"Stop flooding your main chat.\" and a SUBAGENTS stamp. Then: a main chat card staying at 12% while an Explore subagent card fills up with file chips and sends back a gradient summary pill; a code-reviewer.md file typing its YAML (name, description, tools, model: haiku, isolation: worktree); tool chips with Read, Grep and Glob lit and Write, Edit and Bash struck out under a padlock and a READ ONLY stamp; a model picker sliding to haiku; two folder cards showing edits only in the worktree copy; and real Claude Code docs lines highlighted in violet to orange.",
+   "thumb": "assets/thumbs/reel-62.jpg",
+   "duration": 48,
+   "style": "Kinetic List",
+   "due": "2026-11-21"
+  },
+  {
+   "id": "reel-63",
+   "type": "reel",
+   "title": "63 Room 731: Hinton's $44M auction",
+   "made": "2026-11-20",
+   "note": "Paper Halftone (PIL port), dark radar auction room, real Commons photos + NIPS 2012 paper, Puck VO from the Google API, 50 s",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/6d935e58-6841-5bfe-98ab-c967e6bddc12/r63_room731_final.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/d47721b7-b2f8-5690-a26c-784fe66d6985/r63_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/4b8a0a88-ca07-5dbb-bc7f-7b8f812dc1f7/r63_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Geoffrey Hinton auction, 2012: Hinton, Alex Krizhevsky and Ilya Sutskever sold their 3-person startup DNNresearch from Room 731 at Harrah's, Lake Tahoe. Baidu, Google, Microsoft and DeepMind bid by Gmail. Google won at $44 million. Ilya went on to co-found OpenAI, and Hinton won the 2024 Nobel Prize in Physics.\n\nSend this to the friend who says one paper can't change anything.\n\nPhotos: Eviatar Bach (CC BY-SA 3.0), Arthur Petron (CC BY-SA 4.0), Dietmar Rabich (CC BY-SA 4.0). Paper: Krizhevsky, Sutskever, Hinton, NIPS 2012. Story: Cade Metz, Genius Makers.\n\n#geoffreyhinton #aihistory #openai #deeplearning #google"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Google paid $44M for 3 people in a hotel room #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "December 2012, Room 731 at Harrah's in Lake Tahoe. Geoffrey Hinton and his students Alex Krizhevsky and Ilya Sutskever auctioned DNNresearch, a company with no product and one nine-page paper. Baidu opened at $12 million, then Google, Microsoft and DeepMind joined. Bids came in by Gmail. At $44 million Hinton stopped the auction and picked Google. Ilya later co-founded OpenAI, Hinton quit Google in 2023 to speak about AI risks, and won the 2024 Nobel Prize in Physics.\n\nSend this to the friend who says one paper can't change anything.\n\nPhotos: Wikimedia Commons (CC BY-SA 3.0 / 4.0). Source: Cade Metz, Genius Makers (Wired, 2021).\n#geoffreyhinton #aihistory #openai"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "3 people, 0 products, 1 paper. In 2012 Geoffrey Hinton auctioned his startup from a Lake Tahoe hotel room, bids by Gmail, and Google won at $44 million. Send this to the friend who says one paper can't change anything. #geoffreyhinton #aihistory #openai #deeplearning"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "December 2012, Room 731 at Harrah's in Lake Tahoe. Three people put themselves up for auction: Geoffrey Hinton and his two students, Alex Krizhevsky and Ilya Sutskever.\n\nTheir company had no product. Just one nine-page paper that taught computers to see. Baidu opened at $12 million. Google, Microsoft and DeepMind joined in, and the bids arrived by Gmail. Hinton read them on a laptop sitting on an upside-down trash can, so he could type standing up.\n\nDeepMind dropped out. Then Microsoft. At $44 million, close to midnight, Hinton stopped the auction and picked Google.\n\nThree years later Ilya co-founded OpenAI. In 2023 Hinton quit Google to speak freely about AI's risks. In 2024 he won the Nobel Prize in Physics.\n\nSend this to the friend who says one paper can't change anything."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "The $44M hotel room auction that started the AI race (Geoffrey Hinton, 2012)"
+     },
+     {
+      "label": "Description",
+      "text": "How Geoffrey Hinton, Alex Krizhevsky and Ilya Sutskever auctioned DNNresearch from Room 731 in Lake Tahoe: Baidu, Google, Microsoft and DeepMind bidding by Gmail, Google winning at $44 million, then OpenAI and a Nobel Prize. AI history, deep learning."
+     }
+    ]
+   },
+   "alt": "Museum-dossier reel on warm grey paper with technical guide lines: a halftone photo of Harrah's Lake Tahoe in an octagon frame under \"$44M for 3 people.\" with \"$44M\" in a violet to orange gradient, a ROOM 731 key tag, a halftone octagon portrait of Geoffrey Hinton with a LOT 1 stamp, the real author line of the 2012 ImageNet paper with Krizhevsky, Sutskever and Hinton highlighted, a DNNresearch file card showing 3 employees and 0 products, the paper's first page with a 9 PAGES stamp, then a dark room with a radar beam sweeping around a glowing HIGH BID disc counting from $12M to $44M as Baidu, Google, Microsoft and DeepMind logos join, chalk X marks for dropouts, a chalk drawing of a laptop on an upside-down trash can, a chalk clock near midnight and a SOLD stamp on Google, then a dashed-line diagram to an OpenAI octagon, a QUIT stamp on Google, and a flip to a 2024 Nobel portrait with a NOBEL PRIZE IN PHYSICS ribbon.",
+   "thumb": "assets/thumbs/reel-63.jpg",
+   "duration": 50,
+   "style": "Paper Halftone",
+   "due": "2026-11-21"
   }
  ],
  "labels": {
