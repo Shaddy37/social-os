@@ -1,0 +1,23 @@
+MISSION 100b RUN, 2026-11-20 05:21 UTC
+zip 6463849 bytes
+unzipped
+OK facebook/library/posts/2026-11-20-compacting-panic/card.png 1285558 bytes
+OK facebook/library/posts/2026-11-20-thirty-skills/card.png 1085227 bytes
+OK facebook/library/posts/2026-11-20-compacting-panic/v1.txt 99 bytes
+OK facebook/library/posts/2026-11-20-thirty-skills/v3.txt 91 bytes
+OK x/X-posts-2026-11-20.txt 1908 bytes
+OK setup/missions/100b/fb-spec.json 1492 bytes
+OK setup/missions/100b/x100b.json 1843 bytes
+OK setup/missions/100b/apply100b.cjs 2089 bytes
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fb-2026-11-20-compacting-panic (facebook_group) 3 caption blocks
+ADDED fb-2026-11-20-thirty-skills (facebook_group) 3 caption blocks
+board pieces now 130
+FINAL x tab ig-2026-11-20-carousel-30-things | blocks 4 | tabs instagram,tiktok,pinterest,linkedin,x
+FINAL x tab ig-2026-11-20-screen-time | blocks 3 | tabs instagram,facebook,pinterest,x
+FINAL x tab ig-2026-11-20-ai-wrapped | blocks 3 | tabs instagram,facebook,pinterest,x
+FINAL fb USED rows 2 | MEMES lines 2
+FINAL fb-2026-11-20-compacting-panic on board: yes | tabs facebook_group | file true
+FINAL fb-2026-11-20-thirty-skills on board: yes | tabs facebook_group | file true
+COMMITTED
