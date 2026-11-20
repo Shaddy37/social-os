@@ -129,3 +129,4 @@ rv66 · 2026-11-20 · reels 61 (Paper Trail) + 62 (Kinetic List) + 63 (Paper Hal
 rv68 · 2026-11-20 · reels 64 + 65 (Comment Magnet) on the board, due Sun Nov 22
 rv69 · 2026-11-20 · reels 66 + 67 (Comment Magnet) on the board, due Mon Nov 23
 rv70 · 2026-11-20 · VO r68
+rv71 · 2026-11-20 · reel 68 (10 worlds) on the board, due Tue Nov 24

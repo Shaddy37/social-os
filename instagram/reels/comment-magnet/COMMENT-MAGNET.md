@@ -31,3 +31,11 @@ Title + "Plain [x] / Pro [x]" toggle row. Each example: 1.25 s plain version, th
 ## Engine
 engine/styles.py (10 rocket styles), engine/repos.py (repo cards + demos), engine/cm2.py (list_reel(cfg) for any list), engine/cm.py (base kit + Toggle Flip).
 Next ideas: 10 famous art movements (Bauhaus, Art Deco, Ukiyo-e, Memphis...), 8 GitHub repos for AI video, 10 shader looks, 6 Claude skills worth installing.
+
+## Comment Magnet VO (added Nov 20, reel 68)
+Voiced version of Comment Magnet. Puck house voice, one line per style: "[Name]. [one short feel line]".
+Beats: hook pill (not the voice, e.g. "Wait for number 8."), list + live phone teaser, phone zooms to full screen,
+10 full-screen worlds with circle wipes from the moving subject, style-named title + n/10 pill + caption pill per world,
+outro: prompt types, subject swaps, code writes, Follow button flips, comment KEYWORD, DM with a prompt folder, live grid of all worlds.
+Rules: one continuous subject through every world, universal styles (never our own reels), real freebie ready before posting.
+Engine: instagram/reels/comment-magnet/engines/r68 (worlds.py renders each world full screen).

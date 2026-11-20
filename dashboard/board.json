@@ -8226,6 +8226,67 @@
    "duration": 20,
    "style": "Comment Magnet",
    "due": "2026-11-23"
+  },
+  {
+   "id": "reel-68",
+   "type": "reel",
+   "title": "68 10 worlds, one paper plane (VO, comment WORLDS)",
+   "made": "2026-11-20",
+   "note": "Comment Magnet VO: Puck voice, keyword WORLDS, DM freebies/WORLDS-10-PROMPTS.md after they follow",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/3f038bce-a7da-5127-9024-e67e2ed57b63/r68_10_worlds_WORLDS.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/304ecb5b-6d9a-5541-a452-335eb9764829/r68_cover_v2.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/acbd7de6-4435-5ca9-99b1-be89f811120a/r68_pin_v2.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "10 animation styles for AI reels: chalkboard, neon sign, stained glass, origami, Game Boy, risograph, toy bricks, thermal camera, cross-stitch and pencil sketch. One paper plane flies through all ten.\n⠀\nEach world is one prompt. Paste it into Claude or ChatGPT, swap in your own subject, and it writes the HTML canvas animation for you.\n⠀\nFollow me first, then comment WORLDS and I'll DM you all 10 prompts.\n⠀\n#aianimation #claudeai #motiondesign #aitools #reelstips"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title + description",
+      "text": "TITLE: 10 AI Animation Styles in 45 Seconds (One Paper Plane, Ten Worlds) #shorts\nDESCRIPTION: Chalkboard, neon sign, stained glass, origami, Game Boy, risograph, toy bricks, thermal camera, cross-stitch and pencil sketch. Each style is one prompt: paste it into Claude or ChatGPT, swap in your subject, and it builds the animation in HTML canvas. Subscribe and comment WORLDS for all 10 prompts. #aianimation #claudeai #motiondesign"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "10 animation styles your feed hasn't seen yet, one paper plane, ten worlds. Follow, then comment WORLDS and I'll send you all 10 prompts. #aianimation #claudeai #motiondesign #aitools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "One paper plane, ten animation worlds: chalkboard, neon sign, stained glass, origami, Game Boy, risograph, toy bricks, thermal camera, cross-stitch and pencil sketch. Every style is a single AI prompt you can reuse with your own subject. Follow me, then comment WORLDS and I'll send you all 10 prompts."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "10 AI Animation Styles: One Paper Plane, Ten Worlds"
+     },
+     {
+      "label": "Description",
+      "text": "Chalkboard, neon sign, stained glass, origami, Game Boy, risograph, toy bricks, thermal camera, cross-stitch and pencil sketch animation styles, each made from one AI prompt for HTML canvas. Save for your next reel idea. Follow @shadabdoai on Instagram and comment WORLDS for the prompts."
+     }
+    ]
+   },
+   "alt": "Voiceover reel. A white dotted intro shows a big gradient 10 next to the words animation styles, a pill reading Wait for number 8, a numbered list of ten styles and a phone card that flips through tiny previews. The phone zooms to full screen and a paper plane flies through ten worlds, each opening with a circle wipe from the plane: a green chalkboard with chalk clouds, a brick wall with pink and cyan neon tubes, a stained glass window with a gold sun, folded paper mountains, a four shade green Game Boy screen, a pink and blue risograph print, a plane built from toy bricks over brick towers, a purple and orange thermal camera view with a temperature reading, a cross-stitch fabric scene and a pencil sketch on paper. Each world shows its name in that style, a 1 to 10 progress counter and a short caption. The outro types a prompt, swaps the subject, writes code, shows a Follow button, a comment reading WORLDS and a DM with a prompt folder, then a live grid of all ten worlds.",
+   "thumb": "assets/thumbs/reel-68.jpg",
+   "duration": 47,
+   "style": "Comment Magnet VO",
+   "due": "2026-11-24"
   }
  ],
  "labels": {

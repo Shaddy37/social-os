@@ -73,3 +73,6 @@ Same Paper Halftone language rebuilt in Python so it renders without a browser: 
 
 ## Comment Magnet (NEW, Nov 20, r64 + r65)
 No-voice keyword reels that play on mute: the reel shows universal, famous results (styles, tools, repos), the only way to get them is "Follow + comment [KEYWORD]", Shadab DMs the freebie. Formats: Style Index (numbered list + phone card) and Toggle Flip. Light grey dot grid, one phone card, gradient on the number, bar and keyword. Guide: instagram/reels/comment-magnet/COMMENT-MAGNET.md. Freebies: comment-magnet/freebies/.
+
+## Comment Magnet VO (Nov 20, r68)
+Voiced Comment Magnet: one subject flies through 10 full-screen universal styles, circle wipes, prompt + follow + comment + DM outro. Guide: comment-magnet/COMMENT-MAGNET.md
