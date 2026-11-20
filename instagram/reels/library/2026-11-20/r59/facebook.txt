@@ -1,0 +1,7 @@
+Google and OpenAI shipped new models one day apart: Gemini 4 Neon (Nov 18) and GPT-6.2 Astra (Nov 17).
+
+Neon costs $3 per million input tokens, Astra $8. Looks like an easy win for Neon. But Neon thinks a lot more: 283 million tokens to finish the Artificial Analysis test vs 66 million for Astra. Real bill per task: Astra $4.00, Neon $6.44.
+
+My pick: Astra for coding and everyday agent work, Neon for contracts and spreadsheets.
+
+Send this to the friend who picks AI models by price per token.

@@ -7320,6 +7320,136 @@
    "thumb": "assets/thumbs/li-2026-11-19-10-repos.png",
    "due": "2026-11-19",
    "skipped": {}
+  },
+  {
+   "id": "reel-59",
+   "type": "reel",
+   "title": "59 Gemini 4 Neon vs GPT-6.2 Astra",
+   "made": "2026-11-20",
+   "note": "Fight Card (NEW), news, Puck VO from the Google API, 62 s",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/42bb1064-020a-5637-98ab-fb553910e9d0/r59_final.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/803d6d02-7721-510f-9e2b-4a4a2e6b71b1/r59_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/5b611324-b516-59b9-a6f8-e32c48aa78bb/r59_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Gemini 4 Neon vs GPT-6.2 Astra: Neon is 2.7x cheaper per token, but Astra costs less per task ($4.00 vs $6.44 on the Artificial Analysis test).\n\n4 rounds: brains, price, speed, legal. Final score Astra 2, Neon 1, one tie. Prices from Google and OpenAI, Nov 17 and 18.\n\nSend this to the friend who picks AI models by price per token.\n\n#gemini #openai #chatgpt #ai #aitools"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Gemini 4 Neon vs GPT-6.2 Astra: the cheaper AI costs more #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Neon is $3 per million input tokens, Astra is $8. But Neon used 283M tokens on the Artificial Analysis test and Astra used 66M, so the real bill per task is Astra $4.00, Neon $6.44. Astra also finishes tasks faster (13.8 vs 21.5 min). Neon wins legal and finance.\n\nSend this to the friend who picks AI models by price per token.\n#gemini #openai #ai"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Gemini 4 Neon vs GPT-6.2 Astra in 4 rounds. Neon is 2.7x cheaper per token, Astra is cheaper per task. Send this to the friend who picks AI models by price per token. #gemini #openai #chatgpt #ai"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Google and OpenAI shipped new models one day apart: Gemini 4 Neon (Nov 18) and GPT-6.2 Astra (Nov 17).\n\nNeon costs $3 per million input tokens, Astra $8. Looks like an easy win for Neon. But Neon thinks a lot more: 283 million tokens to finish the Artificial Analysis test vs 66 million for Astra. Real bill per task: Astra $4.00, Neon $6.44.\n\nMy pick: Astra for coding and everyday agent work, Neon for contracts and spreadsheets.\n\nSend this to the friend who picks AI models by price per token."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Gemini 4 Neon vs GPT-6.2 Astra: price per token vs cost per task"
+     },
+     {
+      "label": "Description",
+      "text": "Head to head in 4 rounds: Intelligence Index 62 vs 61, $3 vs $8 per million input tokens, $4.00 vs $6.44 per task, speed and legal work. Which AI model to use for coding, agents, contracts and spreadsheets."
+     }
+    ]
+   },
+   "alt": "White fight-card reel: the OpenAI logo and the Gemini sparkle face off under \"The cheaper AI costs more.\" with a live score at the top, then round cards with gradient bars: Intelligence Index 62 vs 61 with a TIE stamp, $3 vs $8 price tags, token towers 283M vs 66M, real bill $4.00 vs $6.44 per task, speed 110 vs 50 tokens per second and 13.8 vs 21.5 minutes per task, legal 64 vs 59 and finance 65 vs 61, two verdict cards and a \"check the cost per task\" rule card with the final score Astra 2, Neon 1.",
+   "thumb": "assets/thumbs/reel-59.jpg",
+   "duration": 62,
+   "style": "Fight Card",
+   "due": "2026-11-20"
+  },
+  {
+   "id": "reel-60",
+   "type": "reel",
+   "title": "60 Linus Torvalds, just a hobby",
+   "made": "2026-11-20",
+   "note": "Editorial Poster, Puck VO from the Google API, 53 s, real Commons photos credited in the caption",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/a9b108b3-25e5-5a25-9130-54cf1bb474a5/r60_final.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/b1fe19c4-f24c-5cc9-a566-9791a98bafb5/r60_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/8eab5142-76a3-533c-afb1-d8b76df1c402/r60_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Linus Torvalds called Linux \"just a hobby\" in 1991. Today it runs all 500 of the world's top supercomputers, the ISS and every Android phone. Then he wrote Git in about 10 days.\n\nSend this to the friend who says their side project will never be big.\n\nPhotos: Krd (CC BY-SA 3.0), Beraldo Leal (CC BY 2.0), Konstantin Lanzet (CC BY-SA 3.0), NASA (public domain). Tux by Larry Ewing, Git logo by Jason Long (CC BY 3.0).\n\n#linux #linustorvalds #git #opensource #programming"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Linux was \"just a hobby.\" Now it runs the world #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "In 1991 a 21-year-old student named Linus posted that his free OS was \"just a hobby, won't be big and professional.\" Today every TOP500 supercomputer, the ISS and Android run Linux. In 2005 he wrote Git in about 10 days.\n\nSend this to the friend who says their side project will never be big.\n\nPhotos: Wikimedia Commons (CC BY-SA 3.0, CC BY 2.0), NASA (public domain).\n#linux #git #opensource"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Linus Torvalds said Linux was \"just a hobby.\" It now runs every top supercomputer, the ISS and your Android phone. Then he built Git in 10 days. Send this to the friend who says their side project will never be big. #linux #git #opensource #programming"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "August 25, 1991: a 21-year-old student in Helsinki posts that he is making a free operating system. \"Just a hobby, won't be big and professional.\"\n\nHe wanted to call it Freax. The server admin named the folder Linux instead. Today all 500 of the world's top supercomputers run it, so does the ISS and the Android phone in your pocket. In 2005 he wrote Git in about 10 days, and more than 90% of developers use it now.\n\nSend this to the friend who says their side project will never be big."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Linus Torvalds: the \"just a hobby\" that became Linux and Git"
+     },
+     {
+      "label": "Description",
+      "text": "The 1991 Usenet post, the Freax name that never stuck, the TOP500 supercomputers, the ISS, Android, and Git written in about 10 days. Open source history, programming, Linux."
+     }
+    ]
+   },
+   "alt": "Black and white editorial reel: a smiling cutout of Linus Torvalds under \"A hobby that runs the world.\" in a violet to orange gradient, followed by his 1991 comp.os.minix post with \"just a hobby, won't be big and professional\" highlighted, an Intel 386 chip card, an ftp.funet.fi folder list with freax crossed out and linux in gradient, Tux, a 500 supercomputers counter, the ISS photo next to an Android phone card, a BitKeeper card with a NO TOOL stamp, a DAY 1 to DAY 10 counter turning into the Git logo, his \"I name all my projects after myself\" quote, a git dictionary card, a 90%+ developers bar, a framed portrait with a Signed-off-by line, and a full-body cutout.",
+   "thumb": "assets/thumbs/reel-60.jpg",
+   "duration": 53,
+   "style": "Editorial Poster",
+   "due": "2026-11-20"
   }
  ],
  "labels": {
