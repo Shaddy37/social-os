@@ -118,3 +118,4 @@ rv66 · 2026-11-19 · reels 59-60 on the board (59 due Thu Nov 19, 60 due Fri No
 97 · 2026-11-19 · Nov 19 carousel pick-a-model + 3 X posts
 98 · 2026-11-19 · LinkedIn Nov 19: 10 GitHub repos for Claude motion graphics (animated GIF+MP4+still) + 5 hooks + repurposes
 99 · 2026-11-19 · repaired board.json after ticks merge
+rv62 · 2026-11-20 · VO r59 + r60, r59 logos
