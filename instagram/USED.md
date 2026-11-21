@@ -227,3 +227,4 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 71 | 2026-11-26 | Claude Code output styles (5 ways it can talk to you) | Kinetic (r47 engine) | CTA: Send this to the friend who wants Claude to just get to the point. |
 | 72 | 2026-11-26 | Claude Code permissions (allow, ask, deny) | Kinetic (r47 engine) | CTA: Save this before you click Yes again. |
 | 73 | 2026-11-27 | Claude Code GitHub Actions (tag @claude, get a PR) | Kinetic (r47 engine) | CTA: Send this to the teammate who leaves issues open for weeks. |
+| 2026-11-21 | ai-roadmap-7-days | LinkedIn GIF, metro world | teach | learn AI in 7 days every stop is free, metro map AI Line zero to builder, 3Blue1Brown, Bitter Lesson, Karpathy Intro to LLMs 1 hr, Deep Dive 3.5 hrs, AI stack chips cloud labs apps, model cards, Anthropic prompting guide, build one real thing, fare $0, MY TAKE dont skip day 2 |

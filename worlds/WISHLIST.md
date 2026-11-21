@@ -37,7 +37,7 @@ Each one is a job for a strong model with `npm run new-world -- <id> --like <clo
 | | boarding-pass | a ticket with from/to | compare, steps | single, stack | tear | "from X to Y" |
 | | trading-card | collectible cards with stats | catalogue | 3-up, 6-up | flip-free reveal | tool roundups |
 | | periodic | a periodic table of tools | catalogue | table | light-up | big roundups |
-| | metro | a metro map of a journey | steps | line, network | train | roadmaps |
+| done | metro | a metro map of a journey | steps | line | train | roadmaps (worlds/metro, Nov 21) |
 | | newspaper | a front page with headlines | compare, steps | front, column | ink-in | trend commentary |
 | | app-store | an App Store page | catalogue | page | scroll | launches |
 | | dashboard | an analytics dashboard with cards | ranked, cost | kpi, chart | count-up | results posts |

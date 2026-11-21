@@ -1,0 +1,21 @@
+{
+ "id": "li-2026-11-21-ai-roadmap",
+ "platform": "linkedin",
+ "date": "2026-11-21",
+ "pillar": "Tool Breakdowns (teach)",
+ "worlds": [
+  "metro"
+ ],
+ "format": "GIF 1080x1350, 10s loop, 20fps",
+ "hook": "You can learn AI in 7 days for $0.",
+ "source_named": false,
+ "media": [
+  "media/ai-roadmap-7-days.gif",
+  "media/ai-roadmap-7-days.mp4",
+  "media/ai-roadmap-7-days-poster.png",
+  "media/ai-roadmap-7-days-facebook.png",
+  "media/repost-3.jpg"
+ ],
+ "repost": "repost-3",
+ "links_in_body": true
+}

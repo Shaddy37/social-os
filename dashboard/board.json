@@ -9700,6 +9700,96 @@
      "text": "Haha, they needed this one."
     }
    ]
+  },
+  {
+   "id": "li-2026-11-21-ai-roadmap",
+   "type": "linkedin",
+   "title": "LinkedIn: Learn AI in 7 days, every stop is free (metro map GIF)",
+   "made": "2026-11-21",
+   "note": "Teach pillar (Tool Breakdown). New world: metro (from worlds/WISHLIST.md). Certificates gold style: light grid, Space Grotesk + DM Sans + JB Mono, headshot byline, MY TAKE bar, Follow for more. GIF 10s loop, 1080x1350. Source video never named.",
+   "files": {
+    "main": "files/2026-11-21/li-ai-roadmap.gif",
+    "mp4": "files/2026-11-21/li-ai-roadmap.mp4",
+    "poster": "files/2026-11-21/li-ai-roadmap-poster.png",
+    "facebook": "files/2026-11-21/li-ai-roadmap-poster.png",
+    "repost": "files/2026-11-21/li-ai-roadmap-repost.jpg"
+   },
+   "status": {
+    "linkedin": "ready",
+    "facebook": "ready",
+    "substack": "ready",
+    "x": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (12:00 to 13:00 PKT, attach the GIF)",
+      "text": "You can learn AI in 7 days for $0.\n⠀\nNot a course. A route. One stop a day, in this exact order, and every stop is free.\n⠀\nDay 1: How we got here.\nNeurons in 1958, the Transformer in 2017. Watch 3Blue1Brown's \"But what is a neural network?\" (19 min), then read Rich Sutton's \"The Bitter Lesson\". You'll get why scale beat clever.\nVideo: https://www.youtube.com/watch?v=aircAruvnKk\nEssay: http://www.incompleteideas.net/IncIdeas/BitterLesson.html\n⠀\nDay 2: How LLMs work.\nAndrej Karpathy's \"Intro to Large Language Models\". 1 hour. Tokens, next-word prediction, context windows, and why it makes things up.\nhttps://www.youtube.com/watch?v=zjkBMFhNj_g\n⠀\nDay 3: Go one level deeper.\nKarpathy's \"Deep Dive into LLMs like ChatGPT\". 3.5 hours. Pre-training, fine-tuning, reasoning. Watch it twice.\nhttps://www.youtube.com/watch?v=7xTGNNLPyMI\n⠀\nDay 4: Map the AI stack.\nChips, cloud, labs, apps. Nvidia sells the chips, the cloud rents them to the labs, the labs sell models to the apps you use.\n⠀\nDay 5: Know the big labs.\nAnthropic, OpenAI, Google, DeepSeek, Meta. Read one model card from each. Start here: https://www.anthropic.com/system-cards\n⠀\nDay 6: Learn to prompt.\nAnthropic's prompt engineering guide is free. Clear task, examples, an output format. Most of the skill lives here.\nhttps://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview\n⠀\nDay 7: Build one real thing.\nPick a tool you use every week and ship your own version with Claude Code or Codex. This is the day it sticks.\n⠀\nMy take: don't skip Day 2. Every other stop builds on it. If you only have 1 hour this week, spend it there.\n⠀\nFollow me for the next roadmap."
+     },
+     {
+      "label": "5 hook options (swap line 1)",
+      "text": "1. You can learn AI in 7 days for $0.\n2. 7 free stops take you from zero to AI builder.\n3. Skip the AI course. These 7 free days teach more.\n4. Most people learn AI backwards. Here's the 7 day order.\n5. I'd learn AI from scratch in 7 days. Here's the route."
+     },
+     {
+      "label": "C1, right after posting (Substack CTA)",
+      "text": "Want the next roadmap before it hits LinkedIn?\n⠀\nI send one AI breakdown like this 3 times a week on my Substack, free. Real tools, real links, no fluff.\n⠀\nSubscribe here: https://shadabdoai.substack.com"
+     },
+     {
+      "label": "C2, about 45 min later (attach li-ai-roadmap-repost.jpg, repost-3)",
+      "text": "Saving this? A repost puts it in front of one more person trying to learn AI ♻️"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption (poster PNG)",
+      "text": "Learn AI in 7 days. Every stop is free.\n⠀\nDay 1: how we got here (3Blue1Brown + The Bitter Lesson)\nDay 2: how LLMs work (Karpathy, 1 hr)\nDay 3: one level deeper (Karpathy, 3.5 hrs)\nDay 4: map the stack: chips, cloud, labs, apps\nDay 5: read one model card from each big lab\nDay 6: Anthropic's free prompt engineering guide\nDay 7: build one real thing with Claude Code or Codex\n⠀\nDon't skip Day 2. Every other stop builds on it."
+     }
+    ],
+    "substack": [
+     {
+      "label": "Note (poster PNG)",
+      "text": "You can learn AI in 7 days for $0.\n⠀\nDay 1, history: 3Blue1Brown on neural networks, then The Bitter Lesson.\nDay 2, Karpathy's 1 hour Intro to LLMs.\nDay 3, his 3.5 hour deep dive. Watch it twice.\nDay 4, the stack: chips, cloud, labs, apps.\nDay 5, one model card from each big lab.\nDay 6, Anthropic's free prompting guide.\nDay 7, build one real thing with an agent.\n⠀\nDon't skip Day 2. Everything else builds on it."
+     }
+    ],
+    "x": [
+     {
+      "label": "Main post (GIF or poster)",
+      "text": "You can learn AI in 7 days for $0.\n⠀\n1. History: 3Blue1Brown + Bitter Lesson\n2. Karpathy's Intro to LLMs (1 hr)\n3. Karpathy's Deep Dive (3.5 hrs)\n4. The stack: chips, cloud, labs, apps\n5. One model card per lab\n6. Anthropic's prompting guide\n7. Build one thing\n⠀\nDon't skip 2."
+     },
+     {
+      "label": "Reply 1",
+      "text": "Links: youtube.com/watch?v=zjkBMFhNj_g (day 2) and youtube.com/watch?v=7xTGNNLPyMI (day 3)"
+     },
+     {
+      "label": "Reply 2",
+      "text": "Free notes like this 3x a week: https://shadabdoai.substack.com"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Learn AI in 7 days for free: a day by day AI roadmap for beginners"
+     },
+     {
+      "label": "Pin description",
+      "text": "A free 7 day AI roadmap: neural network basics with 3Blue1Brown, The Bitter Lesson, Karpathy Intro to Large Language Models (1 hr) and Deep Dive into LLMs (3.5 hrs), the AI stack, model cards from Anthropic, OpenAI, Google, DeepSeek and Meta, Anthropic prompt engineering guide, then build one real thing with Claude Code or Codex."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Animated metro map titled Learn AI in 7 days. Every stop is free. A train runs along the AI Line from Zero to Builder through 7 stations: Day 1 How we got here (Neural networks 19 min, The Bitter Lesson), Day 2 How LLMs work (Karpathy Intro to LLMs 1 hr), Day 3 Go one level deeper (Deep Dive into LLMs 3.5 hrs), Day 4 Map the AI stack (Nvidia, chips to cloud to labs to apps), Day 5 Know the big labs (Anthropic, OpenAI, Gemini, DeepSeek, Meta model cards), Day 6 Learn to prompt (Anthropic prompt engineering guide, free), Day 7 Build one real thing (Claude Code or Codex). A ticket reads fare $0.00. Verdict: Don't skip Day 2. Every other stop builds on it.",
+   "thumb": "assets/thumbs/li-2026-11-21-ai-roadmap.png",
+   "format": "GIF, 4:5",
+   "extra_thumbs": {
+    "facebook": "assets/thumbs/fb-profile-route.jpg",
+    "substack_note": "assets/thumbs/note-image.jpg"
+   },
+   "due": "2026-11-21"
   }
  ],
  "labels": {

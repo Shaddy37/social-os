@@ -26,3 +26,5 @@ One-off image with any word: npm run sticker -- comment-1 --keyword GUIDE
 ## C3, about 3 hours: bonus fact + follow (attach follow-1)
 - Bonus: [one fact that did not fit, number in facts.json].
   If this was useful 💙 #Repost it, and follow me for more real AI builds: the system, the prompts, and what broke.
+
+## Nov 21 (Shadab): LinkedIn C1 = Substack CTA (https://shadabdoai.substack.com). C2 = repost ask + repost-N sticker (last used: repost-3, Nov 21).
