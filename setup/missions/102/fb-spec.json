@@ -1,0 +1,22 @@
+[
+ {
+  "folder": "2026-11-21-learning-loop",
+  "id": "fb-2026-11-21-learning-loop",
+  "file": "fb-learning-loop.png",
+  "made": "2026-11-21",
+  "title": "FB group meme: Learning to code in 2026 (tutorial, ChatGPT, Claude loop)",
+  "style": "ink comic, arrow chain",
+  "note": "Format 3 arrow chain, each right picture becomes the next left one and the chain loops back to a tutorial. Art generated with no text; labels + real YouTube, OpenAI and Claude logos added in HTML so every word is exact.",
+  "alt": "Arrow chain meme on white titled Learning to code in 2026. Three rows of ink comic panels joined by black arrows: a bored beginner with round glasses watching a tutorial (YouTube logo) leads to typing to ChatGPT (OpenAI logo), which leads to the same beginner confused under a scribbled question mark asking Claude what ChatGPT meant (Claude logo), which leads back to watching another tutorial."
+ },
+ {
+  "folder": "2026-11-21-docs-years",
+  "id": "fb-2026-11-21-docs-years",
+  "file": "fb-docs-years.png",
+  "made": "2026-11-21",
+  "title": "FB group meme: How I read docs over the years (2014, 2020, 2026)",
+  "style": "flat cartoon, then vs now",
+  "note": "Format 4 then vs now with years in dark pills (new years and a new joke vs the Nov 17 debugging one). Art generated with no text; captions + real Claude logo in HTML.",
+  "alt": "Then vs now meme on white titled How I read docs over the years. 2014: a developer at a wooden desk highlights a huge printed manual next to a stack of more manuals, captioned Read the whole manual. Twice. 2020: the same developer hunched over a laptop, captioned Ctrl+F and hope. 2026: the developer relaxing in an orange hammock with sunglasses while a laptop glows by itself, captioned Claude reads it. I nap., with the Claude logo."
+ }
+]
