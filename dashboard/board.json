@@ -5819,7 +5819,7 @@
     "facebook": [
      {
       "label": "Profile caption",
-      "text": "The vibe coder starter pack �����\n⠀\n47 app ideas. 14 domains. 0 apps live.\nStill launching next week.\n⠀\nHow many of these do you own?"
+      "text": "The vibe coder starter pack ������\n⠀\n47 app ideas. 14 domains. 0 apps live.\nStill launching next week.\n⠀\nHow many of these do you own?"
      }
     ],
     "pinterest": [
@@ -8673,13 +8673,16 @@
     "freebie_pdf": "https://t9018822343.p.clickup-attachments.com/t9018822343/21ad4d22-c7fb-53ac-af4e-c2ce7876f01b/WORLDS-reel-68.pdf?view=open"
    },
    "status": {
-    "instagram": "ready",
+    "instagram": "posted",
     "youtube": "ready",
     "tiktok": "ready",
-    "facebook": "ready",
+    "facebook": "posted",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-21T10:00",
+    "facebook": "2026-11-21T10:01"
+   },
    "copy": {
     "instagram": [
      {
@@ -8774,7 +8777,8 @@
      "label": "Reply to \"how did you make this?\"",
      "text": "I build these with AI writing the code, frame by frame. Comment WORLDS and I'll send you all 10 world prompts."
     }
-   ]
+   ],
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-21-carousel-20-mcps",
