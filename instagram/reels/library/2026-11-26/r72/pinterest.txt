@@ -1,0 +1,2 @@
+Title: Claude Code Permissions: Allow, Ask and Deny Rules Explained
+Description: Write Claude Code permission rules once with /permissions or settings.json: allow Bash(npm run *), deny Bash(git push *). Deny is checked first and always wins, and the rules are enforced by Claude Code, not the model. From the official Claude Code docs. Follow @shadabdoai for more Claude Code tips.

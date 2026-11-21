@@ -1,0 +1,2 @@
+Title: Claude Code Status Line: See Context Usage Before It Fills Up
+Description: Turn on the Claude Code status line with /statusline. Show your model, git branch, context used and session cost at the bottom of the terminal. One statusLine setting, a shell script, live JSON on stdin, zero API tokens. From the official Claude Code docs. Follow @shadabdoai for more Claude Code tips.

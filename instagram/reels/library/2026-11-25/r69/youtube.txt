@@ -1,0 +1,5 @@
+TITLE:
+Claude Code Skills in 30 Seconds: Stop Pasting the Same Prompt #shorts
+
+DESCRIPTION:
+Make .claude/skills/<name>/SKILL.md, add a description so Claude knows when to load it, write your steps, then type /<name> or just ask. A line with ! and backticks runs a command first, like git diff, so Claude reads your real changes. Source: Claude Code docs, Extend Claude with skills. #claudecode #claudeai #aicoding

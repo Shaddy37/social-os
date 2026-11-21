@@ -1,0 +1,2 @@
+Title: Claude Code Skills: Turn Your Repeated Prompt Into a Command
+Description: How to make a Claude Code skill: create .claude/skills/<name>/SKILL.md, write a short description so Claude knows when to load it, add your steps, and run it with /<name>. Bonus: !`git diff HEAD` injects your real changes. From the official Claude Code docs. Follow @shadabdoai for more Claude Code tips.

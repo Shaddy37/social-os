@@ -1,0 +1,7 @@
+You can tag Claude in a GitHub issue and it opens the pull request. Open Claude Code in your repo and run /install-github-app, install the Claude app, pick the workflows and merge the PR it makes. That is the whole setup.
+⠀
+Now write "@claude fix the type error in the dashboard" in any issue or PR. Claude reads the code, pushes commits and replies in the thread. Give the workflow a prompt and a cron schedule and it runs every morning, no mention needed. One rule: only people with write access can trigger it.
+⠀
+Source: the official Claude Code docs, "Claude Code GitHub Actions".
+⠀
+#claudecode #claudeai #github #devtools

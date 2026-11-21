@@ -1,0 +1,12 @@
+Claude Code has output styles, and most people never switch. Type /output-style and pick one.
+⠀
+Concise: the answer first, no recap.
+Proactive: starts working and skips routine questions.
+Explanatory: adds short Insight blocks on why it wrote the code that way.
+Learning: leaves TODO(human) in the file and waits for you to write that part.
+⠀
+Want your own? Drop a markdown file in .claude/output-styles. One catch: a style is an instruction, not a rule. For something that must happen every time, use a hook.
+⠀
+Source: the official Claude Code docs, "Output styles".
+⠀
+#claudecode #claudeai #aicoding #devtools

@@ -1,0 +1,1 @@
+Still pasting the same review checklist into Claude Code? Turn it into a skill: a folder in .claude/skills with a SKILL.md file. The description tells Claude when to load it, the body holds your steps, and a line like !`git diff HEAD` runs first so Claude sees your real changes. Your old .claude/commands files keep working. Source: Claude Code docs, "Extend Claude with skills".

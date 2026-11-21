@@ -1,0 +1,7 @@
+The Claude Code status line shows your model, git branch, context used and session cost at the bottom of the terminal. Type /statusline and describe what you want, Claude writes the script for you.
+⠀
+Under the hood it is one setting, statusLine, pointing at a shell script. Claude Code sends that script live JSON on stdin, and whatever it prints shows on the bar. It runs locally, so it uses zero API tokens.
+⠀
+Source: the official Claude Code docs, "Customize your status line".
+⠀
+#claudecode #claudeai #terminal #devtools

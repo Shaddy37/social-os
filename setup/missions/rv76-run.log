@@ -1,0 +1,50 @@
+MISSION rv76 RUN, 2026-11-21 06:46 UTC
+try 1: 691652 bytes, Zip archive data, made by v3.0 UNIX, ext
+ZIP OK
+ADDED reel-69 (instagram, youtube, tiktok, facebook, pinterest) with captions for instagram, youtube, tiktok, facebook, pinterest
+ADDED reel-70 (instagram, youtube, tiktok, facebook, pinterest) with captions for instagram, youtube, tiktok, facebook, pinterest
+ADDED reel-71 (instagram, youtube, tiktok, facebook, pinterest) with captions for instagram, youtube, tiktok, facebook, pinterest
+ADDED reel-72 (instagram, youtube, tiktok, facebook, pinterest) with captions for instagram, youtube, tiktok, facebook, pinterest
+ADDED reel-73 (instagram, youtube, tiktok, facebook, pinterest) with captions for instagram, youtube, tiktok, facebook, pinterest
+reel-69 tab instagram: 1 caption blocks
+reel-69 tab youtube: 2 caption blocks
+reel-69 tab tiktok: 1 caption blocks
+reel-69 tab facebook: 1 caption blocks
+reel-69 tab pinterest: 2 caption blocks
+reel-69 thumb exists=true | pack 9 blocks | alt 929 chars | due 2026-11-25
+reel-70 tab instagram: 1 caption blocks
+reel-70 tab youtube: 2 caption blocks
+reel-70 tab tiktok: 1 caption blocks
+reel-70 tab facebook: 1 caption blocks
+reel-70 tab pinterest: 2 caption blocks
+reel-70 thumb exists=true | pack 9 blocks | alt 987 chars | due 2026-11-25
+reel-71 tab instagram: 1 caption blocks
+reel-71 tab youtube: 2 caption blocks
+reel-71 tab tiktok: 1 caption blocks
+reel-71 tab facebook: 1 caption blocks
+reel-71 tab pinterest: 2 caption blocks
+reel-71 thumb exists=true | pack 9 blocks | alt 876 chars | due 2026-11-26
+reel-72 tab instagram: 1 caption blocks
+reel-72 tab youtube: 2 caption blocks
+reel-72 tab tiktok: 1 caption blocks
+reel-72 tab facebook: 1 caption blocks
+reel-72 tab pinterest: 2 caption blocks
+reel-72 thumb exists=true | pack 9 blocks | alt 838 chars | due 2026-11-26
+reel-73 tab instagram: 1 caption blocks
+reel-73 tab youtube: 2 caption blocks
+reel-73 tab tiktok: 1 caption blocks
+reel-73 tab facebook: 1 caption blocks
+reel-73 tab pinterest: 2 caption blocks
+reel-73 thumb exists=true | pack 9 blocks | alt 958 chars | due 2026-11-27
+CHECKS PASS
+USED.md rows added
+library r69 saved
+library r70 saved
+library r71 saved
+library r72 saved
+library r73 saved
+kinetic source r69 saved
+kinetic source r70 saved
+kinetic source r71 saved
+kinetic source r72 saved
+kinetic source r73 saved

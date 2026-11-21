@@ -1,0 +1,2 @@
+Title: Claude Code GitHub Action: Tag @claude, Get a Pull Request
+Description: Set up the Claude Code GitHub Action with /install-github-app, then mention @claude in any issue or pull request to get code changes and commits. Add a prompt and cron schedule for automatic runs. Only users with write access can trigger it. From the official Claude Code docs. Follow @shadabdoai for more Claude Code tips.

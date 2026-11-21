@@ -1,0 +1,5 @@
+TITLE:
+Tag @claude in GitHub, Get a Pull Request (Claude Code GitHub Action) #shorts
+
+DESCRIPTION:
+Run /install-github-app in Claude Code, install the app, pick the workflows, merge the setup PR. Then mention @claude in any issue or PR and it reads the code, pushes commits and replies. Add a prompt and a cron for scheduled runs. Write access required. Source: Claude Code docs, Claude Code GitHub Actions. #claudecode #claudeai #github

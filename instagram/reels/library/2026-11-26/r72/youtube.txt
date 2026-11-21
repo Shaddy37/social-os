@@ -1,0 +1,5 @@
+TITLE:
+Claude Code Permissions: Stop Clicking Yes on Everything #shorts
+
+DESCRIPTION:
+Type /permissions. Allow rules run, ask rules check, deny rules block. Allow Bash(npm run *), deny Bash(git push *). Deny always wins, and Claude Code enforces the rules itself, not the model. Source: Claude Code docs, Configure permissions. #claudecode #claudeai #aicoding

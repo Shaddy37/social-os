@@ -1,0 +1,1 @@
+Tired of clicking Yes on every Claude Code permission prompt? Type /permissions and write rules once. Allow "Bash(npm run *)" lets every npm script run, deny "Bash(git push *)" stops pushes. Rules are checked deny first, then ask, then allow, so deny always wins. And Claude Code enforces them itself, not the model. Source: Claude Code docs, "Configure permissions".

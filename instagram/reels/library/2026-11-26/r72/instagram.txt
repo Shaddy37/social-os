@@ -1,0 +1,9 @@
+If Claude Code keeps asking permission for the same command, write a rule once. Type /permissions.
+⠀
+Allow rules run without asking. Ask rules always check with you. Deny rules block it every time. In settings.json: allow "Bash(npm run *)" and every npm script just runs. Add deny "Bash(git push *)" and Claude cannot push without you.
+⠀
+Deny always wins, even if an allow rule matches too. And Claude Code enforces this itself, not the model, so no prompt can talk its way around it.
+⠀
+Source: the official Claude Code docs, "Configure permissions".
+⠀
+#claudecode #claudeai #aicoding #devtools

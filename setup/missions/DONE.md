@@ -138,3 +138,4 @@ rv74 · 2026-11-21 · VO r69-r73 + docs shots
 rv75 · 2026-11-21 · docs shots r69-r73
 105 · 2026-11-21 · Nov 21 IG singles (App Store reviews, pick your kit) + singles rules
 106 · 2026-11-21 · 3 extra Nov 21 FB group memes (9:04 AM, prompts hour 3, alarm 1:59)
+rv76 · 2026-11-21 · reels 69-73 (Kinetic Docs v2) on the board with DM packs, due Nov 25-27

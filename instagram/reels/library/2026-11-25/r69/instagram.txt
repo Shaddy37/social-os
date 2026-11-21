@@ -1,0 +1,7 @@
+Claude Code skills turn the prompt you keep pasting into a reusable command. Make .claude/skills/<name>/SKILL.md, add a short description so Claude knows when to load it, then write the steps below it.
+⠀
+Type /<name> to run it, or just ask and Claude loads it by itself. Add a line with ! and backticks (like !`git diff HEAD`) and the command runs first, so Claude reads your real changes. Old .claude/commands files still work.
+⠀
+Source: the official Claude Code docs, "Extend Claude with skills".
+⠀
+#claudecode #claudeai #aicoding #devtools

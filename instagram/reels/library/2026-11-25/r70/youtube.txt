@@ -1,0 +1,5 @@
+TITLE:
+The Claude Code Status Line Most Devs Never Turn On #shorts
+
+DESCRIPTION:
+Type /statusline and describe what you want: model, git branch, context percent, session cost. Claude writes the script and adds the statusLine setting. The script gets live JSON on stdin and runs locally, so it uses zero API tokens. Source: Claude Code docs, Customize your status line. #claudecode #claudeai #terminal
