@@ -1,0 +1,37 @@
+# Rebuilds what the OS learns from YOUR posts (Nov 21, ideas from Charlie's OS): voiceprint, what performs, rules audit.
+# Runs when the history or the 48h results change, when these scripts change, or by hand (Run workflow).
+# Commits only the three outputs. Never touches posts, the board or the rules.
+name: li-learn
+on:
+  push:
+    branches: [main]
+    paths: ["data/me/study-linkedin.json", "linkedin/results.json", "scripts/voiceprint.mjs", "scripts/what-performs.mjs", "scripts/rules-audit.mjs", "scripts/lib/li-history.mjs"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: li-learn
+  cancel-in-progress: false
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: build voiceprint, what performs, rules audit
+        run: |
+          node scripts/voiceprint.mjs || echo "voiceprint skipped"
+          node scripts/what-performs.mjs > /dev/null
+          node scripts/rules-audit.mjs > /dev/null
+          echo "::group::what performs"; cat data/what-performs.md; echo "::endgroup::"
+          echo "::group::rules audit"; cat data/rules-audit.md; echo "::endgroup::"
+      - name: commit the outputs
+        run: |
+          git config user.name brain-bot; git config user.email brain-bot@users.noreply.github.com
+          git add brand/voiceprint.json brand/VOICEPRINT.md data/what-performs.md data/rules-audit.md 2>/dev/null || true
+          git diff --cached --quiet && { echo "nothing changed"; exit 0; }
+          git commit -qm "li-learn: voiceprint + what performs + rules audit rebuilt"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 6; done; exit 1
