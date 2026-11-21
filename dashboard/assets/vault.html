@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Vault · Social OS</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--marble:#F6F2EA;--marble2:#FBF9F4;--parch:#EFE8DA;--stone:#DDD5C5;--stone2:#C9BFAC;--ink:#1B2232;--ink2:#4A5163;--ink3:#7C8191;
+--aegean:#1F4E8C;--aegeanbg:#E6EDF6;--gold:#B4842A;--gold2:#D8B25C;--goldbg:#F5ECD6;--terra:#B5562E;--terrabg:#F6E5DC;--olive:#55693A;--olivebg:#E7ECDD;
+--serif:'Cinzel',Georgia,serif;--sans:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;--sh:0 1px 2px rgba(27,34,50,.06),0 8px 24px -12px rgba(27,34,50,.18)}
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 var(--sans);color:var(--ink);background:var(--marble)}
+a{color:var(--aegean);text-decoration:none}a:hover{text-decoration:underline}button{font:inherit;cursor:pointer}
+header{background:linear-gradient(180deg,#17325C,#122746);color:#fff;padding:18px 28px;display:flex;align-items:center;gap:18px;border-bottom:3px solid var(--gold)}
+header h1{margin:0;font:700 22px var(--serif);letter-spacing:.12em}header p{margin:0;color:#C9D2E2;font-size:13px}
+header .back{margin-left:auto;color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font-weight:600;font-size:12.5px}
+.tabs{display:flex;gap:6px;padding:14px 28px 0;flex-wrap:wrap}
+.tabs button{all:unset;cursor:pointer;padding:9px 16px;border-radius:12px 12px 0 0;font:600 12.5px var(--serif);letter-spacing:.1em;color:var(--ink2);border:1px solid transparent;border-bottom:0}
+.tabs button.on{background:var(--marble2);border-color:var(--stone);color:var(--ink)}
+main{padding:0 28px 80px}.panel{background:var(--marble2);border:1px solid var(--stone);border-radius:0 14px 14px 14px;padding:18px;box-shadow:var(--sh)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+input,select{font:inherit;padding:7px 10px;border:1px solid var(--stone2);border-radius:10px;background:#fff}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--stone2);background:#fff;border-radius:999px;padding:6px 12px;font-weight:600;font-size:12.5px;color:var(--ink);white-space:nowrap}
+.btn:hover{border-color:var(--aegean);color:var(--aegean);text-decoration:none}.btn.pri{background:var(--aegean);border-color:var(--aegean);color:#fff}
+.btn.gold{background:var(--goldbg);border-color:var(--gold2);color:#7A5714}.btn.red{background:var(--terrabg);border-color:#E7C3B1;color:var(--terra)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+.kpi{background:#fff;border:1px solid var(--stone);border-radius:12px;padding:10px 12px}.kpi b{display:block;font:700 24px var(--serif)}.kpi span{font-size:11.5px;color:var(--ink3);font-weight:600;letter-spacing:.04em}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:12px;overflow:hidden}
+th{font:600 10.5px var(--serif);letter-spacing:.12em;color:var(--ink3);text-align:left;padding:8px;border-bottom:1px solid var(--stone);position:sticky;top:0;background:#fff;cursor:pointer}
+td{padding:7px 8px;border-bottom:1px solid #ECE5D7;vertical-align:middle;font-size:13px}tr:hover td{background:#FFFDF8}
+td img.th{width:40px;height:50px;object-fit:cover;border-radius:6px;background:var(--parch);display:block}
+.dot{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:7px;font:700 9.5px var(--sans);margin:1px;border:1px solid var(--stone)}
+.d-posted{background:var(--olive);color:#fff;border-color:var(--olive)}.d-ready{background:var(--aegeanbg);color:var(--aegean);border-color:#C9D7EA}
+.d-scheduled{background:var(--goldbg);color:#80590E;border-color:#E9D6A6}.d-skipped{background:#F1EDE6;color:var(--ink3);text-decoration:line-through}
+.d-lost{background:var(--terrabg);color:var(--terra);border-color:#E7C3B1}.d-reposted{background:#7C3AED;color:#fff;border-color:#7C3AED}.d-none{opacity:.25}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--stone);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card .media{position:relative;aspect-ratio:9/12;background:var(--parch)}.card .media img,.card .media video{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.card .n{position:absolute;left:8px;top:8px;background:rgba(27,34,50,.85);color:#fff;font:700 11px var(--serif);padding:3px 9px;border-radius:999px}
+.card .pl{position:absolute;right:8px;top:8px;background:#fff;font:700 11px var(--sans);padding:3px 8px;border-radius:999px}
+.card .bd{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px}.card h4{margin:0;font:600 13.5px/1.3 var(--sans)}
+.meta{font-size:12px;color:var(--ink3)}.acts{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;background:var(--parch);color:var(--ink2);margin:0 4px 4px 0}
+.chip.ok{background:var(--olivebg);color:var(--olive)}.chip.lost{background:var(--terrabg);color:var(--terra)}.chip.plan{background:var(--goldbg);color:#7A5714}.chip.local{background:#EDE7FB;color:#5B21B6}
+.note{padding:12px 14px;border-radius:12px;background:var(--aegeanbg);border:1px solid #C9D7EA;color:var(--aegean);margin-bottom:14px;line-height:1.55}
+.note.warn{background:var(--terrabg);border-color:#E7C3B1;color:#6A2F17}
+code{font:12px ui-monospace,Menlo,monospace;background:var(--parch);padding:1px 6px;border-radius:5px}
+.acc{background:#fff;border:1px solid var(--stone);border-radius:12px;padding:12px 14px;margin-bottom:10px}.acc h3{margin:0 0 8px;font:700 13px var(--serif);letter-spacing:.1em}
+.acc .a{display:flex;gap:10px;align-items:center;padding:6px 0;border-top:1px dashed #E6DFD0}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;opacity:0;transition:.25s;border:1px solid var(--gold);z-index:9}.toast.on{opacity:1}
+.empty{padding:30px;text-align:center;color:var(--ink3)}
+.modal{position:fixed;inset:0;background:rgba(18,22,32,.5);display:grid;place-items:center;z-index:8}.modal>div{background:#fff;border-radius:14px;padding:18px;width:min(440px,92vw);display:flex;flex-direction:column;gap:10px}
+</style>
+</head>
+<body>
+<header><div><h1>THE VAULT</h1><p>Every piece, where it went, and the files to post it again</p></div><a class="back" href="/">Back to Pantheon</a></header>
+<div class="tabs" id="tabs"></div>
+<main><div class="panel" id="view"><div class="empty">Loading the board...</div></div></main>
+<div class="toast" id="toast"></div>
+<script>
+const PL={instagram:'IG',youtube:'YT',tiktok:'TT',facebook:'FB',facebook_group:'FG',linkedin:'LI',x:'X',substack_note:'SN',substack:'SS',pinterest:'PI'};
+const PLN={instagram:'Instagram',youtube:'YouTube',tiktok:'TikTok',facebook:'Facebook profile',facebook_group:'Facebook groups',linkedin:'LinkedIn',x:'X',substack_note:'Substack Note',substack:'Substack',pinterest:'Pinterest'};
+const TODAY=new Date().toLocaleDateString('en-CA');
+let B=null,STATS=null,LOCAL={},TAB=(location.hash.slice(1)||'reup'),Q={q:'',type:'all',pl:'all',st:'all',sort:'made'},RU={pl:'tiktok',sort:'best',show:'queue',per:2};
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)}
+async function load(){
+  B=await (await fetch('/api/board')).json();
+  try{STATS=await (await fetch('/api/stats')).json()}catch(e){STATS={}}
+  try{const r=await fetch('/files/vault/index.json?'+Date.now());if(r.ok)LOCAL=await r.json()}catch(e){}
+  render();
+}
+async function save(mut,msg){
+  const fresh=await (await fetch('/api/board')).json(); mut(fresh);
+  const r=await (await fetch('/api/board',{method:'POST',body:JSON.stringify(fresh)})).json();
+  if(!r.ok){toast('Save failed: '+(r.error||''));return} B=fresh; toast(msg||'Saved'); render();
+}
+// ---------- helpers ----------
+const plats=p=>Object.keys(p.status||{});
+function pdate(v){if(!v)return'';if(typeof v==='string')return v.slice(0,10);if(Array.isArray(v))return pdate(v[v.length-1]);return (v.date||v.at||v.day||'').slice(0,10)}
+function purl(v){if(!v||typeof v==='string')return'';if(Array.isArray(v))return purl(v[v.length-1]);return v.url||''}
+const isPosted=(p,pl)=>(p.status||{})[pl]==='posted'||!!(p.posted||{})[pl];
+const accs=pl=>((B.accounts||{})[pl]||[]);
+const active=pl=>accs(pl).filter(a=>a.status==='active').slice(-1)[0];
+const retired=pl=>accs(pl).filter(a=>a.status==='retired');
+const reposts=(p,pl)=>(((p.reposts||{})[pl])||[]);
+function repostedActive(p,pl){const a=active(pl);return reposts(p,pl).some(r=>!a||r.account===a.name)}
+function lost(p,pl){ // posted on an account that is now retired and not posted again on the active one
+  if(!isPosted(p,pl)||!retired(pl).length)return false;
+  const a=active(pl),d=pdate((p.posted||{})[pl]);
+  if(a&&a.since&&d&&d>=a.since)return false;
+  return !repostedActive(p,pl);
+}
+function state(p,pl){if(!(pl in (p.status||{}))&&!(p.posted||{})[pl])return'none';if(repostedActive(p,pl)&&reposts(p,pl).length)return'reposted';if(lost(p,pl))return'lost';return (p.status||{})[pl]||'ready'}
+const anyPosted=p=>plats(p).some(pl=>isPosted(p,pl))||Object.keys(p.posted||{}).length>0;
+function views(p){let v=0;for(const m of Object.values(p.metrics||{}))v=Math.max(v,+(m.views||m.plays||0)||0);
+  if(!v&&STATS){const d=pdate((p.posted||{}).instagram)||pdate((p.posted||{}).tiktok);if(d)for(const net of ['instagram','tiktok','youtube'])for(const s of ((STATS[net]||{}).posts||[]))if((s.date||'').slice(0,10)===d)v=Math.max(v,+(s.views||0)||0)}
+  return v}
+const num=p=>{const m=String(p.id).match(/(\d+)$/);return m?+m[1]:0};
+const thumb=p=>p.thumb?('/'+(p.thumb.startsWith('assets')?p.thumb:'assets/'+p.thumb)).replace('//','/'):'';
+function cap(p,pl){const c=(p.copy||{})[pl]||(p.copy||{}).tiktok||(p.copy||{}).instagram||[];return c.map(b=>b.text).join('\n\n')}
+const local=p=>LOCAL[p.id]&&LOCAL[p.id].mp4?('/'+LOCAL[p.id].mp4):'';
+function copy(t,m){navigator.clipboard.writeText(t).then(()=>toast(m||'Copied'))}
+function dl(p){const l=local(p);if(l)return`<a class="btn" href="${l}" download="${esc(p.id)}.mp4">Download MP4</a>`;const m=(p.files||{}).main;return m?`<a class="btn" href="${esc(m)}" target="_blank">Download MP4</a>`:'<span class="meta">no video file</span>'}
+// ---------- tabs ----------
+const TABS=[['reup','Re-upload'],['db','All pieces'],['map','Everywhere map'],['acc','Accounts'],['help','How it works']];
+function render(){
+  $('#tabs').innerHTML=TABS.map(([k,l])=>`<button class="${TAB===k?'on':''}" data-t="${k}">${l}</button>`).join('');
+  $('#tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{TAB=b.dataset.t;location.hash=TAB;render()});
+  ({reup:vReup,db:vDb,map:vMap,acc:vAcc,help:vHelp}[TAB]||vReup)();
+}
+// ---------- Re-upload ----------
+function queue(pl){
+  return B.pieces.filter(p=>p.type!=='linkedin'&&(pl in (p.status||{})||(p.posted||{})[pl])&&(p.status||{})[pl]!=='skipped')
+    .filter(p=>{if(RU.show==='queue')return lost(p,pl)||((p.reup||{})[pl]&&!repostedActive(p,pl));if(RU.show==='done')return reposts(p,pl).length>0;if(RU.show==='all')return anyPosted(p)&&!repostedActive(p,pl);return true});
+}
+function vReup(){
+  const pl=RU.pl,a=active(pl),r=retired(pl);
+  let list=queue(pl);
+  const sorters={best:(x,y)=>views(y)-views(x)||num(y)-num(x),newest:(x,y)=>num(y)-num(x),oldest:(x,y)=>num(x)-num(y),plan:(x,y)=>String(((x.reup||{})[pl]||{}).plan||'9').localeCompare(String(((y.reup||{})[pl]||{}).plan||'9'))};
+  list.sort(sorters[RU.sort]||sorters.best);
+  const todays=list.filter(p=>((p.reup||{})[pl]||{}).plan===TODAY);
+  const lostN=B.pieces.filter(p=>lost(p,pl)).length,doneN=B.pieces.filter(p=>reposts(p,pl).length).length;
+  $('#view').innerHTML=`
+  ${r.length?'':`<div class="note warn">No retired ${PLN[pl]} account yet. Go to <b>Accounts</b> and retire the old one, then everything you posted there shows up here.</div>`}
+  <div class="kpis"><div class="kpi"><b>${lostN}</b><span>LOST ON OLD ${esc((PLN[pl]||pl).toUpperCase())}</span></div><div class="kpi"><b>${doneN}</b><span>RE-POSTED</span></div>
+  <div class="kpi"><b>${todays.length}</b><span>PLANNED TODAY</span></div><div class="kpi"><b>${esc(a?a.name:'none')}</b><span>ACTIVE ACCOUNT</span></div></div>
+  <div class="row"><select id="rpl">${Object.keys(PLN).map(k=>`<option value="${k}" ${k===pl?'selected':''}>${PLN[k]}</option>`).join('')}</select>
+  <select id="rshow"><option value="queue" ${RU.show==='queue'?'selected':''}>Needs re-upload</option><option value="all" ${RU.show==='all'?'selected':''}>Everything posted anywhere</option><option value="done" ${RU.show==='done'?'selected':''}>Already re-posted</option><option value="every" ${RU.show==='every'?'selected':''}>Every piece for this platform</option></select>
+  <select id="rsort"><option value="best">Best first (views)</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="plan">By planned day</option></select>
+  <span class="meta">${list.length} pieces</span><span style="flex:1"></span>
+  <label class="meta">per day <input id="per" type="number" min="1" max="10" value="${RU.per}" style="width:56px"></label>
+  <button class="btn gold" id="autoplan">Plan the queue from tomorrow</button><button class="btn" id="clearplan">Clear plan</button></div>
+  ${list.length?'<div class="grid">'+list.map(p=>card(p,pl)).join('')+'</div>':'<div class="empty">Nothing here. Switch the filter or retire the old account in Accounts.</div>'}`;
+  $('#rsort').value=RU.sort;
+  $('#rpl').onchange=e=>{RU.pl=e.target.value;render()};$('#rshow').onchange=e=>{RU.show=e.target.value;render()};$('#rsort').onchange=e=>{RU.sort=e.target.value;render()};
+  $('#per').onchange=e=>{RU.per=Math.max(1,+e.target.value||2)};
+  $('#autoplan').onclick=()=>{const ids=list.filter(p=>!repostedActive(p,pl)).map(p=>p.id);const per=RU.per;save(b=>{let d=new Date();d.setDate(d.getDate()+1);
+    ids.forEach((id,i)=>{if(i&&i%per===0)d.setDate(d.getDate()+1);const p=b.pieces.find(x=>x.id===id);p.reup=p.reup||{};p.reup[pl]={...(p.reup[pl]||{}),plan:d.toLocaleDateString('en-CA')}})},`Planned ${ids.length} re-uploads, ${per} a day`)};
+  $('#clearplan').onclick=()=>save(b=>{for(const p of b.pieces)if(p.reup&&p.reup[pl])delete p.reup[pl].plan},'Plan cleared');
+  bindCards(pl);
+}
+function card(p,pl){
+  const where=plats(p).filter(k=>isPosted(p,k)).map(k=>`<span class="chip ${lost(p,k)?'lost':'ok'}" title="${esc(PLN[k]||k)} ${esc(pdate((p.posted||{})[k]))}">${PL[k]||k}${pdate((p.posted||{})[k])?' '+pdate((p.posted||{})[k]).slice(5):''}</span>`).join('');
+  const plan=((p.reup||{})[pl]||{}).plan,rp=reposts(p,pl),v=views(p),l=local(p);
+  return`<div class="card" data-id="${esc(p.id)}"><div class="media">${l?`<video src="${l}" preload="none" poster="${thumb(p)}" controls playsinline></video>`:(thumb(p)?`<img src="${thumb(p)}" loading="lazy">`:'')}<span class="n">#${num(p)}</span>${v?`<span class="pl">${v.toLocaleString()} views</span>`:''}</div>
+  <div class="bd"><h4>${esc(p.title)}</h4><div class="meta">${esc(p.type)}${p.style?' · '+esc(p.style):''}${p.duration?' · '+p.duration+' s':''} · made ${esc(p.made||'')}</div>
+  <div>${where||'<span class="chip">not posted anywhere yet</span>'}${plan?`<span class="chip plan">plan ${plan.slice(5)}</span>`:''}${rp.length?`<span class="chip" style="background:#EDE7FB;color:#5B21B6">re-posted ${rp.slice(-1)[0].date.slice(5)}</span>`:''}${l?'<span class="chip local">local copy</span>':''}</div>
+  <div class="acts">${dl(p)}<button class="btn" data-a="cap">Copy ${PL[pl]||''} caption</button>${(p.files||{}).cover?`<a class="btn" href="${esc(p.files.cover)}" target="_blank">Cover</a>`:''}${(p.files||{}).pack?`<a class="btn" href="/${esc(p.files.pack)}" download>DM pack</a>`:''}</div>
+  <div class="acts"><button class="btn pri" data-a="done">Mark re-posted</button><button class="btn" data-a="plan">Plan a day</button>${plan?'<button class="btn" data-a="unplan">Unplan</button>':''}</div></div></div>`;
+}
+function bindCards(pl){
+  document.querySelectorAll('.card').forEach(c=>{const id=c.dataset.id,p=B.pieces.find(x=>x.id===id);
+    c.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const a=b.dataset.a;
+      if(a==='cap')return copy(cap(p,pl),'Caption copied');
+      if(a==='plan'){const d=prompt('Re-upload on which day? (YYYY-MM-DD)',TODAY);if(!d)return;return save(bb=>{const q=bb.pieces.find(x=>x.id===id);q.reup=q.reup||{};q.reup[pl]={...(q.reup[pl]||{}),plan:d}},'Planned for '+d)}
+      if(a==='unplan')return save(bb=>{const q=bb.pieces.find(x=>x.id===id);if(q.reup&&q.reup[pl])delete q.reup[pl].plan},'Unplanned');
+      if(a==='done')modal(`Re-posted on ${PLN[pl]}`,[['date','Date',TODAY],['url','Post link (optional)','']],v=>save(bb=>{const q=bb.pieces.find(x=>x.id===id);q.reposts=q.reposts||{};(q.reposts[pl]=q.reposts[pl]||[]).push({date:v.date,url:v.url,account:(active(pl)||{}).name||'new'});if(q.reup&&q.reup[pl])q.reup[pl].done=v.date},'Marked re-posted'));
+    })});
+}
+function modal(title,fields,ok){const m=document.createElement('div');m.className='modal';m.innerHTML=`<div><b style="font:700 14px var(--serif);letter-spacing:.08em">${esc(title)}</b>${fields.map(([k,l,v])=>`<label class="meta">${esc(l)}<br><input data-k="${k}" value="${esc(v)}" style="width:100%"></label>`).join('')}<div class="acts"><button class="btn pri" id="mok">Save</button><button class="btn" id="mno">Cancel</button></div></div>`;
+  document.body.appendChild(m);m.querySelector('#mno').onclick=()=>m.remove();m.querySelector('#mok').onclick=()=>{const v={};m.querySelectorAll('input').forEach(i=>v[i.dataset.k]=i.value.trim());m.remove();ok(v)}}
+// ---------- All pieces ----------
+function vDb(){
+  const types=[...new Set(B.pieces.map(p=>p.type))].sort(),allpl=[...new Set(B.pieces.flatMap(plats))];
+  let list=B.pieces.filter(p=>Q.type==='all'||p.type===Q.type).filter(p=>{const t=Q.q.toLowerCase();return !t||(p.title+' '+(p.style||'')+' '+p.id+' '+JSON.stringify(p.copy||{})).toLowerCase().includes(t)})
+    .filter(p=>{if(Q.pl==='all')return true;const s=state(p,Q.pl);if(Q.st==='all')return s!=='none';if(Q.st==='posted')return s==='posted'||s==='reposted';if(Q.st==='not')return s!=='none'&&s!=='posted'&&s!=='reposted';return s===Q.st});
+  const sorts={made:(a,b)=>String(b.made).localeCompare(String(a.made))||num(b)-num(a),num:(a,b)=>num(b)-num(a),views:(a,b)=>views(b)-views(a),title:(a,b)=>a.title.localeCompare(b.title)};
+  list.sort(sorts[Q.sort]||sorts.made);
+  const posted=B.pieces.filter(anyPosted).length;
+  $('#view').innerHTML=`<div class="kpis"><div class="kpi"><b>${B.pieces.length}</b><span>PIECES IN THE DATABASE</span></div><div class="kpi"><b>${posted}</b><span>POSTED SOMEWHERE</span></div>
+  <div class="kpi"><b>${B.pieces.filter(p=>p.type==='reel').length}</b><span>REELS</span></div><div class="kpi"><b>${Object.keys(LOCAL).length}</b><span>LOCAL VIDEO COPIES</span></div><div class="kpi"><b>${B.pieces.filter(p=>p.pack).length}</b><span>WITH A DM PACK</span></div></div>
+  <div class="row"><input id="q" placeholder="Search titles, styles and captions" value="${esc(Q.q)}" style="min-width:260px">
+  <select id="ty"><option value="all">All types</option>${types.map(t=>`<option ${Q.type===t?'selected':''}>${esc(t)}</option>`).join('')}</select>
+  <select id="pl"><option value="all">Any platform</option>${allpl.map(k=>`<option value="${k}" ${Q.pl===k?'selected':''}>${PLN[k]||k}</option>`).join('')}</select>
+  <select id="st"><option value="all">any state</option><option value="posted">posted</option><option value="not">not posted yet</option><option value="lost">lost (old account)</option><option value="skipped">skipped</option></select>
+  <select id="so"><option value="made">Newest made</option><option value="num">Number</option><option value="views">Most views</option><option value="title">Title</option></select>
+  <span class="meta">${list.length} shown</span><span style="flex:1"></span><button class="btn gold" id="csv">Export CSV</button></div>
+  <div style="overflow:auto;max-height:72vh;border-radius:12px;border:1px solid var(--stone)"><table><thead><tr><th></th><th>#</th><th>Title</th><th>Type</th><th>Made</th><th>Where it went</th><th>Views</th><th>Files</th></tr></thead><tbody>
+  ${list.map(p=>`<tr><td>${thumb(p)?`<img class="th" src="${thumb(p)}" loading="lazy">`:''}</td><td>${num(p)}</td><td><b>${esc(p.title)}</b><div class="meta">${esc(p.style||'')}${p.duration?' · '+p.duration+' s':''}</div></td><td>${esc(p.type)}</td><td>${esc(p.made||'')}${p.due&&p.due!==p.made?'<div class="meta">due '+esc(p.due)+'</div>':''}</td>
+  <td>${[...new Set([...plats(p),...Object.keys(p.posted||{})])].map(k=>{const s=state(p,k);return`<span class="dot d-${s}" title="${esc(PLN[k]||k)}: ${s}${pdate((p.posted||{})[k])?' '+pdate((p.posted||{})[k]):''}">${PL[k]||k}</span>`}).join('')}</td>
+  <td>${views(p)?views(p).toLocaleString():''}</td><td>${(p.files||{}).main?`<a href="${esc(local(p)||p.files.main)}" target="_blank">video</a> `:''}${(p.files||{}).cover?`<a href="${esc(p.files.cover)}" target="_blank">cover</a> `:''}${(p.files||{}).pack?`<a href="/${esc(p.files.pack)}" download>pack</a>`:''}${local(p)?' <span class="chip local">local</span>':''}</td></tr>`).join('')}
+  </tbody></table></div><p class="meta">Dots: green posted, blue ready, gold scheduled, red lost on a retired account, violet re-posted, struck skipped.</p>`;
+  $('#st').value=Q.st;$('#so').value=Q.sort;
+  $('#q').oninput=e=>{Q.q=e.target.value;clearTimeout(window._qt);window._qt=setTimeout(()=>{render();const i=$('#q');i.focus();i.setSelectionRange(i.value.length,i.value.length)},250)};
+  $('#ty').onchange=e=>{Q.type=e.target.value;render()};$('#pl').onchange=e=>{Q.pl=e.target.value;render()};$('#st').onchange=e=>{Q.st=e.target.value;render()};$('#so').onchange=e=>{Q.sort=e.target.value;render()};
+  $('#csv').onclick=()=>{const cols=['id','title','type','style','made','due','duration','views','video','cover',...allpl.map(k=>k+'_state'),...allpl.map(k=>k+'_posted')];
+    const rows=list.map(p=>[p.id,p.title,p.type,p.style||'',p.made||'',p.due||'',p.duration||'',views(p)||'',(p.files||{}).main||'',(p.files||{}).cover||'',...allpl.map(k=>state(p,k)),...allpl.map(k=>pdate((p.posted||{})[k]))]);
+    const csv=[cols,...rows].map(r=>r.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(',')).join('\n');
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='vault-'+TODAY+'.csv';a.click()};
+}
+// ---------- Everywhere map ----------
+function vMap(){
+  const allpl=[...new Set(B.pieces.flatMap(plats))];
+  const rows=allpl.map(k=>{const ps=B.pieces.filter(p=>k in (p.status||{}));return{k,total:ps.length,posted:ps.filter(p=>isPosted(p,k)).length,lost:ps.filter(p=>lost(p,k)).length,re:ps.filter(p=>reposts(p,k).length).length,ready:ps.filter(p=>!isPosted(p,k)&&p.status[k]!=='skipped').length}});
+  const nowhere=B.pieces.filter(p=>!anyPosted(p)&&!plats(p).every(k=>p.status[k]==='skipped')),everywhere=B.pieces.filter(p=>plats(p).length&&plats(p).every(k=>isPosted(p,k)));
+  $('#view').innerHTML=`<table><thead><tr><th>Platform</th><th>Pieces routed</th><th>Posted</th><th>Not posted yet</th><th>Lost (old account)</th><th>Re-posted</th><th>Active account</th></tr></thead><tbody>
+  ${rows.map(r=>`<tr><td><b>${PLN[r.k]||r.k}</b></td><td>${r.total}</td><td>${r.posted}</td><td>${r.ready}</td><td>${r.lost?`<b style="color:var(--terra)">${r.lost}</b>`:0}</td><td>${r.re}</td><td>${esc((active(r.k)||{}).name||'')}</td></tr>`).join('')}</tbody></table>
+  <h3 style="font:700 13px var(--serif);letter-spacing:.1em;margin:22px 0 8px">POSTED EVERYWHERE IT WAS ROUTED (${everywhere.length})</h3><div>${everywhere.map(p=>`<span class="chip ok">#${num(p)} ${esc(p.title)}</span>`).join('')||'<span class="meta">none yet</span>'}</div>
+  <h3 style="font:700 13px var(--serif);letter-spacing:.1em;margin:22px 0 8px">NOT POSTED ANYWHERE YET (${nowhere.length})</h3><div>${nowhere.map(p=>`<span class="chip">#${num(p)} ${esc(p.title)}</span>`).join('')||'<span class="meta">none</span>'}</div>`;
+}
+// ---------- Accounts ----------
+function vAcc(){
+  const allpl=[...new Set([...Object.keys(PLN).filter(k=>k!=='substack'),...Object.keys(B.accounts||{})])];
+  $('#view').innerHTML=`<div class="note">Starting over on a platform? <b>Retire</b> the old account (you keep its history) and add the new one. Every piece that was live on the retired account lands in <b>Re-upload</b>, best first, with the video, caption and cover one click away.</div>
+  ${allpl.map(k=>`<div class="acc"><h3>${PLN[k]||k}</h3>${accs(k).map((a,i)=>`<div class="a"><span class="chip ${a.status==='active'?'ok':'lost'}">${a.status}</span><b>${esc(a.name)}</b><span class="meta">${a.since?'since '+esc(a.since):''}${a.until?' · until '+esc(a.until):''}${a.note?' · '+esc(a.note):''}</span><span style="flex:1"></span>
+  ${a.status==='active'?`<button class="btn red" data-r="${k}|${i}">Retire</button>`:''}<button class="btn" data-n="${k}|${i}">Rename</button></div>`).join('')||'<div class="meta">No account saved yet.</div>'}
+  <div class="acts" style="margin-top:8px"><button class="btn gold" data-add="${k}">Add account</button></div></div>`).join('')}`;
+  document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{const k=b.dataset.add;modal('New '+(PLN[k]||k)+' account',[['name','Handle or name','@'],['since','Started on',TODAY]],v=>save(bb=>{bb.accounts=bb.accounts||{};(bb.accounts[k]=bb.accounts[k]||[]).forEach(a=>{if(a.status==='active'){a.status='retired';a.until=a.until||v.since}});bb.accounts[k].push({name:v.name||'new account',status:'active',since:v.since})},'Account added'))});
+  document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{const [k,i]=b.dataset.r.split('|');if(!confirm('Retire this account? Its posts move to the re-upload list.'))return;save(bb=>{const a=bb.accounts[k][+i];a.status='retired';a.until=TODAY},'Retired')});
+  document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{const [k,i]=b.dataset.n.split('|');const a=accs(k)[+i];modal('Rename',[['name','Handle or name',a.name]],v=>save(bb=>{const old=bb.accounts[k][+i].name;bb.accounts[k][+i].name=v.name;for(const p of bb.pieces)for(const r of ((p.reposts||{})[k]||[]))if(r.account===old)r.account=v.name},'Renamed'))});
+}
+// ---------- Help ----------
+function vHelp(){
+  $('#view').innerHTML=`<div class="note"><b>The Vault is the database of everything you made.</b> It reads the same board as Pantheon, so every reel, carousel and post is already in it, with where it went and when.</div>
+  <ol style="line-height:1.8"><li><b>Re-upload</b>: pick a platform. With the old account retired, it lists everything that was live there, best first (views from your stats, else newest). Plan the queue at N a day, then for each one: Download MP4, Copy caption, post it, Mark re-posted (add the link if you want).</li>
+  <li><b>Keep the videos forever</b>: download the MP4s once (each Download button opens the file), then run <code>node dashboard/vault-import.mjs ~/Downloads</code>. It matches every file to its piece by name, copies it to <code>dashboard/files/vault/</code> (kept out of git) and the Vault plays it right here, offline.</li>
+  <li><b>All pieces</b>: search every title, style and caption, filter by platform and state (posted, not posted, lost, skipped), sort by views, export to CSV.</li>
+  <li><b>Everywhere map</b>: per platform how much went out, what is lost, what is re-posted, plus pieces that never went out anywhere.</li>
+  <li><b>Accounts</b>: one list per platform. Retire an old one and add the new one any time.</li></ol>`;
+}
+load();
+</script>
+</body>
+</html>
