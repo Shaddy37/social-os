@@ -5819,7 +5819,7 @@
     "facebook": [
      {
       "label": "Profile caption",
-      "text": "The vibe coder starter pack ����\n⠀\n47 app ideas. 14 domains. 0 apps live.\nStill launching next week.\n⠀\nHow many of these do you own?"
+      "text": "The vibe coder starter pack �����\n⠀\n47 app ideas. 14 domains. 0 apps live.\nStill launching next week.\n⠀\nHow many of these do you own?"
      }
     ],
     "pinterest": [
@@ -6631,7 +6631,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/65e70b39-0880-5bdc-857a-7030a5dcf649/r58_jensen_final_v2voice.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/11d8d286-3311-5a2d-92e4-01204c1388c4/r58_cover.jpg",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/3eb85a4c-8dae-5383-8a28-5f416bd05471/r58_pin_1000x1500.jpg"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/3eb85a4c-8dae-5383-8a28-5f416bd05471/r58_pin_1000x1500.jpg",
+    "pack": "files/packs/reel-58.txt"
    },
    "status": {
     "instagram": "posted",
@@ -6692,7 +6693,45 @@
    "duration": 50,
    "style": "Editorial Poster",
    "due": "2026-11-19",
-   "skipped": {}
+   "skipped": {},
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "What was your first job? Sources are in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Sources are in the caption: NVIDIA's own corporate timeline, photos from Wikimedia Commons. Want the full list? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here are the sources for the reel:\n\nPhotos: Wikimedia Commons (Presidential Office of Taiwan CC BY 2.0, NVIDIA Taiwan CC BY 2.0, Anders Eidesvik CC BY-SA 4.0, RIVA 128 public domain). Company history: NVIDIA corporate timeline, nvidia.com."
+    },
+    {
+     "label": "Reply: \"wow / insane / didn't know this\"",
+     "text": "Right? I had the same reaction when I found it. Who would you send this to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. I went with the published numbers from the sources in the caption, happy to be corrected if you have a newer one."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "I make these with AI voice and code-built animation, no editing app. Follow along, I share the prompts on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "Noted! What topic should I do next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
   },
   {
    "id": "fb-2026-11-19-comment-ai-grok-list",
@@ -7346,16 +7385,23 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/42bb1064-020a-5637-98ab-fb553910e9d0/r59_final.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/803d6d02-7721-510f-9e2b-4a4a2e6b71b1/r59_cover.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/5b611324-b516-59b9-a6f8-e32c48aa78bb/r59_pin.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/5b611324-b516-59b9-a6f8-e32c48aa78bb/r59_pin.jpg?view=open",
+    "pack": "files/packs/reel-59.txt"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-20T10:28",
+    "facebook": "2026-11-20T10:29",
+    "pinterest": "2026-11-20T10:29",
+    "tiktok": "2026-11-20T10:31",
+    "youtube": "2026-11-20T10:32"
+   },
    "copy": {
     "instagram": [
      {
@@ -7400,7 +7446,46 @@
    "thumb": "assets/thumbs/reel-59.jpg",
    "duration": 62,
    "style": "Fight Card",
-   "due": "2026-11-20"
+   "due": "2026-11-20",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Which one are you using right now, Neon or Astra? Sources are in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Sources are in the caption: the Google and OpenAI launch posts (Nov 17 and 18) plus Artificial Analysis. Want the full list? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here are the sources for the reel:\n\nPrices: Google Gemini 4 Neon launch post (Nov 18) and OpenAI GPT-6.2 post (Nov 17). Scores, cost per task, speed and tokens: Artificial Analysis."
+    },
+    {
+     "label": "Reply: \"wow / insane / didn't know this\"",
+     "text": "Right? I had the same reaction when I found it. Who would you send this to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. I went with the published numbers from the sources in the caption, happy to be corrected if you have a newer one."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The numbers are from Artificial Analysis and the two launch posts. I build the animation with code. Follow along, I share the prompts on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "Noted! What topic should I do next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ],
+   "skipped": {}
   },
   {
    "id": "reel-60",
@@ -7411,7 +7496,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/a9b108b3-25e5-5a25-9130-54cf1bb474a5/r60_final.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/b1fe19c4-f24c-5cc9-a566-9791a98bafb5/r60_cover.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/8eab5142-76a3-533c-afb1-d8b76df1c402/r60_pin.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/8eab5142-76a3-533c-afb1-d8b76df1c402/r60_pin.jpg?view=open",
+    "pack": "files/packs/reel-60.txt"
    },
    "status": {
     "instagram": "ready",
@@ -7465,7 +7551,45 @@
    "thumb": "assets/thumbs/reel-60.jpg",
    "duration": 53,
    "style": "Editorial Poster",
-   "due": "2026-11-20"
+   "due": "2026-11-20",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "What side project are you working on right now? Sources are in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Sources are in the caption: The Linux Foundation and linux.com. Want the full list? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here are the sources for the reel:\n\nLinux history: The Linux Foundation and linux.com. Photos: Krd (CC BY-SA 3.0), Beraldo Leal (CC BY 2.0), Konstantin Lanzet (CC BY-SA 3.0), NASA (public domain). Tux by Larry Ewing, Git logo by Jason Long (CC BY 3.0)."
+    },
+    {
+     "label": "Reply: \"wow / insane / didn't know this\"",
+     "text": "Right? I had the same reaction when I found it. Who would you send this to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. I went with the published numbers from the sources in the caption, happy to be corrected if you have a newer one."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "I make these with AI voice and code-built animation. Follow along, I share the prompts on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "Noted! What topic should I do next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
   },
   {
    "id": "ig-2026-11-20-screen-time",
@@ -7630,13 +7754,16 @@
    ],
    "thumb": "assets/thumbs/ig-2026-11-20-carousel-30-things.png",
    "status": {
-    "instagram": "ready",
+    "instagram": "posted",
     "tiktok": "ready",
     "pinterest": "ready",
-    "linkedin": "ready",
+    "linkedin": "posted",
     "x": "ready"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-11-20T10:41",
+    "instagram": "2026-11-20T13:27"
+   },
    "copy": {
     "instagram": [
      {
@@ -7702,7 +7829,8 @@
     "word": "AGENT",
     "gives": "all 30 Claude Code add-ons with links, sorted by team, plus the 5 to install first",
     "file": "instagram/carousels/2026-11-20-30-things/AGENT.txt"
-   }
+   },
+   "skipped": {}
   },
   {
    "id": "reel-61",
@@ -7713,7 +7841,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/4e39e651-cbaf-595f-9710-7829584f9f32/r61_final.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/0c87053c-ade5-5a86-9748-105f1326cab4/r61_cover.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/91c6d7eb-3f7d-525a-a63d-4ffabf373d5a/r61_pin.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/91c6d7eb-3f7d-525a-a63d-4ffabf373d5a/r61_pin.jpg?view=open",
+    "pack": "files/packs/reel-61.txt"
    },
    "status": {
     "instagram": "ready",
@@ -7767,7 +7896,45 @@
    "thumb": "assets/thumbs/reel-61.jpg",
    "duration": 60,
    "style": "Paper Trail",
-   "due": "2026-11-21"
+   "due": "2026-11-21",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Which of the 8 companies surprised you most? Sources are in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Sources are in the caption: the arXiv paper 1706.03762 and Wired. Want the full list? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here are the sources for the reel:\n\nPaper: Vaswani et al., \"Attention Is All You Need\", arXiv 1706.03762 (2017). Where the authors went: Wired (2024) and company announcements."
+    },
+    {
+     "label": "Reply: \"wow / insane / didn't know this\"",
+     "text": "Right? I had the same reaction when I found it. Who would you send this to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. I went with the published numbers from the sources in the caption, happy to be corrected if you have a newer one."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The page in the reel is the real arXiv PDF. I animate it with code. Follow along, I share the prompts on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "Noted! What topic should I do next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
   },
   {
    "id": "reel-62",
@@ -7778,7 +7945,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/739981a4-a5f1-5b49-b86c-edfe3c0daa93/r62_subagents_final.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/9397c4ad-302e-542b-8011-7e2c25dffa4a/r62_cover_v2.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/fc464a42-f1ab-5caa-ab7c-24a3abc0c2ea/r62_pin_v2.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/fc464a42-f1ab-5caa-ab7c-24a3abc0c2ea/r62_pin_v2.jpg?view=open",
+    "pack": "files/packs/reel-62.txt"
    },
    "status": {
     "instagram": "ready",
@@ -7832,7 +8000,45 @@
    "thumb": "assets/thumbs/reel-62.jpg",
    "duration": 48,
    "style": "Kinetic List",
-   "due": "2026-11-21"
+   "due": "2026-11-21",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "What job would you hand to a subagent first? Sources are in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Sources are in the caption: the official Claude Code docs, Create custom subagents. Want the full list? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here are the sources for the reel:\n\nClaude Code docs, \"Create custom subagents\": code.claude.com/docs/en/sub-agents"
+    },
+    {
+     "label": "Reply: \"wow / insane / didn't know this\"",
+     "text": "Right? I had the same reaction when I found it. Who would you send this to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. I went with the published numbers from the sources in the caption, happy to be corrected if you have a newer one."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The screenshots are the real Claude Code docs. Everything else is built with code. Follow along, I share the prompts on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "Noted! What topic should I do next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
   },
   {
    "id": "reel-63",
@@ -7843,7 +8049,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/6d935e58-6841-5bfe-98ab-c967e6bddc12/r63_room731_final.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/d47721b7-b2f8-5690-a26c-784fe66d6985/r63_cover.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/4b8a0a88-ca07-5dbb-bc7f-7b8f812dc1f7/r63_pin.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/4b8a0a88-ca07-5dbb-bc7f-7b8f812dc1f7/r63_pin.jpg?view=open",
+    "pack": "files/packs/reel-63.txt"
    },
    "status": {
     "instagram": "ready",
@@ -7897,7 +8104,45 @@
    "thumb": "assets/thumbs/reel-63.jpg",
    "duration": 50,
    "style": "Paper Halftone",
-   "due": "2026-11-21"
+   "due": "2026-11-21",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Would you have sold to Google or Baidu? Sources are in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Sources are in the caption: Cade Metz's book Genius Makers and Wired. Want the full list? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here are the sources for the reel:\n\nStory: Cade Metz, \"Genius Makers\" (2021) and Wired. Paper: Krizhevsky, Sutskever, Hinton, NIPS 2012. Nobel: nobelprize.org (Physics 2024). Photos: Eviatar Bach (CC BY-SA 3.0), Arthur Petron (CC BY-SA 4.0), Dietmar Rabich (CC BY-SA 4.0)."
+    },
+    {
+     "label": "Reply: \"wow / insane / didn't know this\"",
+     "text": "Right? I had the same reaction when I found it. Who would you send this to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. I went with the published numbers from the sources in the caption, happy to be corrected if you have a newer one."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "Real photos from Wikimedia Commons and the real 2012 paper, animated with code. Follow along, I share the prompts on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "Noted! What topic should I do next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
   },
   {
    "id": "fb-2026-11-20-compacting-panic",
@@ -7945,9 +8190,11 @@
     "main": "files/2026-11-20/fb-thirty-skills.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-20T10:26"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -7965,7 +8212,665 @@
     ]
    },
    "alt": "Two-panel ink comic on white. Top, captioned Claude Code with 1 skill, with the Claude logo: a small happy robot sprints carrying one box. Bottom, captioned Claude Code after I installed all 30: the same robot crawls, exhausted, under a giant swaying tower of boxes, toolboxes, backpacks and plugs.",
-   "thumb": "assets/thumbs/fb-2026-11-20-thirty-skills.png"
+   "thumb": "assets/thumbs/fb-2026-11-20-thirty-skills.png",
+   "skipped": {}
+  },
+  {
+   "id": "reel-64",
+   "type": "reel",
+   "title": "64 10 animation styles (comment PROMPTS)",
+   "made": "2026-11-20",
+   "note": "Comment Magnet NEW: no voice, keyword PROMPTS, DM freebies/PROMPTS-10-ANIMATION-STYLES.md after they follow",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/86737e19-771a-5ae7-a27c-52206b1eeb22/r64_10_animation_styles_PROMPTS.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/0a82111a-cddc-5e21-acf6-5dd71b57c0e4/r64_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/9c674131-2f68-5672-a7d7-b0338382eaf6/r64_pin.jpg?view=open",
+    "pack": "files/packs/reel-64.txt",
+    "freebie_pdf": "https://t9018822343.p.clickup-attachments.com/t9018822343/efec65d7-0a7d-5103-8b80-2da5d33c65ba/PROMPTS-reel-64.pdf?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "10 animation styles, one rocket: Blueprint, Synthwave, Pixel Art, Paper Cutout, Isometric, Ink Wash, Watercolor, Pop Art, Low Poly and ASCII. Each one comes from a single prompt you can paste into Claude or ChatGPT.\n\nFollow me, then comment PROMPTS and I'll DM you all 10.\n\n#aianimation #claudeai #motiondesign #aiprompts #creativecoding"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "10 animation styles from 10 prompts (comment PROMPTS) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "One rocket launch in 10 styles: Blueprint, Synthwave, Pixel Art, Paper Cutout, Isometric, Ink Wash, Watercolor, Pop Art, Low Poly and ASCII.\n\nSubscribe, then comment PROMPTS and I'll send you all 10 prompts.\n#aianimation #claudeai #motiondesign"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "10 animation styles, same rocket: Blueprint, Synthwave, Pixel Art, Paper Cutout, Isometric, Ink Wash, Watercolor, Pop Art, Low Poly, ASCII. Follow, then comment PROMPTS and I'll send all 10. #aianimation #claudeai #motiondesign #aiprompts"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "10 animation styles, one rocket: Blueprint, Synthwave, Pixel Art, Paper Cutout, Isometric, Ink Wash, Watercolor, Pop Art, Low Poly and ASCII.\n\nFollow me, then comment PROMPTS and I'll message you all 10 prompts."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "10 animation styles with AI prompts (Blueprint to ASCII)"
+     },
+     {
+      "label": "Description",
+      "text": "The same rocket launch in 10 animation styles: Blueprint, Synthwave, Pixel Art, Paper Cutout, Isometric, Ink Wash, Watercolor, Pop Art, Low Poly, ASCII. Motion design ideas, AI animation prompts, creative coding."
+     }
+    ]
+   },
+   "alt": "Light grey dot-grid reel titled \"10 animation styles\" with the 10 in a violet to orange gradient and the line \"Same rocket, ten looks\". A numbered list on the left highlights each style while a phone-shaped card on the right plays a rocket lifting off in that style: white lines on a blue blueprint grid, a neon outline over a synthwave sun and grid, pixel art under a crescent moon, layered paper cutout hills and clouds, an isometric floating island, grey ink wash mountains with a red sun, soft watercolor, a pop art comic burst saying WHOOSH, faceted low poly, and green ASCII characters. A pill reads \"Follow + comment PROMPTS for all 10 prompts\". It ends on scrolling rows of the styles around \"Comment PROMPTS\".",
+   "thumb": "assets/thumbs/reel-64.jpg",
+   "duration": 24,
+   "style": "Comment Magnet",
+   "due": "2026-11-22",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below the moment the reel goes live.\n2. Every time someone comments PROMPTS: reply in public with one of the 6 replies (rotate them, never the same one twice in a row).\n3. Open their profile. Following you? Send DM A, then the 4 freebie parts in order. Not following? Send DM B.\n4. When they reply \"done\", send DM C, then the freebie parts.\n5. Next day, send the follow-up to everyone who got it.\nReply within the first hour if you can, fast replies push the reel."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Comment PROMPTS and I'll DM you all 10 animation style prompts. Follow me first so it doesn't land in your message requests."
+    },
+    {
+     "label": "Public replies (rotate these)",
+     "text": "1. Sent! Check your DMs\n2. Just sent it, check your inbox\n3. Done, it's in your DMs\n4. On its way, check your messages\n5. Sent you all 10 animation style prompts\n6. In your DMs now, enjoy"
+    },
+    {
+     "label": "DM A: they already follow",
+     "text": "Hey! Thanks for commenting PROMPTS. Here are all 10 animation style prompts from the reel (a rocket lifting off in 10 styles). Sending it in 4 messages below."
+    },
+    {
+     "label": "DM B: not following yet",
+     "text": "Hey! Happy to send you all 10 animation style prompts. Give me a quick follow first and reply \"done\", then I'll send everything right here."
+    },
+    {
+     "label": "DM C: after they reply done",
+     "text": "Thank you! Here it is, 4 messages coming up."
+    },
+    {
+     "label": "Freebie part 1 of 4",
+     "text": "10 animation style prompts (DM for keyword PROMPTS)\n\nPaste into Claude (or ChatGPT) and ask for \"a single HTML file, 9:16, looping animation\". Swap the rocket for your subject.\n\n1. Blueprint: A rocket lifting off drawn as a technical blueprint. Deep blue background with a fine white grid and a bolder grid every 5 cells. White 2 px outlines only, a dashed trajectory line, a dimension line with \"H 42.0 m\", a counting \"ALT\" readout in yellow mono text and a title block box in the corner.\n\n2. Synthwave: A rocket launching into a 1980s synthwave sunset. Purple to hot pink sky, a striped yellow to pink sun, dark mountain silhouettes, a magenta perspective grid scrolling toward the viewer, the rocket as a glowing cyan neon outline with a pink light trail and bloom."
+    },
+    {
+     "label": "Freebie part 2 of 4",
+     "text": "3. Pixel Art: A rocket launch in 16-bit pixel art. Render at low resolution and scale up with nearest neighbor. Twinkling pixel stars, a crescent moon, green ground, a grey pad, a white and red pixel rocket with a 2-frame flickering flame and pixel smoke puffs.\n\n4. Paper Cutout: A rocket launch made of layered paper cutouts. Warm peach sky, three layers of torn-paper hills, clouds drifting, every layer with a soft drop shadow and paper grain, big white cutout smoke clouds at the base.\n\n5. Isometric: A rocket lifting off a small floating isometric island. Grass top with dirt sides, a launch pad, a red tower, little cube trees, three-tone shading on every face, a shadow that shrinks as the rocket rises, the island gently bobbing."
+    },
+    {
+     "label": "Freebie part 3 of 4",
+     "text": "6. Ink Wash: A rocket launch as a Chinese ink wash painting. Rice paper texture, misty grey mountain layers fading upward, a red sun, the rocket drawn in thick black brush strokes, ink smoke that blooms and spreads, a red seal stamp in the corner.\n\n7. Watercolor: A rocket launch painted in watercolor. Paper grain, blotchy sky washes, darker pigment pooling at the edges of each shape, soft orange flame bleeding into the paper, a few paint splatters.\n\n8. Pop Art: A rocket launch in Roy Lichtenstein pop art. Yellow background with red Ben-Day dots, white speed lines bursting from the rocket, thick black outlines, flat red, white and blue fills, a comic burst that pops in with \"WHOOSH!\".\n\n9. Low Poly: A rocket launch in low poly style. A triangulated sunset sky, faceted green mountains, a rocket built from flat-shaded triangles (light side and dark side), a triangle flame that flickers."
+    },
+    {
+     "label": "Freebie part 4 of 4",
+     "text": "10. ASCII: A rocket launch drawn only with ASCII characters on a black terminal. Map brightness to the ramp \" .:-=+*#%@\", green characters, orange characters for the flame, faint scanlines, random characters flickering in the exhaust."
+    },
+    {
+     "label": "Follow-up (next day)",
+     "text": "Did you try one yet? If you make something with it, send it to me, I might share it in my stories."
+    },
+    {
+     "label": "Reply to \"how did you make this?\"",
+     "text": "I build these with AI writing the code, frame by frame. Comment PROMPTS and I'll send you all 10 animation style prompts."
+    }
+   ]
+  },
+  {
+   "id": "reel-65",
+   "type": "reel",
+   "title": "65 6 GitHub repos for animation (comment REPOS)",
+   "made": "2026-11-20",
+   "note": "Comment Magnet NEW: no voice, keyword REPOS, DM freebies/REPOS-6-ANIMATION.md after they follow",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/7416db51-2719-574a-8008-1bd32dc978c8/r65_6_github_repos_REPOS.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/2c16c760-f7bc-574c-ad37-faeef420156f/r65_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/02c49298-4178-5b21-9891-388c6def12b7/r65_pin.jpg?view=open",
+    "pack": "files/packs/reel-65.txt",
+    "freebie_pdf": "https://t9018822343.p.clickup-attachments.com/t9018822343/bbf305ce-6ed3-5beb-a86f-c6932059a78b/REPOS-reel-65.pdf?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "6 free GitHub repos for animation: Remotion (videos in React), three.js (3D in the browser), GSAP (smooth web animation), Motion Canvas (animate with code), Anthropic's skills repo (algorithmic-art and more for Claude) and Lottie (After Effects on the web).\n\nFollow me, then comment REPOS and I'll DM you all 6 links.\n\n#github #opensource #motiondesign #webanimation #claudeai"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "6 free GitHub repos for animation (comment REPOS) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Remotion, three.js, GSAP, Motion Canvas, anthropics/skills and Lottie: six open source repos for video, 3D and web animation.\n\nSubscribe, then comment REPOS and I'll send you all 6 links.\n#github #opensource #motiondesign"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "6 free GitHub repos for animation: Remotion, three.js, GSAP, Motion Canvas, anthropics/skills, Lottie. Follow, then comment REPOS and I'll send all 6 links. #github #opensource #motiondesign #webanimation"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "6 free GitHub repos for animation: Remotion, three.js, GSAP, Motion Canvas, anthropics/skills and Lottie.\n\nFollow me, then comment REPOS and I'll message you all 6 links."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "6 free GitHub repos for animation (open source)"
+     },
+     {
+      "label": "Description",
+      "text": "Remotion for videos in React, three.js for 3D, GSAP for web animation, Motion Canvas for code animation, anthropics/skills for Claude, Lottie for After Effects on the web. Developer tools, motion design, open source."
+     }
+    ]
+   },
+   "alt": "Light grey dot-grid reel titled \"6 GitHub repos for animation\" with the 6 in a violet to orange gradient. A numbered list on the left highlights each repo while a phone-shaped card shows its real GitHub card (name, stars, forks) above a small live demo: a spinning React atom over a video timeline for Remotion, a rotating wireframe icosahedron for three.js, bouncing green boxes with an ease curve for GSAP, a circle and square animating from code for Motion Canvas, a skills folder list with flowing generative lines for anthropics/skills, and bouncing dots and a morphing loop for Lottie. A pill reads \"Follow + comment REPOS for all 6 links\". It ends on scrolling repo cards around \"Comment REPOS\".",
+   "thumb": "assets/thumbs/reel-65.jpg",
+   "duration": 20,
+   "style": "Comment Magnet",
+   "due": "2026-11-22",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below the moment the reel goes live.\n2. Every time someone comments REPOS: reply in public with one of the 6 replies (rotate them, never the same one twice in a row).\n3. Open their profile. Following you? Send DM A, then the 1 freebie part in order. Not following? Send DM B.\n4. When they reply \"done\", send DM C, then the freebie parts.\n5. Next day, send the follow-up to everyone who got it.\nReply within the first hour if you can, fast replies push the reel."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Comment REPOS and I'll DM you all 6 repo links. Follow me first so it doesn't land in your message requests."
+    },
+    {
+     "label": "Public replies (rotate these)",
+     "text": "1. Sent! Check your DMs\n2. Just sent it, check your inbox\n3. Done, it's in your DMs\n4. On its way, check your messages\n5. Sent you all 6 repo links\n6. In your DMs now, enjoy"
+    },
+    {
+     "label": "DM A: they already follow",
+     "text": "Hey! Thanks for commenting REPOS. Here are all 6 repo links from the reel (6 animation repos). Sending it in 1 message below."
+    },
+    {
+     "label": "DM B: not following yet",
+     "text": "Hey! Happy to send you all 6 repo links. Give me a quick follow first and reply \"done\", then I'll send everything right here."
+    },
+    {
+     "label": "DM C: after they reply done",
+     "text": "Thank you! Here it is, 1 message coming up."
+    },
+    {
+     "label": "Freebie part 1 of 1",
+     "text": "6 GitHub repos for animation (DM for keyword REPOS)\n\n1. Remotion: make videos programmatically with React. https://github.com/remotion-dev/remotion\n\n2. three.js: the JavaScript 3D library. https://github.com/mrdoob/three.js\n\n3. GSAP: the GreenSock animation platform for the web. https://github.com/greensock/GSAP\n\n4. Motion Canvas: visualize your ideas with code. https://github.com/motion-canvas/motion-canvas\n\n5. anthropics/skills: Anthropic's public Agent Skills repo (algorithmic-art, canvas-design, slack-gif-creator and more). https://github.com/anthropics/skills\n\n6. Lottie: render After Effects animations on web, iOS and Android. https://github.com/airbnb/lottie-web"
+    },
+    {
+     "label": "Follow-up (next day)",
+     "text": "Did you try one yet? If you make something with it, send it to me, I might share it in my stories."
+    },
+    {
+     "label": "Reply to \"how did you make this?\"",
+     "text": "I build these with AI writing the code, frame by frame. Comment REPOS and I'll send you all 6 repo links."
+    }
+   ]
+  },
+  {
+   "id": "reel-66",
+   "type": "reel",
+   "title": "66 10 art movements (comment ART)",
+   "made": "2026-11-20",
+   "note": "Comment Magnet: no voice, keyword ART, DM freebies/ART-10-MOVEMENTS-PROMPTS.md after they follow",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/ec69c9fb-275e-5e9e-a137-9ca5eaae75cb/r66_10_art_movements_ART.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/c635e921-6cc9-54c7-83e5-ed6252f9021d/r66_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/134d6d2e-d738-5167-be80-b3bbb53c11af/r66_pin.jpg?view=open",
+    "pack": "files/packs/reel-66.txt",
+    "freebie_pdf": "https://t9018822343.p.clickup-attachments.com/t9018822343/52ab51dd-438f-545c-a6a2-b108b0187b7c/ART-reel-66.pdf?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "10 art movements, one sailboat: Ukiyo-e, Bauhaus, De Stijl, Art Deco, Pointillism, Cubism, Constructivism, Memphis, Art Nouveau and Post-Impressionism. Each one is a single prompt you can paste into Claude or ChatGPT.\n\nFollow me, then comment ART and I'll DM you all 10.\n\n#artmovements #aiart #claudeai #aiprompts #graphicdesign"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "10 art movements from 10 prompts (comment ART) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "One sailboat in 10 art movements: Ukiyo-e, Bauhaus, De Stijl, Art Deco, Pointillism, Cubism, Constructivism, Memphis, Art Nouveau, Post-Impressionism.\n\nSubscribe, then comment ART and I'll send you all 10 prompts.\n#artmovements #aiart #aiprompts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Same sailboat, 10 art movements: Ukiyo-e to Post-Impressionism. Which one is your favorite?\n\nFollow, then comment ART and I'll send all 10 prompts.\n\n#artmovements #aiart #aiprompts #designtok"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "One sailboat, 10 art movements: Ukiyo-e, Bauhaus, De Stijl, Art Deco, Pointillism, Cubism, Constructivism, Memphis, Art Nouveau and Post-Impressionism.\n\nFollow me, then comment ART and I'll message you all 10 prompts."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "10 art movements with AI prompts (Ukiyo-e to Post-Impressionism)"
+     },
+     {
+      "label": "Description",
+      "text": "The same sailboat in 10 famous art movements: Ukiyo-e, Bauhaus, De Stijl, Art Deco, Pointillism, Cubism, Constructivism, Memphis, Art Nouveau, Post-Impressionism. Art history references, AI art prompts, graphic design inspiration."
+     }
+    ]
+   },
+   "alt": "Light grey dot-grid reel titled \"10 art movements\" with the 10 in a violet to orange gradient and the line \"Same sailboat, ten masters\". A numbered list on the left highlights each movement while a phone-shaped card plays an animated sailboat at sea in that movement: a Ukiyo-e great wave with a red sun, Bauhaus circles and triangles, a De Stijl grid in red, yellow and blue, gold Art Deco sunburst, Pointillism dots, faceted Cubism, a red and black Constructivism diagonal, Memphis confetti and zigzags, an Art Nouveau whiplash frame, and Post-Impressionism swirls under a yellow moon. Each card is labeled with the movement, place and decade. A pill reads \"Follow + comment ART for all 10 prompts\". It ends on scrolling rows of all 10 around \"Comment ART\".",
+   "thumb": "assets/thumbs/reel-66.jpg",
+   "duration": 24,
+   "style": "Comment Magnet",
+   "due": "2026-11-23",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below the moment the reel goes live.\n2. Every time someone comments ART: reply in public with one of the 6 replies (rotate them, never the same one twice in a row).\n3. Open their profile. Following you? Send DM A, then the 3 freebie parts in order. Not following? Send DM B.\n4. When they reply \"done\", send DM C, then the freebie parts.\n5. Next day, send the follow-up to everyone who got it.\nReply within the first hour if you can, fast replies push the reel."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Comment ART and I'll DM you all 10 art movement prompts. Follow me first so it doesn't land in your message requests."
+    },
+    {
+     "label": "Public replies (rotate these)",
+     "text": "1. Sent! Check your DMs\n2. Just sent it, check your inbox\n3. Done, it's in your DMs\n4. On its way, check your messages\n5. Sent you all 10 art movement prompts\n6. In your DMs now, enjoy"
+    },
+    {
+     "label": "DM A: they already follow",
+     "text": "Hey! Thanks for commenting ART. Here are all 10 art movement prompts from the reel (a sailboat in 10 art movements). Sending it in 3 messages below."
+    },
+    {
+     "label": "DM B: not following yet",
+     "text": "Hey! Happy to send you all 10 art movement prompts. Give me a quick follow first and reply \"done\", then I'll send everything right here."
+    },
+    {
+     "label": "DM C: after they reply done",
+     "text": "Thank you! Here it is, 3 messages coming up."
+    },
+    {
+     "label": "Freebie part 1 of 3",
+     "text": "10 art movements, one subject (the ART freebie)\nPaste any prompt into Claude, ChatGPT or Gemini. Swap \"a sailboat at sea\" for your own subject. Ask for \"a looping animated SVG\" or \"a single HTML file with CSS animation\" if you want motion like the reel.\n\n1. Ukiyo-e: A sailboat at sea in the style of an Edo-period Japanese woodblock print. Prussian blue and beige paper, a towering curling wave with white claw-like foam, a small snow-capped mountain, a red sun, flat color areas with thin dark outlines, a red seal stamp in the corner.\n\n2. Bauhaus: A sailboat at sea as a Bauhaus poster. Only circles, triangles and rectangles in red, yellow, blue and black on cream. A big red circle sun, blue half-circle waves, a yellow triangle sail, thick black bars, no gradients."
+    },
+    {
+     "label": "Freebie part 2 of 3",
+     "text": "3. De Stijl: A sailboat at sea in the style of De Stijl. Only horizontal and vertical lines, thick black grid lines, flat rectangles of primary red, yellow and blue on white. Build the sail and hull from rectangles.\n\n4. Art Deco: A sailboat at sea as a 1920s Art Deco travel poster. Black background, gold sunburst rays, stepped symmetrical waves, a geometric sail with fine parallel lines, a double gold border with fan corners.\n\n5. Pointillism: A sailboat at sea painted in Pointillism. Build everything from small dots of pure color placed side by side, warm sunset sky, blue and green dotted sea, no outlines.\n\n6. Cubism: A sailboat at sea in Analytical Cubism. Break the scene into angular facets, show the boat from slightly different angles in each facet, muted ochres, browns and grey-blues, dark facet edges."
+    },
+    {
+     "label": "Freebie part 3 of 3",
+     "text": "7. Constructivism: A sailboat at sea as a Russian Constructivist poster. Red, black and off-white only, a huge red diagonal wedge, a black circle, bold diagonal lines, a red flag on the mast, strong dynamic angles.\n\n8. Memphis: A sailboat at sea in the 1980s Memphis Group style. Pastel pink background, confetti triangles, squiggles and dot grids, teal zigzag waves, thick black outlines, playful clashing colors.\n\n9. Art Nouveau: A sailboat at sea as an Art Nouveau poster. Flowing whiplash curves, an ornamental frame, a golden sun with wavy rays, curling teal waves, muted greens, creams and golds.\n\n10. Post-Impressionism: A sailboat at sea at night in a swirling Post-Impressionist style. Short thick brush strokes that follow swirling currents, a glowing yellow moon with rings, deep blues, a dark boat silhouette."
+    },
+    {
+     "label": "Follow-up (next day)",
+     "text": "Did you try one yet? If you make something with it, send it to me, I might share it in my stories."
+    },
+    {
+     "label": "Reply to \"how did you make this?\"",
+     "text": "I build these with AI writing the code, frame by frame. Comment ART and I'll send you all 10 art movement prompts."
+    }
+   ]
+  },
+  {
+   "id": "reel-67",
+   "type": "reel",
+   "title": "67 6 Claude skills to install (comment SKILLS)",
+   "made": "2026-11-20",
+   "note": "Comment Magnet: no voice, keyword SKILLS, DM freebies/SKILLS-6-CLAUDE-INSTALL.md after they follow",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/376195de-5237-5312-a4c4-4667dd99e379/r67_6_claude_skills_SKILLS.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/05bc33d2-3579-5125-abf9-bf09d1066aaa/r67_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/102db521-2240-5d9d-8a65-4969a78f96dc/r67_pin.jpg?view=open",
+    "pack": "files/packs/reel-67.txt",
+    "freebie_pdf": "https://t9018822343.p.clickup-attachments.com/t9018822343/6e928a9c-d698-54f2-987d-434cf3a737b6/SKILLS-reel-67.pdf?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "6 free Claude skills from Anthropic's GitHub: frontend-design, algorithmic-art, canvas-design, slack-gif-creator, theme-factory and skill-creator. Each card shows the skill's real SKILL.md and what it makes.\n\nFollow me, then comment SKILLS and I'll DM you the install steps for Claude Code.\n\n#claudeai #claudecode #anthropic #aitools #github"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "6 free Claude skills to install (comment SKILLS) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "6 skills from github.com/anthropics/skills: frontend-design, algorithmic-art, canvas-design, slack-gif-creator, theme-factory, skill-creator.\n\nSubscribe, then comment SKILLS and I'll send you the install steps for Claude Code.\n#claudeai #claudecode #anthropic"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "6 free Claude skills you can install today: frontend-design, algorithmic-art, canvas-design, slack-gif-creator, theme-factory, skill-creator.\n\nFollow, then comment SKILLS and I'll send the install steps.\n\n#claudeai #claudecode #aitools #coding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "6 free Claude skills from Anthropic's GitHub: frontend-design, algorithmic-art, canvas-design, slack-gif-creator, theme-factory and skill-creator.\n\nFollow me, then comment SKILLS and I'll message you the install steps."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "6 free Claude skills to install (anthropics/skills on GitHub)"
+     },
+     {
+      "label": "Description",
+      "text": "Six skills from Anthropic's open skills repo: frontend-design, algorithmic-art (p5.js generative art), canvas-design (PNG and PDF posters), slack-gif-creator, theme-factory (10 themes) and skill-creator. Claude Code skills, AI tools, developer resources."
+     }
+    ]
+   },
+   "alt": "Light grey dot-grid reel titled \"6 Claude skills to install\" with the 6 in a violet to orange gradient and the line \"Free, from Anthropic on GitHub\". A numbered list on the left highlights each skill while a phone-shaped card shows its real SKILL.md header typing in on a dark code panel, with a demo underneath: a generic cream landing page crossed out and replaced by a bold dark green page, p5.js flow-field lines with a seed counter and sliders, a dotted poster titled fig. 01, a bouncing pixel emoji with Slack limits 128 x 128, 10-30 fps, 48-128 colors and under 3 s, a slide cycling through 10 named themes, and a skill folder tree with an eval run. A pill reads \"Follow + comment SKILLS for the install steps\". It ends on scrolling rows of all 6 around \"Comment SKILLS\".",
+   "thumb": "assets/thumbs/reel-67.jpg",
+   "duration": 20,
+   "style": "Comment Magnet",
+   "due": "2026-11-23",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below the moment the reel goes live.\n2. Every time someone comments SKILLS: reply in public with one of the 6 replies (rotate them, never the same one twice in a row).\n3. Open their profile. Following you? Send DM A, then the 2 freebie parts in order. Not following? Send DM B.\n4. When they reply \"done\", send DM C, then the freebie parts.\n5. Next day, send the follow-up to everyone who got it.\nReply within the first hour if you can, fast replies push the reel."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Comment SKILLS and I'll DM you the 6 skills and how to install them. Follow me first so it doesn't land in your message requests."
+    },
+    {
+     "label": "Public replies (rotate these)",
+     "text": "1. Sent! Check your DMs\n2. Just sent it, check your inbox\n3. Done, it's in your DMs\n4. On its way, check your messages\n5. Sent you the 6 skills and how to install them\n6. In your DMs now, enjoy"
+    },
+    {
+     "label": "DM A: they already follow",
+     "text": "Hey! Thanks for commenting SKILLS. Here are the 6 skills and how to install them from the reel (6 Claude skills). Sending it in 2 messages below."
+    },
+    {
+     "label": "DM B: not following yet",
+     "text": "Hey! Happy to send you the 6 skills and how to install them. Give me a quick follow first and reply \"done\", then I'll send everything right here."
+    },
+    {
+     "label": "DM C: after they reply done",
+     "text": "Thank you! Here it is, 2 messages coming up."
+    },
+    {
+     "label": "Freebie part 1 of 2",
+     "text": "6 free Claude skills (the SKILLS freebie)\nAll from Anthropic's open repo: https://github.com/anthropics/skills\n\n1. frontend-design: distinctive UI that avoids the generic AI look. https://github.com/anthropics/skills/tree/main/skills/frontend-design\n\n2. algorithmic-art: generative art in p5.js with seeds and sliders. https://github.com/anthropics/skills/tree/main/skills/algorithmic-art\n\n3. canvas-design: posters and art as PNG or PDF. https://github.com/anthropics/skills/tree/main/skills/canvas-design\n\n4. slack-gif-creator: animated GIFs sized for Slack (128x128 emoji, 10-30 fps). https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator\n\n5. theme-factory: 10 ready color and font themes for slides, docs and pages. https://github.com/anthropics/skills/tree/main/skills/theme-factory\n\n6. skill-creator: build, test and improve your own skills. https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+    },
+    {
+     "label": "Freebie part 2 of 2",
+     "text": "Install in Claude Code\n\n1. Run: /plugin marketplace add anthropics/skills\n\n2. Run: /plugin install example-skills@anthropic-agent-skills\n\n3. Use one by mentioning it, for example: \"Use the algorithmic-art skill to make a flow field of ocean waves.\"\n\nClaude.ai\nThese example skills are already available on paid plans. Setup guide: https://support.claude.com/en/articles/12512180-using-skills-in-claude"
+    },
+    {
+     "label": "Follow-up (next day)",
+     "text": "Did you try one yet? If you make something with it, send it to me, I might share it in my stories."
+    },
+    {
+     "label": "Reply to \"how did you make this?\"",
+     "text": "I build these with AI writing the code, frame by frame. Comment SKILLS and I'll send you the 6 skills and how to install them."
+    }
+   ]
+  },
+  {
+   "id": "reel-68",
+   "type": "reel",
+   "title": "68 10 worlds, one paper plane (VO, comment WORLDS)",
+   "made": "2026-11-20",
+   "note": "Comment Magnet VO: Puck voice, keyword WORLDS, DM freebies/WORLDS-10-PROMPTS.md after they follow",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/3f038bce-a7da-5127-9024-e67e2ed57b63/r68_10_worlds_WORLDS.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/304ecb5b-6d9a-5541-a452-335eb9764829/r68_cover_v2.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/acbd7de6-4435-5ca9-99b1-be89f811120a/r68_pin_v2.jpg?view=open",
+    "pack": "files/packs/reel-68.txt",
+    "freebie_pdf": "https://t9018822343.p.clickup-attachments.com/t9018822343/21ad4d22-c7fb-53ac-af4e-c2ce7876f01b/WORLDS-reel-68.pdf?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "10 animation styles for AI reels: chalkboard, neon sign, stained glass, origami, Game Boy, risograph, toy bricks, thermal camera, cross-stitch and pencil sketch. One paper plane flies through all ten.\n⠀\nEach world is one prompt. Paste it into Claude or ChatGPT, swap in your own subject, and it writes the HTML canvas animation for you.\n⠀\nFollow me first, then comment WORLDS and I'll DM you all 10 prompts.\n⠀\n#aianimation #claudeai #motiondesign #aitools #reelstips"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "10 AI Animation Styles in 45 Seconds (One Paper Plane, Ten Worlds) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Chalkboard, neon sign, stained glass, origami, Game Boy, risograph, toy bricks, thermal camera, cross-stitch and pencil sketch. Each style is one prompt: paste it into Claude or ChatGPT, swap in your subject, and it builds the animation in HTML canvas. Subscribe and comment WORLDS for all 10 prompts. #aianimation #claudeai #motiondesign"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "10 animation styles your feed hasn't seen yet, one paper plane, ten worlds. Follow, then comment WORLDS and I'll send you all 10 prompts. #aianimation #claudeai #motiondesign #aitools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "One paper plane, ten animation worlds: chalkboard, neon sign, stained glass, origami, Game Boy, risograph, toy bricks, thermal camera, cross-stitch and pencil sketch. Every style is a single AI prompt you can reuse with your own subject. Follow me, then comment WORLDS and I'll send you all 10 prompts."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "10 AI Animation Styles: One Paper Plane, Ten Worlds"
+     },
+     {
+      "label": "Description",
+      "text": "Chalkboard, neon sign, stained glass, origami, Game Boy, risograph, toy bricks, thermal camera, cross-stitch and pencil sketch animation styles, each made from one AI prompt for HTML canvas. Save for your next reel idea. Follow @shadabdoai on Instagram and comment WORLDS for the prompts."
+     }
+    ]
+   },
+   "alt": "Voiceover reel. A white dotted intro shows a big gradient 10 next to the words animation styles, a pill reading Wait for number 8, a numbered list of ten styles and a phone card that flips through tiny previews. The phone zooms to full screen and a paper plane flies through ten worlds, each opening with a circle wipe from the plane: a green chalkboard with chalk clouds, a brick wall with pink and cyan neon tubes, a stained glass window with a gold sun, folded paper mountains, a four shade green Game Boy screen, a pink and blue risograph print, a plane built from toy bricks over brick towers, a purple and orange thermal camera view with a temperature reading, a cross-stitch fabric scene and a pencil sketch on paper. Each world shows its name in that style, a 1 to 10 progress counter and a short caption. The outro types a prompt, swaps the subject, writes code, shows a Follow button, a comment reading WORLDS and a DM with a prompt folder, then a live grid of all ten worlds.",
+   "thumb": "assets/thumbs/reel-68.jpg",
+   "duration": 47,
+   "style": "Comment Magnet VO",
+   "due": "2026-11-24",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below the moment the reel goes live.\n2. Every time someone comments WORLDS: reply in public with one of the 6 replies (rotate them, never the same one twice in a row).\n3. Open their profile. Following you? Send DM A, then the 4 freebie parts in order. Not following? Send DM B.\n4. When they reply \"done\", send DM C, then the freebie parts.\n5. Next day, send the follow-up to everyone who got it.\nReply within the first hour if you can, fast replies push the reel."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Comment WORLDS and I'll DM you all 10 world prompts. Follow me first so it doesn't land in your message requests."
+    },
+    {
+     "label": "Public replies (rotate these)",
+     "text": "1. Sent! Check your DMs\n2. Just sent it, check your inbox\n3. Done, it's in your DMs\n4. On its way, check your messages\n5. Sent you all 10 world prompts\n6. In your DMs now, enjoy"
+    },
+    {
+     "label": "DM A: they already follow",
+     "text": "Hey! Thanks for commenting WORLDS. Here are all 10 world prompts from the reel (a paper plane through 10 worlds). Sending it in 4 messages below."
+    },
+    {
+     "label": "DM B: not following yet",
+     "text": "Hey! Happy to send you all 10 world prompts. Give me a quick follow first and reply \"done\", then I'll send everything right here."
+    },
+    {
+     "label": "DM C: after they reply done",
+     "text": "Thank you! Here it is, 4 messages coming up."
+    },
+    {
+     "label": "Freebie part 1 of 4",
+     "text": "10 animation worlds: copy-paste prompts (reel 68, keyword WORLDS)\n\nPaste one prompt into Claude or ChatGPT. Replace [SUBJECT] with your own thing (a paper plane, a cat, your logo). Ask for one HTML file, open it in Chrome, screen record.\n\nBase (add to every prompt): \"Build one self-contained HTML file with a 1080x1920 canvas and a 10-second seamless loop at 30 fps. No libraries. [SUBJECT] moves across the scene with a gentle wave. Put the style name as a title at the top in the same style, plus a small progress pill.\"\n\n1. Chalkboard: \"Dark green board with soft smudges and a wooden ledge. Everything drawn as white chalk lines with a grainy, broken edge. Chalk clouds, hills and little crosses for stars scroll left. [SUBJECT] is a chalk outline with a dashed chalk trail.\""
+    },
+    {
+     "label": "Freebie part 2 of 4",
+     "text": "2. Neon Sign: \"Dark brick wall. Every shape is a glowing neon tube with a white core and a coloured blur. Tubes flicker on one by one at the start. Cyan zigzag ground, yellow crescent moon, mint stars, [SUBJECT] in hot pink.\"\n\n3. Stained Glass: \"The whole frame is Voronoi glass cells with thick black lead lines: blue and violet sky, green hills, a gold sun. Slow diagonal light shafts sweep across. [SUBJECT] is pale gold glass with lead outlines. Title on a cream plaque.\"\n\n4. Origami: \"Soft peach paper background. Mountains and hills are folded triangles, each with a light half and a dark half. Hexagon paper clouds. [SUBJECT] is folded paper in two tones with a soft drop shadow. Title on a paper ribbon banner.\""
+    },
+    {
+     "label": "Freebie part 3 of 4",
+     "text": "5. Game Boy: \"Render at 180x320 and scale up with nearest neighbour. Use only 4 greens: #0F380F #306230 #8BAC0F #9BBC0F. Scrolling ground tiles, pipes, pixel clouds, [SUBJECT] as a sprite, pixel font title that types on, faint LCD grid.\"\n\n6. Risograph: \"Cream paper with grain. Only two inks: fluorescent pink #FF48B0 and blue #0078BF, multiplied where they overlap. Each ink layer is speckled and slightly misregistered, wobbling a few pixels. Big pink sun, blue hills, [SUBJECT] in blue with a pink offset.\"\n\n7. Toy Bricks: \"A green baseplate with round studs, towers of red, yellow, blue and white bricks with studs and shading, brick clouds. Build [SUBJECT] from small bricks that follow its outline. Title made of coloured bricks that builds left to right.\""
+    },
+    {
+     "label": "Freebie part 4 of 4",
+     "text": "8. Thermal Camera: \"A heat map using an inferno palette (black, purple, red, orange, yellow, white). Cool sky, warm buildings, [SUBJECT] is the hottest blob with a fading heat trail. HUD on top: corner brackets, a live temperature, a MAX/MIN colour bar and a blinking REC dot.\"\n\n9. Cross-Stitch: \"Aida fabric texture with a fine grid. Rasterise the scene into 24 px cells and draw each cell as an X stitch in thread colours, with a darker under-stitch. Hills, clouds, sun and [SUBJECT] all stitched. Title stitched in red.\"\n\n10. Pencil Sketch: \"Off-white paper with grain. Wobbly graphite outlines that redraw slightly every few frames, hatching on the shaded side, light speed lines behind [SUBJECT]. Title writes on left to right.\"\n\nTip: ask for \"one change at a time\" when you tweak it, so the loop stays seamless."
+    },
+    {
+     "label": "Follow-up (next day)",
+     "text": "Did you try one yet? If you make something with it, send it to me, I might share it in my stories."
+    },
+    {
+     "label": "Reply to \"how did you make this?\"",
+     "text": "I build these with AI writing the code, frame by frame. Comment WORLDS and I'll send you all 10 world prompts."
+    }
+   ]
+  },
+  {
+   "id": "ig-2026-11-21-carousel-20-mcps",
+   "type": "carousel",
+   "title": "Carousel (MP4 + still): 20 MCPs that plug Claude into everything (7 slides, Comment MCP)",
+   "made": "2026-11-20",
+   "due": "2026-11-21",
+   "note": "Plug & Switch style (instagram/carousels/MP4-CAROUSELS.md). Real logos + live stars from mission 101a. Post MP4 slides on IG/TikTok, the PDF on LinkedIn, cover still on Pinterest/X. Answer every MCP comment with MCP.txt.",
+   "files": {
+    "main": "files/2026-11-21/carousel-20-mcps/s01.png",
+    "slides": "files/2026-11-21/carousel-20-mcps/",
+    "mp4": "files/2026-11-21/carousel-20-mcps/mp4/",
+    "linkedin_pdf": "files/2026-11-21/carousel-20-mcps/20-mcps-for-claude.pdf"
+   },
+   "slides": [
+    "files/2026-11-21/carousel-20-mcps/s01.png",
+    "files/2026-11-21/carousel-20-mcps/s02.png",
+    "files/2026-11-21/carousel-20-mcps/s03.png",
+    "files/2026-11-21/carousel-20-mcps/s04.png",
+    "files/2026-11-21/carousel-20-mcps/s05.png",
+    "files/2026-11-21/carousel-20-mcps/s06.png",
+    "files/2026-11-21/carousel-20-mcps/s07.png"
+   ],
+   "mp4": [
+    "files/2026-11-21/carousel-20-mcps/mp4/s01.mp4",
+    "files/2026-11-21/carousel-20-mcps/mp4/s02.mp4",
+    "files/2026-11-21/carousel-20-mcps/mp4/s03.mp4",
+    "files/2026-11-21/carousel-20-mcps/mp4/s04.mp4",
+    "files/2026-11-21/carousel-20-mcps/mp4/s05.mp4",
+    "files/2026-11-21/carousel-20-mcps/mp4/s06.mp4",
+    "files/2026-11-21/carousel-20-mcps/mp4/s07.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-21-carousel-20-mcps.png",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready",
+    "linkedin": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "20 MCP servers that connect Claude to your code, your data, the web and your apps. All free and open source.\n⠀\nYour code: Context7, Chrome DevTools MCP, Playwright MCP, GitHub MCP, Desktop Commander\nYour data: MCP Toolbox, AWS MCP, Supabase MCP, Stripe AI, MongoDB MCP\nThe web: Apify MCP, Chrome MCP, Firecrawl MCP, Exa MCP, Tavily MCP\nYour apps: draw.io AI, Figma Context MCP, Notion MCP, Google Workspace MCP, Slack MCP\n⠀\nDon't connect all 20. Slide 6 has the 3 I'd plug in first.\n⠀\nComment MCP and I'll DM you all 20 links. Follow first so it reaches you.\n⠀\n#mcp #claudecode #claudeai #aitools #aiagents"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "20 MCPs that plug Claude into everything, all free. Comment MCP for all 20 links. #mcp #claudecode #claudeai #aitools #aiagents"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "20 free MCP servers for Claude Code: code, data, web and apps"
+     },
+     {
+      "label": "Pin description",
+      "text": "The 20 most useful free MCP servers for Claude and Claude Code, sorted by what they connect: code (Context7, Chrome DevTools MCP, Playwright MCP, GitHub MCP), data (MCP Toolbox, Supabase MCP, Stripe AI, MongoDB MCP), web (Firecrawl, Exa, Tavily, Apify) and apps (Figma, Notion, Google Workspace, Slack). Plus the 3 to connect first."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "linkedin": [
+     {
+      "label": "Post (pick 1 hook for line 1)",
+      "text": "HOOK (pick one):\n20 MCPs that plug Claude into everything. All free.\n20 free MCP servers, sorted by what they connect.\nClaude can't see your database. 20 free MCPs fix that.\n350,000 GitHub stars across 20 free MCPs for Claude.\n20 MCP servers worth connecting. Start with just 3.\n\n----- POST -----\n20 MCPs that plug Claude into everything. All free.\n⠀\nAn MCP server is a plug. It lets Claude reach something outside the chat: your repo, your database, a live web page, your Notion. Without one, Claude guesses. With one, it checks.\n⠀\nI sorted 20 free, open-source ones by what they connect. Together they have over 350,000 GitHub stars.\n⠀\nYour code (fresh docs, a real browser, your repo)\nContext7, Chrome DevTools MCP, Playwright MCP, GitHub MCP, Desktop Commander.\n⠀\nYour data (the real database, not its memory)\nMCP Toolbox, AWS MCP, Supabase MCP, Stripe AI, MongoDB MCP.\n⠀\nThe web (search, scrape, read live pages)\nApify MCP, Chrome MCP, Firecrawl MCP, Exa MCP, Tavily MCP.\n⠀\nYour apps (the tools your team already uses)\ndraw.io AI, Figma Context MCP, Notion MCP, Google Workspace MCP, Slack MCP.\n⠀\nThe honest part: don't connect all 20. Every server you add puts its tools into what Claude reads before it starts. Too many and it slows down and grabs the wrong tool.\n⠀\nIf I started today, I'd plug in 3:\n→ Context7, so Claude stops inventing APIs\n→ Chrome DevTools MCP, so it can see the bug in the browser\n→ GitHub MCP, for issues and PRs without leaving the chat\n⠀\nAdd a 4th only when you hit a wall without it. Most take one line in Claude Code (claude mcp add, then the server), and each README has the exact line.\n⠀\nComment MCP and I'll send you all 20 links."
+     },
+     {
+      "label": "C1 trigger, follow first",
+      "text": "Comment MCP and I'll send you all 20 links, sorted by what they connect, plus the 3 I'd plug in first. Follow me first so my message doesn't land in requests."
+     },
+     {
+      "label": "C2 repost ask",
+      "text": "Know someone setting up Claude Code this weekend? Repost this so they connect 3, not 20."
+     }
+    ],
+    "x": [
+     {
+      "label": "X post 19:00 PKT, media: cover still",
+      "text": "MAIN POST\n20 MCPs that plug Claude into everything. All free.\n⠀\n→ Code: Context7, GitHub MCP, Playwright\n→ Data: Supabase, MongoDB, Stripe\n→ Web: Firecrawl, Exa, Apify\n→ Apps: Figma, Notion, Slack\n⠀\nDon't connect all 20. Start with 3.\n\nREPLY 1\nThe 3 I'd plug in first:\n→ Context7, so Claude stops inventing APIs\n→ Chrome DevTools MCP, so it sees the bug in the browser\n→ GitHub MCP, for issues and PRs from the chat\n\nREPLY 2\nHonest catch: every MCP adds its tools to what Claude reads first. 3 you use beat 20 you don't.\n\nREPLY 3\nReply MCP and I'll DM you all 20 links. Follow first so the DM reaches you."
+     }
+    ]
+   },
+   "alt": "7-slide white carousel titled 20 MCPs that plug Claude into everything. Cover: the Claude logo with 20 cables drawing down into a grid of real logos that light up, counter 20 of 20 connected. Slides 2 to 5: your code, your data, the web, your apps, 5 MCP servers each with its logo, one line on what it does, a toggle that flips on and its GitHub stars, wired to a Claude port. Slide 6: don't connect all 20, start with Context7, Chrome DevTools MCP and GitHub MCP. Slide 7: comment MCP to get all 20 links, follow first.",
+   "trigger": {
+    "word": "MCP",
+    "gives": "all 20 MCP servers with GitHub links, sorted by what they connect, plus the 3 to connect first",
+    "file": "instagram/carousels/2026-11-21-20-mcps/MCP.txt"
+   },
+   "skipped": {}
   }
  ],
  "labels": {

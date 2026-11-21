@@ -5819,7 +5819,7 @@
     "facebook": [
      {
       "label": "Profile caption",
-      "text": "The vibe coder starter pack ����\n⠀\n47 app ideas. 14 domains. 0 apps live.\nStill launching next week.\n⠀\nHow many of these do you own?"
+      "text": "The vibe coder starter pack �����\n⠀\n47 app ideas. 14 domains. 0 apps live.\nStill launching next week.\n⠀\nHow many of these do you own?"
      }
     ],
     "pinterest": [
@@ -7389,13 +7389,19 @@
     "pack": "files/packs/reel-59.txt"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-20T10:28",
+    "facebook": "2026-11-20T10:29",
+    "pinterest": "2026-11-20T10:29",
+    "tiktok": "2026-11-20T10:31",
+    "youtube": "2026-11-20T10:32"
+   },
    "copy": {
     "instagram": [
      {
@@ -7478,7 +7484,8 @@
      "label": "Reply: tags a friend",
      "text": "Haha, they needed this one."
     }
-   ]
+   ],
+   "skipped": {}
   },
   {
    "id": "reel-60",
@@ -7747,13 +7754,16 @@
    ],
    "thumb": "assets/thumbs/ig-2026-11-20-carousel-30-things.png",
    "status": {
-    "instagram": "ready",
+    "instagram": "posted",
     "tiktok": "ready",
     "pinterest": "ready",
-    "linkedin": "ready",
+    "linkedin": "posted",
     "x": "ready"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-11-20T10:41",
+    "instagram": "2026-11-20T13:27"
+   },
    "copy": {
     "instagram": [
      {
@@ -7819,7 +7829,8 @@
     "word": "AGENT",
     "gives": "all 30 Claude Code add-ons with links, sorted by team, plus the 5 to install first",
     "file": "instagram/carousels/2026-11-20-30-things/AGENT.txt"
-   }
+   },
+   "skipped": {}
   },
   {
    "id": "reel-61",
@@ -8179,9 +8190,11 @@
     "main": "files/2026-11-20/fb-thirty-skills.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-20T10:26"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -8199,7 +8212,8 @@
     ]
    },
    "alt": "Two-panel ink comic on white. Top, captioned Claude Code with 1 skill, with the Claude logo: a small happy robot sprints carrying one box. Bottom, captioned Claude Code after I installed all 30: the same robot crawls, exhausted, under a giant swaying tower of boxes, toolboxes, backpacks and plugs.",
-   "thumb": "assets/thumbs/fb-2026-11-20-thirty-skills.png"
+   "thumb": "assets/thumbs/fb-2026-11-20-thirty-skills.png",
+   "skipped": {}
   },
   {
    "id": "reel-64",
@@ -8855,7 +8869,8 @@
     "word": "MCP",
     "gives": "all 20 MCP servers with GitHub links, sorted by what they connect, plus the 3 to connect first",
     "file": "instagram/carousels/2026-11-21-20-mcps/MCP.txt"
-   }
+   },
+   "skipped": {}
   }
  ],
  "labels": {
