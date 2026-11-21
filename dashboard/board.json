@@ -4684,7 +4684,16 @@
    "alt": "A light grey reel: SUNDAR PICHAI slides in with motion blur, his black-and-white photo rises over a city skyline with a gradient orbit of seven Google product logos. Then a metallic coin dial flips through Search, YouTube, Android, Chrome, Gmail, Play Store and Maps with 2B+ user chips, lands on the Gemini logo with gradient lines to every product, and ends on a struck-through search bar.",
    "thumb": "assets/thumbs/2026-11-14-50-sundar-pichai-7-products.jpg",
    "duration": 36.3,
-   "style": "Orbit Dial"
+   "style": "Orbit Dial",
+   "reposts": {
+    "tiktok": [
+     {
+      "date": "2026-11-21",
+      "url": "",
+      "account": "TikTok account 2 (new)"
+     }
+    ]
+   }
   },
   {
    "id": "2026-11-14-51-vibe-coding",
@@ -8891,9 +8900,11 @@
     "main": "files/2026-11-21/fb-learning-loop.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-21T11:02"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -8911,7 +8922,8 @@
     ]
    },
    "alt": "Arrow chain meme on white titled Learning to code in 2026. Three rows of ink comic panels joined by black arrows: a bored beginner with round glasses watching a tutorial (YouTube logo) leads to typing to ChatGPT (OpenAI logo), which leads to the same beginner confused under a scribbled question mark asking Claude what ChatGPT meant (Claude logo), which leads back to watching another tutorial.",
-   "thumb": "assets/thumbs/fb-2026-11-21-learning-loop.png"
+   "thumb": "assets/thumbs/fb-2026-11-21-learning-loop.png",
+   "skipped": {}
   },
   {
    "id": "fb-2026-11-21-docs-years",
