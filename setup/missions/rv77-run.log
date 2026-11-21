@@ -1,0 +1,37 @@
+MISSION rv77 RUN, 2026-11-21 08:49 UTC
+VOICE OK r74_boris_setup gemini-3.8-flash-tts 3248668 bytes
+github avatar ok
+x avatar ok
+SHOT boris-top | Thread by @bcherny on Thread Reader App – Thread Reader App
+SHOT bc_intro
+SHOT bc_par
+SHOT bc_plan
+SHOT bc_md
+SHOT bc_cmd
+SHOT bc_sub
+SHOT bc_ver
+total 5768
+drwxr-xr-x  2 runner runner    4096 Nov 21 08:50 .
+drwxrwxrwt 13 root   root      4096 Nov 21 08:50 ..
+-rw-r--r--  1 runner runner  188268 Nov 21 08:50 bc_cmd.png
+-rw-r--r--  1 runner runner   35104 Nov 21 08:49 bc_github.png
+-rw-r--r--  1 runner runner   79982 Nov 21 08:50 bc_intro.png
+-rw-r--r--  1 runner runner  419427 Nov 21 08:50 bc_md.png
+-rw-r--r--  1 runner runner  594643 Nov 21 08:50 bc_par.png
+-rw-r--r--  1 runner runner  195198 Nov 21 08:50 bc_plan.png
+-rw-r--r--  1 runner runner  198736 Nov 21 08:50 bc_sub.png
+-rw-r--r--  1 runner runner  117502 Nov 21 08:50 bc_ver.png
+-rw-r--r--  1 runner runner   26763 Nov 21 08:49 bc_x.jpg
+-rw-r--r--  1 runner runner  773582 Nov 21 08:50 boris-top.png
+-rw-r--r--  1 runner runner 3248668 Nov 21 08:49 r74_boris_setup_vo.wav
+UPLOADED bc_cmd.png
+UPLOADED bc_github.png
+UPLOADED bc_intro.png
+UPLOADED bc_md.png
+UPLOADED bc_par.png
+UPLOADED bc_plan.png
+UPLOADED bc_sub.png
+UPLOADED bc_ver.png
+UPLOADED bc_x.jpg
+UPLOADED boris-top.png
+UPLOADED r74_boris_setup_vo.wav
