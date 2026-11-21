@@ -1,0 +1,63 @@
+﻿===== X POST 1 · 19:00 PKT · media: AI roadmap GIF (li-ai-roadmap.gif) =====
+MAIN POST
+You can learn AI in 7 days for $0.
+⠀
+1. History: 3Blue1Brown + Bitter Lesson
+2. Karpathy's Intro to LLMs (1 hr)
+3. Karpathy's Deep Dive (3.5 hrs)
+4. The stack: chips, cloud, labs, apps
+5. One model card per lab
+6. Anthropic's prompting guide
+7. Build one thing
+⠀
+Don't skip 2.
+
+REPLY 1
+Every link, in order:
+→ Day 1: https://www.youtube.com/watch?v=aircAruvnKk
+→ Day 1: http://www.incompleteideas.net/IncIdeas/BitterLesson.html
+→ Day 2: https://www.youtube.com/watch?v=zjkBMFhNj_g
+→ Day 3: https://www.youtube.com/watch?v=7xTGNNLPyMI
+→ Day 5: https://www.anthropic.com/system-cards
+→ Day 6: https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview
+
+REPLY 2
+Honest catch: 7 days gets you the map, not the skill. Day 7 is the one that sticks. Watching is not building.
+
+
+===== X POST 2 · 21:00 PKT · media: App Store reviews single (ig-app-store-reviews.png) =====
+MAIN POST
+If Claude Code had an App Store page, the reviews would be brutal.
+⠀
+★★★★★ Built my SaaS in a weekend. Then spent 3 weeks figuring out what it built.
+★☆☆☆☆ Usage limit mid-refactor. Now I have half a login page.
+⠀
+What's yours?
+
+REPLY 1
+The other two from the page:
+⠀
+★★★★☆ Fixed one bug. Made two. Efficient, technically.
+★★★☆☆ It wrote tests! They check that true equals true.
+
+REPLY 2
+Usernames are made up. The pain is real.
+
+
+===== X POST 3 · 23:00 PKT · media: Pick your AI dev kit single (ig-pick-your-kit.png) =====
+MAIN POST
+Build your AI dev kit. Pick 1 per row.
+⠀
+A: Claude / GPT / Gemini / DeepSeek
+B: Claude Code / Codex / OpenCode / Hermes
+C: VS Code / Cursor / Zed / Neovim
+D: Supabase / Firebase / Neon / MongoDB
+E: Vercel / Cloudflare / Netlify / Railway
+⠀
+Reply with your combo.
+
+REPLY 1
+Format: A1 B2 C3 D1 E4. No wrong answers. (Some wrong answers.)
+
+REPLY 2
+I send free notes on how I build with AI, 3 times a week: https://shadabdoai.substack.com

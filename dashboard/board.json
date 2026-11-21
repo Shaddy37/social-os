@@ -8875,7 +8875,7 @@
     ],
     "x": [
      {
-      "label": "X post 19:00 PKT, media: cover still",
+      "label": "SPARE (not in today's 3) · X post 19:00 PKT, media: cover still",
       "text": "MAIN POST\n20 MCPs that plug Claude into everything. All free.\n⠀\n→ Code: Context7, GitHub MCP, Playwright\n→ Data: Supabase, MongoDB, Stripe\n→ Web: Firecrawl, Exa, Apify\n→ Apps: Figma, Notion, Slack\n⠀\nDon't connect all 20. Start with 3.\n\nREPLY 1\nThe 3 I'd plug in first:\n→ Context7, so Claude stops inventing APIs\n→ Chrome DevTools MCP, so it sees the bug in the browser\n→ GitHub MCP, for issues and PRs from the chat\n\nREPLY 2\nHonest catch: every MCP adds its tools to what Claude reads first. 3 you use beat 20 you don't.\n\nREPLY 3\nReply MCP and I'll DM you all 20 links. Follow first so the DM reaches you."
      }
     ]
@@ -8886,7 +8886,8 @@
     "gives": "all 20 MCP servers with GitHub links, sorted by what they connect, plus the 3 to connect first",
     "file": "instagram/carousels/2026-11-21-20-mcps/MCP.txt"
    },
-   "skipped": {}
+   "skipped": {},
+   "x_slot": "spare"
   },
   {
    "id": "fb-2026-11-21-learning-loop",
@@ -9009,18 +9010,23 @@
     ],
     "x": [
      {
-      "label": "Main post (21:00 PKT, same image)",
+      "label": "Main post (21:00 PKT, media: App Store reviews single (ig-app-store-reviews.png))",
       "text": "If Claude Code had an App Store page, the reviews would be brutal.\n⠀\n★★★★★ Built my SaaS in a weekend. Then spent 3 weeks figuring out what it built.\n★☆☆☆☆ Usage limit mid-refactor. Now I have half a login page.\n⠀\nWhat's yours?"
      },
      {
-      "label": "Reply 1",
-      "text": "Every review is a real moment. Usernames are made up."
+      "label": "Reply 1 (right after the main post)",
+      "text": "The other two from the page:\n⠀\n★★★★☆ Fixed one bug. Made two. Efficient, technically.\n★★★☆☆ It wrote tests! They check that true equals true."
+     },
+     {
+      "label": "Reply 2 (right after the main post)",
+      "text": "Usernames are made up. The pain is real."
      }
     ]
    },
    "alt": "An iPhone App Store page for Claude Code with its orange pixel logo, subtitle Your new senior dev. Mostly., a GET button and Usage limits apply. Info strip: 12K ratings 4.6, age 2 AM+, chart No. 1 Developer Tools, size 400 files changed. Ratings and Reviews 4.6 out of 5 with four review cards: Built my SaaS in a weekend, Efficient technically, Usage limit mid-refactor, It wrote tests!",
    "thumb": "assets/thumbs/ig-2026-11-21-app-store-reviews.png",
-   "skipped": {}
+   "skipped": {},
+   "x_slot": "21:00"
   },
   {
    "id": "ig-2026-11-21-pick-your-kit",
@@ -9070,17 +9076,22 @@
     ],
     "x": [
      {
-      "label": "Main post (23:00 PKT, same image)",
+      "label": "Main post (23:00 PKT, media: Pick your AI dev kit single (ig-pick-your-kit.png))",
       "text": "Build your AI dev kit. Pick 1 per row.\n⠀\nA: Claude / GPT / Gemini / DeepSeek\nB: Claude Code / Codex / OpenCode / Hermes\nC: VS Code / Cursor / Zed / Neovim\nD: Supabase / Firebase / Neon / MongoDB\nE: Vercel / Cloudflare / Netlify / Railway\n⠀\nReply with your combo."
      },
      {
-      "label": "Reply 1",
+      "label": "Reply 1 (right after the main post)",
+      "text": "Format: A1 B2 C3 D1 E4. No wrong answers. (Some wrong answers.)"
+     },
+     {
+      "label": "Reply 2 (right after the main post)",
       "text": "I send free notes on how I build with AI, 3 times a week: https://shadabdoai.substack.com"
      }
     ]
    },
    "alt": "White single titled build your AI dev kit, pick one per row. Five rows of four logo tiles: A the brain Claude, GPT, Gemini, DeepSeek. B the agent Claude Code, Codex, OpenCode, Hermes Agent. C the editor VS Code, Cursor, Zed, Neovim. D the database Supabase, Firebase, Neon, MongoDB. E ship it on Vercel, Cloudflare, Netlify, Railway. A black bubble says comment your combo A1 B2 C3 D1 E4 and a comment bar reads A_ B_ C_ D_ E_ your kit here.",
-   "thumb": "assets/thumbs/ig-2026-11-21-pick-your-kit.png"
+   "thumb": "assets/thumbs/ig-2026-11-21-pick-your-kit.png",
+   "x_slot": "23:00"
   },
   {
    "id": "fb-2026-11-21-nine-oh-four",
@@ -9758,16 +9769,16 @@
     ],
     "x": [
      {
-      "label": "Main post (GIF or poster)",
+      "label": "Main post (19:00 PKT, media: AI roadmap GIF (li-ai-roadmap.gif))",
       "text": "You can learn AI in 7 days for $0.\n⠀\n1. History: 3Blue1Brown + Bitter Lesson\n2. Karpathy's Intro to LLMs (1 hr)\n3. Karpathy's Deep Dive (3.5 hrs)\n4. The stack: chips, cloud, labs, apps\n5. One model card per lab\n6. Anthropic's prompting guide\n7. Build one thing\n⠀\nDon't skip 2."
      },
      {
-      "label": "Reply 1",
-      "text": "Links: youtube.com/watch?v=zjkBMFhNj_g (day 2) and youtube.com/watch?v=7xTGNNLPyMI (day 3)"
+      "label": "Reply 1 (right after the main post)",
+      "text": "Every link, in order:\n→ Day 1: https://www.youtube.com/watch?v=aircAruvnKk\n→ Day 1: http://www.incompleteideas.net/IncIdeas/BitterLesson.html\n→ Day 2: https://www.youtube.com/watch?v=zjkBMFhNj_g\n→ Day 3: https://www.youtube.com/watch?v=7xTGNNLPyMI\n→ Day 5: https://www.anthropic.com/system-cards\n→ Day 6: https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview"
      },
      {
-      "label": "Reply 2",
-      "text": "Free notes like this 3x a week: https://shadabdoai.substack.com"
+      "label": "Reply 2 (right after the main post)",
+      "text": "Honest catch: 7 days gets you the map, not the skill. Day 7 is the one that sticks. Watching is not building."
      }
     ],
     "pinterest": [
@@ -9792,7 +9803,8 @@
     "facebook": "assets/thumbs/fb-profile-route.jpg",
     "substack_note": "assets/thumbs/note-image.jpg"
    },
-   "due": "2026-11-21"
+   "due": "2026-11-21",
+   "x_slot": "19:00"
   }
  ],
  "labels": {
