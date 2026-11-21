@@ -29,6 +29,10 @@ His 8 references live in `facebook/library/meme-refs/2026-11-16/`. These are the
 - 2026-11-21 · "Learning to code in 2026": tutorial > ask ChatGPT > ask Claude what ChatGPT meant > another tutorial (format 3)
 - 2026-11-21 · "How I read docs over the years": 2014 whole manual twice / 2020 Ctrl+F and hope / 2026 Claude reads it, I nap (format 4)
 
+- 2026-11-21 · "9:00 AM: I'll write this one myself" vs "9:04 AM: just fix it" (format 2)
+- 2026-11-21 · "My prompts in hour 1" (polite) vs "hour 3" (PUT. IT. BACK.) (format 2, chat UI)
+- 2026-11-21 · "Resets at 2:00 AM" / "Me, setting an alarm for 1:59 AM" (format 1)
+
 ## Rules
 - Generate with an image model in one focused prompt per meme, then check every word is spelled right before it goes on the board.
 - Caption: 2 to 4 short lines, 1 to 2 emoji max, one easy question. No links (C1 only if a group allows it).

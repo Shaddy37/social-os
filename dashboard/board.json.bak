@@ -8946,6 +8946,126 @@
    },
    "alt": "Then vs now meme on white titled How I read docs over the years. 2014: a developer at a wooden desk highlights a huge printed manual next to a stack of more manuals, captioned Read the whole manual. Twice. 2020: the same developer hunched over a laptop, captioned Ctrl+F and hope. 2026: the developer relaxing in an orange hammock with sunglasses while a laptop glows by itself, captioned Claude reads it. I nap., with the Claude logo.",
    "thumb": "assets/thumbs/fb-2026-11-21-docs-years.png"
+  },
+  {
+   "id": "ig-2026-11-21-app-store-reviews",
+   "type": "single",
+   "title": "IG single: if Claude Code had an App Store page",
+   "made": "2026-11-21",
+   "due": "2026-11-21",
+   "note": "Humor, full-bleed UI joke (Pascio G). The whole canvas is an iOS App Store page: real Claude Code logo, ratings strip, 4 review cards. No headline bar, no hero card.",
+   "format": "image",
+   "style": "White single (SINGLES-STYLE)",
+   "files": {
+    "main": "files/2026-11-21/ig-app-store-reviews.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "If Claude Code had an App Store page 📱\n⠀\n★★★★★ \"Built my SaaS in a weekend. Then spent three weeks figuring out what it built.\"\n★☆☆☆☆ \"Usage limit, mid-refactor. Now I have half a login page.\"\n⠀\nWhat would your review say?\n⠀\n#claudecode #aicoding #codinghumor #vibecoding #developerlife"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "If Claude Code had an App Store page 📱\nWhat would your review say?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "If Claude Code had an App Store page (AI coding humor)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Funny App Store style reviews of Claude Code: built my SaaS in a weekend, fixed one bug and made two, hit the usage limit mid-refactor, tests that check true equals true. AI coding and vibe coding humor for developers."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "Main post (21:00 PKT, same image)",
+      "text": "If Claude Code had an App Store page, the reviews would be brutal.\n⠀\n★★★★★ Built my SaaS in a weekend. Then spent 3 weeks figuring out what it built.\n★☆☆☆☆ Usage limit mid-refactor. Now I have half a login page.\n⠀\nWhat's yours?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "Every review is a real moment. Usernames are made up."
+     }
+    ]
+   },
+   "alt": "An iPhone App Store page for Claude Code with its orange pixel logo, subtitle Your new senior dev. Mostly., a GET button and Usage limits apply. Info strip: 12K ratings 4.6, age 2 AM+, chart No. 1 Developer Tools, size 400 files changed. Ratings and Reviews 4.6 out of 5 with four review cards: Built my SaaS in a weekend, Efficient technically, Usage limit mid-refactor, It wrote tests!",
+   "thumb": "assets/thumbs/ig-2026-11-21-app-store-reviews.png"
+  },
+  {
+   "id": "ig-2026-11-21-pick-your-kit",
+   "type": "single",
+   "title": "IG single: build your AI dev kit (pick one per row)",
+   "made": "2026-11-21",
+   "due": "2026-11-21",
+   "note": "Comment engine, pick-one family (Pascio B). 5 rows x 4 real logos (simple-icons + GitHub avatars, fetched by mission 104a), A1 to E4 codes, comment bar UI.",
+   "format": "image",
+   "style": "White single (SINGLES-STYLE)",
+   "files": {
+    "main": "files/2026-11-21/ig-pick-your-kit.png"
+   },
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Build your AI dev kit: pick one per row and comment your combo 👇\n⠀\nA the brain: Claude, GPT, Gemini, DeepSeek\nB the agent: Claude Code, Codex, OpenCode, Hermes Agent\nC the editor: VS Code, Cursor, Zed, Neovim\nD the database: Supabase, Firebase, Neon, MongoDB\nE ship it on: Vercel, Cloudflare, Netlify, Railway\n⠀\nComment yours like A1 B2 C3 D1 E4. No wrong answers. (Some wrong answers.)\n⠀\n#aitools #claudecode #webdevelopment #devtools #aicoding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Build your AI dev kit: pick one per row and drop your combo in the comments 👇"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Build your AI dev kit: pick your AI model, coding agent, editor, database and host"
+     },
+     {
+      "label": "Pin description",
+      "text": "Pick one per row: Claude, GPT, Gemini or DeepSeek; Claude Code, Codex, OpenCode or Hermes Agent; VS Code, Cursor, Zed or Neovim; Supabase, Firebase, Neon or MongoDB; Vercel, Cloudflare, Netlify or Railway. AI developer stack 2026."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "Main post (23:00 PKT, same image)",
+      "text": "Build your AI dev kit. Pick 1 per row.\n⠀\nA: Claude / GPT / Gemini / DeepSeek\nB: Claude Code / Codex / OpenCode / Hermes\nC: VS Code / Cursor / Zed / Neovim\nD: Supabase / Firebase / Neon / MongoDB\nE: Vercel / Cloudflare / Netlify / Railway\n⠀\nReply with your combo."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI, 3 times a week: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "White single titled build your AI dev kit, pick one per row. Five rows of four logo tiles: A the brain Claude, GPT, Gemini, DeepSeek. B the agent Claude Code, Codex, OpenCode, Hermes Agent. C the editor VS Code, Cursor, Zed, Neovim. D the database Supabase, Firebase, Neon, MongoDB. E ship it on Vercel, Cloudflare, Netlify, Railway. A black bubble says comment your combo A1 B2 C3 D1 E4 and a comment bar reads A_ B_ C_ D_ E_ your kit here.",
+   "thumb": "assets/thumbs/ig-2026-11-21-pick-your-kit.png"
   }
  ],
  "labels": {

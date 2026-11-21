@@ -9066,6 +9066,108 @@
    },
    "alt": "White single titled build your AI dev kit, pick one per row. Five rows of four logo tiles: A the brain Claude, GPT, Gemini, DeepSeek. B the agent Claude Code, Codex, OpenCode, Hermes Agent. C the editor VS Code, Cursor, Zed, Neovim. D the database Supabase, Firebase, Neon, MongoDB. E ship it on Vercel, Cloudflare, Netlify, Railway. A black bubble says comment your combo A1 B2 C3 D1 E4 and a comment bar reads A_ B_ C_ D_ E_ your kit here.",
    "thumb": "assets/thumbs/ig-2026-11-21-pick-your-kit.png"
+  },
+  {
+   "id": "fb-2026-11-21-nine-oh-four",
+   "type": "facebook",
+   "title": "FB group meme: 9:00 AM I'll write it myself vs 9:04 AM just fix it",
+   "made": "2026-11-21",
+   "note": "Format 2 (proud vs guilty), same dev, captions + real Claude logo in HTML.",
+   "format": "image",
+   "style": "ink comic, 2 panels",
+   "files": {
+    "main": "files/2026-11-21/fb-nine-oh-four.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Every morning I promise myself 😅\nHow long do you last before asking AI?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "9:00 me has principles. 9:04 me has a deadline.\nWhat's your record?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Gotta stay sharp, they said.\nWho else has done this today?"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic on white. Top, captioned 9:00 AM: I'll write this one myself. Gotta stay sharp: a developer proudly cracks his knuckles at his laptop, eyes closed, sparkles around him. Bottom, captioned 9:04 AM: just fix it, with the Claude logo: the same developer hunches behind the laptop, side-eyeing guiltily with a sweat drop, quietly typing.",
+   "thumb": "assets/thumbs/fb-2026-11-21-nine-oh-four.png"
+  },
+  {
+   "id": "fb-2026-11-21-prompts-hour-3",
+   "type": "facebook",
+   "title": "FB group meme: my prompts in hour 1 vs hour 3",
+   "made": "2026-11-21",
+   "note": "Format 2 as two chat screenshots built in HTML (Claude-style bubbles, real Claude logo). Every word exact.",
+   "format": "image",
+   "style": "chat UI, 2 panels",
+   "files": {
+    "main": "files/2026-11-21/fb-prompts-hour-3.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Hour 1: polite. Hour 3: feral 😅\nWhat's the meanest thing you've typed to an AI?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Started with \"please\", ended in all caps.\nWhich hour are you in right now?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "It apologized. It did not put it back.\nAnyone else?"
+     }
+    ]
+   },
+   "alt": "Two chat windows on white. My prompts in hour 1: a long polite message, Hi Claude! Hope your day is going well. Could you please help me refactor this function when you get a chance? No rush at all, and thank you so much!, and Claude replies Of course. My prompts in hour 3: four short angry messages, no, AGAIN??, why would you delete that, PUT. IT. BACK., and Claude replies I apologize for the confusion.",
+   "thumb": "assets/thumbs/fb-2026-11-21-prompts-hour-3.png"
+  },
+  {
+   "id": "fb-2026-11-21-alarm-159",
+   "type": "facebook",
+   "title": "FB group meme: limit resets at 2:00 AM, me setting an alarm for 1:59",
+   "made": "2026-11-21",
+   "note": "Setup line as a Claude-style limit bubble (real logo), punch line + one night-scene ink panel. New object for a limit joke: the 1:59 AM alarm.",
+   "format": "image",
+   "style": "ink comic, 1 panel + chat bubble",
+   "files": {
+    "main": "files/2026-11-21/fb-alarm-159.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "The limit resets at 2. I'm ready at 1:59 ⏰\nWho else has done this?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Sleep is temporary. Usage limits reset.\nWhat time does yours reset?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Normal people set alarms for work. I set one for my AI limit.\nGuilty?"
+     }
+    ]
+   },
+   "alt": "A Claude-style message bubble with the Claude logo: You've reached your usage limit. It resets at 2:00 AM. Below it: Me, setting an alarm for 1:59 AM. An ink comic of a guy in bed at night, wide awake, grinning like he is planning a heist, his face lit orange by his phone, an alarm clock and a closed laptop on the nightstand, a crescent moon in the window.",
+   "thumb": "assets/thumbs/fb-2026-11-21-alarm-159.png"
   }
  ],
  "labels": {
