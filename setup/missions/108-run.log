@@ -1,0 +1,19 @@
+MISSION 108 RUN, 2026-11-21 06:49 UTC
+zip 3675181 bytes
+unzipped
+OK dashboard/files/2026-11-21/li-ai-roadmap.gif 828457 bytes
+OK dashboard/files/2026-11-21/li-ai-roadmap.mp4 382149 bytes
+OK dashboard/files/2026-11-21/li-ai-roadmap-poster.png 250039 bytes
+OK dashboard/files/2026-11-21/li-ai-roadmap-repost.jpg 205283 bytes
+OK dashboard/assets/thumbs/li-2026-11-21-ai-roadmap.png 143179 bytes
+OK posts/2026-11-21-ai-roadmap/post.json 500 bytes
+OK posts/2026-11-21-ai-roadmap/media/ai-roadmap-7-days.gif 828457 bytes
+OK worlds/metro/build.py 5771 bytes
+OK setup/missions/108/apply108.cjs 2978 bytes
+OK setup/missions/108/piece108.json 5202 bytes
+OK setup/missions/108/RULES.md 632 bytes
+FINAL li-2026-11-21-ai-roadmap | tpl 2026-11-12-li-certificates | gif true | mp4 true | poster true | thumb true | repost true | empty none
+FINAL USED instagram/USED.md
+FINAL due today by type {"reel":3,"carousel":1,"facebook":5,"single":2,"linkedin":1}
+RULES LEARNED 1 | WISHLIST metro 1
+COMMITTED
