@@ -13,6 +13,8 @@
     "render": "node scripts/render.mjs",
     "gif": "node scripts/render.mjs --gif",
     "check": "node scripts/check.mjs",
+    "gate": "node scripts/li-gate.mjs",
+    "gate:selftest": "node scripts/li-gate-selftest.mjs",
     "ship": "node scripts/ship.mjs",
     "result": "node scripts/log-result.mjs",
     "import": "node scripts/import-linkedin.mjs",

@@ -26,3 +26,9 @@ Why: `linkedin/ALGORITHM-2026-11.md`. How to write: `03-writing-2026.md` and the
 
 ## Hook menu (owner, Nov 18)
 Every LinkedIn post ships with **5 hook options**: line 1 is 8 to 10 words with a number, never names the source (no "I found a tweet / a video"), and each comes with its own line 2 rehook. The strongest goes in the post; all 5 go in the piece notes on the board and in hooks.txt next to the caption.
+
+## Ship gate (owner, Nov 21, ideas from Charlie's OS)
+18. Every `linkedin/posts/<folder>` dated Nov 22 or later starts with `brief.txt` (copy `linkedin/TEMPLATE-brief.txt`: reader, pain, after reading, proof) BEFORE the caption is written, and has `facts.txt` (copy `linkedin/TEMPLATE-facts.txt`): every number in the post with its source.
+19. `npm run gate -- linkedin/posts/<folder>` must pass ONLINE (it opens every C1/C2 link) before the piece touches the board. It writes `.gate.json`; commit it. Any edit after the pass voids it: run the gate again.
+20. Missions: a LinkedIn mission script runs `node scripts/li-gate.mjs <folder> || OK=0` before it changes `dashboard/board.json`, and never commits the board when the gate fails. `dashboard/add.mjs` refuses an ungated folder; `.github/workflows/li-gate.yml` re-checks every push and goes red when a post fails. No skip flag, never hand-edit around it.
+21. C1 order = post order. If the post says "All 10 links", C1 holds exactly 10, link N = item N.

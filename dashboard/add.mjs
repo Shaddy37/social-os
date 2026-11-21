@@ -4,9 +4,17 @@
 // Caption files it understands (any of these names): instagram(.txt|_caption.txt), youtube.txt (TITLE:/DESCRIPTION:), tiktok.txt,
 //   facebook.txt|facebook-profile.txt, pinterest.txt, linkedin.txt, x.txt, substack-note.txt|note.txt, alt_text.txt|alt-text.txt
 // Update an existing piece with --id <id> --update yes (keeps its statuses).
+// Ship lock (Nov 21): a linkedin/posts/<folder> dated 2026-11-22 or later only goes on the board after
+//   npm run gate -- <folder> passed on these exact files. Any edit after the pass blocks it. No skip flag.
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+import { verify, isStrict } from '../scripts/li-gate.mjs';
 const dir = path.dirname(fileURLToPath(import.meta.url)); const BOARD = path.join(dir, 'board.json');
 const a = {}; const v = process.argv.slice(2); for (let i = 0; i < v.length; i += 2) a[v[i].replace(/^--/, '')] = v[i + 1];
+if (a.captions && fs.existsSync(path.join(a.captions, 'linkedin.txt')) && /linkedin[\\/]posts[\\/]/.test(path.resolve(a.captions)) && isStrict(a.captions)) {
+  const g = verify(a.captions);
+  if (!g.ok) { console.log('BLOCKED  ' + a.captions + ': ' + g.why + '\n  FIX  npm run gate -- ' + a.captions + '   (fix every FAIL, then add again)'); process.exit(1); }
+  console.log('gate OK  ' + g.why);
+}
 const b = JSON.parse(fs.readFileSync(BOARD, 'utf8'));
 const rd = f => fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').trim();
 function captions(d) {
