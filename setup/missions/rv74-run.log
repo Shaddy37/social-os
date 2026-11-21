@@ -1,0 +1,42 @@
+MISSION rv74 RUN, 2026-11-21 05:38 UTC
+VOICE OK r69_skills gemini-3.8-flash-tts 1668508 bytes
+VOICE OK r70_statusline gemini-3.8-flash-tts 1850908 bytes
+VOICE OK r71_outputstyles gemini-3.8-flash-tts 1879708 bytes
+VOICE OK r72_permissions gemini-3.8-flash-tts 1831708 bytes
+FAIL r73_github_action gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 3 requests per minute on Free Tier). Please retry in 59s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+VOICE OK r73_github_action gemini-3.8-flash-lite-tts 1486108 bytes
+node:internal/modules/cjs/loader:1210
+  throw err;
+  ^
+
+Error: Cannot find module 'playwright'
+Require stack:
+- /home/runner/work/social-os/social-os/scripts/shots2.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (/home/runner/work/social-os/social-os/scripts/shots2.cjs:2:41)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [ '/home/runner/work/social-os/social-os/scripts/shots2.cjs' ]
+}
+
+Node.js v20.20.2
+total 8528
+drwxr-xr-x  2 runner runner    4096 Nov 21 05:39 .
+drwxrwxrwt 13 root   root      4096 Nov 21 05:39 ..
+-rw-r--r--  1 runner runner 1668508 Nov 21 05:38 r69_skills_vo.wav
+-rw-r--r--  1 runner runner 1850908 Nov 21 05:38 r70_statusline_vo.wav
+-rw-r--r--  1 runner runner 1879708 Nov 21 05:38 r71_outputstyles_vo.wav
+-rw-r--r--  1 runner runner 1831708 Nov 21 05:39 r72_permissions_vo.wav
+-rw-r--r--  1 runner runner 1486108 Nov 21 05:39 r73_github_action_vo.wav
+UPLOADED r69_skills_vo.wav
+UPLOADED r70_statusline_vo.wav
+UPLOADED r71_outputstyles_vo.wav
+UPLOADED r72_permissions_vo.wav
+UPLOADED r73_github_action_vo.wav
