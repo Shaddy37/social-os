@@ -1,0 +1,18 @@
+MISSION 102 RUN, 2026-11-21 05:18 UTC
+zip 7584323 bytes
+unzipped
+OK facebook/library/posts/2026-11-21-learning-loop/card.png 786812 bytes
+OK facebook/library/posts/2026-11-21-docs-years/card.png 439950 bytes
+OK facebook/library/posts/2026-11-21-learning-loop/v1.txt 106 bytes
+OK facebook/library/posts/2026-11-21-docs-years/v3.txt 67 bytes
+OK setup/missions/102/fb-spec.json 1791 bytes
+OK setup/missions/102/apply102.cjs 1463 bytes
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fb-2026-11-21-learning-loop (facebook_group) 3 caption blocks
+ADDED fb-2026-11-21-docs-years (facebook_group) 3 caption blocks
+board pieces now 138
+FINAL fb USED rows 2 | MEMES lines 2
+FINAL fb-2026-11-21-learning-loop on board: yes | tabs facebook_group | file true
+FINAL fb-2026-11-21-docs-years on board: yes | tabs facebook_group | file true
+COMMITTED
