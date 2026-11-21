@@ -1,0 +1,15 @@
+MISSION 105 RUN, 2026-11-21 05:54 UTC
+zip 732067 bytes
+unzipped
+OK dashboard/files/2026-11-21/ig-app-store-reviews.png 116607 bytes
+OK dashboard/files/2026-11-21/ig-pick-your-kit.png 148224 bytes
+OK dashboard/assets/thumbs/ig-2026-11-21-app-store-reviews.png 73060 bytes
+OK dashboard/assets/thumbs/ig-2026-11-21-pick-your-kit.png 82018 bytes
+OK setup/missions/105/apply105.cjs 2403 bytes
+OK setup/missions/105/pieces105.json 4745 bytes
+FINAL ig-2026-11-21-app-store-reviews | file true | thumb true | tabs instagram,facebook,pinterest,x | empty none
+FINAL ig-2026-11-21-pick-your-kit | file true | thumb true | tabs instagram,facebook,pinterest,x | empty none
+FINAL USED rows 2
+FINAL due today by type {"reel":3,"carousel":1,"facebook":2,"single":2}
+RULES SINGLES-STYLE 1 | LEARNED 1
+COMMITTED
