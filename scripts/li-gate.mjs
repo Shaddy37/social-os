@@ -24,9 +24,24 @@ export const isStrict = dir => folderDate(dir) >= STRICT_FROM;
 const slop = () => { const m = { exports: {} }; new Function("module", fs.readFileSync(path.join(ROOT, "dashboard/assets/slopscan.js"), "utf8"))(m); return m.exports; };
 const rules = () => JSON.parse(fs.readFileSync(path.join(ROOT, "brand/rules.json"), "utf8"));
 
+// rule 3 for one hook line. Exported for rules-audit.mjs
+export const hookProblems = h => { const p = []; const w = wordCount(h);
+  if (w < 8 || w > 10) p.push(`${w} words (need 8 to 10)`); if (h.length >= 60) p.push(`${h.length} characters (need under 60)`); if (!/\d/.test(h)) p.push("no number");
+  if (/\b(a|this|the|that) (video|post|tweet|thread|reel|article)\b|\bi (found|saw|watched|read)\b/i.test(h)) p.push("names the source");
+  if (/\?\s*$/.test(h) || /^(most people|stop\b|99% of|here'?s why|breaking)/i.test(h)) p.push("banned opener"); return p; };
+// brand/rules.json words, phrases, claims, dashes. Exported for rules-audit.mjs
+export function brandHits(t, R) { const out = []; const low = blank(t).toLowerCase();
+  R.banned_words.forEach(w => { if (new RegExp(`(^|[^a-z])${w.replace(/[-]/g, "\\-")}([^a-z]|$)`).test(low)) out.push({ kind: "banned word", w }); });
+  R.banned_phrases.forEach(w => { if (low.includes(w)) out.push({ kind: "banned phrase", w }); });
+  R.banned_claims.forEach(w => { if (low.includes(w.toLowerCase())) out.push({ kind: "BANNED CLAIM", w }); });
+  R.banned_characters.forEach(c => { if (t.includes(c)) out.push({ kind: "dash", w: c }); }); return out; }
+export const loadSlop = () => slop(); export const loadRules = () => rules();
+const sha = f => crypto.createHash("sha256").update(fs.readFileSync(f)).digest("hex");
+export const postSha = dir => sha(path.join(dir, "linkedin.txt"));
+
 // every file in the folder except the stamp, with its sha256
 export function fingerprint(dir) { const out = {};
-  const walk = (d, rel) => { for (const f of fs.readdirSync(d).sort()) { if (f === STAMP) continue; const p = path.join(d, f), r = rel ? rel + "/" + f : f;
+  const walk = (d, rel) => { for (const f of fs.readdirSync(d).sort()) { if (f === STAMP || f.startsWith("_")) continue; const p = path.join(d, f), r = rel ? rel + "/" + f : f;
     if (fs.statSync(p).isDirectory()) walk(p, r); else out[r] = crypto.createHash("sha256").update(fs.readFileSync(p)).digest("hex"); } };
   walk(dir, ""); return out; }
 
@@ -80,10 +95,6 @@ export async function gate(dir, opt = {}) {
 
   log.push("\nhook (rule 3)");
   const L = lines(li), l1 = L[0] || "", l2 = L[1] || "";
-  const hookProblems = h => { const p = []; const w = wordCount(h);
-    if (w < 8 || w > 10) p.push(`${w} words (need 8 to 10)`); if (h.length >= 60) p.push(`${h.length} characters (need under 60)`); if (!/\d/.test(h)) p.push("no number");
-    if (/\b(a|this|the|that) (video|post|tweet|thread|reel|article)\b|\bi (found|saw|watched|read)\b/i.test(h)) p.push("names the source");
-    if (/\?\s*$/.test(h) || /^(most people|stop\b|99% of|here'?s why|breaking)/i.test(h)) p.push("banned opener"); return p; };
   { const p = hookProblems(l1); if (p.length) bad("line 1: " + p.join(", "), "8 to 10 words, under 60 characters, one number, no source, no question"); else ok(`line 1: ${wordCount(l1)} words, ${l1.length} chars`); }
   if ((l1 + l2).length >= 140) bad(`lines 1 + 2 are ${(l1 + l2).length} characters (need under 140)`, "cut line 2 to one twist"); else ok("lines 1 + 2 above the fold");
   if (!TOOLS.test(L.slice(0, 3).join(" "))) warn("no tool named in the first 3 lines (rule 3)");
@@ -109,11 +120,8 @@ export async function gate(dir, opt = {}) {
   { const r = scan(li); r.items.filter(x => x.level === "red").forEach(x => bad(`slop: ${x.label}${x.hits ? " [" + x.hits + "]" : ""}`, x.fix)); r.items.filter(x => x.level === "amber").forEach(x => warn(`slop: ${x.label}${x.hits ? " [" + x.hits + "]" : ""}`));
     if (!r.red) ok(`slop scan: 0 red, ${r.amber} amber`); }
   { const all = [["post", li], ["C1", c1 || ""], ["C2", c2]]; let b = fail;
-    for (const [where, t] of all) { const low = blank(t).toLowerCase();
-      R.banned_words.forEach(w => { if (new RegExp(`(^|[^a-z])${w.replace(/[-]/g, "\\-")}([^a-z]|$)`).test(low)) bad(`${where} uses banned word "${w}"`, "rewrite without it (brand/SLOP.md)"); });
-      R.banned_phrases.forEach(w => { if (low.includes(w)) bad(`${where} uses banned phrase "${w}"`, "say it plainly"); });
-      R.banned_claims.forEach(w => { if (low.includes(w.toLowerCase())) bad(`${where} uses a BANNED CLAIM "${w}"`, "delete it, use brand/PROOF.md"); });
-      R.banned_characters.forEach(c => { if (t.includes(c)) bad(`${where} has a dash "${c}"`, "comma, colon or full stop"); }); }
+    const FIX = { "banned word": "rewrite without it (brand/SLOP.md)", "banned phrase": "say it plainly", "BANNED CLAIM": "delete it, use brand/PROOF.md", dash: "comma, colon or full stop" };
+    for (const [where, t] of all) brandHits(t, R).forEach(h => bad(`${where} ${h.kind === "dash" ? "has a dash" : "uses " + h.kind} "${h.w}"`, FIX[h.kind]));
     if (fail === b) ok("brand words, claims and dashes clean in post, C1, C2"); }
 
   log.push("\nnumbers need a source (facts.txt)");
@@ -139,6 +147,29 @@ export async function gate(dir, opt = {}) {
       const wrong = found.filter(h => h.j !== h.i - 1);
       if (found.length >= items.length / 2 && wrong.length && urls.length === items.length) bad(`C1 order does not match the post: ${wrong.slice(0, 3).map(h => `#${h.i} ${h.name} is link ${h.j + 1}`).join(", ")}${wrong.length > 3 ? ", +" + (wrong.length - 3) + " more" : ""}`, "reorder C1 so link N is item N of the post");
       else if (found.length >= items.length / 2 && !missing.length) ok(`C1 links line up with the ${items.length} items`); } }
+
+  log.push("\nreview vs past winners (review.md)");
+  { const rev = read(path.join(dir, "review.md"));
+    if (!rev) strictly("review.md is missing", `npm run review:li -- ${dir}, then write every defect against the closest winner and the held-out one`);
+    else { const b = fail; const sec = n => (rev.split(/^## /m).find(x => x.toLowerCase().startsWith(n)) || null);
+      if (!/^Compared against:[ \t]*\S/m.test(rev)) strictly("review.md names no past winner", `npm run review:li -- ${dir} --force`);
+      if ((rev.match(/^post-sha:\s*([a-f0-9]{64})/m) || [])[1] !== postSha(dir)) strictly("linkedin.txt changed after the review", `review the new version against both winners, then npm run review:li -- ${dir} --restamp`);
+      const D = sec("defects"); const open = (rev.match(/^\s*- \[ \]/gm) || []).length;
+      if (!D) strictly("review.md has no ## Defects section", "add it: one line per defect, - [ ] where: defect -> fix");
+      else if (!/^\s*- \[[xX ]\]\s*\S|^\s*none found:[ \t]*\S/m.test(D)) strictly("no defects written", "name every gap against the winners, or write none found: <why this one is as good>");
+      if (open) strictly(`${open} open defect(s) in review.md`, "fix each in the post and tick it [x], or move it to ## Accepted trade-offs with the reason");
+      const T = sec("accepted trade-offs"); if (T) T.split("\n").slice(1).filter(l => /^\s*- /.test(l)).forEach(l => { if (!/^\s*- [^:]+:\s*\S{3,}/.test(l)) strictly("trade-off without a reason: " + l.trim().slice(0, 60), "write it as - <flaw>: <why it stays>"); });
+      if (fail === b && strict) ok("review done: 0 open defects, matches this version of the post"); } }
+
+  log.push("\nvoice (brand/voiceprint.json)");
+  { const V = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "brand/voiceprint.json"), "utf8")); } catch { return null; } })();
+    if (!V) warn("no voiceprint yet: npm run voice");
+    else { const drift = []; const wl = L.map(l => wordCount(l)).sort((a, b) => a - b); const mw = wl[Math.floor(wl.length / 2)] || 0;
+      if (V.hook_chars && (l1.length < V.hook_chars[0] || l1.length > V.hook_chars[1])) drift.push(`line 1 is ${l1.length} chars, your winners run ${V.hook_chars[0]} to ${V.hook_chars[1]}`);
+      if (V.words_per_line && (mw < V.words_per_line[0] || mw > V.words_per_line[1])) drift.push(`median ${mw} words a line, your winners run ${V.words_per_line[0]} to ${V.words_per_line[1]}`);
+      if (V.first_person_top3 >= 60 && !/\b(i|i'm|i've|i'd|my|me)\b/i.test(L.slice(0, 3).join(" "))) drift.push(`no I/my in lines 1 to 3 (${V.first_person_top3}% of your winners have it)`);
+      const never = (V.never || []).filter(w => new RegExp(`(^|[^a-z])${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z]|$)`, "i").test(blank(li))); if (never.length) drift.push("words your winners never use: " + never.join(", "));
+      if (drift.length) drift.forEach(d => warn("voice: " + d)); else ok(`sounds like your winners (voiceprint from ${V.n} posts)`); } }
 
   log.push("\nlinks are alive (C1, C2)");
   { const urls = [...new Set(((c1 || "") + "\n" + c2).match(URL_RE) || [])];
