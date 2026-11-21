@@ -9183,6 +9183,616 @@
    },
    "alt": "A Claude-style message bubble with the Claude logo: You've reached your usage limit. It resets at 2:00 AM. Below it: Me, setting an alarm for 1:59 AM. An ink comic of a guy in bed at night, wide awake, grinning like he is planning a heist, his face lit orange by his phone, an alarm clock and a closed laptop on the nightstand, a crescent moon in the window.",
    "thumb": "assets/thumbs/fb-2026-11-21-alarm-159.png"
+  },
+  {
+   "id": "reel-69",
+   "type": "reel",
+   "title": "69 Claude Code skills: stop pasting the same prompt",
+   "made": "2026-11-21",
+   "note": "Kinetic (r47 engine): Puck voice, real Claude Code docs screenshots. Source: code.claude.com/docs/en/skills. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/a0f5c710-f457-5513-bf9b-532b61a2276e/r69_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/25a6b18c-a1d0-591d-88f4-e3f875e99e36/r69_kinetic_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/12cc42ae-cbae-50cf-acbc-dd9ab6bcbf3e/r69_kinetic_pin.jpg?view=open",
+    "pack": "files/packs/reel-69.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Code skills turn the prompt you keep pasting into a reusable command. Make .claude/skills/<name>/SKILL.md, add a short description so Claude knows when to load it, then write the steps below it.\n⠀\nType /<name> to run it, or just ask and Claude loads it by itself. Add a line with ! and backticks (like !`git diff HEAD`) and the command runs first, so Claude reads your real changes. Old .claude/commands files still work.\n⠀\nSource: the official Claude Code docs, \"Extend Claude with skills\".\n⠀\n#claudecode #claudeai #aicoding #devtools"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Claude Code Skills in 30 Seconds: Stop Pasting the Same Prompt #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Make .claude/skills/<name>/SKILL.md, add a description so Claude knows when to load it, write your steps, then type /<name> or just ask. A line with ! and backticks runs a command first, like git diff, so Claude reads your real changes. Source: Claude Code docs, Extend Claude with skills. #claudecode #claudeai #aicoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Stop pasting the same prompt into Claude Code. Make it a skill once: .claude/skills/<name>/SKILL.md #claudecode #claudeai #aicoding #devtools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Still pasting the same review checklist into Claude Code? Turn it into a skill: a folder in .claude/skills with a SKILL.md file. The description tells Claude when to load it, the body holds your steps, and a line like !`git diff HEAD` runs first so Claude sees your real changes. Your old .claude/commands files keep working. Source: Claude Code docs, \"Extend Claude with skills\"."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Code Skills: Turn Your Repeated Prompt Into a Command"
+     },
+     {
+      "label": "Description",
+      "text": "How to make a Claude Code skill: create .claude/skills/<name>/SKILL.md, write a short description so Claude knows when to load it, add your steps, and run it with /<name>. Bonus: !`git diff HEAD` injects your real changes. From the official Claude Code docs. Follow @shadabdoai for more Claude Code tips."
+     }
+    ]
+   },
+   "alt": "Voiceover reel in the Kinetic style: white dotted background, big turning Claude logos in the corners, bold word-by-word captions with gradient keywords. A Claude Code window fills with the same review prompt pasted again and again under an \"again?!\" pop. A gradient skill keycap presses, then path chips stack: .claude, skills, summarize-changes, SKILL.md. A SKILL.md card types its description and two steps with gradient highlights and chips reading Claude reads this to decide when, and your steps, written once. A slash keycap presses and the window runs /summarize-changes, then a plain question loads the skill with a loaded by itself pill. A card shows the !`git diff HEAD` line and the diff Claude reads, then the real Claude Code docs on dynamic context injection and on custom commands merging into skills, with a green tick on .claude/commands. The end shows a SKILL.md file icon and a Save this button being clicked.",
+   "thumb": "assets/thumbs/reel-69.jpg",
+   "duration": 34,
+   "style": "Kinetic",
+   "due": "2026-11-25",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "What prompt do you paste into Claude Code every single day? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Source is in the caption: the official Claude Code docs, Extend Claude with skills. Want the link? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here is the source for the reel:\n\nClaude Code docs, \"Extend Claude with skills\": code.claude.com/docs/en/skills"
+    },
+    {
+     "label": "Reply: \"wow / insane / didn't know this\"",
+     "text": "Right? It is sitting in the docs and almost nobody turns it on. Who would you send this to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. I went with what the official Claude Code docs say today, happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The docs screenshots are real, from the Claude Code docs page on skills. Everything else is animated in code, frame by frame. Follow along, I share the prompts on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "Noted! Which Claude Code feature should I break down next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
+  },
+  {
+   "id": "reel-70",
+   "type": "reel",
+   "title": "70 Claude Code status line: the bar you never turned on",
+   "made": "2026-11-21",
+   "note": "Kinetic (r47 engine): Puck voice, real Claude Code docs screenshots. Source: code.claude.com/docs/en/statusline. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/5d36a5d7-8316-5b38-83a5-1d8f6395b9bb/r70_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/6dd327cb-5fcb-5529-97ba-7f48cce549ce/r70_kinetic_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/572c068b-5941-5283-a3df-21aaae8b3e3f/r70_kinetic_pin.jpg?view=open",
+    "pack": "files/packs/reel-70.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "The Claude Code status line shows your model, git branch, context used and session cost at the bottom of the terminal. Type /statusline and describe what you want, Claude writes the script for you.\n⠀\nUnder the hood it is one setting, statusLine, pointing at a shell script. Claude Code sends that script live JSON on stdin, and whatever it prints shows on the bar. It runs locally, so it uses zero API tokens.\n⠀\nSource: the official Claude Code docs, \"Customize your status line\".\n⠀\n#claudecode #claudeai #terminal #devtools"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "The Claude Code Status Line Most Devs Never Turn On #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Type /statusline and describe what you want: model, git branch, context percent, session cost. Claude writes the script and adds the statusLine setting. The script gets live JSON on stdin and runs locally, so it uses zero API tokens. Source: Claude Code docs, Customize your status line. #claudecode #claudeai #terminal"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "The Claude Code bar most people never turn on. Type /statusline and describe it. #claudecode #claudeai #terminal #devtools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Claude Code has a status line at the bottom of the terminal, and most people never turn it on. Type /statusline, describe it (model, git branch, context %), and Claude writes the script. It is one statusLine setting pointing at a shell script that gets live JSON with the model, folder, context used and session cost. It runs on your machine, so it costs zero tokens. Source: Claude Code docs, \"Customize your status line\"."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Code Status Line: See Context Usage Before It Fills Up"
+     },
+     {
+      "label": "Description",
+      "text": "Turn on the Claude Code status line with /statusline. Show your model, git branch, context used and session cost at the bottom of the terminal. One statusLine setting, a shell script, live JSON on stdin, zero API tokens. From the official Claude Code docs. Follow @shadabdoai for more Claude Code tips."
+     }
+    ]
+   },
+   "alt": "Voiceover reel in the Kinetic style: white dotted background, big turning Claude logos in the corners, bold word-by-word captions with gradient keywords. A Claude Code window ends in a plain ? for shortcuts footer above a dashed empty slot, with a chip reading most people never turn it on. A dark status bar slides in showing Opus, my-app, git:main, a context meter and $0.01. The window runs /statusline with a plain request while chips pop for model, git branch and context %, then reports the script and settings it wrote. A settings.json card types the statusLine block with gradient highlights. Field chips for model, folder, context used and session cost fly from a Claude Code disc to statusline.sh. The full bar builds next to the real Claude Code docs, then a big 0 tokens hero sits above the docs line saying the status line does not consume API tokens. The context meter fills from green to red with a before it bites chip, and the end shows a Send this button being clicked.",
+   "thumb": "assets/thumbs/reel-70.jpg",
+   "duration": 38,
+   "style": "Kinetic",
+   "due": "2026-11-25",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "What would you put on your status line first: context, cost, or git branch? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Source is in the caption: the official Claude Code docs, Customize your status line. Want the link? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here is the source for the reel:\n\nClaude Code docs, \"Customize your status line\": code.claude.com/docs/en/statusline"
+    },
+    {
+     "label": "Reply: \"wow / insane / didn't know this\"",
+     "text": "Right? It is sitting in the docs and almost nobody turns it on. Who would you send this to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. I went with what the official Claude Code docs say today, happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The docs screenshots are real, from the Claude Code docs page on the status line. Everything else is animated in code, frame by frame. Follow along, I share the prompts on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "Noted! Which Claude Code feature should I break down next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
+  },
+  {
+   "id": "reel-71",
+   "type": "reel",
+   "title": "71 Claude Code output styles: 5 ways it can talk to you",
+   "made": "2026-11-21",
+   "note": "Kinetic (r47 engine): Puck voice, real Claude Code docs screenshots. Source: code.claude.com/docs/en/output-styles. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/c65cedf9-ecd4-5754-ae35-419438c053fa/r71_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/95a64030-4ab9-51f8-ba00-ba0a21876c4e/r71_kinetic_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/3ab35ad4-7cc9-50f0-ba09-9e4a3deef69a/r71_kinetic_pin.jpg?view=open",
+    "pack": "files/packs/reel-71.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Code has output styles, and most people never switch. Type /output-style and pick one.\n⠀\nConcise: the answer first, no recap.\nProactive: starts working and skips routine questions.\nExplanatory: adds short Insight blocks on why it wrote the code that way.\nLearning: leaves TODO(human) in the file and waits for you to write that part.\n⠀\nWant your own? Drop a markdown file in .claude/output-styles. One catch: a style is an instruction, not a rule. For something that must happen every time, use a hook.\n⠀\nSource: the official Claude Code docs, \"Output styles\".\n⠀\n#claudecode #claudeai #aicoding #devtools"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "5 Claude Code Output Styles (Make It Get to the Point) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Type /output-style: Concise answers first, Proactive starts working, Explanatory adds Insight blocks, Learning leaves TODO(human) for you. Custom styles live in .claude/output-styles. A style is an instruction, not a rule; use a hook for must-happen behavior. Source: Claude Code docs, Output styles. #claudecode #claudeai #aicoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Claude Code can talk to you 5 different ways. Type /output-style. #claudecode #claudeai #aicoding #devtools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Claude Code has five output styles: Default, Proactive, Concise, Explanatory and Learning. Type /output-style to switch. Concise gives the answer first, Explanatory adds Insight blocks, and Learning leaves TODO(human) for you to write. You can make your own in .claude/output-styles. Just know a style is an instruction, not a guarantee; for anything that must happen every time, use a hook. Source: Claude Code docs, \"Output styles\"."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Code Output Styles: Concise, Proactive, Explanatory, Learning"
+     },
+     {
+      "label": "Description",
+      "text": "Switch how Claude Code talks to you with /output-style. Concise, Proactive, Explanatory and Learning, plus custom styles in .claude/output-styles. Remember: a style is an instruction, use a hook for rules. From the official Claude Code docs. Follow @shadabdoai for more Claude Code tips."
+     }
+    ]
+   },
+   "alt": "Voiceover reel in the Kinetic style: white dotted background, big turning Claude logos in the corners, bold word-by-word captions with gradient keywords. A segmented control cycles through Default, Proactive, Concise, Explanatory and Learning above a big gradient 5 styles. A Claude Code window runs /output-style and highlights Concise. Style 1 of 4 compares a wordy Default card with a struck recap against a short Concise card. Style 2 shows a question bubble struck out while work rows appear. Style 3 shows code with an Insight block explaining the choice. Style 4 shows upload.js with a highlighted TODO(human) and a your turn pill. Path chips build .claude, output-styles, diagrams-first.md. Two cards compare an output style, an instruction, with a hook, a rule, over the real Claude Code docs note. The end shows Concise selected and a Send this button being clicked.",
+   "thumb": "assets/thumbs/reel-71.jpg",
+   "duration": 38,
+   "style": "Kinetic",
+   "due": "2026-11-26",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Which style are you switching to first: Concise or Learning? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Source is in the caption: the official Claude Code docs, Output styles. Want the link? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here is the source for the reel:\n\nClaude Code docs, \"Output styles\": code.claude.com/docs/en/output-styles"
+    },
+    {
+     "label": "Reply: \"wow / insane / didn't know this\"",
+     "text": "Right? It is sitting in the docs and almost nobody turns it on. Who would you send this to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. I went with what the official Claude Code docs say today, happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The docs screenshots are real, from the Claude Code docs page on output styles. Everything else is animated in code, frame by frame. Follow along, I share the prompts on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "Noted! Which Claude Code feature should I break down next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
+  },
+  {
+   "id": "reel-72",
+   "type": "reel",
+   "title": "72 Claude Code permissions: allow, ask, deny",
+   "made": "2026-11-21",
+   "note": "Kinetic (r47 engine): Puck voice, real Claude Code docs screenshots. Source: code.claude.com/docs/en/permissions. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/74391026-2595-5521-b3af-0ee340930b5a/r72_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/8e1aab91-3fdb-5ea4-a3d8-8b0bdd34647c/r72_kinetic_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/38dcd715-a22d-58b2-9adf-a01fb15fd770/r72_kinetic_pin.jpg?view=open",
+    "pack": "files/packs/reel-72.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "If Claude Code keeps asking permission for the same command, write a rule once. Type /permissions.\n⠀\nAllow rules run without asking. Ask rules always check with you. Deny rules block it every time. In settings.json: allow \"Bash(npm run *)\" and every npm script just runs. Add deny \"Bash(git push *)\" and Claude cannot push without you.\n⠀\nDeny always wins, even if an allow rule matches too. And Claude Code enforces this itself, not the model, so no prompt can talk its way around it.\n⠀\nSource: the official Claude Code docs, \"Configure permissions\".\n⠀\n#claudecode #claudeai #aicoding #devtools"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Claude Code Permissions: Stop Clicking Yes on Everything #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Type /permissions. Allow rules run, ask rules check, deny rules block. Allow Bash(npm run *), deny Bash(git push *). Deny always wins, and Claude Code enforces the rules itself, not the model. Source: Claude Code docs, Configure permissions. #claudecode #claudeai #aicoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Stop clicking Yes on every Claude Code prompt. Allow, ask, deny in /permissions. #claudecode #claudeai #aicoding #devtools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Tired of clicking Yes on every Claude Code permission prompt? Type /permissions and write rules once. Allow \"Bash(npm run *)\" lets every npm script run, deny \"Bash(git push *)\" stops pushes. Rules are checked deny first, then ask, then allow, so deny always wins. And Claude Code enforces them itself, not the model. Source: Claude Code docs, \"Configure permissions\"."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Code Permissions: Allow, Ask and Deny Rules Explained"
+     },
+     {
+      "label": "Description",
+      "text": "Write Claude Code permission rules once with /permissions or settings.json: allow Bash(npm run *), deny Bash(git push *). Deny is checked first and always wins, and the rules are enforced by Claude Code, not the model. From the official Claude Code docs. Follow @shadabdoai for more Claude Code tips."
+     }
+    ]
+   },
+   "alt": "Voiceover reel in the Kinetic style: white dotted background, big turning Claude logos in the corners, bold word-by-word captions with gradient keywords. A Claude Code permission prompt for npm commands keeps coming back while a cursor clicks Yes and a counter climbs. A window runs /permissions and three tiles pop: Allow with a green tick, Ask with an orange question mark, Deny with a red cross that shakes. A settings.json card types an allow rule for Bash(npm run *) and a deny rule for Bash(git push *), with green npm chips and a red git push chip. Three rows rank 1 deny, 2 ask, 3 allow under a DENY WINS stamp. The real Claude Code docs line says rules are enforced by Claude Code, not by the model, and a pretty please, push to main bubble bounces off a wall. The end shows the prompt again and a Save this button being clicked.",
+   "thumb": "assets/thumbs/reel-72.jpg",
+   "duration": 37,
+   "style": "Kinetic",
+   "due": "2026-11-26",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Which command would you deny first? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Source is in the caption: the official Claude Code docs, Configure permissions. Want the link? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here is the source for the reel:\n\nClaude Code docs, \"Configure permissions\": code.claude.com/docs/en/permissions"
+    },
+    {
+     "label": "Reply: \"wow / insane / didn't know this\"",
+     "text": "Right? It is sitting in the docs and almost nobody turns it on. Who would you send this to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. I went with what the official Claude Code docs say today, happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The docs screenshots are real, from the Claude Code docs page on permissions. Everything else is animated in code, frame by frame. Follow along, I share the prompts on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "Noted! Which Claude Code feature should I break down next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
+  },
+  {
+   "id": "reel-73",
+   "type": "reel",
+   "title": "73 Claude Code GitHub Action: tag @claude, get a PR",
+   "made": "2026-11-21",
+   "note": "Kinetic (r47 engine): Puck voice, real Claude Code docs screenshots. Source: code.claude.com/docs/en/github-actions. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/d67f5702-ab02-5b5e-9c32-966035c44ca9/r73_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/9bac3188-69a6-5b61-afe0-e28df7b6e384/r73_kinetic_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/87a1b9e3-6b59-5d2b-8878-cbaee3861b75/r73_kinetic_pin.jpg?view=open",
+    "pack": "files/packs/reel-73.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "You can tag Claude in a GitHub issue and it opens the pull request. Open Claude Code in your repo and run /install-github-app, install the Claude app, pick the workflows and merge the PR it makes. That is the whole setup.\n⠀\nNow write \"@claude fix the type error in the dashboard\" in any issue or PR. Claude reads the code, pushes commits and replies in the thread. Give the workflow a prompt and a cron schedule and it runs every morning, no mention needed. One rule: only people with write access can trigger it.\n⠀\nSource: the official Claude Code docs, \"Claude Code GitHub Actions\".\n⠀\n#claudecode #claudeai #github #devtools"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Tag @claude in GitHub, Get a Pull Request (Claude Code GitHub Action) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Run /install-github-app in Claude Code, install the app, pick the workflows, merge the setup PR. Then mention @claude in any issue or PR and it reads the code, pushes commits and replies. Add a prompt and a cron for scheduled runs. Write access required. Source: Claude Code docs, Claude Code GitHub Actions. #claudecode #claudeai #github"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Tag @claude in a GitHub issue, get a pull request. Setup is one command: /install-github-app #claudecode #claudeai #github #devtools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "You can tag @claude in a GitHub issue or PR and it reads the code, pushes commits and replies in the thread. Setup: run /install-github-app inside Claude Code, install the app, pick the workflows and merge the PR it makes. Add a prompt and a cron to the workflow and it runs on a schedule. Only people with write access can trigger it. Source: Claude Code docs, \"Claude Code GitHub Actions\"."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Code GitHub Action: Tag @claude, Get a Pull Request"
+     },
+     {
+      "label": "Description",
+      "text": "Set up the Claude Code GitHub Action with /install-github-app, then mention @claude in any issue or pull request to get code changes and commits. Add a prompt and cron schedule for automatic runs. Only users with write access can trigger it. From the official Claude Code docs. Follow @shadabdoai for more Claude Code tips."
+     }
+    ]
+   },
+   "alt": "Voiceover reel in the Kinetic style: white dotted background, big turning Claude logos in the corners, bold word-by-word captions with gradient keywords. A GitHub-style issue card reads Dashboard crashes on empty list, a comment types @claude fix this, and a pull request card opened by claude appears. A Claude Code window runs /install-github-app and three checklist rows tick: install the Claude app, pick the workflows, merge the setup PR, under a SETUP DONE stamp. A new comment types @claude fix the type error in the dashboard and Claude replies that it read the code, pushed a fix and opened a pull request, with chips for reads the code and pushes commits. A daily.yml card highlights a cron schedule and a prompt with a chip saying @claude is not needed. The real Claude Code docs line on write access sits above a green write access chip and a red no write access chip. The end shows an issue open for 3 weeks and a Send this button being clicked.",
+   "thumb": "assets/thumbs/reel-73.jpg",
+   "duration": 31,
+   "style": "Kinetic",
+   "due": "2026-11-27",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "What is the first issue you would hand to @claude? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Source is in the caption: the official Claude Code docs, Claude Code GitHub Actions. Want the link? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here is the source for the reel:\n\nClaude Code docs, \"Claude Code GitHub Actions\": code.claude.com/docs/en/github-actions"
+    },
+    {
+     "label": "Reply: \"wow / insane / didn't know this\"",
+     "text": "Right? It is sitting in the docs and almost nobody turns it on. Who would you send this to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. I went with what the official Claude Code docs say today, happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The docs screenshots are real, from the Claude Code docs page on GitHub Actions. Everything else is animated in code, frame by frame. Follow along, I share the prompts on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "Noted! Which Claude Code feature should I break down next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
+  },
+  {
+   "id": "li-2026-11-21-ai-roadmap",
+   "type": "linkedin",
+   "title": "LinkedIn: Learn AI in 7 days, every stop is free (metro map GIF)",
+   "made": "2026-11-21",
+   "note": "Teach pillar (Tool Breakdown). New world: metro (from worlds/WISHLIST.md). Certificates gold style: light grid, Space Grotesk + DM Sans + JB Mono, headshot byline, MY TAKE bar, Follow for more. GIF 10s loop, 1080x1350. Source video never named.",
+   "files": {
+    "main": "files/2026-11-21/li-ai-roadmap.gif",
+    "mp4": "files/2026-11-21/li-ai-roadmap.mp4",
+    "poster": "files/2026-11-21/li-ai-roadmap-poster.png",
+    "facebook": "files/2026-11-21/li-ai-roadmap-poster.png",
+    "repost": "files/2026-11-21/li-ai-roadmap-repost.jpg"
+   },
+   "status": {
+    "linkedin": "ready",
+    "facebook": "ready",
+    "substack": "ready",
+    "x": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (12:00 to 13:00 PKT, attach the GIF)",
+      "text": "You can learn AI in 7 days for $0.\n⠀\nNot a course. A route. One stop a day, in this exact order, and every stop is free.\n⠀\nDay 1: How we got here.\nNeurons in 1958, the Transformer in 2017. Watch 3Blue1Brown's \"But what is a neural network?\" (19 min), then read Rich Sutton's \"The Bitter Lesson\". You'll get why scale beat clever.\nVideo: https://www.youtube.com/watch?v=aircAruvnKk\nEssay: http://www.incompleteideas.net/IncIdeas/BitterLesson.html\n⠀\nDay 2: How LLMs work.\nAndrej Karpathy's \"Intro to Large Language Models\". 1 hour. Tokens, next-word prediction, context windows, and why it makes things up.\nhttps://www.youtube.com/watch?v=zjkBMFhNj_g\n⠀\nDay 3: Go one level deeper.\nKarpathy's \"Deep Dive into LLMs like ChatGPT\". 3.5 hours. Pre-training, fine-tuning, reasoning. Watch it twice.\nhttps://www.youtube.com/watch?v=7xTGNNLPyMI\n⠀\nDay 4: Map the AI stack.\nChips, cloud, labs, apps. Nvidia sells the chips, the cloud rents them to the labs, the labs sell models to the apps you use.\n⠀\nDay 5: Know the big labs.\nAnthropic, OpenAI, Google, DeepSeek, Meta. Read one model card from each. Start here: https://www.anthropic.com/system-cards\n⠀\nDay 6: Learn to prompt.\nAnthropic's prompt engineering guide is free. Clear task, examples, an output format. Most of the skill lives here.\nhttps://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview\n⠀\nDay 7: Build one real thing.\nPick a tool you use every week and ship your own version with Claude Code or Codex. This is the day it sticks.\n⠀\nMy take: don't skip Day 2. Every other stop builds on it. If you only have 1 hour this week, spend it there.\n⠀\nFollow me for the next roadmap."
+     },
+     {
+      "label": "5 hook options (swap line 1)",
+      "text": "1. You can learn AI in 7 days for $0.\n2. 7 free stops take you from zero to AI builder.\n3. Skip the AI course. These 7 free days teach more.\n4. Most people learn AI backwards. Here's the 7 day order.\n5. I'd learn AI from scratch in 7 days. Here's the route."
+     },
+     {
+      "label": "C1, right after posting (Substack CTA)",
+      "text": "Want the next roadmap before it hits LinkedIn?\n⠀\nI send one AI breakdown like this 3 times a week on my Substack, free. Real tools, real links, no fluff.\n⠀\nSubscribe here: https://shadabdoai.substack.com"
+     },
+     {
+      "label": "C2, about 45 min later (attach li-ai-roadmap-repost.jpg, repost-3)",
+      "text": "Saving this? A repost puts it in front of one more person trying to learn AI ♻️"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption (poster PNG)",
+      "text": "Learn AI in 7 days. Every stop is free.\n⠀\nDay 1: how we got here (3Blue1Brown + The Bitter Lesson)\nDay 2: how LLMs work (Karpathy, 1 hr)\nDay 3: one level deeper (Karpathy, 3.5 hrs)\nDay 4: map the stack: chips, cloud, labs, apps\nDay 5: read one model card from each big lab\nDay 6: Anthropic's free prompt engineering guide\nDay 7: build one real thing with Claude Code or Codex\n⠀\nDon't skip Day 2. Every other stop builds on it."
+     }
+    ],
+    "substack": [
+     {
+      "label": "Note (poster PNG)",
+      "text": "You can learn AI in 7 days for $0.\n⠀\nDay 1, history: 3Blue1Brown on neural networks, then The Bitter Lesson.\nDay 2, Karpathy's 1 hour Intro to LLMs.\nDay 3, his 3.5 hour deep dive. Watch it twice.\nDay 4, the stack: chips, cloud, labs, apps.\nDay 5, one model card from each big lab.\nDay 6, Anthropic's free prompting guide.\nDay 7, build one real thing with an agent.\n⠀\nDon't skip Day 2. Everything else builds on it."
+     }
+    ],
+    "x": [
+     {
+      "label": "Main post (GIF or poster)",
+      "text": "You can learn AI in 7 days for $0.\n⠀\n1. History: 3Blue1Brown + Bitter Lesson\n2. Karpathy's Intro to LLMs (1 hr)\n3. Karpathy's Deep Dive (3.5 hrs)\n4. The stack: chips, cloud, labs, apps\n5. One model card per lab\n6. Anthropic's prompting guide\n7. Build one thing\n⠀\nDon't skip 2."
+     },
+     {
+      "label": "Reply 1",
+      "text": "Links: youtube.com/watch?v=zjkBMFhNj_g (day 2) and youtube.com/watch?v=7xTGNNLPyMI (day 3)"
+     },
+     {
+      "label": "Reply 2",
+      "text": "Free notes like this 3x a week: https://shadabdoai.substack.com"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Learn AI in 7 days for free: a day by day AI roadmap for beginners"
+     },
+     {
+      "label": "Pin description",
+      "text": "A free 7 day AI roadmap: neural network basics with 3Blue1Brown, The Bitter Lesson, Karpathy Intro to Large Language Models (1 hr) and Deep Dive into LLMs (3.5 hrs), the AI stack, model cards from Anthropic, OpenAI, Google, DeepSeek and Meta, Anthropic prompt engineering guide, then build one real thing with Claude Code or Codex."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Animated metro map titled Learn AI in 7 days. Every stop is free. A train runs along the AI Line from Zero to Builder through 7 stations: Day 1 How we got here (Neural networks 19 min, The Bitter Lesson), Day 2 How LLMs work (Karpathy Intro to LLMs 1 hr), Day 3 Go one level deeper (Deep Dive into LLMs 3.5 hrs), Day 4 Map the AI stack (Nvidia, chips to cloud to labs to apps), Day 5 Know the big labs (Anthropic, OpenAI, Gemini, DeepSeek, Meta model cards), Day 6 Learn to prompt (Anthropic prompt engineering guide, free), Day 7 Build one real thing (Claude Code or Codex). A ticket reads fare $0.00. Verdict: Don't skip Day 2. Every other stop builds on it.",
+   "thumb": "assets/thumbs/li-2026-11-21-ai-roadmap.png",
+   "format": "GIF, 4:5",
+   "extra_thumbs": {
+    "facebook": "assets/thumbs/fb-profile-route.jpg",
+    "substack_note": "assets/thumbs/note-image.jpg"
+   },
+   "due": "2026-11-21"
   }
  ],
  "labels": {
