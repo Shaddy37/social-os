@@ -32,3 +32,8 @@ Shadab, Nov 16 10:29: "the single images you generated are very very bad ... nev
 - 2026-11-16 dev-to-english: cream bg, grey/white translator rows, no objects.
 - 2026-11-16 prompt-libs: dark bg + cream worksheet, blank lines, drawn circle.
 - 2026-11-16 FB kid-tools: cream bg + CSS-drawn toys (FB lane will be redone in this white style).
+
+## Nov 21, 2026 rules (Shadab)
+- "why using same template the yesterday was same": never the same skeleton 2 days running. The headline-on-top + one hero card + punch line skeleton was used Nov 20 AND Nov 21 and got rejected. Rotate the family every day (STYLES-iampascio.md families: full-bleed app UI joke, pick-one grid, task-to-tool map, ranking/matrix, chart joke, this vs that).
+- "never ever make the real style pic this is not my niche": NO real-photo scenes (the whiteboard photo with a marker chart was rejected). His niche = the AI builder's screen: real app UIs (App Store, terminal, iOS settings, GitHub, chat apps), real logos, white, Inter.
+- Approved Nov 21 ("something unique and humor and cool that people like"): ig-2026-11-21-app-store-reviews (the whole canvas is an iOS App Store page for Claude Code with 4 funny reviews) and ig-2026-11-21-pick-your-kit (pick one per row, A1 to E4 real logos, comment your combo).

@@ -1,0 +1,40 @@
+{
+ "pieces": [
+  {
+   "id": "ig-2026-11-21-app-store-reviews",
+   "file": "ig-app-store-reviews.png",
+   "title": "IG single: if Claude Code had an App Store page",
+   "note": "Humor, full-bleed UI joke (Pascio G). The whole canvas is an iOS App Store page: real Claude Code logo, ratings strip, 4 review cards. No headline bar, no hero card.",
+   "ig": "If Claude Code had an App Store page 📱\n⠀\n★★★★★ \"Built my SaaS in a weekend. Then spent three weeks figuring out what it built.\"\n★☆☆☆☆ \"Usage limit, mid-refactor. Now I have half a login page.\"\n⠀\nWhat would your review say?\n⠀\n#claudecode #aicoding #codinghumor #vibecoding #developerlife",
+   "fb": "If Claude Code had an App Store page 📱\nWhat would your review say?",
+   "pin_title": "If Claude Code had an App Store page (AI coding humor)",
+   "pin_desc": "Funny App Store style reviews of Claude Code: built my SaaS in a weekend, fixed one bug and made two, hit the usage limit mid-refactor, tests that check true equals true. AI coding and vibe coding humor for developers.",
+   "alt": "An iPhone App Store page for Claude Code with its orange pixel logo, subtitle Your new senior dev. Mostly., a GET button and Usage limits apply. Info strip: 12K ratings 4.6, age 2 AM+, chart No. 1 Developer Tools, size 400 files changed. Ratings and Reviews 4.6 out of 5 with four review cards: Built my SaaS in a weekend, Efficient technically, Usage limit mid-refactor, It wrote tests!",
+   "x_slot": "21:00",
+   "x": "If Claude Code had an App Store page, the reviews would be brutal.\n⠀\n★★★★★ Built my SaaS in a weekend. Then spent 3 weeks figuring out what it built.\n★☆☆☆☆ Usage limit mid-refactor. Now I have half a login page.\n⠀\nWhat's yours?",
+   "x_replies": [
+    "Every review is a real moment. Usernames are made up."
+   ]
+  },
+  {
+   "id": "ig-2026-11-21-pick-your-kit",
+   "file": "ig-pick-your-kit.png",
+   "title": "IG single: build your AI dev kit (pick one per row)",
+   "note": "Comment engine, pick-one family (Pascio B). 5 rows x 4 real logos (simple-icons + GitHub avatars, fetched by mission 104a), A1 to E4 codes, comment bar UI.",
+   "ig": "Build your AI dev kit: pick one per row and comment your combo 👇\n⠀\nA the brain: Claude, GPT, Gemini, DeepSeek\nB the agent: Claude Code, Codex, OpenCode, Hermes Agent\nC the editor: VS Code, Cursor, Zed, Neovim\nD the database: Supabase, Firebase, Neon, MongoDB\nE ship it on: Vercel, Cloudflare, Netlify, Railway\n⠀\nComment yours like A1 B2 C3 D1 E4. No wrong answers. (Some wrong answers.)\n⠀\n#aitools #claudecode #webdevelopment #devtools #aicoding",
+   "fb": "Build your AI dev kit: pick one per row and drop your combo in the comments 👇",
+   "pin_title": "Build your AI dev kit: pick your AI model, coding agent, editor, database and host",
+   "pin_desc": "Pick one per row: Claude, GPT, Gemini or DeepSeek; Claude Code, Codex, OpenCode or Hermes Agent; VS Code, Cursor, Zed or Neovim; Supabase, Firebase, Neon or MongoDB; Vercel, Cloudflare, Netlify or Railway. AI developer stack 2026.",
+   "alt": "White single titled build your AI dev kit, pick one per row. Five rows of four logo tiles: A the brain Claude, GPT, Gemini, DeepSeek. B the agent Claude Code, Codex, OpenCode, Hermes Agent. C the editor VS Code, Cursor, Zed, Neovim. D the database Supabase, Firebase, Neon, MongoDB. E ship it on Vercel, Cloudflare, Netlify, Railway. A black bubble says comment your combo A1 B2 C3 D1 E4 and a comment bar reads A_ B_ C_ D_ E_ your kit here.",
+   "x_slot": "23:00",
+   "x": "Build your AI dev kit. Pick 1 per row.\n⠀\nA: Claude / GPT / Gemini / DeepSeek\nB: Claude Code / Codex / OpenCode / Hermes\nC: VS Code / Cursor / Zed / Neovim\nD: Supabase / Firebase / Neon / MongoDB\nE: Vercel / Cloudflare / Netlify / Railway\n⠀\nReply with your combo.",
+   "x_replies": [
+    "I send free notes on how I build with AI, 3 times a week: https://shadabdoai.substack.com"
+   ]
+  }
+ ],
+ "used": [
+  "| 2026-11-21 | app-store-reviews | full-bleed UI joke (App Store page) | humor | Claude Code App Store page, Your new senior dev. Mostly., GET + Usage limits apply, 12K ratings 4.6, age 2 AM+, No. 1 Developer Tools, 400 files changed, reviews: built my SaaS in a weekend, efficient technically, usage limit mid-refactor half a login page, tests check true equals true |",
+  "| 2026-11-21 | pick-your-kit | pick-one grid (comment engine) | comments | build your AI dev kit, pick one per row, A brain Claude GPT Gemini DeepSeek, B agent Claude Code Codex OpenCode Hermes Agent, C editor VS Code Cursor Zed Neovim, D database Supabase Firebase Neon MongoDB, E ship Vercel Cloudflare Netlify Railway, comment bubble A1 B2 C3 D1 E4, comment bar |"
+ ]
+}

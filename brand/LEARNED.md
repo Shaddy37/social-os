@@ -278,3 +278,5 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 ## Nov 20 (Shadab): carousels
 - "make mp4 carousels like this ... make still version ... i will upload carousels on linkedin too". "use my color and my look" (never the reference look). "always always use comment trigger ... i need them to foloow me". "ADD THIS THING IN OS FOR MP4 CAROUSELS" -> instagram/carousels/MP4-CAROUSELS.md + scripts/mp4carousel/.
 - Rejected: red-flags UI-card carousel, monogram letters instead of logos, riddle hook "Claude is one dev", the copied light-grid blue-highlighter look.
+
+## Nov 21 (Shadab): singles never repeat a skeleton 2 days running; NO real-photo scenes ("not my niche"); full-bleed app UI jokes + pick-one grids approved ("unique and humor and cool"). See instagram/SINGLES-STYLE.md.
