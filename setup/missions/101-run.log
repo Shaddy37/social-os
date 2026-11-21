@@ -1,0 +1,28 @@
+MISSION 101 RUN, 2026-11-21 04:40 UTC
+zip 7872967 bytes
+unzipped
+OK dashboard/files/2026-11-21/carousel-20-mcps/s01.png 188676 bytes
+OK dashboard/files/2026-11-21/carousel-20-mcps/s07.png 91033 bytes
+OK dashboard/files/2026-11-21/carousel-20-mcps/mp4/s01.mp4 214619 bytes
+OK dashboard/files/2026-11-21/carousel-20-mcps/mp4/s07.mp4 181721 bytes
+OK dashboard/files/2026-11-21/carousel-20-mcps/20-mcps-for-claude.pdf 845585 bytes
+OK dashboard/assets/thumbs/ig-2026-11-21-carousel-20-mcps.png 77087 bytes
+OK instagram/carousels/2026-11-21-20-mcps/MCP.txt 1889 bytes
+OK instagram/carousels/2026-11-21-20-mcps/data.json 4485 bytes
+OK instagram/carousels/2026-11-21-20-mcps/linkedin/linkedin.txt 1993 bytes
+OK instagram/carousels/2026-11-21-20-mcps/x.txt 680 bytes
+OK instagram/carousels/MP4-CAROUSELS.md 6799 bytes
+OK scripts/mp4carousel/README.md 1729 bytes
+OK scripts/mp4carousel/plug-switch.py 14924 bytes
+OK scripts/mp4carousel/team-list.py 14051 bytes
+OK scripts/mp4carousel/rec.cjs 1451 bytes
+OK scripts/mp4carousel/pdf.cjs 1294 bytes
+OK scripts/mp4carousel/fetch-logos.sh 2150 bytes
+OK scripts/mp4carousel/ig.svg.frag 230 bytes
+OK setup/missions/101/apply101.cjs 2573 bytes
+OK setup/missions/101/pieces101.json 5584 bytes
+FINAL ig-2026-11-21-carousel-20-mcps | due 2026-11-21 | png on disk 7 / 7 | mp4 on disk 7 / 7 | pdf true | thumb true | tabs instagram,tiktok,pinterest,linkedin,x
+FINAL trigger file true
+FINAL USED row added
+POINTERS AGENTS.md 1 | LEARNED 1
+COMMITTED
