@@ -1,0 +1,26 @@
+MISSION 106 RUN, 2026-11-21 06:09 UTC
+zip 7693148 bytes
+unzipped
+OK facebook/library/posts/2026-11-21-nine-oh-four/card.png 1133472 bytes
+OK facebook/library/posts/2026-11-21-nine-oh-four/v1.txt 75 bytes
+OK facebook/library/posts/2026-11-21-nine-oh-four/v3.txt 59 bytes
+OK facebook/library/posts/2026-11-21-prompts-hour-3/card.png 85021 bytes
+OK facebook/library/posts/2026-11-21-prompts-hour-3/v1.txt 83 bytes
+OK facebook/library/posts/2026-11-21-prompts-hour-3/v3.txt 52 bytes
+OK facebook/library/posts/2026-11-21-alarm-159/card.png 1841181 bytes
+OK facebook/library/posts/2026-11-21-alarm-159/v1.txt 69 bytes
+OK facebook/library/posts/2026-11-21-alarm-159/v3.txt 70 bytes
+OK setup/missions/106/fb-spec.json
+OK setup/missions/106/apply106.cjs
+OK setup/missions/106/used.json
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fb-2026-11-21-nine-oh-four (facebook_group) 3 caption blocks
+ADDED fb-2026-11-21-prompts-hour-3 (facebook_group) 3 caption blocks
+ADDED fb-2026-11-21-alarm-159 (facebook_group) 3 caption blocks
+board pieces now 143
+FINAL fb USED rows 3 | MEMES 1:59 true
+FINAL fb-2026-11-21-nine-oh-four on board: yes | tabs facebook_group | file true
+FINAL fb-2026-11-21-prompts-hour-3 on board: yes | tabs facebook_group | file true
+FINAL fb-2026-11-21-alarm-159 on board: yes | tabs facebook_group | file true
+COMMITTED
