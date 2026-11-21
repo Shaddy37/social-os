@@ -5819,7 +5819,7 @@
     "facebook": [
      {
       "label": "Profile caption",
-      "text": "The vibe coder starter pack ������\n⠀\n47 app ideas. 14 domains. 0 apps live.\nStill launching next week.\n⠀\nHow many of these do you own?"
+      "text": "The vibe coder starter pack �����\n⠀\n47 app ideas. 14 domains. 0 apps live.\nStill launching next week.\n⠀\nHow many of these do you own?"
      }
     ],
     "pinterest": [
@@ -8674,14 +8674,17 @@
    },
    "status": {
     "instagram": "posted",
-    "youtube": "ready",
-    "tiktok": "ready",
+    "youtube": "posted",
+    "tiktok": "posted",
     "facebook": "posted",
-    "pinterest": "ready"
+    "pinterest": "posted"
    },
    "posted": {
     "instagram": "2026-11-21T10:00",
-    "facebook": "2026-11-21T10:01"
+    "facebook": "2026-11-21T10:01",
+    "youtube": "2026-11-21T10:08",
+    "pinterest": "2026-11-21T10:08",
+    "tiktok": "2026-11-21T10:09"
    },
    "copy": {
     "instagram": [
