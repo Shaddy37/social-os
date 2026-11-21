@@ -131,3 +131,4 @@ rv69 · 2026-11-20 · reels 66 + 67 (Comment Magnet) on the board, due Mon Nov 2
 rv70 · 2026-11-20 · VO r68
 rv71 · 2026-11-20 · reel 68 (10 worlds) on the board, due Tue Nov 24
 rv72 · 2026-11-20 · DM + comment packs for reels 58-68, DM PACK panel
+101 · 2026-11-21 · Nov 21 MP4 carousel (20 MCPs, Plug & Switch, Comment MCP) + MP4 carousel engine and guide

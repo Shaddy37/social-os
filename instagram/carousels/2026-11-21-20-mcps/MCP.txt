@@ -1,0 +1,42 @@
+MCP: the DM to send when someone comments MCP (Instagram, LinkedIn, X). Copy one version + the list.
+
+VERSION A
+Hey! Here are all 20 MCP servers from the carousel, sorted by what they connect. Start with Context7, Chrome DevTools MCP and GitHub MCP, then add one only when you need it.
+
+VERSION B
+Thanks for the comment! Full list below. My advice: plug in 3, use them for a week, then decide on the 4th.
+
+YOUR CODE
+Context7: https://github.com/upstash/context7
+Chrome DevTools MCP: https://github.com/ChromeDevTools/chrome-devtools-mcp
+Playwright MCP: https://github.com/microsoft/playwright-mcp
+GitHub MCP: https://github.com/github/github-mcp-server
+Desktop Commander: https://github.com/wonderwhy-er/DesktopCommanderMCP
+
+YOUR DATA
+MCP Toolbox: https://github.com/googleapis/mcp-toolbox
+AWS MCP: https://github.com/awslabs/mcp
+Supabase MCP: https://github.com/supabase/mcp
+Stripe AI: https://github.com/stripe/ai
+MongoDB MCP: https://github.com/mongodb-js/mongodb-mcp-server
+
+THE WEB
+Apify MCP: https://github.com/apify/apify-mcp-server
+Chrome MCP: https://github.com/hangwin/mcp-chrome
+Firecrawl MCP: https://github.com/firecrawl/firecrawl-mcp-server
+Exa MCP: https://github.com/exa-labs/exa-mcp-server
+Tavily MCP: https://github.com/tavily-ai/tavily-mcp
+
+YOUR APPS
+draw.io AI: https://github.com/DayuanJiang/next-ai-draw-io
+Figma Context MCP: https://github.com/GLips/Figma-Context-MCP
+Notion MCP: https://github.com/makenotion/notion-mcp-server
+Google Workspace MCP: https://github.com/taylorwilsdon/google_workspace_mcp
+Slack MCP: https://github.com/korotovsky/slack-mcp-server
+
+START WITH THESE 3
+Context7: https://github.com/upstash/context7
+Chrome DevTools MCP: https://github.com/ChromeDevTools/chrome-devtools-mcp
+GitHub MCP: https://github.com/github/github-mcp-server
+
+Stars pulled from GitHub on Nov 20, 2026. Archived servers (Browserbase, ElevenLabs) left out on purpose.

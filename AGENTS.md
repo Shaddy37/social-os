@@ -174,3 +174,6 @@ He reads on his phone between builds. No essays, no tables unless he asks.
 "in future i will sell this os to peoples so everything should be in the os for each users to get this os started". Every rule, engine, template and checklist lives in this repo. Personal details live only in `brand/` (and `brand/video-brand.js` for video). New owners start at `OWNER-SETUP.md`. Reels start at `instagram/reels/START-HERE.md`; distribution at `DISTRIBUTION.md`. Never leave a step that only works in one chat or on one PC.
 
 Reels (Nov 9): every reel is made fresh with the director loop in `instagram/reels/START-HERE.md`. `instagram/reels/library/` is for study only, never a template to re-post or re-skin.
+
+## MP4 carousels (Nov 20, 2026)
+Every carousel is now an MP4 carousel + still PNGs + LinkedIn PDF, and ALWAYS ends on a comment trigger (Comment WORD, follow first, DM file in the carousel folder). Rules, motion styles, pipeline, rejections: instagram/carousels/MP4-CAROUSELS.md. Engine: scripts/mp4carousel/ (plug-switch.py, team-list.py, rec.cjs, pdf.cjs, fetch-logos.sh).

@@ -1,0 +1,42 @@
+HOOK (pick one):
+20 MCPs that plug Claude into everything. All free.
+20 free MCP servers, sorted by what they connect.
+Claude can't see your database. 20 free MCPs fix that.
+350,000 GitHub stars across 20 free MCPs for Claude.
+20 MCP servers worth connecting. Start with just 3.
+
+----- POST -----
+20 MCPs that plug Claude into everything. All free.
+⠀
+An MCP server is a plug. It lets Claude reach something outside the chat: your repo, your database, a live web page, your Notion. Without one, Claude guesses. With one, it checks.
+⠀
+I sorted 20 free, open-source ones by what they connect. Together they have over 350,000 GitHub stars.
+⠀
+Your code (fresh docs, a real browser, your repo)
+Context7, Chrome DevTools MCP, Playwright MCP, GitHub MCP, Desktop Commander.
+⠀
+Your data (the real database, not its memory)
+MCP Toolbox, AWS MCP, Supabase MCP, Stripe AI, MongoDB MCP.
+⠀
+The web (search, scrape, read live pages)
+Apify MCP, Chrome MCP, Firecrawl MCP, Exa MCP, Tavily MCP.
+⠀
+Your apps (the tools your team already uses)
+draw.io AI, Figma Context MCP, Notion MCP, Google Workspace MCP, Slack MCP.
+⠀
+The honest part: don't connect all 20. Every server you add puts its tools into what Claude reads before it starts. Too many and it slows down and grabs the wrong tool.
+⠀
+If I started today, I'd plug in 3:
+→ Context7, so Claude stops inventing APIs
+→ Chrome DevTools MCP, so it can see the bug in the browser
+→ GitHub MCP, for issues and PRs without leaving the chat
+⠀
+Add a 4th only when you hit a wall without it. Most take one line in Claude Code (claude mcp add, then the server), and each README has the exact line.
+⠀
+Comment MCP and I'll send you all 20 links.
+
+----- C1 (post right after) -----
+Comment MCP and I'll send you all 20 links, sorted by what they connect, plus the 3 I'd plug in first. Follow me first so my message doesn't land in requests.
+
+----- C2 -----
+Know someone setting up Claude Code this weekend? Repost this so they connect 3, not 20.

@@ -8761,6 +8761,101 @@
      "text": "I build these with AI writing the code, frame by frame. Comment WORLDS and I'll send you all 10 world prompts."
     }
    ]
+  },
+  {
+   "id": "ig-2026-11-21-carousel-20-mcps",
+   "type": "carousel",
+   "title": "Carousel (MP4 + still): 20 MCPs that plug Claude into everything (7 slides, Comment MCP)",
+   "made": "2026-11-20",
+   "due": "2026-11-21",
+   "note": "Plug & Switch style (instagram/carousels/MP4-CAROUSELS.md). Real logos + live stars from mission 101a. Post MP4 slides on IG/TikTok, the PDF on LinkedIn, cover still on Pinterest/X. Answer every MCP comment with MCP.txt.",
+   "files": {
+    "main": "files/2026-11-21/carousel-20-mcps/s01.png",
+    "slides": "files/2026-11-21/carousel-20-mcps/",
+    "mp4": "files/2026-11-21/carousel-20-mcps/mp4/",
+    "linkedin_pdf": "files/2026-11-21/carousel-20-mcps/20-mcps-for-claude.pdf"
+   },
+   "slides": [
+    "files/2026-11-21/carousel-20-mcps/s01.png",
+    "files/2026-11-21/carousel-20-mcps/s02.png",
+    "files/2026-11-21/carousel-20-mcps/s03.png",
+    "files/2026-11-21/carousel-20-mcps/s04.png",
+    "files/2026-11-21/carousel-20-mcps/s05.png",
+    "files/2026-11-21/carousel-20-mcps/s06.png",
+    "files/2026-11-21/carousel-20-mcps/s07.png"
+   ],
+   "mp4": [
+    "files/2026-11-21/carousel-20-mcps/mp4/s01.mp4",
+    "files/2026-11-21/carousel-20-mcps/mp4/s02.mp4",
+    "files/2026-11-21/carousel-20-mcps/mp4/s03.mp4",
+    "files/2026-11-21/carousel-20-mcps/mp4/s04.mp4",
+    "files/2026-11-21/carousel-20-mcps/mp4/s05.mp4",
+    "files/2026-11-21/carousel-20-mcps/mp4/s06.mp4",
+    "files/2026-11-21/carousel-20-mcps/mp4/s07.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-21-carousel-20-mcps.png",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready",
+    "linkedin": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "20 MCP servers that connect Claude to your code, your data, the web and your apps. All free and open source.\n⠀\nYour code: Context7, Chrome DevTools MCP, Playwright MCP, GitHub MCP, Desktop Commander\nYour data: MCP Toolbox, AWS MCP, Supabase MCP, Stripe AI, MongoDB MCP\nThe web: Apify MCP, Chrome MCP, Firecrawl MCP, Exa MCP, Tavily MCP\nYour apps: draw.io AI, Figma Context MCP, Notion MCP, Google Workspace MCP, Slack MCP\n⠀\nDon't connect all 20. Slide 6 has the 3 I'd plug in first.\n⠀\nComment MCP and I'll DM you all 20 links. Follow first so it reaches you.\n⠀\n#mcp #claudecode #claudeai #aitools #aiagents"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "20 MCPs that plug Claude into everything, all free. Comment MCP for all 20 links. #mcp #claudecode #claudeai #aitools #aiagents"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "20 free MCP servers for Claude Code: code, data, web and apps"
+     },
+     {
+      "label": "Pin description",
+      "text": "The 20 most useful free MCP servers for Claude and Claude Code, sorted by what they connect: code (Context7, Chrome DevTools MCP, Playwright MCP, GitHub MCP), data (MCP Toolbox, Supabase MCP, Stripe AI, MongoDB MCP), web (Firecrawl, Exa, Tavily, Apify) and apps (Figma, Notion, Google Workspace, Slack). Plus the 3 to connect first."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "linkedin": [
+     {
+      "label": "Post (pick 1 hook for line 1)",
+      "text": "HOOK (pick one):\n20 MCPs that plug Claude into everything. All free.\n20 free MCP servers, sorted by what they connect.\nClaude can't see your database. 20 free MCPs fix that.\n350,000 GitHub stars across 20 free MCPs for Claude.\n20 MCP servers worth connecting. Start with just 3.\n\n----- POST -----\n20 MCPs that plug Claude into everything. All free.\n⠀\nAn MCP server is a plug. It lets Claude reach something outside the chat: your repo, your database, a live web page, your Notion. Without one, Claude guesses. With one, it checks.\n⠀\nI sorted 20 free, open-source ones by what they connect. Together they have over 350,000 GitHub stars.\n⠀\nYour code (fresh docs, a real browser, your repo)\nContext7, Chrome DevTools MCP, Playwright MCP, GitHub MCP, Desktop Commander.\n⠀\nYour data (the real database, not its memory)\nMCP Toolbox, AWS MCP, Supabase MCP, Stripe AI, MongoDB MCP.\n⠀\nThe web (search, scrape, read live pages)\nApify MCP, Chrome MCP, Firecrawl MCP, Exa MCP, Tavily MCP.\n⠀\nYour apps (the tools your team already uses)\ndraw.io AI, Figma Context MCP, Notion MCP, Google Workspace MCP, Slack MCP.\n⠀\nThe honest part: don't connect all 20. Every server you add puts its tools into what Claude reads before it starts. Too many and it slows down and grabs the wrong tool.\n⠀\nIf I started today, I'd plug in 3:\n→ Context7, so Claude stops inventing APIs\n→ Chrome DevTools MCP, so it can see the bug in the browser\n→ GitHub MCP, for issues and PRs without leaving the chat\n⠀\nAdd a 4th only when you hit a wall without it. Most take one line in Claude Code (claude mcp add, then the server), and each README has the exact line.\n⠀\nComment MCP and I'll send you all 20 links."
+     },
+     {
+      "label": "C1 trigger, follow first",
+      "text": "Comment MCP and I'll send you all 20 links, sorted by what they connect, plus the 3 I'd plug in first. Follow me first so my message doesn't land in requests."
+     },
+     {
+      "label": "C2 repost ask",
+      "text": "Know someone setting up Claude Code this weekend? Repost this so they connect 3, not 20."
+     }
+    ],
+    "x": [
+     {
+      "label": "X post 19:00 PKT, media: cover still",
+      "text": "MAIN POST\n20 MCPs that plug Claude into everything. All free.\n⠀\n→ Code: Context7, GitHub MCP, Playwright\n→ Data: Supabase, MongoDB, Stripe\n→ Web: Firecrawl, Exa, Apify\n→ Apps: Figma, Notion, Slack\n⠀\nDon't connect all 20. Start with 3.\n\nREPLY 1\nThe 3 I'd plug in first:\n→ Context7, so Claude stops inventing APIs\n→ Chrome DevTools MCP, so it sees the bug in the browser\n→ GitHub MCP, for issues and PRs from the chat\n\nREPLY 2\nHonest catch: every MCP adds its tools to what Claude reads first. 3 you use beat 20 you don't.\n\nREPLY 3\nReply MCP and I'll DM you all 20 links. Follow first so the DM reaches you."
+     }
+    ]
+   },
+   "alt": "7-slide white carousel titled 20 MCPs that plug Claude into everything. Cover: the Claude logo with 20 cables drawing down into a grid of real logos that light up, counter 20 of 20 connected. Slides 2 to 5: your code, your data, the web, your apps, 5 MCP servers each with its logo, one line on what it does, a toggle that flips on and its GitHub stars, wired to a Claude port. Slide 6: don't connect all 20, start with Context7, Chrome DevTools MCP and GitHub MCP. Slide 7: comment MCP to get all 20 links, follow first.",
+   "trigger": {
+    "word": "MCP",
+    "gives": "all 20 MCP servers with GitHub links, sorted by what they connect, plus the 3 to connect first",
+    "file": "instagram/carousels/2026-11-21-20-mcps/MCP.txt"
+   }
   }
  ],
  "labels": {

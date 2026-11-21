@@ -274,3 +274,7 @@ Where the last chat stopped: substack/README.md (reusable Substack system; share
 
 ## Nov 20 (Shadab): carousels. Rejected: "red flags your app was vibe coded" (UI card per slide), "Claude is one dev. Hire the other 25." (slop hook, letter tiles instead of real logos), then a straight copy of his reference (grid paper, blue highlighter, fuel gauge): "cmon man you litrealittly copy pasted all things use my color and my look". Approved: "30 things to install in Claude Code" in his look (white, Inter, violet to magenta to orange on one phrase, Orbit Dial cover with a full clock-hand turn, real GitHub avatars). RULE: every carousel = MP4 + still PNG + LinkedIn PDF, number-first hook, real logos, and ALWAYS ends on a comment trigger (Comment AGENT, follow first, Shadab DMs the gift file). References give the idea, never the look.
 ## Nov 20: singles. Screen time: Terminal swapped for Codex. "stop typing make it better" rejected as looking the same as the list singles; replaced with "my AI wrapped" (3 tilted Wrapped-style story cards).
+
+## Nov 20 (Shadab): carousels
+- "make mp4 carousels like this ... make still version ... i will upload carousels on linkedin too". "use my color and my look" (never the reference look). "always always use comment trigger ... i need them to foloow me". "ADD THIS THING IN OS FOR MP4 CAROUSELS" -> instagram/carousels/MP4-CAROUSELS.md + scripts/mp4carousel/.
+- Rejected: red-flags UI-card carousel, monogram letters instead of logos, riddle hook "Claude is one dev", the copied light-grid blue-highlighter look.

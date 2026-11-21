@@ -1,0 +1,33 @@
+{"hook1":"20 MCPs that plug Claude","hook2":"into everything","word":"MCP",
+"trig_title":"Want all 20 links?","trig_sub":"Every server above, sorted by what it connects.",
+"gets":["All 20 servers in one list","The GitHub link for each","The 3 I'd connect first"],
+"note":"every server you connect adds its tools to what Claude reads first. 3 you use beat 20 you don't.",
+"groups":[
+{"eyebrow":"GROUP 1 OF 4 · CODE","title":"Your code","sub":"Claude reads fresh docs, runs your app, ships the fix.","color":"#6D28D9","items":[
+ {"name":"Context7","short":"Context7","owner":"upstash","job":"Fresh docs for any library, no guessing","stars":65156,"repo":"upstash/context7"},
+ {"name":"Chrome DevTools MCP","short":"Chrome DevTools","owner":"ChromeDevTools","job":"Reads console errors and page speed","stars":58432,"repo":"ChromeDevTools/chrome-devtools-mcp"},
+ {"name":"Playwright MCP","short":"Playwright","owner":"microsoft","si":"playwright","job":"Clicks through your app like a real user","stars":39918,"repo":"microsoft/playwright-mcp"},
+ {"name":"GitHub MCP","short":"GitHub","owner":"github","job":"Issues, PRs and repos, by chat","stars":34605,"repo":"github/github-mcp-server"},
+ {"name":"Desktop Commander","short":"Desktop Cmdr","owner":"wonderwhy-er","job":"Terminal, files and diffs on your machine","stars":10372,"repo":"wonderwhy-er/DesktopCommanderMCP"}]},
+{"eyebrow":"GROUP 2 OF 4 · DATA","title":"Your data","sub":"Claude queries the real database, not its memory.","color":"#A21CAF","items":[
+ {"name":"MCP Toolbox","short":"MCP Toolbox","owner":"googleapis","job":"Postgres, MySQL, BigQuery and more","stars":16913,"repo":"googleapis/mcp-toolbox"},
+ {"name":"AWS MCP","short":"AWS","owner":"awslabs","si":"amazonwebservices","job":"Your AWS services, by chat","stars":9938,"repo":"awslabs/mcp"},
+ {"name":"Supabase MCP","short":"Supabase","owner":"supabase-community","si":"supabase","job":"Tables, SQL and logs for your project","stars":3020,"repo":"supabase/mcp"},
+ {"name":"Stripe AI","short":"Stripe","owner":"stripe","si":"stripe","job":"Customers, payments and refunds","stars":2075,"repo":"stripe/ai"},
+ {"name":"MongoDB MCP","short":"MongoDB","owner":"mongodb-js","si":"mongodb","job":"Query MongoDB and Atlas clusters","stars":1163,"repo":"mongodb-js/mongodb-mcp-server"}]},
+{"eyebrow":"GROUP 3 OF 4 · WEB","title":"The web","sub":"Claude searches, scrapes and reads live pages.","color":"#DB2777","items":[
+ {"name":"Apify MCP","short":"Apify","owner":"apify","job":"Thousands of ready-made scrapers","stars":17089,"repo":"apify/apify-mcp-server"},
+ {"name":"Chrome MCP","short":"Chrome MCP","owner":"hangwin","job":"Drives your own logged-in Chrome","stars":12551,"repo":"hangwin/mcp-chrome"},
+ {"name":"Firecrawl MCP","short":"Firecrawl","owner":"firecrawl","job":"Turns any website into clean data","stars":7867,"repo":"firecrawl/firecrawl-mcp-server"},
+ {"name":"Exa MCP","short":"Exa","owner":"exa-labs","job":"Web search built for AI agents","stars":5246,"repo":"exa-labs/exa-mcp-server"},
+ {"name":"Tavily MCP","short":"Tavily","owner":"tavily-ai","job":"Live search, extract and crawl","stars":2498,"repo":"tavily-ai/tavily-mcp"}]},
+{"eyebrow":"GROUP 4 OF 4 · APPS","title":"Your apps","sub":"Claude works inside the tools your team already uses.","color":"#EA580C","items":[
+ {"name":"draw.io AI","short":"draw.io","owner":"DayuanJiang","si":"diagramsdotnet","job":"Draws and edits diagrams by chat","stars":37085,"repo":"DayuanJiang/next-ai-draw-io"},
+ {"name":"Figma Context MCP","short":"Figma","owner":"GLips","si":"figma","job":"Turns Figma layouts into code","stars":16266,"repo":"GLips/Figma-Context-MCP"},
+ {"name":"Notion MCP","short":"Notion","owner":"makenotion","si":"notion","job":"Reads and writes your Notion pages","stars":4718,"repo":"makenotion/notion-mcp-server"},
+ {"name":"Google Workspace MCP","short":"Workspace","owner":"taylorwilsdon","si":"google","job":"Gmail, Calendar, Docs, Sheets, Drive","stars":3555,"repo":"taylorwilsdon/google_workspace_mcp"},
+ {"name":"Slack MCP","short":"Slack","owner":"korotovsky","si":"slack","job":"Reads channels, DMs and threads","stars":1903,"repo":"korotovsky/slack-mcp-server"}]}],
+"start":[
+ {"name":"Context7","owner":"upstash","why":"Stops Claude inventing APIs that don't exist"},
+ {"name":"Chrome DevTools MCP","owner":"ChromeDevTools","why":"Lets Claude see the bug in the browser"},
+ {"name":"GitHub MCP","owner":"github","why":"Issues and PRs without leaving the chat"}]}

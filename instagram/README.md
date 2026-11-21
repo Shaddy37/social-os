@@ -34,3 +34,6 @@ Status, Nov 5: research done ($0.008 + $0.026 of Apify), own-account audit done 
 18 posts (17 singles + 1 carousel) approved: "these are greats for now keep making me like this". His part: delete the
 old reels, unfollow in small batches daily, then post one a day. Nothing is posted by an agent, ever.
 Status, Nov 8: the first 5 reels approved (instagram/reels/library/2026-11-08/).
+
+## MP4 carousels (Nov 20)
+Default carousel format: instagram/carousels/MP4-CAROUSELS.md (engine in scripts/mp4carousel/).

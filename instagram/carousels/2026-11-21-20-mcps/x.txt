@@ -1,0 +1,22 @@
+X POST · Sat Nov 21 · 19:00 PKT · media: cover still
+MAIN POST
+20 MCPs that plug Claude into everything. All free.
+⠀
+→ Code: Context7, GitHub MCP, Playwright
+→ Data: Supabase, MongoDB, Stripe
+→ Web: Firecrawl, Exa, Apify
+→ Apps: Figma, Notion, Slack
+⠀
+Don't connect all 20. Start with 3.
+
+REPLY 1
+The 3 I'd plug in first:
+→ Context7, so Claude stops inventing APIs
+→ Chrome DevTools MCP, so it sees the bug in the browser
+→ GitHub MCP, for issues and PRs from the chat
+
+REPLY 2
+Honest catch: every MCP adds its tools to what Claude reads first. 3 you use beat 20 you don't.
+
+REPLY 3
+Reply MCP and I'll DM you all 20 links. Follow first so the DM reaches you.
