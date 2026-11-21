@@ -1,0 +1,59 @@
+MISSION rv75 RUN, 2026-11-21 05:40 UTC
+SHOT skills-top | Extend Claude with skills - Claude Code Docs
+SHOT sk_paste
+SHOT sk_inject
+SHOT sk_merged
+SHOT statusline-top | Customize your status line - Claude Code Docs
+SHOT st_cmd
+SHOT st_tok
+SHOT st_json
+SHOT outputstyles-top | Output styles - Claude Code Docs
+SHOT os_table
+SHOT os_not
+SHOT os_learn
+SHOT permissions-top | Configure permissions - Claude Code Docs
+MISS pm_order elementHandle.screenshot: Timeout 8000ms exceeded.
+SHOT pm_enf
+SHOT ghactions-top | Claude Code GitHub Actions - Claude Code Docs
+SHOT gh_mention
+SHOT gh_quick
+SHOT gh_write
+total 3048
+drwxr-xr-x  2 runner runner   4096 Nov 21 05:42 .
+drwxrwxrwt 13 root   root     4096 Nov 21 05:42 ..
+-rw-r--r--  1 runner runner  59218 Nov 21 05:42 gh_mention.png
+-rw-r--r--  1 runner runner  53079 Nov 21 05:42 gh_quick.png
+-rw-r--r--  1 runner runner  43975 Nov 21 05:42 gh_write.png
+-rw-r--r--  1 runner runner 545672 Nov 21 05:42 ghactions-top.png
+-rw-r--r--  1 runner runner  14752 Nov 21 05:41 os_learn.png
+-rw-r--r--  1 runner runner  58756 Nov 21 05:41 os_not.png
+-rw-r--r--  1 runner runner  11304 Nov 21 05:41 os_table.png
+-rw-r--r--  1 runner runner 494741 Nov 21 05:41 outputstyles-top.png
+-rw-r--r--  1 runner runner 492700 Nov 21 05:42 permissions-top.png
+-rw-r--r--  1 runner runner  35436 Nov 21 05:42 pm_enf.png
+-rw-r--r--  1 runner runner  30914 Nov 21 05:41 sk_inject.png
+-rw-r--r--  1 runner runner  35840 Nov 21 05:41 sk_merged.png
+-rw-r--r--  1 runner runner  40723 Nov 21 05:41 sk_paste.png
+-rw-r--r--  1 runner runner 573854 Nov 21 05:41 skills-top.png
+-rw-r--r--  1 runner runner   8402 Nov 21 05:41 st_cmd.png
+-rw-r--r--  1 runner runner  36722 Nov 21 05:41 st_json.png
+-rw-r--r--  1 runner runner  20393 Nov 21 05:41 st_tok.png
+-rw-r--r--  1 runner runner 525774 Nov 21 05:41 statusline-top.png
+UPLOADED gh_mention.png
+UPLOADED gh_quick.png
+UPLOADED gh_write.png
+UPLOADED ghactions-top.png
+UPLOADED os_learn.png
+UPLOADED os_not.png
+UPLOADED os_table.png
+UPLOADED outputstyles-top.png
+UPLOADED permissions-top.png
+UPLOADED pm_enf.png
+UPLOADED sk_inject.png
+UPLOADED sk_merged.png
+UPLOADED sk_paste.png
+UPLOADED skills-top.png
+UPLOADED st_cmd.png
+UPLOADED st_json.png
+UPLOADED st_tok.png
+UPLOADED statusline-top.png
