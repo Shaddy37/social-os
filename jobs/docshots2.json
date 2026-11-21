@@ -1,7 +1,3 @@
 {"pages": [
- {"name": "skills", "url": "https://code.claude.com/docs/en/slash-commands", "needles": [["sk_paste", "Create a skill when you keep pasting"], ["sk_inject", "uses dynamic context injection"], ["sk_merged", "Custom commands have been merged into skills"]]},
- {"name": "statusline", "url": "https://code.claude.com/docs/en/statusline", "needles": [["st_cmd", "accepts natural language instructions"], ["st_tok", "does not consume API tokens"], ["st_json", "receives JSON session data on stdin"]]},
- {"name": "outputstyles", "url": "https://code.claude.com/docs/en/output-styles", "needles": [["os_table", "Responses lead with the result"], ["os_not", "guarantee that something always happens"], ["os_learn", "leaves small pieces of code for you to write"]]},
- {"name": "permissions", "url": "https://code.claude.com/docs/en/permissions", "needles": [["pm_order", "Rules are evaluated in order"], ["pm_enf", "enforced by Claude Code, not by the model"]]},
- {"name": "ghactions", "url": "https://code.claude.com/docs/en/github-actions", "needles": [["gh_mention", "to have Claude analyze code, implement changes, and push commits"], ["gh_quick", "sets up the authentication secret and workflow files for you"], ["gh_write", "must have write access to the repository"]]}
+ {"name": "boris", "url": "https://threadreaderapp.com/thread/2007179832300581177", "needles": [["bc_intro", "I'm Boris and I created Claude Code"], ["bc_par", "I run 5 Claudes in parallel in my terminal"], ["bc_plan", "Most sessions start in Plan mode"], ["bc_md", "Our team shares a single CLAUDE.md"], ["bc_cmd", "use slash commands for every"], ["bc_sub", "I use a few subagents regularly"], ["bc_ver", "give Claude a way to verify its work"]]}
 ]}
