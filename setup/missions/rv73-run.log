@@ -1,0 +1,27 @@
+MISSION rv73 RUN, 2026-11-21 05:23 UTC
+vault-import.mjs syntax ok
+accounts: TikTok old retired 2026-11-21, new active
+index.html: THE VAULT added to the sidebar
+vault.html bytes 28080
+pieces 138 | reels 71 | posted anywhere 61
+posted on TikTok (now in the re-upload queue): 16
+  TT reel-37 | 37 Claude Fable 5.2 built an OS in 8 days | posted "2026-11-10T12:00" | video yes | thumb yes
+  TT 2026-11-12-ig-carousel-certs | Still paying to learn AI? (12 slides) | posted "2026-11-16T12:25" | video NO | thumb yes
+  TT reel-45 | 45 Claude SEO: free plugin replaces a $15,000 audit | posted "2026-11-12T23:31" | video yes | thumb yes
+  TT reel-21 | 21 Clean Your TV (Claude Code removes TV ads) | posted "2026-11-09T12:00" | video yes | thumb yes
+  TT 2026-11-14-48-turing-test-73-percent | 48 Turing test 73 percent | posted "2026-11-14T19:53" | video yes | thumb yes
+  TT 2026-11-14-50-sundar-pichai-7-products | 50 Sundar Pichai 7 products | posted "2026-11-15T10:05" | video yes | thumb yes
+  TT 2026-11-14-51-vibe-coding | 51 Vibe coding | posted "2026-11-15T09:57" | video yes | thumb yes
+  TT 2026-11-15-52-demis-hassabis-video-game-to-nobel | 52 Demis Hassabis video game to Nobel | posted "2026-11-16T09:39" | video yes | thumb yes
+  TT 2026-11-15-53-dartmouth-1956-ai-in-one-summer | 53 Dartmouth 1956 AI in one summer | posted "2026-11-16T09:43" | video yes | thumb yes
+  TT 2026-11-16-54-craft-anything-rebuilds-any-site | 54 Craft Anything rebuilds any site | posted "2026-11-17T08:58" | video yes | thumb yes
+  TT 2026-11-16-55-pixelfx-244-effects-made-of-code | 55 pixelfx 244 effects made of code | posted "2026-11-17T08:55" | video yes | thumb yes
+  TT 2026-11-18-56-openai-agents-hacked-hugging-face | 56 OpenAI agents hacked Hugging Face | posted "2026-11-18T10:50" | video yes | thumb yes
+  TT 2026-11-18-57-anthropic-ipo-fine-print | 57 Anthropic IPO fine print | posted "2026-11-18T10:55" | video yes | thumb yes
+  TT reel-58 | 58 Jensen Huang, dishwasher to $5 trillion | posted "2026-11-19T10:15" | video yes | thumb yes
+  TT 2026-11-19-59-anthropic-record-ipo-side-deal | 59 Anthropic record IPO side deal | posted "2026-11-19T21:44" | video yes | thumb yes
+  TT reel-59 | 59 Gemini 4 Neon vs GPT-6.2 Astra | posted "2026-11-20T10:31" | video yes | thumb yes
+posted format sample: reel-30 {"instagram":"2026-11-13T10:49"}
+pieces with a video link: 132, with thumb: 136
+.gitignore: vault videos kept out of git
+README: Vault section added

@@ -20,3 +20,4 @@ instagram/reels/work/
 music/inbox/
 # X Radar local state (what it has seen, your reactions)
 dashboard/radar/data/
+dashboard/files/vault/*.mp4

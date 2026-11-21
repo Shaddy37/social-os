@@ -9002,5 +9002,20 @@
     "linkedin": 1
    }
   }
+ },
+ "accounts": {
+  "tiktok": [
+   {
+    "name": "TikTok account 1 (deleted)",
+    "status": "retired",
+    "until": "2026-11-21",
+    "note": "zero-views account, deleted"
+   },
+   {
+    "name": "TikTok account 2 (new)",
+    "status": "active",
+    "since": "2026-11-21"
+   }
+  ]
  }
 }

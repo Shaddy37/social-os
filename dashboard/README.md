@@ -70,3 +70,11 @@ Open `/assets/radar.html` (sidebar: X Radar). While `npm run dashboard` runs it 
 - **Drafts:** Draft X posts reads the headlines and up to 2 articles (direct, then the free r.jina.ai reader) and writes posts in 8 shapes: first, take, explain, one-liner, cost, try it, compare, list. Every draft is checked: 280 characters (links count 23, emoji 2), no links, no dashes, banned words, and every number must appear in the sources. Post on X opens the X composer with the text.
 - **It learns:** Like, Not me (with a reason), edit then Copy, or I posted it (logs it on the board as an X post). Every 8 reactions it rewrites `radar/learned.md`.
 - Settings: watch terms and the hot score live in `radar/config.json` (also editable on the page). Free search beyond this: run SearXNG yourself (`docker run -p 8888:8080 searxng/searxng`, enable the json format) and set `SEARXNG_URL=http://localhost:8888`.
+
+## The Vault (Nov 21)
+Open `/assets/vault.html` (sidebar: THE VAULT). The database of every piece on the board: where it went, when, and the files to post it again.
+- **Re-upload**: pick a platform. When an old account is retired (Accounts tab), everything that was live on it shows up here, best first (views) or newest. Plan the queue at N a day, then per piece: Download MP4, Copy caption, Cover, DM pack, and Mark re-posted (date + link). Re-posts are saved under `reposts.<platform>` with the account name, so the old history stays.
+- **All pieces**: search every title, style and caption, filter by type, platform and state (posted, not posted, lost, skipped), sort by views, export CSV.
+- **Everywhere map**: per platform routed / posted / not yet / lost / re-posted, plus pieces posted everywhere and pieces never posted.
+- **Accounts**: `board.json -> accounts.<platform>` list. Retire the old one, add the new one. TikTok account 1 was retired on Nov 21 (zero-views account) and account 2 started the same day.
+- **Local videos**: download the MP4s once, run `node dashboard/vault-import.mjs ~/Downloads` (matches files to pieces by name, copies to `dashboard/files/vault/`, not in git). `--missing` lists what still has no local copy. The Vault then plays them offline.
