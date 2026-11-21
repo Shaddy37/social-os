@@ -32,3 +32,10 @@ Every LinkedIn post ships with **5 hook options**: line 1 is 8 to 10 words with 
 19. `npm run gate -- linkedin/posts/<folder>` must pass ONLINE (it opens every C1/C2 link) before the piece touches the board. It writes `.gate.json`; commit it. Any edit after the pass voids it: run the gate again.
 20. Missions: a LinkedIn mission script runs `node scripts/li-gate.mjs <folder> || OK=0` before it changes `dashboard/board.json`, and never commits the board when the gate fails. `dashboard/add.mjs` refuses an ungated folder; `.github/workflows/li-gate.yml` re-checks every push and goes red when a post fails. No skip flag, never hand-edit around it.
 21. C1 order = post order. If the post says "All 10 links", C1 holds exactly 10, link N = item N.
+
+## Learn from my own posts (owner, Nov 21, ideas from Charlie's OS)
+22. Before writing: read `brand/VOICEPRINT.md` (how my winners sound, my 5 best hooks word for word) and `data/what-performs.md`. Quote a what-performs row only with 8+ posts; "thin" rows are never a reason. If either says the data is 14+ days old, say so to Shadab.
+23. After the draft: `npm run review:li -- <folder>`. Open BOTH winners it names and read them in full. Write every defect as `- [ ] where: defect -> fix`, fix the post, tick `[x]`. Kept on purpose = `## Accepted trade-offs` with `- flaw: why`. Edited after the review = re-read against both winners, then `--restamp`. A review with zero defects needs `none found: <why>`. Never tick a box you did not fix.
+24. Before Shadab posts: `npm run preview -- <folder>` and show him `_preview.html` (the feed card cut at see more, C1, C2, the flags).
+25. 48 hours after posting: `npm run result:li -- <folder> --os mine --impressions N --outside_pct N --saves N --sends N --followers N --comments N`. Charlie OS posts: same with `--os charlie` and id `charlie-<date>-<slug>`. Under 3 posts per side = no winner yet.
+26. Once a month, and after adding any rule: `npm run rules:audit`. A rule that blocks my winners is a suspect: show Shadab, he decides. Never loosen or tighten a rule just to make one post pass.
