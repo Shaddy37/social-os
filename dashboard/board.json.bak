@@ -8878,6 +8878,74 @@
     "file": "instagram/carousels/2026-11-21-20-mcps/MCP.txt"
    },
    "skipped": {}
+  },
+  {
+   "id": "fb-2026-11-21-learning-loop",
+   "type": "facebook",
+   "title": "FB group meme: Learning to code in 2026 (tutorial, ChatGPT, Claude loop)",
+   "made": "2026-11-21",
+   "note": "Format 3 arrow chain, each right picture becomes the next left one and the chain loops back to a tutorial. Art generated with no text; labels + real YouTube, OpenAI and Claude logos added in HTML so every word is exact.",
+   "format": "image",
+   "style": "ink comic, arrow chain",
+   "files": {
+    "main": "files/2026-11-21/fb-learning-loop.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Tutorial → ChatGPT → Claude → another tutorial 🔁\nStill haven't written a line.\nWhat's your loop?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Learning to code in 2026 is mostly asking one AI to explain the other 😅\nWho else is stuck here?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Every beginner right now.\nWhat finally broke the loop for you?"
+     }
+    ]
+   },
+   "alt": "Arrow chain meme on white titled Learning to code in 2026. Three rows of ink comic panels joined by black arrows: a bored beginner with round glasses watching a tutorial (YouTube logo) leads to typing to ChatGPT (OpenAI logo), which leads to the same beginner confused under a scribbled question mark asking Claude what ChatGPT meant (Claude logo), which leads back to watching another tutorial.",
+   "thumb": "assets/thumbs/fb-2026-11-21-learning-loop.png"
+  },
+  {
+   "id": "fb-2026-11-21-docs-years",
+   "type": "facebook",
+   "title": "FB group meme: How I read docs over the years (2014, 2020, 2026)",
+   "made": "2026-11-21",
+   "note": "Format 4 then vs now with years in dark pills (new years and a new joke vs the Nov 17 debugging one). Art generated with no text; captions + real Claude logo in HTML.",
+   "format": "image",
+   "style": "flat cartoon, then vs now",
+   "files": {
+    "main": "files/2026-11-21/fb-docs-years.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "From reading every page to not opening the docs at all 😴\nWhich era are you in?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "2014 me would be furious.\nDo you still read docs yourself?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Ctrl+F was the peak and I'll defend it.\nWhat's your docs move now?"
+     }
+    ]
+   },
+   "alt": "Then vs now meme on white titled How I read docs over the years. 2014: a developer at a wooden desk highlights a huge printed manual next to a stack of more manuals, captioned Read the whole manual. Twice. 2020: the same developer hunched over a laptop, captioned Ctrl+F and hope. 2026: the developer relaxing in an orange hammock with sunglasses while a laptop glows by itself, captioned Claude reads it. I nap., with the Claude logo.",
+   "thumb": "assets/thumbs/fb-2026-11-21-docs-years.png"
   }
  ],
  "labels": {
@@ -8937,5 +9005,20 @@
     "linkedin": 1
    }
   }
+ },
+ "accounts": {
+  "tiktok": [
+   {
+    "name": "TikTok account 1 (deleted)",
+    "status": "retired",
+    "until": "2026-11-21",
+    "note": "zero-views account, deleted"
+   },
+   {
+    "name": "TikTok account 2 (new)",
+    "status": "active",
+    "since": "2026-11-21"
+   }
+  ]
  }
 }
