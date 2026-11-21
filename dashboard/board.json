@@ -8973,11 +8973,13 @@
    },
    "status": {
     "instagram": "ready",
-    "facebook": "ready",
+    "facebook": "posted",
     "pinterest": "ready",
     "x": "ready"
    },
-   "posted": {},
+   "posted": {
+    "facebook": "2026-11-21T11:53"
+   },
    "copy": {
     "instagram": [
      {
@@ -9017,7 +9019,8 @@
     ]
    },
    "alt": "An iPhone App Store page for Claude Code with its orange pixel logo, subtitle Your new senior dev. Mostly., a GET button and Usage limits apply. Info strip: 12K ratings 4.6, age 2 AM+, chart No. 1 Developer Tools, size 400 files changed. Ratings and Reviews 4.6 out of 5 with four review cards: Built my SaaS in a weekend, Efficient technically, Usage limit mid-refactor, It wrote tests!",
-   "thumb": "assets/thumbs/ig-2026-11-21-app-store-reviews.png"
+   "thumb": "assets/thumbs/ig-2026-11-21-app-store-reviews.png",
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-21-pick-your-kit",
