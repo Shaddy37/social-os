@@ -1,0 +1,38 @@
+SQL
+
+VERSION 1
+Here you go! 20 SQL basics with an example each:
+
+READ
+SELECT * FROM users;
+SELECT name, email FROM users;
+SELECT * FROM users WHERE country = 'US';
+SELECT * FROM posts ORDER BY created_at DESC;
+SELECT * FROM posts LIMIT 10;
+
+COUNT AND GROUP
+SELECT COUNT(*) FROM users;
+SELECT SUM(price) FROM orders;
+SELECT AVG(price) FROM orders;
+SELECT country, COUNT(*) FROM users GROUP BY country;
+... GROUP BY country HAVING COUNT(*) > 5;
+
+CHANGE (careful)
+INSERT INTO users (name, email) VALUES ('Sam', 'sam@x.com');
+UPDATE users SET plan = 'pro' WHERE id = 42;
+DELETE FROM users WHERE id = 42;
+BEGIN; UPDATE ...; UPDATE ...; COMMIT;
+ROLLBACK; (undo since BEGIN)
+
+TABLES
+SELECT * FROM users JOIN orders ON orders.user_id = users.id;
+LEFT JOIN keeps users with no orders
+CREATE TABLE notes (id serial primary key, body text);
+CREATE INDEX ON users (email);
+SELECT DISTINCT country FROM users;
+
+Rule: write the WHERE before you write UPDATE or DELETE.
+Practice free: https://sqlbolt.com
+
+VERSION 2
+Sent! Learn SELECT and WHERE first. And before any UPDATE or DELETE, run the same WHERE as a SELECT to see which rows you'll change.
