@@ -1,0 +1,67 @@
+MISSION rv82 RUN, 2026-11-22 16:14 UTC
+VOICE OK r83_deepseek_day gemini-3.8-flash-tts 2146588 bytes
+VOICE OK r84_context_eng gemini-3.8-flash-tts 2002588 bytes
+FAIL r85_ollama_vs_lmstudio gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 15h44m53s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+VOICE OK r85_ollama_vs_lmstudio gemini-3.8-flash-lite-tts 2513308 bytes
+og deepseek-ai_DeepSeek-R1 failed
+og lmstudio-ai_lms ok
+og ollama_ollama ok
+nvidia logo ok
+deepseek avatar ok
+lmstudio avatar ok
+karpathy avatar ok
+tobi avatar ok
+SHOT yahoo-nvda-top | Nvidia stock plummets, loses record $589 billion as DeepSeek prompts questions over AI spe
+SHOT ds_record
+SHOT ds_cost
+SHOT ds_excellent
+SHOT reuters-ds-top | reuters.com
+MISS ds_appstore locator.scrollIntoViewIfNeeded: Timeout 7000ms exceeded.
+SHOT decoder-ce-top | Shopify CEO and ex-OpenAI researcher agree that context engineering beats prompt engineeri
+SHOT ce_core
+SHOT ce_toomuch
+SHOT lmstudio-free-top | LM Studio is free for use at work | LM Studio Blog | LM Studio
+SHOT lm_free
+total 14480
+drwxr-xr-x  2 runner runner    4096 Nov 22 16:17 .
+drwxrwxrwt 13 root   root      4096 Nov 22 16:17 ..
+-rw-r--r--  1 runner runner   53887 Nov 22 16:16 ce_core.png
+-rw-r--r--  1 runner runner   42905 Nov 22 16:16 ce_toomuch.png
+-rw-r--r--  1 runner runner 1352641 Nov 22 16:16 decoder-ce-top.png
+-rw-r--r--  1 runner runner   13046 Nov 22 16:15 ds_avatar.png
+-rw-r--r--  1 runner runner   31614 Nov 22 16:16 ds_cost.png
+-rw-r--r--  1 runner runner 1061068 Nov 22 16:16 ds_excellent.png
+-rw-r--r--  1 runner runner 1280781 Nov 22 16:16 ds_record.png
+-rw-r--r--  1 runner runner   19038 Nov 22 16:15 karpathy.png
+-rw-r--r--  1 runner runner 1821765 Nov 22 16:17 lm_free.png
+-rw-r--r--  1 runner runner   58656 Nov 22 16:15 lms_avatar.png
+-rw-r--r--  1 runner runner 1587525 Nov 22 16:17 lmstudio-free-top.png
+-rw-r--r--  1 runner runner     665 Nov 22 16:15 nvidia_logo.svg
+-rw-r--r--  1 runner runner   51402 Nov 22 16:15 og_lmstudio-ai_lms.png
+-rw-r--r--  1 runner runner   56355 Nov 22 16:15 og_ollama_ollama.png
+-rw-r--r--  1 runner runner 2146588 Nov 22 16:14 r83_deepseek_day_vo.wav
+-rw-r--r--  1 runner runner 2002588 Nov 22 16:15 r84_context_eng_vo.wav
+-rw-r--r--  1 runner runner 2513308 Nov 22 16:15 r85_ollama_vs_lmstudio_vo.wav
+-rw-r--r--  1 runner runner   74243 Nov 22 16:16 reuters-ds-top.png
+-rw-r--r--  1 runner runner  233367 Nov 22 16:15 tobi.png
+-rw-r--r--  1 runner runner  373362 Nov 22 16:16 yahoo-nvda-top.png
+UPLOADED ce_core.png
+UPLOADED ce_toomuch.png
+UPLOADED decoder-ce-top.png
+UPLOADED ds_avatar.png
+UPLOADED ds_cost.png
+UPLOADED ds_excellent.png
+UPLOADED ds_record.png
+UPLOADED karpathy.png
+UPLOADED lm_free.png
+UPLOADED lms_avatar.png
+UPLOADED lmstudio-free-top.png
+UPLOADED nvidia_logo.svg
+UPLOADED og_lmstudio-ai_lms.png
+UPLOADED og_ollama_ollama.png
+UPLOADED r83_deepseek_day_vo.wav
+UPLOADED r84_context_eng_vo.wav
+UPLOADED r85_ollama_vs_lmstudio_vo.wav
+UPLOADED reuters-ds-top.png
+UPLOADED tobi.png
+UPLOADED yahoo-nvda-top.png
