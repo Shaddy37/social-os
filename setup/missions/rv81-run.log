@@ -1,0 +1,87 @@
+MISSION rv81 RUN, 2026-11-22 15:35 UTC
+VOICE OK r79_ollama gemini-3.8-flash-tts 1856668 bytes
+VOICE OK r80_qwen_code gemini-3.8-flash-tts 2163868 bytes
+VOICE OK r81_codex_agents gemini-3.8-flash-tts 1658908 bytes
+VOICE OK r82_gemini_cli gemini-3.8-flash-tts 1969948 bytes
+og ollama_ollama ok
+og QwenLM_qwen-code ok
+og google-gemini_gemini-cli ok
+og openai_codex ok
+logo ollama failed
+logo openai failed
+logo googlegemini failed
+logo qwen failed
+logo alibabacloud failed
+SHOT ollama-top | GitHub - ollama/ollama: Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwe
+SHOT ol_launch
+SHOT ol_api
+SHOT ol_run
+SHOT qwencode-top | GitHub - QwenLM/qwen-code: An open-source AI coding agent that lives in your terminal. · G
+SHOT qw_arena
+SHOT qw_proto
+SHOT qw_bench
+SHOT qw_goal
+SHOT codexagents-top | Custom instructions with AGENTS.md | ChatGPT Learn
+SHOT cx_merge
+SHOT cx_limit
+SHOT cx_global
+SHOT cx_verify
+SHOT geminicli-top | GitHub - google-gemini/gemini-cli: An open-source AI agent that brings the power of Gemini
+SHOT gm_free
+SHOT gm_table
+SHOT gm_ent
+total 24900
+drwxr-xr-x  2 runner runner    4096 Nov 22 15:37 .
+drwxrwxrwt 13 root   root      4096 Nov 22 15:37 ..
+-rw-r--r--  1 runner runner  570460 Nov 22 15:37 codexagents-top.png
+-rw-r--r--  1 runner runner  524524 Nov 22 15:37 cx_global.png
+-rw-r--r--  1 runner runner   41126 Nov 22 15:37 cx_limit.png
+-rw-r--r--  1 runner runner   23225 Nov 22 15:37 cx_merge.png
+-rw-r--r--  1 runner runner   55622 Nov 22 15:37 cx_verify.png
+-rw-r--r--  1 runner runner  752057 Nov 22 15:37 geminicli-top.png
+-rw-r--r--  1 runner runner 2363847 Nov 22 15:37 gm_ent.png
+-rw-r--r--  1 runner runner  152276 Nov 22 15:37 gm_free.png
+-rw-r--r--  1 runner runner   30444 Nov 22 15:37 gm_table.png
+-rw-r--r--  1 runner runner   52548 Nov 22 15:35 og_QwenLM_qwen-code.png
+-rw-r--r--  1 runner runner   68602 Nov 22 15:35 og_google-gemini_gemini-cli.png
+-rw-r--r--  1 runner runner   56355 Nov 22 15:35 og_ollama_ollama.png
+-rw-r--r--  1 runner runner   44083 Nov 22 15:35 og_openai_codex.png
+-rw-r--r--  1 runner runner 2688383 Nov 22 15:36 ol_api.png
+-rw-r--r--  1 runner runner 2688383 Nov 22 15:36 ol_launch.png
+-rw-r--r--  1 runner runner 2688383 Nov 22 15:36 ol_run.png
+-rw-r--r--  1 runner runner  751244 Nov 22 15:36 ollama-top.png
+-rw-r--r--  1 runner runner  190160 Nov 22 15:36 qw_arena.png
+-rw-r--r--  1 runner runner 2956316 Nov 22 15:36 qw_bench.png
+-rw-r--r--  1 runner runner  190160 Nov 22 15:36 qw_goal.png
+-rw-r--r--  1 runner runner  150418 Nov 22 15:36 qw_proto.png
+-rw-r--r--  1 runner runner  745468 Nov 22 15:36 qwencode-top.png
+-rw-r--r--  1 runner runner 1856668 Nov 22 15:35 r79_ollama_vo.wav
+-rw-r--r--  1 runner runner 2163868 Nov 22 15:35 r80_qwen_code_vo.wav
+-rw-r--r--  1 runner runner 1658908 Nov 22 15:35 r81_codex_agents_vo.wav
+-rw-r--r--  1 runner runner 1969948 Nov 22 15:35 r82_gemini_cli_vo.wav
+UPLOADED codexagents-top.png
+UPLOADED cx_global.png
+UPLOADED cx_limit.png
+UPLOADED cx_merge.png
+UPLOADED cx_verify.png
+UPLOADED geminicli-top.png
+UPLOADED gm_ent.png
+UPLOADED gm_free.png
+UPLOADED gm_table.png
+UPLOADED og_QwenLM_qwen-code.png
+UPLOADED og_google-gemini_gemini-cli.png
+UPLOADED og_ollama_ollama.png
+UPLOADED og_openai_codex.png
+UPLOADED ol_api.png
+UPLOADED ol_launch.png
+UPLOADED ol_run.png
+UPLOADED ollama-top.png
+UPLOADED qw_arena.png
+UPLOADED qw_bench.png
+UPLOADED qw_goal.png
+UPLOADED qw_proto.png
+UPLOADED qwencode-top.png
+UPLOADED r79_ollama_vo.wav
+UPLOADED r80_qwen_code_vo.wav
+UPLOADED r81_codex_agents_vo.wav
+UPLOADED r82_gemini_cli_vo.wav
