@@ -142,3 +142,4 @@ rv76 · 2026-11-21 · reels 69-73 (Kinetic Docs v2) on the board with DM packs, 
 108 · 2026-11-21 · LinkedIn AI roadmap GIF (metro world) + FB/Substack/X/Pinterest + LinkedIn rules
 109 · 2026-11-21 · 3 X posts (roadmap 19:00, App Store 21:00, dev kit 23:00), MCP carousel X = spare
 rv77 · 2026-11-21 · VO + thread shots + avatar for reel 74 (Boris setup)
+rv79 · 2026-11-22 · VO + docs shots r75-r78

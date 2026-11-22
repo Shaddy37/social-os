@@ -1,0 +1,61 @@
+MISSION rv79 RUN, 2026-11-22 14:16 UTC
+VOICE OK r75_plugins gemini-3.8-flash-tts 1898908 bytes
+VOICE OK r76_sandbox gemini-3.8-flash-tts 1824028 bytes
+VOICE OK r77_memory gemini-3.8-flash-tts 2165788 bytes
+VOICE OK r78_chrome gemini-3.8-flash-tts 1756828 bytes
+SHOT plugins-top | Plugins overview - Claude Code Docs
+SHOT pl_what
+MISS pl_ctx locator.scrollIntoViewIfNeeded: Timeout 7000ms exceeded.
+SHOT pl_scope
+SHOT sandbox-top | Configure the sandboxed Bash tool - Claude Code Docs
+SHOT sb_what
+SHOT sb_auto
+MISS sb_out elementHandle.screenshot: Timeout 8000ms exceeded.
+SHOT memory-top | How Claude remembers your project - Claude Code Docs
+SHOT me_size
+SHOT me_imp
+SHOT me_stack
+SHOT me_rules
+SHOT chrome-top | Use Claude Code with Chrome - Claude Code Docs
+MISS ch_login locator.scrollIntoViewIfNeeded: Timeout 7000ms exceeded.
+SHOT ch_live
+SHOT ch_gif
+total 17440
+drwxr-xr-x  2 runner runner    4096 Nov 22 14:18 .
+drwxrwxrwt 13 root   root      4096 Nov 22 14:18 ..
+-rw-r--r--  1 runner runner  111783 Nov 22 14:18 ch_gif.png
+-rw-r--r--  1 runner runner  111783 Nov 22 14:18 ch_live.png
+-rw-r--r--  1 runner runner  540281 Nov 22 14:18 chrome-top.png
+-rw-r--r--  1 runner runner 7496179 Nov 22 14:18 me_imp.png
+-rw-r--r--  1 runner runner   44710 Nov 22 14:18 me_rules.png
+-rw-r--r--  1 runner runner   56289 Nov 22 14:18 me_size.png
+-rw-r--r--  1 runner runner   58130 Nov 22 14:18 me_stack.png
+-rw-r--r--  1 runner runner  510612 Nov 22 14:18 memory-top.png
+-rw-r--r--  1 runner runner   49048 Nov 22 14:17 pl_scope.png
+-rw-r--r--  1 runner runner   42337 Nov 22 14:17 pl_what.png
+-rw-r--r--  1 runner runner  549184 Nov 22 14:17 plugins-top.png
+-rw-r--r--  1 runner runner 1898908 Nov 22 14:16 r75_plugins_vo.wav
+-rw-r--r--  1 runner runner 1824028 Nov 22 14:16 r76_sandbox_vo.wav
+-rw-r--r--  1 runner runner 2165788 Nov 22 14:17 r77_memory_vo.wav
+-rw-r--r--  1 runner runner 1756828 Nov 22 14:17 r78_chrome_vo.wav
+-rw-r--r--  1 runner runner  505833 Nov 22 14:18 sandbox-top.png
+-rw-r--r--  1 runner runner   42450 Nov 22 14:18 sb_auto.png
+-rw-r--r--  1 runner runner   52420 Nov 22 14:18 sb_what.png
+UPLOADED ch_gif.png
+UPLOADED ch_live.png
+UPLOADED chrome-top.png
+UPLOADED me_imp.png
+UPLOADED me_rules.png
+UPLOADED me_size.png
+UPLOADED me_stack.png
+UPLOADED memory-top.png
+UPLOADED pl_scope.png
+UPLOADED pl_what.png
+UPLOADED plugins-top.png
+UPLOADED r75_plugins_vo.wav
+UPLOADED r76_sandbox_vo.wav
+UPLOADED r77_memory_vo.wav
+UPLOADED r78_chrome_vo.wav
+UPLOADED sandbox-top.png
+UPLOADED sb_auto.png
+UPLOADED sb_what.png
