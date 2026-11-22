@@ -1,3 +1,6 @@
 {"pages": [
- {"name": "boris", "url": "https://threadreaderapp.com/thread/2007179832300581177", "needles": [["bc_intro", "I'm Boris and I created Claude Code"], ["bc_par", "I run 5 Claudes in parallel in my terminal"], ["bc_plan", "Most sessions start in Plan mode"], ["bc_md", "Our team shares a single CLAUDE.md"], ["bc_cmd", "use slash commands for every"], ["bc_sub", "I use a few subagents regularly"], ["bc_ver", "give Claude a way to verify its work"]]}
+ {"name": "plugins", "url": "https://code.claude.com/docs/en/plugins", "needles": [["pl_what", "is a directory of skills, agents, hooks, MCP servers"], ["pl_ctx", "are in Claude's context on every turn"], ["pl_scope", "enabled for you in every project on this computer"]]},
+ {"name": "sandbox", "url": "https://code.claude.com/docs/en/sandboxing", "needles": [["sb_what", "is a boundary that the operating system enforces"], ["sb_auto", "approves a command automatically, with no prompt"], ["sb_out", "The sandbox covers shell commands only"]]},
+ {"name": "memory", "url": "https://code.claude.com/docs/en/memory", "needles": [["me_size", "target under 200 lines per CLAUDE.md file"], ["me_imp", "can import additional files using"], ["me_stack", "All discovered files are concatenated into context"], ["me_rules", "Rules can also be scoped to specific file paths"]]},
+ {"name": "chrome", "url": "https://code.claude.com/docs/en/chrome", "needles": [["ch_login", "shares your browser's login state"], ["ch_live", "read console errors and DOM state directly"], ["ch_gif", "record browser interactions as GIFs"]]}
 ]}
