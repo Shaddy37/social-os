@@ -1,6 +1,6 @@
 {"pages": [
- {"name": "ollama", "url": "https://github.com/ollama/ollama", "needles": [["ol_launch", "Supported integrations include Claude Code, Codex"], ["ol_api", "Ollama has a REST API for running and managing models"], ["ol_run", "Run and chat with Gemma 4"]]},
- {"name": "qwencode", "url": "https://github.com/QwenLM/qwen-code", "needles": [["qw_arena", "run the same task on multiple models in isolated Git worktrees"], ["qw_proto", "Supports OpenAI, Anthropic, Gemini, and Qwen APIs"], ["qw_bench", "seven Qwen Code versions scored"], ["qw_goal", "keeps the session working across turns"]]},
- {"name": "codexagents", "url": "https://developers.openai.com/codex/guides/agents-md", "needles": [["cx_merge", "Codex concatenates files from the root down"], ["cx_limit", "32 KiB by default"], ["cx_global", "Create persistent defaults in your Codex home directory"], ["cx_verify", "Summarize the current instructions"]]},
- {"name": "geminicli", "url": "https://github.com/google-gemini/gemini-cli", "needles": [["gm_free", "No free tier or Google AI plans"], ["gm_table", "Interactive multi-agent coding terminal"], ["gm_ent", "open-source terminal agent maintained for enterprise"]]}
+ {"name": "yahoo-nvda", "url": "https://finance.yahoo.com/news/nvidia-stock-plummets-loses-record-589-billion-as-deepseek-prompts-questions-over-ai-spending-135105824.html", "needles": [["ds_record", "largest single-day loss in stock market history"], ["ds_cost", "cost just $5.6 million to train"], ["ds_excellent", "an excellent AI advancement"]]},
+ {"name": "reuters-ds", "url": "https://www.reuters.com/technology/chinas-deepseek-sets-off-ai-market-rout-2025-01-27/", "needles": [["ds_appstore", "overtaken U.S. rival ChatGPT in downloads"]]},
+ {"name": "decoder-ce", "url": "https://the-decoder.com/shopify-ceo-and-ex-openai-researcher-agree-that-context-engineering-beats-prompt-engineering/", "needles": [["ce_core", "Lütke calls it a"], ["ce_toomuch", "Too little or of the wrong form"]]},
+ {"name": "lmstudio-free", "url": "https://lmstudio.ai/blog/free-for-work", "needles": [["lm_free", "Starting today, LM Studio is free to use both at home and at work"]]}
 ]}
