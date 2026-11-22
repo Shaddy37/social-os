@@ -23,3 +23,5 @@ dashboard/radar/data/
 dashboard/files/vault/*.mp4
 # LinkedIn preview boards (npm run preview): big, rebuilt any time
 linkedin/posts/*/_preview.html
+# blind A/B composites (npm run blind): rebuilt from the two pictures; key.json, result.json and log.jsonl stay in git
+data/blind/*/composite.png
