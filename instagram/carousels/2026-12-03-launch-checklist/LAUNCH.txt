@@ -1,0 +1,36 @@
+LAUNCH
+
+VERSION 1
+Here you go! 20 checks before launch, with a free tool for each:
+
+LOOKS RIGHT
+[ ] Page title + meta description: check with https://search.google.com/test/rich-results or view source
+[ ] Social preview image: https://www.opengraph.xyz
+[ ] Phone check: open it on your real phone
+[ ] A real 404 page: visit yoursite.com/nothing-here
+
+FAST
+[ ] Compressed images: https://squoosh.app
+[ ] Lighthouse: Chrome DevTools > Lighthouse
+[ ] Loading states: click everything on a slow connection
+[ ] Slow network test: DevTools > Network > Slow 4G
+[ ] Fonts: only the weights you use
+
+SAFE
+[ ] HTTPS on (your host usually does it free)
+[ ] No keys in the code: search your repo for 'sk-' and 'key'
+[ ] Login tested: sign up, log out, reset password
+[ ] Backups on: test one restore
+[ ] Email on your domain
+
+FINDABLE
+[ ] sitemap.xml
+[ ] robots.txt
+[ ] Google Search Console: https://search.google.com/search-console
+[ ] Analytics
+[ ] Error alerts
+
+Do the phone check, HTTPS and Search Console first.
+
+VERSION 2
+Sent! If you only do 3 today: open it on your phone, make sure HTTPS is on, add it to Google Search Console. The full checklist is below.

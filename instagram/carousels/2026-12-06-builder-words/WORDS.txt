@@ -1,0 +1,35 @@
+WORDS
+
+VERSION 1
+Here you go! 20 words, plain English, with an example:
+
+THE APP
+Frontend: the screens you click (your login page)
+Backend: code on a server (checks the password)
+Database: where data is saved (your users table)
+API: how apps talk (your app asks Stripe to charge a card)
+Server: an always-on computer that runs the backend
+
+GOING LIVE
+Deploy: put it online (push to Vercel)
+Domain: your address (yourapp.com)
+DNS: points the domain to your server
+Localhost: your app on your own computer (localhost:3000)
+Environment variable: a secret setting (your API key) kept out of the code
+
+CODE HISTORY
+Repo: the project folder with history (on GitHub)
+Commit: a saved checkpoint ("add login page")
+Branch: a safe copy to try ideas
+Pull request: asking to merge your branch
+Dependency: a package your app uses (React)
+
+AI WORDS
+Prompt: what you ask
+Token: a chunk of text, roughly 3 to 4 characters in English
+Context window: how much the AI reads at once
+Model: the AI itself (Claude, GPT, Gemini)
+Agent: an AI that does things (edits files, runs commands)
+
+VERSION 2
+Sent! Learn frontend, deploy and commit first. Then ask your AI: explain these 20 words using my own project as the example.
