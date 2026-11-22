@@ -1,0 +1,37 @@
+TERMINAL
+
+VERSION 1
+Here you go! 20 terminal commands, one page (Mac and Linux):
+
+MOVE AROUND
+pwd: where am I?
+ls: what's in this folder?
+cd projects: go into a folder
+cd ..: go up one level
+clear: clean the screen
+
+FILES
+mkdir my-app: new folder
+touch notes.txt: new empty file
+cp a.txt b.txt: copy
+mv old.txt new.txt: move or rename
+rm notes.txt: delete (no trash can, careful)
+
+LOOK INSIDE
+cat notes.txt: print a file
+head -n 5 log.txt: first 5 lines
+grep "error" log.txt: find lines with a word
+find . -name "*.js": find files by name
+wc -l notes.txt: count lines
+
+POWER MOVES
+ls -la: show hidden files
+history: your past commands
+!!: run the last command again
+man ls: the manual for any command
+which node: where a program lives
+
+Start with pwd, ls and cd. Practice: https://linuxjourney.com
+
+VERSION 2
+Sent! Learn pwd, ls and cd first, they cover most of day one. The full 20 are below. On Windows, use WSL or Git Bash and they all work the same.

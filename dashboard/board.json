@@ -9805,6 +9805,1175 @@
    },
    "due": "2026-11-21",
    "x_slot": "19:00"
+  },
+  {
+   "id": "ig-2026-11-23-carousel-20-free-launch-tools",
+   "type": "carousel",
+   "title": "Carousel (MP4 + still): 20 free tools to launch your app",
+   "made": "2026-11-22",
+   "due": "2026-11-23",
+   "note": "MP4 carousel (stack). Month batch. Slides 7 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel (stack)",
+   "style": "MP4 carousel (stack)",
+   "files": {
+    "main": "files/2026-11-23/carousel-20-free-launch-tools/s01.png",
+    "slides": "files/2026-11-23/carousel-20-free-launch-tools/",
+    "linkedin_pdf": "files/2026-11-23/carousel-20-free-launch-tools/20-free-launch-tools-linkedin.pdf",
+    "mp4": "files/2026-11-23/carousel-20-free-launch-tools/mp4/"
+   },
+   "slides": [
+    "files/2026-11-23/carousel-20-free-launch-tools/s01.png",
+    "files/2026-11-23/carousel-20-free-launch-tools/s02.png",
+    "files/2026-11-23/carousel-20-free-launch-tools/s03.png",
+    "files/2026-11-23/carousel-20-free-launch-tools/s04.png",
+    "files/2026-11-23/carousel-20-free-launch-tools/s05.png",
+    "files/2026-11-23/carousel-20-free-launch-tools/s06.png",
+    "files/2026-11-23/carousel-20-free-launch-tools/s07.png"
+   ],
+   "mp4": [
+    "files/2026-11-23/carousel-20-free-launch-tools/mp4/s01.mp4",
+    "files/2026-11-23/carousel-20-free-launch-tools/mp4/s02.mp4",
+    "files/2026-11-23/carousel-20-free-launch-tools/mp4/s03.mp4",
+    "files/2026-11-23/carousel-20-free-launch-tools/mp4/s04.mp4",
+    "files/2026-11-23/carousel-20-free-launch-tools/mp4/s05.mp4",
+    "files/2026-11-23/carousel-20-free-launch-tools/mp4/s06.mp4",
+    "files/2026-11-23/carousel-20-free-launch-tools/mp4/s07.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-23-carousel-20-free-launch-tools.jpg",
+   "alt": "7-slide white carousel titled 20 free tools to launch your app. Cover: 20 real logo tiles drop and stack into a tower, counter to 20 free plans. Slides 2 to 5, one step each with 5 tools and a plain line: build it (GitHub, VS Code, Claude, Figma, v0), store the data (Supabase, Neon, Firebase, Clerk, Auth0), put it online (Vercel, Netlify, Cloudflare, Render, Namecheap for the domain), grow it (PostHog, Sentry, Resend, Search Console, Stripe). Slide 6: start with GitHub, Supabase and Vercel. Slide 7: Comment STACK, follow @shadabdoai first.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "20 free tools to launch your app: a free tech stack for solo developers, indie hackers and vibe coders building their first SaaS.\n⠀\nBuild it: GitHub, VS Code, Claude, Figma, v0\nStore the data: Supabase, Neon, Firebase, Clerk, Auth0\nPut it online: Vercel, Netlify, Cloudflare, Render, Namecheap (your domain is the one thing you pay for)\nGrow it: PostHog, Sentry, Resend, Google Search Console, Stripe\n⠀\nEvery one has a free plan. Don't sign up for all 20: slide 6 has the 3 I'd set up on day one.\n⠀\nComment STACK and I'll DM you all 20 links. Follow me first so the DM reaches you.\n⠀\n#techstack #indiehacker #saas #vibecoding #buildinpublic"
+     },
+     {
+      "label": "DM pack (STACK)",
+      "text": "STACK\n\nVERSION 1\nHere you go! All 20, in the order I'd connect them:\n\nBUILD IT\nGitHub: https://github.com\nVS Code: https://code.visualstudio.com\nClaude: https://claude.ai\nFigma: https://www.figma.com\nv0: https://v0.app\n\nSTORE THE DATA\nSupabase: https://supabase.com\nNeon: https://neon.com\nFirebase: https://firebase.google.com\nClerk: https://clerk.com\nAuth0: https://auth0.com\n\nPUT IT ONLINE\nVercel: https://vercel.com\nNetlify: https://www.netlify.com\nCloudflare: https://www.cloudflare.com\nRender: https://render.com\nNamecheap (domain): https://www.namecheap.com\n\nGROW IT\nPostHog: https://posthog.com\nSentry: https://sentry.io\nResend: https://resend.com\nSearch Console: https://search.google.com/search-console\nStripe: https://stripe.com\n\nDay one: GitHub, then Supabase, then Vercel. Add the rest when you need them.\n\nVERSION 2\nSent! Start with 3: push your code to GitHub, add Supabase for the database and login, connect the repo to Vercel for a live link. The full 20 links are below. Free plans change, so check each pricing page before you build on it."
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "20 free tools to launch your app. Comment STACK for all 20 links. #techstack #indiehacker #saas #vibecoding #buildinpublic"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "20 free tools to launch your app (free tech stack for solo developers)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A free tech stack to build and launch an app: GitHub, VS Code, Claude, Figma, v0, Supabase, Neon, Firebase, Clerk, Auth0, Vercel, Netlify, Cloudflare, Render, PostHog, Sentry, Resend, Google Search Console and Stripe. Every one has a free plan. Start with GitHub, Supabase and Vercel. Save this for your first launch."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "trigger": {
+    "word": "STACK",
+    "gives": "All 20 tools with links, The 3 I'd set up first, The order to connect them",
+    "file": "instagram/carousels/2026-11-23-20-free-launch-tools/STACK.txt"
+   }
+  },
+  {
+   "id": "ig-2026-11-24-carousel-side-project-life",
+   "type": "carousel",
+   "title": "Carousel: The life of every side project",
+   "made": "2026-11-22",
+   "due": "2026-11-24",
+   "note": "object cut-out story carousel. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
+   "format": "object cut-out story carousel",
+   "style": "object cut-out story carousel",
+   "files": {
+    "main": "files/2026-11-24/carousel-side-project-life/s01.png",
+    "slides": "files/2026-11-24/carousel-side-project-life/",
+    "linkedin_pdf": "files/2026-11-24/carousel-side-project-life/side-project-life-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-11-24/carousel-side-project-life/s01.png",
+    "files/2026-11-24/carousel-side-project-life/s02.png",
+    "files/2026-11-24/carousel-side-project-life/s03.png",
+    "files/2026-11-24/carousel-side-project-life/s04.png",
+    "files/2026-11-24/carousel-side-project-life/s05.png",
+    "files/2026-11-24/carousel-side-project-life/s06.png",
+    "files/2026-11-24/carousel-side-project-life/s07.png",
+    "files/2026-11-24/carousel-side-project-life/s08.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-11-24-carousel-side-project-life.jpg",
+   "alt": "8-slide white carousel titled the life of every side project, told in 6 objects. Each slide has one photo object and a short story line: a glowing light bulb (Day 1, the idea hits at 11 PM), a white gift box with a violet ribbon (Day 2, buy the domain first), a tangled orange ball of yarn (Week 2, the login page eats a week), a brass magnifying glass (Week 3, research a new framework), a gold trophy (Week 6, launch day, 3 signups, two are test emails), a sprout in a terracotta pot (Week 7, a new idea appears). Last slide: free notes, link in bio.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "The life of every side project, told in 6 objects 😅 For indie hackers, solo developers and anyone building apps on the side.\n⠀\nDay 1: the idea hits at 11 PM\nDay 2: buy the domain first\nWeek 2: the login page eats a week\nWeek 3: research a new framework\nWeek 6: launch day, 3 signups, 2 are test emails\nWeek 7: a new idea appears\n⠀\nWhich week is your project in right now?\n⠀\n#sideproject #indiehacker #buildinpublic #developerlife #startup"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "The life of every side project, in 6 objects. Which week are you in? #sideproject #indiehacker #buildinpublic #developerlife #startup"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "The life of every side project in 6 objects (funny)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny carousel about building a side project: the 11 PM idea, buying the domain first, a week on the login page, researching a new framework, launch day with 3 signups, and a new idea at week 7. Indie hacker and developer humor. Save this for your next side project."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-25-carousel-builder-lies",
+   "type": "carousel",
+   "title": "Carousel: 5 lies I tell myself as a builder.",
+   "made": "2026-11-22",
+   "due": "2026-11-25",
+   "note": "quote vs reality carousel. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "quote vs reality carousel",
+   "style": "quote vs reality carousel",
+   "files": {
+    "main": "files/2026-11-25/carousel-builder-lies/s01.png",
+    "slides": "files/2026-11-25/carousel-builder-lies/",
+    "linkedin_pdf": "files/2026-11-25/carousel-builder-lies/builder-lies-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-11-25/carousel-builder-lies/s01.png",
+    "files/2026-11-25/carousel-builder-lies/s02.png",
+    "files/2026-11-25/carousel-builder-lies/s03.png",
+    "files/2026-11-25/carousel-builder-lies/s04.png",
+    "files/2026-11-25/carousel-builder-lies/s05.png",
+    "files/2026-11-25/carousel-builder-lies/s06.png",
+    "files/2026-11-25/carousel-builder-lies/s07.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-11-25-carousel-builder-lies.jpg",
+   "alt": "7-slide white carousel titled 5 lies I tell myself as a builder. Each slide has a big quote and a card titled what actually happened: I'll fix it properly later (a 2024 quick fix now holds up the whole checkout), this will take 10 minutes (10:00 open the editor, 14:15 still fixing the update), I'll read the docs first (paste the error into AI instead), I don't need tests yet (writing tests at midnight on Wednesday), nobody will use it anyway (first real user forgot their password on day 2). Last slide: free notes, link in bio.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "5 lies I tell myself as a builder: developer humor for solo developers, vibe coders and indie hackers.\n⠀\n1. I'll fix it properly later\n2. This will take 10 minutes\n3. I'll read the docs first\n4. I don't need tests yet\n5. Nobody will use it anyway\n⠀\nEach slide has what actually happened. Number 5 hurt the most.\n⠀\nWhich one did you say this week?\n⠀\n#programmerhumor #developerlife #vibecoding #indiehacker #coding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "5 lies I tell myself as a builder. Which one is yours? #programmerhumor #developerlife #vibecoding #indiehacker #coding"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "5 lies every developer tells themselves (funny)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Developer humor: I'll fix it properly later, this will take 10 minutes, I'll read the docs first, I don't need tests yet, nobody will use it anyway. Each lie with what actually happened. Programmer humor for solo developers and vibe coders. Save this and send it to your dev friends."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-27-carousel-productive-buys",
+   "type": "carousel",
+   "title": "Carousel: 6 things I bought to be productive",
+   "made": "2026-11-22",
+   "due": "2026-11-27",
+   "note": "object cut-out story carousel. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
+   "format": "object cut-out story carousel",
+   "style": "object cut-out story carousel",
+   "files": {
+    "main": "files/2026-11-27/carousel-productive-buys/s01.png",
+    "slides": "files/2026-11-27/carousel-productive-buys/",
+    "linkedin_pdf": "files/2026-11-27/carousel-productive-buys/productive-buys-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-11-27/carousel-productive-buys/s01.png",
+    "files/2026-11-27/carousel-productive-buys/s02.png",
+    "files/2026-11-27/carousel-productive-buys/s03.png",
+    "files/2026-11-27/carousel-productive-buys/s04.png",
+    "files/2026-11-27/carousel-productive-buys/s05.png",
+    "files/2026-11-27/carousel-productive-buys/s06.png",
+    "files/2026-11-27/carousel-productive-buys/s07.png",
+    "files/2026-11-27/carousel-productive-buys/s08.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-11-27-carousel-productive-buys.jpg",
+   "alt": "8-slide white carousel titled 6 things I bought to be productive. Each slide shows one photo object and a joke: a ring light on a tripod (now it lights up my snacks), a leather notebook (pages 3 to 200 blank), a pastel mechanical keyboard (the AI types most of it), a grey timer cube (checked my phone at minute 3), a black vertical mouse (wrist fine, aim not), a spiral planner (Wednesday: what planner?). Last slide: free notes, link in bio.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "6 things I bought to be productive, and what they do now 😅 A desk setup confession for developers, creators and anyone working from home.\n⠀\nA ring light (now lights my snacks)\nA fancy notebook (pages 3 to 200 still blank)\nA loud mechanical keyboard (the AI types most of it)\nA focus timer (checked my phone at minute 3)\nAn ergonomic mouse (great wrist, bad aim)\nA weekly planner (gone by Wednesday)\n⠀\nWhat's the most useless productive thing you bought?\n⠀\n#productivity #desksetup #developerlife #workfromhome #techhumor"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "6 things I bought to be productive. What's yours? #productivity #desksetup #developerlife #workfromhome #techhumor"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "6 things I bought to be productive (and never used)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny productivity confession: a ring light, a fancy notebook, a mechanical keyboard, a focus timer cube, an ergonomic mouse and a weekly planner, and what each one actually does now. Desk setup humor for developers and people who work from home. Save this before your next productivity purchase."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-28-carousel-2016-vs-2026",
+   "type": "carousel",
+   "title": "Carousel: Building an app: 2016 vs 2026",
+   "made": "2026-11-22",
+   "due": "2026-11-28",
+   "note": "then vs now carousel. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "then vs now carousel",
+   "style": "then vs now carousel",
+   "files": {
+    "main": "files/2026-11-28/carousel-2016-vs-2026/s01.png",
+    "slides": "files/2026-11-28/carousel-2016-vs-2026/",
+    "linkedin_pdf": "files/2026-11-28/carousel-2016-vs-2026/2016-vs-2026-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-11-28/carousel-2016-vs-2026/s01.png",
+    "files/2026-11-28/carousel-2016-vs-2026/s02.png",
+    "files/2026-11-28/carousel-2016-vs-2026/s03.png",
+    "files/2026-11-28/carousel-2016-vs-2026/s04.png",
+    "files/2026-11-28/carousel-2016-vs-2026/s05.png",
+    "files/2026-11-28/carousel-2016-vs-2026/s06.png",
+    "files/2026-11-28/carousel-2016-vs-2026/s07.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-11-28-carousel-2016-vs-2026.jpg",
+   "alt": "7-slide white carousel titled building an app, 2016 vs 2026. Each slide compares a grey 2016 card and a 2026 card: stuck on a bug (forum searching vs paste the error into AI and check it), making the first page (HTML by hand vs one sentence), learning a new tool (40-hour course vs build something today), putting it online (a weekend on a server vs connect the repo and push), and the part that didn't change (finding people who want it, still the hardest job, in both years). Last slide: free notes, link in bio.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Building an app in 2016 vs 2026: how coding changed for developers, and the one part AI didn't fix.\n⠀\nStuck on a bug: forum searching vs paste the error into AI, then check it\nThe first page: HTML by hand vs one sentence and an afternoon of details\nLearning a new tool: a 40-hour course vs build something today\nGoing live: a weekend setting up a server vs connect the repo and push\nThe hard part: finding people who want it. Same in both years.\n⠀\nWhat changed most for you?\n⠀\n#coding #aicoding #vibecoding #softwaredeveloper #buildinpublic"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Building an app in 2016 vs 2026. One thing never changed. #coding #aicoding #vibecoding #softwaredeveloper #buildinpublic"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Building an app in 2016 vs 2026 (what AI changed and what it didn't)"
+     },
+     {
+      "label": "Pin description",
+      "text": "How building an app changed from 2016 to 2026: debugging, the first page, learning new tools and going live are faster with AI coding tools. Finding people who want your product is still the hardest job. A simple comparison for developers, founders and vibe coders. Save this for your next build."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-26-carousel-http-codes",
+   "type": "carousel",
+   "title": "Carousel (MP4 + still): 20 website error codes in plain English",
+   "made": "2026-11-22",
+   "due": "2026-11-26",
+   "note": "MP4 carousel (flip). Month batch. Slides 7 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel (flip)",
+   "style": "MP4 carousel (flip)",
+   "files": {
+    "main": "files/2026-11-26/carousel-http-codes/s01.png",
+    "slides": "files/2026-11-26/carousel-http-codes/",
+    "linkedin_pdf": "files/2026-11-26/carousel-http-codes/http-codes-linkedin.pdf",
+    "mp4": "files/2026-11-26/carousel-http-codes/mp4/"
+   },
+   "slides": [
+    "files/2026-11-26/carousel-http-codes/s01.png",
+    "files/2026-11-26/carousel-http-codes/s02.png",
+    "files/2026-11-26/carousel-http-codes/s03.png",
+    "files/2026-11-26/carousel-http-codes/s04.png",
+    "files/2026-11-26/carousel-http-codes/s05.png",
+    "files/2026-11-26/carousel-http-codes/s06.png",
+    "files/2026-11-26/carousel-http-codes/s07.png"
+   ],
+   "mp4": [
+    "files/2026-11-26/carousel-http-codes/mp4/s01.mp4",
+    "files/2026-11-26/carousel-http-codes/mp4/s02.mp4",
+    "files/2026-11-26/carousel-http-codes/mp4/s03.mp4",
+    "files/2026-11-26/carousel-http-codes/mp4/s04.mp4",
+    "files/2026-11-26/carousel-http-codes/mp4/s05.mp4",
+    "files/2026-11-26/carousel-http-codes/mp4/s06.mp4",
+    "files/2026-11-26/carousel-http-codes/mp4/s07.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-26-carousel-http-codes.jpg",
+   "alt": "7-slide white carousel titled 20 website error codes in plain English. Cover: four flip cards 200 it worked, 301 it moved, 404 not here, 500 it broke. Slides 2 to 5, one group each with 5 codes and a plain line: 2xx it worked (200 OK, 201 Created, 202 Accepted, 204 No Content, 206 Partial Content), 3xx it moved (301, 302, 304, 307, 308), 4xx check the request (400, 401, 403, 404, 429), 5xx the server broke (500, 501, 502, 503, 504). Slide 6: learn 200, 404 and 500 first. Slide 7: Comment CODES, follow @shadabdoai first.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "20 website error codes in plain English: HTTP status codes every web developer and vibe coder should know.\n⠀\n2xx, it worked: 200 OK, 201 Created, 202 Accepted, 204 No Content, 206 Partial Content\n3xx, it moved: 301, 302, 304, 307, 308\n4xx, your side: 400 Bad Request, 401 Unauthorized, 403 Forbidden, 404 Not Found, 429 Too Many Requests\n5xx, server side: 500, 501, 502 Bad Gateway, 503, 504 Gateway Timeout\n⠀\nThe trick: the first digit tells you the whole story. Slide 6 has the 3 you'll see every week.\n⠀\nComment CODES and I'll DM you the one-page cheat sheet. Follow me first so the DM reaches you.\n⠀\n#webdevelopment #http #coding #vibecoding #learntocode"
+     },
+     {
+      "label": "DM pack (CODES)",
+      "text": "CODES\n\nVERSION 1\nHere you go! The 20 codes on one page:\n\n2xx IT WORKED\n200 OK: it worked, here is the data\n201 Created: it worked and made something new\n202 Accepted: received, finishing later\n204 No Content: done, nothing to send back\n206 Partial Content: one piece of a big file\n\n3xx IT MOVED\n301 Moved Permanently: new address forever, update links\n302 Found: temporary new address\n304 Not Modified: nothing changed, use your saved copy\n307 Temporary Redirect: go there, same request\n308 Permanent Redirect: moved forever, same request\n\n4xx YOUR SIDE (check the request)\n400 Bad Request: check the data you sent\n401 Unauthorized: log in or send your token\n403 Forbidden: logged in, but no permission\n404 Not Found: check the URL or the route\n429 Too Many Requests: wait, then retry slower\n\n5xx SERVER SIDE (check the logs)\n500 Internal Server Error: read the server logs\n501 Not Implemented: the server doesn't support it\n502 Bad Gateway: the server behind it failed\n503 Service Unavailable: busy or in maintenance\n504 Gateway Timeout: the server behind it was too slow\n\nFull reference: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status\n\nVERSION 2\nSent! Quick rule first: the first digit tells the story. 2 good, 3 moved, 4 your side, 5 server side. Full list with all 20 below, plus MDN's reference: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "20 website error codes in plain English. Comment CODES for the cheat sheet. #webdevelopment #http #coding #learntocode #vibecoding"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "20 HTTP status codes explained in plain English (cheat sheet)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Every common HTTP status code in plain English: 200 OK, 201, 204, 301 and 302 redirects, 304, 400 Bad Request, 401 vs 403, 404 Not Found, 429 Too Many Requests, 500, 502 Bad Gateway, 503 and 504. The first digit tells the story: 2 good, 3 moved, 4 your side, 5 server side. Save this for your next error."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "trigger": {
+    "word": "CODES",
+    "gives": "All 20 codes on one page, What to check for each one, The 3 you'll see every week",
+    "file": "instagram/carousels/2026-11-26-http-codes/CODES.txt"
+   }
+  },
+  {
+   "id": "ig-2026-11-29-carousel-terminal-basics",
+   "type": "carousel",
+   "title": "Carousel (MP4 + still): 20 terminal commands every beginner needs",
+   "made": "2026-11-22",
+   "due": "2026-11-29",
+   "note": "MP4 carousel (terminal). Month batch. Slides 7 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel (terminal)",
+   "style": "MP4 carousel (terminal)",
+   "files": {
+    "main": "files/2026-11-29/carousel-terminal-basics/s01.png",
+    "slides": "files/2026-11-29/carousel-terminal-basics/",
+    "linkedin_pdf": "files/2026-11-29/carousel-terminal-basics/terminal-basics-linkedin.pdf",
+    "mp4": "files/2026-11-29/carousel-terminal-basics/mp4/"
+   },
+   "slides": [
+    "files/2026-11-29/carousel-terminal-basics/s01.png",
+    "files/2026-11-29/carousel-terminal-basics/s02.png",
+    "files/2026-11-29/carousel-terminal-basics/s03.png",
+    "files/2026-11-29/carousel-terminal-basics/s04.png",
+    "files/2026-11-29/carousel-terminal-basics/s05.png",
+    "files/2026-11-29/carousel-terminal-basics/s06.png",
+    "files/2026-11-29/carousel-terminal-basics/s07.png"
+   ],
+   "mp4": [
+    "files/2026-11-29/carousel-terminal-basics/mp4/s01.mp4",
+    "files/2026-11-29/carousel-terminal-basics/mp4/s02.mp4",
+    "files/2026-11-29/carousel-terminal-basics/mp4/s03.mp4",
+    "files/2026-11-29/carousel-terminal-basics/mp4/s04.mp4",
+    "files/2026-11-29/carousel-terminal-basics/mp4/s05.mp4",
+    "files/2026-11-29/carousel-terminal-basics/mp4/s06.mp4",
+    "files/2026-11-29/carousel-terminal-basics/mp4/s07.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-29-carousel-terminal-basics.jpg",
+   "alt": "7-slide white carousel titled 20 terminal commands every beginner needs. Cover: a terminal window types ls ~/beginner-commands and lists 4 parts. Slides 2 to 5 show 5 commands each with a plain line, typed one by one: move around (pwd, ls, cd projects, cd .., clear), make and move files (mkdir, touch, cp, mv, rm), look inside (cat, head, grep, find, wc), power moves (ls -la, history, !!, man ls, which node). Slide 6: learn pwd, ls and cd first. Slide 7: Comment TERMINAL, follow @shadabdoai first.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "20 terminal commands every beginner needs: the command line basics for new developers, vibe coders and anyone using AI coding tools.\n⠀\nMove around: pwd, ls, cd projects, cd .., clear\nMake and move files: mkdir, touch, cp, mv, rm\nLook inside: cat, head, grep, find, wc\nPower moves: ls -la, history, !!, man, which\n⠀\nAI coding agents run these all day. Knowing them means you can read what your agent is doing. Slide 6 has the 3 to learn first.\n⠀\nComment TERMINAL and I'll DM you the one-page cheat sheet. Follow me first so it reaches you.\n⠀\n#terminal #commandline #linux #learntocode #vibecoding"
+     },
+     {
+      "label": "DM pack (TERMINAL)",
+      "text": "TERMINAL\n\nVERSION 1\nHere you go! 20 terminal commands, one page (Mac and Linux):\n\nMOVE AROUND\npwd: where am I?\nls: what's in this folder?\ncd projects: go into a folder\ncd ..: go up one level\nclear: clean the screen\n\nFILES\nmkdir my-app: new folder\ntouch notes.txt: new empty file\ncp a.txt b.txt: copy\nmv old.txt new.txt: move or rename\nrm notes.txt: delete (no trash can, careful)\n\nLOOK INSIDE\ncat notes.txt: print a file\nhead -n 5 log.txt: first 5 lines\ngrep \"error\" log.txt: find lines with a word\nfind . -name \"*.js\": find files by name\nwc -l notes.txt: count lines\n\nPOWER MOVES\nls -la: show hidden files\nhistory: your past commands\n!!: run the last command again\nman ls: the manual for any command\nwhich node: where a program lives\n\nStart with pwd, ls and cd. Practice: https://linuxjourney.com\n\nVERSION 2\nSent! Learn pwd, ls and cd first, they cover most of day one. The full 20 are below. On Windows, use WSL or Git Bash and they all work the same."
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "20 terminal commands every beginner needs. Comment TERMINAL for the cheat sheet. #terminal #commandline #linux #learntocode #coding"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "20 terminal commands every beginner needs (Mac and Linux cheat sheet)"
+     },
+     {
+      "label": "Pin description",
+      "text": "The command line basics in plain English: pwd, ls, cd, clear, mkdir, touch, cp, mv, rm, cat, head, grep, find, wc, ls -la, history, !!, man and which. Works on Mac and Linux terminals. Start with pwd, ls and cd. Save this for your first week in the terminal."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "trigger": {
+    "word": "TERMINAL",
+    "gives": "All 20 commands on one page, What each one does, in plain words, The 3 to learn first",
+    "file": "instagram/carousels/2026-11-29-terminal-basics/TERMINAL.txt"
+   }
+  },
+  {
+   "id": "ig-2026-11-23-small-change",
+   "type": "single",
+   "title": "Single: I asked for one small change (chat with Claude)",
+   "made": "2026-11-22",
+   "due": "2026-11-23",
+   "note": "chat thread single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "chat thread",
+   "style": "chat thread",
+   "files": {
+    "main": "files/2026-11-23/ig-small-change.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-23-small-change.jpg",
+   "alt": "White graphic titled I asked for one small change. A phone chat with Claude, active now, at 11:48 PM. Me: Small change. Make the button blue. Claude: Done! I also rewrote the login, moved 14 files and added dark mode. Me: I said button. Claude: Good catch. Reverting all 14 files. Me: And the button? Claude: Which button? Read 11:52 PM.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "I asked my AI coding agent for one small change 😅\n⠀\nMake the button blue. Claude rewrote the login, moved 14 files and added dark mode. Then it reverted all 14 files. The button is still not blue.\n⠀\nEvery developer who builds apps with AI has had this exact chat.\n⠀\nWhat's the smallest change your agent turned into a rewrite?\n⠀\n#claudecode #vibecoding #aicoding #programmerhumor #developerlife"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "I asked my AI for one small change 😅\n\nMake the button blue.\nIt rewrote the login, moved 14 files and added dark mode.\nThen it reverted all 14.\n\nThe button is still not blue."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "I asked my AI coding agent for one small change (funny chat)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny chat with Claude: ask for one small change, make the button blue, and the AI coding agent rewrites the login, moves 14 files, adds dark mode, then reverts everything and asks which button. Vibe coding humor for developers who build apps with AI. Save this for your next small change."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-23-how-to-undo",
+   "type": "single",
+   "title": "Single: how to undo... (search autocomplete)",
+   "made": "2026-11-22",
+   "due": "2026-11-23",
+   "note": "search autocomplete single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "search autocomplete",
+   "style": "search autocomplete",
+   "files": {
+    "main": "files/2026-11-23/ig-how-to-undo.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-23-how-to-undo.jpg",
+   "alt": "White graphic titled every developer's search history. A Google search box typing how to undo, with suggestions: git commit, git push, what the AI just did (highlighted), rm -rf, a deploy, an npm install, telling my boss it's done. Bottom line: there is no undo for the last one.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "How to undo anything: a developer's search history, honestly 😅\n⠀\nhow to undo git commit\nhow to undo git push\nhow to undo what the AI just did\nhow to undo rm -rf\nhow to undo a deploy\nhow to undo an npm install\nhow to undo telling my boss it's done\n⠀\nFor coders, vibe coders and anyone who builds with AI. Git has an answer for most of these. Not the last one.\n⠀\nWhich one did you search this week?\n⠀\n#programmerhumor #git #vibecoding #developerlife #coding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Every developer's search history 😅\n\nhow to undo git commit\nhow to undo what the AI just did\nhow to undo telling my boss it's done\n\nThere is no undo for the last one."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "How to undo... a developer's search history (funny)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny Google search for developers: how to undo git commit, git push, what the AI just did, rm -rf, a deploy, an npm install and telling my boss it's done. Programmer humor about git, AI coding and vibe coding. Save this for the next time you need an undo."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-24-reviewing-ai-code",
+   "type": "single",
+   "title": "Single: the AI wrote 2,000 lines in 4 minutes (tweet card)",
+   "made": "2026-11-22",
+   "due": "2026-11-24",
+   "note": "tweet card single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "tweet card",
+   "style": "tweet card",
+   "files": {
+    "main": "files/2026-11-24/ig-reviewing-ai-code.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-24-reviewing-ai-code.jpg",
+   "alt": "White graphic of a post by Muhammad Shadab Shams, @shadabdoai, at 11:42 PM: The AI wrote 2,000 lines in 4 minutes. I've been reading them for 3 days.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "AI coding in one sentence: the AI wrote 2,000 lines in 4 minutes, I've been reading them for 3 days 😅\n⠀\nWriting code got fast. Reviewing code didn't. Every developer using Claude Code, Codex or Cursor knows this one.\n⠀\nHow long is your longest code review this month?\n⠀\n#aicoding #codereview #programmerhumor #claudecode #developerlife"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "The AI wrote 2,000 lines in 4 minutes.\n\nI've been reading them for 3 days. 😅"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "The AI wrote 2,000 lines in 4 minutes (developer humor)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny post about AI coding: the AI wrote 2,000 lines of code in 4 minutes and the developer has been reviewing them for 3 days. Writing code got fast, code review didn't. Programmer humor for anyone using AI coding agents. Save this for your next pull request."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-24-founder-survival-kit",
+   "type": "single",
+   "title": "Single: the solo founder's survival kit (object collage)",
+   "made": "2026-11-22",
+   "due": "2026-11-24",
+   "note": "object collage single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "object collage",
+   "style": "object collage",
+   "files": {
+    "main": "files/2026-11-24/ig-founder-survival-kit.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-24-founder-survival-kit.jpg",
+   "alt": "White graphic titled the solo founder's survival kit, with 8 photo objects and labels: duct tape (fixes production), headlamp (for the 1 AM bug hunt), rubber duck (the only reviewer who listens), orange earplugs (for quick calls), red fire extinguisher (for launch day), red first-aid kit (hotfixes inside), brass compass (the roadmap), blue stress ball (for the cloud bill). Bottom line: packed for every launch.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "The solo founder's survival kit 🧰 Startup humor for indie hackers, solo developers and anyone building a SaaS alone.\n⠀\nDuct tape (fixes production)\nHeadlamp (for the 1 AM bug hunt)\nRubber duck (the only reviewer who listens)\nEarplugs (for \"quick calls\")\nFire extinguisher (for launch day)\nFirst-aid kit (hotfixes inside)\nCompass (the roadmap)\nStress ball (for the cloud bill)\n⠀\nWhat would you add to the kit?\n⠀\n#solofounder #indiehacker #startuplife #saas #developerlife"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "The solo founder's survival kit 🧰\n\nDuct tape: fixes production\nRubber duck: the only reviewer who listens\nFire extinguisher: for launch day\nStress ball: for the cloud bill\n\nWhat would you add?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "The solo founder's survival kit (funny startup starter pack)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny survival kit for solo founders and indie hackers: duct tape that fixes production, a headlamp for the 1 AM bug hunt, a rubber duck code reviewer, earplugs for quick calls, a fire extinguisher for launch day, a first-aid kit of hotfixes, a compass roadmap and a stress ball for the cloud bill. Save this for launch week."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-25-ai-settings-wishlist",
+   "type": "single",
+   "title": "Single: settings I wish my AI agent had (toggles)",
+   "made": "2026-11-22",
+   "due": "2026-11-25",
+   "note": "settings toggles single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "settings toggles",
+   "style": "settings toggles",
+   "files": {
+    "main": "files/2026-11-25/ig-ai-settings-wishlist.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-25-ai-settings-wishlist.jpg",
+   "alt": "White graphic titled settings I wish my AI agent had. An iPhone-style settings panel called Agent settings with the Claude Code logo and switches: only change what I asked (on), say I don't know (on), ask before deleting anything (on), explain it like I'm tired (on), add a new library (off), rewrite the whole app (off and locked, hidden forever). Bottom line: ship this update, please.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Settings I wish my AI coding agent had ⚙️ For developers and vibe coders who use Claude Code, Codex or Cursor every day.\n⠀\nOnly change what I asked: ON\nSay \"I don't know\": ON\nAsk before deleting anything: ON\nExplain it like I'm tired: ON\nAdd a new library: OFF\nRewrite the whole app: hidden, forever\n⠀\nWhich switch would you add?\n⠀\n#aicoding #claudecode #vibecoding #programmerhumor #aiagents"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Settings I wish my AI agent had ⚙️\n\nOnly change what I asked: ON\nSay \"I don't know\": ON\nRewrite the whole app: hidden, forever\n\nWhich switch would you add?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Settings I wish my AI coding agent had (funny)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny settings screen for AI coding agents: only change what I asked, say I don't know instead of guessing, ask before deleting anything, explain it like I'm tired, no new libraries without a reason, and rewrite the whole app hidden forever. Vibe coding humor for developers. Save this for your next prompt."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-25-confidence-chart",
+   "type": "single",
+   "title": "Single: my confidence while coding with AI (chart joke)",
+   "made": "2026-11-22",
+   "due": "2026-11-25",
+   "note": "chart joke single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "chart joke",
+   "style": "chart joke",
+   "files": {
+    "main": "files/2026-11-25/ig-confidence-chart.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-25-confidence-chart.jpg",
+   "alt": "White graphic titled my confidence while coding with AI. A gradient line chart of confidence across prompts: prompt 1 this is easy, it runs I'm a genius (peak), prompt 6 a weird error (drop), prompt 9 fixed it, prompt 14 fixed it again? (lowest), prompt 21 read the code, prompt 22 I get it now (high).",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "My confidence while coding with AI, as a chart 📈 Vibe coding humor for developers, and a real lesson at the end.\n⠀\nPrompt 1: this is easy\nIt runs: I'm a genius\nPrompt 6: a weird error\nPrompt 9: fixed it\nPrompt 14: fixed it again?\nPrompt 21: read the code\nPrompt 22: I get it now\n⠀\nThe line only goes up for good when you read the code yourself.\n⠀\nWhich prompt are you on?\n⠀\n#vibecoding #aicoding #programmerhumor #learntocode #developerlife"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "My confidence while coding with AI 📈\n\nPrompt 1: this is easy\nPrompt 14: fixed it again?\nPrompt 22: finally read the code. I get it now."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "My confidence while coding with AI (funny chart)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny line chart of confidence while vibe coding with AI: easy at prompt 1, genius when it runs, a weird error at prompt 6, fixed again at prompt 14, and real understanding at prompt 22 after reading the code. Developer humor with a lesson. Save this for your next build."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-26-new-framework-receipt",
+   "type": "single",
+   "title": "Single: learning one new framework (receipt)",
+   "made": "2026-11-22",
+   "due": "2026-11-26",
+   "note": "receipt single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "receipt",
+   "style": "receipt",
+   "files": {
+    "main": "files/2026-11-26/ig-new-framework-receipt.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-26-new-framework-receipt.jpg",
+   "alt": "White graphic titled learning one new framework. A paper receipt from The Learning Store, paid in hours: intro video 2x speed 0h 40m, setting up the project 2h 10m, fighting one error 3h 05m, reading the docs finally 0h 25m, building the actual thing 1h 00m, telling everyone I learned it 0h 05m, total 7h 25m. Note: the docs had the answer at minute 3.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "The real cost of learning one new framework, as a receipt 🧾 For developers and anyone learning to code.\n⠀\nIntro video at 2x speed: 40 minutes\nSetting up the project: 2 hours 10 minutes\nFighting one error: 3 hours 5 minutes\nReading the docs, finally: 25 minutes\nBuilding the actual thing: 1 hour\nTelling everyone I learned it: 5 minutes\nTotal: 7 hours 25 minutes\n⠀\nThe docs had the answer at minute 3. Read them first.\n⠀\n#learntocode #webdevelopment #programmerhumor #coding #developerlife"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Learning one new framework, the receipt 🧾\n\nSetting up the project: 2h 10m\nFighting one error: 3h 05m\nReading the docs, finally: 25m\n\nThe docs had the answer at minute 3."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "The real cost of learning a new framework (funny receipt)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny receipt for learning one new coding framework: 40 minutes of video at 2x speed, 2 hours of setup, 3 hours fighting one error, 25 minutes of docs, 1 hour building and 5 minutes telling everyone. Total 7 hours 25 minutes, and the docs had the answer at minute 3. Save this before your next tutorial."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-26-sixth-ai-tool",
+   "type": "single",
+   "title": "Single: Nobody: / Me, adding a 6th AI tool (meme)",
+   "made": "2026-11-22",
+   "due": "2026-11-26",
+   "note": "nobody / me meme single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "nobody / me meme",
+   "style": "nobody / me meme",
+   "files": {
+    "main": "files/2026-11-26/ig-sixth-ai-tool.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-26-sixth-ai-tool.jpg",
+   "alt": "White meme graphic. Grey text: Nobody. Black text: Me, adding a 6th AI tool to my workflow, with AI tool in a gradient. Six app logo tiles: Claude, OpenAI, Gemini, Perplexity, Cursor, Notion. Caption: the actual work has not started.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Nobody: / Me, adding a 6th AI tool to my workflow 😅 AI tools humor for anyone who collects AI apps instead of using them.\n⠀\nClaude, ChatGPT, Gemini, Perplexity, Cursor, Notion. All open. All set up. The actual work has not started.\n⠀\nHow many AI tools are in your workflow right now?\n⠀\n#aitools #productivity #techhumor #chatgpt #claudeai"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Nobody:\n\nMe, adding a 6th AI tool to my workflow 😅\n\n(the actual work has not started)"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Nobody: Me, adding a 6th AI tool to my workflow (meme)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A relatable AI tools meme: adding a sixth AI app to the workflow, Claude, ChatGPT, Gemini, Perplexity, Cursor and Notion, while the actual work has not started. Productivity humor for AI users. Save this and count your AI tabs."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-27-junior-job-post",
+   "type": "single",
+   "title": "Single: every junior job post lately (job card)",
+   "made": "2026-11-22",
+   "due": "2026-11-27",
+   "note": "job post card single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "job post card",
+   "style": "job post card",
+   "files": {
+    "main": "files/2026-11-27/ig-junior-job-post.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-27-junior-job-post.jpg",
+   "alt": "White graphic titled every junior job post lately. A job listing card: Junior Developer, Some Startup, remote, full-time, entry level, start yesterday. Requirements: 5 years with a tool that came out last year, review a 900-line AI pull request before lunch, fluent in React, Python, Rust and vibes, build a full app for the interview by Monday. We offer: free office snacks (we are fully remote), a great learning experience. Easy Apply, over 1,000 applicants.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Every junior developer job post lately 😅 Tech job market humor for new developers and anyone job hunting in software.\n⠀\nRequirements: 5 years with a tool that came out last year. Review a 900-line AI pull request before lunch. Fluent in React, Python, Rust and vibes. Build a full app for the interview, by Monday.\n⠀\nWe offer: free office snacks (we are fully remote) and a great learning experience.\n⠀\nWhat's the wildest requirement you've seen?\n⠀\n#softwaredeveloper #jobsearch #techjobs #programmerhumor #juniordeveloper"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Every junior developer job post lately 😅\n\n5 years with a tool that came out last year.\nBuild a full app for the interview, by Monday.\nFree office snacks (we are fully remote)."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Every junior developer job post lately (funny)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny junior developer job listing: 5 years of experience with a tool released last year, review a 900-line AI pull request before lunch, fluent in React, Python, Rust and vibes, build a full app for the interview, and free office snacks for a remote job. Tech job hunting humor. Save this for your job search."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-27-one-more-prompt",
+   "type": "single",
+   "title": "Single: one more prompt before bed (two-panel meme)",
+   "made": "2026-11-22",
+   "due": "2026-11-27",
+   "note": "two-panel meme single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "two-panel meme",
+   "style": "two-panel meme",
+   "files": {
+    "main": "files/2026-11-27/ig-one-more-prompt.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-27-one-more-prompt.jpg",
+   "alt": "White two-panel meme titled one more prompt before bed. Top panel 11:00 PM with the Claude logo: just one small fix, then sleep, promise. Bottom panel 4:00 AM with the Claude logo: rebuilt the whole app, same bug, new font.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "One more prompt before bed 😅 Vibe coding humor for every developer who codes at night with AI.\n⠀\n11:00 PM: just one small fix, then sleep, promise.\n4:00 AM: rebuilt the whole app. Same bug. New font.\n⠀\nWhat time did your \"one more prompt\" end last night?\n⠀\n#vibecoding #claudeai #programmerhumor #codinglife #aicoding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "11:00 PM: one small fix, then sleep. Promise.\n\n4:00 AM: rebuilt the whole app. Same bug. New font. 😅"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "One more prompt before bed (vibe coding meme)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A two-panel vibe coding meme: at 11 PM just one small fix with Claude before sleep, at 4 AM the whole app is rebuilt with the same bug and a new font. Late night coding humor for developers who build with AI. Save this and go to sleep."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-28-deploy-forecast",
+   "type": "single",
+   "title": "Single: this week's deploy forecast (weather app)",
+   "made": "2026-11-22",
+   "due": "2026-11-28",
+   "note": "weather app single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "weather app",
+   "style": "weather app",
+   "files": {
+    "main": "files/2026-11-28/ig-deploy-forecast.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-28-deploy-forecast.jpg",
+   "alt": "White graphic titled this week's deploy forecast. A purple to orange weather app card for Production: 92% chance of bugs today. Forecast: Mon clear skies, all tests pass 0%; Tue partly cloudy, one flaky test 20%; Wed thunderstorms, merge conflict on main 80%; Thu heavy fog, nobody knows why it works 50%; Fri tornado warning, someone says small change 95%.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "This week's deploy forecast 🌪️ Software developer humor for anyone who ships code to production.\n⠀\nMonday: clear skies, all tests pass\nTuesday: partly cloudy, one flaky test\nWednesday: thunderstorms, merge conflict on main\nThursday: heavy fog, nobody knows why it works\nFriday: tornado warning, someone says \"small change\"\n⠀\nWhat's the forecast at your job this week?\n⠀\n#devops #programmerhumor #softwaredeveloper #coding #developerlife"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "This week's deploy forecast 🌪️\n\nWed: thunderstorms, merge conflict on main\nThu: heavy fog, nobody knows why it works\nFri: tornado warning, someone says \"small change\""
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "This week's deploy forecast (funny developer weather app)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny weather app forecast for developers: clear skies when all tests pass, a flaky test on Tuesday, a merge conflict thunderstorm, fog when nobody knows why it works, and a tornado warning when someone says small change. DevOps and programmer humor. Save this before your next deploy."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-28-focus-gear",
+   "type": "single",
+   "title": "Single: things that help me focus (object collage)",
+   "made": "2026-11-22",
+   "due": "2026-11-28",
+   "note": "object collage single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "object collage",
+   "style": "object collage",
+   "files": {
+    "main": "files/2026-11-28/ig-focus-gear.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-28-focus-gear.jpg",
+   "alt": "White graphic titled things that help me focus, with 6 photo objects and labels: purple lava lamp (stared at it for 40 minutes), hourglass (to time my breaks), lit focus candle (smells like procrastination), grey fidget cube (now I fidget on 6 sides), silver desk bell (rings when the agent is done), bonsai tree (I watch it grow instead). Bottom line: work done today, one commit.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Things that help me focus, supposedly 🕯️ Desk setup humor for developers, students and anyone who works from home.\n⠀\nLava lamp (stared at it for 40 minutes)\nHourglass (to time my breaks)\nFocus candle (smells like procrastination)\nFidget cube (now I fidget on 6 sides)\nDesk bell (rings when the agent is done)\nBonsai (I watch it grow instead)\n⠀\nWork done today: one commit.\n⠀\nWhat's on your desk that \"helps\"?\n⠀\n#desksetup #productivity #workfromhome #developerlife #studygram"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Things that help me focus, supposedly 🕯️\n\nLava lamp: stared at it for 40 minutes\nFocus candle: smells like procrastination\nBonsai: I watch it grow instead\n\nWork done today: one commit."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Things that help me focus (funny desk setup)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny desk setup of focus gadgets: a lava lamp, an hourglass for breaks, a focus candle that smells like procrastination, a fidget cube, a desk bell for when the AI agent is done and a bonsai to watch instead of working. Productivity humor for people who work from home. Save this for your desk setup."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-29-not-live-tier",
+   "type": "single",
+   "title": "Single: why my app isn't live yet (tier list)",
+   "made": "2026-11-22",
+   "due": "2026-11-29",
+   "note": "tier list single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "tier list",
+   "style": "tier list",
+   "files": {
+    "main": "files/2026-11-29/ig-not-live-tier.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-29-not-live-tier.jpg",
+   "alt": "White graphic titled why my app isn't live yet, a tier list. S: the logo isn't perfect, needs one more feature. A: a better framework came out, redoing the landing page. B: waiting for the next AI model, rewriting it in Rust. C: Mercury is in retrograde. D: scared nobody will use it (the real one).",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Why my app isn't live yet, ranked 😅 Indie hacker humor for founders and developers who keep almost launching.\n⠀\nS tier: the logo isn't perfect, needs one more feature\nA tier: a better framework came out, redoing the landing page\nB tier: waiting for the next AI model, rewriting it in Rust\nC tier: Mercury is in retrograde\nD tier: scared nobody will use it (the real one)\n⠀\nShip it this week. Then fix the logo.\n⠀\n#indiehacker #buildinpublic #startup #sideproject #shipit"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Why my app isn't live yet, ranked 😅\n\nThe logo isn't perfect.\nA better framework came out.\nMercury is in retrograde.\nScared nobody will use it (the real one)."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Why my app isn't live yet (funny indie hacker tier list)"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny tier list of excuses for not launching an app: the logo isn't perfect, one more feature, a better framework, redoing the landing page, waiting for the next AI model, rewriting it in Rust, Mercury in retrograde, and the real one, being scared nobody will use it. Save this and ship this week."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-29-founder-notifications",
+   "type": "single",
+   "title": "Single: notifications that stop a founder's heart (iOS notifications)",
+   "made": "2026-11-22",
+   "due": "2026-11-29",
+   "note": "notification stack single. Month batch (mission 110+), white, Inter, one gradient phrase.",
+   "format": "notification stack",
+   "style": "notification stack",
+   "files": {
+    "main": "files/2026-11-29/ig-founder-notifications.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-11-29-founder-notifications.jpg",
+   "alt": "White graphic titled notifications that stop a founder's heart. Five iPhone-style notifications with real app icons: Sentry now, new issue in production, TypeError cannot read properties of undefined; Gmail 2m ago, Re: refund request; GitHub 9m ago, new issue opened, is this project still alive?; Cloudflare 1h ago, traffic spike detected, requests up 40x in 10 minutes; App Store Connect 3h ago, your app was rejected, guideline 4.3 design. Bottom line: each one, a tiny heart attack.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Notifications that stop a founder's heart 💔 Startup humor for solo founders, indie hackers and SaaS builders.\n⠀\nSentry: new issue in production\nGmail: Re: refund request\nGitHub: \"Is this project still alive?\"\nCloudflare: traffic spike, requests up 40x\nApp Store Connect: your app was rejected\n⠀\nWhich one makes your heart skip first?\n⠀\n#startuplife #indiehacker #saas #solofounder #developerlife"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Notifications that stop a founder's heart 💔\n\nSentry: new issue in production\nGmail: Re: refund request\nApp Store Connect: your app was rejected\n\nWhich one gets you first?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Notifications that stop a founder's heart (funny startup life)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Funny iPhone notifications every startup founder fears: a Sentry error in production, a refund request email, a GitHub issue asking if the project is alive, a Cloudflare traffic spike and an App Store rejection. Startup and SaaS humor for solo founders. Save this and send it to a founder friend."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
   }
  ],
  "labels": {

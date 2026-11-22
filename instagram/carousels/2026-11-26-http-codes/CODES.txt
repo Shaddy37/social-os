@@ -1,0 +1,37 @@
+CODES
+
+VERSION 1
+Here you go! The 20 codes on one page:
+
+2xx IT WORKED
+200 OK: it worked, here is the data
+201 Created: it worked and made something new
+202 Accepted: received, finishing later
+204 No Content: done, nothing to send back
+206 Partial Content: one piece of a big file
+
+3xx IT MOVED
+301 Moved Permanently: new address forever, update links
+302 Found: temporary new address
+304 Not Modified: nothing changed, use your saved copy
+307 Temporary Redirect: go there, same request
+308 Permanent Redirect: moved forever, same request
+
+4xx YOUR SIDE (check the request)
+400 Bad Request: check the data you sent
+401 Unauthorized: log in or send your token
+403 Forbidden: logged in, but no permission
+404 Not Found: check the URL or the route
+429 Too Many Requests: wait, then retry slower
+
+5xx SERVER SIDE (check the logs)
+500 Internal Server Error: read the server logs
+501 Not Implemented: the server doesn't support it
+502 Bad Gateway: the server behind it failed
+503 Service Unavailable: busy or in maintenance
+504 Gateway Timeout: the server behind it was too slow
+
+Full reference: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+
+VERSION 2
+Sent! Quick rule first: the first digit tells the story. 2 good, 3 moved, 4 your side, 5 server side. Full list with all 20 below, plus MDN's reference: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
