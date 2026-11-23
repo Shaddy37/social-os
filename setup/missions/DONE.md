@@ -148,3 +148,4 @@ rv81 · 2026-11-22 · VO + shots r79-r82
 111 · 2026-11-22 · month batch w2: IG singles + carousels on the board (no reels)
 112 · 2026-11-22 · month batch w3: IG singles + carousels on the board (no reels)
 rv82 · 2026-11-22 · VO + shots r83-r85
+rv83 · 2026-11-23 · VO + shots r86-r88

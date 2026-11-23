@@ -1,0 +1,92 @@
+MISSION rv83 RUN, 2026-11-23 04:38 UTC
+VOICE OK r86_huggingface gemini-3.8-flash-tts 1954588 bytes
+VOICE OK r87_llamacpp gemini-3.8-flash-tts 1906588 bytes
+FAIL r88_opencode gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 3h21m24s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+VOICE OK r88_opencode gemini-3.8-flash-lite-tts 1695388 bytes
+og huggingface_transformers ok
+og ggml-org_llama.cpp ok
+og anomalyco_opencode ok
+avatar huggingface ok
+avatar ggerganov ok
+avatar ggml-org ok
+avatar anomalyco ok
+avatar sst ok
+avatar meta-llama ok
+SHOT hf-docs-top | Hugging Face Hub documentation · Hugging Face
+SHOT hf_count
+SHOT hf_langs
+SHOT hf-pricing-top | Pricing - Hugging Face
+SHOT hf_gpu
+SHOT llama-commit-top | Initial release · ggml-org/llama.cpp@26c0846 · GitHub
+SHOT lc_commit
+SHOT llama-readme-old-top | llama.cpp/README.md at dc271c52ed65e7c8dfcbaaf84dabb1f788e4f3d0 · ggml-org/llama.cpp · Git
+SHOT lc_goal
+SHOT lc_evening
+SHOT ars-llama-top | You can now run a GPT-3-level AI model on your laptop, phone, and Raspberry Pi - Ars Techn
+SHOT lc_ars
+SHOT lc_pi
+SHOT opencode-gh-top | GitHub - anomalyco/opencode: The open source coding agent. · GitHub
+SHOT oc_agents
+SHOT oc_install
+SHOT oc_desktop
+total 20104
+drwxr-xr-x  2 runner runner    4096 Nov 23 04:40 .
+drwxrwxrwt 13 root   root      4096 Nov 23 04:40 ..
+-rw-r--r--  1 runner runner 4269278 Nov 23 04:40 ars-llama-top.png
+-rw-r--r--  1 runner runner   11189 Nov 23 04:38 av_anomalyco.png
+-rw-r--r--  1 runner runner   21187 Nov 23 04:38 av_ggerganov.png
+-rw-r--r--  1 runner runner    9928 Nov 23 04:38 av_ggml-org.png
+-rw-r--r--  1 runner runner   89733 Nov 23 04:38 av_huggingface.png
+-rw-r--r--  1 runner runner   17945 Nov 23 04:38 av_meta-llama.png
+-rw-r--r--  1 runner runner    3325 Nov 23 04:38 av_sst.png
+-rw-r--r--  1 runner runner 1523505 Nov 23 04:39 hf-docs-top.png
+-rw-r--r--  1 runner runner  468503 Nov 23 04:39 hf-pricing-top.png
+-rw-r--r--  1 runner runner   37082 Nov 23 04:39 hf_count.png
+-rw-r--r--  1 runner runner   61812 Nov 23 04:39 hf_gpu.png
+-rw-r--r--  1 runner runner   70219 Nov 23 04:39 hf_langs.png
+-rw-r--r--  1 runner runner   53204 Nov 23 04:40 lc_ars.png
+-rw-r--r--  1 runner runner   30475 Nov 23 04:39 lc_commit.png
+-rw-r--r--  1 runner runner   56958 Nov 23 04:40 lc_evening.png
+-rw-r--r--  1 runner runner 4571372 Nov 23 04:40 lc_goal.png
+-rw-r--r--  1 runner runner  111524 Nov 23 04:40 lc_pi.png
+-rw-r--r--  1 runner runner  302388 Nov 23 04:39 llama-commit-top.png
+-rw-r--r--  1 runner runner  529234 Nov 23 04:40 llama-readme-old-top.png
+-rw-r--r--  1 runner runner  857196 Nov 23 04:40 oc_agents.png
+-rw-r--r--  1 runner runner  857290 Nov 23 04:40 oc_desktop.png
+-rw-r--r--  1 runner runner  112492 Nov 23 04:40 oc_install.png
+-rw-r--r--  1 runner runner   44556 Nov 23 04:38 og_anomalyco_opencode.png
+-rw-r--r--  1 runner runner   36083 Nov 23 04:38 og_ggml-org_llama.cpp.png
+-rw-r--r--  1 runner runner   76252 Nov 23 04:38 og_huggingface_transformers.png
+-rw-r--r--  1 runner runner  740177 Nov 23 04:40 opencode-gh-top.png
+-rw-r--r--  1 runner runner 1954588 Nov 23 04:38 r86_huggingface_vo.wav
+-rw-r--r--  1 runner runner 1906588 Nov 23 04:38 r87_llamacpp_vo.wav
+-rw-r--r--  1 runner runner 1695388 Nov 23 04:38 r88_opencode_vo.wav
+UPLOADED ars-llama-top.png
+UPLOADED av_anomalyco.png
+UPLOADED av_ggerganov.png
+UPLOADED av_ggml-org.png
+UPLOADED av_huggingface.png
+UPLOADED av_meta-llama.png
+UPLOADED av_sst.png
+UPLOADED hf-docs-top.png
+UPLOADED hf-pricing-top.png
+UPLOADED hf_count.png
+UPLOADED hf_gpu.png
+UPLOADED hf_langs.png
+UPLOADED lc_ars.png
+UPLOADED lc_commit.png
+UPLOADED lc_evening.png
+UPLOADED lc_goal.png
+UPLOADED lc_pi.png
+UPLOADED llama-commit-top.png
+UPLOADED llama-readme-old-top.png
+UPLOADED oc_agents.png
+UPLOADED oc_desktop.png
+UPLOADED oc_install.png
+UPLOADED og_anomalyco_opencode.png
+UPLOADED og_ggml-org_llama.cpp.png
+UPLOADED og_huggingface_transformers.png
+UPLOADED opencode-gh-top.png
+UPLOADED r86_huggingface_vo.wav
+UPLOADED r87_llamacpp_vo.wav
+UPLOADED r88_opencode_vo.wav
