@@ -179,3 +179,23 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-12-17 | meme-agent-overnight | meme (full) | humor | clay developer asleep on desk coffee cups robot typing overnight |
 | 2026-12-17 | meme-is-this-ai | meme (full) | humor | is this a pigeon investors one if statement is this AI |
 | 2026-12-17 | meme-github-two-kinds | meme (kinds) | humor | two kinds of people GitHub stars 400 uses 2, uses 400 stars 0 |
+| 2026-12-18 | meme-renaissance-idea | meme (full) | humor | renaissance nobleman dramatic gesture, robot scribe with quill and laptop |
+| 2026-12-18 | meme-bug-fix-tier | meme (tier) | humor | tier list fix a bug read the error, restart, Claude, Stack Overflow, console.log, ChatGPT 6 times, delete repo |
+| 2026-12-18 | meme-noir-which-ai | meme (full) | humor | film noir detective magnifier wall of code red string |
+| 2026-12-18 | meme-nutrition-facts | meme (label) | humor | nutrition facts vibe coded app lines of code, lines I understand, tests 0, dependencies, prompts, hope |
+| 2026-12-18 | meme-cat-reviewer | meme (full) | humor | smug orange cat lying across laptop keyboard code reviewer |
+| 2026-12-19 | meme-great-wave-repo | meme (full) | humor | ukiyo-e great wave of computer windows over tiny developer boat |
+| 2026-12-19 | meme-caution-ai-code | meme (warn) | humor | caution hazard sign AI generated code ahead do not touch |
+| 2026-12-19 | meme-robot-guitar-laundry | meme (full) | humor | 1950s ad robot plays guitar on sofa while man folds laundry and washes dishes |
+| 2026-12-19 | meme-perfect-ai-venn | meme (venn) | humor | venn diagram writes great code, admits when it doesn't know, middle doesn't exist yet |
+| 2026-12-19 | meme-statue-prompt | meme (full) | humor | marble statue philosopher worried at smartphone, rereading prompt |
+| 2026-12-20 | meme-coding-wrapped | meme (wrapped) | humor | coding wrapped top collaborator Claude, try again, minutes waiting, bugs fixed 212 created 213 |
+| 2026-12-20 | meme-kid-drawing-job | meme (full) | humor | crayon kid drawing dad yells at robot on laptop |
+| 2026-12-20 | meme-captcha-own-code | meme (captcha) | humor | captcha select squares with code you wrote yourself console.log TODO |
+| 2026-12-20 | meme-tapestry-bug | meme (full) | humor | medieval tapestry knights with laptops charge giant bug |
+| 2026-12-20 | meme-ai-progress-bars | meme (progress) | humor | progress bars writing app 100 understanding 3 explaining 0 confidence 100 |
+| 2026-12-21 | meme-wild-vibe-coder | meme (full) | humor | wildlife documentary developer in hoodie stalking a bug in tall grass camera crew |
+| 2026-12-21 | meme-dear-santa | meme (letter) | humor | dear santa letter unlimited tokens, AI that says I don't know, app with real users, christmas tree |
+| 2026-12-21 | meme-tab-island | meme (full) | humor | low poly island developer laptop ocean of browser tabs |
+| 2026-12-21 | meme-two-kinds-users | meme (kinds) | humor | two kinds of AI users please and thank you, types fix |
+| 2026-12-21 | meme-gemini-summary | meme (nobody) | humor | nobody not a single person Gemini summary of a 2 line email envelope |

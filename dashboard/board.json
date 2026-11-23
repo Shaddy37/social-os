@@ -25043,6 +25043,766 @@
    "alt": "Two kinds of people meme. Left card with GitHub logo: stars 400 repos, uses 2. Right card with Hugging Face logo: uses 400 repos, stars 0.",
    "thumb": "assets/thumbs/fbg-2026-12-17-meme-github-two-kinds.png",
    "due": "2026-12-17"
+  },
+  {
+   "id": "fbg-2026-12-18-meme-renaissance-idea",
+   "type": "facebook",
+   "title": "Meme: me explaining my app idea to Claude Code, Renaissance painting",
+   "made": "2026-12-18",
+   "note": "FB group meme (morning). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-18/fbg-meme-renaissance-idea.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me explaining my app idea to Claude Code 🎭🖋️🤖\n⠀\nHow long is your average prompt?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"It's like Uber, but for... everything.\"\n⠀\nHave you ever written a 2-page prompt? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The robot writes it all down. The idea is still vague.\n⠀\nTag the friend with the big app idea 👇"
+     }
+    ]
+   },
+   "alt": "Renaissance oil painting. A pompous nobleman in red velvet robes gestures dramatically at the heavens while a small robot scribe in a ruff collar writes with a quill next to a laptop.",
+   "thumb": "assets/thumbs/fbg-2026-12-18-meme-renaissance-idea.png",
+   "due": "2026-12-18"
+  },
+  {
+   "id": "fbg-2026-12-18-meme-bug-fix-tier",
+   "type": "facebook",
+   "title": "Meme: ways to fix a bug, tier list",
+   "made": "2026-12-18",
+   "note": "FB group meme (midday). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-18/fbg-meme-bug-fix-tier.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Ways to fix a bug, tier list 🐛\n⠀\nWhat would you move?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "S tier is still \"read the error\". Nobody does it.\n⠀\nWhich tier is your go-to? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "F tier is undefeated. In my heart.\n⠀\nTag the friend who deletes the repo 😂"
+     }
+    ]
+   },
+   "alt": "Tier list meme. S: reading the error, turning it off and on. A: pasting it into Claude, a 2014 Stack Overflow answer. B: console.log everywhere. C: asking ChatGPT the same thing 6 times. F: deleting the repo and starting over.",
+   "thumb": "assets/thumbs/fbg-2026-12-18-meme-bug-fix-tier.png",
+   "due": "2026-12-18"
+  },
+  {
+   "id": "fbg-2026-12-18-meme-noir-which-ai",
+   "type": "facebook",
+   "title": "Meme: me finding out which AI wrote this function, film noir",
+   "made": "2026-12-18",
+   "note": "FB group meme (afternoon). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-18/fbg-meme-noir-which-ai.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me trying to find out which AI wrote this function 🕵️\n⠀\nClaude? ChatGPT? Gemini? Past me at midnight?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The case of the mystery function.\n⠀\nDo you remember which AI wrote your code? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Every clue leads back to \"accept all\".\n⠀\nTag the detective on your team 👇"
+     }
+    ]
+   },
+   "alt": "Black and white film noir illustration. A detective in a trench coat holds a magnifying glass up to a wall of printed code connected by red string, a laptop glowing on the desk.",
+   "thumb": "assets/thumbs/fbg-2026-12-18-meme-noir-which-ai.png",
+   "due": "2026-12-18"
+  },
+  {
+   "id": "fbg-2026-12-18-meme-nutrition-facts",
+   "type": "facebook",
+   "title": "Meme: nutrition facts of one vibe-coded app",
+   "made": "2026-12-18",
+   "note": "FB group meme (evening). Share in: vibe coding groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-18/fbg-meme-nutrition-facts.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Nutrition facts: one vibe-coded app 🧾\n⠀\nWhat would yours say?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Lines I understand: 12. Out of 14,000.\n⠀\nVibe coders, how close is this? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Contains traces of Stack Overflow.\n⠀\nTag the friend whose app has 0 tests 😂"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-nutrition-facts.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Nutrition facts: one vibe-coded app 🧾\n⠀\nWhat would yours say?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Nutrition facts label meme. Serving size one app, zero tests. Lines of code 14,000. Lines I understand 12. Tests 0. Dependencies 847. Prompts 312. Hope 100 percent.",
+   "thumb": "assets/thumbs/fbg-2026-12-18-meme-nutrition-facts.png",
+   "due": "2026-12-18"
+  },
+  {
+   "id": "fbg-2026-12-18-meme-cat-reviewer",
+   "type": "facebook",
+   "title": "Meme: the only code reviewer on my team, a smug cat on the laptop",
+   "made": "2026-12-18",
+   "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-18/fbg-meme-cat-reviewer.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "The only code reviewer on my team 🐈\n⠀\nApproved? Rejected? Sleeping on it."
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "He reviewed my PR by lying on it.\n⠀\nDoes your pet help you code? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "LGTM (Looks Good To Meow).\n⠀\nTag the friend with a cat coworker 👇"
+     }
+    ]
+   },
+   "alt": "Candid photo of a fluffy orange cat lying across a laptop keyboard looking smug, coffee mug and rubber duck on the desk.",
+   "thumb": "assets/thumbs/fbg-2026-12-18-meme-cat-reviewer.png",
+   "due": "2026-12-18"
+  },
+  {
+   "id": "fbg-2026-12-19-meme-great-wave-repo",
+   "type": "facebook",
+   "title": "Meme: opening a repo the AI wrote 3 months ago, ukiyo-e wave",
+   "made": "2026-12-19",
+   "note": "FB group meme (morning). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-19/fbg-meme-great-wave-repo.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Opening a repo the AI wrote for me 3 months ago 🌊\n⠀\nWould you understand your own code from 3 months ago?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "It was clean when we wrote it. I think.\n⠀\nYes or no: do you leave notes for future you? 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The wave always wins.\n⠀\nTag the friend who never writes a README 👇"
+     }
+    ]
+   },
+   "alt": "Japanese woodblock print. A giant wave made of tangled computer windows crashes over a tiny boat where a developer clutches a laptop.",
+   "thumb": "assets/thumbs/fbg-2026-12-19-meme-great-wave-repo.png",
+   "due": "2026-12-19"
+  },
+  {
+   "id": "fbg-2026-12-19-meme-caution-ai-code",
+   "type": "facebook",
+   "title": "Meme: caution sign, AI generated code ahead",
+   "made": "2026-12-19",
+   "note": "FB group meme (midday). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-19/fbg-meme-caution-ai-code.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "⚠️ CAUTION\nAI generated code ahead.\n⠀\nEvery repo needs this sign. Agree?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Do not touch. Nobody knows how it works. Not even the AI.\n⠀\nDoes your project have a \"don't touch\" file? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "It works. We don't know why. We don't ask.\n⠀\nTag the person who touched it anyway 👇"
+     }
+    ]
+   },
+   "alt": "Yellow hazard sign. CAUTION. AI generated code ahead. Do not touch. Nobody knows how it works.",
+   "thumb": "assets/thumbs/fbg-2026-12-19-meme-caution-ai-code.png",
+   "due": "2026-12-19"
+  },
+  {
+   "id": "fbg-2026-12-19-meme-robot-guitar-laundry",
+   "type": "facebook",
+   "title": "Meme: they promised robots would do the chores, 1950s ad",
+   "made": "2026-12-19",
+   "note": "FB group meme (afternoon). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-19/fbg-meme-robot-guitar-laundry.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "They promised robots would do our chores 🤖🎸\n2026: the robot writes songs. I fold the laundry. 🧺\n⠀\nWhat do you wish AI would do for you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "AI can write a symphony. It still can't do my dishes.\n⠀\nArt or chores: which should AI do? 1 or 2 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Wrong robot. Wrong job.\n⠀\nTag the friend still waiting for a laundry robot 😂"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-robot-guitar-laundry.png"
+     },
+     {
+      "label": "Main post",
+      "text": "They promised robots would do our chores 🤖🎸\n2026: the robot writes songs. I fold the laundry. 🧺\n⠀\nWhat do you wish AI would do for you?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "1950s magazine ad illustration. A shiny robot plays guitar on the sofa while a tired man folds a mountain of laundry and washes dishes.",
+   "thumb": "assets/thumbs/fbg-2026-12-19-meme-robot-guitar-laundry.png",
+   "due": "2026-12-19"
+  },
+  {
+   "id": "fbg-2026-12-19-meme-perfect-ai-venn",
+   "type": "facebook",
+   "title": "Meme: the perfect AI coder venn diagram",
+   "made": "2026-12-19",
+   "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-19/fbg-meme-perfect-ai-venn.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "The perfect AI coder 🟣🟠\n⠀\nHave you found one that does both?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Great code OR honest about not knowing. Pick one.\n⠀\nWhich AI comes closest for you? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The middle is still empty. For now.\n⠀\nTag the friend who is still searching 😂"
+     }
+    ]
+   },
+   "alt": "Venn diagram meme. Left circle: writes great code. Right circle: admits when it doesn't know. The middle: doesn't exist yet.",
+   "thumb": "assets/thumbs/fbg-2026-12-19-meme-perfect-ai-venn.png",
+   "due": "2026-12-19"
+  },
+  {
+   "id": "fbg-2026-12-19-meme-statue-prompt",
+   "type": "facebook",
+   "title": "Meme: me rereading my prompt for the 5th time, marble statue",
+   "made": "2026-12-19",
+   "note": "FB group meme (night). Share in: ChatGPT, OpenAI groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-19/fbg-meme-statue-prompt.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me rereading my prompt for the 5th time before pressing Enter 🏛️📱\n⠀\nDo you overthink your prompts?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"Should I add please?\"\n⠀\nYes or no: you edit prompts before sending? 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Ancient wisdom. Modern panic.\n⠀\nTag the friend who rewrites every prompt 👇"
+     }
+    ]
+   },
+   "alt": "Photo of a classical marble statue of a bearded philosopher holding a modern smartphone, hand on forehead, worried frown, museum visitors in the background.",
+   "thumb": "assets/thumbs/fbg-2026-12-19-meme-statue-prompt.png",
+   "due": "2026-12-19"
+  },
+  {
+   "id": "fbg-2026-12-20-meme-coding-wrapped",
+   "type": "facebook",
+   "title": "Meme: your 2026 coding wrapped",
+   "made": "2026-12-20",
+   "note": "FB group meme (morning). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-20/fbg-meme-coding-wrapped.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Your 2026 Coding Wrapped 🎁\n⠀\nWhat would your top stat be?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Bugs fixed: 212. Bugs created: 213. Net progress: -1.\n⠀\nWould you share your real Wrapped? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Top collaborator: an AI. Second place: also an AI.\n⠀\nTag the friend whose Wrapped would be wild 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-coding-wrapped.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Your 2026 Coding Wrapped 🎁\n⠀\nWhat would your top stat be?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Year in review card with a purple to orange gradient. Your 2026 coding wrapped. Top collaborator: Claude. Most used phrase: try again. Minutes waiting for AI to think: 14,302. Bugs fixed: 212. Bugs created: 213.",
+   "thumb": "assets/thumbs/fbg-2026-12-20-meme-coding-wrapped.png",
+   "due": "2026-12-20"
+  },
+  {
+   "id": "fbg-2026-12-20-meme-kid-drawing-job",
+   "type": "facebook",
+   "title": "Meme: my kid explaining my job at school, crayon drawing",
+   "made": "2026-12-20",
+   "note": "FB group meme (midday). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-20/fbg-meme-kid-drawing-job.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "My kid explaining my job at school 🖍️\n\"My dad yells at a robot on the computer all day.\"\n⠀\nWhat does your family think you do?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Honestly? Accurate.\n⠀\nCan your family explain your job? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The robot is smiling. Dad is not.\n⠀\nTag a parent who works with AI 👇"
+     }
+    ]
+   },
+   "alt": "A child's crayon drawing of a dad stick figure shouting at a smiling robot on a laptop screen, with a sun, a house and a dog.",
+   "thumb": "assets/thumbs/fbg-2026-12-20-meme-kid-drawing-job.png",
+   "due": "2026-12-20"
+  },
+  {
+   "id": "fbg-2026-12-20-meme-captcha-own-code",
+   "type": "facebook",
+   "title": "Meme: select all squares with code you wrote yourself, CAPTCHA",
+   "made": "2026-12-20",
+   "note": "FB group meme (afternoon). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-20/fbg-meme-captcha-own-code.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Select all squares with code you actually wrote yourself 🧩\n⠀\nHow many could you pick?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "console.log(\"here 2\") is 100% handmade.\n⠀\nWhat % of your code is yours? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "I'm not a robot. My code is.\n⠀\nTag the friend who would fail this CAPTCHA 😂"
+     }
+    ]
+   },
+   "alt": "CAPTCHA meme. Select all squares with code you actually wrote yourself. Selected: console.log here 2, TODO fix later, const x equals 1, if true. Not selected: long AI function names, refactor comments, a 2,000 line README.",
+   "thumb": "assets/thumbs/fbg-2026-12-20-meme-captcha-own-code.png",
+   "due": "2026-12-20"
+  },
+  {
+   "id": "fbg-2026-12-20-meme-tapestry-bug",
+   "type": "facebook",
+   "title": "Meme: me and 4 AI agents vs one bug, medieval tapestry",
+   "made": "2026-12-20",
+   "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-20/fbg-meme-tapestry-bug.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me and my 4 AI agents vs one bug ⚔️🐞\n⠀\nWho wins?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "One knight already fell. It was me.\n⠀\nHow many agents do you run at once? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Five against one. The bug is still winning.\n⠀\nTag your knight in shining laptop 😂"
+     }
+    ]
+   },
+   "alt": "Medieval embroidered tapestry. Knights holding laptops as shields charge at a giant beetle bug, one knight has fallen off his horse.",
+   "thumb": "assets/thumbs/fbg-2026-12-20-meme-tapestry-bug.png",
+   "due": "2026-12-20"
+  },
+  {
+   "id": "fbg-2026-12-20-meme-ai-progress-bars",
+   "type": "facebook",
+   "title": "Meme: my AI coding progress bars",
+   "made": "2026-12-20",
+   "note": "FB group meme (night). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-20/fbg-meme-ai-progress-bars.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "My progress as an AI-assisted developer 📊\n⠀\nWhich bar is yours?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Writing: done. Understanding: loading.\n⠀\nBe honest: what % do you understand? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Confidence is always full. Funny how that works.\n⠀\nTag your most confident friend 😂"
+     }
+    ]
+   },
+   "alt": "Progress bar meme. Writing the app 100 percent. Understanding the app 3 percent. Explaining it to my team 0 percent. Confidence 100 percent.",
+   "thumb": "assets/thumbs/fbg-2026-12-20-meme-ai-progress-bars.png",
+   "due": "2026-12-20"
+  },
+  {
+   "id": "fbg-2026-12-21-meme-wild-vibe-coder",
+   "type": "facebook",
+   "title": "Meme: wildlife documentary, the vibe coder approaches its first real bug",
+   "made": "2026-12-21",
+   "note": "FB group meme (morning). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-21/fbg-meme-wild-vibe-coder.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "\"And here we see the vibe coder, approaching its first real bug...\" 🎥🌾\n⠀\nRead it in the documentary voice."
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Quietly. Carefully. It has no idea what it's doing.\n⠀\nDo you remember your first real bug? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Nature is beautiful. And slightly broken.\n⠀\nTag the vibe coder in the wild 👇"
+     }
+    ]
+   },
+   "alt": "Wildlife documentary photo. A developer in a grey hoodie crouches in tall golden grass holding a laptop, stalking a tiny bug on a rock while a camera crew films.",
+   "thumb": "assets/thumbs/fbg-2026-12-21-meme-wild-vibe-coder.png",
+   "due": "2026-12-21"
+  },
+  {
+   "id": "fbg-2026-12-21-meme-dear-santa",
+   "type": "facebook",
+   "title": "Meme: a developer's letter to Santa",
+   "made": "2026-12-21",
+   "note": "FB group meme (midday). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-21/fbg-meme-dear-santa.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Dear Santa 🎄\nThis year I read every error message. Twice.\nPlease bring me:\n1. Unlimited tokens\n2. An AI that says \"I don't know\"\n3. One app with real users\n⠀\nWhat's on your list?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Santa, I've been good. Mostly.\n⠀\nWhich wish would you pick? 1, 2 or 3 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Number 3 is a Christmas miracle.\n⠀\nTag a dev who deserves all 3 😂"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-dear-santa.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Dear Santa 🎄\nThis year I read every error message. Twice.\nPlease bring me:\n1. Unlimited tokens\n2. An AI that says \"I don't know\"\n3. One app with real users\n⠀\nWhat's on your list?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Handwritten-style letter on lined paper with a small Christmas tree cutout. Dear Santa, this year I have been very good. I read every error message, twice. Please bring me unlimited tokens, an AI that says I don't know, and one app with real users.",
+   "thumb": "assets/thumbs/fbg-2026-12-21-meme-dear-santa.png",
+   "due": "2026-12-21"
+  },
+  {
+   "id": "fbg-2026-12-21-meme-tab-island",
+   "type": "facebook",
+   "title": "Meme: just one more tab to research AI tools, island in a sea of tabs",
+   "made": "2026-12-21",
+   "note": "FB group meme (afternoon). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-21/fbg-meme-tab-island.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me after opening \"just one more tab\" to compare AI tools 🏝️\n⠀\nHow many tabs are open right now?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The boat is not coming. I live here now.\n⠀\nOver or under 50 tabs? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Research mode: forever.\n⠀\nTag the friend with 300 tabs 😂"
+     }
+    ]
+   },
+   "alt": "3D low-poly scene. A relaxed developer in a Hawaiian shirt on a tiny island with a laptop, surrounded by an ocean of hundreds of floating browser tabs, a rescue boat far away.",
+   "thumb": "assets/thumbs/fbg-2026-12-21-meme-tab-island.png",
+   "due": "2026-12-21"
+  },
+  {
+   "id": "fbg-2026-12-21-meme-two-kinds-users",
+   "type": "facebook",
+   "title": "Meme: two kinds of AI users, please and thank you vs fix",
+   "made": "2026-12-21",
+   "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-21/fbg-meme-two-kinds-users.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Two kinds of AI users 🙏 vs 🔨\n⠀\nWhich one are you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"Please\" and \"thank you\", just in case the robots remember.\n⠀\n1 or 2? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Option 2 users, the AI remembers. 😂\n⠀\nTag your polite AI friend 👇"
+     }
+    ]
+   },
+   "alt": "Two kinds of people meme. Left card: writes please and thank you to the AI, just in case. Right card: types fix and nothing else.",
+   "thumb": "assets/thumbs/fbg-2026-12-21-meme-two-kinds-users.png",
+   "due": "2026-12-21"
+  },
+  {
+   "id": "fbg-2026-12-21-meme-gemini-summary",
+   "type": "facebook",
+   "title": "Meme: nobody asked, Gemini summarizing my email anyway",
+   "made": "2026-12-21",
+   "note": "FB group meme (night). Share in: Gemini, Google AI groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-21/fbg-meme-gemini-summary.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Nobody:\nNot a single person:\nGemini: \"Here's a summary of the 2-line email you didn't ask me to summarize\" ✉️\n⠀\nDo you use the AI summaries?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "A summary of 2 lines. Shorter than the email.\n⠀\nHelpful or annoying? 1 or 2 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Thanks, I can read. Barely, but I can.\n⠀\nTag the friend who turned it off 😂"
+     }
+    ]
+   },
+   "alt": "Text meme on white. Nobody: Not a single person: Gemini: here is a summary of the email you did not ask me to summarize. An envelope cutout in the corner.",
+   "thumb": "assets/thumbs/fbg-2026-12-21-meme-gemini-summary.png",
+   "due": "2026-12-21"
   }
  ],
  "labels": {
