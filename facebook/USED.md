@@ -131,3 +131,18 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-12-13 | take-local-models-control | contrarian / truth card | contrarian | local models are about owning your stack not saving money, no price change no surprise limits |
 | 2026-12-14 | fact-crowdstrike-8-5m | fact card | knowledge | CrowdStrike faulty update July 19 2024 8.5 million Windows devices airlines hospitals banks under 1% |
 | 2026-12-14 | take-free-tier-decides | contrarian / truth card | contrarian | free tiers pick your stack before you do, choose the tool you would pick at 10,000 users |
+| 2026-12-04 | meme-duplicate-component | meme (viral) | humor | use the existing component pointing at one chair, Claude-head presents an identical new chair next to it |
+| 2026-12-04 | meme-no-emojis | meme (viral) | humor | no emojis please hand up, ChatGPT-head hands a giant bunch of smiley rocket sparkle balloons lifting the developer |
+| 2026-12-04 | meme-which-gemini | meme (viral) | humor | which Gemini should I use shop counter, Gemini-head shows a huge wall of identical boxes developer dizzy |
+| 2026-12-05 | meme-self-host-10 | meme (viral) | humor | cutting a credit card to save 10 dollars a month self-hosting, bedroom turned server room crawling with headlamp |
+| 2026-12-05 | meme-tightrope-production | meme (viral) | humor | pressing deploy Claude thumbs up, blindfolded on a tightrope over sharks with Claude on shoulders directing |
+| 2026-12-05 | meme-claude-therapy | meme (viral) | humor | Claude-head detective stepping in to understand the codebase, then lying on a therapist couch messy room behind |
+| 2026-12-06 | meme-brutally-honest | meme (viral) | humor | be brutally honest smoking laptop, ChatGPT-head hugs and gives a gold medal while the laptop burns |
+| 2026-12-06 | meme-gemini-cookbook | meme (viral) | humor | wheelbarrow of books uploaded to Gemini, Gemini-head pointing at a cake cookbook that was never uploaded |
+| 2026-12-06 | meme-read-the-source | meme (viral) | humor | I will just read the source code small door with octocat, endless Escher-like stone labyrinth flashlight and map |
+| 2026-12-07 | meme-ninety-percent-done | meme (viral) | humor | vibe coder 90 percent done shaking hands with senior engineer, engineer in hazmat suit opens a dumpster fire box Claude tiptoes out |
+| 2026-12-07 | meme-agi-strawberry | meme (viral) | humor | AI CEO on stage giant robot on screen AGI almost here, small robot counting fingers at a strawberry smoke from head |
+| 2026-12-07 | meme-skip-permissions | meme (viral) | humor | removing the safety bar of a roller coaster for Claude, the coaster with Claude flying through the house smashing walls |
+| 2026-12-08 | meme-search-2020-2026 | meme (viral) | humor | googling at a desk in 2020, relaxing on a sofa with sunglasses while ChatGPT-head searches with a butler towel |
+| 2026-12-08 | meme-hf-delivery | meme (viral) | humor | sitting with a few parcels too many open models, Hugging Face-head delivery truck dumps a mountain of parcels |
+| 2026-12-08 | meme-glue-pizza | meme (viral) | humor | asking how to keep cheese on pizza, Gemini-head chef squeezing white glue on pizza chef kiss |
