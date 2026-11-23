@@ -15,7 +15,8 @@ Identity = mine. Never Charlie's name, photo or posts on a graphic.
 - **Known for:** Claude Code and Codex workflows; building GoPickStack and ApePublish solo with agents; testing AI tools (224+ tested); shipping systems, not concepts
 - **YouTube channel:** none
 - **Instagram handle:** @shadabdoai
-- **Website:** aifloxium.online
+- **Website:**
+<!-- Shadab, Nov 24: no website on any graphic (never aifloxium). Name + headshot only. -->
 - **LinkedIn:** none
 
 ## Lane — pick ONE
