@@ -1,0 +1,41 @@
+# The LinkedIn ship gate on GitHub's computers (Nov 21, ideas from Charlie's OS ship-guard).
+# Runs on every push that touches linkedin/posts/. For each changed folder dated 2026-11-22 or later:
+#   1. --verify: the committed .gate.json must match the files (an edit after the pass voids it)
+#   2. the full gate, online, so dead links are caught
+# A red run here = that post is NOT ready. GitHub emails Shadab. Missions must run the gate before they touch the board.
+name: li-gate
+on:
+  push:
+    branches: [main]
+    paths: ["linkedin/posts/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: the gate still sees what it should
+        run: node scripts/li-gate-selftest.mjs
+      - name: gate every changed LinkedIn folder
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -z "${BEFORE:-}" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then BEFORE=HEAD~1; fi
+          FAIL=0; N=0
+          for d in $(git diff --name-only "$BEFORE" HEAD -- linkedin/posts | cut -d/ -f1-3 | sort -u); do
+            [ -d "$d" ] || continue
+            b=$(basename "$d"); [[ "$b" > "2026-11-22" ]] || continue
+            N=$((N+1)); echo "::group::$d"
+            node scripts/li-gate.mjs "$d" --verify || { echo "::error::$d was edited after the gate passed, or never passed"; FAIL=1; }
+            node scripts/li-gate.mjs "$d" || { echo "::error::$d fails the gate"; FAIL=1; }
+            echo "::endgroup::"
+          done
+          echo "$N folder(s) gated"; exit $FAIL
