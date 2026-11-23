@@ -2,13 +2,14 @@
 # On every push that touches linkedin/posts/ or instagram/carousels/:
 #   1. the selftests: every check still catches what it should (LinkedIn gate, picture + carousel checks)
 #   2. each changed LinkedIn folder dated 2026-11-22+: --verify (an edit after the pass voids it) + the full online gate
+#      + Charlie's Premium Bar on Charlie-look posts dated 2026-11-25+
 #   3. each changed carousel folder dated 2026-11-23+: the carousel gate
 # A red run = that piece is NOT ready. GitHub emails Shadab. Missions must run the gates before they touch the board.
 name: li-gate
 on:
   push:
     branches: [main]
-    paths: ["linkedin/posts/**", "instagram/carousels/**", "scripts/li-gate*.mjs", "scripts/pic_*.py", "scripts/car_check.py"]
+    paths: ["linkedin/posts/**", "instagram/carousels/**", "scripts/li-gate*.mjs", "scripts/pic_*.py", "scripts/car_check.py", "scripts/charlie-score-gate.mjs"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -43,6 +44,7 @@ jobs:
             N=$((N+1)); echo "::group::$d"
             node scripts/li-gate.mjs "$d" --verify || { echo "::error::$d was edited after the gate passed, or never passed"; FAIL=1; }
             node scripts/li-gate.mjs "$d" || { echo "::error::$d fails the gate"; FAIL=1; }
+            node scripts/charlie-score-gate.mjs "$d" || { echo "::error::$d is a Charlie-look post without a passing Premium Bar score"; FAIL=1; }
             echo "::endgroup::"
           done
           for d in $(git diff --name-only "$BEFORE" HEAD -- instagram/carousels | cut -d/ -f1-3 | sort -u); do

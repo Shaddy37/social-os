@@ -7,13 +7,14 @@
 // Ship lock (Nov 21): a linkedin/posts/<folder> dated 2026-11-22 or later only goes on the board after
 //   npm run gate -- <folder> passed on these exact files. Any edit after the pass blocks it. No skip flag.
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
-import { verify, isStrict } from '../scripts/li-gate.mjs';
+import { verify, isStrict } from '../scripts/li-gate.mjs'; import { scoreGate } from '../scripts/charlie-score-gate.mjs';
 const dir = path.dirname(fileURLToPath(import.meta.url)); const BOARD = path.join(dir, 'board.json');
 const a = {}; const v = process.argv.slice(2); for (let i = 0; i < v.length; i += 2) a[v[i].replace(/^--/, '')] = v[i + 1];
 if (a.captions && fs.existsSync(path.join(a.captions, 'linkedin.txt')) && /linkedin[\\/]posts[\\/]/.test(path.resolve(a.captions)) && isStrict(a.captions)) {
   const g = verify(a.captions);
   if (!g.ok) { console.log('BLOCKED  ' + a.captions + ': ' + g.why + '\n  FIX  npm run gate -- ' + a.captions + '   (fix every FAIL, then add again)'); process.exit(1); }
-  console.log('gate OK  ' + g.why);
+  const sg = scoreGate(a.captions); if (!sg.ok) { console.log('BLOCKED  ' + a.captions + ': ' + sg.why + '\n  FIX  ' + sg.fix); process.exit(1); }
+  console.log('gate OK  ' + g.why + (sg.applies ? ' | ' + sg.why : ''));
 }
 // Carousel lock (Nov 22, Charlie's carousel-gate idea): a carousel dated 2026-11-23 or later goes on the board only after car_check passes.
 { const cdir = a.captions && path.resolve(a.captions).match(/instagram[\\/]carousels[\\/](\d{4}-\d{2}-\d{2})[^\\/]*/);
