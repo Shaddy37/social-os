@@ -1,0 +1,60 @@
+{
+ "built": "2026-11-23T04:37:12.888Z",
+ "n": 250,
+ "winners": 63,
+ "window": [
+  "2025-08-30",
+  "2026-11-04"
+ ],
+ "hook_chars": [
+  56,
+  98
+ ],
+ "words_per_line": [
+  9,
+  14
+ ],
+ "first_person_top3": 44,
+ "number_in_hook": 41,
+ "question_hook_winners": 0,
+ "question_hook_losers": 5,
+ "use": [
+  "claude",
+  "code",
+  "start",
+  "session",
+  "anthropic",
+  "skills",
+  "exactly",
+  "time",
+  "project",
+  "task",
+  "agentic",
+  "everything",
+  "claude.md",
+  "setup",
+  "context",
+  "full",
+  "starting",
+  "production",
+  "same",
+  "files"
+ ],
+ "never": [],
+ "openers_winners": [
+  "  (7)",
+  "Claude Code (6)",
+  "I just (5)",
+  "Most people (4)",
+  "Anthropic just (3)",
+  "Stop paying (2)"
+ ],
+ "openers_losers": [
+  " Just (3)",
+  "Most people (3)",
+  "You are (2)",
+  "Built an (2)",
+  "Person A (1)",
+  "The chatbot (1)"
+ ]
+}
