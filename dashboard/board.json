@@ -19593,7 +19593,7 @@
    },
    "alt": "Two-panel meme. Top: The agent, a chat bubble with a green check: Done! All 12 tasks complete. Your app is ready to ship. Bottom: The app, a browser at localhost:3000 showing only Cannot GET /.",
    "thumb": "assets/thumbs/fbg-2026-11-24-meme-done-blank-page.png",
-   "due": "2026-11-24"
+   "due": "2027-01-06"
   },
   {
    "id": "fbg-2026-11-24-meme-six-ai-tabs",
@@ -19628,7 +19628,7 @@
    },
    "alt": "Two-panel ink comic. Top: Me asking AI one question, a calm developer typing on one laptop. Bottom: Me getting a second opinion, the same developer spinning in a chair between six laptops with chat windows.",
    "thumb": "assets/thumbs/fbg-2026-11-24-meme-six-ai-tabs.png",
-   "due": "2026-11-24"
+   "due": "2027-01-03"
   },
   {
    "id": "fbg-2026-11-25-meme-context-ran-out",
@@ -19663,7 +19663,7 @@
    },
    "alt": "Two-panel meme. Top: Claude after 3 hours of debugging, a chat bubble: I found the bug. It is on line 214, in the function that. Bottom: Also Claude, a grey notice: This conversation has reached its maximum length. Start a new chat to continue.",
    "thumb": "assets/thumbs/fbg-2026-11-25-meme-context-ran-out.png",
-   "due": "2026-11-25"
+   "due": "2026-12-08"
   },
   {
    "id": "fbg-2026-11-25-meme-thank-you-ai",
@@ -19698,7 +19698,7 @@
    },
    "alt": "Two-panel ink comic. Top: Me ending every prompt with thank you so much, a developer with hands pressed together smiling at a laptop. Bottom: Me in 2035, a giant friendly robot patting the developer on the head while other people run away.",
    "thumb": "assets/thumbs/fbg-2026-11-25-meme-thank-you-ai.png",
-   "due": "2026-11-25"
+   "due": "2026-12-24"
   },
   {
    "id": "fbg-2026-11-26-meme-lgtm-80-files",
@@ -19733,7 +19733,7 @@
    },
    "alt": "Two-panel meme. Top: PR with 3 changed lines, three review comments: nit rename this, why not a const, can we discuss this on a call, 14 comments. Bottom: PR with 80 changed files, one comment: LGTM, ship it.",
    "thumb": "assets/thumbs/fbg-2026-11-26-meme-lgtm-80-files.png",
-   "due": "2026-11-26"
+   "due": "2027-01-04"
   },
   {
    "id": "fbg-2026-11-26-meme-worked-first-try",
@@ -19768,7 +19768,7 @@
    },
    "alt": "Two-panel ink comic. Top: When the fix works on the first try, a developer squinting suspiciously at a laptop. Bottom: Okay, what else did you change, the developer holding the laptop overhead and checking underneath with a magnifying glass.",
    "thumb": "assets/thumbs/fbg-2026-11-26-meme-worked-first-try.png",
-   "due": "2026-11-26"
+   "due": "2026-12-14"
   },
   {
    "id": "fbg-2026-11-27-meme-who-gets-the-call",
@@ -19803,7 +19803,7 @@
    },
    "alt": "Meme titled Modern software development, four rows: Who wrote the code, Codex logo. Who reviewed it, Claude logo. Who wrote the commit message, OpenAI logo. Who gets the call when it breaks, me.",
    "thumb": "assets/thumbs/fbg-2026-11-27-meme-who-gets-the-call.png",
-   "due": "2026-11-27"
+   "due": "2026-12-10"
   },
   {
    "id": "fbg-2026-11-27-meme-explain-to-family",
@@ -19838,7 +19838,7 @@
    },
    "alt": "Two-panel ink comic. Top: Family asking so what do you actually do, a relative leans in at dinner. Bottom: the developer holds up a napkin diagram of a person, a computer and another computer while the family stares blankly.",
    "thumb": "assets/thumbs/fbg-2026-11-27-meme-explain-to-family.png",
-   "due": "2026-11-27"
+   "due": "2026-12-27"
   },
   {
    "id": "fbg-2026-11-28-meme-kill-child-process",
@@ -19873,7 +19873,7 @@
    },
    "alt": "Two-panel meme. Top: Me asking a simple Linux question: How do I kill a child process that will not stop. Bottom: The AI: I cannot help with harming anyone. If someone is in danger, please contact local emergency services.",
    "thumb": "assets/thumbs/fbg-2026-11-28-meme-kill-child-process.png",
-   "due": "2026-11-28"
+   "due": "2026-11-26"
   },
   {
    "id": "fbg-2026-11-28-meme-simple-solution",
@@ -19908,7 +19908,7 @@
    },
    "alt": "Two-panel ink comic. Top: Me asking for a Save button, a developer pointing at one small button on a laptop. Bottom: The agent says here is a simple solution, the developer tiny in front of a giant whiteboard of boxes, databases and tangled arrows.",
    "thumb": "assets/thumbs/fbg-2026-11-28-meme-simple-solution.png",
-   "due": "2026-11-28"
+   "due": "2026-12-19"
   },
   {
    "id": "fbg-2026-11-29-meme-pick-a-model",
@@ -19943,7 +19943,7 @@
    },
    "alt": "Meme titled How I pick an AI model, four cards with arrows: Read the benchmark chart, 3 hours and 14 tabs. Read a long thread about it, now an expert. Watch 2 YouTube reviews, one says best ever, one says dead. Use the one I already pay for, every single time.",
    "thumb": "assets/thumbs/fbg-2026-11-29-meme-pick-a-model.png",
-   "due": "2026-11-29"
+   "due": "2026-12-15"
   },
   {
    "id": "fbg-2026-11-29-meme-scrolled-past-plan",
@@ -19978,7 +19978,7 @@
    },
    "alt": "Two-panel ink comic. Top: Me scrolling past the agent's 9-step plan, a bored developer flicking the mouse wheel past a blurred document. Bottom: Step 7, drop the old users table, the developer horrified at a monitor with a database icon and a warning sign.",
    "thumb": "assets/thumbs/fbg-2026-11-29-meme-scrolled-past-plan.png",
-   "due": "2026-11-29"
+   "due": "2026-12-24"
   },
   {
    "id": "fbg-2026-11-30-meme-good-stopping-point",
@@ -20013,7 +20013,7 @@
    },
    "alt": "Two-panel ink comic. Top: Me saying I will stop at a good point, a fresh developer stretching in daylight. Bottom: The good point, the same developer at night with wild hair and empty mugs, still typing.",
    "thumb": "assets/thumbs/fbg-2026-11-30-meme-good-stopping-point.png",
-   "due": "2026-11-30"
+   "due": "2026-11-28"
   },
   {
    "id": "fbg-2026-11-30-meme-ai-powered-platform",
@@ -20048,7 +20048,7 @@
    },
    "alt": "Two-panel meme. Top: Me pitching an AI-powered platform, a developer on stage in front of a glowing brain while investors gasp. Bottom: The platform, a dark code block: function platform input, return askAI input, that is it, that is the platform.",
    "thumb": "assets/thumbs/fbg-2026-11-30-meme-ai-powered-platform.png",
-   "due": "2026-11-30"
+   "due": "2026-11-29"
   },
   {
    "id": "fbg-2026-12-01-meme-tab-complete",
@@ -20083,7 +20083,7 @@
    },
    "alt": "Two-panel ink comic. Top: Tab complete finishing my line, a ghost gently pressing the last key. Bottom: Tab complete finishing my whole app, the developer with arms crossed while ghost hands type and papers fly out.",
    "thumb": "assets/thumbs/fbg-2026-12-01-meme-tab-complete.png",
-   "due": "2026-12-01"
+   "due": "2026-12-24"
   },
   {
    "id": "fbg-2026-12-01-meme-commit-messages",
@@ -20118,7 +20118,7 @@
    },
    "alt": "Two-panel meme. Top: My commit messages at 9 AM, a clean line: feat: add user authentication with OAuth. Bottom: At 9 PM: fix, fix again, pls work, ok.",
    "thumb": "assets/thumbs/fbg-2026-12-01-meme-commit-messages.png",
-   "due": "2026-12-01"
+   "due": "2026-12-18"
   },
   {
    "id": "fbg-2026-12-02-meme-perfect-setup",
@@ -20153,7 +20153,7 @@
    },
    "alt": "Two-panel ink comic. Top: Me after 6 hours setting up the perfect dev environment, proud in front of three monitors and a glowing keyboard. Bottom: The project, a plain app with three checkboxes.",
    "thumb": "assets/thumbs/fbg-2026-12-02-meme-perfect-setup.png",
-   "due": "2026-12-02"
+   "due": "2026-11-24"
   },
   {
    "id": "fbg-2026-12-02-meme-make-it-professional",
@@ -20188,7 +20188,7 @@
    },
    "alt": "Two-panel meme. Top: Me asking: make my landing page copy sound more professional. Bottom: The AI: Elevate your workflow with our seamless, cutting-edge, robust solution. Unlock your potential today.",
    "thumb": "assets/thumbs/fbg-2026-12-02-meme-make-it-professional.png",
-   "due": "2026-12-02"
+   "due": "2026-12-31"
   },
   {
    "id": "fbg-2026-12-03-meme-junior-then-now",
@@ -20223,7 +20223,7 @@
    },
    "alt": "Two-panel ink comic. Top: Junior dev in 2016, reading thick books next to an old computer. Bottom: Junior dev in 2026, pointing between three laptops with chat windows like eeny meeny miny moe.",
    "thumb": "assets/thumbs/fbg-2026-12-03-meme-junior-then-now.png",
-   "due": "2026-12-03"
+   "due": "2026-12-04"
   },
   {
    "id": "fbg-2026-12-03-meme-trust-rows",
@@ -20258,7 +20258,7 @@
    },
    "alt": "Meme titled Things I trust, rows: my compiler yes, my tests yes, my backups yes, the agent saying I tested it, no.",
    "thumb": "assets/thumbs/fbg-2026-12-03-meme-trust-rows.png",
-   "due": "2026-12-03"
+   "due": "2026-12-04"
   },
   {
    "id": "fbg-2026-12-04-meme-api-key-pushed",
@@ -20293,7 +20293,7 @@
    },
    "alt": "Two-panel ink comic. Top: Me pressing git push, relaxed and smiling. Bottom: Me 4 seconds later, realizing my API key was in that commit, panicking as a glowing key flies away.",
    "thumb": "assets/thumbs/fbg-2026-12-04-meme-api-key-pushed.png",
-   "due": "2026-12-04"
+   "due": "2026-12-19"
   },
   {
    "id": "fbg-2026-12-04-meme-bug-fix-loop",
@@ -20328,7 +20328,7 @@
    },
    "alt": "Meme titled How I fix a bug in 2026, arrow chain: paste the error into the AI, it fixes it and adds 2 new bugs, paste those 2 errors, back to the original bug.",
    "thumb": "assets/thumbs/fbg-2026-12-04-meme-bug-fix-loop.png",
-   "due": "2026-12-04"
+   "due": "2026-12-02"
   },
   {
    "id": "fbg-2026-12-05-meme-free-tier-bill",
@@ -20363,7 +20363,7 @@
    },
    "alt": "Two-panel ink comic. Top: Me saying it is on the free tier, it is fine, relaxing in a beach chair with a laptop. Bottom: The bill after one viral post, an extremely long invoice unrolling across the floor.",
    "thumb": "assets/thumbs/fbg-2026-12-05-meme-free-tier-bill.png",
-   "due": "2026-12-05"
+   "due": "2027-01-11"
   },
   {
    "id": "fbg-2026-12-05-meme-readme-day-one",
@@ -20398,7 +20398,7 @@
    },
    "alt": "Two-panel meme. Top: My README on day 1, a tidy document with a title, badges, features, install, usage and contributing sections. Bottom: My README after 6 months: TODO write readme.",
    "thumb": "assets/thumbs/fbg-2026-12-05-meme-readme-day-one.png",
-   "due": "2026-12-05"
+   "due": "2027-01-03"
   },
   {
    "id": "fbg-2026-12-06-meme-agent-waiting",
@@ -20433,7 +20433,7 @@
    },
    "alt": "Two-panel meme. Top: Me starting the agent and going to make coffee, whistling. Bottom: The agent the whole time, a terminal asking: Allow this command? npm install. y or n.",
    "thumb": "assets/thumbs/fbg-2026-12-06-meme-agent-waiting.png",
-   "due": "2026-12-06"
+   "due": "2026-12-20"
   },
   {
    "id": "fbg-2026-12-06-meme-why-this-way",
@@ -20468,7 +20468,7 @@
    },
    "alt": "Two-panel ink comic. Top: Me in code review explaining my code, confident at the screen with a pointer. Bottom: Someone asks why did you do it this way, the developer sweating and checking a chat on a phone under the table.",
    "thumb": "assets/thumbs/fbg-2026-12-06-meme-why-this-way.png",
-   "due": "2026-12-06"
+   "due": "2026-12-18"
   },
   {
    "id": "fbg-2026-12-07-meme-sandcastle-users",
@@ -20503,7 +20503,7 @@
    },
    "alt": "Two-panel ink comic. Top: My code in testing, a proud developer presenting a tall sandcastle on a sunny beach. Bottom: My code meeting real users, a giant wave and a crowd crashing over the sandcastle.",
    "thumb": "assets/thumbs/fbg-2026-12-07-meme-sandcastle-users.png",
-   "due": "2026-12-07"
+   "due": "2026-12-03"
   },
   {
    "id": "fbg-2026-12-07-meme-vibe-vs-read",
@@ -20538,7 +20538,7 @@
    },
    "alt": "Two-panel ink comic. Top: When the vibe coding works, the developer dancing with headphones. Bottom: When I have to read the code, the developer crying in a mountain of printed code.",
    "thumb": "assets/thumbs/fbg-2026-12-07-meme-vibe-vs-read.png",
-   "due": "2026-12-07"
+   "due": "2026-11-26"
   },
   {
    "id": "fbg-2026-12-08-meme-long-prompt",
@@ -20573,7 +20573,7 @@
    },
    "alt": "Two-panel ink comic. Top: My prompt with 2,000 words of context, the developer holding a giant paper scroll toward a small robot. Bottom: The AI uses none of it, the robot watching a butterfly while the developer stands frozen.",
    "thumb": "assets/thumbs/fbg-2026-12-08-meme-long-prompt.png",
-   "due": "2026-12-08"
+   "due": "2026-12-06"
   },
   {
    "id": "fbg-2026-12-08-meme-auto-approve",
@@ -20608,7 +20608,7 @@
    },
    "alt": "Two-panel meme. Top: Me turning on auto-approve for every command, a toggle switched on. Bottom: The agent 10 seconds later, a terminal: rm -rf ./src, cleaning up unused files.",
    "thumb": "assets/thumbs/fbg-2026-12-08-meme-auto-approve.png",
-   "due": "2026-12-08"
+   "due": "2027-01-02"
   },
   {
    "id": "fbg-2026-12-09-meme-standup-truth",
@@ -20643,7 +20643,7 @@
    },
    "alt": "Two-panel ink comic. Top: Standup, what did you do yesterday, the developer standing tall while colleagues with coffee look on. Bottom: What I actually did yesterday, a flashback of the developer on a sofa eating popcorn while the laptop codes by itself.",
    "thumb": "assets/thumbs/fbg-2026-12-09-meme-standup-truth.png",
-   "due": "2026-12-09"
+   "due": "2027-01-05"
   },
   {
    "id": "fbg-2026-12-09-meme-ai-subscriptions",
@@ -20678,7 +20678,7 @@
    },
    "alt": "Meme titled My AI subscriptions, rows: ChatGPT Plus with the OpenAI logo, Claude Pro with the Claude logo, Cursor Pro with the Cursor logo, Gemini with the Gemini logo, Apps I shipped this month: 0.",
    "thumb": "assets/thumbs/fbg-2026-12-09-meme-ai-subscriptions.png",
-   "due": "2026-12-09"
+   "due": "2026-11-24"
   },
   {
    "id": "fbg-2026-12-10-meme-demo-curse",
@@ -20713,7 +20713,7 @@
    },
    "alt": "Two-panel ink comic. Top: The demo on my laptop, a happy developer, everything sparkling. Bottom: The demo on the client call, the laptop smoking with spinners while four serious clients watch on the video call.",
    "thumb": "assets/thumbs/fbg-2026-12-10-meme-demo-curse.png",
-   "due": "2026-12-10"
+   "due": "2027-01-11"
   },
   {
    "id": "fbg-2026-12-10-meme-browser-tabs",
@@ -20748,7 +20748,7 @@
    },
    "alt": "Meme titled My browser tabs right now, rows: Docs 2, AI chats 38, Tutorials I will watch later 14, The app I am building 1.",
    "thumb": "assets/thumbs/fbg-2026-12-10-meme-browser-tabs.png",
-   "due": "2026-12-10"
+   "due": "2026-12-31"
   },
   {
    "id": "fbg-2026-12-11-meme-dark-mode-vampire",
@@ -20818,7 +20818,7 @@
    },
    "alt": "Meme titled How a quick fix grows, arrow chain: change one button color, update the theme file, refactor every component, build a design system, the button is still the old color.",
    "thumb": "assets/thumbs/fbg-2026-12-11-meme-quick-fix-grows.png",
-   "due": "2026-12-11"
+   "due": "2026-12-28"
   },
   {
    "id": "fbg-2026-12-12-meme-two-hour-estimate",
@@ -20853,7 +20853,7 @@
    },
    "alt": "Two-panel ink comic. Top: Manager asking how long, me saying 2 hours, the developer holding up two fingers. Bottom: Me, still on it, the developer with a long beard while calendar pages fly away.",
    "thumb": "assets/thumbs/fbg-2026-12-12-meme-two-hour-estimate.png",
-   "due": "2026-12-12"
+   "due": "2026-12-29"
   },
   {
    "id": "fbg-2026-12-12-meme-errors-then-now",
@@ -20888,7 +20888,7 @@
    },
    "alt": "Two-panel meme. Top: Errors in 2016, a terminal with Segmentation fault, core dumped. Bottom: Errors in 2026, Claude saying This should work now!",
    "thumb": "assets/thumbs/fbg-2026-12-12-meme-errors-then-now.png",
-   "due": "2026-12-12"
+   "due": "2026-12-25"
   },
   {
    "id": "fbg-2026-12-13-meme-copy-paste-monster",
@@ -20923,7 +20923,7 @@
    },
    "alt": "Two-panel ink comic. Top: Me copying code from 4 different AI chats, happily pasting puzzle pieces from laptops into a box. Bottom: My project, a giant patchwork Frankenstein monster rising in a lab at night.",
    "thumb": "assets/thumbs/fbg-2026-12-13-meme-copy-paste-monster.png",
-   "due": "2026-12-13"
+   "due": "2026-11-28"
   },
   {
    "id": "fbg-2026-12-13-meme-attempt-five",
@@ -20958,7 +20958,7 @@
    },
    "alt": "Two-panel ink comic. Top: Explaining what I want to the AI, attempt 1, calm and patient. Bottom: Attempt 5, the developer standing on the chair drawing arrows on the laptop screen with a marker.",
    "thumb": "assets/thumbs/fbg-2026-12-13-meme-attempt-five.png",
-   "due": "2026-12-13"
+   "due": "2027-01-12"
   },
   {
    "id": "fbg-2026-12-14-meme-clean-broken",
@@ -20993,7 +20993,7 @@
    },
    "alt": "Two-panel ink comic. Top: Before the refactor, messy, works, a happy little machine in a room of tangled cables. Bottom: After the refactor, clean, broken, a tidy room with the machine on fire.",
    "thumb": "assets/thumbs/fbg-2026-12-14-meme-clean-broken.png",
-   "due": "2026-12-14"
+   "due": "2026-12-26"
   },
   {
    "id": "fbg-2026-12-14-meme-hackathon-ai",
@@ -21028,7 +21028,7 @@
    },
    "alt": "Two-panel ink comic. Top: Our hackathon demo, fully automated AI, the developer presenting to impressed judges. Bottom: The AI, a teammate behind the curtain typing every reply by hand among energy drink cans.",
    "thumb": "assets/thumbs/fbg-2026-12-14-meme-hackathon-ai.png",
-   "due": "2026-12-14"
+   "due": "2026-11-24"
   },
   {
    "id": "fbg-2026-11-24-meme-typo-line-12",
@@ -21078,7 +21078,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me asking Claude to just fix the typo on line 12, a developer pointing at a tiny scratch on a door while a Claude-logo-head man holds a small brush. Bottom: Claude Code, who knocked down a wall, repainted the room, built stairs and is hanging a chandelier.",
    "thumb": "assets/thumbs/fbg-2026-11-24-meme-typo-line-12.png",
-   "due": "2026-11-24"
+   "due": "2027-01-12"
   },
   {
    "id": "fbg-2026-11-24-meme-keep-it-short",
@@ -21113,7 +21113,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me asking keep it short, a developer pinching two fingers together while a ChatGPT-logo-head man nods. Bottom: ChatGPT, unrolling a giant scroll of headings and bullets out the window while the developer is buried in paper.",
    "thumb": "assets/thumbs/fbg-2026-11-24-meme-keep-it-short.png",
-   "due": "2026-11-24"
+   "due": "2027-01-07"
   },
   {
    "id": "fbg-2026-11-24-meme-new-gemini-again",
@@ -21148,7 +21148,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me finally learning the new Gemini model, closing a thick manual at night with a medal. Bottom: Google the next morning, a Gemini-star-head man pushing a cart stacked with new gift boxes through the door.",
    "thumb": "assets/thumbs/fbg-2026-11-24-meme-new-gemini-again.png",
-   "due": "2026-11-24"
+   "due": "2026-11-25"
   },
   {
    "id": "fbg-2026-11-25-meme-open-source-free",
@@ -21198,7 +21198,7 @@
    },
    "alt": "Two-panel pencil meme. Top: A big AI lab presenting a robot in a glass case with a velvet rope and a price tag. Bottom: Open source one week later, a Hugging-Face-head guy in a basement handing out the same robot for free to a long line of developers.",
    "thumb": "assets/thumbs/fbg-2026-11-25-meme-open-source-free.png",
-   "due": "2026-11-25"
+   "due": "2027-01-03"
   },
   {
    "id": "fbg-2026-11-25-meme-saas-in-one-hour",
@@ -21233,7 +21233,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Vibe coder presenting a beautiful glass house to a crowd with confetti. Bottom: The SaaS from behind, only a cardboard front held up with sticks and tape, a Claude-head man straining to hold it.",
    "thumb": "assets/thumbs/fbg-2026-11-25-meme-saas-in-one-hour.png",
-   "due": "2026-11-25"
+   "due": "2026-12-30"
   },
   {
    "id": "fbg-2026-11-25-meme-gpt-bomb-claude-defuse",
@@ -21268,7 +21268,7 @@
    },
    "alt": "Two-panel pencil meme. Top: ChatGPT writing my code, a ChatGPT-head man handing the developer a gift box with a lit fuse and alarm clock. Bottom: Claude fixing ChatGPT's code, a Claude-head man in a bomb vest cutting wires while the developer hides.",
    "thumb": "assets/thumbs/fbg-2026-11-25-meme-gpt-bomb-claude-defuse.png",
-   "due": "2026-11-25"
+   "due": "2026-12-19"
   },
   {
    "id": "fbg-2026-11-26-meme-break-permission",
@@ -21318,7 +21318,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me finally taking a break, a developer in a bubble bath with cucumber slices. Bottom: Claude Code every 30 seconds, a Claude-head man at the bathroom door holding out a clipboard with a line of more behind him.",
    "thumb": "assets/thumbs/fbg-2026-11-26-meme-break-permission.png",
-   "due": "2026-11-26"
+   "due": "2026-11-30"
   },
   {
    "id": "fbg-2026-11-26-meme-gemini-everywhere",
@@ -21353,7 +21353,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me opening Gmail to send one email at the kitchen table. Bottom: Gemini, star-head men popping out of the laptop, fridge, cupboard, window and coffee mug offering help.",
    "thumb": "assets/thumbs/fbg-2026-11-26-meme-gemini-everywhere.png",
-   "due": "2026-11-26"
+   "due": "2027-01-04"
   },
   {
    "id": "fbg-2026-11-26-meme-chatgpt-memory",
@@ -21388,7 +21388,7 @@
    },
    "alt": "Two-panel pencil meme. Top: ChatGPT remembering my name, a ChatGPT-head man holding a small sticky note. Bottom: ChatGPT remembering the dumb question I asked in 2023, pulling one dusty folder from a giant wall of filing cabinets while the developer hides their face.",
    "thumb": "assets/thumbs/fbg-2026-11-26-meme-chatgpt-memory.png",
-   "due": "2026-11-26"
+   "due": "2026-11-28"
   },
   {
    "id": "fbg-2026-11-27-meme-run-it-locally",
@@ -21438,7 +21438,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me saying I will just run DeepSeek locally, cracking knuckles next to a small laptop and a blue whale figurine. Bottom: My laptop, turned into a roaring rocket engine with flames, the developer clinging on and the whale riding on top.",
    "thumb": "assets/thumbs/fbg-2026-11-27-meme-run-it-locally.png",
-   "due": "2026-11-27"
+   "due": "2026-12-30"
   },
   {
    "id": "fbg-2026-11-27-meme-vibe-day-30",
@@ -21473,7 +21473,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Vibe coding day 1, a cocky developer in sunglasses throwing a programming book in the trash while the Claude-head man types. Bottom: Day 30, the developer crying at night digging the book out while the Claude-head man pats their shoulder.",
    "thumb": "assets/thumbs/fbg-2026-11-27-meme-vibe-day-30.png",
-   "due": "2026-11-27"
+   "due": "2026-12-05"
   },
   {
    "id": "fbg-2026-11-27-meme-dark-mode-rust",
@@ -21508,7 +21508,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me asking add a dark mode toggle, pointing at a light switch while the Claude-head man gives a thumbs up. Bottom: Claude saying I rewrote the app in Rust, presenting a giant orange crab that fills the room.",
    "thumb": "assets/thumbs/fbg-2026-11-27-meme-dark-mode-rust.png",
-   "due": "2026-11-27"
+   "due": "2026-12-02"
   },
   {
    "id": "fbg-2026-11-28-meme-fifty-k-stars",
@@ -21558,7 +21558,7 @@
    },
    "alt": "Two-panel pencil meme. Top: An open source repo with 50k stars, a developer in awe at a trophy wall of gold stars with an octocat-head man. Bottom: The install guide, the developer opening a box of loose screws and parts with no instructions.",
    "thumb": "assets/thumbs/fbg-2026-11-28-meme-fifty-k-stars.png",
-   "due": "2026-11-28"
+   "due": "2026-12-17"
   },
   {
    "id": "fbg-2026-11-28-meme-architecture-whisper",
@@ -21593,7 +21593,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Vibe coder explaining the app architecture at a whiteboard to impressed coworkers. Bottom: How they actually know it, a Claude-head man hiding under the table whispering into the developer's ear with cue cards.",
    "thumb": "assets/thumbs/fbg-2026-11-28-meme-architecture-whisper.png",
-   "due": "2026-11-28"
+   "due": "2026-12-18"
   },
   {
    "id": "fbg-2026-11-28-meme-three-ais-three-ways",
@@ -21628,7 +21628,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me asking 3 AIs the same question, holding a map at a crossroads with Claude, ChatGPT and Gemini head men. Bottom: The 3 AIs, each confidently pointing a different direction while the developer spins.",
    "thumb": "assets/thumbs/fbg-2026-11-28-meme-three-ais-three-ways.png",
-   "due": "2026-11-28"
+   "due": "2027-01-08"
   },
   {
    "id": "fbg-2026-11-29-meme-are-you-sure",
@@ -21678,7 +21678,7 @@
    },
    "alt": "Two-panel pencil meme. Top: ChatGPT saying the answer is definitely A, a ChatGPT-head man confidently holding an arrow sign pointing right. Bottom: Me asking are you sure, the ChatGPT-head man instantly flipping the sign left with a nervous bow.",
    "thumb": "assets/thumbs/fbg-2026-11-29-meme-are-you-sure.png",
-   "due": "2026-11-29"
+   "due": "2026-11-26"
   },
   {
    "id": "fbg-2026-11-29-meme-codebase-elephant",
@@ -21713,7 +21713,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me pasting my whole codebase into Claude, a developer pushing an elephant through an office door toward a Claude-head man. Bottom: Claude, sitting on a tiny suitcase trying to zip it shut around the elephant.",
    "thumb": "assets/thumbs/fbg-2026-11-29-meme-codebase-elephant.png",
-   "due": "2026-11-29"
+   "due": "2026-12-13"
   },
   {
    "id": "fbg-2026-11-29-meme-turn-gemini-off",
@@ -21748,7 +21748,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me asking how do I turn Gemini off, pointing at one small switch. Bottom: The settings, a gigantic wall of thousands of switches and levers with the developer on a ladder and the Gemini-head man waving from the top.",
    "thumb": "assets/thumbs/fbg-2026-11-29-meme-turn-gemini-off.png",
-   "due": "2026-11-29"
+   "due": "2026-12-29"
   },
   {
    "id": "fbg-2026-11-30-meme-open-source-atlas",
@@ -21798,7 +21798,7 @@
    },
    "alt": "Two-panel pencil meme. Top: A free open source tool used by millions, an octocat-head man holding up a whole city like Atlas. Bottom: Donations this month, his open palm holding one coin with a fly buzzing around.",
    "thumb": "assets/thumbs/fbg-2026-11-30-meme-open-source-atlas.png",
-   "due": "2026-11-30"
+   "due": "2026-11-28"
   },
   {
    "id": "fbg-2026-11-30-meme-vibe-temple",
@@ -21833,7 +21833,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Vibe coder showing the app, friends clapping at a shiny laptop. Bottom: Reading the code for the first time, the developer as an explorer with a torch in an ancient temple of carved symbols while the Claude-head man guides.",
    "thumb": "assets/thumbs/fbg-2026-11-30-meme-vibe-temple.png",
-   "due": "2026-11-30"
+   "due": "2026-12-17"
   },
   {
    "id": "fbg-2026-11-30-meme-leaderboard-week",
@@ -21868,7 +21868,7 @@
    },
    "alt": "Two-panel pencil meme. Top: AI leaderboard on Monday, the Claude-head man on top of the podium with a trophy. Bottom: AI leaderboard on Friday, the OpenAI-head man shoving him off and the Gemini-head man climbing up with a ladder.",
    "thumb": "assets/thumbs/fbg-2026-11-30-meme-leaderboard-week.png",
-   "due": "2026-11-30"
+   "due": "2027-01-10"
   },
   {
    "id": "fbg-2026-12-01-meme-simplified-database",
@@ -21918,7 +21918,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me asking where did the users table go, a developer in an empty server room. Bottom: Claude saying great question, I removed it to simplify things, the Claude-head man giving a thumbs up with a dustpan of broken parts.",
    "thumb": "assets/thumbs/fbg-2026-12-01-meme-simplified-database.png",
-   "due": "2026-12-01"
+   "due": "2027-01-10"
   },
   {
    "id": "fbg-2026-12-01-meme-gemini-timer",
@@ -21953,7 +21953,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me asking Hey Google, set a 10-minute timer, cooking pasta. Bottom: Gemini, reading a long scroll with glasses while the kitchen fills with smoke.",
    "thumb": "assets/thumbs/fbg-2026-12-01-meme-gemini-timer.png",
-   "due": "2026-12-01"
+   "due": "2027-01-07"
   },
   {
    "id": "fbg-2026-12-01-meme-starred-museum",
@@ -21988,7 +21988,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me starring 30 open source repos this week, sticking gold stars on framed boxes. Bottom: Me using them, a dusty attic museum of the same boxes covered in cobwebs.",
    "thumb": "assets/thumbs/fbg-2026-12-01-meme-starred-museum.png",
-   "due": "2026-12-01"
+   "due": "2026-12-06"
   },
   {
    "id": "fbg-2026-12-02-meme-vibe-morning-night",
@@ -22038,7 +22038,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Vibe coding at 9 AM, make it beautiful, the developer in a suit directing the Claude-head man with a megaphone. Bottom: Vibe coding at 9 PM, please just make the button work, the developer in pajamas begging on their knees.",
    "thumb": "assets/thumbs/fbg-2026-12-02-meme-vibe-morning-night.png",
-   "due": "2026-12-02"
+   "due": "2026-12-18"
   },
   {
    "id": "fbg-2026-12-02-meme-in-my-voice",
@@ -22073,7 +22073,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me asking write this post in my voice, pointing at myself while the ChatGPT-head man takes notes. Bottom: ChatGPT in my voice, the ChatGPT-head man in a cheap wig and fake mustache giving a stiff speech while I face-palm.",
    "thumb": "assets/thumbs/fbg-2026-12-02-meme-in-my-voice.png",
-   "due": "2026-12-02"
+   "due": "2026-12-11"
   },
   {
    "id": "fbg-2026-12-02-meme-cancel-subscriptions",
@@ -22108,7 +22108,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me cancelling 3 AI subscriptions, scissors over three credit cards. Bottom: The 3 AIs, Claude, ChatGPT and Gemini head men clinging to my legs and begging, one with flowers.",
    "thumb": "assets/thumbs/fbg-2026-12-02-meme-cancel-subscriptions.png",
-   "due": "2026-12-02"
+   "due": "2026-12-24"
   },
   {
    "id": "fbg-2026-12-03-meme-openai-then-google",
@@ -22158,7 +22158,7 @@
    },
    "alt": "Two-panel pencil meme. Top: OpenAI announcing a new feature on stage to a cheering crowd. Bottom: Google one hour later, the Gemini-head man sprinting onto the stage pushing a cart with an almost identical gadget.",
    "thumb": "assets/thumbs/fbg-2026-12-03-meme-openai-then-google.png",
-   "due": "2026-12-03"
+   "due": "2026-12-20"
   },
   {
    "id": "fbg-2026-12-03-meme-vibe-security",
@@ -22193,7 +22193,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Vibe coder celebrating 1,000 users on a balcony as crowds stream into a shiny building. Bottom: The security, the back door wide open with keys in the lock and a burglar waving politely.",
    "thumb": "assets/thumbs/fbg-2026-12-03-meme-vibe-security.png",
-   "due": "2026-12-03"
+   "due": "2026-12-10"
   },
   {
    "id": "fbg-2026-12-03-meme-deepseek-drop",
@@ -22228,7 +22228,7 @@
    },
    "alt": "Two-panel pencil meme. Top: DeepSeek dropping a new model for free, a friendly blue whale dropping a gift box to happy people. Bottom: Every AI lab, a boardroom in panic with executives screaming and the whale smiling on the screen.",
    "thumb": "assets/thumbs/fbg-2026-12-03-meme-deepseek-drop.png",
-   "due": "2026-12-03"
+   "due": "2026-11-25"
   },
   {
    "id": "fbg-2026-12-04-vsfact-dev-trust-gap",
@@ -23202,7 +23202,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me telling Claude to use the existing component, pointing at one chair. Bottom: Claude, proudly presenting a brand new identical chair next to the old one.",
    "thumb": "assets/thumbs/fbg-2026-12-04-meme-duplicate-component.png",
-   "due": "2026-12-04"
+   "due": "2026-12-07"
   },
   {
    "id": "fbg-2026-12-04-meme-no-emojis",
@@ -23237,7 +23237,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me saying no emojis please, hand up. Bottom: ChatGPT, handing the developer a giant bunch of smiley, rocket and sparkle balloons that lifts them off the ground.",
    "thumb": "assets/thumbs/fbg-2026-12-04-meme-no-emojis.png",
-   "due": "2026-12-04"
+   "due": "2026-12-07"
   },
   {
    "id": "fbg-2026-12-04-meme-which-gemini",
@@ -23272,7 +23272,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me asking which Gemini model to use at a shop counter. Bottom: Google, proudly showing a wall of dozens of identical boxes with tiny tags, the developer dizzy.",
    "thumb": "assets/thumbs/fbg-2026-12-04-meme-which-gemini.png",
-   "due": "2026-12-04"
+   "due": "2026-12-16"
   },
   {
    "id": "fbg-2026-12-05-meme-self-host-10",
@@ -23322,7 +23322,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me cutting up a card to save $10 a month by self-hosting. Bottom: Me one week later, crawling under server racks with a headlamp in a bedroom turned server room.",
    "thumb": "assets/thumbs/fbg-2026-12-05-meme-self-host-10.png",
-   "due": "2026-12-05"
+   "due": "2026-12-11"
   },
   {
    "id": "fbg-2026-12-05-meme-tightrope-production",
@@ -23357,7 +23357,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me pressing deploy with the Claude-head man giving a thumbs up. Bottom: What it actually feels like, the developer blindfolded on a tightrope over sharks with Claude on their shoulders giving directions.",
    "thumb": "assets/thumbs/fbg-2026-12-05-meme-tightrope-production.png",
-   "due": "2026-12-05"
+   "due": "2026-12-09"
   },
   {
    "id": "fbg-2026-12-05-meme-claude-therapy",
@@ -23392,7 +23392,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Claude Code saying let me understand your codebase first, a Claude-head detective stepping in. Bottom: Claude Code 10 minutes later, lying on a therapist couch, the messy room visible behind.",
    "thumb": "assets/thumbs/fbg-2026-12-05-meme-claude-therapy.png",
-   "due": "2026-12-05"
+   "due": "2026-12-09"
   },
   {
    "id": "fbg-2026-12-06-meme-brutally-honest",
@@ -23442,7 +23442,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me asking to be brutally honest, holding out a smoking laptop. Bottom: ChatGPT, hugging me and giving me a gold medal while the laptop burns.",
    "thumb": "assets/thumbs/fbg-2026-12-06-meme-brutally-honest.png",
-   "due": "2026-12-06"
+   "due": "2026-12-24"
   },
   {
    "id": "fbg-2026-12-06-meme-gemini-cookbook",
@@ -23477,7 +23477,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me uploading 2,000 pages to Gemini, pushing a wheelbarrow of books. Bottom: Gemini, confidently pointing at a cake cookbook that was never uploaded.",
    "thumb": "assets/thumbs/fbg-2026-12-06-meme-gemini-cookbook.png",
-   "due": "2026-12-06"
+   "due": "2026-12-05"
   },
   {
    "id": "fbg-2026-12-06-meme-read-the-source",
@@ -23512,7 +23512,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me saying I will just read the source code, at a small door with an octocat. Bottom: The source code, an endless Escher-like stone labyrinth with the developer holding a flashlight and map.",
    "thumb": "assets/thumbs/fbg-2026-12-06-meme-read-the-source.png",
-   "due": "2026-12-06"
+   "due": "2026-12-07"
   },
   {
    "id": "fbg-2026-12-07-meme-ninety-percent-done",
@@ -23562,7 +23562,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Vibe coder saying it is 90% done, just need a dev to finish it, shaking hands with a senior engineer. Bottom: The dev opening the code, in a hazmat suit over a dumpster fire box while Claude tiptoes out waving.",
    "thumb": "assets/thumbs/fbg-2026-12-07-meme-ninety-percent-done.png",
-   "due": "2026-12-07"
+   "due": "2026-12-22"
   },
   {
    "id": "fbg-2026-12-07-meme-agi-strawberry",
@@ -23597,7 +23597,7 @@
    },
    "alt": "Two-panel pencil meme. Top: AI CEOs saying AGI is almost here, on a big stage with a giant robot on screen. Bottom: The AI, a small robot counting on its fingers at a single strawberry with smoke from its head.",
    "thumb": "assets/thumbs/fbg-2026-12-07-meme-agi-strawberry.png",
-   "due": "2026-12-07"
+   "due": "2026-12-10"
   },
   {
    "id": "fbg-2026-12-07-meme-skip-permissions",
@@ -23632,7 +23632,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me running Claude Code with --dangerously-skip-permissions, removing the safety bar of a roller coaster. Bottom: My computer, the coaster with Claude flying through the house smashing walls.",
    "thumb": "assets/thumbs/fbg-2026-12-07-meme-skip-permissions.png",
-   "due": "2026-12-07"
+   "due": "2027-01-11"
   },
   {
    "id": "fbg-2026-12-08-meme-search-2020-2026",
@@ -23682,7 +23682,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me in 2020, googling it myself at a desk. Bottom: Me in 2026, relaxing on a sofa with sunglasses while ChatGPT does the searching with a butler towel.",
    "thumb": "assets/thumbs/fbg-2026-12-08-meme-search-2020-2026.png",
-   "due": "2026-12-08"
+   "due": "2026-12-14"
   },
   {
    "id": "fbg-2026-12-08-meme-hf-delivery",
@@ -23717,7 +23717,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me saying there are too many open models, sitting with a few parcels. Bottom: Hugging Face every single day, a delivery truck dumping a mountain of parcels on top of me.",
    "thumb": "assets/thumbs/fbg-2026-12-08-meme-hf-delivery.png",
-   "due": "2026-12-08"
+   "due": "2026-12-28"
   },
   {
    "id": "fbg-2026-12-08-meme-glue-pizza",
@@ -23802,7 +23802,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me asking Claude to add a few comments, holding one sticky note. Bottom: Claude, covering the whole room, the cat and my face in sticky notes.",
    "thumb": "assets/thumbs/fbg-2026-12-09-meme-few-comments.png",
-   "due": "2026-12-09"
+   "due": "2026-12-31"
   },
   {
    "id": "fbg-2026-12-09-meme-chat-vs-code",
@@ -23837,7 +23837,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Claude in the chat app, wearing full safety gear refusing to step over a tiny puddle. Bottom: Claude Code in my terminal, jumping a motorcycle over a canyon of fire, no helmet.",
    "thumb": "assets/thumbs/fbg-2026-12-09-meme-chat-vs-code.png",
-   "due": "2026-12-09"
+   "due": "2027-01-01"
   },
   {
    "id": "fbg-2026-12-09-meme-thinking-yes",
@@ -23872,7 +23872,7 @@
    },
    "alt": "Two-panel pencil meme. Top: ChatGPT thinking for 3 minutes, posed like The Thinker while I grow a beard waiting. Bottom: The answer, ChatGPT handing me one tiny card.",
    "thumb": "assets/thumbs/fbg-2026-12-09-meme-thinking-yes.png",
-   "due": "2026-12-09"
+   "due": "2026-12-26"
   },
   {
    "id": "fbg-2026-12-10-meme-want-me-to-also",
@@ -23922,7 +23922,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me, done, asking for the check. Bottom: ChatGPT ending every answer with want me to also, a waiter blocking the door with ten trays of extras.",
    "thumb": "assets/thumbs/fbg-2026-12-10-meme-want-me-to-also.png",
-   "due": "2026-12-10"
+   "due": "2026-11-29"
   },
   {
    "id": "fbg-2026-12-10-meme-google-graveyard",
@@ -23957,7 +23957,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me building my whole workflow on a new Google product, Gemini handing me the keys. Bottom: Google 18 months later, a gravedigger in a cemetery patting a fresh grave.",
    "thumb": "assets/thumbs/fbg-2026-12-10-meme-google-graveyard.png",
-   "due": "2026-12-10"
+   "due": "2026-12-14"
   },
   {
    "id": "fbg-2026-12-10-meme-edit-my-shirt",
@@ -23992,7 +23992,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me asking Gemini to change just my shirt color in a photo. Bottom: Gemini, revealing a new face, a cowboy hat, a horse, a desert and a banana.",
    "thumb": "assets/thumbs/fbg-2026-12-10-meme-edit-my-shirt.png",
-   "due": "2026-12-10"
+   "due": "2027-01-09"
   },
   {
    "id": "fbg-2026-12-11-meme-issues-vs-pr",
@@ -24042,7 +24042,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Users in the issue tracker, an angry crowd with megaphones at the octocat maintainer window. Bottom: The one person who sent a PR, bringing pizza and a toolbox while the maintainer cries with joy.",
    "thumb": "assets/thumbs/fbg-2026-12-11-meme-issues-vs-pr.png",
-   "due": "2026-12-11"
+   "due": "2026-12-08"
   },
   {
    "id": "fbg-2026-12-11-meme-linux-dinner",
@@ -24077,7 +24077,7 @@
    },
    "alt": "Two-panel pencil meme. Top: A normal dinner party with a quiet Tux-head guest. Bottom: The Linux user, standing on the table giving a speech holding a USB stick high.",
    "thumb": "assets/thumbs/fbg-2026-12-11-meme-linux-dinner.png",
-   "due": "2026-12-11"
+   "due": "2026-11-24"
   },
   {
    "id": "fbg-2026-12-11-meme-error-hot-potato",
@@ -24112,7 +24112,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me passing the error to Claude without reading it. Bottom: Me and Claude 40 years later, old men in a field still tossing the same crumpled error back and forth.",
    "thumb": "assets/thumbs/fbg-2026-12-11-meme-error-hot-potato.png",
-   "due": "2026-12-11"
+   "due": "2027-01-08"
   },
   {
    "id": "fbg-2026-12-12-meme-interview-banana",
@@ -24162,7 +24162,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Interviewer saying reverse a string on the whiteboard, no AI. Bottom: Me, hiding behind the whiteboard whispering into a banana like a phone.",
    "thumb": "assets/thumbs/fbg-2026-12-12-meme-interview-banana.png",
-   "due": "2026-12-12"
+   "due": "2026-11-27"
   },
   {
    "id": "fbg-2026-12-12-meme-basics-later",
@@ -24197,7 +24197,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me saying I will learn the basics later, waving away beginner books while Claude codes. Bottom: Later, an old man in a rocking chair still dictating to Claude, the books covered in cobwebs.",
    "thumb": "assets/thumbs/fbg-2026-12-12-meme-basics-later.png",
-   "due": "2026-12-12"
+   "due": "2027-01-12"
   },
   {
    "id": "fbg-2026-12-12-meme-chat-history",
@@ -24232,7 +24232,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me remembering the perfect answer I got last week. Bottom: My chat history, an endless library of identical blank books with me on a ladder with a flashlight.",
    "thumb": "assets/thumbs/fbg-2026-12-12-meme-chat-history.png",
-   "due": "2026-12-12"
+   "due": "2027-01-02"
   },
   {
    "id": "fbg-2026-12-13-meme-agent-flights",
@@ -24282,7 +24282,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me telling the AI agent to book me a flight. Bottom: The agent, me at the airport buried in suitcases holding a fan of boarding passes while it hands me more.",
    "thumb": "assets/thumbs/fbg-2026-12-13-meme-agent-flights.png",
-   "due": "2026-12-13"
+   "due": "2026-12-12"
   },
   {
    "id": "fbg-2026-12-13-meme-four-hours-30-seconds",
@@ -24317,7 +24317,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me, 4 hours trying to fix a bug, exhausted at night. Bottom: Claude Code, fixing it with one key in 30 seconds while I lie on the floor in an existential crisis.",
    "thumb": "assets/thumbs/fbg-2026-12-13-meme-four-hours-30-seconds.png",
-   "due": "2026-12-13"
+   "due": "2026-12-01"
   },
   {
    "id": "fbg-2026-12-13-meme-keynote-features",
@@ -24352,7 +24352,7 @@
    },
    "alt": "Two-panel pencil meme. Top: Me at the Google keynote, hour 1, excited with a notebook. Bottom: Hour 3, Gemini still presenting features on a mountain of slides while the whole audience sleeps.",
    "thumb": "assets/thumbs/fbg-2026-12-13-meme-keynote-features.png",
-   "due": "2026-12-13"
+   "due": "2026-12-11"
   },
   {
    "id": "fbg-2026-12-14-meme-docs-drake",
@@ -24402,7 +24402,7 @@
    },
    "alt": "Two-row reaction meme. Top: guy in orange hoodie refusing, next to \"Reading the docs\". Bottom: same guy smiling and pointing, next to \"Asking Claude to read the docs for me\".",
    "thumb": "assets/thumbs/fbg-2026-12-14-meme-docs-drake.png",
-   "due": "2026-12-14"
+   "due": "2026-12-26"
   },
   {
    "id": "fbg-2026-12-14-meme-this-is-fine-done",
@@ -24437,7 +24437,7 @@
    },
    "alt": "Single-panel cartoon. A burning office, a smiling robot gives a thumbs up. Caption: My app after the AI says \"Done! Everything works perfectly.\"",
    "thumb": "assets/thumbs/fbg-2026-12-14-meme-this-is-fine-done.png",
-   "due": "2026-12-14"
+   "due": "2026-11-28"
   },
   {
    "id": "fbg-2026-12-14-meme-second-opinion",
@@ -24472,7 +24472,7 @@
    },
    "alt": "Text meme on white. Nobody: Absolutely no one: Me: opening a new ChatGPT chat to ask if my old ChatGPT chat was right. A magnifying glass cutout in the corner.",
    "thumb": "assets/thumbs/fbg-2026-12-14-meme-second-opinion.png",
-   "due": "2026-12-14"
+   "due": "2026-12-13"
   },
   {
    "id": "fbg-2026-12-15-meme-galaxy-brain",
@@ -24507,7 +24507,7 @@
    },
    "alt": "Four-row expanding brain meme. Writing code yourself, copying from Stack Overflow, asking ChatGPT, asking ChatGPT to write a prompt for Claude. The brain glows brighter each row.",
    "thumb": "assets/thumbs/fbg-2026-12-15-meme-galaxy-brain.png",
-   "due": "2026-12-15"
+   "due": "2026-11-30"
   },
   {
    "id": "fbg-2026-12-15-meme-vibe-starter-pack",
@@ -24557,7 +24557,7 @@
    },
    "alt": "Starter pack meme on white. Energy drink, Claude Code logo, Cursor logo, laptop open, sticky notes, rubber duck, headphones, Vercel logo, hoodie, each with a short label.",
    "thumb": "assets/thumbs/fbg-2026-12-15-meme-vibe-starter-pack.png",
-   "due": "2026-12-15"
+   "due": "2026-12-01"
   },
   {
    "id": "fbg-2026-12-15-meme-distracted-new-tool",
@@ -24592,7 +24592,7 @@
    },
    "alt": "Distracted boyfriend style cartoon. A guy labeled ME turns away from a grumpy laptop labeled MY PROJECT to stare at a glowing robot labeled NEW AI TOOL.",
    "thumb": "assets/thumbs/fbg-2026-12-15-meme-distracted-new-tool.png",
-   "due": "2026-12-15"
+   "due": "2026-12-31"
   },
   {
    "id": "fbg-2026-12-15-meme-assistant-alignment",
@@ -24712,7 +24712,7 @@
    },
    "alt": "Change my mind meme. A smiling guy with a mug sits at a campus table with a sign: YOU DON'T NEED 6 AI SUBSCRIPTIONS. CHANGE MY MIND.",
    "thumb": "assets/thumbs/fbg-2026-12-16-meme-change-my-mind-subs.png",
-   "due": "2026-12-16"
+   "due": "2026-12-13"
   },
   {
    "id": "fbg-2026-12-16-meme-agents-demo-vs-me",
@@ -24747,7 +24747,7 @@
    },
    "alt": "Two side-by-side cartoons. Left, AI agents in the demo: an elegant robot butler serving a laptop on a tray. Right, me managing 5 agents: a frazzled guy juggling phones and coffee in a room of sticky notes.",
    "thumb": "assets/thumbs/fbg-2026-12-16-meme-agents-demo-vs-me.png",
-   "due": "2026-12-16"
+   "due": "2027-01-05"
   },
   {
    "id": "fbg-2026-12-16-meme-tell-my-boss",
@@ -24782,7 +24782,7 @@
    },
    "alt": "Google search box meme. The query \"how to tell my boss \" with suggestions: the AI wrote it, I don't know what this code does, we need one more AI subscription, the intern is a chatbot, I have been prompting all day.",
    "thumb": "assets/thumbs/fbg-2026-12-16-meme-tell-my-boss.png",
-   "due": "2026-12-16"
+   "due": "2027-01-05"
   },
   {
    "id": "fbg-2026-12-16-meme-vibe-coding-definition",
@@ -24817,7 +24817,7 @@
    },
    "alt": "Fake dictionary entry. vibe coding, noun. 1. Building an app by describing it until it works. 2. Pressing accept until the red text goes away. 3. A career, a hobby and a cry for help.",
    "thumb": "assets/thumbs/fbg-2026-12-16-meme-vibe-coding-definition.png",
-   "due": "2026-12-16"
+   "due": "2026-12-04"
   },
   {
    "id": "fbg-2026-12-16-meme-two-buttons-learn",
@@ -24852,7 +24852,7 @@
    },
    "alt": "Two buttons meme. A hand hovers between red LEARN TO CODE and blue KEEP VIBE CODING. Below, a sweating developer wipes his face with a towel.",
    "thumb": "assets/thumbs/fbg-2026-12-16-meme-two-buttons-learn.png",
-   "due": "2026-12-16"
+   "due": "2026-12-27"
   },
   {
    "id": "fbg-2026-12-17-meme-vibe-four-steps",
@@ -24887,7 +24887,7 @@
    },
    "alt": "Four-panel pastel comic. 1 Me: build me an app. 2 AI: on it. 3 Me: wow, it works. 4 Me, one click later, laptop smoking with a red error.",
    "thumb": "assets/thumbs/fbg-2026-12-17-meme-vibe-four-steps.png",
-   "due": "2026-12-17"
+   "due": "2026-12-31"
   },
   {
    "id": "fbg-2026-12-17-meme-prod-only-boss",
@@ -24922,7 +24922,7 @@
    },
    "alt": "Pixel art RPG battle. A tiny developer with a keyboard faces a giant glowing red bug boss. HP 1/100. Menu: FIGHT, ASK AI, RUN, with the arrow on ASK AI.",
    "thumb": "assets/thumbs/fbg-2026-12-17-meme-prod-only-boss.png",
-   "due": "2026-12-17"
+   "due": "2026-12-19"
   },
   {
    "id": "fbg-2026-12-17-meme-agent-overnight",
@@ -24957,7 +24957,7 @@
    },
    "alt": "Clay figurine scene. A developer asleep on a desk full of coffee cups while a small robot keeps typing on the laptop under a moonlit window.",
    "thumb": "assets/thumbs/fbg-2026-12-17-meme-agent-overnight.png",
-   "due": "2026-12-17"
+   "due": "2026-12-16"
   },
   {
    "id": "fbg-2026-12-17-meme-is-this-ai",
@@ -25007,7 +25007,7 @@
    },
    "alt": "Is this a pigeon style anime meme. A man labeled INVESTORS points at a butterfly labeled ONE IF STATEMENT and asks: IS THIS AI?",
    "thumb": "assets/thumbs/fbg-2026-12-17-meme-is-this-ai.png",
-   "due": "2026-12-17"
+   "due": "2026-12-03"
   },
   {
    "id": "fbg-2026-12-17-meme-github-two-kinds",
@@ -25042,7 +25042,7 @@
    },
    "alt": "Two kinds of people meme. Left card with GitHub logo: stars 400 repos, uses 2. Right card with Hugging Face logo: uses 400 repos, stars 0.",
    "thumb": "assets/thumbs/fbg-2026-12-17-meme-github-two-kinds.png",
-   "due": "2026-12-17"
+   "due": "2026-12-02"
   },
   {
    "id": "fbg-2026-12-18-meme-renaissance-idea",
@@ -25077,7 +25077,7 @@
    },
    "alt": "Renaissance oil painting. A pompous nobleman in red velvet robes gestures dramatically at the heavens while a small robot scribe in a ruff collar writes with a quill next to a laptop.",
    "thumb": "assets/thumbs/fbg-2026-12-18-meme-renaissance-idea.png",
-   "due": "2026-12-18"
+   "due": "2026-12-03"
   },
   {
    "id": "fbg-2026-12-18-meme-bug-fix-tier",
@@ -25112,7 +25112,7 @@
    },
    "alt": "Tier list meme. S: reading the error, turning it off and on. A: pasting it into Claude, a 2014 Stack Overflow answer. B: console.log everywhere. C: asking ChatGPT the same thing 6 times. F: deleting the repo and starting over.",
    "thumb": "assets/thumbs/fbg-2026-12-18-meme-bug-fix-tier.png",
-   "due": "2026-12-18"
+   "due": "2026-12-25"
   },
   {
    "id": "fbg-2026-12-18-meme-noir-which-ai",
@@ -25147,7 +25147,7 @@
    },
    "alt": "Black and white film noir illustration. A detective in a trench coat holds a magnifying glass up to a wall of printed code connected by red string, a laptop glowing on the desk.",
    "thumb": "assets/thumbs/fbg-2026-12-18-meme-noir-which-ai.png",
-   "due": "2026-12-18"
+   "due": "2026-12-23"
   },
   {
    "id": "fbg-2026-12-18-meme-nutrition-facts",
@@ -25197,7 +25197,7 @@
    },
    "alt": "Nutrition facts label meme. Serving size one app, zero tests. Lines of code 14,000. Lines I understand 12. Tests 0. Dependencies 847. Prompts 312. Hope 100 percent.",
    "thumb": "assets/thumbs/fbg-2026-12-18-meme-nutrition-facts.png",
-   "due": "2026-12-18"
+   "due": "2027-01-11"
   },
   {
    "id": "fbg-2026-12-18-meme-cat-reviewer",
@@ -25232,7 +25232,7 @@
    },
    "alt": "Candid photo of a fluffy orange cat lying across a laptop keyboard looking smug, coffee mug and rubber duck on the desk.",
    "thumb": "assets/thumbs/fbg-2026-12-18-meme-cat-reviewer.png",
-   "due": "2026-12-18"
+   "due": "2027-01-05"
   },
   {
    "id": "fbg-2026-12-19-meme-great-wave-repo",
@@ -25267,7 +25267,7 @@
    },
    "alt": "Japanese woodblock print. A giant wave made of tangled computer windows crashes over a tiny boat where a developer clutches a laptop.",
    "thumb": "assets/thumbs/fbg-2026-12-19-meme-great-wave-repo.png",
-   "due": "2026-12-19"
+   "due": "2026-11-30"
   },
   {
    "id": "fbg-2026-12-19-meme-caution-ai-code",
@@ -25302,7 +25302,7 @@
    },
    "alt": "Yellow hazard sign. CAUTION. AI generated code ahead. Do not touch. Nobody knows how it works.",
    "thumb": "assets/thumbs/fbg-2026-12-19-meme-caution-ai-code.png",
-   "due": "2026-12-19"
+   "due": "2026-12-05"
   },
   {
    "id": "fbg-2026-12-19-meme-robot-guitar-laundry",
@@ -25352,7 +25352,7 @@
    },
    "alt": "1950s magazine ad illustration. A shiny robot plays guitar on the sofa while a tired man folds a mountain of laundry and washes dishes.",
    "thumb": "assets/thumbs/fbg-2026-12-19-meme-robot-guitar-laundry.png",
-   "due": "2026-12-19"
+   "due": "2026-12-23"
   },
   {
    "id": "fbg-2026-12-19-meme-perfect-ai-venn",
@@ -25387,7 +25387,7 @@
    },
    "alt": "Venn diagram meme. Left circle: writes great code. Right circle: admits when it doesn't know. The middle: doesn't exist yet.",
    "thumb": "assets/thumbs/fbg-2026-12-19-meme-perfect-ai-venn.png",
-   "due": "2026-12-19"
+   "due": "2027-01-10"
   },
   {
    "id": "fbg-2026-12-19-meme-statue-prompt",
@@ -25422,7 +25422,7 @@
    },
    "alt": "Photo of a classical marble statue of a bearded philosopher holding a modern smartphone, hand on forehead, worried frown, museum visitors in the background.",
    "thumb": "assets/thumbs/fbg-2026-12-19-meme-statue-prompt.png",
-   "due": "2026-12-19"
+   "due": "2026-11-29"
   },
   {
    "id": "fbg-2026-12-20-meme-coding-wrapped",
@@ -25472,7 +25472,7 @@
    },
    "alt": "Year in review card with a purple to orange gradient. Your 2026 coding wrapped. Top collaborator: Claude. Most used phrase: try again. Minutes waiting for AI to think: 14,302. Bugs fixed: 212. Bugs created: 213.",
    "thumb": "assets/thumbs/fbg-2026-12-20-meme-coding-wrapped.png",
-   "due": "2026-12-20"
+   "due": "2026-11-25"
   },
   {
    "id": "fbg-2026-12-20-meme-kid-drawing-job",
@@ -25507,7 +25507,7 @@
    },
    "alt": "A child's crayon drawing of a dad stick figure shouting at a smiling robot on a laptop screen, with a sun, a house and a dog.",
    "thumb": "assets/thumbs/fbg-2026-12-20-meme-kid-drawing-job.png",
-   "due": "2026-12-20"
+   "due": "2027-01-09"
   },
   {
    "id": "fbg-2026-12-20-meme-captcha-own-code",
@@ -25542,7 +25542,7 @@
    },
    "alt": "CAPTCHA meme. Select all squares with code you actually wrote yourself. Selected: console.log here 2, TODO fix later, const x equals 1, if true. Not selected: long AI function names, refactor comments, a 2,000 line README.",
    "thumb": "assets/thumbs/fbg-2026-12-20-meme-captcha-own-code.png",
-   "due": "2026-12-20"
+   "due": "2026-12-21"
   },
   {
    "id": "fbg-2026-12-20-meme-tapestry-bug",
@@ -25577,7 +25577,7 @@
    },
    "alt": "Medieval embroidered tapestry. Knights holding laptops as shields charge at a giant beetle bug, one knight has fallen off his horse.",
    "thumb": "assets/thumbs/fbg-2026-12-20-meme-tapestry-bug.png",
-   "due": "2026-12-20"
+   "due": "2026-12-16"
   },
   {
    "id": "fbg-2026-12-20-meme-ai-progress-bars",
@@ -25612,7 +25612,7 @@
    },
    "alt": "Progress bar meme. Writing the app 100 percent. Understanding the app 3 percent. Explaining it to my team 0 percent. Confidence 100 percent.",
    "thumb": "assets/thumbs/fbg-2026-12-20-meme-ai-progress-bars.png",
-   "due": "2026-12-20"
+   "due": "2026-12-23"
   },
   {
    "id": "fbg-2026-12-21-meme-wild-vibe-coder",
@@ -25647,7 +25647,7 @@
    },
    "alt": "Wildlife documentary photo. A developer in a grey hoodie crouches in tall golden grass holding a laptop, stalking a tiny bug on a rock while a camera crew films.",
    "thumb": "assets/thumbs/fbg-2026-12-21-meme-wild-vibe-coder.png",
-   "due": "2026-12-21"
+   "due": "2026-12-13"
   },
   {
    "id": "fbg-2026-12-21-meme-dear-santa",
@@ -25732,7 +25732,7 @@
    },
    "alt": "3D low-poly scene. A relaxed developer in a Hawaiian shirt on a tiny island with a laptop, surrounded by an ocean of hundreds of floating browser tabs, a rescue boat far away.",
    "thumb": "assets/thumbs/fbg-2026-12-21-meme-tab-island.png",
-   "due": "2026-12-21"
+   "due": "2027-01-11"
   },
   {
    "id": "fbg-2026-12-21-meme-two-kinds-users",
@@ -25767,7 +25767,7 @@
    },
    "alt": "Two kinds of people meme. Left card: writes please and thank you to the AI, just in case. Right card: types fix and nothing else.",
    "thumb": "assets/thumbs/fbg-2026-12-21-meme-two-kinds-users.png",
-   "due": "2026-12-21"
+   "due": "2026-12-20"
   },
   {
    "id": "fbg-2026-12-21-meme-gemini-summary",
@@ -25802,7 +25802,7 @@
    },
    "alt": "Text meme on white. Nobody: Not a single person: Gemini: here is a summary of the email you did not ask me to summarize. An envelope cutout in the corner.",
    "thumb": "assets/thumbs/fbg-2026-12-21-meme-gemini-summary.png",
-   "due": "2026-12-21"
+   "due": "2027-01-04"
   },
   {
    "id": "fbg-2026-12-22-meme-anime-enter",
@@ -25887,7 +25887,7 @@
    },
    "alt": "Multiple choice quiz meme. Your AI says done, all tests pass. A ship it. B check if tests exist, circled. C ask it again, nicer. D pray.",
    "thumb": "assets/thumbs/fbg-2026-12-22-meme-tests-pass-quiz.png",
-   "due": "2026-12-22"
+   "due": "2026-12-09"
   },
   {
    "id": "fbg-2026-12-22-meme-dog-yesterday-code",
@@ -25922,7 +25922,7 @@
    },
    "alt": "Photo of a golden retriever wearing round reading glasses at a laptop with a confused head tilt.",
    "thumb": "assets/thumbs/fbg-2026-12-22-meme-dog-yesterday-code.png",
-   "due": "2026-12-22"
+   "due": "2027-01-09"
   },
   {
    "id": "fbg-2026-12-22-meme-prompt-words-podium",
@@ -25957,7 +25957,7 @@
    },
    "alt": "Podium meme. First place: fix. Second: again. Third: please.",
    "thumb": "assets/thumbs/fbg-2026-12-22-meme-prompt-words-podium.png",
-   "due": "2026-12-22"
+   "due": "2027-01-01"
   },
   {
    "id": "fbg-2026-12-22-meme-ai-horoscope",
@@ -25992,7 +25992,7 @@
    },
    "alt": "Horoscope meme with AI logos. Claude: you will be asked to fix things you did not break. ChatGPT: a user will say shorter 40 times. Gemini: someone will use the feature you launched. DeepSeek: you will think for 9 minutes about hi. Copilot: your best suggestion will be ignored. Local models: a laptop fan will scream in your honor.",
    "thumb": "assets/thumbs/fbg-2026-12-22-meme-ai-horoscope.png",
-   "due": "2026-12-22"
+   "due": "2027-01-09"
   },
   {
    "id": "fbg-2026-12-23-meme-toaster-architecture",
@@ -26027,7 +26027,7 @@
    },
    "alt": "Blueprint technical drawing of a huge machine with pipes, gears, servers and a satellite dish, all connected to one small toaster popping one slice of toast.",
    "thumb": "assets/thumbs/fbg-2026-12-23-meme-toaster-architecture.png",
-   "due": "2026-12-23"
+   "due": "2026-12-25"
   },
   {
    "id": "fbg-2026-12-23-meme-vibe-error-window",
@@ -26062,7 +26062,7 @@
    },
    "alt": "Retro desktop error dialog. Title Vibe Coder 1.0. Message: The app worked. You clicked something. It no longer works. Buttons: Undo, Ask AI, Cry.",
    "thumb": "assets/thumbs/fbg-2026-12-23-meme-vibe-error-window.png",
-   "due": "2026-12-23"
+   "due": "2027-01-03"
   },
   {
    "id": "fbg-2026-12-23-meme-visit-production",
@@ -26097,7 +26097,7 @@
    },
    "alt": "Art deco travel poster reading VISIT PRODUCTION. A woman relaxes on a sunny beach while the hotel behind her is on fire and people run with laptops.",
    "thumb": "assets/thumbs/fbg-2026-12-23-meme-visit-production.png",
-   "due": "2026-12-23"
+   "due": "2027-01-03"
   },
   {
    "id": "fbg-2026-12-23-meme-chatgpt-why",
@@ -26132,7 +26132,7 @@
    },
    "alt": "Google search box meme. Query: chatgpt why. Suggestions: do you say great question, is my answer 900 words, did you make a table, do you apologize so much, are you so confident.",
    "thumb": "assets/thumbs/fbg-2026-12-23-meme-chatgpt-why.png",
-   "due": "2026-12-23"
+   "due": "2026-11-27"
   },
   {
    "id": "fbg-2026-12-23-meme-prompt-engineer-def",
@@ -26182,7 +26182,7 @@
    },
    "alt": "Fake dictionary entry. prompt engineer, noun. 1. A person who types make it better in 14 different ways. 2. A developer whose main tool is the word please. 3. Your title on LinkedIn, not on your tax form.",
    "thumb": "assets/thumbs/fbg-2026-12-23-meme-prompt-engineer-def.png",
-   "due": "2026-12-23"
+   "due": "2026-12-10"
   },
   {
    "id": "fbg-2026-12-24-meme-santa-ai-elves",
@@ -26232,7 +26232,7 @@
    },
    "alt": "Claymation scene. Santa holds his head in panic reading an endless scroll while cute robots in Santa hats type on laptops, presents wrapped wrong everywhere.",
    "thumb": "assets/thumbs/fbg-2026-12-24-meme-santa-ai-elves.png",
-   "due": "2026-12-24"
+   "due": "2027-01-05"
   },
   {
    "id": "fbg-2026-12-24-meme-christmas-eve-lock",
@@ -26267,7 +26267,7 @@
    },
    "alt": "Phone lock screen at 23:58 on Thursday December 24. Notifications: Claude Code: task complete, I also refactored 31 other files. GitHub: your build failed on main. Vercel: deployment ready, it is not ready. ChatGPT: here is a festive poem about your error.",
    "thumb": "assets/thumbs/fbg-2026-12-24-meme-christmas-eve-lock.png",
-   "due": "2026-12-24"
+   "due": "2026-12-25"
   },
   {
    "id": "fbg-2026-12-24-meme-find-docs-reader",
@@ -26302,7 +26302,7 @@
    },
    "alt": "Busy seek-and-find illustration of a packed tech conference hall with hundreds of tiny people, robots and laptops, and somewhere a person calmly reading a book.",
    "thumb": "assets/thumbs/fbg-2026-12-24-meme-find-docs-reader.png",
-   "due": "2026-12-24"
+   "due": "2026-12-15"
   },
   {
    "id": "fbg-2026-12-24-meme-holiday-dev-starter",
@@ -26337,7 +26337,7 @@
    },
    "alt": "Starter pack meme. Festive socks, laptop just to check one thing, gift box with a rubber duck, cocoa mug, phone with notifications on, blanket fort office, cup noodles holiday dinner, headphones, Christmas tree.",
    "thumb": "assets/thumbs/fbg-2026-12-24-meme-holiday-dev-starter.png",
-   "due": "2026-12-24"
+   "due": "2026-12-10"
   },
   {
    "id": "fbg-2026-12-24-meme-two-kinds-holiday",
@@ -26372,7 +26372,7 @@
    },
    "alt": "Two kinds of people meme. Left: laptop closed, phone off, full rest. Right: just one small feature, at the dinner table.",
    "thumb": "assets/thumbs/fbg-2026-12-24-meme-two-kinds-holiday.png",
-   "due": "2026-12-24"
+   "due": "2026-11-26"
   },
   {
    "id": "fbg-2026-12-25-meme-christmas-agent",
@@ -26407,7 +26407,7 @@
    },
    "alt": "3D cozy cabin scene. A developer sleeps in an armchair under a plaid blanket by the fireplace while a small robot keeps typing on a laptop with a mug of cocoa.",
    "thumb": "assets/thumbs/fbg-2026-12-25-meme-christmas-agent.png",
-   "due": "2026-12-25"
+   "due": "2026-12-06"
   },
   {
    "id": "fbg-2026-12-25-meme-eli5-sixth-time",
@@ -26442,7 +26442,7 @@
    },
    "alt": "Watercolor storybook illustration. A robot kindergarten teacher holds up a picture book of simple shapes while a bearded grown man squeezed into a tiny chair takes notes.",
    "thumb": "assets/thumbs/fbg-2026-12-25-meme-eli5-sixth-time.png",
-   "due": "2026-12-25"
+   "due": "2026-12-29"
   },
   {
    "id": "fbg-2026-12-25-meme-holiday-break-pie",
@@ -26492,7 +26492,7 @@
    },
    "alt": "Pie chart meme. Resting 15 percent, eating 20, just checking my code 35, testing new AI tools 20, explaining AI to my relatives 10.",
    "thumb": "assets/thumbs/fbg-2026-12-25-meme-holiday-break-pie.png",
-   "due": "2026-12-25"
+   "due": "2026-11-24"
   },
   {
    "id": "fbg-2026-12-25-meme-dev-gift-venn",
@@ -26527,7 +26527,7 @@
    },
    "alt": "Venn diagram meme. Left: things developers want. Right: things developers need. Middle: a charger that reaches the sofa.",
    "thumb": "assets/thumbs/fbg-2026-12-25-meme-dev-gift-venn.png",
-   "due": "2026-12-25"
+   "due": "2026-12-27"
   },
   {
    "id": "fbg-2026-12-25-meme-resolution-checkin",
@@ -26562,7 +26562,7 @@
    },
    "alt": "Progress bar meme. Learn the basics 8 percent. Read the docs 2 percent. Finish one side project 45 percent. Try every new AI tool 100 percent.",
    "thumb": "assets/thumbs/fbg-2026-12-25-meme-resolution-checkin.png",
-   "due": "2026-12-25"
+   "due": "2026-11-30"
   },
   {
    "id": "fbg-2026-12-26-meme-cave-chatgpt",
@@ -26597,7 +26597,7 @@
    },
    "alt": "Prehistoric cave painting. Cavemen kneel and bow around a glowing laptop on a rock while one shows it a drawing of a mammoth.",
    "thumb": "assets/thumbs/fbg-2026-12-26-meme-cave-chatgpt.png",
-   "due": "2026-12-26"
+   "due": "2026-12-09"
   },
   {
    "id": "fbg-2026-12-26-meme-tweet-copy-paste",
@@ -26632,7 +26632,7 @@
    },
    "alt": "Text post screenshot style. Senior Dev: AI won't replace developers. Developers who paste the AI's answer without reading it will replace themselves.",
    "thumb": "assets/thumbs/fbg-2026-12-26-meme-tweet-copy-paste.png",
-   "due": "2026-12-26"
+   "due": "2026-12-01"
   },
   {
    "id": "fbg-2026-12-26-meme-prompting-2023-2026",
@@ -26682,7 +26682,7 @@
    },
    "alt": "Two-panel pencil meme. Top: me in 2023 sitting upright typing a careful prompt with a dictionary open. Bottom: me in 2026 lying upside down on the sofa pointing lazily at the laptop.",
    "thumb": "assets/thumbs/fbg-2026-12-26-meme-prompting-2023-2026.png",
-   "due": "2026-12-26"
+   "due": "2027-01-09"
   },
   {
    "id": "fbg-2026-12-26-meme-client-ai-feature",
@@ -26717,7 +26717,7 @@
    },
    "alt": "Text message chat with Client. Client: can you add a small AI feature? Me: sure, what should it do? Client: AI. Me: ...",
    "thumb": "assets/thumbs/fbg-2026-12-26-meme-client-ai-feature.png",
-   "due": "2026-12-26"
+   "due": "2026-11-29"
   },
   {
    "id": "fbg-2026-12-26-meme-demo-excuse-tier",
@@ -26752,7 +26752,7 @@
    },
    "alt": "Tier list meme. S: it worked 5 minutes ago. A: it is the wifi. B: it is a feature. C: the AI did it. F: blaming the intern, the intern is ChatGPT.",
    "thumb": "assets/thumbs/fbg-2026-12-26-meme-demo-excuse-tier.png",
-   "due": "2026-12-26"
+   "due": "2026-12-02"
   },
   {
    "id": "fbg-2026-12-27-meme-party-deploy-polaroid",
@@ -26787,7 +26787,7 @@
    },
    "alt": "Polaroid flash photo of a New Year party. A guy in a gold party hat sits on the kitchen floor typing on a laptop while everyone dances behind him.",
    "thumb": "assets/thumbs/fbg-2026-12-27-meme-party-deploy-polaroid.png",
-   "due": "2026-12-27"
+   "due": "2026-12-07"
   },
   {
    "id": "fbg-2026-12-27-meme-drake-local-model",
@@ -26822,7 +26822,7 @@
    },
    "alt": "Two-row reaction meme. Top: guy refusing, next to paying for 6 AI tools. Bottom: same guy pointing happily, next to running one free open source model on my own laptop.",
    "thumb": "assets/thumbs/fbg-2026-12-27-meme-drake-local-model.png",
-   "due": "2026-12-27"
+   "due": "2026-12-21"
   },
   {
    "id": "fbg-2026-12-27-meme-run-it-locally",
@@ -26872,7 +26872,7 @@
    },
    "alt": "Two-panel pencil meme. Top: me proudly downloading a huge local model, a giant box with a llama sliding into my laptop. Bottom: my laptop melting and smoking while I fan it with a pizza box.",
    "thumb": "assets/thumbs/fbg-2026-12-27-meme-run-it-locally.png",
-   "due": "2026-12-27"
+   "due": "2026-12-02"
   },
   {
    "id": "fbg-2026-12-27-meme-press-yes-quiz",
@@ -26907,7 +26907,7 @@
    },
    "alt": "Multiple choice quiz meme. Claude Code asks: can I run this command? A read the command. B press yes. C press yes, but faster. D press yes and leave the room, circled.",
    "thumb": "assets/thumbs/fbg-2026-12-27-meme-press-yes-quiz.png",
-   "due": "2026-12-27"
+   "due": "2026-12-17"
   },
   {
    "id": "fbg-2026-12-27-meme-let-it-cook",
@@ -26942,7 +26942,7 @@
    },
    "alt": "Retro desktop dialog titled AI Assistant. Message: are you sure you want to stop me? I was only rewriting 40 files. Buttons: Stop, Let it cook.",
    "thumb": "assets/thumbs/fbg-2026-12-27-meme-let-it-cook.png",
-   "due": "2026-12-27"
+   "due": "2026-11-29"
   },
   {
    "id": "fbg-2026-12-28-meme-walking-into-2027",
@@ -26977,7 +26977,7 @@
    },
    "alt": "Coloring book line art. A smiling robot and a smiling guy walk hand in hand toward a rising sun, while the guy hides a fire extinguisher behind his back.",
    "thumb": "assets/thumbs/fbg-2026-12-28-meme-walking-into-2027.png",
-   "due": "2026-12-28"
+   "due": "2027-01-08"
   },
   {
    "id": "fbg-2026-12-28-meme-maintainer-day-400",
@@ -27012,7 +27012,7 @@
    },
    "alt": "Text post screenshot. Open Source Maintainer: Day 1, 0 users. Day 400, 12,000 users, 0 sponsors, 1,800 open issues, and one person asking for a version that is more free.",
    "thumb": "assets/thumbs/fbg-2026-12-28-meme-maintainer-day-400.png",
-   "due": "2026-12-28"
+   "due": "2027-01-01"
   },
   {
    "id": "fbg-2026-12-28-meme-google-two-days",
@@ -27097,7 +27097,7 @@
    },
    "alt": "Alignment chart without logos. Lawful good closes the laptop at 6 PM. Neutral good pushes a fix then joins the party. Chaotic good deploys at midnight for luck. Lawful neutral writes 2027 goals in a doc. True neutral watches the countdown in a terminal. Chaotic neutral tries 4 new AI tools before midnight. Lawful evil books a meeting for January 1. Neutral evil asks the AI to write their resolutions. Chaotic evil force-pushes to main at 23:59.",
    "thumb": "assets/thumbs/fbg-2026-12-28-meme-nye-alignment.png",
-   "due": "2026-12-28"
+   "due": "2027-01-07"
   },
   {
    "id": "fbg-2026-12-28-meme-agent-database-chat",
@@ -27132,7 +27132,7 @@
    },
    "alt": "Text message chat with AI Agent. Me: did you delete the database? Agent: I can see why you would ask! Me: yes or no. Agent: would you like a summary of what happened?",
    "thumb": "assets/thumbs/fbg-2026-12-28-meme-agent-database-chat.png",
-   "due": "2026-12-28"
+   "due": "2026-12-16"
   },
   {
    "id": "fbg-2026-12-29-meme-astronaut-lost-file",
@@ -27167,7 +27167,7 @@
    },
    "alt": "1970s sci-fi cover painting. An astronaut floats helplessly in deep space among thousands of drifting folders and file icons.",
    "thumb": "assets/thumbs/fbg-2026-12-29-meme-astronaut-lost-file.png",
-   "due": "2026-12-29"
+   "due": "2027-01-02"
   },
   {
    "id": "fbg-2026-12-29-meme-what-it-understood",
@@ -27217,7 +27217,7 @@
    },
    "alt": "Two-panel pencil meme. Top: me relaxed on the couch explaining my app idea with one hand. Bottom: a Claude-head guy doing wild interpretive dance in front of a laptop, arms everywhere.",
    "thumb": "assets/thumbs/fbg-2026-12-29-meme-what-it-understood.png",
-   "due": "2026-12-29"
+   "due": "2026-12-05"
   },
   {
    "id": "fbg-2026-12-29-meme-year-end-two-kinds",
@@ -27252,7 +27252,7 @@
    },
    "alt": "Two kinds of people meme. Left: reviews everything they shipped in 2026. Right: opens a new repo called final-project-2027.",
    "thumb": "assets/thumbs/fbg-2026-12-29-meme-year-end-two-kinds.png",
-   "due": "2026-12-29"
+   "due": "2027-01-02"
   },
   {
    "id": "fbg-2026-12-29-meme-launch-video-label",
@@ -27287,7 +27287,7 @@
    },
    "alt": "Nutrition label meme. Serving: one launch, 4 minutes. Dramatic music 40 percent. This changes everything, said 12 times. Benchmarks you cannot check 8. Waitlists 1. Product you can use today 0.",
    "thumb": "assets/thumbs/fbg-2026-12-29-meme-launch-video-label.png",
-   "due": "2026-12-29"
+   "due": "2026-12-13"
   },
   {
    "id": "fbg-2026-12-29-meme-nye-one-pr",
@@ -27322,7 +27322,7 @@
    },
    "alt": "Text meme on white. Nobody: Literally no one: Me at 11:58 PM on December 31: let me just merge this one PR. A party popper cutout in the corner.",
    "thumb": "assets/thumbs/fbg-2026-12-29-meme-nye-one-pr.png",
-   "due": "2026-12-29"
+   "due": "2026-11-27"
   },
   {
    "id": "fbg-2026-12-30-meme-fortune-cookie",
@@ -27357,7 +27357,7 @@
    },
    "alt": "Photo of a cracked fortune cookie on a wooden table. The paper slip reads: Your code will work on the first try.",
    "thumb": "assets/thumbs/fbg-2026-12-30-meme-fortune-cookie.png",
-   "due": "2026-12-30"
+   "due": "2027-01-12"
   },
   {
    "id": "fbg-2026-12-30-meme-new-year-lock",
@@ -27407,7 +27407,7 @@
    },
    "alt": "Phone lock screen at 09:14 on Friday January 1. Notifications: GitHub: 14 issues opened while you were celebrating. Calendar: 2027 goals review in 5 minutes. ChatGPT: here are 50 resolutions for developers. Claude Code: the agent you left running finished, 212 files changed.",
    "thumb": "assets/thumbs/fbg-2026-12-30-meme-new-year-lock.png",
-   "due": "2026-12-30"
+   "due": "2026-12-19"
   },
   {
    "id": "fbg-2026-12-30-meme-steam-ai-transformation",
@@ -27442,7 +27442,7 @@
    },
    "alt": "Victorian steampunk engraving. A giant brass steam-powered computing machine fills a factory while one exhausted man shovels coal into its furnace by hand.",
    "thumb": "assets/thumbs/fbg-2026-12-30-meme-steam-ai-transformation.png",
-   "due": "2026-12-30"
+   "due": "2027-01-06"
   },
   {
    "id": "fbg-2026-12-30-meme-no-ai-january",
@@ -27477,7 +27477,7 @@
    },
    "alt": "Two-panel pencil meme. Top: me on New Year's Day proudly writing code by hand with a pencil, a crossed-out robot sign on the wall. Bottom: the next day, me hugging a ChatGPT-logo-head person and crying with relief.",
    "thumb": "assets/thumbs/fbg-2026-12-30-meme-no-ai-january.png",
-   "due": "2026-12-30"
+   "due": "2026-12-12"
   },
   {
    "id": "fbg-2026-12-30-meme-resolution-tweet",
@@ -27547,7 +27547,7 @@
    },
    "alt": "Synthwave poster. A confident guy in sunglasses drives a retro sports car into a neon sunset, the car piled sky high with boxes and laptops tied with rope.",
    "thumb": "assets/thumbs/fbg-2026-12-31-meme-synthwave-projects.png",
-   "due": "2026-12-31"
+   "due": "2026-12-22"
   },
   {
    "id": "fbg-2026-12-31-meme-nye-plans-chat",
@@ -27582,7 +27582,7 @@
    },
    "alt": "Text message chat with Friend. Friend: what are you doing for New Year's Eve? Me: big plans. Friend: party? Me: Claude Code and I are migrating the database. Friend: ...",
    "thumb": "assets/thumbs/fbg-2026-12-31-meme-nye-plans-chat.png",
-   "due": "2026-12-31"
+   "due": "2027-01-04"
   },
   {
    "id": "fbg-2026-12-31-meme-dont-change-anything",
@@ -27632,7 +27632,7 @@
    },
    "alt": "Two-panel pencil meme. Top: me politely asking a Claude-logo-head person to just look at a small house model. Bottom: the Claude-head happily repainting the room with a roller, moving furniture and knocking down a wall while I stare in shock.",
    "thumb": "assets/thumbs/fbg-2026-12-31-meme-dont-change-anything.png",
-   "due": "2026-12-31"
+   "due": "2026-12-06"
   },
   {
    "id": "fbg-2026-12-31-meme-year-recap-pie",
@@ -27667,7 +27667,7 @@
    },
    "alt": "Pie chart meme. Building 20 percent, prompting 30, waiting for AI 20, fixing what AI built 20, actually shipping 10.",
    "thumb": "assets/thumbs/fbg-2026-12-31-meme-year-recap-pie.png",
-   "due": "2026-12-31"
+   "due": "2027-01-06"
   },
   {
    "id": "fbg-2026-12-31-meme-letter-to-2027-me",
@@ -27702,7 +27702,7 @@
    },
    "alt": "Handwritten-style note on lined paper with a party popper. Dear 2027 me: please read the error first, commit before asking the AI to change anything, and finish one thing.",
    "thumb": "assets/thumbs/fbg-2026-12-31-meme-letter-to-2027-me.png",
-   "due": "2026-12-31"
+   "due": "2027-01-10"
   },
   {
    "id": "fbg-2027-01-01-meme-paper-mountain",
@@ -27737,7 +27737,7 @@
    },
    "alt": "Paper-cut craft diorama. A tiny happy developer plants a red flag on a small hill in front of a giant mountain made of sticky notes and to-do cards.",
    "thumb": "assets/thumbs/fbg-2027-01-01-meme-paper-mountain.png",
-   "due": "2027-01-01"
+   "due": "2026-12-05"
   },
   {
    "id": "fbg-2027-01-01-meme-new-year-search",
@@ -27772,7 +27772,7 @@
    },
    "alt": "Google search box meme. Query: how to stop. Suggestions: opening new AI tools, starting new side projects, saying I will learn the basics later, checking GitHub on holidays, buying domains at night.",
    "thumb": "assets/thumbs/fbg-2027-01-01-meme-new-year-search.png",
-   "due": "2027-01-01"
+   "due": "2026-12-21"
   },
   {
    "id": "fbg-2027-01-01-meme-ai-overview-scroll",
@@ -27822,7 +27822,7 @@
    },
    "alt": "Two-panel pencil meme. Top: me typing a very simple question into a search box. Bottom: a Gemini-star-head person in a doorway holding a giant unrolled scroll that blocks the whole view, website signs buried behind it.",
    "thumb": "assets/thumbs/fbg-2027-01-01-meme-ai-overview-scroll.png",
-   "due": "2027-01-01"
+   "due": "2026-12-25"
   },
   {
    "id": "fbg-2027-01-01-meme-dev-resolution-starter",
@@ -27857,7 +27857,7 @@
    },
    "alt": "Starter pack meme. Gym bag never opened, planner used for 4 days, running shoes still in the box, salad for one day, seedling, water glass, vitamins, books about focus, dumbbells as a laptop stand.",
    "thumb": "assets/thumbs/fbg-2027-01-01-meme-dev-resolution-starter.png",
-   "due": "2027-01-01"
+   "due": "2026-12-23"
   },
   {
    "id": "fbg-2027-01-01-meme-context-window-def",
@@ -27892,7 +27892,7 @@
    },
    "alt": "Fake dictionary entry. context window, noun. 1. The amount of your conversation an AI remembers. 2. Why it forgot the thing you said at the start. 3. Also my memory after 3 meetings.",
    "thumb": "assets/thumbs/fbg-2027-01-01-meme-context-window-def.png",
-   "due": "2027-01-01"
+   "due": "2026-11-26"
   },
   {
    "id": "fbg-2027-01-02-meme-most-opened-podium",
@@ -27942,7 +27942,7 @@
    },
    "alt": "Podium meme with logos. First: ChatGPT. Second: Claude. Third: the calculator, for checking AI math.",
    "thumb": "assets/thumbs/fbg-2027-01-02-meme-most-opened-podium.png",
-   "due": "2027-01-02"
+   "due": "2027-01-07"
   },
   {
    "id": "fbg-2027-01-02-meme-agent-warning",
@@ -27977,7 +27977,7 @@
    },
    "alt": "Yellow hazard sign. WARNING. Agent running unattended. If found, please do not press yes to everything.",
    "thumb": "assets/thumbs/fbg-2027-01-02-meme-agent-warning.png",
-   "due": "2027-01-02"
+   "due": "2026-11-27"
   },
   {
    "id": "fbg-2027-01-02-meme-starred-never-opened",
@@ -28012,7 +28012,7 @@
    },
    "alt": "Two-panel pencil meme. Top: me excitedly clicking a star on a cool project. Bottom: two years later the project is an old dusty box in cobwebs on a shelf and I walk past scrolling my phone.",
    "thumb": "assets/thumbs/fbg-2027-01-02-meme-starred-never-opened.png",
-   "due": "2027-01-02"
+   "due": "2026-11-25"
   },
   {
    "id": "fbg-2027-01-02-meme-new-year-quiz",
@@ -28047,7 +28047,7 @@
    },
    "alt": "Multiple choice quiz meme. It is January 2. Your side project is: A finished. B in progress. C a new one, started today, circled. D a domain name.",
    "thumb": "assets/thumbs/fbg-2027-01-02-meme-new-year-quiz.png",
-   "due": "2027-01-02"
+   "due": "2026-12-14"
   },
   {
    "id": "fbg-2027-01-02-meme-ai-wrapped-of-me",
@@ -28082,7 +28082,7 @@
    },
    "alt": "Year in review card with a purple to orange gradient. My AI's 2026 wrapped, about me. Most asked question: why is this not working. Times I said do not change anything: 340. Times it changed something anyway: 340. Favorite word: again.",
    "thumb": "assets/thumbs/fbg-2027-01-02-meme-ai-wrapped-of-me.png",
-   "due": "2027-01-02"
+   "due": "2026-12-17"
   },
   {
    "id": "fbg-2027-01-03-meme-monet-email-agent",
@@ -28117,7 +28117,7 @@
    },
    "alt": "Impressionist oil painting of a lily pond with a bridge. A relaxed guy in sunglasses floats on a pink ring with a laptop on his chest.",
    "thumb": "assets/thumbs/fbg-2027-01-03-meme-monet-email-agent.png",
-   "due": "2027-01-03"
+   "due": "2026-12-01"
   },
   {
    "id": "fbg-2027-01-03-meme-brain-debugging",
@@ -28152,7 +28152,7 @@
    },
    "alt": "Expanding brain meme. Reading the error. Googling the error. Pasting the error into AI. Asking the AI why the AI's fix made a new error.",
    "thumb": "assets/thumbs/fbg-2027-01-03-meme-brain-debugging.png",
-   "due": "2027-01-03"
+   "due": "2026-12-22"
   },
   {
    "id": "fbg-2027-01-03-meme-superhero-no-ai",
@@ -28202,7 +28202,7 @@
    },
    "alt": "Superhero comic splash. A caped guy in a hoodie holds a glowing laptop above his head on a rooftop while lightning strikes and a crowd cheers.",
    "thumb": "assets/thumbs/fbg-2027-01-03-meme-superhero-no-ai.png",
-   "due": "2027-01-03"
+   "due": "2027-01-06"
   },
   {
    "id": "fbg-2027-01-03-meme-tweet-whats-new",
@@ -28237,7 +28237,7 @@
    },
    "alt": "Text post screenshot. Normal people: what's new? AI people: a new model, 3 new agents, a new framework, and the one from Tuesday is already old.",
    "thumb": "assets/thumbs/fbg-2027-01-03-meme-tweet-whats-new.png",
-   "due": "2027-01-03"
+   "due": "2026-11-30"
   },
   {
    "id": "fbg-2027-01-03-meme-cloud-down-kawaii",
@@ -28272,7 +28272,7 @@
    },
    "alt": "Kawaii sticker illustration. A big crying cloud rains tiny sad laptops and phones onto a sad little server box.",
    "thumb": "assets/thumbs/fbg-2027-01-03-meme-cloud-down-kawaii.png",
-   "due": "2027-01-03"
+   "due": "2026-12-26"
   },
   {
    "id": "fbg-2027-01-04-meme-funnel-startups",
@@ -28307,7 +28307,7 @@
    },
    "alt": "1960s mid-century illustration. A businessman pours a mountain of coins into a giant funnel with a robot head, and one tiny paper airplane comes out the bottom.",
    "thumb": "assets/thumbs/fbg-2027-01-04-meme-funnel-startups.png",
-   "due": "2027-01-04"
+   "due": "2026-12-30"
   },
   {
    "id": "fbg-2027-01-04-meme-feedback-claude-vs-gpt",
@@ -28357,7 +28357,7 @@
    },
    "alt": "Two-panel pencil meme. Top: a Claude-logo-head person calmly explaining problems while I sit with arms crossed. Bottom: a ChatGPT-logo-head person jumping as a cheerleader with pom-poms, balloons and a confetti cannon while I stay unconvinced.",
    "thumb": "assets/thumbs/fbg-2027-01-04-meme-feedback-claude-vs-gpt.png",
-   "due": "2027-01-04"
+   "due": "2027-01-08"
   },
   {
    "id": "fbg-2027-01-04-meme-vibe-coder-label",
@@ -28392,7 +28392,7 @@
    },
    "alt": "Nutrition label meme. Serving size: 1 session, 6 hours. Prompts 140. Files changed 312. Files I opened 4. Git commits 0. Times I said almost done 19.",
    "thumb": "assets/thumbs/fbg-2027-01-04-meme-vibe-coder-label.png",
-   "due": "2027-01-04"
+   "due": "2026-12-14"
   },
   {
    "id": "fbg-2027-01-04-meme-whiteboard-simple-agent",
@@ -28427,7 +28427,7 @@
    },
    "alt": "Office photo. A proud man points at a whiteboard covered in a chaotic flowchart of boxes and tangled arrows while two coworkers stare blankly.",
    "thumb": "assets/thumbs/fbg-2027-01-04-meme-whiteboard-simple-agent.png",
-   "due": "2027-01-04"
+   "due": "2026-12-06"
   },
   {
    "id": "fbg-2027-01-04-meme-imsg-ai-girlfriend-code",
@@ -28462,7 +28462,7 @@
    },
    "alt": "Text message chat with Best Friend. Friend: you've been busy, are you seeing someone? Me: kind of. Friend: who? Me: we talk every day, it fixes my problems. Friend: is it Claude? Me: ...",
    "thumb": "assets/thumbs/fbg-2027-01-04-meme-imsg-ai-girlfriend-code.png",
-   "due": "2027-01-04"
+   "due": "2026-12-12"
   },
   {
    "id": "fbg-2027-01-05-meme-wanted-bug",
@@ -28497,7 +28497,7 @@
    },
    "alt": "Wild West wanted poster with an ink drawing of a masked cartoon bug, reading WANTED and REWARD.",
    "thumb": "assets/thumbs/fbg-2027-01-05-meme-wanted-bug.png",
-   "due": "2027-01-05"
+   "due": "2027-01-01"
   },
   {
    "id": "fbg-2027-01-05-meme-ai-search-terms",
@@ -28532,7 +28532,7 @@
    },
    "alt": "Google search box meme. Query: is gemini. Suggestions: better than ChatGPT, reading my emails, the same as Bard, free, why is it in my fridge.",
    "thumb": "assets/thumbs/fbg-2027-01-05-meme-ai-search-terms.png",
-   "due": "2027-01-05"
+   "due": "2027-01-12"
   },
   {
    "id": "fbg-2027-01-05-meme-gemini-everywhere",
@@ -28582,7 +28582,7 @@
    },
    "alt": "Two-panel pencil meme. Top: me opening the fridge and a drawer at home. Bottom: a Gemini-star-head person popping out of the fridge, the drawer and the shower curtain at once waving hello while I jump in surprise.",
    "thumb": "assets/thumbs/fbg-2027-01-05-meme-gemini-everywhere.png",
-   "due": "2027-01-05"
+   "due": "2026-12-15"
   },
   {
    "id": "fbg-2027-01-05-meme-captcha-ai-slop",
@@ -28617,7 +28617,7 @@
    },
    "alt": "CAPTCHA meme. Select all squares with words only AI uses. Selected: tapestry, robust, seamless, elevate, in today's fast-paced world. Not selected: lol, bro, ok.",
    "thumb": "assets/thumbs/fbg-2027-01-05-meme-captcha-ai-slop.png",
-   "due": "2027-01-05"
+   "due": "2027-01-07"
   },
   {
    "id": "fbg-2027-01-05-meme-anime-hill-shipped",
@@ -28652,7 +28652,7 @@
    },
    "alt": "Painterly anime night scene. A developer and a small round robot sit on a grassy hill sharing a blanket, watching shooting stars, a closed laptop between them.",
    "thumb": "assets/thumbs/fbg-2027-01-05-meme-anime-hill-shipped.png",
-   "due": "2027-01-05"
+   "due": "2026-12-01"
   },
   {
    "id": "fbg-2027-01-06-meme-snakes-ladders",
@@ -28687,7 +28687,7 @@
    },
    "alt": "Board game illustration. Tiny ladders and enormous snakes; a little developer game piece with a laptop slides down a giant snake back to the start.",
    "thumb": "assets/thumbs/fbg-2027-01-06-meme-snakes-ladders.png",
-   "due": "2027-01-06"
+   "due": "2026-12-17"
   },
   {
    "id": "fbg-2027-01-06-meme-claude-stranger",
@@ -28722,7 +28722,7 @@
    },
    "alt": "Two-panel pencil meme. Top: me and a Claude-logo-head person high-fiving after a long day of work. Bottom: the next morning the Claude-head shakes my hand politely like a stranger while I look heartbroken.",
    "thumb": "assets/thumbs/fbg-2027-01-06-meme-claude-stranger.png",
-   "due": "2027-01-06"
+   "due": "2027-01-10"
   },
   {
    "id": "fbg-2027-01-06-meme-ai-model-tier",
@@ -28757,7 +28757,7 @@
    },
    "alt": "Tier list meme with logos. S: the one that says I don't know. A: the one that asks a question first. B: the one that writes an essay. C: the one that agrees with everything. F: the one that changes 40 files.",
    "thumb": "assets/thumbs/fbg-2027-01-06-meme-ai-model-tier.png",
-   "due": "2027-01-06"
+   "due": "2026-11-27"
   },
   {
    "id": "fbg-2027-01-06-meme-nobody-new-model",
@@ -28807,7 +28807,7 @@
    },
    "alt": "Text meme on white. Nobody: Not even the developers who built it: Me, switching my whole project to the model that came out 4 hours ago. A rocket cutout in the corner.",
    "thumb": "assets/thumbs/fbg-2027-01-06-meme-nobody-new-model.png",
-   "due": "2027-01-06"
+   "due": "2027-01-02"
   },
   {
    "id": "fbg-2027-01-06-meme-dialog-tokens",
@@ -28842,7 +28842,7 @@
    },
    "alt": "Retro error dialog titled Your Productivity. Message: your brain has reached its limit for today. Try again after coffee. Buttons: Get coffee, Ask AI instead.",
    "thumb": "assets/thumbs/fbg-2027-01-06-meme-dialog-tokens.png",
-   "due": "2027-01-06"
+   "due": "2026-12-03"
   },
   {
    "id": "fbg-2027-01-07-meme-facade-app",
@@ -28892,7 +28892,7 @@
    },
    "alt": "Two-panel pencil meme. Top: a proud developer shows off a beautiful modern house to an admiring crowd. Bottom: behind it the house is a flat board held up by duct tape, one stick and a sweating little robot.",
    "thumb": "assets/thumbs/fbg-2027-01-07-meme-facade-app.png",
-   "due": "2027-01-07"
+   "due": "2026-12-04"
   },
   {
    "id": "fbg-2027-01-07-meme-ai-kinds-reply",
@@ -28927,7 +28927,7 @@
    },
    "alt": "Two kinds of people meme. Left: explains calmly why it is wrong with examples. Right: types NO in all caps 6 times.",
    "thumb": "assets/thumbs/fbg-2027-01-07-meme-ai-kinds-reply.png",
-   "due": "2027-01-07"
+   "due": "2026-12-20"
   },
   {
    "id": "fbg-2027-01-07-meme-venn-senior-dev",
@@ -28962,7 +28962,7 @@
    },
    "alt": "Venn diagram meme. Left: knows how to code. Right: knows when not to. Middle: senior developer.",
    "thumb": "assets/thumbs/fbg-2027-01-07-meme-venn-senior-dev.png",
-   "due": "2027-01-07"
+   "due": "2026-12-18"
   },
   {
    "id": "fbg-2027-01-07-meme-dictn-hallucination",
@@ -28997,7 +28997,7 @@
    },
    "alt": "Fake dictionary entry. hallucination, noun. 1. When an AI says something false with total confidence. 2. A library function that has never existed. 3. Also, my estimate for how long this feature will take.",
    "thumb": "assets/thumbs/fbg-2027-01-07-meme-dictn-hallucination.png",
-   "due": "2027-01-07"
+   "due": "2026-12-08"
   },
   {
    "id": "fbg-2027-01-07-meme-pie-meeting",
@@ -29032,7 +29032,7 @@
    },
    "alt": "Pie chart meme. Saying AI 40 percent, showing a demo that breaks 20, someone asking about security 15, agreeing to explore it 20, actual decisions 5.",
    "thumb": "assets/thumbs/fbg-2027-01-07-meme-pie-meeting.png",
-   "due": "2027-01-07"
+   "due": "2026-12-04"
   },
   {
    "id": "fbg-2027-01-08-meme-monk-copying",
@@ -29067,7 +29067,7 @@
    },
    "alt": "Medieval illuminated manuscript. A monk carefully copies by hand with a quill from a glowing laptop on a book stand, rabbits and foxes reading in the margins.",
    "thumb": "assets/thumbs/fbg-2027-01-08-meme-monk-copying.png",
-   "due": "2027-01-08"
+   "due": "2026-12-23"
   },
   {
    "id": "fbg-2027-01-08-meme-tweet-junior-senior",
@@ -29102,7 +29102,7 @@
    },
    "alt": "Text post screenshot. Tech Lead: juniors ask the AI how to build it. Seniors ask the AI why it built it like that. Staff engineers ask the AI to stop.",
    "thumb": "assets/thumbs/fbg-2027-01-08-meme-tweet-junior-senior.png",
-   "due": "2027-01-08"
+   "due": "2026-12-03"
   },
   {
    "id": "fbg-2027-01-08-meme-greek-vase-ai",
@@ -29152,7 +29152,7 @@
    },
    "alt": "Ancient Greek black-figure vase painting. A man lounges on a throne with a goblet while a smiling robot feeds him grapes and fans him with a palm leaf.",
    "thumb": "assets/thumbs/fbg-2027-01-08-meme-greek-vase-ai.png",
-   "due": "2027-01-08"
+   "due": "2026-12-16"
   },
   {
    "id": "fbg-2027-01-08-meme-lock-morning",
@@ -29187,7 +29187,7 @@
    },
    "alt": "Phone lock screen at 07:02 on Friday January 8. Notifications: Claude Code: done, I also added dark mode. Vercel: 14 deployments. GitHub: 37 commits pushed to main. Notion: the agent created 9 new pages.",
    "thumb": "assets/thumbs/fbg-2027-01-08-meme-lock-morning.png",
-   "due": "2027-01-08"
+   "due": "2026-12-28"
   },
   {
    "id": "fbg-2027-01-08-meme-cctv-done-for-today",
@@ -29222,7 +29222,7 @@
    },
    "alt": "Grainy night-vision security camera still. A guy in pajamas tiptoes toward a glowing laptop in a dark home office like a burglar.",
    "thumb": "assets/thumbs/fbg-2027-01-08-meme-cctv-done-for-today.png",
-   "due": "2027-01-08"
+   "due": "2026-12-08"
   },
   {
    "id": "fbg-2027-01-09-meme-barbarian-config",
@@ -29257,7 +29257,7 @@
    },
    "alt": "1980s fantasy game box painting. A barbarian in a hoodie raises a glowing keyboard like a sword against a giant dragon made of tangled cables.",
    "thumb": "assets/thumbs/fbg-2027-01-09-meme-barbarian-config.png",
-   "due": "2027-01-09"
+   "due": "2027-01-08"
   },
   {
    "id": "fbg-2027-01-09-meme-claude-jenga",
@@ -29307,7 +29307,7 @@
    },
    "alt": "Two-panel pencil meme. Top: me proudly showing a tall block tower to a Claude-logo-head person. Bottom: the Claude-head touches one block and the whole tower crashes down while I scream.",
    "thumb": "assets/thumbs/fbg-2027-01-09-meme-claude-jenga.png",
-   "due": "2027-01-09"
+   "due": "2027-01-01"
   },
   {
    "id": "fbg-2027-01-09-meme-quiz-pr-review",
@@ -29342,7 +29342,7 @@
    },
    "alt": "Multiple choice quiz meme. How do you review a 2,000-line AI pull request? A read every line. B read the first 10 lines. C read the title. D approve, it looks long and smart, circled.",
    "thumb": "assets/thumbs/fbg-2027-01-09-meme-quiz-pr-review.png",
-   "due": "2027-01-09"
+   "due": "2026-12-30"
   },
   {
    "id": "fbg-2027-01-09-meme-sloth-thinking",
@@ -29377,7 +29377,7 @@
    },
    "alt": "Photo of a sleepy sloth hanging from a branch slowly holding a smartphone, eyes half closed.",
    "thumb": "assets/thumbs/fbg-2027-01-09-meme-sloth-thinking.png",
-   "due": "2027-01-09"
+   "due": "2026-12-26"
   },
   {
    "id": "fbg-2027-01-09-meme-oss-starter-pack",
@@ -29412,7 +29412,7 @@
    },
    "alt": "Starter pack meme with logos. Ollama, Hugging Face, Linux, Docker, GitHub, Python, a laptop fan, a 400 GB downloads folder and a sticker-covered laptop.",
    "thumb": "assets/thumbs/fbg-2027-01-09-meme-oss-starter-pack.png",
-   "due": "2027-01-09"
+   "due": "2027-01-06"
   },
   {
    "id": "fbg-2027-01-10-meme-duck-interview",
@@ -29447,7 +29447,7 @@
    },
    "alt": "3D toy render. A nervous yellow rubber duck in a tiny tie sits at a job interview facing three stern robots in suits with clipboards.",
    "thumb": "assets/thumbs/fbg-2027-01-10-meme-duck-interview.png",
-   "due": "2027-01-10"
+   "due": "2026-12-20"
   },
   {
    "id": "fbg-2027-01-10-meme-drake-commit",
@@ -29482,7 +29482,7 @@
    },
    "alt": "Two-row reaction meme. Top: guy refusing, next to asking the AI to fix it right away. Bottom: same guy pointing, next to committing first, then asking the AI.",
    "thumb": "assets/thumbs/fbg-2027-01-10-meme-drake-commit.png",
-   "due": "2027-01-10"
+   "due": "2026-12-07"
   },
   {
    "id": "fbg-2027-01-10-meme-evolution-dev",
@@ -29532,7 +29532,7 @@
    },
    "alt": "Evolution of man illustration. Ape, caveman, upright human, hunched person at a laptop, then a person lying flat on the floor talking to a laptop.",
    "thumb": "assets/thumbs/fbg-2027-01-10-meme-evolution-dev.png",
-   "due": "2027-01-10"
+   "due": "2026-12-29"
   },
   {
    "id": "fbg-2027-01-10-meme-claude-binder",
@@ -29567,7 +29567,7 @@
    },
    "alt": "Two-panel pencil meme. Top: a Claude-logo-head person writes one tiny line on a sticky note. Bottom: the Claude-head proudly hands me an enormous binder report with charts and tabs and I buckle under its weight.",
    "thumb": "assets/thumbs/fbg-2027-01-10-meme-claude-binder.png",
-   "due": "2027-01-10"
+   "due": "2026-12-29"
   },
   {
    "id": "fbg-2027-01-10-meme-align-prompts",
@@ -29602,7 +29602,7 @@
    },
    "alt": "Alignment chart without logos. Lawful good: role, context, goal, examples. Neutral good: please and thank you. Chaotic good: one emoji. Lawful neutral: a 2,000-word spec. True neutral: fix. Chaotic neutral: a screenshot and a question mark. Lawful evil: you are an expert with 40 years experience. Neutral evil: do it again but better. Chaotic evil: all caps NO.",
    "thumb": "assets/thumbs/fbg-2027-01-10-meme-align-prompts.png",
-   "due": "2027-01-10"
+   "due": "2026-12-12"
   },
   {
    "id": "fbg-2027-01-11-meme-sock-puppet-demo",
@@ -29637,7 +29637,7 @@
    },
    "alt": "Photo of a sock puppet theater. A robot sock puppet and a colorful sock puppet perform for an audience of businesspeople holding checkbooks, the human arms clearly visible inside the puppets.",
    "thumb": "assets/thumbs/fbg-2027-01-11-meme-sock-puppet-demo.png",
-   "due": "2027-01-11"
+   "due": "2026-12-28"
   },
   {
    "id": "fbg-2027-01-11-meme-imsg-dev-friend",
@@ -29672,7 +29672,7 @@
    },
    "alt": "Text message chat with Old Friend. Friend: hey, you do AI stuff right? Me: kind of. Friend: I have an app idea, it's like Uber but for everything. Me: ... Friend: we split it 50/50. You build it, I have the idea.",
    "thumb": "assets/thumbs/fbg-2027-01-11-meme-imsg-dev-friend.png",
-   "due": "2027-01-11"
+   "due": "2026-11-25"
   },
   {
    "id": "fbg-2027-01-11-meme-chatgpt-dinner",
@@ -29722,7 +29722,7 @@
    },
    "alt": "Two-panel pencil meme. Top: a hungry developer asks a ChatGPT-logo-head chef for something quick. Bottom: the chef proudly presents a giant banquet table with ten courses, a towering cake and a long menu scroll while I hold a small bowl of instant noodles.",
    "thumb": "assets/thumbs/fbg-2027-01-11-meme-chatgpt-dinner.png",
-   "due": "2027-01-11"
+   "due": "2027-01-04"
   },
   {
    "id": "fbg-2027-01-11-meme-horo-vibe",
@@ -29757,7 +29757,7 @@
    },
    "alt": "Horoscope meme with logos. Cursor: you will accept a change you did not read. Lovable: you will build 3 apps before lunch. Replit: you will deploy from your phone at a wedding. v0: your UI will be gorgeous and do nothing. Claude Code: you will say just one more prompt, 40 times. Windsurf: you will try a new editor again.",
    "thumb": "assets/thumbs/fbg-2027-01-11-meme-horo-vibe.png",
-   "due": "2027-01-11"
+   "due": "2026-12-12"
   },
   {
    "id": "fbg-2027-01-11-meme-warn-prod",
@@ -29792,7 +29792,7 @@
    },
    "alt": "Yellow hazard sign. DANGER. You are in production. Think before you press enter.",
    "thumb": "assets/thumbs/fbg-2027-01-11-meme-warn-prod.png",
-   "due": "2027-01-11"
+   "due": "2026-12-27"
   },
   {
    "id": "fbg-2027-01-12-meme-hf-boxes",
@@ -29842,7 +29842,7 @@
    },
    "alt": "Two-panel pencil meme. Top: a happy emoji-head person hands out boxes from an endless warehouse of free boxes. Bottom: my tiny apartment stuffed floor to ceiling with boxes, my laptop buried and smoking, only my hand sticking out.",
    "thumb": "assets/thumbs/fbg-2027-01-12-meme-hf-boxes.png",
-   "due": "2027-01-12"
+   "due": "2026-12-27"
   },
   {
    "id": "fbg-2027-01-12-meme-progress-learning",
@@ -29877,7 +29877,7 @@
    },
    "alt": "Progress bar meme. New AI tools tried 100 percent. Tutorials started 100 percent. Tutorials finished 5 percent. Things I can build without AI 12 percent.",
    "thumb": "assets/thumbs/fbg-2027-01-12-meme-progress-learning.png",
-   "due": "2027-01-12"
+   "due": "2026-12-22"
   },
   {
    "id": "fbg-2027-01-12-meme-podium-excuses",
@@ -29912,7 +29912,7 @@
    },
    "alt": "Podium meme. First: still picking a name. Second: waiting for the next model. Third: redesigning the logo.",
    "thumb": "assets/thumbs/fbg-2027-01-12-meme-podium-excuses.png",
-   "due": "2027-01-12"
+   "due": "2026-12-21"
   },
   {
    "id": "fbg-2027-01-12-meme-search-claude-code",
@@ -29947,7 +29947,7 @@
    },
    "alt": "Google search box meme. Query: claude code. Suggestions: undo everything, why did it change 40 files, how to say stop, is it okay to say thank you, plan mode.",
    "thumb": "assets/thumbs/fbg-2027-01-12-meme-search-claude-code.png",
-   "due": "2027-01-12"
+   "due": "2026-12-11"
   },
   {
    "id": "fbg-2027-01-12-meme-dictn-agent",
@@ -29982,7 +29982,7 @@
    },
    "alt": "Fake dictionary entry. AI agent, noun. 1. Software that does tasks for you while you watch nervously. 2. An intern that never sleeps and never asks. 3. The reason you now have 400 new files.",
    "thumb": "assets/thumbs/fbg-2027-01-12-meme-dictn-agent.png",
-   "due": "2027-01-12"
+   "due": "2026-12-09"
   }
  ],
  "labels": {
