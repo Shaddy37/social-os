@@ -1,0 +1,262 @@
+[
+ {
+  "id": "fbg-2027-01-08-meme-monk-copying",
+  "folder": "2027-01-08-meme-monk-copying",
+  "made": "2027-01-08",
+  "file": "fbg-meme-monk-copying.png",
+  "title": "Meme: me retyping the AI's code by hand so I understand it, illuminated manuscript",
+  "note": "FB group meme (morning). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Medieval illuminated manuscript. A monk carefully copies by hand with a quill from a glowing laptop on a book stand, rabbits and foxes reading in the margins."
+ },
+ {
+  "id": "fbg-2027-01-08-meme-tweet-junior-senior",
+  "folder": "2027-01-08-meme-tweet-junior-senior",
+  "made": "2027-01-08",
+  "file": "fbg-meme-tweet-junior-senior.png",
+  "title": "Meme: junior devs ask AI how, seniors ask AI why",
+  "note": "FB group meme (midday). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Text post screenshot. Tech Lead: juniors ask the AI how to build it. Seniors ask the AI why it built it like that. Staff engineers ask the AI to stop."
+ },
+ {
+  "id": "fbg-2027-01-08-meme-greek-vase-ai",
+  "folder": "2027-01-08-meme-greek-vase-ai",
+  "made": "2027-01-08",
+  "file": "fbg-meme-greek-vase-ai.png",
+  "title": "Meme: me letting the AI do everything, ancient Greek vase",
+  "note": "FB group meme (afternoon). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding. Also on X 21:00.",
+  "style": "meme",
+  "alt": "Ancient Greek black-figure vase painting. A man lounges on a throne with a goblet while a smiling robot feeds him grapes and fans him with a palm leaf.",
+  "xmain": "Me letting the AI do everything in 2027 🏛️🍇🤖\n⠀\nHow much do you let AI do?",
+  "xmedia": "fbg-meme-greek-vase-ai.png"
+ },
+ {
+  "id": "fbg-2027-01-08-meme-lock-morning",
+  "folder": "2027-01-08-meme-lock-morning",
+  "made": "2027-01-08",
+  "file": "fbg-meme-lock-morning.png",
+  "title": "Meme: my lock screen when I wake up after leaving the agent running",
+  "note": "FB group meme (evening). Share in: vibe coding groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Phone lock screen at 07:02 on Friday January 8. Notifications: Claude Code: done, I also added dark mode. Vercel: 14 deployments. GitHub: 37 commits pushed to main. Notion: the agent created 9 new pages."
+ },
+ {
+  "id": "fbg-2027-01-08-meme-cctv-done-for-today",
+  "folder": "2027-01-08-meme-cctv-done-for-today",
+  "made": "2027-01-08",
+  "file": "fbg-meme-cctv-done-for-today.png",
+  "title": "Meme: security footage of me sneaking back to my laptop after saying I'm done for today",
+  "note": "FB group meme (night). Share in: vibe coding groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Grainy night-vision security camera still. A guy in pajamas tiptoes toward a glowing laptop in a dark home office like a burglar."
+ },
+ {
+  "id": "fbg-2027-01-09-meme-barbarian-config",
+  "folder": "2027-01-09-meme-barbarian-config",
+  "made": "2027-01-09",
+  "file": "fbg-meme-barbarian-config.png",
+  "title": "Meme: me vs one small config file, 80s game box art",
+  "note": "FB group meme (morning). Share in: vibe coding groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "1980s fantasy game box painting. A barbarian in a hoodie raises a glowing keyboard like a sword against a giant dragon made of tangled cables."
+ },
+ {
+  "id": "fbg-2027-01-09-meme-claude-jenga",
+  "folder": "2027-01-09-meme-claude-jenga",
+  "made": "2027-01-09",
+  "file": "fbg-meme-claude-jenga.png",
+  "title": "Meme: me, the app finally works, Claude Code improving one small thing",
+  "note": "FB group meme (midday). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding. Also on X 21:00.",
+  "style": "meme",
+  "alt": "Two-panel pencil meme. Top: me proudly showing a tall block tower to a Claude-logo-head person. Bottom: the Claude-head touches one block and the whole tower crashes down while I scream.",
+  "xmain": "Me: \"look, the app finally works!\" 🧱\nClaude Code, \"improving\" one small thing: 💥\n⠀\nHas this happened to you?",
+  "xmedia": "fbg-meme-claude-jenga.png"
+ },
+ {
+  "id": "fbg-2027-01-09-meme-quiz-pr-review",
+  "folder": "2027-01-09-meme-quiz-pr-review",
+  "made": "2027-01-09",
+  "file": "fbg-meme-quiz-pr-review.png",
+  "title": "Meme: quiz, how do you review a 2,000-line AI pull request",
+  "note": "FB group meme (afternoon). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Multiple choice quiz meme. How do you review a 2,000-line AI pull request? A read every line. B read the first 10 lines. C read the title. D approve, it looks long and smart, circled."
+ },
+ {
+  "id": "fbg-2027-01-09-meme-sloth-thinking",
+  "folder": "2027-01-09-meme-sloth-thinking",
+  "made": "2027-01-09",
+  "file": "fbg-meme-sloth-thinking.png",
+  "title": "Meme: the AI's thinking animation in real life, sloth",
+  "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Photo of a sleepy sloth hanging from a branch slowly holding a smartphone, eyes half closed."
+ },
+ {
+  "id": "fbg-2027-01-09-meme-oss-starter-pack",
+  "folder": "2027-01-09-meme-oss-starter-pack",
+  "made": "2027-01-09",
+  "file": "fbg-meme-oss-starter-pack.png",
+  "title": "Meme: the open source AI starter pack",
+  "note": "FB group meme (night). Share in: open source AI, local LLM, GitHub groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Starter pack meme with logos. Ollama, Hugging Face, Linux, Docker, GitHub, Python, a laptop fan, a 400 GB downloads folder and a sticker-covered laptop."
+ },
+ {
+  "id": "fbg-2027-01-10-meme-duck-interview",
+  "folder": "2027-01-10-meme-duck-interview",
+  "made": "2027-01-10",
+  "file": "fbg-meme-duck-interview.png",
+  "title": "Meme: the rubber duck at its job interview after AI replaced it",
+  "note": "FB group meme (morning). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "3D toy render. A nervous yellow rubber duck in a tiny tie sits at a job interview facing three stern robots in suits with clipboards."
+ },
+ {
+  "id": "fbg-2027-01-10-meme-drake-commit",
+  "folder": "2027-01-10-meme-drake-commit",
+  "made": "2027-01-10",
+  "file": "fbg-meme-drake-commit.png",
+  "title": "Meme: asking the AI to fix it vs committing first",
+  "note": "FB group meme (midday). Share in: vibe coding groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-row reaction meme. Top: guy refusing, next to asking the AI to fix it right away. Bottom: same guy pointing, next to committing first, then asking the AI."
+ },
+ {
+  "id": "fbg-2027-01-10-meme-evolution-dev",
+  "folder": "2027-01-10-meme-evolution-dev",
+  "made": "2027-01-10",
+  "file": "fbg-meme-evolution-dev.png",
+  "title": "Meme: the evolution of the developer",
+  "note": "FB group meme (afternoon). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding. Also on X 21:00.",
+  "style": "meme",
+  "alt": "Evolution of man illustration. Ape, caveman, upright human, hunched person at a laptop, then a person lying flat on the floor talking to a laptop.",
+  "xmain": "The evolution of the developer 🐒➡️🧍➡️💻➡️🛌\n⠀\nWhich stage are you?",
+  "xmedia": "fbg-meme-evolution-dev.png"
+ },
+ {
+  "id": "fbg-2027-01-10-meme-claude-binder",
+  "folder": "2027-01-10-meme-claude-binder",
+  "made": "2027-01-10",
+  "file": "fbg-meme-claude-binder.png",
+  "title": "Meme: the fix was one line, Claude's summary of the fix",
+  "note": "FB group meme (evening). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel pencil meme. Top: a Claude-logo-head person writes one tiny line on a sticky note. Bottom: the Claude-head proudly hands me an enormous binder report with charts and tabs and I buckle under its weight."
+ },
+ {
+  "id": "fbg-2027-01-10-meme-align-prompts",
+  "folder": "2027-01-10-meme-align-prompts",
+  "made": "2027-01-10",
+  "file": "fbg-meme-align-prompts.png",
+  "title": "Meme: prompt writing styles alignment chart",
+  "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Alignment chart without logos. Lawful good: role, context, goal, examples. Neutral good: please and thank you. Chaotic good: one emoji. Lawful neutral: a 2,000-word spec. True neutral: fix. Chaotic neutral: a screenshot and a question mark. Lawful evil: you are an expert with 40 years experience. Neutral evil: do it again but better. Chaotic evil: all caps NO."
+ },
+ {
+  "id": "fbg-2027-01-11-meme-sock-puppet-demo",
+  "folder": "2027-01-11-meme-sock-puppet-demo",
+  "made": "2027-01-11",
+  "file": "fbg-meme-sock-puppet-demo.png",
+  "title": "Meme: most AI demos, sock puppet show for investors",
+  "note": "FB group meme (morning). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Photo of a sock puppet theater. A robot sock puppet and a colorful sock puppet perform for an audience of businesspeople holding checkbooks, the human arms clearly visible inside the puppets."
+ },
+ {
+  "id": "fbg-2027-01-11-meme-imsg-dev-friend",
+  "folder": "2027-01-11-meme-imsg-dev-friend",
+  "made": "2027-01-11",
+  "file": "fbg-meme-imsg-dev-friend.png",
+  "title": "Meme: my friend wants me to build his app idea",
+  "note": "FB group meme (midday). Share in: vibe coding groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Text message chat with Old Friend. Friend: hey, you do AI stuff right? Me: kind of. Friend: I have an app idea, it's like Uber but for everything. Me: ... Friend: we split it 50/50. You build it, I have the idea."
+ },
+ {
+  "id": "fbg-2027-01-11-meme-chatgpt-dinner",
+  "folder": "2027-01-11-meme-chatgpt-dinner",
+  "made": "2027-01-11",
+  "file": "fbg-meme-chatgpt-dinner.png",
+  "title": "Meme: quick dinner idea, ChatGPT",
+  "note": "FB group meme (afternoon). Share in: ChatGPT, OpenAI groups. White, bold caption, no branding. Also on X 21:00.",
+  "style": "meme",
+  "alt": "Two-panel pencil meme. Top: a hungry developer asks a ChatGPT-logo-head chef for something quick. Bottom: the chef proudly presents a giant banquet table with ten courses, a towering cake and a long menu scroll while I hold a small bowl of instant noodles.",
+  "xmain": "Me: \"quick dinner idea?\" 🍜\nChatGPT: a 10-course banquet with a shopping list and a wine pairing 🍽️🎂📜\n⠀\nDo you use AI for cooking?",
+  "xmedia": "fbg-meme-chatgpt-dinner.png"
+ },
+ {
+  "id": "fbg-2027-01-11-meme-horo-vibe",
+  "folder": "2027-01-11-meme-horo-vibe",
+  "made": "2027-01-11",
+  "file": "fbg-meme-horo-vibe.png",
+  "title": "Meme: your vibe coder sign",
+  "note": "FB group meme (evening). Share in: vibe coding groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Horoscope meme with logos. Cursor: you will accept a change you did not read. Lovable: you will build 3 apps before lunch. Replit: you will deploy from your phone at a wedding. v0: your UI will be gorgeous and do nothing. Claude Code: you will say just one more prompt, 40 times. Windsurf: you will try a new editor again."
+ },
+ {
+  "id": "fbg-2027-01-11-meme-warn-prod",
+  "folder": "2027-01-11-meme-warn-prod",
+  "made": "2027-01-11",
+  "file": "fbg-meme-warn-prod.png",
+  "title": "Meme: warning sign, production, think before you prompt",
+  "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Yellow hazard sign. DANGER. You are in production. Think before you press enter."
+ },
+ {
+  "id": "fbg-2027-01-12-meme-hf-boxes",
+  "folder": "2027-01-12-meme-hf-boxes",
+  "made": "2027-01-12",
+  "file": "fbg-meme-hf-boxes.png",
+  "title": "Meme: 2 million free models vs my 256 GB laptop",
+  "note": "FB group meme (morning). Share in: open source AI, local LLM, GitHub groups. White, bold caption, no branding. Also on X 21:00.",
+  "style": "meme",
+  "alt": "Two-panel pencil meme. Top: a happy emoji-head person hands out boxes from an endless warehouse of free boxes. Bottom: my tiny apartment stuffed floor to ceiling with boxes, my laptop buried and smoking, only my hand sticking out.",
+  "xmain": "Open source: \"here are 2 million free models!\" 📦😊\nMe, with a 256 GB laptop: 📦📦📦🖐️\n⠀\nHow full is your disk right now?",
+  "xmedia": "fbg-meme-hf-boxes.png"
+ },
+ {
+  "id": "fbg-2027-01-12-meme-progress-learning",
+  "folder": "2027-01-12-meme-progress-learning",
+  "made": "2027-01-12",
+  "file": "fbg-meme-progress-learning.png",
+  "title": "Meme: what I learned this week",
+  "note": "FB group meme (midday). Share in: vibe coding groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Progress bar meme. New AI tools tried 100 percent. Tutorials started 100 percent. Tutorials finished 5 percent. Things I can build without AI 12 percent."
+ },
+ {
+  "id": "fbg-2027-01-12-meme-podium-excuses",
+  "folder": "2027-01-12-meme-podium-excuses",
+  "made": "2027-01-12",
+  "file": "fbg-meme-podium-excuses.png",
+  "title": "Meme: top reasons my app is not live yet, podium",
+  "note": "FB group meme (afternoon). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Podium meme. First: still picking a name. Second: waiting for the next model. Third: redesigning the logo."
+ },
+ {
+  "id": "fbg-2027-01-12-meme-search-claude-code",
+  "folder": "2027-01-12-meme-search-claude-code",
+  "made": "2027-01-12",
+  "file": "fbg-meme-search-claude-code.png",
+  "title": "Meme: claude code, Google autocomplete",
+  "note": "FB group meme (evening). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Google search box meme. Query: claude code. Suggestions: undo everything, why did it change 40 files, how to say stop, is it okay to say thank you, plan mode."
+ },
+ {
+  "id": "fbg-2027-01-12-meme-dictn-agent",
+  "folder": "2027-01-12-meme-dictn-agent",
+  "made": "2027-01-12",
+  "file": "fbg-meme-dictn-agent.png",
+  "title": "Meme: dictionary definition of AI agent",
+  "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Fake dictionary entry. AI agent, noun. 1. Software that does tasks for you while you watch nervously. 2. An intern that never sleeps and never asks. 3. The reason you now have 400 new files."
+ }
+]

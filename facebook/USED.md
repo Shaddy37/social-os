@@ -282,3 +282,28 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2027-01-07 | meme-venn-senior-dev | meme (venn) | humor | venn diagram knows how to code, knows when not to, senior developer |
 | 2027-01-07 | meme-dictn-hallucination | meme (dictn) | humor | dictionary hallucination AI false confidence function never existed my time estimate |
 | 2027-01-07 | meme-pie-meeting | meme (pie) | humor | pie chart AI meeting saying AI demo breaks security question explore decisions |
+| 2027-01-08 | meme-monk-copying | meme (full) | humor | illuminated manuscript monk copying by hand from a glowing laptop |
+| 2027-01-08 | meme-tweet-junior-senior | meme (tweet) | humor | text post juniors ask AI how, seniors ask why, staff ask it to stop |
+| 2027-01-08 | meme-greek-vase-ai | meme (full) | humor | Greek vase man on throne robot feeding grapes and fanning |
+| 2027-01-08 | meme-lock-morning | meme (lock) | humor | lock screen morning Claude Code added dark mode Vercel 14 deployments GitHub 37 commits |
+| 2027-01-08 | meme-cctv-done-for-today | meme (full) | humor | night vision cctv guy in pajamas sneaking to glowing laptop |
+| 2027-01-09 | meme-barbarian-config | meme (full) | humor | 80s game box barbarian keyboard sword vs dragon of cables |
+| 2027-01-09 | meme-claude-jenga | meme (viral) | humor | showing block tower to Claude head, Claude touches one block tower crashes |
+| 2027-01-09 | meme-quiz-pr-review | meme (quiz) | humor | quiz review 2000 line AI pull request read every line first 10 title approve |
+| 2027-01-09 | meme-sloth-thinking | meme (full) | humor | sleepy sloth slowly holding a smartphone thinking |
+| 2027-01-09 | meme-oss-starter-pack | meme (starter) | humor | open source AI starter pack Ollama Hugging Face Linux Docker GitHub Python |
+| 2027-01-10 | meme-duck-interview | meme (full) | humor | rubber duck in tie at job interview with three robot interviewers |
+| 2027-01-10 | meme-drake-commit | meme (react) | humor | reaction meme refuse asking AI to fix right away, point at commit first then ask |
+| 2027-01-10 | meme-evolution-dev | meme (full) | humor | evolution of man ape caveman human hunched at laptop lying flat talking to laptop |
+| 2027-01-10 | meme-claude-binder | meme (viral) | humor | Claude head writes one line on sticky note, then hands an enormous binder report |
+| 2027-01-10 | meme-align-prompts | meme (align) | humor | alignment chart prompt writing styles |
+| 2027-01-11 | meme-sock-puppet-demo | meme (full) | humor | sock puppet show robot puppet with human arm visible for investors with checkbooks |
+| 2027-01-11 | meme-imsg-dev-friend | meme (imsg) | humor | chat friend you do AI stuff, app idea Uber for everything, split 50/50 you build it |
+| 2027-01-11 | meme-chatgpt-dinner | meme (viral) | humor | hungry dev asks ChatGPT chef, chef presents giant banquet, dev holds instant noodles |
+| 2027-01-11 | meme-horo-vibe | meme (horo) | humor | vibe coder horoscope Cursor Lovable Replit v0 Claude Code Windsurf |
+| 2027-01-11 | meme-warn-prod | meme (warn) | humor | danger sign you are in production think before you press enter |
+| 2027-01-12 | meme-hf-boxes | meme (viral) | humor | emoji head hands out free boxes, apartment stuffed with boxes laptop buried |
+| 2027-01-12 | meme-progress-learning | meme (progress) | humor | progress bars tools tried tutorials started finished build without AI |
+| 2027-01-12 | meme-podium-excuses | meme (podium) | humor | podium reasons app not live picking a name waiting next model redesigning logo |
+| 2027-01-12 | meme-search-claude-code | meme (search) | humor | google autocomplete claude code undo everything changed 40 files how to say stop thank you plan mode |
+| 2027-01-12 | meme-dictn-agent | meme (dictn) | humor | dictionary AI agent does tasks while you watch nervously, intern never sleeps never asks, 400 new files |

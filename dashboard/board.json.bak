@@ -28083,6 +28083,956 @@
    "alt": "Year in review card with a purple to orange gradient. My AI's 2026 wrapped, about me. Most asked question: why is this not working. Times I said do not change anything: 340. Times it changed something anyway: 340. Favorite word: again.",
    "thumb": "assets/thumbs/fbg-2027-01-02-meme-ai-wrapped-of-me.png",
    "due": "2027-01-02"
+  },
+  {
+   "id": "fbg-2027-01-03-meme-monet-email-agent",
+   "type": "facebook",
+   "title": "Meme: me after setting up an agent to answer my emails, impressionist painting",
+   "made": "2027-01-03",
+   "note": "FB group meme (morning). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-03/fbg-meme-monet-email-agent.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me after setting up an AI agent to answer my emails 🌸🛟\n⠀\nWould you let AI answer your emails?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Inbox zero. Peace 100.\n⠀\nYes or no: you'd trust it with your inbox? 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "What it replied to my boss is a problem for future me.\n⠀\nTag the friend who needs this agent 👇"
+     }
+    ]
+   },
+   "alt": "Impressionist oil painting of a lily pond with a bridge. A relaxed guy in sunglasses floats on a pink ring with a laptop on his chest.",
+   "thumb": "assets/thumbs/fbg-2027-01-03-meme-monet-email-agent.png",
+   "due": "2027-01-03"
+  },
+  {
+   "id": "fbg-2027-01-03-meme-brain-debugging",
+   "type": "facebook",
+   "title": "Meme: expanding brain of debugging",
+   "made": "2027-01-03",
+   "note": "FB group meme (midday). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-03/fbg-meme-brain-debugging.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "🧠 Reading the error\n🧠✨ Googling the error\n🧠🌟 Pasting it into AI\n🌌 Asking the AI why its fix made a new error\n⠀\nWhich level are you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Level 4 is a loop. I live in the loop.\n⠀\n1, 2, 3 or 4? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Enlightenment is just error messages all the way down.\n⠀\nTag a level 4 friend 😂"
+     }
+    ]
+   },
+   "alt": "Expanding brain meme. Reading the error. Googling the error. Pasting the error into AI. Asking the AI why the AI's fix made a new error.",
+   "thumb": "assets/thumbs/fbg-2027-01-03-meme-brain-debugging.png",
+   "due": "2027-01-03"
+  },
+  {
+   "id": "fbg-2027-01-03-meme-superhero-no-ai",
+   "type": "facebook",
+   "title": "Meme: me after fixing a bug without asking AI, superhero comic",
+   "made": "2027-01-03",
+   "note": "FB group meme (afternoon). Share in: vibe coding groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-03/fbg-meme-superhero-no-ai.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me after fixing a bug WITHOUT asking AI ⚡🦸\n⠀\nWhen did you last fix one alone?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "It was a missing comma. I am a legend.\n⠀\nYes or no: you fixed one alone this week? 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The crowd is my rubber duck.\n⠀\nTag the friend who deserves a cape 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-superhero-no-ai.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Me after fixing a bug WITHOUT asking AI ⚡🦸\n⠀\nWhen did you last fix one alone?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Superhero comic splash. A caped guy in a hoodie holds a glowing laptop above his head on a rooftop while lightning strikes and a crowd cheers.",
+   "thumb": "assets/thumbs/fbg-2027-01-03-meme-superhero-no-ai.png",
+   "due": "2027-01-03"
+  },
+  {
+   "id": "fbg-2027-01-03-meme-tweet-whats-new",
+   "type": "facebook",
+   "title": "Meme: normal people vs AI people, what is new",
+   "made": "2027-01-03",
+   "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-03/fbg-meme-tweet-whats-new.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Talking to AI people in 2027 🫠\n⠀\nHow many launches did you see this week?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"The one from Tuesday is already old.\" It's Thursday.\n⠀\nCan you keep up? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Every week is a new era.\n⠀\nTag the friend who knows every launch 👇"
+     }
+    ]
+   },
+   "alt": "Text post screenshot. Normal people: what's new? AI people: a new model, 3 new agents, a new framework, and the one from Tuesday is already old.",
+   "thumb": "assets/thumbs/fbg-2027-01-03-meme-tweet-whats-new.png",
+   "due": "2027-01-03"
+  },
+  {
+   "id": "fbg-2027-01-03-meme-cloud-down-kawaii",
+   "type": "facebook",
+   "title": "Meme: when the cloud goes down, kawaii crying cloud",
+   "made": "2027-01-03",
+   "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-03/fbg-meme-cloud-down-kawaii.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "When one cloud provider goes down and half the internet stops ☁️😭\n⠀\nWhich apps broke for you last time?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "One cloud cries. Every app cries with it.\n⠀\nDo you have a backup plan? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The cloud is just someone else's computer. Having a bad day.\n⠀\nTag the friend who got paged 👇"
+     }
+    ]
+   },
+   "alt": "Kawaii sticker illustration. A big crying cloud rains tiny sad laptops and phones onto a sad little server box.",
+   "thumb": "assets/thumbs/fbg-2027-01-03-meme-cloud-down-kawaii.png",
+   "due": "2027-01-03"
+  },
+  {
+   "id": "fbg-2027-01-04-meme-funnel-startups",
+   "type": "facebook",
+   "title": "Meme: startups in 2027, money into an AI funnel, one paper airplane out",
+   "made": "2027-01-04",
+   "note": "FB group meme (morning). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-04/fbg-meme-funnel-startups.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Startups in 2027 💰➡️🤖➡️✈️\n⠀\nWhat's the most expensive tiny feature you've seen?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Millions in. One paper airplane out.\n⠀\nYes or no: AI hype is still a bubble? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "It flies. A little.\n⠀\nTag a founder who will feel this 😂"
+     }
+    ]
+   },
+   "alt": "1960s mid-century illustration. A businessman pours a mountain of coins into a giant funnel with a robot head, and one tiny paper airplane comes out the bottom.",
+   "thumb": "assets/thumbs/fbg-2027-01-04-meme-funnel-startups.png",
+   "due": "2027-01-04"
+  },
+  {
+   "id": "fbg-2027-01-04-meme-feedback-claude-vs-gpt",
+   "type": "facebook",
+   "title": "Meme: asking Claude vs ChatGPT for feedback on my idea",
+   "made": "2027-01-04",
+   "note": "FB group meme (midday). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-04/fbg-meme-feedback-claude-vs-gpt.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Claude, when I ask for feedback on my idea: 🤔 \"here are 6 problems\"\nChatGPT, same idea: 🎉📣 \"AMAZING!\"\n⠀\nWhich one do you ask first?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "One is a critic. One is a hype man.\n⠀\nWho do you trust more? 1 or 2 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "I ask both. Then I believe the nice one.\n⠀\nTag the friend who needs honest feedback 😂"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-feedback-claude-vs-gpt.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Claude, when I ask for feedback on my idea: 🤔 \"here are 6 problems\"\nChatGPT, same idea: 🎉📣 \"AMAZING!\"\n⠀\nWhich one do you ask first?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: a Claude-logo-head person calmly explaining problems while I sit with arms crossed. Bottom: a ChatGPT-logo-head person jumping as a cheerleader with pom-poms, balloons and a confetti cannon while I stay unconvinced.",
+   "thumb": "assets/thumbs/fbg-2027-01-04-meme-feedback-claude-vs-gpt.png",
+   "due": "2027-01-04"
+  },
+  {
+   "id": "fbg-2027-01-04-meme-vibe-coder-label",
+   "type": "facebook",
+   "title": "Meme: nutrition facts of one vibe coding session",
+   "made": "2027-01-04",
+   "note": "FB group meme (afternoon). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-04/fbg-meme-vibe-coder-label.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Nutrition facts: one vibe coding session 🧾\n⠀\nWhat does your label say?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Git commits: 0. Bold strategy.\n⠀\nDo you commit often? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "\"Almost done\" x 19.\n⠀\nTag the friend who never commits 👇"
+     }
+    ]
+   },
+   "alt": "Nutrition label meme. Serving size: 1 session, 6 hours. Prompts 140. Files changed 312. Files I opened 4. Git commits 0. Times I said almost done 19.",
+   "thumb": "assets/thumbs/fbg-2027-01-04-meme-vibe-coder-label.png",
+   "due": "2027-01-04"
+  },
+  {
+   "id": "fbg-2027-01-04-meme-whiteboard-simple-agent",
+   "type": "facebook",
+   "title": "Meme: me explaining my simple agent setup, whiteboard",
+   "made": "2027-01-04",
+   "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-04/fbg-meme-whiteboard-simple-agent.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me explaining my \"simple\" AI agent setup to the team 🧑‍🏫➡️🌀\n⠀\nHow many agents is too many?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "It's simple. Agent 1 asks agent 2 who asks agent 7.\n⠀\nDo you build multi-agent setups? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The coworkers' faces say everything.\n⠀\nTag the friend with the most complex setup 👇"
+     }
+    ]
+   },
+   "alt": "Office photo. A proud man points at a whiteboard covered in a chaotic flowchart of boxes and tangled arrows while two coworkers stare blankly.",
+   "thumb": "assets/thumbs/fbg-2027-01-04-meme-whiteboard-simple-agent.png",
+   "due": "2027-01-04"
+  },
+  {
+   "id": "fbg-2027-01-04-meme-imsg-ai-girlfriend-code",
+   "type": "facebook",
+   "title": "Meme: friend asks if I am seeing someone, it's Claude",
+   "made": "2027-01-04",
+   "note": "FB group meme (night). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-04/fbg-meme-imsg-ai-girlfriend-code.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "My friends finding out about my new relationship 📱💘\n⠀\nWho do you talk to most every day?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"We talk every day and it fixes my problems.\"\n⠀\nIs your screen time mostly AI? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "It's a healthy relationship. Mostly.\n⠀\nTag the friend who is in a relationship with Claude 👇"
+     }
+    ]
+   },
+   "alt": "Text message chat with Best Friend. Friend: you've been busy, are you seeing someone? Me: kind of. Friend: who? Me: we talk every day, it fixes my problems. Friend: is it Claude? Me: ...",
+   "thumb": "assets/thumbs/fbg-2027-01-04-meme-imsg-ai-girlfriend-code.png",
+   "due": "2027-01-04"
+  },
+  {
+   "id": "fbg-2027-01-05-meme-wanted-bug",
+   "type": "facebook",
+   "title": "Meme: wanted poster, the bug from production",
+   "made": "2027-01-05",
+   "note": "FB group meme (morning). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-05/fbg-meme-wanted-bug.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "The bug from production. Still at large. 🤠🐛\n⠀\nSeen it? Report to the nearest developer."
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Last seen: only on the client's laptop.\n⠀\nWhat's the longest a bug has hidden from you? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Reward: one night of sleep.\n⠀\nTag the sheriff of your codebase 😂"
+     }
+    ]
+   },
+   "alt": "Wild West wanted poster with an ink drawing of a masked cartoon bug, reading WANTED and REWARD.",
+   "thumb": "assets/thumbs/fbg-2027-01-05-meme-wanted-bug.png",
+   "due": "2027-01-05"
+  },
+  {
+   "id": "fbg-2027-01-05-meme-ai-search-terms",
+   "type": "facebook",
+   "title": "Meme: is gemini, Google autocomplete",
+   "made": "2027-01-05",
+   "note": "FB group meme (midday). Share in: Gemini, Google AI groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-05/fbg-meme-ai-search-terms.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "What everyone asks about Gemini 🔎\n⠀\nWhich one have you searched?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"Why is it in my fridge\" is a fair question.\n⠀\nPick one, 1 to 5 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Gemini is everywhere. Literally.\n⠀\nTag a Gemini fan 😂"
+     }
+    ]
+   },
+   "alt": "Google search box meme. Query: is gemini. Suggestions: better than ChatGPT, reading my emails, the same as Bard, free, why is it in my fridge.",
+   "thumb": "assets/thumbs/fbg-2027-01-05-meme-ai-search-terms.png",
+   "due": "2027-01-05"
+  },
+  {
+   "id": "fbg-2027-01-05-meme-gemini-everywhere",
+   "type": "facebook",
+   "title": "Meme: me opening any Google app, Gemini every single time",
+   "made": "2027-01-05",
+   "note": "FB group meme (afternoon). Share in: Gemini, Google AI groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-05/fbg-meme-gemini-everywhere.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: opens any Google app 📧📄📊\nGemini, every single time: ✨👋 \"Hi! Can I help?\"\n⠀\nWhere did Gemini surprise you last?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Gmail. Docs. Sheets. My fridge.\n⠀\nHelpful or too much? 1 or 2 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "I just wanted to read one email.\n⠀\nTag the friend who sees Gemini everywhere 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-gemini-everywhere.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Me: opens any Google app 📧📄📊\nGemini, every single time: ✨👋 \"Hi! Can I help?\"\n⠀\nWhere did Gemini surprise you last?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: me opening the fridge and a drawer at home. Bottom: a Gemini-star-head person popping out of the fridge, the drawer and the shower curtain at once waving hello while I jump in surprise.",
+   "thumb": "assets/thumbs/fbg-2027-01-05-meme-gemini-everywhere.png",
+   "due": "2027-01-05"
+  },
+  {
+   "id": "fbg-2027-01-05-meme-captcha-ai-slop",
+   "type": "facebook",
+   "title": "Meme: select all squares with words only AI uses",
+   "made": "2027-01-05",
+   "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-05/fbg-meme-captcha-ai-slop.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Select all squares with words only AI uses 🧩\n⠀\nWhich word gives it away for you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "If I see \"seamless\" I stop reading.\n⠀\nWhat's the most AI word ever? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Humans say \"ok\". AI says \"robust tapestry\".\n⠀\nTag the friend who can spot AI writing 😂"
+     }
+    ]
+   },
+   "alt": "CAPTCHA meme. Select all squares with words only AI uses. Selected: tapestry, robust, seamless, elevate, in today's fast-paced world. Not selected: lol, bro, ok.",
+   "thumb": "assets/thumbs/fbg-2027-01-05-meme-captcha-ai-slop.png",
+   "due": "2027-01-05"
+  },
+  {
+   "id": "fbg-2027-01-05-meme-anime-hill-shipped",
+   "type": "facebook",
+   "title": "Meme: me and Claude after finally shipping, anime night sky",
+   "made": "2027-01-05",
+   "note": "FB group meme (night). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-05/fbg-meme-anime-hill-shipped.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me and Claude after finally shipping the project 🌠🤖\n⠀\nWhat did you ship this week?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The laptop is closed. For once.\n⠀\nDid you ship something this month? Yes or no 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Wholesome moment. Until the first bug report.\n⠀\nTag your coding partner (human or AI) 😂"
+     }
+    ]
+   },
+   "alt": "Painterly anime night scene. A developer and a small round robot sit on a grassy hill sharing a blanket, watching shooting stars, a closed laptop between them.",
+   "thumb": "assets/thumbs/fbg-2027-01-05-meme-anime-hill-shipped.png",
+   "due": "2027-01-05"
+  },
+  {
+   "id": "fbg-2027-01-06-meme-snakes-ladders",
+   "type": "facebook",
+   "title": "Meme: vibe coding progress, snakes and ladders",
+   "made": "2027-01-06",
+   "note": "FB group meme (morning). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-06/fbg-meme-snakes-ladders.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Vibe coding progress 🎲🐍\n⠀\nWhat's your biggest snake this week?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Tiny ladder: \"it works!\" Giant snake: \"I refreshed the page.\"\n⠀\nRelatable? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Back to square one. Again.\n⠀\nTag the friend who just slid down a snake 👇"
+     }
+    ]
+   },
+   "alt": "Board game illustration. Tiny ladders and enormous snakes; a little developer game piece with a laptop slides down a giant snake back to the start.",
+   "thumb": "assets/thumbs/fbg-2027-01-06-meme-snakes-ladders.png",
+   "due": "2027-01-06"
+  },
+  {
+   "id": "fbg-2027-01-06-meme-claude-stranger",
+   "type": "facebook",
+   "title": "Meme: me and Claude after a long day vs Claude in the next chat",
+   "made": "2027-01-06",
+   "note": "FB group meme (midday). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-06/fbg-meme-claude-stranger.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me and Claude after a 6-hour session: 🙌🤝\nClaude in a new chat: \"Nice to meet you!\" 🙂\n⠀\nDo you keep one long chat or start fresh?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "We built an app together. It doesn't know me.\n⠀\nNew chat or same chat? 1 or 2 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Write it down. Every time.\n⠀\nTag the friend who lost their best chat 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: me and a Claude-logo-head person high-fiving after a long day of work. Bottom: the next morning the Claude-head shakes my hand politely like a stranger while I look heartbroken.",
+   "thumb": "assets/thumbs/fbg-2027-01-06-meme-claude-stranger.png",
+   "due": "2027-01-06"
+  },
+  {
+   "id": "fbg-2027-01-06-meme-ai-model-tier",
+   "type": "facebook",
+   "title": "Meme: AI assistants by personality, tier list",
+   "made": "2027-01-06",
+   "note": "FB group meme (afternoon). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-06/fbg-meme-ai-model-tier.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "AI assistants by personality, tier list 🤖\n⠀\nWhich one do you work with?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "S tier: \"I don't know.\" The rarest.\n⠀\nWhat would you put in F? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Every AI is in every tier on different days.\n⠀\nTag the friend with an F tier assistant 😂"
+     }
+    ]
+   },
+   "alt": "Tier list meme with logos. S: the one that says I don't know. A: the one that asks a question first. B: the one that writes an essay. C: the one that agrees with everything. F: the one that changes 40 files.",
+   "thumb": "assets/thumbs/fbg-2027-01-06-meme-ai-model-tier.png",
+   "due": "2027-01-06"
+  },
+  {
+   "id": "fbg-2027-01-06-meme-nobody-new-model",
+   "type": "facebook",
+   "title": "Meme: nobody, me switching my whole stack to the model that came out 4 hours ago",
+   "made": "2027-01-06",
+   "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-06/fbg-meme-nobody-new-model.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Nobody:\nNot even the people who built it:\nMe: switches my whole project to the model that came out 4 hours ago 🚀\n⠀\nHow fast do you switch?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Benchmarks? Haven't read them. Switched anyway.\n⠀\nNew model day 1: yes or no? 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Loyalty lasts until the next launch.\n⠀\nTag the friend who switches every week 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-nobody-new-model.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Nobody:\nNot even the people who built it:\nMe: switches my whole project to the model that came out 4 hours ago 🚀\n⠀\nHow fast do you switch?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Text meme on white. Nobody: Not even the developers who built it: Me, switching my whole project to the model that came out 4 hours ago. A rocket cutout in the corner.",
+   "thumb": "assets/thumbs/fbg-2027-01-06-meme-nobody-new-model.png",
+   "due": "2027-01-06"
+  },
+  {
+   "id": "fbg-2027-01-06-meme-dialog-tokens",
+   "type": "facebook",
+   "title": "Meme: retro error, you have reached your limit, try again in 4 hours",
+   "made": "2027-01-06",
+   "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-06/fbg-meme-dialog-tokens.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "My brain at 3 PM 🪟☕\n⠀\nCoffee or AI?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Error: brain limit reached.\n⠀\n1 Get coffee or 2 Ask AI instead? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The AI has limits. So do I.\n⠀\nTag the friend who hits their limit by lunch 😂"
+     }
+    ]
+   },
+   "alt": "Retro error dialog titled Your Productivity. Message: your brain has reached its limit for today. Try again after coffee. Buttons: Get coffee, Ask AI instead.",
+   "thumb": "assets/thumbs/fbg-2027-01-06-meme-dialog-tokens.png",
+   "due": "2027-01-06"
+  },
+  {
+   "id": "fbg-2027-01-07-meme-facade-app",
+   "type": "facebook",
+   "title": "Meme: my vibe-coded app, front vs behind the scenes",
+   "made": "2027-01-07",
+   "note": "FB group meme (morning). Share in: vibe coding groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-07/fbg-meme-facade-app.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "My vibe-coded app, from the front: 🏡✨\nBehind the scenes: 🪵🩹🤖😰\n⠀\nWhat's holding your app up?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Beautiful UI. Held up by tape and one robot.\n⠀\nIs your app like this? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The users see the house. You see the tape.\n⠀\nTag the friend whose app is a movie set 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-facade-app.png"
+     },
+     {
+      "label": "Main post",
+      "text": "My vibe-coded app, from the front: 🏡✨\nBehind the scenes: 🪵🩹🤖😰\n⠀\nWhat's holding your app up?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: a proud developer shows off a beautiful modern house to an admiring crowd. Bottom: behind it the house is a flat board held up by duct tape, one stick and a sweating little robot.",
+   "thumb": "assets/thumbs/fbg-2027-01-07-meme-facade-app.png",
+   "due": "2027-01-07"
+  },
+  {
+   "id": "fbg-2027-01-07-meme-ai-kinds-reply",
+   "type": "facebook",
+   "title": "Meme: two kinds of people when the AI is wrong",
+   "made": "2027-01-07",
+   "note": "FB group meme (midday). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-07/fbg-meme-ai-kinds-reply.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Two kinds of people when the AI gets it wrong 🙃\n⠀\nWhich one are you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Calm explanation or \"NO NO NO NO NO NO\"?\n⠀\n1 or 2 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Option 2 works surprisingly well.\n⠀\nTag the friend who yells at the AI 😂"
+     }
+    ]
+   },
+   "alt": "Two kinds of people meme. Left: explains calmly why it is wrong with examples. Right: types NO in all caps 6 times.",
+   "thumb": "assets/thumbs/fbg-2027-01-07-meme-ai-kinds-reply.png",
+   "due": "2027-01-07"
+  },
+  {
+   "id": "fbg-2027-01-07-meme-venn-senior-dev",
+   "type": "facebook",
+   "title": "Meme: what a senior developer does, venn diagram",
+   "made": "2027-01-07",
+   "note": "FB group meme (afternoon). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-07/fbg-meme-venn-senior-dev.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "What actually makes a senior developer 🟣🟠\n⠀\nAgree?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Writing code is half. Knowing when to not write it is the other half.\n⠀\nWhat would you add? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The best code is the code you didn't write.\n⠀\nTag the most senior dev you know 😂"
+     }
+    ]
+   },
+   "alt": "Venn diagram meme. Left: knows how to code. Right: knows when not to. Middle: senior developer.",
+   "thumb": "assets/thumbs/fbg-2027-01-07-meme-venn-senior-dev.png",
+   "due": "2027-01-07"
+  },
+  {
+   "id": "fbg-2027-01-07-meme-dictn-hallucination",
+   "type": "facebook",
+   "title": "Meme: dictionary definition of hallucination",
+   "made": "2027-01-07",
+   "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-07/fbg-meme-dictn-hallucination.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "hallucination (noun) 📖\n⠀\nWhich one have you seen this week?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Definition 3 is the most common.\n⠀\n1, 2 or 3? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The AI invents functions. I invent deadlines.\n⠀\nTag the friend who estimates \"2 hours\" 😂"
+     }
+    ]
+   },
+   "alt": "Fake dictionary entry. hallucination, noun. 1. When an AI says something false with total confidence. 2. A library function that has never existed. 3. Also, my estimate for how long this feature will take.",
+   "thumb": "assets/thumbs/fbg-2027-01-07-meme-dictn-hallucination.png",
+   "due": "2027-01-07"
+  },
+  {
+   "id": "fbg-2027-01-07-meme-pie-meeting",
+   "type": "facebook",
+   "title": "Meme: what happens in a meeting about AI",
+   "made": "2027-01-07",
+   "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-07/fbg-meme-pie-meeting.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Every meeting about \"adding AI\" 🥧\n⠀\nWhat's your biggest slice?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Decisions: 5%. Saying \"AI\": 40%.\n⠀\nHad one of these this week? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "We will explore it. Again. Next quarter.\n⠀\nTag a coworker from that meeting 👇"
+     }
+    ]
+   },
+   "alt": "Pie chart meme. Saying AI 40 percent, showing a demo that breaks 20, someone asking about security 15, agreeing to explore it 20, actual decisions 5.",
+   "thumb": "assets/thumbs/fbg-2027-01-07-meme-pie-meeting.png",
+   "due": "2027-01-07"
   }
  ],
  "labels": {
