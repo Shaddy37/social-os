@@ -94,3 +94,18 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-11-28 | meme-fifty-k-stars | meme (viral) | humor | open source repo 50k stars trophy wall octocat head, the install guide box of loose screws and parts no instructions |
 | 2026-11-28 | meme-architecture-whisper | meme (viral) | humor | vibe coder explains architecture at whiteboard, Claude-head hiding under the table whispering with cue cards |
 | 2026-11-28 | meme-three-ais-three-ways | meme (viral) | humor | asking 3 AIs the same question crossroads map, Claude ChatGPT Gemini heads point three different directions |
+| 2026-11-29 | meme-are-you-sure | meme (viral) | humor | ChatGPT confidently pointing an arrow sign right, after are you sure it flips the sign left with a nervous bow |
+| 2026-11-29 | meme-codebase-elephant | meme (viral) | humor | pasting my whole codebase into Claude elephant through office door, Claude-head zipping a tiny suitcase around the elephant |
+| 2026-11-29 | meme-turn-gemini-off | meme (viral) | humor | how do I turn Gemini off one small switch, gigantic wall of thousands of switches ladder Gemini-head waving |
+| 2026-11-30 | meme-open-source-atlas | meme (viral) | humor | free open source tool used by millions octocat head holding a city like Atlas, donations this month one coin a fly |
+| 2026-11-30 | meme-vibe-temple | meme (viral) | humor | vibe coder showing the app friends clapping, reading the code first time explorer torch ancient temple symbols Claude-head guide |
+| 2026-11-30 | meme-leaderboard-week | meme (viral) | humor | AI leaderboard Monday Claude-head on top with trophy, Friday OpenAI-head shoves him off Gemini-head climbs a ladder |
+| 2026-12-01 | meme-simplified-database | meme (viral) | humor | empty server room where did the users table go, Claude-head thumbs up dustpan of broken server parts |
+| 2026-12-01 | meme-gemini-timer | meme (viral) | humor | Hey Google set a timer cooking pasta, Gemini reads a long scroll with glasses while the kitchen burns |
+| 2026-12-01 | meme-starred-museum | meme (viral) | humor | starring 30 open source repos gold stars on framed boxes, dusty attic museum cobwebs unused repos |
+| 2026-12-02 | meme-vibe-morning-night | meme (viral) | humor | vibe coding 9 AM suit megaphone director make it beautiful, 9 PM pajamas begging make the button work |
+| 2026-12-02 | meme-in-my-voice | meme (viral) | humor | write this post in my voice ChatGPT-head takes notes, ChatGPT in a cheap wig fake mustache stiff speech developer face-palms |
+| 2026-12-02 | meme-cancel-subscriptions | meme (viral) | humor | cancelling 3 AI subscriptions scissors credit cards, Claude ChatGPT Gemini heads cling to legs begging with flowers |
+| 2026-12-03 | meme-openai-then-google | meme (viral) | humor | OpenAI-head unveils a gadget on stage crowd cheering, Gemini-head sprints in pushing a cart with an identical gadget |
+| 2026-12-03 | meme-vibe-security | meme (viral) | humor | vibe coder celebrating 1,000 users crowd streaming in, back door wide open keys in lock burglar waving politely |
+| 2026-12-03 | meme-deepseek-drop | meme (viral) | humor | blue whale drops a gift box free model, corporate boardroom panic executives screaming whale on screen |
