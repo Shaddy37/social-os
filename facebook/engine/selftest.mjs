@@ -53,6 +53,21 @@ function pack() {
   if (!ok) console.log((r1.stdout + r1.stderr + r2.stdout + r2.stderr).split('\n').map(l => '     ' + l).join('\n'));
   return ok;
 }
+function packBare() {
+  const dir = path.join(TMP, 'posts', '2026-11-09-pack-bare');
+  const files = base();
+  files['post.json'].slug = 'x-bare';
+  files['post.json'].motifs = ['bare meme image test'];
+  files['out/x.png'] = 'png-bare';
+  for (const [f, v] of Object.entries(files)) { fs.mkdirSync(path.dirname(path.join(dir, f)), { recursive: true }); fs.writeFileSync(path.join(dir, f), typeof v === 'string' ? v : JSON.stringify(v)); }
+  const LIB = path.join(TMP, 'lib-bare'), env = { ...process.env, FB_DATA: DATA, IG_USED: IG, FB_LIB: LIB };
+  const r = spawnSync(process.execPath, [path.join(HERE, 'pack.mjs'), dir], { env, encoding: 'utf8' });
+  const out = path.join(LIB, 'posts', '2026-11-09-pack-bare');
+  const ok = r.status === 0 && r.stdout.includes('PACKED') && fs.existsSync(path.join(out, 'card.png'));
+  console.log(`${ok ? 'PASS' : 'FAIL'} pack accepts --bare render output (out/x.png)`);
+  if (!ok) console.log((r.stdout + r.stderr).split('\n').map(l => '     ' + l).join('\n'));
+  return ok;
+}
 let n = 0;
 function run(name, mutate, expectReady, expectText) {
   n++;
@@ -94,7 +109,6 @@ const results = [
   run('a hook over 150 characters is caught', f => { f['captions/v1.txt'] = 'A'.repeat(160) + '\n\nWhich one?'; }, false, 'the hook is'),
   run('meta words on the graphic are caught', f => { f['card.json'].paragraphs[0] = '**Claude Code** is free, according to the docs.'; }, false, 'meta words'),
   run('a newsjack with no source is caught', f => { f['post.json'].angle = 'newsjack'; f['facts.json'] = { facts: [] }; f['card.json'].paragraphs[1] = 'My **whole group** asked about it.'; }, false, 'no sourced fact'),
-  // mission 16: the list card, the study warnings, the pack
   run('a clean list-card is READY', f => { f['post.json'].look = 'list-card'; f['card.json'] = LIST(); }, true, 'list-card'),
   run('a list-card with 2 rows is caught', f => { f['post.json'].look = 'list-card'; f['card.json'] = LIST(); f['card.json'].media.rows.pop(); }, false, 'the list has 2 rows'),
   run('a list-card with 7 rows is caught', f => { f['post.json'].look = 'list-card'; f['card.json'] = LIST(); f['card.json'].media.rows.push('**Four**: one', '**Five**: two', '**Six**: three', '**Seven**: four'); }, false, 'the list has 7 rows'),
@@ -105,6 +119,7 @@ const results = [
   run('line 1 with no question and no number warns, still READY', () => {}, true, 'line 1 has no question and no number'),
   run('logo file names are not card words', f => { f['card.json'].media = { type: 'logos', items: ['claude.svg', 'openai.svg', 'github.svg'] }; }, true),
   pack(),
+  packBare(),
 ];
 if (!process.env.FB_KEEP) fs.rmSync(TMP, { recursive: true, force: true });
 const bad = results.filter(r => !r).length;

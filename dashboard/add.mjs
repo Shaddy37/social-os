@@ -1,15 +1,24 @@
 // Agents add every finished piece here (DISTRIBUTION.md step 2). v2 also loads captions, alt text and a thumbnail.
 // node dashboard/add.mjs --type reel --title "47 Some tool" --made 2026-11-13 --main <mp4 link> --cover <link> --pin <link> \
-//   --captions <folder with the caption .txt files> --thumb <cover.jpg> --note "Cream Cut, 41 s" [--duration 41] [--style "Cream Cut"]
+//   --captions <folder with the caption .txt files> --thumb <cover.jpg> --note "Kinetic r47, 41 s" [--duration 41] [--style "Kinetic"]
 // Caption files it understands (any of these names): instagram(.txt|_caption.txt), youtube.txt (TITLE:/DESCRIPTION:), tiktok.txt,
 //   facebook.txt|facebook-profile.txt, pinterest.txt, linkedin.txt, x.txt, substack-note.txt|note.txt, alt_text.txt|alt-text.txt
 // Update an existing piece with --id <id> --update yes (keeps its statuses).
 // Ship lock (Nov 21): a linkedin/posts/<folder> dated 2026-11-22 or later only goes on the board after
 //   npm run gate -- <folder> passed on these exact files. Any edit after the pass blocks it. No skip flag.
-import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 import { verify, isStrict } from '../scripts/li-gate.mjs'; import { scoreGate } from '../scripts/charlie-score-gate.mjs';
 const dir = path.dirname(fileURLToPath(import.meta.url)); const BOARD = path.join(dir, 'board.json');
 const a = {}; const v = process.argv.slice(2); for (let i = 0; i < v.length; i += 2) a[v[i].replace(/^--/, '')] = v[i + 1];
+
+// Reject dead compressed placeholder URLs before writing to the board
+for (const k of ['main', 'texts', 'cover', 'pin']) {
+  if (a[k] && /^https?:\/\/attachment-\d+/i.test(a[k])) {
+    console.log(`BLOCKED  --${k} uses a placeholder URL (${a[k]}). Use a real local path under dashboard/files/ or a real public URL.`);
+    process.exit(1);
+  }
+}
+
 if (a.captions && fs.existsSync(path.join(a.captions, 'linkedin.txt')) && /linkedin[\\/]posts[\\/]/.test(path.resolve(a.captions)) && isStrict(a.captions)) {
   const g = verify(a.captions);
   if (!g.ok) { console.log('BLOCKED  ' + a.captions + ': ' + g.why + '\n  FIX  npm run gate -- ' + a.captions + '   (fix every FAIL, then add again)'); process.exit(1); }
@@ -24,6 +33,12 @@ if (a.captions && fs.existsSync(path.join(a.captions, 'linkedin.txt')) && /linke
     if (r.status !== 0) { console.log((r.stdout || '') + (r.stderr || '') + '\nBLOCKED  ' + root + (r.status === 3 ? ': carousel NOT MEASURED (pip install pillow)' : ': fails the carousel gate') + '\n  FIX  npm run car -- ' + root); process.exit(1); } } }
 const b = JSON.parse(fs.readFileSync(BOARD, 'utf8'));
 const rd = f => fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').trim();
+function writeBoardAtomic(obj) {
+  try { fs.copyFileSync(BOARD, path.join(os.tmpdir(), 'social-os-board.json.bak')); } catch {}
+  const tmp = BOARD + '.tmp.' + process.pid;
+  fs.writeFileSync(tmp, JSON.stringify(obj, null, 1) + '\n');
+  fs.renameSync(tmp, BOARD);
+}
 function captions(d) {
   const has = (...n) => n.map(x => path.join(d, x)).find(f => fs.existsSync(f));
   const c = {}; let f;
@@ -40,7 +55,9 @@ function captions(d) {
   return { copy: c, alt: alt ? rd(alt) : '' };
 }
 function thumb(src, id) {
-  if (!src) return undefined; const out = path.join(dir, 'assets/thumbs', id.replace(/[^a-z0-9-]/gi, '-') + path.extname(src));
+  if (!src) return undefined;
+  if (!fs.existsSync(src)) { console.log('FAIL  --thumb file not found: ' + src); process.exit(1); }
+  const out = path.join(dir, 'assets/thumbs', id.replace(/[^a-z0-9-]/gi, '-') + path.extname(src));
   fs.mkdirSync(path.dirname(out), { recursive: true }); fs.copyFileSync(src, out); return path.relative(dir, out).split(path.sep).join('/');
 }
 if (a.update && a.id) {
@@ -48,7 +65,7 @@ if (a.update && a.id) {
   if (a.captions) Object.assign(p, captions(a.captions)); if (a.thumb) p.thumb = thumb(a.thumb, p.id);
   for (const k of ['main', 'texts', 'cover', 'pin']) if (a[k]) (p.files = p.files || {})[k] = a[k];
   for (const k of ['note', 'style', 'format']) if (a[k]) p[k] = a[k]; if (a.duration) p.duration = Number(a.duration);
-  fs.writeFileSync(BOARD, JSON.stringify(b, null, 1) + '\n'); console.log('UPDATED ' + p.id); process.exit(0);
+  writeBoardAtomic(b); console.log('UPDATED ' + p.id); process.exit(0);
 }
 if (!a.type || !a.title) { console.log('need --type and --title. types: ' + Object.keys(b.routing).join(', ')); process.exit(1); }
 const plats = (a.platforms ? a.platforms.split(',') : b.routing[a.type]); if (!plats) { console.log('unknown type ' + a.type); process.exit(1); }
@@ -59,4 +76,4 @@ b.pieces.push({ id, type: a.type, title: a.title, made: a.made || new Date().toI
   files: Object.fromEntries(['main', 'texts', 'cover', 'pin'].filter(k => a[k]).map(k => [k, a[k]])),
   status: Object.fromEntries(plats.map(p => [p, 'ready'])), posted: {}, ...cap,
   ...(a.thumb ? { thumb: thumb(a.thumb, id) } : {}), ...(a.duration ? { duration: Number(a.duration) } : {}), ...(a.style ? { style: a.style } : {}), ...(a.format ? { format: a.format } : {}) });
-fs.writeFileSync(BOARD, JSON.stringify(b, null, 1) + '\n'); console.log('ADDED ' + id + ' (' + plats.join(', ') + ')' + (a.captions ? ' with captions for ' + Object.keys(cap.copy).join(', ') : ''));
+writeBoardAtomic(b); console.log('ADDED ' + id + ' (' + plats.join(', ') + ')' + (a.captions ? ' with captions for ' + Object.keys(cap.copy).join(', ') : ''));
