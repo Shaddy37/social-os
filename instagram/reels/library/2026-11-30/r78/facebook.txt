@@ -1,0 +1,3 @@
+Claude Code can open your browser and test the app it just built. Start it with claude --chrome.
+
+It submits the form with bad data, reads the console, finds the bug and fixes the code. It even records a GIF of the flow, and stops to hand you any login or CAPTCHA.

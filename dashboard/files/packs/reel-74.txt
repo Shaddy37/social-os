@@ -1,0 +1,73 @@
+REEL-74 · 74 Boris Cherny's Claude Code setup: 13 tips (Comment SETUP)
+============================================================
+
+## How to run this pack  (328 chars)
+1. Pin the comment below right after posting.
+2. Everyone who comments SETUP: check if they follow, then send the matching DM.
+3. Send the parts in order, then the PDF from the board.
+4. Reply in public with one of the rotating replies, never the same line twice in a row.
+5. Next day, send the follow-up to everyone who got it.
+
+## Pinned comment  (133 chars)
+Comment SETUP and I'll DM you all 13 of Boris Cherny's Claude Code tips as a checklist (follow first, the DM only goes to followers).
+
+## Public reply 1  (21 chars)
+Sent, check your DMs!
+
+## Public reply 2  (25 chars)
+On its way to your inbox.
+
+## Public reply 3  (50 chars)
+Just sent it, tip 13 is the one that matters most.
+
+## Public reply 4  (39 chars)
+Check your DMs, the checklist is there.
+
+## Public reply 5  (50 chars)
+Sent! Start with plan mode, it changes everything.
+
+## Public reply 6  (56 chars)
+In your DMs now. Follow so the next one reaches you too.
+
+## DM: not following yet  (133 chars)
+Hey! Happy to send it. The checklist only goes to followers, so hit follow and reply DONE here, and I'll send all 13 tips right away.
+
+## DM: they follow (send first)  (114 chars)
+Here it is: Boris Cherny's Claude Code setup, 13 tips from the guy who built it. Sending in 3 parts, then the PDF.
+
+## DM part 1 of 3  (760 chars)
+1. Run 5 Claudes in parallel: Number your terminal tabs 1 to 5 and turn on system notifications, so you know the moment one needs input.
+
+2. Run more on the web: Boris runs 5 to 10 extra sessions on claude.ai/code. Hand a local session off to the web with &, and use --teleport to pull it back.
+
+3. Use the strongest model with thinking: He uses the top Opus model with thinking for everything. It is slower per step, but you steer it less, so it finishes faster.
+
+4. One shared CLAUDE.md in git: The whole team edits one CLAUDE.md, checked into git. Every time Claude does something wrong, add a line so it never repeats.
+
+5. Grow CLAUDE.md from code review: Tag @.claude on a teammate's PR to add a learning to CLAUDE.md, using the Claude Code GitHub Action.
+
+## DM part 2 of 3  (846 chars)
+6. Start in Plan mode: Press Shift+Tab twice. Go back and forth until the plan is good, then switch to auto-accept edits. Claude usually one-shots it.
+
+7. Slash commands for the inner loop: Anything you do many times a day becomes a command in .claude/commands/, checked into git. His /commit-push-pr uses inline bash to grab git status first. (2026 note: commands now live inside skills, and old command files still work.)
+
+8. Subagents for every PR: code-simplifier cleans up the code after Claude is done. verify-app tests the app end to end.
+
+9. A PostToolUse hook to format: Claude writes clean code, the hook fixes the last 10 percent so CI never fails on formatting.
+
+10. Pre-allow safe commands: He does not use --dangerously-skip-permissions. He uses /permissions to allow safe bash commands, saved in .claude/settings.json for the team.
+
+## DM part 3 of 3  (603 chars)
+11. Let Claude use your tools: Slack through an MCP server (shared in .mcp.json), the bq CLI for BigQuery, error logs from Sentry.
+
+12. Long tasks verify themselves: Ask for a background agent to check the work, use an agent Stop hook, or the ralph-wiggum plugin. Skip permission prompts only inside a sandbox.
+
+13. Give Claude a way to verify its work: The most important one. Tests, a bash command, or a real browser through the Claude Chrome extension. Boris says this feedback loop gives 2 to 3 times the quality.
+
+Source: Boris Cherny's thread, Jan 2, 2026: x.com/bcherny/status/2007179832300581177
+
+## DM: after the parts  (168 chars)
+That's all 13. The PDF version is attached, it's a checklist you can tick off. If you only try one thing this week, try tip 13: give Claude a way to check its own work.
+
+## Next-day follow-up  (125 chars)
+Quick one: did you try plan mode or the verify loop yet? Tell me which tip you started with, I'm making more reels like this.

@@ -29983,6 +29983,1544 @@
    "alt": "Fake dictionary entry. AI agent, noun. 1. Software that does tasks for you while you watch nervously. 2. An intern that never sleeps and never asks. 3. The reason you now have 400 new files.",
    "thumb": "assets/thumbs/fbg-2027-01-12-meme-dictn-agent.png",
    "due": "2026-12-09"
+  },
+  {
+   "id": "reel-74",
+   "type": "reel",
+   "title": "74 Boris Cherny's Claude Code setup: 13 tips (Comment SETUP)",
+   "made": "2026-11-21",
+   "note": "Kinetic type (gstack-style reference, our gradient): Puck voice, real thread screenshots + B/W cutout. Keyword SETUP, freebie PDF in files/freebies. Source: x.com/bcherny/status/2007179832300581177. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/b2a39920-c6fc-5621-b244-9807524a15ab/r74_boris_setup.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/943ccfb7-951c-51b1-b3d4-697999c42618/r74_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/f4b10cd4-bda7-56c8-945d-e99f1f1bc980/r74_pin.jpg?view=open",
+    "freebie": "files/freebies/SETUP_boris_cherny_claude_code_setup.pdf",
+    "pack": "files/packs/reel-74.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Code creator Boris Cherny's setup: 13 tips, and it's surprisingly vanilla.\n⠀\nHe runs 5 Claudes in parallel, starts in plan mode, keeps one shared CLAUDE.md in git, runs /commit-push-pr dozens of times a day, and makes Claude verify its own work.\n⠀\nComment SETUP and I'll DM you all 13 tips as a checklist (follow first, the DM only goes to followers).\n⠀\nSource: Boris Cherny's thread on X, Jan 2026.\n⠀\n#claudecode #aicoding #anthropic #developertools #codingtips"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "How the Creator of Claude Code Actually Uses It (13 Tips) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Boris Cherny built Claude Code and shared his setup: 5 Claudes in parallel, plan mode first, one shared CLAUDE.md in git, a /commit-push-pr slash command, subagents, and the most important tip, giving Claude a way to verify its work.\n\nComment SETUP for the full 13-tip checklist.\n\nSource: x.com/bcherny/status/2007179832300581177\n\n#claudecode #aicoding #anthropic"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "How the creator of Claude Code actually uses it. Comment SETUP for all 13 tips #claudecode #aicoding #anthropic #codingtips"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "The guy who built Claude Code shared how he actually uses it, and his setup is surprisingly vanilla.\n\n5 Claudes in parallel. Plan mode first. One shared CLAUDE.md in git. /commit-push-pr dozens of times a day. And the big one: give Claude a way to verify its work, which he says gives 2 to 3 times the quality.\n\nComment SETUP and I'll send you all 13 tips as a checklist."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Code Creator's Setup: 13 Tips From Boris Cherny"
+     },
+     {
+      "label": "Description",
+      "text": "How Boris Cherny, creator of Claude Code, actually uses it: 5 parallel sessions, plan mode, a shared CLAUDE.md, slash commands, subagents and a verification loop for 2 to 3 times better results. AI coding tips for developers."
+     }
+    ]
+   },
+   "alt": "Animated reel on a white dotted background with gradient violet to orange accents. Big bold kinetic text explains Boris Cherny's Claude Code setup. A black and white cutout of Boris sits over a spinning gradient Claude starburst, next to a screenshot of his thread. Real screenshots from the thread show his terminal with five numbered tabs, plan mode, his CLAUDE.md, the /commit-push-pr command and his agents folder. Animated keycaps press Shift and Tab, a feedback loop circles between Claude and tests, a big 2-3x appears, and the reel ends on a checklist card and a Follow button with the text Comment SETUP.",
+   "thumb": "assets/thumbs/reel-74.jpg",
+   "duration": 64,
+   "style": "Kinetic",
+   "due": "2026-11-28",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Everyone who comments SETUP: check if they follow, then send the matching DM.\n3. Send the parts in order, then the PDF from the board.\n4. Reply in public with one of the rotating replies, never the same line twice in a row.\n5. Next day, send the follow-up to everyone who got it."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Comment SETUP and I'll DM you all 13 of Boris Cherny's Claude Code tips as a checklist (follow first, the DM only goes to followers)."
+    },
+    {
+     "label": "Public reply 1",
+     "text": "Sent, check your DMs!"
+    },
+    {
+     "label": "Public reply 2",
+     "text": "On its way to your inbox."
+    },
+    {
+     "label": "Public reply 3",
+     "text": "Just sent it, tip 13 is the one that matters most."
+    },
+    {
+     "label": "Public reply 4",
+     "text": "Check your DMs, the checklist is there."
+    },
+    {
+     "label": "Public reply 5",
+     "text": "Sent! Start with plan mode, it changes everything."
+    },
+    {
+     "label": "Public reply 6",
+     "text": "In your DMs now. Follow so the next one reaches you too."
+    },
+    {
+     "label": "DM: not following yet",
+     "text": "Hey! Happy to send it. The checklist only goes to followers, so hit follow and reply DONE here, and I'll send all 13 tips right away."
+    },
+    {
+     "label": "DM: they follow (send first)",
+     "text": "Here it is: Boris Cherny's Claude Code setup, 13 tips from the guy who built it. Sending in 3 parts, then the PDF."
+    },
+    {
+     "label": "DM part 1 of 3",
+     "text": "1. Run 5 Claudes in parallel: Number your terminal tabs 1 to 5 and turn on system notifications, so you know the moment one needs input.\n\n2. Run more on the web: Boris runs 5 to 10 extra sessions on claude.ai/code. Hand a local session off to the web with &, and use --teleport to pull it back.\n\n3. Use the strongest model with thinking: He uses the top Opus model with thinking for everything. It is slower per step, but you steer it less, so it finishes faster.\n\n4. One shared CLAUDE.md in git: The whole team edits one CLAUDE.md, checked into git. Every time Claude does something wrong, add a line so it never repeats.\n\n5. Grow CLAUDE.md from code review: Tag @.claude on a teammate's PR to add a learning to CLAUDE.md, using the Claude Code GitHub Action."
+    },
+    {
+     "label": "DM part 2 of 3",
+     "text": "6. Start in Plan mode: Press Shift+Tab twice. Go back and forth until the plan is good, then switch to auto-accept edits. Claude usually one-shots it.\n\n7. Slash commands for the inner loop: Anything you do many times a day becomes a command in .claude/commands/, checked into git. His /commit-push-pr uses inline bash to grab git status first. (2026 note: commands now live inside skills, and old command files still work.)\n\n8. Subagents for every PR: code-simplifier cleans up the code after Claude is done. verify-app tests the app end to end.\n\n9. A PostToolUse hook to format: Claude writes clean code, the hook fixes the last 10 percent so CI never fails on formatting.\n\n10. Pre-allow safe commands: He does not use --dangerously-skip-permissions. He uses /permissions to allow safe bash commands, saved in .claude/settings.json for the team."
+    },
+    {
+     "label": "DM part 3 of 3",
+     "text": "11. Let Claude use your tools: Slack through an MCP server (shared in .mcp.json), the bq CLI for BigQuery, error logs from Sentry.\n\n12. Long tasks verify themselves: Ask for a background agent to check the work, use an agent Stop hook, or the ralph-wiggum plugin. Skip permission prompts only inside a sandbox.\n\n13. Give Claude a way to verify its work: The most important one. Tests, a bash command, or a real browser through the Claude Chrome extension. Boris says this feedback loop gives 2 to 3 times the quality.\n\nSource: Boris Cherny's thread, Jan 2, 2026: x.com/bcherny/status/2007179832300581177"
+    },
+    {
+     "label": "DM: after the parts",
+     "text": "That's all 13. The PDF version is attached, it's a checklist you can tick off. If you only try one thing this week, try tip 13: give Claude a way to check its own work."
+    },
+    {
+     "label": "Next-day follow-up",
+     "text": "Quick one: did you try plan mode or the verify loop yet? Tell me which tip you started with, I'm making more reels like this."
+    }
+   ],
+   "keyword": "SETUP"
+  },
+  {
+   "id": "reel-75",
+   "type": "reel",
+   "title": "75 Claude Code plugins: someone's whole setup in one command",
+   "made": "2026-11-22",
+   "note": "Kinetic type (r74 kit): Puck voice, real Claude Code docs screenshots. Source: code.claude.com/docs/en/plugins. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/35054be7-5be7-5a09-b4f1-feac0932bcff/r75_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/084e84ea-7947-587a-8afd-e6ea76708a7d/r75_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/03cd879b-c88a-5f4b-94f3-4261a5773ebf/r75_pin.jpg?view=open",
+    "pack": "files/packs/reel-75.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Code plugins: install someone's whole setup with one command.\n⠀\nA plugin bundles skills, subagents, hooks and MCP servers in one folder. Type /plugin, open Discover, pick a scope (user, project or local) and it's installed. Anthropic's official marketplace is already added.\n⠀\nOne catch: every enabled plugin puts its skill names and descriptions in context on every turn. Disable the ones you stop using.\n⠀\nSource: Claude Code docs, Plugins overview.\n⠀\n#claudecode #aicoding #anthropic #developertools #codingtips"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Claude Code Plugins: Install a Whole Setup in One Command #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "How Claude Code plugins work: one folder with skills, subagents, hooks and MCP servers. Type /plugin, open Discover, pick a scope and install. Plus the context cost every enabled plugin adds on every turn.\n\nSource: code.claude.com/docs/en/plugins\n\n#claudecode #aicoding #anthropic"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Claude Code plugins: someone's whole setup, one command #claudecode #aicoding #anthropic #codingtips"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Someone else's entire Claude Code setup, installed with one command. That's a plugin: skills, subagents, hooks and MCP servers in one folder.\n\nType /plugin, open Discover, pick a scope, done. Just disable the ones you stop using, because every enabled plugin sits in context on every turn."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Code Plugins: Install a Whole Setup in One Command"
+     },
+     {
+      "label": "Description",
+      "text": "Claude Code plugins bundle skills, subagents, hooks and MCP servers. How to install from /plugin, user vs project scope, and the context cost to watch. AI coding tips."
+     }
+    ]
+   },
+   "alt": "Animated reel on a white dotted background with violet to orange gradient accents. Big bold kinetic words explain Claude Code plugins. A terminal types /plugin install, a my-plugin folder fills with plugin.json, skills, agents and hooks, real screenshots from the Claude Code docs slide in, a plugin manager shows the Discover tab, scope pills switch between User, Project and Local, team avatars pop in, and a context meter fills up then drops after claude plugin disable. Ends on a Send this button.",
+   "thumb": "assets/thumbs/reel-75.jpg",
+   "duration": 40,
+   "style": "Kinetic",
+   "due": "2026-11-29",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Which plugin would you install first? Sources are in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Straight from the official Claude Code docs, Plugins overview. Want the link? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here's the source for the reel:\n\nClaude Code docs, \"Plugins overview\": code.claude.com/docs/en/plugins"
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Everything in the reel comes from the official docs linked in the caption, happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The screenshots are the real Claude Code docs, everything else is built with code. Follow along, I share more on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. Which Claude Code feature should I break down next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
+  },
+  {
+   "id": "reel-76",
+   "type": "reel",
+   "title": "76 Claude Code sandbox: run shell commands in a locked box",
+   "made": "2026-11-22",
+   "note": "Kinetic type (r74 kit): Puck voice, real Claude Code docs screenshots. Source: code.claude.com/docs/en/sandboxing. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/d6f97618-e4bb-59a9-8e69-25bf9e43e62c/r76_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/78649808-f91e-5cf1-9376-ff371e299c5c/r76_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/535c1cdc-292e-555f-a746-5a181048785b/r76_pin.jpg?view=open",
+    "pack": "files/packs/reel-76.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Code sandbox: lock every shell command in a box.\n⠀\nType /sandbox (Mac, Linux, WSL2). Commands can only write inside your project and a temp folder, the network starts with zero allowed domains, and the operating system enforces it, not the model.\n⠀\nPick auto-allow mode and sandboxed commands run without a prompt. One catch: file edits, MCP servers and hooks run outside the sandbox.\n⠀\nSource: Claude Code docs, Configure the sandboxed Bash tool.\n⠀\n#claudecode #aicoding #anthropic #devsecops #codingtips"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Claude Code /sandbox: Lock Shell Commands in a Box #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "The Claude Code sandbox: writes limited to your project and a temp folder, zero network domains by default, enforced by the OS, and auto-allow mode for no prompts. Plus what still runs outside it.\n\nSource: code.claude.com/docs/en/sandboxing\n\n#claudecode #aicoding #anthropic"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Claude Code /sandbox: shell commands in a locked box #claudecode #aicoding #anthropic #codingtips"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Claude Code can run your shell commands inside a locked box. Type /sandbox.\n\nCommands can only write in your project and a temp folder, the network starts with zero allowed domains, and the OS enforces it. Auto-allow mode means no prompts. Just know file edits, MCP servers and hooks run outside it."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Code Sandbox: Lock Shell Commands in a Box"
+     },
+     {
+      "label": "Description",
+      "text": "How the Claude Code /sandbox works: write limits, network allowlist, OS enforcement and auto-allow mode with no permission prompts. AI coding security tips."
+     }
+    ]
+   },
+   "alt": "Animated reel on a white dotted background with violet to orange gradient accents. Big bold kinetic words explain the Claude Code sandbox. Shell commands float inside a gradient box that locks, a terminal opens /sandbox with Mode, Overrides and Config tabs, OS pills for macOS, Linux and WSL2 pop in, a write access list marks the project writable and home blocked, touch fails with Operation not permitted, an empty allowed domains list gets a network prompt, permission prompts fly away in auto-allow mode, and real docs screenshots slide in. Ends on a Save button.",
+   "thumb": "assets/thumbs/reel-76.jpg",
+   "duration": 39,
+   "style": "Kinetic",
+   "due": "2026-11-29",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Sandbox or skip permissions, what do you run? Sources are in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Straight from the official Claude Code docs, Configure the sandboxed Bash tool. Want the link? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here's the source for the reel:\n\nClaude Code docs, \"Configure the sandboxed Bash tool\": code.claude.com/docs/en/sandboxing"
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Everything in the reel comes from the official docs linked in the caption, happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The screenshots are the real Claude Code docs, everything else is built with code. Follow along, I share more on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. Which Claude Code feature should I break down next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
+  },
+  {
+   "id": "reel-77",
+   "type": "reel",
+   "title": "77 Claude Code memory: the 4 CLAUDE.md files",
+   "made": "2026-11-22",
+   "note": "Kinetic type (r74 kit): Puck voice, real Claude Code docs screenshots. Source: code.claude.com/docs/en/memory. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/878a0e46-1e34-56a7-91f6-2f7818a9e297/r77_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/dc589411-4068-59dc-a3bf-e6e3b65d64db/r77_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/dc60f854-28b1-5d56-8c8d-34cb9c8242a5/r77_pin.jpg?view=open",
+    "pack": "files/packs/reel-77.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "CLAUDE.md explained: Claude Code reads 4 memory files, most people write 1.\n⠀\nManaged (your company), user (~/.claude/CLAUDE.md, every project), project (./CLAUDE.md, shared through git) and local (CLAUDE.local.md, just you, keep it out of git). They stack into context instead of overriding.\n⠀\nImport files with @README, keep each file under 200 lines, and move the rest into .claude/rules scoped to file paths.\n⠀\nSource: Claude Code docs, How Claude remembers your project.\n⠀\n#claudecode #aicoding #anthropic #developertools #codingtips"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "CLAUDE.md Explained: The 4 Memory Files Claude Code Reads #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Claude Code loads managed, user, project and local CLAUDE.md files and stacks them into context. Plus @imports, the 200 line target, and path-scoped rules in .claude/rules.\n\nSource: code.claude.com/docs/en/memory\n\n#claudecode #aicoding #anthropic"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "CLAUDE.md: the 4 memory files Claude Code reads #claudecode #aicoding #anthropic #codingtips"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Claude Code reads four memory files and most people only write one.\n\nProject CLAUDE.md for the team, ~/.claude/CLAUDE.md for every project, CLAUDE.local.md just for you, and a managed one from your company. They all stack. Keep each under 200 lines and move the rest into .claude/rules."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "CLAUDE.md Explained: The 4 Memory Files in Claude Code"
+     },
+     {
+      "label": "Description",
+      "text": "Managed, user, project and local CLAUDE.md files, how they stack, @imports, the 200 line rule and path-scoped rules. Claude Code tips for developers."
+     }
+    ]
+   },
+   "alt": "Animated reel on a white dotted background with violet to orange gradient accents. Big bold kinetic words explain Claude Code memory files. Four file cards fan out for managed, user, project and local CLAUDE.md with a big 1/4, each card takes a turn with team avatars, project chips and a .gitignore line, then all four stack into context next to a real docs screenshot. A CLAUDE.md shows @README imports, a big 200 appears with a line meter racing to 1,000, and a .claude/rules folder loads api.md when a matching file opens. Ends on a Send this button.",
+   "thumb": "assets/thumbs/reel-77.jpg",
+   "duration": 44,
+   "style": "Kinetic",
+   "due": "2026-11-30",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "How many lines is your CLAUDE.md right now? Sources are in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Straight from the official Claude Code docs, How Claude remembers your project. Want the link? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here's the source for the reel:\n\nClaude Code docs, \"How Claude remembers your project\": code.claude.com/docs/en/memory"
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Everything in the reel comes from the official docs linked in the caption, happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The screenshots are the real Claude Code docs, everything else is built with code. Follow along, I share more on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. Which Claude Code feature should I break down next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
+  },
+  {
+   "id": "reel-78",
+   "type": "reel",
+   "title": "78 Claude Code + Chrome: it tests the app it just built",
+   "made": "2026-11-22",
+   "note": "Kinetic type (r74 kit): Puck voice, real Claude Code docs screenshots. Source: code.claude.com/docs/en/chrome. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/71379911-ec1d-5179-a352-45759c23e53e/r78_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/eac3e752-e001-559e-b72e-ea5a02c1f0f7/r78_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/d09d8578-4e89-55f5-a692-2edefe8ba394/r78_pin.jpg?view=open",
+    "pack": "files/packs/reel-78.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Code with Chrome: it opens your browser and tests the app it just built.\n⠀\nStart with claude --chrome. It uses the Claude in Chrome extension and your login state, submits forms with bad data, reads the console, fixes the bug, fills forms from a CSV and records GIFs. It pauses on logins and CAPTCHAs and hands control back.\n⠀\nSource: Claude Code docs, Use Claude Code with Chrome.\n⠀\n#claudecode #aicoding #anthropic #webdev #codingtips"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "claude --chrome: Claude Code Tests Your App in the Browser #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Claude Code plus the Claude in Chrome extension: test forms, read console errors, fix the code, extract data and record GIFs, with your login state. Check the connection with /chrome.\n\nSource: code.claude.com/docs/en/chrome\n\n#claudecode #aicoding #anthropic"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "claude --chrome: Claude Code tests your app in the browser #claudecode #aicoding #webdev #anthropic"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Claude Code can open your browser and test the app it just built. Start it with claude --chrome.\n\nIt submits the form with bad data, reads the console, finds the bug and fixes the code. It even records a GIF of the flow, and stops to hand you any login or CAPTCHA."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Claude Code + Chrome: Let Claude Test Your Web App"
+     },
+     {
+      "label": "Description",
+      "text": "claude --chrome connects Claude Code to your browser: form testing, console debugging, data extraction and GIF recording with your login state. Web dev AI tips."
+     }
+    ]
+   },
+   "alt": "Animated reel on a white dotted background with violet to orange gradient accents. Big bold kinetic words explain Claude Code with Chrome. A localhost signup form gets clicked by a cursor, a terminal runs claude --chrome showing Status Enabled, a real docs screenshot slides in with Google Docs, Gmail and Notion pills, an invalid email triggers a red error, a dark console shows a TypeError then a green fix, pills show CSV to form, page to data.csv and flow to demo.gif, an I'm not a robot box pauses for your turn, and /chrome shows the connection. Ends on a Save button.",
+   "thumb": "assets/thumbs/reel-78.jpg",
+   "duration": 36,
+   "style": "Kinetic",
+   "due": "2026-11-30",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "What would you make Claude test in your browser first? Sources are in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Straight from the official Claude Code docs, Use Claude Code with Chrome. Want the link? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here's the source for the reel:\n\nClaude Code docs, \"Use Claude Code with Chrome\": code.claude.com/docs/en/chrome"
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Everything in the reel comes from the official docs linked in the caption, happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The screenshots are the real Claude Code docs, everything else is built with code. Follow along, I share more on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. Which Claude Code feature should I break down next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
+  },
+  {
+   "id": "reel-79",
+   "type": "reel",
+   "title": "79 Ollama: run DeepSeek, Qwen and Gemma free on your laptop",
+   "made": "2026-11-22",
+   "note": "Kinetic type: Puck voice, real GitHub/docs screenshots. Source: github.com/ollama/ollama. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/ac2fe4f4-7371-5a9a-b97e-062c1052d796/r79_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/ea2e99b5-d0f4-597d-858f-8f2004f4468e/r79_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/8eea1ead-1778-5c3e-834f-0b99c1849a3a/r79_pin.jpg?view=open",
+    "pack": "files/packs/reel-79.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Run open models like DeepSeek, Qwen and Gemma on your own laptop, free, with Ollama.\n⠀\nOne line installs it on Mac, Windows or Linux. Type ollama run and a model name and you get a chat in your terminal. No API key, no credit card, and with a local model your prompts stay on your machine.\n⠀\nThe trick most people miss: ollama launch codex (or opencode) runs your coding agent on an open model. Every app also gets a free local API on port 11434.\n⠀\nSource: github.com/ollama/ollama\n⠀\n#ollama #opensourceai #localllm #deepseek #aitools"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Run DeepSeek, Qwen and Gemma Free on Your Laptop (Ollama) #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "How to run open models locally with Ollama: one line install, ollama run, ollama launch for coding agents like Codex and OpenCode, and the free local API on port 11434.\n\nSource: github.com/ollama/ollama\n\n#ollama #opensourceai #localllm"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Run DeepSeek, Qwen and Gemma free on your laptop with Ollama. ollama run, ollama launch codex, free local API on 11434. #ollama #opensourceai #localllm #aitools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "You can run open models like DeepSeek, Qwen and Gemma on your own laptop for free. Ollama: one line install, ollama run, done. Bonus: ollama launch codex runs your coding agent on an open model. Source: github.com/ollama/ollama"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Run DeepSeek, Qwen and Gemma Free on Your Laptop with Ollama"
+     },
+     {
+      "label": "Description",
+      "text": "Ollama runs open AI models locally: one line install, ollama run, a free local API on port 11434, and ollama launch for coding agents. Free AI tools and open source AI tips."
+     }
+    ]
+   },
+   "alt": "Kinetic text reel on a white dotted background about Ollama. A terminal lists deepseek-r1, qwen3 and gemma4, the ollama/ollama GitHub card counts up to 187,837 stars, the one line installer and ollama run gemma4 type out, API key and credit card get crossed out, ollama launch codex and opencode appear with real README screenshots, and the local API on port 11434 ends on a Save button.",
+   "thumb": "assets/thumbs/reel-79.jpg",
+   "duration": 39,
+   "style": "Kinetic",
+   "due": "2026-12-01",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Which open model would you run first? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Straight from Ollama on GitHub (README). Want the link? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here's the source for the reel:\n\nOllama on GitHub (README): github.com/ollama/ollama"
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Everything in the reel comes from the official source linked in the caption, happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The screenshots are the real pages, everything else is built with code. Follow along, I share more on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. Which open source AI tool should I break down next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
+  },
+  {
+   "id": "reel-80",
+   "type": "reel",
+   "title": "80 Qwen Code: the open source coding agent that runs any model",
+   "made": "2026-11-22",
+   "note": "Kinetic type: Puck voice, real GitHub/docs screenshots. Source: github.com/QwenLM/qwen-code. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/b4fb03cc-93ac-52cb-b2b6-5ee2fd54b2ce/r80_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/69480707-cb35-57be-9b80-d737361d5cd2/r80_cover_v2.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/e65edb14-f3fe-5faf-b18a-ba89cb4cddac/r80_pin.jpg?view=open",
+    "pack": "files/packs/reel-80.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Qwen Code: an open source coding agent from the Qwen team that works with almost any model.\n⠀\nOver 30,000 stars. Install with one npm command and type qwen. It speaks OpenAI, Anthropic, Gemini and Qwen APIs, or a local model in Ollama or vLLM, and you can switch at runtime.\n⠀\nThe wild part: an experimental Agent Arena runs the same task on several models, each in its own git worktree, then you merge the winner. /goal keeps it working until an independent verifier accepts the result. Around 77% on SWE-bench Verified with Qwen 3.7 Max, and it reads AGENTS.md.\n⠀\nSource: github.com/QwenLM/qwen-code\n⠀\n#qwen #opensourceai #aicoding #chineseai #vibecoding"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Qwen Code: Open Source Coding Agent That Runs Any Model #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Qwen Code by the Qwen team: install with npm, works with OpenAI, Anthropic, Gemini, Qwen or local models via Ollama and vLLM. Agent Arena compares models in git worktrees, /goal runs until a verifier accepts, around 77% on SWE-bench Verified.\n\nSource: github.com/QwenLM/qwen-code\n\n#qwen #opensourceai #aicoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Qwen Code: open source coding agent, any model, Agent Arena, /goal, about 77% on SWE-bench Verified. #qwen #opensourceai #aicoding #vibecoding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "The Qwen team's open source coding agent works with almost any model, including local ones. Agent Arena runs the same task on several models and you merge the winner. Source: github.com/QwenLM/qwen-code"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Qwen Code: Open Source AI Coding Agent for Any Model"
+     },
+     {
+      "label": "Description",
+      "text": "Qwen Code works with OpenAI, Anthropic, Gemini, Qwen and local models. Agent Arena, /goal and AGENTS.md support. Open source AI coding and vibe coding tips."
+     }
+    ]
+   },
+   "alt": "Kinetic text reel on a white dotted background about Qwen Code. A qwen terminal asks to explain a repository, model chips Qwen, GPT, Gemini and local pop in, the QwenLM/qwen-code GitHub card counts up stars, the npm install types out, API chips and Ollama and vLLM appear, three model lanes race in Agent Arena and one wins, an agent and verifier circle with an accepted badge, 77% pops in with the README benchmark quote, and it ends on a Send button.",
+   "thumb": "assets/thumbs/reel-80.jpg",
+   "duration": 45,
+   "style": "Kinetic",
+   "due": "2026-12-01",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Would you trust Agent Arena to pick the winner? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Straight from Qwen Code on GitHub (README). Want the link? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here's the source for the reel:\n\nQwen Code on GitHub (README): github.com/QwenLM/qwen-code"
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Everything in the reel comes from the official source linked in the caption, happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The screenshots are the real pages, everything else is built with code. Follow along, I share more on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. Which open source coding agent should I cover next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
+  },
+  {
+   "id": "reel-81",
+   "type": "reel",
+   "title": "81 Codex AGENTS.md: the file Codex reads before every task",
+   "made": "2026-11-22",
+   "note": "Kinetic type: Puck voice, real GitHub/docs screenshots. Source: developers.openai.com/codex/guides/agents-md. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/b76043c5-bc45-536b-9132-3095de01d671/r81_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/b71ed9bb-7f75-5d63-ad2a-ba910e8586a5/r81_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/ba0f95aa-0711-55db-9cac-fbf756bd50e4/r81_pin.jpg?view=open",
+    "pack": "files/packs/reel-81.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Codex reads AGENTS.md before every task, and most people never write it.\n⠀\nPut one in ~/.codex for rules every repo inherits, add one at your project root for team rules, and drop an AGENTS.override.md in any folder that needs different rules. Codex merges them from the root down, so the closer file wins.\n⠀\nOne limit: the combined files stop at 32 KiB by default. Check what loaded by asking Codex to summarize the current instructions.\n⠀\nSource: OpenAI Codex docs, Custom instructions with AGENTS.md\n⠀\n#codex #openai #aicoding #agentsmd #vibecoding"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Codex AGENTS.md: The File Codex Reads Before Every Task #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "How AGENTS.md works in OpenAI Codex: global ~/.codex/AGENTS.md, project root rules, nested AGENTS.override.md, merge order from root down, the 32 KiB limit, and how to check what loaded.\n\nSource: developers.openai.com/codex/guides/agents-md\n\n#codex #openai #aicoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Codex reads AGENTS.md before every task. Global, project, override, 32 KiB limit. #codex #openai #aicoding #vibecoding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Codex reads AGENTS.md before every task. Global file in ~/.codex, one at your project root, overrides per folder. The closer file wins. Source: OpenAI Codex docs."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Codex AGENTS.md Explained: Global, Project and Override Files"
+     },
+     {
+      "label": "Description",
+      "text": "How OpenAI Codex reads AGENTS.md: global and project files, AGENTS.override.md, merge order and the 32 KiB limit. AI coding and vibe coding tips."
+     }
+    ]
+   },
+   "alt": "Kinetic text reel on a white dotted background about OpenAI Codex and AGENTS.md. The OpenAI logo floats above a dashed AGENTS.md question card, a gradient AGENTS.md key pops, a ~/.codex/AGENTS.md editor types working agreements, an instruction chain lists global, project root and a payments override file, three stacked layers show the last one winning, a size meter fills to 32 KiB beside real docs screenshots, and it ends on a Save button.",
+   "thumb": "assets/thumbs/reel-81.jpg",
+   "duration": 35,
+   "style": "Kinetic",
+   "due": "2026-12-02",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "What's the first rule you'd put in your AGENTS.md? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Straight from OpenAI Codex docs, Custom instructions with AGENTS.md. Want the link? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here's the source for the reel:\n\nOpenAI Codex docs, Custom instructions with AGENTS.md: developers.openai.com/codex/guides/agents-md"
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Everything in the reel comes from the official source linked in the caption, happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The screenshots are the real pages, everything else is built with code. Follow along, I share more on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. Which Codex feature should I break down next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
+  },
+  {
+   "id": "reel-82",
+   "type": "reel",
+   "title": "82 Gemini CLI free tier moved: Antigravity CLI explained",
+   "made": "2026-11-22",
+   "note": "Kinetic type: Puck voice, real GitHub/docs screenshots. Source: github.com/google-gemini/gemini-cli. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/a0cf2d45-1672-53d2-a3ab-a0c9cc0c3042/r82_kinetic.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/81b6af10-2b51-5fa5-9727-fc93cc705c11/r82_cover_v2.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/d43a2e31-8d09-5efa-9b15-19177f70fc98/r82_pin.jpg?view=open",
+    "pack": "files/packs/reel-82.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Gemini CLI's free tier moved. Here's where it went.\n⠀\nFree accounts and Google AI Pro and Ultra moved to Antigravity CLI (the command is agy) on June 18, 2026. Gemini CLI is now for companies on Gemini Code Assist, and it isn't tuned for Gemini 4 models like Argon.\n⠀\nThere's a third tool too: Gemini API CLI, a stateless CLI that gives agents, scripts and CI direct commands for Gemini models.\n⠀\nFree account: agy. Company license: gemini. Scripts and CI: gemini-api.\n⠀\nSource: github.com/google-gemini/gemini-cli\n⠀\n#geminicli #googleai #antigravity #aicoding #gemini"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Gemini CLI Free Tier Moved: Antigravity CLI Explained #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Free Gemini CLI access and Google AI Pro and Ultra moved to Antigravity CLI (agy) on June 18, 2026. What Gemini CLI is for now, what Gemini API CLI does, and which one to use.\n\nSource: github.com/google-gemini/gemini-cli\n\n#geminicli #googleai #antigravity"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Gemini CLI free tier moved to Antigravity CLI (agy). Which Google CLI to use now. #geminicli #googleai #antigravity #aicoding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "If you used Gemini CLI for free: free accounts and Google AI Pro and Ultra moved to Antigravity CLI (agy) on June 18, 2026. Gemini CLI is now for Gemini Code Assist companies. Source: the Gemini CLI README."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Gemini CLI Free Tier Moved to Antigravity CLI: Which Google CLI to Use"
+     },
+     {
+      "label": "Description",
+      "text": "Free Gemini CLI access moved to Antigravity CLI (agy). Gemini CLI is for Code Assist companies, Gemini API CLI is for scripts and CI. Google AI coding tools explained."
+     }
+    ]
+   },
+   "alt": "Kinetic text reel on a white dotted background about Google's command line tools. The Gemini logo floats over the real Gemini CLI README notice, Free, AI Pro and AI Ultra chips slide from a gemini key to an agy key, a terminal types agy, a June 18 2026 calendar card pops, Gemini Code Assist and a crossed out Gemini 4 Argon chip appear, a gemini-api key shows coding agent crossed out with agents, scripts and CI chips, a which one card maps each case to agy, gemini and gemini-api, and it ends on a Send button.",
+   "thumb": "assets/thumbs/reel-82.jpg",
+   "duration": 41,
+   "style": "Kinetic",
+   "due": "2026-12-02",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. If someone asks for sources, reply in public with the short version and DM them the full list.\n4. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Did you switch to agy yet? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "Straight from Gemini CLI on GitHub (README notice). Want the link? I'll DM it."
+    },
+    {
+     "label": "DM: full source list",
+     "text": "Here's the source for the reel:\n\nGemini CLI on GitHub (README notice): github.com/google-gemini/gemini-cli"
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Everything in the reel comes from the official source linked in the caption, happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"how did you make this?\"",
+     "text": "The screenshots are the real pages, everything else is built with code. Follow along, I share more on my other reels."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. Which Google AI tool should I break down next?"
+    },
+    {
+     "label": "Reply: tags a friend",
+     "text": "Haha, they needed this one."
+    }
+   ]
+  },
+  {
+   "id": "reel-96",
+   "type": "reel",
+   "title": "96 10 photo edit codes for Nano Banana (Comment EDIT)",
+   "made": "2026-11-24",
+   "note": "Code List: Puck voice. Source: Gemini app (Nano Banana image editing). DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/d467af5b-2ad0-5149-a945-e2ed207eda31/w01_edit_codes.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/62002603-1790-5026-989a-d8545596879d/reel-96_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/f9a2cee7-efcd-51f1-b9c7-711dee8b391a/reel-96_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "10 photo edit codes for Nano Banana, the free image editor inside Gemini.\n⠀\nOne photo, ten codes: relight, restyle, season, product shot, miniature, sketch, swap background, zoom out, remove, blueprint. Every result in the reel is a real AI edit of the same café photo.\n⠀\nComment EDIT and I'll DM you the full prompts.\n⠀\nSource: Gemini app (Nano Banana image editing)\n⠀\n#nanobanana #gemini #aiphotoediting #aiprompts #aitools"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "10 photo edit codes for Nano Banana #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "10 photo edit codes for Nano Banana, the free image editor inside Gemini. One photo, ten codes: relight, restyle, season, product shot, miniature, sketch, swap background, zoom out, remove, blueprint. Every result in the reel is a real AI edit of the same café photo.\n\nSource: Gemini app (Nano Banana image editing)\n\n#nanobanana #gemini #aiphotoediting"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "10 photo edit codes for Nano Banana, the free image editor inside Gemini. Comment EDIT and I'll DM you the full prompts. #nanobanana #gemini #aiphotoediting #aiprompts #aitools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "10 photo edit codes for Nano Banana, the free image editor inside Gemini.\n\nOne photo, ten codes: relight, restyle, season, product shot, miniature, sketch, swap background, zoom out, remove, blueprint. Every result in the reel is a real AI edit of the same café photo.\n\nComment EDIT and I'll DM you the full prompts."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "10 photo edit codes for Nano Banana"
+     },
+     {
+      "label": "Description",
+      "text": "10 photo edit codes for Nano Banana, the free image editor inside Gemini. One photo, ten codes: relight, restyle, season, product shot, miniature, sketch, swap background, zoom out, remove, blueprint. Every result in the reel is a real AI edit of the same café photo."
+     }
+    ]
+   },
+   "alt": "A fast list reel on a white dotted background. A list of 10 slash codes lights up one by one in a purple to orange pill while edited versions of the same latte photo stack in on the right: golden-hour relight, anime repaint, snow outside, lilac product shot, tilt-shift miniature, pencil sketch, mountain lake background, zoomed-out café, phone removed, blueprint drawing. Ends on a comment box typing EDIT.",
+   "thumb": "assets/thumbs/reel-96.jpg",
+   "duration": 16,
+   "style": "Code List"
+  },
+  {
+   "id": "reel-97",
+   "type": "reel",
+   "title": "97 10 codes to understand any GitHub repo (Comment REPO)",
+   "made": "2026-11-24",
+   "note": "Code List: Puck voice. Source: ChatGPT + Claude prompts. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/af29df7d-ae51-54f3-a799-2e0df5b7072b/w02_repo_codes.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/d2ce9f2a-fa2f-575b-af47-4019d521b2bf/reel-97_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/61b0d0a7-9b90-5b00-9f78-1a3d43c2cf3d/reel-97_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "10 codes to understand any GitHub repo with ChatGPT or Claude.\n⠀\nPaste the repo or the README plus the file tree, then ask for one diagram: architecture, request flow, sequence, database map, state machine, dependency map, folder tree, API map, deploy pipeline, onboarding.\n⠀\nComment REPO and I'll DM you the full prompts.\n⠀\nSource: ChatGPT + Claude prompts\n⠀\n#github #chatgpt #claude #coding #aiprompts"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "10 codes to understand any GitHub repo #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "10 codes to understand any GitHub repo with ChatGPT or Claude. Paste the repo or the README plus the file tree, then ask for one diagram: architecture, request flow, sequence, database map, state machine, dependency map, folder tree, API map, deploy pipeline, onboarding.\n\nSource: ChatGPT + Claude prompts\n\n#github #chatgpt #claude"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "10 codes to understand any GitHub repo with ChatGPT or Claude. Comment REPO and I'll DM you the full prompts. #github #chatgpt #claude #coding #aiprompts"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "10 codes to understand any GitHub repo with ChatGPT or Claude.\n\nPaste the repo or the README plus the file tree, then ask for one diagram: architecture, request flow, sequence, database map, state machine, dependency map, folder tree, API map, deploy pipeline, onboarding.\n\nComment REPO and I'll DM you the full prompts."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "10 codes to understand any GitHub repo"
+     },
+     {
+      "label": "Description",
+      "text": "10 codes to understand any GitHub repo with ChatGPT or Claude. Paste the repo or the README plus the file tree, then ask for one diagram: architecture, request flow, sequence, database map, state machine, dependency map, folder tree, API map, deploy pipeline, onboarding."
+     }
+    ]
+   },
+   "alt": "A fast list reel on a white dotted background with ChatGPT and Claude logos. Ten slash codes light up one by one while matching diagrams of an online store app stack in on the right: architecture, request flow, sequence, database map, state machine, dependency map, folder tree, API map, deploy pipeline and onboarding path. Ends on a comment box typing REPO.",
+   "thumb": "assets/thumbs/reel-97.jpg",
+   "duration": 17,
+   "style": "Code List"
+  },
+  {
+   "id": "reel-98",
+   "type": "reel",
+   "title": "98 10 YouTube thumbnail codes (Comment THUMB)",
+   "made": "2026-11-24",
+   "note": "Code List: Puck voice. Source: Image model prompts. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/f528c2a0-5867-5e39-bcfd-621af71e7c19/w03_thumbnail_codes.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/28c4f001-115d-5888-9e21-58c6e4c3813e/reel-98_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/ce78c1df-fc6e-5d0c-8c3a-656549f67111/reel-98_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "10 YouTube thumbnail codes you can paste into any image model.\n⠀\nVersus, before and after, big number, object zoom, split screen, mistake, tier list, money shot, timeline, question. Keep the text to 4 words or fewer.\n⠀\nComment THUMB and I'll DM you the full prompts.\n⠀\nSource: Image model prompts\n⠀\n#youtubethumbnail #youtubetips #aiprompts #aiart #contentcreator"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "10 YouTube thumbnail codes #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "10 YouTube thumbnail codes you can paste into any image model. Versus, before and after, big number, object zoom, split screen, mistake, tier list, money shot, timeline, question. Keep the text to 4 words or fewer.\n\nSource: Image model prompts\n\n#youtubethumbnail #youtubetips #aiprompts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "10 YouTube thumbnail codes you can paste into any image model. Comment THUMB and I'll DM you the full prompts. #youtubethumbnail #youtubetips #aiprompts #aiart #contentcreator"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "10 YouTube thumbnail codes you can paste into any image model.\n\nVersus, before and after, big number, object zoom, split screen, mistake, tier list, money shot, timeline, question. Keep the text to 4 words or fewer.\n\nComment THUMB and I'll DM you the full prompts."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "10 YouTube thumbnail codes"
+     },
+     {
+      "label": "Description",
+      "text": "10 YouTube thumbnail codes you can paste into any image model. Versus, before and after, big number, object zoom, split screen, mistake, tier list, money shot, timeline, question. Keep the text to 4 words or fewer."
+     }
+    ]
+   },
+   "alt": "A fast list reel on a white dotted background with a YouTube logo. Ten thumbnail codes light up one by one while YouTube feed cards with matching AI-made thumbnails stack in: VS layout, before and after, a giant 7, a zoomed play button, three-panel split, a red X mistake, a tier list, a $0 money shot, a day 1 to day 30 timeline and a giant question mark. Ends on a comment box typing THUMB.",
+   "thumb": "assets/thumbs/reel-98.jpg",
+   "duration": 15,
+   "style": "Code List"
+  },
+  {
+   "id": "reel-92",
+   "type": "reel",
+   "title": "92 How to make the In",
+   "made": "2026-11-24",
+   "note": "Kinetic List: Puck voice. Source: Trend breakdown. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/56fb8c63-4bc6-51b3-a3d4-924f27f27cb0/r92_in_this_town_howto.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/938d1179-ba29-5f27-9177-60776f121e60/reel-92_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/04d69918-e123-5c85-a674-4e4b27b7c6c1/reel-92_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "How to make those \"In this town\" story videos everyone is posting.\n⠀\nStep 1: one rule, stated as fact, that you can picture and that has a price. Step 2: open with the craziest moment, not the rule. Step 3: seven beats: the rule, life under it, the one kid, but one day, the crisis, the twist, the cliffhanger. Step 4: one shot per sentence, shown literally. Step 5: one fast narrator, 1 to 2 word captions, a pop on every change. Write it with any free chatbot, then one image per line.\n⠀\nComment TOWN and I'll DM you the full prompts.\n⠀\nSource: Trend breakdown\n⠀\n#inthistown #aivideo #aistory #contentcreation #aitools"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "How to make the \"In this town\" videos #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "How to make those \"In this town\" story videos everyone is posting. Step 1: one rule, stated as fact, that you can picture and that has a price. Step 2: open with the craziest moment, not the rule. Step 3: seven beats: the rule, life under it, the one kid, but one day, the crisis, the twist, the cliffhanger. Step 4: one shot per sentence, shown literally. Step 5: one fast narrator, 1 to 2 word captions, a pop on every change. Write it with any free chatbot, then one image per line.\n\nSource: Trend breakdown\n\n#inthistown #aivideo #aistory"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "How to make those \"In this town\" story videos everyone is posting. Comment TOWN and I'll DM you the full prompts. #inthistown #aivideo #aistory #contentcreation #aitools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "How to make those \"In this town\" story videos everyone is posting.\n\nStep 1: one rule, stated as fact, that you can picture and that has a price. Step 2: open with the craziest moment, not the rule. Step 3: seven beats: the rule, life under it, the one kid, but one day, the crisis, the twist, the cliffhanger. Step 4: one shot per sentence, shown literally. Step 5: one fast narrator, 1 to 2 word captions, a pop on every change. Write it with any free chatbot, then one image per line.\n\nComment TOWN and I'll DM you the full prompts."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "How to make the \"In this town\" videos"
+     },
+     {
+      "label": "Description",
+      "text": "How to make those \"In this town\" story videos everyone is posting. Step 1: one rule, stated as fact, that you can picture and that has a price. Step 2: open with the craziest moment, not the rule. Step 3: seven beats: the rule, life under it, the one kid, but one day, the crisis, the twist, the cliffhanger. Step 4: one shot per sentence, shown literally. Step 5: on"
+     }
+    ]
+   },
+   "alt": "A step by step reel on a white dotted background with blocky toy-town AI images in a phone frame. Step chips 1 to 5 explain the format: a rule card, the craziest moment first, a seven beat timeline, a line to shot table, and 1 to 2 word captions with pop sounds. Ends on a comment box typing TOWN.",
+   "thumb": "assets/thumbs/reel-92.jpg",
+   "duration": 42,
+   "style": "Kinetic List"
+  },
+  {
+   "id": "reel-93",
+   "type": "reel",
+   "title": "93 How I vibe code a whole site: the 7 step loop",
+   "made": "2026-11-24",
+   "note": "Orbit Dial: Puck voice. Source: gopickstack.com, built with coding agents. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/71373e9a-2c32-5123-bbf5-4c2759140365/r93_vibe_code_a_site.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/fa0588b5-0019-569d-bc43-50789d7bc530/reel-93_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/06bfd24f-d3c6-5275-9334-0e40a807c112/reel-93_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "How I vibe code a whole website solo with coding agents: the 7 step loop.\n⠀\n1. A one page spec. 2. A boring stack the agent knows (mine: TanStack Start, React, Tailwind on Cloudflare). 3. A rules file, AGENTS.md. 4. One feature per prompt, plan before build. 5. Run it, paste every error back. 6. Commit after every green step. 7. Push and it deploys itself.\n⠀\nSave this for later and send it to the friend who needs it.\n⠀\nSource: gopickstack.com, built with coding agents\n⠀\n#vibecoding #aicoding #webdevelopment #codingagents #buildinpublic"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "How I vibe code a whole site: the 7 step loop #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "How I vibe code a whole website solo with coding agents: the 7 step loop. 1. A one page spec. 2. A boring stack the agent knows (mine: TanStack Start, React, Tailwind on Cloudflare). 3. A rules file, AGENTS.md. 4. One feature per prompt, plan before build. 5. Run it, paste every error back. 6. Commit after every green step. 7. Push and it deploys itself.\n\nSource: gopickstack.com, built with coding agents\n\n#vibecoding #aicoding #webdevelopment"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "How I vibe code a whole website solo with coding agents: the 7 step loop. Save this for later and send it to the friend who needs it. #vibecoding #aicoding #webdevelopment #codingagents #buildinpublic"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "How I vibe code a whole website solo with coding agents: the 7 step loop.\n\n1. A one page spec. 2. A boring stack the agent knows (mine: TanStack Start, React, Tailwind on Cloudflare). 3. A rules file, AGENTS.md. 4. One feature per prompt, plan before build. 5. Run it, paste every error back. 6. Commit after every green step. 7. Push and it deploys itself.\n\nSave this for later and send it to the friend who needs it."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "How I vibe code a whole site: the 7 step loop"
+     },
+     {
+      "label": "Description",
+      "text": "How I vibe code a whole website solo with coding agents: the 7 step loop. 1. A one page spec. 2. A boring stack the agent knows (mine: TanStack Start, React, Tailwind on Cloudflare). 3. A rules file, AGENTS.md. 4. One feature per prompt, plan before build. 5. Run it, paste every error back. 6. Commit after every green step. 7. Push and it deploys itself."
+     }
+    ]
+   },
+   "alt": "An orbit dial reel on a soft grey background. The gopickstack.com homepage rises in a browser card, then a metallic coin in the middle of a tick ring flips through 7 numbered steps arranged around the dial, from one page spec to push equals deploy, with stack logos and an AGENTS.md card. Ends on a Save coin.",
+   "thumb": "assets/thumbs/reel-93.jpg",
+   "duration": 39,
+   "style": "Orbit Dial"
+  },
+  {
+   "id": "reel-94",
+   "type": "reel",
+   "title": "94 How to make carousels people swipe, for free",
+   "made": "2026-11-24",
+   "note": "Swiss Editorial: Puck voice. Source: My carousel workflow. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/06c95d7e-2d49-56e5-85d6-9602b1740554/r94_carousels_free.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/7f0eee29-bb3d-521a-bbb7-6f1d420fa4c1/reel-94_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/aaffaead-d191-55ea-8bac-c37f99010954/reel-94_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "How to make Instagram carousels people actually swipe, for free.\n⠀\nSlide 1 is the hook: a number and a promise in huge type. One idea per slide. Size it 4:5, 1080 x 1350. Real proof: logos, screenshots, numbers. Same layout every slide. The free part: a coding agent builds each slide as a web page and a free headless browser saves each one as a PNG. Up to 20 slides. End on one question.\n⠀\nSave this for later and send it to the friend who needs it.\n⠀\nSource: My carousel workflow\n⠀\n#instagramcarousel #carouseldesign #contentcreator #aitools #designtips"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "How to make carousels people swipe, for free #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "How to make Instagram carousels people actually swipe, for free. Slide 1 is the hook: a number and a promise in huge type. One idea per slide. Size it 4:5, 1080 x 1350. Real proof: logos, screenshots, numbers. Same layout every slide. The free part: a coding agent builds each slide as a web page and a free headless browser saves each one as a PNG. Up to 20 slides. End on one question.\n\nSource: My carousel workflow\n\n#instagramcarousel #carouseldesign #contentcreator"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "How to make Instagram carousels people actually swipe, for free. Save this for later and send it to the friend who needs it. #instagramcarousel #carouseldesign #contentcreator #aitools #designtips"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "How to make Instagram carousels people actually swipe, for free.\n\nSlide 1 is the hook: a number and a promise in huge type. One idea per slide. Size it 4:5, 1080 x 1350. Real proof: logos, screenshots, numbers. Same layout every slide. The free part: a coding agent builds each slide as a web page and a free headless browser saves each one as a PNG. Up to 20 slides. End on one question.\n\nSave this for later and send it to the friend who needs it."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "How to make carousels people swipe, for free"
+     },
+     {
+      "label": "Description",
+      "text": "How to make Instagram carousels people actually swipe, for free. Slide 1 is the hook: a number and a promise in huge type. One idea per slide. Size it 4:5, 1080 x 1350. Real proof: logos, screenshots, numbers. Same layout every slide. The free part: a coding agent builds each slide as a web page and a free headless browser saves each one as a PNG. Up to 20 slides"
+     }
+    ]
+   },
+   "alt": "A Swiss editorial reel in black, white and a purple to orange gradient. Big type and slide mockups show the rules: a hook slide with a giant 7, one idea per slide, a 1:1 frame growing to 4:5, real proof chips, three slides with the same layout, HTML turning into PNG files, 20 dots for 20 slides, and a comment bubble. Ends on Save this.",
+   "thumb": "assets/thumbs/reel-94.jpg",
+   "duration": 36,
+   "style": "Swiss Editorial"
+  },
+  {
+   "id": "reel-95",
+   "type": "reel",
+   "title": "95 How to automate your YouTube with Claude (Comment TUBE)",
+   "made": "2026-11-24",
+   "note": "Kinetic Type: Puck voice. Source: developers.google.com/youtube/v3/docs/videos/insert. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/dd234ff5-6aaa-5a09-b7f5-ad787def7051/r95_youtube_with_claude.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/07adb50b-c2a6-543f-b350-f23009ba2caf/reel-95_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/7327e322-4e57-5543-86f6-6e4092e72c47/reel-95_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "How to automate the boring half of YouTube with Claude.\n⠀\nPaste the transcript and ask for 5 titles, a description, chapters with timestamps and tags. Ask for 3 thumbnail text ideas, 4 words or less. Then ask Claude Code to write a small script with the YouTube Data API: it uploads, fills the title and description, and sets publishAt so it goes live on schedule. You still watch the final cut.\n⠀\nComment TUBE and I'll DM you the full prompts.\n⠀\nSource: developers.google.com/youtube/v3/docs/videos/insert\n⠀\n#youtubeautomation #claude #claudecode #youtubetips #aitools"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "How to automate your YouTube with Claude #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "How to automate the boring half of YouTube with Claude. Paste the transcript and ask for 5 titles, a description, chapters with timestamps and tags. Ask for 3 thumbnail text ideas, 4 words or less. Then ask Claude Code to write a small script with the YouTube Data API: it uploads, fills the title and description, and sets publishAt so it goes live on schedule. You still watch the final cut.\n\nSource: developers.google.com/youtube/v3/docs/videos/insert\n\n#youtubeautomation #claude #claudecode"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "How to automate the boring half of YouTube with Claude. Comment TUBE and I'll DM you the full prompts. #youtubeautomation #claude #claudecode #youtubetips #aitools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "How to automate the boring half of YouTube with Claude.\n\nPaste the transcript and ask for 5 titles, a description, chapters with timestamps and tags. Ask for 3 thumbnail text ideas, 4 words or less. Then ask Claude Code to write a small script with the YouTube Data API: it uploads, fills the title and description, and sets publishAt so it goes live on schedule. You still watch the final cut.\n\nComment TUBE and I'll DM you the full prompts."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "How to automate your YouTube with Claude"
+     },
+     {
+      "label": "Description",
+      "text": "How to automate the boring half of YouTube with Claude. Paste the transcript and ask for 5 titles, a description, chapters with timestamps and tags. Ask for 3 thumbnail text ideas, 4 words or less. Then ask Claude Code to write a small script with the YouTube Data API: it uploads, fills the title and description, and sets publishAt so it goes live on sch"
+     }
+    ]
+   },
+   "alt": "A kinetic text reel on a white dotted background. A transcript card turns into a list of titles, description, chapters and tags, a thumbnail mock gets three text ideas, a terminal runs Claude Code, an upload.py card shows videos().insert with publishAt, and the real YouTube Data API docs appear. Ends on a comment box typing TUBE.",
+   "thumb": "assets/thumbs/reel-95.jpg",
+   "duration": 33,
+   "style": "Kinetic Type"
+  },
+  {
+   "id": "reel-88",
+   "type": "reel",
+   "title": "88 OpenCode's Tab trick: plan first, then build",
+   "made": "2026-11-24",
+   "note": "Kinetic Type: Puck voice. Source: github.com/anomalyco/opencode. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/af67503e-a6d8-5da6-9f16-b5972556beef/r88_opencode_tab.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/798295af-e996-5546-97ce-164c54bf017d/reel-88_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/cc50c806-f5c1-54ff-bc49-8c2b9d3381b3/reel-88_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "The free open source coding agent with 228K GitHub stars, and the Tab trick most people miss.\n⠀\nOpenCode is MIT licensed. Press Tab to switch between two agents: Build has full access and edits your code, Plan is read only and asks before running commands. Plan in Plan, then Tab to Build. Type @general for the subagent. Desktop app in beta for Mac, Windows and Linux.\n⠀\nSave this for later and send it to the friend who needs it.\n⠀\nSource: github.com/anomalyco/opencode\n⠀\n#opencode #opensource #aicoding #codingagent #vibecoding"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "OpenCode's Tab trick: plan first, then build #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "The free open source coding agent with 228K GitHub stars, and the Tab trick most people miss. OpenCode is MIT licensed. Press Tab to switch between two agents: Build has full access and edits your code, Plan is read only and asks before running commands. Plan in Plan, then Tab to Build. Type @general for the subagent. Desktop app in beta for Mac, Windows and Linux.\n\nSource: github.com/anomalyco/opencode\n\n#opencode #opensource #aicoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "The free open source coding agent with 228K GitHub stars, and the Tab trick most people miss. Save this for later and send it to the friend who needs it. #opencode #opensource #aicoding #codingagent #vibecoding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "The free open source coding agent with 228K GitHub stars, and the Tab trick most people miss.\n\nOpenCode is MIT licensed. Press Tab to switch between two agents: Build has full access and edits your code, Plan is read only and asks before running commands. Plan in Plan, then Tab to Build. Type @general for the subagent. Desktop app in beta for Mac, Windows and Linux.\n\nSave this for later and send it to the friend who needs it."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "OpenCode's Tab trick: plan first, then build"
+     },
+     {
+      "label": "Description",
+      "text": "The free open source coding agent with 228K GitHub stars, and the Tab trick most people miss. OpenCode is MIT licensed. Press Tab to switch between two agents: Build has full access and edits your code, Plan is read only and asks before running commands. Plan in Plan, then Tab to Build. Type @general for the subagent. Desktop app in beta for Mac, Windows and Linux."
+     }
+    ]
+   },
+   "alt": "A kinetic text reel on a white dotted background about OpenCode. The GitHub card and star count appear, install lines type out, a giant Tab key gets pressed, Build and Plan agent cards swap, real README screenshots slide in and the desktop app section ends on Save this.",
+   "thumb": "assets/thumbs/reel-88.jpg",
+   "duration": 38,
+   "style": "Kinetic Type"
+  },
+  {
+   "id": "reel-91",
+   "type": "reel",
+   "title": "91 Fine-tune your own AI model for free with Unsloth",
+   "made": "2026-11-24",
+   "note": "Swiss Editorial: Puck voice. Source: docs.unsloth.ai. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/e37547f4-7eae-5d29-aa2c-ad3cda03852d/r91_unsloth_free_finetune.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/78975515-b084-5556-b487-4cfba214c760/reel-91_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/10c9997a-37bb-5d77-b2e6-78ece9f39b22/reel-91_pin.jpg?view=open"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Fine-tune your own AI model for free on Google Colab with Unsloth.\n⠀\nUnsloth is open source. Its docs say 2x faster training with 70% less VRAM and no accuracy loss. 250+ free notebooks for Qwen, Gemma, gpt-oss and Llama. Some runs need just 3 GB of VRAM. Export to GGUF and run it in Ollama or LM Studio.\n⠀\nSave this for later and send it to the friend who needs it.\n⠀\nSource: docs.unsloth.ai\n⠀\n#unsloth #finetuning #opensourceai #googlecolab #llm"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Fine-tune your own AI model for free with Unsloth #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Fine-tune your own AI model for free on Google Colab with Unsloth. Unsloth is open source. Its docs say 2x faster training with 70% less VRAM and no accuracy loss. 250+ free notebooks for Qwen, Gemma, gpt-oss and Llama. Some runs need just 3 GB of VRAM. Export to GGUF and run it in Ollama or LM Studio.\n\nSource: docs.unsloth.ai\n\n#unsloth #finetuning #opensourceai"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Fine-tune your own AI model for free on Google Colab with Unsloth. Save this for later and send it to the friend who needs it. #unsloth #finetuning #opensourceai #googlecolab #llm"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Fine-tune your own AI model for free on Google Colab with Unsloth.\n\nUnsloth is open source. Its docs say 2x faster training with 70% less VRAM and no accuracy loss. 250+ free notebooks for Qwen, Gemma, gpt-oss and Llama. Some runs need just 3 GB of VRAM. Export to GGUF and run it in Ollama or LM Studio.\n\nSave this for later and send it to the friend who needs it."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Fine-tune your own AI model for free with Unsloth"
+     },
+     {
+      "label": "Description",
+      "text": "Fine-tune your own AI model for free on Google Colab with Unsloth. Unsloth is open source. Its docs say 2x faster training with 70% less VRAM and no accuracy loss. 250+ free notebooks for Qwen, Gemma, gpt-oss and Llama. Some runs need just 3 GB of VRAM. Export to GGUF and run it in Ollama or LM Studio."
+     }
+    ]
+   },
+   "alt": "A Swiss editorial reel in black, white and a purple to orange gradient. Huge type shows $0, 2x faster, minus 70% VRAM, 250+ notebooks with model tags, a Colab cell being run, 3 GB, and an export chain from your model to GGUF to Ollama and LM Studio. Ends on Save this.",
+   "thumb": "assets/thumbs/reel-91.jpg",
+   "duration": 33,
+   "style": "Swiss Editorial"
   }
  ],
  "labels": {

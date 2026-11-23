@@ -1,0 +1,5 @@
+The guy who built Claude Code shared how he actually uses it, and his setup is surprisingly vanilla.
+
+5 Claudes in parallel. Plan mode first. One shared CLAUDE.md in git. /commit-push-pr dozens of times a day. And the big one: give Claude a way to verify its work, which he says gives 2 to 3 times the quality.
+
+Comment SETUP and I'll send you all 13 tips as a checklist.

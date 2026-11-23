@@ -1,0 +1,3 @@
+Claude Code can run your shell commands inside a locked box. Type /sandbox.
+
+Commands can only write in your project and a temp folder, the network starts with zero allowed domains, and the OS enforces it. Auto-allow mode means no prompts. Just know file edits, MCP servers and hooks run outside it.

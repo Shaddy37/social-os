@@ -1,0 +1,9 @@
+Codex reads AGENTS.md before every task, and most people never write it.
+⠀
+Put one in ~/.codex for rules every repo inherits, add one at your project root for team rules, and drop an AGENTS.override.md in any folder that needs different rules. Codex merges them from the root down, so the closer file wins.
+⠀
+One limit: the combined files stop at 32 KiB by default. Check what loaded by asking Codex to summarize the current instructions.
+⠀
+Source: OpenAI Codex docs, Custom instructions with AGENTS.md
+⠀
+#codex #openai #aicoding #agentsmd #vibecoding

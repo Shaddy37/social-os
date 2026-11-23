@@ -1,0 +1,9 @@
+CLAUDE.md explained: Claude Code reads 4 memory files, most people write 1.
+⠀
+Managed (your company), user (~/.claude/CLAUDE.md, every project), project (./CLAUDE.md, shared through git) and local (CLAUDE.local.md, just you, keep it out of git). They stack into context instead of overriding.
+⠀
+Import files with @README, keep each file under 200 lines, and move the rest into .claude/rules scoped to file paths.
+⠀
+Source: Claude Code docs, How Claude remembers your project.
+⠀
+#claudecode #aicoding #anthropic #developertools #codingtips

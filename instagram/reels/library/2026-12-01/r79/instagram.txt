@@ -1,0 +1,9 @@
+Run open models like DeepSeek, Qwen and Gemma on your own laptop, free, with Ollama.
+⠀
+One line installs it on Mac, Windows or Linux. Type ollama run and a model name and you get a chat in your terminal. No API key, no credit card, and with a local model your prompts stay on your machine.
+⠀
+The trick most people miss: ollama launch codex (or opencode) runs your coding agent on an open model. Every app also gets a free local API on port 11434.
+⠀
+Source: github.com/ollama/ollama
+⠀
+#ollama #opensourceai #localllm #deepseek #aitools

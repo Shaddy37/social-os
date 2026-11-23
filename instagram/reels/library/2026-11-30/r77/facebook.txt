@@ -1,0 +1,3 @@
+Claude Code reads four memory files and most people only write one.
+
+Project CLAUDE.md for the team, ~/.claude/CLAUDE.md for every project, CLAUDE.local.md just for you, and a managed one from your company. They all stack. Keep each under 200 lines and move the rest into .claude/rules.

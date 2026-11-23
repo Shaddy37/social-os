@@ -1,0 +1,9 @@
+Claude Code sandbox: lock every shell command in a box.
+⠀
+Type /sandbox (Mac, Linux, WSL2). Commands can only write inside your project and a temp folder, the network starts with zero allowed domains, and the operating system enforces it, not the model.
+⠀
+Pick auto-allow mode and sandboxed commands run without a prompt. One catch: file edits, MCP servers and hooks run outside the sandbox.
+⠀
+Source: Claude Code docs, Configure the sandboxed Bash tool.
+⠀
+#claudecode #aicoding #anthropic #devsecops #codingtips

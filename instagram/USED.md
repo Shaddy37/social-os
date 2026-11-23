@@ -381,3 +381,12 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2027-01-10 | carousel-focus-setup-pick | pick one carousel (object cutout) | humor | build your focus setup pick, headphones earbuds silence, desk lamp candle lava lamp, water espresso matcha, phone face down focus mode another room, jump rope walk sofa | CTA: comment your combo |
 | 2027-01-11 | carousel-debugging-objects | object cut-out story carousel | knowledge | debugging explained with 6 objects, magnifier find, rubber duck explain, broom clear noise, knife smallest case, key fix, padlock test | CTA: save it for the next bug |
 | 2027-01-12 | carousel-git-undo | MP4 carousel (terminal) | knowledge | 20 Git undo commands, git restore, restore --staged, stash, commit --amend, reset --soft HEAD~1, revert, reflog, bisect, switch -c, fetch --prune | CTA: comment GIT |
+| 74 | 2026-11-28 | Boris Cherny's Claude Code setup, 13 tips (gstack-style kinetic type) | Kinetic (kinetic type) | CTA: Comment SETUP, follow first, the DM only goes to followers. |
+| 75 | 2026-11-29 | Claude Code plugins: someone's whole setup in one command | Kinetic (kinetic type) | CTA: Send this to the friend who rebuilds their setup from scratch on every project. |
+| 76 | 2026-11-29 | Claude Code sandbox: run shell commands in a locked box | Kinetic (kinetic type) | CTA: Save this for the next time you think about skipping permissions. |
+| 77 | 2026-11-30 | Claude Code memory: the 4 CLAUDE.md files | Kinetic (kinetic type) | CTA: Send this to the dev whose CLAUDE.md is a thousand lines long. |
+| 78 | 2026-11-30 | Claude Code + Chrome: it tests the app it just built | Kinetic (kinetic type) | CTA: Save this before you test that form by hand again. |
+| 79 | 2026-12-01 | Ollama: run DeepSeek, Qwen and Gemma free on your laptop | Kinetic (kinetic type) | CTA: Save this before you pay for another API key. |
+| 80 | 2026-12-01 | Qwen Code: the open source coding agent that runs any model | Kinetic (kinetic type) | CTA: Send this to the friend who thinks good coding agents have to be closed. |
+| 81 | 2026-12-02 | Codex AGENTS.md: the file Codex reads before every task | Kinetic (kinetic type) | CTA: Save this before you explain your stack to Codex again. |
+| 82 | 2026-12-02 | Gemini CLI free tier moved: Antigravity CLI explained | Kinetic (kinetic type) | CTA: Send this to the friend still wondering where Gemini CLI's free tier went. |

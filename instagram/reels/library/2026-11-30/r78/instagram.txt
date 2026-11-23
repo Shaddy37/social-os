@@ -1,0 +1,7 @@
+Claude Code with Chrome: it opens your browser and tests the app it just built.
+⠀
+Start with claude --chrome. It uses the Claude in Chrome extension and your login state, submits forms with bad data, reads the console, fixes the bug, fills forms from a CSV and records GIFs. It pauses on logins and CAPTCHAs and hands control back.
+⠀
+Source: Claude Code docs, Use Claude Code with Chrome.
+⠀
+#claudecode #aicoding #anthropic #webdev #codingtips

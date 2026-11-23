@@ -1,0 +1,9 @@
+TITLE:
+Codex AGENTS.md: The File Codex Reads Before Every Task #shorts
+
+DESCRIPTION:
+How AGENTS.md works in OpenAI Codex: global ~/.codex/AGENTS.md, project root rules, nested AGENTS.override.md, merge order from root down, the 32 KiB limit, and how to check what loaded.
+
+Source: developers.openai.com/codex/guides/agents-md
+
+#codex #openai #aicoding

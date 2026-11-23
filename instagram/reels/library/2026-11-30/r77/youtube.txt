@@ -1,0 +1,9 @@
+TITLE:
+CLAUDE.md Explained: The 4 Memory Files Claude Code Reads #shorts
+
+DESCRIPTION:
+Claude Code loads managed, user, project and local CLAUDE.md files and stacks them into context. Plus @imports, the 200 line target, and path-scoped rules in .claude/rules.
+
+Source: code.claude.com/docs/en/memory
+
+#claudecode #aicoding #anthropic

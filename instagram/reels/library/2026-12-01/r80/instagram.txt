@@ -1,0 +1,9 @@
+Qwen Code: an open source coding agent from the Qwen team that works with almost any model.
+⠀
+Over 30,000 stars. Install with one npm command and type qwen. It speaks OpenAI, Anthropic, Gemini and Qwen APIs, or a local model in Ollama or vLLM, and you can switch at runtime.
+⠀
+The wild part: an experimental Agent Arena runs the same task on several models, each in its own git worktree, then you merge the winner. /goal keeps it working until an independent verifier accepts the result. Around 77% on SWE-bench Verified with Qwen 3.7 Max, and it reads AGENTS.md.
+⠀
+Source: github.com/QwenLM/qwen-code
+⠀
+#qwen #opensourceai #aicoding #chineseai #vibecoding

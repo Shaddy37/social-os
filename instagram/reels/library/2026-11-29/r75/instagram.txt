@@ -1,0 +1,9 @@
+Claude Code plugins: install someone's whole setup with one command.
+⠀
+A plugin bundles skills, subagents, hooks and MCP servers in one folder. Type /plugin, open Discover, pick a scope (user, project or local) and it's installed. Anthropic's official marketplace is already added.
+⠀
+One catch: every enabled plugin puts its skill names and descriptions in context on every turn. Disable the ones you stop using.
+⠀
+Source: Claude Code docs, Plugins overview.
+⠀
+#claudecode #aicoding #anthropic #developertools #codingtips

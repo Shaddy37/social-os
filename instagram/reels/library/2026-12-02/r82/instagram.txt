@@ -1,0 +1,11 @@
+Gemini CLI's free tier moved. Here's where it went.
+⠀
+Free accounts and Google AI Pro and Ultra moved to Antigravity CLI (the command is agy) on June 18, 2026. Gemini CLI is now for companies on Gemini Code Assist, and it isn't tuned for Gemini 4 models like Argon.
+⠀
+There's a third tool too: Gemini API CLI, a stateless CLI that gives agents, scripts and CI direct commands for Gemini models.
+⠀
+Free account: agy. Company license: gemini. Scripts and CI: gemini-api.
+⠀
+Source: github.com/google-gemini/gemini-cli
+⠀
+#geminicli #googleai #antigravity #aicoding #gemini
