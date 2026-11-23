@@ -19,7 +19,9 @@ His engine is never copied into git: `design/charlie/` is synced from my Charlie
 4. Render with his engine and his checks: `npm run charlie:render -- linkedin/posts/<folder>` (local), or push
    `jobs/charlie-render.json` with `{"post": "linkedin/posts/<folder>"}` (GitHub, needs the CHARLIE_OS_TOKEN secret).
    Each version becomes `charlie/vN.png`. A version that fails his gate is marked FAILED in `charlie/render.log`: fix it, render again.
-5. Pick: `npm run blind -- make linkedin/posts/<folder>/charlie/v2.png <my design png>` and `npm run blind -- pick <id> A|B`.
+5. Pick the best Charlie version with the AI judge (3 blind votes, order reshuffled each vote):
+   `npm run judge -- linkedin/posts/<folder>/charlie/v1.png ... v6.png --brief linkedin/posts/<folder>/brief.txt` (exit 4 = split, you pick).
+   Then mine vs his: `npm run blind -- make <charlie winner png> <my design png>` and `npm run blind -- pick <id> A|B`.
 6. Copy the winner into the post folder as its visual, then `npm run gate` as always (my gate checks every picture, whichever look).
 
 ## Hard lines (both looks)
