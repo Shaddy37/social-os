@@ -1,0 +1,24 @@
+# Charlie's design-file checks on GitHub (Nov 23): when the checks, the renderer or any world changes, the 15-break selftest must pass.
+name: design-check
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/lib/design-audit.mjs", "scripts/render.mjs", "scripts/design-audit*.mjs", "scripts/fixtures/design-good.html", "worlds/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: install playwright + chromium
+        run: |
+          npm ci || npm install
+          npx playwright install --with-deps chromium
+      - name: every design check sees what it should
+        run: node scripts/design-audit-selftest.mjs

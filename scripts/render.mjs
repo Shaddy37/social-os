@@ -3,9 +3,12 @@
 //        npm run gif -- posts/<folder> --only <winner>
 //        npm run render -- posts/<folder> --only <winner> --facebook   (also writes out/facebook.png. Facebook is ON HOLD since Nov 4: only when Shadab turns it back on)
 // Slots files with "world": "ref-..." render a template from references/templates/ (the reference game).
+// Every PNG is checked by Charlie's design-file checks (scripts/lib/design-audit.mjs) before the screenshot: out/<name>.audit.json.
+// A design FAIL still writes the PNG (so you can see it) but the render exits 2: fix the slots, render again.
 // You never edit this file. If it fails, copy the error to Shadab.
 import { chromium } from "playwright";
 import fs from "fs"; import path from "path"; import { fileURLToPath, pathToFileURL } from "url"; import { execFileSync } from "child_process";
+import { auditPage, summary } from "./lib/design-audit.mjs";
 const args = process.argv.slice(2);
 let dir = null; for (let i = 0; i < args.length; i++) { if (args[i] === "--theme" || args[i] === "--only") { i++; continue; } if (!args[i].startsWith("--")) { dir = args[i]; break; } }
 const flag = n => args.includes("--" + n); const opt = n => { const i = args.indexOf("--" + n); return i >= 0 ? args[i + 1] : null; };
@@ -32,7 +35,7 @@ async function open(slots, scale) {
   await page.evaluate(() => { if (window.relayout) window.relayout(); });
   return { page, theme };
 }
-const made = [];
+const made = []; const designFails = [];
 for (const f of files) {
   const slots = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
   const forced = opt("theme") && opt("theme") !== slots.theme; // --theme dark on a light post = extra copy for comment C1, named <template>-dark.png
@@ -41,6 +44,9 @@ for (const f of files) {
   await page.evaluate(() => window.at(window.FINAL || 9.9));
   const report = await page.evaluate(() => window.L.report());
   fs.writeFileSync(path.join(out, `${name}.report.json`), JSON.stringify({ world: slots.world || slots.template, theme, ...report }, null, 2));
+  const audit = await auditPage(page, { identity: "Muhammad Shadab Shams" }); const as = summary(audit);
+  fs.writeFileSync(path.join(out, `${name}.audit.json`), JSON.stringify({ fail: as.fail, warn: as.warn, lines: audit }, null, 2));
+  for (const l of audit) console.log(`  ${l.level.padEnd(5)} ${name}: ${l.msg}`); if (as.fail) designFails.push(name);
   await page.screenshot({ path: path.join(out, `${name}.png`) }); await page.close();
   console.log(`made  ${path.join(out, name + ".png")}  (${theme})`); made.push(name);
   if (flag("facebook")) { fs.copyFileSync(path.join(out, `${name}.png`), path.join(out, "facebook.png")); console.log(`made  ${path.join(out, "facebook.png")}  (Facebook image, 4:5, ${theme})`); }
@@ -60,4 +66,5 @@ if (made.length > 1) { const page = await browser.newPage({ viewport: { width: 5
   await page.waitForFunction(() => [...document.images].every(i => i.complete && i.naturalWidth > 0), null, { timeout: 15000 });
   await page.screenshot({ path: path.join(out, "sheet.png") }); console.log(`made  ${path.join(out, "sheet.png")}`); }
 await browser.close();
+if (designFails.length) { console.log(`\nDESIGN FAIL  ${designFails.join(", ")}: the PNG is there to look at, but it is not ready. Fix every FAIL above (out/<name>.audit.json), render again.`); process.exitCode = 2; }
 console.log("next  npm run check -- " + dir);
