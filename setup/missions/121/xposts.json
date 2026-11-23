@@ -1,0 +1,1226 @@
+{
+ "ig-2026-11-23-small-change": {
+  "day": "2026-11-23",
+  "type": "single",
+  "title": "Single: I asked for one small change (chat with Claude)",
+  "main": "I asked my AI for one small change 😅\n⠀\nMake the button blue.\nIt rewrote the login, moved 14 files and added dark mode.\nThen it reverted all 14.\n⠀\nThe button is still not blue.",
+  "replies": [],
+  "media": [
+   "files/2026-11-23/ig-small-change.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-23-how-to-undo": {
+  "day": "2026-11-23",
+  "type": "single",
+  "title": "Single: how to undo... (search autocomplete)",
+  "main": "Every developer's search history 😅\n⠀\nhow to undo git commit\nhow to undo what the AI just did\nhow to undo telling my boss it's done\n⠀\nThere is no undo for the last one.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-23/ig-how-to-undo.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-11-24-reviewing-ai-code": {
+  "day": "2026-11-24",
+  "type": "single",
+  "title": "Single: the AI wrote 2,000 lines in 4 minutes (tweet card)",
+  "main": "The AI wrote 2,000 lines in 4 minutes.\n⠀\nI've been reading them for 3 days. 😅",
+  "replies": [],
+  "media": [
+   "files/2026-11-24/ig-reviewing-ai-code.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-24-founder-survival-kit": {
+  "day": "2026-11-24",
+  "type": "single",
+  "title": "Single: the solo founder's survival kit (object collage)",
+  "main": "The solo founder's survival kit 🧰\n⠀\nDuct tape: fixes production\nRubber duck: the only reviewer who listens\nFire extinguisher: for launch day\nStress ball: for the cloud bill\n⠀\nWhat would you add?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-24/ig-founder-survival-kit.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-11-25-ai-settings-wishlist": {
+  "day": "2026-11-25",
+  "type": "single",
+  "title": "Single: settings I wish my AI agent had (toggles)",
+  "main": "Settings I wish my AI agent had ⚙️\n⠀\nOnly change what I asked: ON\nSay \"I don't know\": ON\nRewrite the whole app: hidden, forever\n⠀\nWhich switch would you add?",
+  "replies": [],
+  "media": [
+   "files/2026-11-25/ig-ai-settings-wishlist.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-25-confidence-chart": {
+  "day": "2026-11-25",
+  "type": "single",
+  "title": "Single: my confidence while coding with AI (chart joke)",
+  "main": "My confidence while coding with AI 📈\n⠀\nPrompt 1: this is easy\nPrompt 14: fixed it again?\nPrompt 22: finally read the code. I get it now.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-25/ig-confidence-chart.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-11-26-new-framework-receipt": {
+  "day": "2026-11-26",
+  "type": "single",
+  "title": "Single: learning one new framework (receipt)",
+  "main": "Learning one new framework, the receipt 🧾\n⠀\nSetting up the project: 2h 10m\nFighting one error: 3h 05m\nReading the docs, finally: 25m\n⠀\nThe docs had the answer at minute 3.",
+  "replies": [],
+  "media": [
+   "files/2026-11-26/ig-new-framework-receipt.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-26-sixth-ai-tool": {
+  "day": "2026-11-26",
+  "type": "single",
+  "title": "Single: Nobody: / Me, adding a 6th AI tool (meme)",
+  "main": "Nobody:\n⠀\nMe, adding a 6th AI tool to my workflow 😅\n⠀\n(the actual work has not started)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-26/ig-sixth-ai-tool.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-11-27-junior-job-post": {
+  "day": "2026-11-27",
+  "type": "single",
+  "title": "Single: every junior job post lately (job card)",
+  "main": "Every junior developer job post lately 😅\n⠀\n5 years with a tool that came out last year.\nBuild a full app for the interview, by Monday.\nFree office snacks (we are fully remote).",
+  "replies": [],
+  "media": [
+   "files/2026-11-27/ig-junior-job-post.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-27-one-more-prompt": {
+  "day": "2026-11-27",
+  "type": "single",
+  "title": "Single: one more prompt before bed (two-panel meme)",
+  "main": "11:00 PM: one small fix, then sleep. Promise.\n⠀\n4:00 AM: rebuilt the whole app. Same bug. New font. 😅",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-27/ig-one-more-prompt.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-11-28-deploy-forecast": {
+  "day": "2026-11-28",
+  "type": "single",
+  "title": "Single: this week's deploy forecast (weather app)",
+  "main": "This week's deploy forecast 🌪️\n⠀\nWed: thunderstorms, merge conflict on main\nThu: heavy fog, nobody knows why it works\nFri: tornado warning, someone says \"small change\"",
+  "replies": [],
+  "media": [
+   "files/2026-11-28/ig-deploy-forecast.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-28-focus-gear": {
+  "day": "2026-11-28",
+  "type": "single",
+  "title": "Single: things that help me focus (object collage)",
+  "main": "Things that help me focus, supposedly 🕯️\n⠀\nLava lamp: stared at it for 40 minutes\nFocus candle: smells like procrastination\nBonsai: I watch it grow instead\n⠀\nWork done today: one commit.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-28/ig-focus-gear.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-11-29-not-live-tier": {
+  "day": "2026-11-29",
+  "type": "single",
+  "title": "Single: why my app isn't live yet (tier list)",
+  "main": "Why my app isn't live yet, ranked 😅\n⠀\nThe logo isn't perfect.\nA better framework came out.\nMercury is in retrograde.\nScared nobody will use it (the real one).",
+  "replies": [],
+  "media": [
+   "files/2026-11-29/ig-not-live-tier.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-29-founder-notifications": {
+  "day": "2026-11-29",
+  "type": "single",
+  "title": "Single: notifications that stop a founder's heart (iOS notifications)",
+  "main": "Notifications that stop a founder's heart 💔\n⠀\nSentry: new issue in production\nGmail: Re: refund request\nApp Store Connect: your app was rejected\n⠀\nWhich one gets you first?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-29/ig-founder-notifications.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-11-30-agent-playlist": {
+  "day": "2026-11-30",
+  "type": "single",
+  "title": "Single: what plays while my agent works (playlist)",
+  "main": "What plays while my AI agent works 🎧\n⠀\n1. Thinking (12 minute version)\n2. npm install (extended mix)\n3. Tests Failed (acoustic)\n⠀\nWhat would you add?",
+  "replies": [],
+  "media": [
+   "files/2026-11-30/ig-agent-playlist.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-30-junk-drawer": {
+  "day": "2026-11-30",
+  "type": "single",
+  "title": "Single: every developer's junk drawer (object collage)",
+  "main": "Every developer's junk drawer 😅\n⠀\nCables: none fit anything I own\n3 keys: no idea what they open\nLaptop stickers: saving them for the right laptop\n⠀\nWhat's in yours?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-30/ig-junk-drawer.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-01-hows-the-app": {
+  "day": "2026-12-01",
+  "type": "single",
+  "title": "Single: so... how's the app? (tweet card)",
+  "main": "Told my friends I'm building a startup.\n⠀\nNow every time we meet they ask \"so... how's the app?\"\n⠀\nLike it's a sick relative. 😅",
+  "replies": [],
+  "media": [
+   "files/2026-12-01/ig-hows-the-app.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-01-founder-week-calendar": {
+  "day": "2026-12-01",
+  "type": "single",
+  "title": "Single: my week as a solo founder (calendar)",
+  "main": "My week as a solo founder 📅\n⠀\nTue: marketing (planned). Built a new feature instead.\nThu: deep work. Watched a video about deep work.\nFri: launch! Moved to next Friday.\n⠀\nNext week will be different.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-01/ig-founder-week-calendar.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-02-feel-productive-matrix": {
+  "day": "2026-12-02",
+  "type": "single",
+  "title": "Single: things I do to feel productive (2x2 matrix)",
+  "main": "Things I do to feel productive, sorted honestly 📊\n⠀\nThe trap: renaming folders, color-coding notes\nSecretly genius: a 20 minute walk, sleeping 8 hours\n⠀\nWhere does your day go?",
+  "replies": [],
+  "media": [
+   "files/2026-12-02/ig-feel-productive-matrix.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-02-party-side-project": {
+  "day": "2026-12-02",
+  "type": "single",
+  "title": "Single: Nobody: / Me, explaining my side project at a party (meme)",
+  "main": "Nobody:\n⠀\nMe, explaining my side project at a party 😅\n⠀\n(30 minutes in, still on the database)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-02/ig-party-side-project.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-03-honest-feedback": {
+  "day": "2026-12-03",
+  "type": "single",
+  "title": "Single: I asked AI for honest feedback (chat)",
+  "main": "I asked AI for honest feedback 😅\n⠀\nMe: It's a to-do list app.\nAI: A bold, innovative to-do list app with huge potential!\nMe: Be brutally honest.\nAI: Brutally honest: I love it.",
+  "replies": [],
+  "media": [
+   "files/2026-12-03/ig-honest-feedback.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-03-git-log-life": {
+  "day": "2026-12-03",
+  "type": "single",
+  "title": "Single: the git log of my life (terminal)",
+  "main": "The git log of my life 😅\n⠀\ninitial commit: big dreams\nrevert everything\nfinal\nfinal final\nfinal final (for real this time)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-03/ig-git-log-life.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-04-builder-morning": {
+  "day": "2026-12-04",
+  "type": "single",
+  "title": "Single: build your builder morning (pick one per row)",
+  "main": "Build your builder morning ☕ Pick one per row:\n⠀\nA: 5 AM / 7 AM / 9 AM / noon\nB: coffee / green tea / water / energy drink\nC: email / GitHub / X / Claude\nD: desk / café / couch / bed\n⠀\nMine: A2 B1 C4 D1. Yours?",
+  "replies": [],
+  "media": [
+   "files/2026-12-04/ig-builder-morning.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-04-rocket-vs-boat": {
+  "day": "2026-12-04",
+  "type": "single",
+  "title": "Single: my startup, in my head vs real life (two-panel meme)",
+  "main": "My startup 🚀\n⠀\nIn my head: a rocket. Launching any day now.\nIn real life: a paper boat. It floats. Mostly.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-04/ig-rocket-vs-boat.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-05-why-is-my-code": {
+  "day": "2026-12-05",
+  "type": "single",
+  "title": "Single: why is my code... (search autocomplete)",
+  "main": "Why is my code...\n⠀\nnot working\nworking (the scary one)\nworking now but not before\nwritten by me 😅",
+  "replies": [],
+  "media": [
+   "files/2026-12-05/ig-why-is-my-code.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-05-brain-power": {
+  "day": "2026-12-05",
+  "type": "single",
+  "title": "Single: where my brain power goes (usage bars)",
+  "main": "Where my brain power goes 🧠\n⠀\nFixing what the AI fixed: 28%\nThinking about lunch: 21%\nNaming one variable: 18%\nActual coding: 9%",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-05/ig-brain-power.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-06-client-words-tier": {
+  "day": "2026-12-06",
+  "type": "single",
+  "title": "Single: scariest words from a client (tier list)",
+  "main": "Scariest words from a client 😱\n⠀\n\"Quick change.\"\n\"Just make it pop.\"\n\"My nephew could build this.\"\n\"Love it. Ship it.\" (never said)",
+  "replies": [],
+  "media": [
+   "files/2026-12-06/ig-client-words-tier.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-06-code-six-months": {
+  "day": "2026-12-06",
+  "type": "single",
+  "title": "Single: my code, then vs 6 months later (two-panel meme)",
+  "main": "My code 🥀\n⠀\nThe day I wrote it: so clean. Honestly? Art.\n6 months later: who wrote this? (it was me)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-06/ig-code-six-months.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-07-flight-to-production": {
+  "day": "2026-12-07",
+  "type": "single",
+  "title": "Single: my app's flight to production (boarding pass)",
+  "main": "My app's flight to production ✈️\n⠀\nFrom: localhost\nTo: production\nBags: 3 unfinished features\n⠀\nStatus: DELAYED. Reason: one more feature.",
+  "replies": [],
+  "media": [
+   "files/2026-12-07/ig-flight-to-production.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-07-agent-coworker": {
+  "day": "2026-12-07",
+  "type": "single",
+  "title": "Single: my AI agent works 24/7 (tweet card)",
+  "main": "My AI agent works 24/7, never complains and costs less than my phone bill.\n⠀\nIt also deleted my homepage on Tuesday. 😅",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-07/ig-agent-coworker.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-08-error-dialogs": {
+  "day": "2026-12-08",
+  "type": "single",
+  "title": "Single: error messages I deserve (macOS dialogs)",
+  "main": "Error messages I deserve 🛑\n⠀\n\"It's 1:40 AM. The bug will still be here at 9 AM. You won't be.\"\n\"You copied this code. Do you know what it does?\"",
+  "replies": [],
+  "media": [
+   "files/2026-12-08/ig-error-dialogs.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-08-domain-impulse": {
+  "day": "2026-12-08",
+  "type": "single",
+  "title": "Single: Nobody: / Me, buying a domain for a 4-minute-old idea (meme)",
+  "main": "Nobody:\n⠀\nMe, buying a domain for an idea I had 4 minutes ago 😅\n⠀\n(the idea is already gone. the domain renews yearly.)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-08/ig-domain-impulse.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-09-app-order-tracker": {
+  "day": "2026-12-09",
+  "type": "single",
+  "title": "Single: tracking my app like a food order (order tracker)",
+  "main": "Tracking my app like a food order 🛵\n⠀\nIdea confirmed ✓\nDomain purchased ✓\nCooking the code ✓\nBack in the kitchen: \"one small bug\"\nDelivered to users: soon",
+  "replies": [],
+  "media": [
+   "files/2026-12-09/ig-app-order-tracker.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-09-founder-hats": {
+  "day": "2026-12-09",
+  "type": "single",
+  "title": "Single: every hat I wear as a solo founder (object collage)",
+  "main": "Every hat I wear as a solo founder 👑\n⠀\nFinance: the piggy bank (it's empty)\nStrategy: the magic 8 ball (ask again later)\nCustomer support: the rubber chicken (screams quietly)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-09/ig-founder-hats.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-10-dev-rings": {
+  "day": "2026-12-10",
+  "type": "single",
+  "title": "Single: my developer activity rings (fitness rings)",
+  "main": "My developer activity rings 💍\n⠀\nMove: 2 / 10 commits\nExercise: 4 / 30 minutes away from the screen\nStand: 1 / 12 hours\n⠀\nTomorrow: one walk, no laptop.",
+  "replies": [],
+  "media": [
+   "files/2026-12-10/ig-dev-rings.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-10-explain-my-code": {
+  "day": "2026-12-10",
+  "type": "single",
+  "title": "Single: I asked AI to explain my own code (chat)",
+  "main": "I asked AI to explain my own code 😅\n⠀\nAI: It looks like it was written in a hurry.\nMe: I wrote it this morning.\nAI: That tracks.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-10/ig-explain-my-code.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-11-route-to-production": {
+  "day": "2026-12-11",
+  "type": "single",
+  "title": "Single: directions to production (maps route)",
+  "main": "Directions to production 🗺️\n⠀\nlocalhost > npm install > merge conflict > code review > one more feature > production\n⠀\nUsually 2 days. Today: 3 weeks.",
+  "replies": [],
+  "media": [
+   "files/2026-12-11/ig-route-to-production.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-11-npm-install": {
+  "day": "2026-12-11",
+  "type": "single",
+  "title": "Single: I just wanted one package (terminal)",
+  "main": "I just wanted one package 😅\n⠀\nadded 1,284 packages\n9 vulnerabilities\nnpm audit fix --force\nthe app no longer starts",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-11/ig-npm-install.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-12-read-the-error": {
+  "day": "2026-12-12",
+  "type": "single",
+  "title": "Single: AI won't replace you (tweet card)",
+  "main": "AI won't replace you.\n⠀\nA person who actually reads the error message will.",
+  "replies": [],
+  "media": [
+   "files/2026-12-12/ig-read-the-error.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-12-pick-startup-idea": {
+  "day": "2026-12-12",
+  "type": "single",
+  "title": "Single: pick your next startup idea (pick one per row)",
+  "main": "Pick your next startup idea 💡 One per row:\n⠀\nA: AI for dogs / lawyers / plants / your mom\nB: monthly / ads / one-time / \"later\"\nC: Product Hunt / Reddit / X / Hacker News\nD: ships in 1 week / 1 month / 1 year / never\n⠀\nComment your combo.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-12/ig-pick-startup-idea.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-13-is-it-normal": {
+  "day": "2026-12-13",
+  "type": "single",
+  "title": "Single: is it normal to... (search autocomplete)",
+  "main": "Is it normal to...\n⠀\ntalk to my code\nsay thank you to ChatGPT\nhave 9 unfinished side projects\nname variables after snacks 😅",
+  "replies": [],
+  "media": [
+   "files/2026-12-13/ig-is-it-normal.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-13-monday-vs-friday": {
+  "day": "2026-12-13",
+  "type": "single",
+  "title": "Single: my focus, Monday vs Friday (two-panel meme)",
+  "main": "My focus 🍦\n⠀\nMonday, 9 AM: big plans, full focus.\nFriday, 4 PM: just vibes now. Reading the same line for 20 minutes.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-13/ig-monday-vs-friday.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-14-side-project-owns-you": {
+  "day": "2026-12-14",
+  "type": "single",
+  "title": "Single: signs your side project owns you now (object cutout checklist)",
+  "main": "Signs your side project owns you now:\n⠀\n☑ your GitHub is greener than your plants\n☑ Do Not Disturb has been on since March\n☑ you cancel dinner to fix one bug\n⠀\nHow many did you tick?",
+  "replies": [],
+  "media": [
+   "files/2026-12-14/ig-side-project-owns-you.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-15-stages-of-shipping": {
+  "day": "2026-12-15",
+  "type": "single",
+  "title": "Single: the stages of shipping a feature (object cutout chart)",
+  "main": "The stages of shipping a feature 📈\n⠀\nidea in the shower → first commit → works on my machine → build failed → ask an agent → first user finds a bug → one user says thanks\n⠀\nWhich stage are you in?",
+  "replies": [],
+  "media": [
+   "files/2026-12-15/ig-stages-of-shipping.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-16-what-do-you-do-all-day": {
+  "day": "2026-12-16",
+  "type": "single",
+  "title": "Single: \"so what do you actually do all day?\" (object cutout collage)",
+  "main": "\"so what do you actually do all day?\"\n⠀\nme: hoodie, espresso, laptop, Do Not Disturb, rubber duck, one sticky note, one deploy.\n⠀\nWhat would be in yours?",
+  "replies": [],
+  "media": [
+   "files/2026-12-16/ig-what-do-you-do-all-day.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-17-builder-math": {
+  "day": "2026-12-17",
+  "type": "single",
+  "title": "Single: builder math (object cutout picture sum)",
+  "main": "Builder math:\n⠀\n💻 + ☕ = deployed\n🐛 + 🦆 = fixed (no idea how)\n💡 + new domain = still no product",
+  "replies": [],
+  "media": [
+   "files/2026-12-17/ig-builder-math.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-18-gifts-devs-want": {
+  "day": "2026-12-18",
+  "type": "single",
+  "title": "Single: gifts devs want vs gifts devs get (object cutout)",
+  "main": "Gifts devs want vs gifts devs get 🎁\n⠀\nheadphones → socks. again.\na real desk chair → a coding book from 2009\na mechanical keyboard → a mug\n⠀\nSend this to whoever is buying your gift.",
+  "replies": [],
+  "media": [
+   "files/2026-12-18/ig-gifts-devs-want.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-19-builder-fuel-pyramid": {
+  "day": "2026-12-19",
+  "type": "single",
+  "title": "Single: the builder fuel pyramid (object cutout)",
+  "main": "The builder fuel pyramid:\n⠀\ntop: water (rare)\nmatcha (good days)\nespresso\nenergy drink + pizza\nbase: whatever is in the kitchen\n⠀\nDrink some water today.",
+  "replies": [],
+  "media": [
+   "files/2026-12-19/ig-builder-fuel-pyramid.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-20-nothing-much-weekend": {
+  "day": "2026-12-20",
+  "type": "single",
+  "title": "Single: \"what did you do this weekend?\" \"nothing much\" (object cutout)",
+  "main": "\"what did you do this weekend?\"\n\"nothing much\"\n⠀\nwhat I actually did: too many commits, 5 espressos, shipped v2 at 23:58, rewrote the plan 3 times, sat on the sofa once.",
+  "replies": [],
+  "media": [
+   "files/2026-12-20/ig-nothing-much-weekend.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-14-clean-todo-list": {
+  "day": "2026-12-14",
+  "type": "single",
+  "title": "Single: started with a clean to-do list, ended with a new side project (tweet card)",
+  "main": "Started the day with a clean to-do list.\nEnded it with a new side project.\n⠀\nHow many are open right now?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-14/ig-clean-todo-list.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-15-builder-job-post": {
+  "day": "2026-12-15",
+  "type": "single",
+  "title": "Single: if being a solo builder was a job post (job card)",
+  "main": "If being a solo builder was a job post:\n⠀\n- CEO, dev, designer and support. You.\n- fix production from your phone\n- equity: 100% of nothing (yet)\n- unlimited vacation (you will not take it)\n⠀\nWould you apply?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-15/ig-builder-job-post.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-16-motivation-forecast": {
+  "day": "2026-12-16",
+  "type": "single",
+  "title": "Single: my motivation forecast this week (weather app)",
+  "main": "My motivation forecast this week:\n⠀\nMon ☀️ new week energy\nTue ⛅ one meeting too many\nWed 🌫️ what was I building again?\nThu ⛈️ an old bug is back\nFri 🌈 it works, nobody knows why",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-16/ig-motivation-forecast.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-17-code-freeze-playlist": {
+  "day": "2026-12-17",
+  "type": "single",
+  "title": "Single: songs for the holiday code freeze (playlist)",
+  "main": "Songs for the holiday code freeze 🎄\n⠀\n1. All I Want for Christmas Is Green Tests\n2. Last Commit Before the Break\n3. Silent Night (No Alerts, Please)\n4. Deck the Halls with Merge Conflicts\n5. I'll Be Home for Christmas (After This Deploy)\n⠀\nAdd one more song 👇",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-17/ig-code-freeze-playlist.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-18-free-side-project-receipt": {
+  "day": "2026-12-18",
+  "type": "single",
+  "title": "Single: the real cost of my free side project (receipt)",
+  "main": "The real cost of my \"free\" side project 🧾\n⠀\nDomain: ~$12/year\nHosting: free (until it isn't)\nDatabase: hobby plan\nMy weekends: all of them",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-18/ig-free-side-project-receipt.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-19-holiday-rest-matrix": {
+  "day": "2026-12-19",
+  "type": "single",
+  "title": "Single: how builders spend the holidays (2x2 matrix)",
+  "main": "How builders spend the holidays:\n⠀\nreal rest: sleep 9 hours, a walk with no podcast\nfake rest: checking analytics \"just once\"\nsecret work: a coding course on the couch\n⠀\nWhich square is yours?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-19/ig-holiday-rest-matrix.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-20-holiday-mode-settings": {
+  "day": "2026-12-20",
+  "type": "single",
+  "title": "Single: holiday mode settings for builders (toggles)",
+  "main": "Holiday mode settings:\n⠀\nCheck analytics every hour: OFF\nReply to work chats: OFF\nOpen laptop \"for 5 minutes\": LOCKED\nSleep past 8 AM: ON\n⠀\nWhich one is hardest to turn off?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-20/ig-holiday-mode-settings.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-21-signs-you-need-a-break": {
+  "day": "2026-12-21",
+  "type": "single",
+  "title": "Single: signs you need a break (object cutout checklist)",
+  "main": "Signs you need a break:\n⠀\n☑ your coffee went cold 3 times today\n☑ you googled \"how to relax without a laptop\"\n☑ you snoozed your break alarm\n☑ weekends: off\n⠀\n3 or more? Close the laptop this week.",
+  "replies": [],
+  "media": [
+   "files/2026-12-21/ig-signs-you-need-a-break.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-22-what-do-you-want-christmas": {
+  "day": "2026-12-22",
+  "type": "single",
+  "title": "Single: \"what do you want for Christmas?\" (object cutout collage)",
+  "main": "\"what do you want for Christmas?\"\n⠀\nme: 8 hours of sleep, 1 new user, no meetings, 0 bugs, a blanket.\n⠀\nWhat is on your list?",
+  "replies": [],
+  "media": [
+   "files/2026-12-22/ig-what-do-you-want-christmas.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-23-holiday-energy-chart": {
+  "day": "2026-12-23",
+  "type": "single",
+  "title": "Single: my energy over the holidays (object cutout chart)",
+  "main": "My energy over the holidays:\n⠀\nlaptop closed 📈\nbig dinner 📉\nnew idea in the shower 📈\n\"just checking\" analytics 📉\nNew Year fireworks 📈\nfirst January alarm 📉",
+  "replies": [],
+  "media": [
+   "files/2026-12-23/ig-holiday-energy-chart.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-24-merry-christmas-reply": {
+  "day": "2026-12-24",
+  "type": "single",
+  "title": "Single: \"what are you up to?\" \"relaxing, finally\" (object cutout)",
+  "main": "\"Merry Christmas! What are you up to?\"\n\"relaxing, finally\"\n⠀\nwhat I am actually doing: fixing one tiny thing, checking sign-ups every hour, rewriting the onboarding, laptop open \"for 5 minutes\"",
+  "replies": [],
+  "media": [
+   "files/2026-12-24/ig-merry-christmas-reply.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-25-free-things-better-builder": {
+  "day": "2026-12-25",
+  "type": "single",
+  "title": "Single: free things that make you a better builder (object cutout list)",
+  "main": "Free things that make you a better builder:\n⠀\n😴 sleep 8 hours\n🚶 a walk, no podcast\n🦆 explain it to a rubber duck\n📝 write it down\n📖 read the docs\n🗣️ talk to one user\n💻 close the laptop",
+  "replies": [],
+  "media": [
+   "files/2026-12-25/ig-free-things-better-builder.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-26-boxing-day-bought-needed": {
+  "day": "2026-12-26",
+  "type": "single",
+  "title": "Single: Boxing Day, what I bought vs what I needed (object cutout)",
+  "main": "Boxing Day sales:\n⠀\nbought: a ring light → needed: sleep\nbought: a 4th keyboard → needed: a walk\nbought: 3 courses → needed: to finish 1 project",
+  "replies": [],
+  "media": [
+   "files/2026-12-26/ig-boxing-day-bought-needed.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-27-when-youre-stuck-map": {
+  "day": "2026-12-27",
+  "type": "single",
+  "title": "Single: what to do when you are stuck (object cutout map)",
+  "main": "What to do when you are stuck:\n⠀\nbug you can't find → rubber duck\nfeature too big → cut the scope\nno motivation → 10-minute walk\nidea won't leave → write it down, sleep\n9 tools open → pick one",
+  "replies": [],
+  "media": [
+   "files/2026-12-27/ig-when-youre-stuck-map.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-21-explain-my-job-search": {
+  "day": "2026-12-21",
+  "type": "single",
+  "title": "Single: how to explain my job to my family (search autocomplete)",
+  "main": "how to explain my job to my family...\n⠀\n🔍 at Christmas dinner\n🔍 without saying \"AI\"\n🔍 so they stop asking if I am a hacker\n🔍 so they stop asking when I get a real job",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-21/ig-explain-my-job-search.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-22-holiday-break-calendar": {
+  "day": "2026-12-22",
+  "type": "single",
+  "title": "Single: my holiday break, as planned (calendar)",
+  "main": "My holiday break:\n⠀\nMon: rest → fixed one tiny thing\nTue: family → explained my job 4 times\nWed: read a book → read the docs\nThu: no laptop → laptop \"for 5 minutes\"\nFri: plan 2027 → new side project",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-22/ig-holiday-break-calendar.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-23-holiday-error-messages": {
+  "day": "2026-12-23",
+  "type": "single",
+  "title": "Single: error messages for the holidays (dialogs)",
+  "main": "Error messages I need over the holidays:\n⠀\n⚠️ It is Christmas Eve. Open the terminal anyway?\n⛔ Deploy blocked: code freeze until Jan 2\n⏱️ \"5 minutes\" was 40 minutes ago",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-23/ig-holiday-error-messages.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-24-tracking-santa-deploy": {
+  "day": "2026-12-24",
+  "type": "single",
+  "title": "Single: tracking Santa like a deploy (order tracker)",
+  "main": "Tracking Santa like a deploy 🎅\n⠀\n✅ gifts built\n✅ QA by the elves\n✅ sleigh deployed\n↩️ chimney incident: rolled back\n⏳ retrying on a different chimney",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-24/ig-tracking-santa-deploy.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-25-christmas-morning-uptime": {
+  "day": "2026-12-25",
+  "type": "single",
+  "title": "Single: Nobody: / Me on Christmas morning, checking my app is up (meme)",
+  "main": "Nobody:\n⠀\nMe on Christmas morning: checking if my app is still up 🎄\n⠀\n(all green. back to the presents.)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-25/ig-christmas-morning-uptime.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-26-git-log-holidays": {
+  "day": "2026-12-26",
+  "type": "single",
+  "title": "Single: the git log of my holidays (terminal)",
+  "main": "git log --holidays\n⠀\neat\nsleep\neat again\nopen laptop \"for 5 minutes\"\nrevert: close laptop\nadd: new side project idea (do not merge)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-26/ig-git-log-holidays.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-27-holiday-time-usage": {
+  "day": "2026-12-27",
+  "type": "single",
+  "title": "Single: where my holiday time went (usage bars)",
+  "main": "Where my holiday time went:\n⠀\n🍕 eating: 38%\n🗣️ explaining my job: 22%\n📈 checking if my app is up: 18%\n😴 sleeping: 14%\n🛋️ actually resting: 8%",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-27/ig-holiday-time-usage.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-28-signs-builder-year": {
+  "day": "2026-12-28",
+  "type": "single",
+  "title": "Single: signs 2026 was a builder year (object cutout checklist)",
+  "main": "Signs 2026 was a builder year:\n⠀\n☑ your contribution graph is full\n☑ more keyboards than plants\n☑ you googled \"how to name a variable\"\n☑ 3 domains renew the same week\n⠀\nHow many did you tick?",
+  "replies": [],
+  "media": [
+   "files/2026-12-28/ig-signs-builder-year.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-29-resolutions-jan-vs-feb": {
+  "day": "2026-12-29",
+  "type": "single",
+  "title": "Single: New Year resolutions, January vs February (object cutout)",
+  "main": "New Year resolutions:\n⠀\nJanuary: yoga mat, salad, guitar, saving money\nFebruary: sofa, pizza, guitar videos, another AI subscription\n⠀\nWhich one are you keeping this year?",
+  "replies": [],
+  "media": [
+   "files/2026-12-29/ig-resolutions-jan-vs-feb.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-30-goals-for-2027-collage": {
+  "day": "2026-12-30",
+  "type": "single",
+  "title": "Single: \"what are your goals for 2027?\" (object cutout collage)",
+  "main": "\"what are your goals for 2027?\"\n⠀\nme: ship v1, 100 real users, run more, sleep more, learn guitar (again).\n⠀\nYour top one?",
+  "replies": [],
+  "media": [
+   "files/2026-12-30/ig-goals-for-2027-collage.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-31-my-year-as-a-builder-chart": {
+  "day": "2026-12-31",
+  "type": "single",
+  "title": "Single: my 2026 as a builder (object cutout chart)",
+  "main": "My 2026 as a builder:\n⠀\nJan big plans 📈\nMar first launch 🚀\nMay nobody came 📉\nJul learned agents 📈\nSep first real user 🎉\nNov tired 📉\nDec back, with a short list\n⠀\nWhat did your line look like?",
+  "replies": [],
+  "media": [
+   "files/2026-12-31/ig-my-year-as-a-builder-chart.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-01-rules-for-2027": {
+  "day": "2027-01-01",
+  "type": "single",
+  "title": "Single: 7 rules for my 2027 as a builder (object cutout list)",
+  "main": "7 rules for my 2027:\n⠀\n1. ship small\n2. talk to users\n3. sleep\n4. one project at a time\n5. write it down\n6. back it up\n7. celebrate small wins\n⠀\nWhich rule would you add?",
+  "replies": [],
+  "media": [
+   "files/2027-01-01/ig-rules-for-2027.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-02-2027-math": {
+  "day": "2027-01-02",
+  "type": "single",
+  "title": "Single: 2027 math for builders (object cutout picture sum)",
+  "main": "2027 math:\n⠀\n💡 + 1 weekend = a tiny shipped project\n🌱 + water + time = a real product\n⏳ 10 min a day + 1 year = a new skill\n⠀\nSmall and boring wins.",
+  "replies": [],
+  "media": [
+   "files/2027-01-02/ig-2027-math.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-03-builder-priority-pyramid": {
+  "day": "2027-01-03",
+  "type": "single",
+  "title": "Single: the 2027 builder priority pyramid (object cutout)",
+  "main": "The 2027 builder pyramid (bottom to top):\n⠀\n1. sleep\n2. health\n3. your people\n4. shipping\n5. new tools (last)\n⠀\nMost of us build it upside down.",
+  "replies": [],
+  "media": [
+   "files/2027-01-03/ig-builder-priority-pyramid.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-28-builder-moments-ranked": {
+  "day": "2026-12-28",
+  "type": "single",
+  "title": "Single: 2026 builder moments, ranked (tier list)",
+  "main": "2026 builder moments, ranked:\n⠀\nS: a stranger signs up\nA: deploy works the first time\nB: deleting 300 lines\nC: renaming the project again\nD: a weekend lost to a missing comma\n⠀\nYour S tier?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-28/ig-builder-moments-ranked.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-29-flight-to-2027": {
+  "day": "2026-12-29",
+  "type": "single",
+  "title": "Single: boarding pass from 2026 to 2027 (boarding pass)",
+  "main": "Boarding pass ✈️\n2026 → 2027\n⠀\nPassenger: 1 builder\nBaggage: 3 unfinished side projects (checked)\nStatus: boarding\n⠀\nWhat are you leaving behind in 2026?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-29/ig-flight-to-2027.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-30-year-end-rings": {
+  "day": "2026-12-30",
+  "type": "single",
+  "title": "Single: my year-end activity rings (activity rings)",
+  "main": "My year-end rings:\n⠀\n🔴 Ship: 11 of 12 months\n🟢 Learn: closed\n🔵 Rest: 2 of 52 weekends\n⠀\nWhich ring is open for you?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-30/ig-year-end-rings.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-31-new-year-new-me-tweet": {
+  "day": "2026-12-31",
+  "type": "single",
+  "title": "Single: new year, same 4 side projects (tweet card)",
+  "main": "Dec 31: new year, new me.\nJan 2: opens the same 4 side projects.\n⠀\nHappy New Year, builders 🎆",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-31/ig-new-year-new-me-tweet.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-01-route-to-resolution": {
+  "day": "2027-01-01",
+  "type": "single",
+  "title": "Single: directions to keeping a resolution (map route)",
+  "main": "Directions to keeping a resolution:\n⠀\n📍 \"this year is different\"\n➡️ \"start Monday\"\n⚠️ missed 2 days\n➡️ \"start over Monday\"\n✅ made it smaller\n⠀\nThe smaller one wins.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-01/ig-route-to-resolution.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-02-pick-one-project-chat": {
+  "day": "2027-01-02",
+  "type": "single",
+  "title": "Single: asked AI to help me pick one project (chat)",
+  "main": "me: help me pick ONE project for 2027\nAI: which one would you open on a bad day?\nme: ...all 9\nAI: so none of them yet.\n⠀\nThat question is the whole trick.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-02/ig-pick-one-project-chat.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-03-pick-2027-builder-plan": {
+  "day": "2027-01-03",
+  "type": "single",
+  "title": "Single: pick your 2027 builder plan (pick one)",
+  "main": "Pick your 2027 plan:\n⠀\nA: SaaS / free tool / extension / content site\nB: agents / design / marketing / a new language\nC: ship weekly / monthly / once / \"when ready\"\nD: X / LinkedIn / Reddit / Product Hunt\n⠀\nDrop your combo 👇",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-03/ig-pick-2027-builder-plan.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-04-signs-youre-back-at-work": {
+  "day": "2027-01-04",
+  "type": "single",
+  "title": "Single: signs you are back at work (object cutout checklist)",
+  "main": "Signs you are back at work:\n⠀\n☑ the alarm is back, you are not\n☑ 128 unread emails\n☑ coffee #3 before 10 AM\n☑ a meeting to plan the meetings\n☑ your own \"next step\" note makes no sense\n⠀\nHow many?",
+  "replies": [],
+  "media": [
+   "files/2027-01-04/ig-signs-youre-back-at-work.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-05-january-motivation-chart": {
+  "day": "2027-01-05",
+  "type": "single",
+  "title": "Single: my motivation in January (object cutout chart)",
+  "main": "My January motivation:\n⠀\nJan 1 🎉 big plans\nJan 3 📈 all in\nJan 7 ⏰ the alarm wins\nJan 12 🐛 first bug of the year\nJan 15 💬 a user says thanks\nJan 19 🛋 the sofa\nJan 31 🚀 shipped v1",
+  "replies": [],
+  "media": [
+   "files/2027-01-05/ig-january-motivation-chart.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-06-focus-math": {
+  "day": "2027-01-06",
+  "type": "single",
+  "title": "Single: focus math for builders (object cutout picture sum)",
+  "main": "Focus math:\n⠀\n📱 + another room = 2 real hours\n🎧 + one tab = deep work\n☕ + no meetings = shipped\n⠀\nWhich one are you trying this week?",
+  "replies": [],
+  "media": [
+   "files/2027-01-06/ig-focus-math.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-07-productive-week-reply": {
+  "day": "2027-01-07",
+  "type": "single",
+  "title": "Single: \"how was your first week back?\" \"productive\" (object cutout)",
+  "main": "\"how was your first week back?\"\n\"productive\"\n⠀\nproductive:\n📥 archived 400 emails\n📝 rewrote the to-do list 3 times\n🎨 changed the editor theme\n💾 1 commit: \"wip\"\n☕ 11 espressos",
+  "replies": [],
+  "media": [
+   "files/2027-01-07/ig-productive-week-reply.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-08-normal-job-collage": {
+  "day": "2027-01-08",
+  "type": "single",
+  "title": "Single: \"why don't you just get a normal job?\" (object cutout collage)",
+  "main": "\"why don't you just get a normal job?\"\n⠀\nme: 🚀 the first launch, 👤 the first real user, 💡 an idea that would not leave, 🌱 learning every week.\n⠀\nHave you heard this one?",
+  "replies": [],
+  "media": [
+   "files/2027-01-08/ig-normal-job-collage.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-09-learn-anything-faster": {
+  "day": "2027-01-09",
+  "type": "single",
+  "title": "Single: 7 ways to learn anything faster in 2027 (object cutout list)",
+  "main": "7 ways to learn faster:\n⠀\n1. read page one of the docs\n2. explain it out loud\n3. build something tiny\n4. write one line about it\n5. 25-minute blocks\n6. read other people's code\n7. sleep on it",
+  "replies": [],
+  "media": [
+   "files/2027-01-09/ig-learn-anything-faster.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-10-learning-pyramid": {
+  "day": "2027-01-10",
+  "type": "single",
+  "title": "Single: the learning pyramid for builders (object cutout)",
+  "main": "The learning pyramid (bottom = learn most):\n⠀\n1. build things\n2. fix your own bugs\n3. read other people's code\n4. watch tutorials\n5. buy courses (least, on its own)\n⠀\nWhere do you spend your time?",
+  "replies": [],
+  "media": [
+   "files/2027-01-10/ig-learning-pyramid.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-11-desk-january-vs-december": {
+  "day": "2027-01-11",
+  "type": "single",
+  "title": "Single: my desk in January vs December (object cutout)",
+  "main": "My desk:\n⠀\nJanuary: a living plant, a full water bottle, 1 sticky note\nDecember: a dead plant, 4 cold mugs, 40 sticky notes\n⠀\nWhich month is your desk in right now?",
+  "replies": [],
+  "media": [
+   "files/2027-01-11/ig-desk-january-vs-december.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-12-bad-habit-better-habit": {
+  "day": "2027-01-12",
+  "type": "single",
+  "title": "Single: bad habit to better habit, builder edition (object cutout map)",
+  "main": "Bad habit → better habit:\n⠀\n📱 phone by the laptop → another room\n🆕 new project → finish this one\n🌙 coding past midnight → stop at 10\n🤖 AI first → try 10 minutes first\n📈 analytics hourly → Fridays only",
+  "replies": [],
+  "media": [
+   "files/2027-01-12/ig-bad-habit-better-habit.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-04-first-monday-notifications": {
+  "day": "2027-01-04",
+  "type": "single",
+  "title": "Single: first Monday back, the notifications (notification stack)",
+  "main": "First Monday back, the notifications:\n⠀\n🔴 Sentry: 23 new errors\n📧 Gmail: \"quick question\" (Dec 24)\n🐙 GitHub: 6 new issues\n📅 Calendar: 4 meetings today\n💬 Slack: 312 messages\n⠀\nCoffee first.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-04/ig-first-monday-notifications.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-05-january-forecast": {
+  "day": "2027-01-05",
+  "type": "single",
+  "title": "Single: January motivation forecast (weather)",
+  "main": "January motivation forecast ☀️⛅🌫⛈🌈\n⠀\nWeek 1: sunny, big plans\nWeek 2: cloudy, emails\nWeek 3: foggy, what was the goal?\nWeek 4: storms, a real bug\nJan 31: rainbow, shipped\n⠀\nPack a system.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-05/ig-january-forecast.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-06-first-week-receipt": {
+  "day": "2027-01-06",
+  "type": "single",
+  "title": "Single: receipt for my first week of 2027 (receipt)",
+  "main": "Receipt: my first week of 2027\n⠀\nnew notebook (my 5th) ....... 1\nproductivity app ........ free trial\nplanning ........ 6 hours\ndoing ........ 40 minutes\nlines of code ........ 12\n⠀\nTOTAL: one great plan",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-06/ig-first-week-receipt.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-07-how-to-focus-search": {
+  "day": "2027-01-07",
+  "type": "single",
+  "title": "Single: how to focus when... (search autocomplete)",
+  "main": "how to focus when...\n⠀\n🔍 your phone is right there\n🔍 you have 9 side projects\n🔍 a new AI model just dropped\n🔍 the bug is in code you wrote last year\n⠀\nreal answer: one tab, one task.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-07/ig-how-to-focus-search.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-08-what-to-learn-matrix": {
+  "day": "2027-01-08",
+  "type": "single",
+  "title": "Single: what to learn in 2027, the matrix (2x2)",
+  "main": "What to learn in 2027:\n⠀\n✅ quick wins: Git, SQL, clear prompts\n🧗 worth the climb: AI agents, system design, selling\n✨ distractions: a new framework every month\n⛔ skip: \"just in case\" learning",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-08/ig-what-to-learn-matrix.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-09-focus-mode-settings": {
+  "day": "2027-01-09",
+  "type": "single",
+  "title": "Single: focus mode settings for builders (settings)",
+  "main": "Focus mode settings:\n⠀\n📱 phone in another room: ON\n🔔 app notifications: OFF\n🤖 new model news: after 5 PM\n📧 email: twice a day\n🔒 new side project: locked until this one ships",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-09/ig-focus-mode-settings.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-10-nobody-new-notebook": {
+  "day": "2027-01-10",
+  "type": "single",
+  "title": "Single: nobody / me buying a 5th notebook (nobody meme)",
+  "main": "Nobody:\n⠀\nMe in January: setting up the same project in 4 apps before writing one line of code.\n⠀\nTag the friend who does this.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-10/ig-nobody-new-notebook.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-11-first-week-back-git-log": {
+  "day": "2027-01-11",
+  "type": "single",
+  "title": "Single: git log of my first week back (terminal)",
+  "main": "git log, first week back:\n⠀\ninit: new year, new repo\nrename project\nrevert: rename project\nadd: 4 productivity apps\nfeat: the first real feature (finally)\n⠀\nOne real commit is enough.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-11/ig-first-week-back-git-log.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-12-second-week-calendar": {
+  "day": "2027-01-12",
+  "type": "single",
+  "title": "Single: my second week of January, as planned (calendar)",
+  "main": "My week 2 plan:\n⠀\n🌅 mornings: build (phone away)\n📧 afternoons: emails + calls\n💬 Wed: talk to 1 user\n🚀 Fri: ship something small\n📈 Fri: numbers, once\n⠀\nSteal it.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-12/ig-second-week-calendar.png"
+  ],
+  "time": "23:00"
+ }
+}

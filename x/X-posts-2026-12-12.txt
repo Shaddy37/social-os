@@ -5,61 +5,7 @@ AI won't replace you.
 A person who actually reads the error message will.
 
 
-
-===== X POST 2 · 21:00 PKT · media: s01.png, s02.png, s03.png, s04.png =====
-MAIN POST
-20 prompts to plan your app before you code.
-⠀
-Full list in the replies 👇
-
-REPLY 1
-PLAN
-⠀
-VERSION 1
-Here you go! 20 prompts, in order. Start each chat with one line about your app, then paste:
-⠀
-THE IDEA
-01 Explain my app idea back to me in one sentence.
-02 List 5 apps that already do this. How is mine different?
-
-REPLY 2
-03 Describe 3 real people who'd use this.
-04 What's the smallest version that's still useful?
-05 What are the 3 biggest risks in this idea?
-⠀
-THE FEATURES
-06 List every feature. Mark each must-have or later.
-07 Write the steps from signup to the first win.
-
-REPLY 3
-08 What screens do I need, in order?
-09 What can go wrong on each screen?
-10 Write 5 user stories I can build one at a time.
-⠀
-THE TECH
-11 Suggest the simplest stack for this, and why.
-12 Design the database tables with example rows.
-13 Who can see and change what?
-
-REPLY 4
-14 Which parts need a paid API? Estimate the monthly cost.
-15 Turn this into steps. Each one must be testable.
-⠀
-THE LAUNCH
-16 Write 5 versions of the landing page headline.
-17 Where do my users hang out online? List 10 places.
-
-REPLY 5
-18 Write a short launch post for each place.
-19 What should I measure in the first week?
-20 Act as a picky user and roast this plan.
-⠀
-VERSION 2
-Sent! Start with 04, 06 and 15. Then give your coding agent the plan from 15 one step at a time.
-
-
-
-===== X POST 3 · 23:00 PKT · media: ig-pick-startup-idea.png =====
+===== X POST 2 · 23:00 PKT · media: ig-pick-startup-idea.png =====
 MAIN POST
 Pick your next startup idea 💡 One per row:
 ⠀
@@ -72,5 +18,4 @@ Comment your combo.
 
 REPLY 1
 I send free notes on how I build with AI: https://shadabdoai.substack.com
-
 

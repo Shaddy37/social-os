@@ -9,57 +9,7 @@ Bad habit → better habit:
 📈 analytics hourly → Fridays only
 
 
-
-===== X POST 2 · 21:00 PKT · media: s01.png, s02.png, s03.png, s04.png =====
-MAIN POST
-20 Git commands to undo your mistakes 🛟 Learn 3 first: git restore, git revert, git reflog.
-⠀
-Full list in the replies 👇
-
-REPLY 1
-The full Git undo cheat sheet.
-⠀
-UNDO CHANGES (before commit)
-git restore <file>  throw away changes in a file
-git restore --staged <file>  unstage, keep changes
-git stash  park changes
-git stash pop  bring them back
-
-REPLY 2
-git clean -n  preview untracked files to delete (-f to delete)
-⠀
-FIX COMMITS
-git commit --amend  fix the last commit
-git reset --soft HEAD~1  undo last commit, keep work
-git revert <sha>  safely undo a pushed commit
-
-REPLY 3
-git reset --hard HEAD~1  delete last commit AND its work (careful)
-git cherry-pick <sha>  copy one commit here
-⠀
-FIND THINGS
-git log --oneline  short history
-git diff  unstaged changes
-git blame <file>  who changed each line
-git reflog  find lost commits
-
-REPLY 4
-git bisect start  find the commit that broke it
-⠀
-BRANCHES
-git switch -c <name>  new branch
-git branch -d <name>  delete merged branch
-git push -u origin <name>  first push of a branch
-git fetch --prune  forget deleted remote branches
-
-REPLY 5
-git pull --rebase  update without a merge commit
-⠀
-Rule: run git status before anything scary.
-
-
-
-===== X POST 3 · 23:00 PKT · media: ig-second-week-calendar.png =====
+===== X POST 2 · 23:00 PKT · media: ig-second-week-calendar.png =====
 MAIN POST
 My week 2 plan:
 ⠀
@@ -73,5 +23,4 @@ Steal it.
 
 REPLY 1
 I send free notes on how I build with AI: https://shadabdoai.substack.com
-
 

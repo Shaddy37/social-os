@@ -8,62 +8,7 @@ Me: Be brutally honest.
 AI: Brutally honest: I love it.
 
 
-
-===== X POST 2 · 21:00 PKT · media: s01.png, s02.png, s03.png, s04.png =====
-MAIN POST
-20 checks before you launch your website.
-⠀
-Full list in the replies 👇
-
-REPLY 1
-LAUNCH
-⠀
-VERSION 1
-Here you go! 20 checks before launch, with a free tool for each:
-⠀
-LOOKS RIGHT
-[ ] Page title + meta description: check with https://search.google.com/test/rich-results or view source
-[ ] Social preview image: https://www.opengraph.xyz
-
-REPLY 2
-[ ] Phone check: open it on your real phone
-[ ] A real 404 page: visit yoursite.com/nothing-here
-⠀
-FAST
-[ ] Compressed images: https://squoosh.app
-[ ] Lighthouse: Chrome DevTools > Lighthouse
-[ ] Loading states: click everything on a slow connection
-
-REPLY 3
-[ ] Slow network test: DevTools > Network > Slow 4G
-[ ] Fonts: only the weights you use
-⠀
-SAFE
-[ ] HTTPS on (your host usually does it free)
-[ ] No keys in the code: search your repo for 'sk-' and 'key'
-[ ] Login tested: sign up, log out, reset password
-
-REPLY 4
-[ ] Backups on: test one restore
-[ ] Email on your domain
-⠀
-FINDABLE
-[ ] sitemap.xml
-[ ] robots.txt
-[ ] Google Search Console: https://search.google.com/search-console
-[ ] Analytics
-[ ] Error alerts
-⠀
-Do the phone check, HTTPS and Search Console first.
-⠀
-VERSION 2
-
-REPLY 5
-Sent! If you only do 3 today: open it on your phone, make sure HTTPS is on, add it to Google Search Console. The full checklist is below.
-
-
-
-===== X POST 3 · 23:00 PKT · media: ig-git-log-life.png =====
+===== X POST 2 · 23:00 PKT · media: ig-git-log-life.png =====
 MAIN POST
 The git log of my life 😅
 ⠀
@@ -75,5 +20,4 @@ final final (for real this time)
 
 REPLY 1
 I send free notes on how I build with AI: https://shadabdoai.substack.com
-
 

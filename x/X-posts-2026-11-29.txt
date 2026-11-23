@@ -8,60 +8,7 @@ Mercury is in retrograde.
 Scared nobody will use it (the real one).
 
 
-
-===== X POST 2 · 21:00 PKT · media: s01.png, s02.png, s03.png, s04.png =====
-MAIN POST
-20 terminal commands every beginner needs.
-⠀
-Full list in the replies 👇
-
-REPLY 1
-TERMINAL
-⠀
-VERSION 1
-Here you go! 20 terminal commands, one page (Mac and Linux):
-⠀
-MOVE AROUND
-pwd: where am I?
-ls: what's in this folder?
-cd projects: go into a folder
-cd ..: go up one level
-clear: clean the screen
-⠀
-FILES
-mkdir my-app: new folder
-
-REPLY 2
-touch notes.txt: new empty file
-cp a.txt b.txt: copy
-mv old.txt new.txt: move or rename
-rm notes.txt: delete (no trash can, careful)
-⠀
-LOOK INSIDE
-cat notes.txt: print a file
-head -n 5 log.txt: first 5 lines
-grep "error" log.txt: find lines with a word
-
-REPLY 3
-find . -name "*.js": find files by name
-wc -l notes.txt: count lines
-⠀
-POWER MOVES
-ls -la: show hidden files
-history: your past commands
-!!: run the last command again
-man ls: the manual for any command
-which node: where a program lives
-
-REPLY 4
-Start with pwd, ls and cd. Practice: https://linuxjourney.com
-⠀
-VERSION 2
-Sent! Learn pwd, ls and cd first, they cover most of day one. The full 20 are below. On Windows, use WSL or Git Bash and they all work the same.
-
-
-
-===== X POST 3 · 23:00 PKT · media: ig-founder-notifications.png =====
+===== X POST 2 · 23:00 PKT · media: ig-founder-notifications.png =====
 MAIN POST
 Notifications that stop a founder's heart 💔
 ⠀
@@ -73,5 +20,4 @@ Which one gets you first?
 
 REPLY 1
 I send free notes on how I build with AI: https://shadabdoai.substack.com
-
 
