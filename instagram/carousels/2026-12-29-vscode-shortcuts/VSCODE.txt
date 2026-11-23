@@ -1,0 +1,32 @@
+Here is your VS Code cheat sheet.
+
+FIND THINGS
+Ctrl+P  open any file
+Ctrl+Shift+P  command palette
+Ctrl+Shift+F  search all files
+Ctrl+G  go to line
+Ctrl+Shift+O  go to a function
+
+EDIT FASTER
+Alt+Up/Down  move line
+Shift+Alt+Down  copy line
+Ctrl+Shift+K  delete line
+Ctrl+/  comment
+Ctrl+Enter  new line below
+
+MANY AT ONCE
+Ctrl+D  next match
+Ctrl+Shift+L  all matches
+Alt+Click  extra cursor
+F2  rename everywhere
+Shift+Alt+F  format file
+
+THE WINDOW
+Ctrl+`  terminal
+Ctrl+B  sidebar
+Ctrl+\  split editor
+F12  go to definition
+Ctrl+K then Z  zen mode
+
+On a Mac: Ctrl is Cmd, Alt is Option (terminal stays Ctrl+`, go to line is Ctrl+G).
+Start with Ctrl+P, Ctrl+D and Ctrl+`.

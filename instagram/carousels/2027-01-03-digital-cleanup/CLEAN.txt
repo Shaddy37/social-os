@@ -1,0 +1,31 @@
+Here is your digital cleanup checklist.
+
+FILES
+[ ] Empty Downloads
+[ ] Sort screenshots into one folder
+[ ] One folder per project
+[ ] Back up to a second place
+[ ] Empty the trash
+
+ACCOUNTS
+[ ] Password manager (Bitwarden has a free plan)
+[ ] 2FA on email, GitHub, bank, domain registrar
+[ ] Delete accounts you do not use
+[ ] Cancel unused subscriptions (check your card statement)
+[ ] Remove apps with access to your accounts
+
+CODE
+[ ] Archive dead repos
+[ ] Delete stale branches
+[ ] Update dependencies, one project at a time
+[ ] Rotate old API keys
+[ ] Write a README for your main project
+
+PHONE
+[ ] Unsubscribe from 10 emails
+[ ] Notifications from people only
+[ ] Delete apps unused for 3 months
+[ ] Clean the home screen
+[ ] Screen time limits on 2 apps
+
+Start with: 2FA, rotate API keys, cancel subscriptions.
