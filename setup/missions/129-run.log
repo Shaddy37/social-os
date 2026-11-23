@@ -1,0 +1,49 @@
+MISSION 129 RUN (fb11), 2026-11-23 20:02 UTC
+bundle url found: yes
+zip 15831569 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2026-12-22-meme-anime-enter (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-22-meme-tests-pass-quiz (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-22-meme-dog-yesterday-code (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-22-meme-prompt-words-podium (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-22-meme-ai-horoscope (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-23-meme-toaster-architecture (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-23-meme-vibe-error-window (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-23-meme-visit-production (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-23-meme-chatgpt-why (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-23-meme-prompt-engineer-def (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-24-meme-santa-ai-elves (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-24-meme-christmas-eve-lock (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-24-meme-find-docs-reader (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-24-meme-holiday-dev-starter (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-24-meme-two-kinds-holiday (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-25-meme-christmas-agent (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-25-meme-eli5-sixth-time (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-25-meme-holiday-break-pie (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-25-meme-dev-gift-venn (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-25-meme-resolution-checkin (facebook_group) 3 caption blocks
+board pieces now 484
+FINAL fbg-2026-12-22-meme-anime-enter | due 2026-12-22 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-22-meme-tests-pass-quiz | due 2026-12-22 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-22-meme-dog-yesterday-code | due 2026-12-22 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-22-meme-prompt-words-podium | due 2026-12-22 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-22-meme-ai-horoscope | due 2026-12-22 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-23-meme-toaster-architecture | due 2026-12-23 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-23-meme-vibe-error-window | due 2026-12-23 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-23-meme-visit-production | due 2026-12-23 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-23-meme-chatgpt-why | due 2026-12-23 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-23-meme-prompt-engineer-def | due 2026-12-23 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-24-meme-santa-ai-elves | due 2026-12-24 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-24-meme-christmas-eve-lock | due 2026-12-24 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-24-meme-find-docs-reader | due 2026-12-24 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-24-meme-holiday-dev-starter | due 2026-12-24 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-24-meme-two-kinds-holiday | due 2026-12-24 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-25-meme-christmas-agent | due 2026-12-25 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-25-meme-eli5-sixth-time | due 2026-12-25 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-25-meme-holiday-break-pie | due 2026-12-25 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-25-meme-dev-gift-venn | due 2026-12-25 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-25-meme-resolution-checkin | due 2026-12-25 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 20 | memes 20 | problems 0
+COMMITTED
