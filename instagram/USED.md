@@ -402,3 +402,24 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 83 | 2026-12-05 | The $589B Monday: the day DeepSeek shook Nvidia | Paper Halftone | CTA: Save this for later and send it to the friend who needs it. |
 | 84 | 2026-12-06 | Context engineering: prompting has a new name | Swiss Editorial | CTA: Save this for later and send it to the friend who needs it. |
 | 85 | 2026-12-06 | Ollama vs LM Studio: 5 rounds, run AI on your laptop | Fight Card | CTA: Save this for later and send it to the friend who needs it. |
+| 2026-11-24 | productivity-system | object collage (Pascio style) | humor | notebook latte airpods alarm clock, screen time 9h 41m, deep work moved 4 times, focus mode off | CTA: tag the friend |
+| 2026-11-24 | two-types-founders | split two types (Pascio style) | relatable | perfect launch vs launched yesterday, logo v14, figma, stripe $9, deploy ready | CTA: left or right |
+| 2026-11-25 | ship-30-days | labeled ring (Pascio style) | knowledge | one sentence idea, sleep 7h, phone away 9-12, cut 80% features, walk while it deploys, ship day 30 | CTA: save, start on the 1st |
+| 2026-11-25 | solo-founder-team | we ring, tools as team (Pascio style) | relatable | chatgpt marketing, claude engineering, canva design, notion ops, stripe finance, gmail support, calendar assistant, me ceo intern janitor | CTA: name one tool |
+| 2026-11-26 | productive-buys | labeled grid 3x3 (Pascio style) | humor | standing desk shelf, ring light 1 video, keyboard louder, planner january, headphones, dumbbells decor, notebook 3 pages, smartwatch, dead plant | CTA: number 1 to 9 |
+| 2026-11-26 | debugging-junior-senior | then vs now (Pascio style) | relatable | console.log here here 2 WHY energy drink vs grass latte notebook sleep mask | CTA: juniors save, seniors confirm |
+| 2026-11-27 | screen-time-ages | age rows with app icons (Pascio style) | relatable | 12 youtube roblox, 18 instagram snapchat spotify netflix, 25 slack gmail linkedin chatgpt notion | CTA: what was on your phone at 18 |
+| 2026-11-27 | underrated-tool | hero object (Pascio style) | insight | paper notebook, no notifications no updates never needs charging | CTA: paper or app |
+| 2026-11-28 | weekend-off | object collage (Pascio style) | relatable | slack #urgent, github build failed, gmail re re re, grass sleep mask latte | CTA: close the laptop yes or no |
+| 2026-11-28 | free-feels-illegal | labeled grid 2x3 (Pascio style) | knowledge | search console, github student pack, cs50, canva free, duolingo, obsidian | CTA: send to a student |
+| 2026-11-29 | saving-20-25 | then vs now (Pascio style) | relatable | piggy bank vs netflix canceled spotify ends canva pro canceled cup noodles | CTA: which subscription first |
+| 2026-11-29 | founders-think-vs-do | split think vs reality (Pascio style) | relatable | passport watch cash card vs refund email receipt cup noodles trash | CTA: which side |
+| 2026-11-30 | sunday-grass | hero object (Pascio style) | wellbeing | grass patch, code still broken monday, go outside | CTA: send to the friend coding now |
+| 2026-11-30 | december-plan-reality | then vs now (Pascio style) | relatable | planner running shoes salad vs blanket controller pizza phone | CTA: which is your december |
+| 2026-11-24 | carousel-zero-dollar-stack | object + UI step carousel (Pascio style) | knowledge | $0 stack: idea, vs code, github, supabase, cloudflare pages, ollama, stripe | CTA: Reply STACK |
+| 2026-11-25 | carousel-read-20-books | object + UI step carousel (Pascio style) | knowledge | 20 books 14 pages a day, read before phone, book on pillow, 50 page rule, audiobooks, paper tracker | CTA: Reply BOOKS |
+| 2026-11-26 | carousel-learn-code-100-days | object + UI step carousel (Pascio style) | knowledge | 100 day plan: python cs50p freecodecamp, git github, 3 tiny apps, read errors, ship online, ai tutor | CTA: Reply CODE |
+| 2026-11-27 | carousel-laptop-fast | object + UI step carousel (Pascio style) | knowledge | restart weekly, login items, downloads trash, tabs, updates, 15% disk free | CTA: Reply FAST |
+| 2026-11-28 | carousel-money-habits-20 | object + UI step carousel (Pascio style) | knowledge | pay yourself first, subscription audit, emergency fund 3-6 months, 48 hour rule, skills not gadgets | CTA: Reply MONEY |
+| 2026-11-29 | carousel-phone-declutter | object + UI step carousel (Pascio style) | knowledge | delete unused apps, notifications off, one home screen, grayscale, unsubscribe 20, charge outside bedroom | CTA: Reply PHONE |
+| 2026-11-30 | carousel-monthly-reset | object + UI step carousel (Pascio style) | knowledge | bank, backups, passwords 2fa, renewals, 3 numbers, one goal | CTA: Reply RESET |

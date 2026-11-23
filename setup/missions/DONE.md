@@ -175,3 +175,4 @@ rv85 · 2026-11-23 · VO W1-W3
 133-shuffle · 2026-11-23 · all FB meme dates shuffled Nov 24 to Jan 12
 rv86 · 2026-11-23 · reels 74-98 on the board (Code List 96-98, In this town 92)
 rv87 · 2026-11-23 · reels 83-98 finished on the board
+134 · 2026-11-23 · IG redo week 1 (2026-11-24 to 2026-11-30): 14 singles + 7 carousels, Pascio real-object style
