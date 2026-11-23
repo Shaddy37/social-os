@@ -1,0 +1,94 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- DEVICE: step-flow. A pipeline down the middle with numbered stops, cards either side of it, each with its own rows and a line to paste. -->
+<style>
+/* Charlie step-flow, 5 steps, for brands/shadab. Fallback brand vars below; the engine injects the real kit. */
+:root{--brand-text:#1d1d1f;--brand-muted:#6e6e73;--brand-accent:#0071E3;--brand-s1:#0071E3;--brand-s2:#AF52DE;--brand-s3:#34C759;--brand-s4:#FF9F0A;--brand-s5:#FF3B30;--brand-s6:#30B0C7;--brand-bg:#FFFFFF;--brand-font-body:Inter,sans-serif;--brand-font-heading:Inter,sans-serif;--brand-on-accent:#fff;
+--fx-card-solid:#FFFFFF;--fx-radius:22px;--fx-edge:rgba(0,0,0,.06);--fx-shadow:0 1px 2px rgba(0,0,0,.04),0 10px 28px rgba(0,0,0,.06);--fx-hair:#EEEFF2;--fx-strip:#F5F5F7;--fx-chip:#F5F5F7;--fx-chip-edge:#E3E5E9;--fx-label:#C7C7CC}
+body.fx-page{background-color:#fff;background-image:linear-gradient(#EEF0F3 1px,transparent 1px),linear-gradient(90deg,#EEF0F3 1px,transparent 1px);background-size:40px 40px}
+.fx-pill{border-radius:999px;background:color-mix(in srgb,var(--c) 13%,#fff);color:color-mix(in srgb,var(--c) 78%,#000)}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:var(--brand-text,#1d1d1f);--muted:var(--brand-muted,#6e6e73);--acc:var(--brand-accent,#0071E3);--c1:var(--brand-s1);--c2:var(--brand-s2);--c3:var(--brand-s3);--c4:var(--brand-s4);--c5:var(--brand-s5);--c6:var(--brand-s6);--card:var(--brand-bg,#FFFFFF)}
+body{width:1080px;height:1350px;overflow:hidden;position:relative;color:var(--ink);font-family:var(--brand-font-body);-webkit-font-smoothing:antialiased}
+.page{position:absolute;inset:0;padding:40px 48px 36px;display:flex;flex-direction:column}
+h1.title{font-family:var(--brand-font-heading);font-size:68px;font-weight:600;letter-spacing:-.04em;line-height:1.02;white-space:nowrap}
+h1.title .acc{color:var(--acc)}
+.sub{font-size:28px;font-weight:500;color:var(--muted);letter-spacing:-.01em;white-space:nowrap}
+.sub b{color:var(--ink);font-weight:600}
+.byline{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.byline img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.byline .n{font-size:20px;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+.byline .d{width:4px;height:4px;border-radius:50%;background:var(--fx-label)}
+.byline .u{font-size:19px;font-weight:500;color:var(--muted);white-space:nowrap}
+.subrow{margin-top:12px;display:flex;align-items:center;gap:22px}
+.flow{flex:1;min-height:0;margin-top:22px;display:grid;grid-template-columns:1fr 76px 1fr}
+.spine{grid-column:2;grid-row:1/-1;justify-self:center;width:3px;background:var(--acc)}
+.cap{grid-column:2;justify-self:center;width:14px;height:14px;border-radius:50%;background:var(--acc)}
+.cap.top{grid-row:1;align-self:start}
+.cap.end{grid-row:-2;align-self:end}
+.node{grid-column:2;justify-self:center;align-self:center;z-index:1;width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff;font-family:var(--brand-font-heading);font-size:22px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 5px var(--card)}
+.step,.note{position:relative;margin:6px 0;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 9%,var(--fx-card-solid)),var(--fx-card-solid) 90px);border-radius:var(--fx-radius);border:1px solid var(--fx-edge);box-shadow:var(--fx-shadow);padding:14px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.step.l{grid-column:1}.step.r{grid-column:3}
+.step:after{content:'';position:absolute;top:50%;width:13px;height:2px;margin-top:-1px;background:var(--acc)}
+.step.l:after{right:-14.5px}.step.r:after{left:-14.5px}
+.tag{align-self:flex-start;font-size:15px;font-weight:600;letter-spacing:-.005em;line-height:1.35;padding:2px 11px;white-space:nowrap}
+.step h3{font-family:var(--brand-font-heading);font-size:31px;font-weight:600;letter-spacing:-.035em;line-height:1.08}
+.mv{list-style:none;display:flex;flex-direction:column;flex:1;min-height:0}
+.mv li{flex:1;display:flex;align-items:center;gap:10px;padding:4px 0;font-size:18px;font-weight:500;line-height:1.18;letter-spacing:-.012em;color:var(--ink)}
+.mv li+li{border-top:1px solid var(--fx-hair)}
+.mv li b{font-weight:700}
+.mv p{flex:1;min-width:0}
+.t{width:27px;height:27px;border-radius:8px;display:grid;place-items:center;flex-shrink:0;background:var(--c);color:var(--on,#fff)}
+.t svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.bar{display:flex;align-items:center;gap:10px;background:var(--fx-strip);border:1px solid var(--fx-chip-edge);border-radius:12px;padding:6px 7px 6px 13px}
+.bar code{flex:1;min-width:0;font-family:var(--brand-font-body);font-size:16.5px;font-weight:600;letter-spacing:-.015em;line-height:1.18;color:var(--ink)}
+.bar code.m{font-family:"JetBrains Mono",monospace;font-size:14.5px;letter-spacing:-.02em}
+.bar .go{flex:0 0 30px;height:30px;border-radius:50%;background:var(--c);display:flex;align-items:center;justify-content:center}
+.bar .go svg{width:16px;height:16px;flex-shrink:0}
+.note{grid-column:3;justify-content:center;gap:7px}
+.note p{font-size:21px;font-weight:500;line-height:1.22;letter-spacing:-.012em;color:var(--muted);text-wrap:pretty}
+.note p b{color:var(--ink);font-weight:600}
+.hd{display:flex;align-items:center;gap:12px}
+.hd strong{font-family:var(--brand-font-heading);font-size:24px;font-weight:600;letter-spacing:-.03em;line-height:1.1}
+.tree{list-style:none;display:flex;flex-direction:column;gap:1px}
+.tree li{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:600;letter-spacing:-.012em;line-height:1.3}
+.tree svg{width:17px;height:17px;flex-shrink:0;fill:none;stroke:var(--c);stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+header[data-corner-logo=none]{text-align:center}header[data-corner-logo=none] .subrow[data-name-line]{justify-content:center;flex-wrap:wrap;row-gap:8px}
+</style></head><body class="fx-page"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="l-square-terminal" viewBox="0 0 24 24"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></symbol>
+<symbol id="l-terminal" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></symbol>
+<symbol id="l-sliders-horizontal" viewBox="0 0 24 24"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></symbol>
+<symbol id="l-layers" viewBox="0 0 24 24"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></symbol>
+<symbol id="l-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+<symbol id="l-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="l-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.920-6.02A1 1 0 0 0 11 14z"/></symbol>
+<symbol id="l-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.810 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="l-list-checks" viewBox="0 0 24 24"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol>
+<symbol id="l-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></symbol>
+<symbol id="l-badge-check" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="l-folder-open" viewBox="0 0 24 24"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></symbol>
+<symbol id="l-git-branch" viewBox="0 0 24 24"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></symbol>
+<symbol id="l-eye" viewBox="0 0 24 24"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="l-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol>
+<symbol id="l-rotate" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+<symbol id="l-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+</defs></svg>
+<div class="page">
+<header data-corner-logo="none"><h1 class="title">Set Up <span class="acc">Code Mode</span> in 5 Steps</h1>
+<div class="subrow" data-name-line><p class="sub"><b>New in Claude Code.</b> Off by default.</p><div class="byline"><img src="../../../assets/placeholder-headshot.png" alt="" data-identity="headshot"><span class="n" data-identity="name">Muhammad Shadab Shams</span><span class="d"></span><span class="u" data-identity="url">aifloxium.online</span></div></div>
+</header>
+<section class="flow" data-fit style="grid-template-rows:150px repeat(4,1fr) 120px">
+<span class="spine"></span><span class="cap top"></span><span class="cap end"></span>
+<div class="note" data-hero style="--c:var(--acc);grid-row:1"><div class="hd"><span class="t" style="width:36px;height:36px"><svg viewBox="0 0 24 24" style="width:21px;height:21px"><use href="#l-folder-open"/></svg></span><strong>What you need</strong></div><ul class="tree"><li><svg viewBox="0 0 24 24"><use href="#l-terminal"/></svg>Claude Code v2.1.323+</li><li><svg viewBox="0 0 24 24"><use href="#l-square-terminal"/></svg>A terminal</li><li><svg viewBox="0 0 24 24"><use href="#l-git-branch"/></svg>One repo, on a test branch</li></ul></div>
+<div class="step l" style="--c:var(--c1);grid-row:1/3"><div class="hd"><h3>Update Claude Code</h3></div><span class="tag fx-pill">v2.1.323 or later</span><ul class="mv"><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-rotate"/></svg></span><p>Code Mode needs <b>v2.1.323</b> or later.</p></li><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-ban"/></svg></span><p>It is off by default.</p></li><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-zap"/></svg></span><p>Experimental: it can change or go away.</p></li></ul><div class="bar"><code class="m">claude update</code><span class="go"><svg viewBox="0 0 18 18" fill="none"><path d="M9 14V4M4.5 8.5 9 4l4.5 4.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div>
+<span class="node" style="grid-row:1/3">1</span>
+<div class="step r" style="--c:var(--c2);grid-row:2/4"><div class="hd"><h3>Set one env var</h3></div><span class="tag fx-pill">One line</span><ul class="mv"><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-sliders-horizontal"/></svg></span><p>Set it before the session starts.</p></li><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-file-text"/></svg></span><p>Put it in your shell profile to keep it.</p></li><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-rotate"/></svg></span><p>Unset it to go back to normal calls.</p></li></ul><div class="bar"><code class="m">CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1</code><span class="go"><svg viewBox="0 0 18 18" fill="none"><path d="M9 14V4M4.5 8.5 9 4l4.5 4.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div>
+<span class="node" style="grid-row:2/4">2</span>
+<div class="step l" style="--c:var(--c3);grid-row:3/5"><div class="hd"><h3>Scripts, not calls</h3></div><span class="tag fx-pill">What changes</span><ul class="mv"><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-code"/></svg></span><p>Claude writes <b>JavaScript</b> to drive its tools.</p></li><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-layers"/></svg></span><p>Commands run in parallel.</p></li><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-zap"/></svg></span><p>One result feeds the next call.</p></li><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-eye"/></svg></span><p>Every call and diff still shows.</p></li></ul><div class="bar"><code>Do this edit in one script.</code><span class="go"><svg viewBox="0 0 18 18" fill="none"><path d="M9 14V4M4.5 8.5 9 4l4.5 4.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div>
+<span class="node" style="grid-row:3/5">3</span>
+<div class="step r" style="--c:var(--c4);grid-row:4/6"><div class="hd"><h3>Give it 3 jobs</h3></div><span class="tag fx-pill">Best fits</span><ul class="mv"><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-file-text"/></svg></span><p>The same edit across many files.</p></li><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-search"/></svg></span><p>Searches that need filtering.</p></li><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-list-checks"/></svg></span><p>Commands that don't depend on each other.</p></li><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-timer"/></svg></span><p>Background runs: up to <b>2 hours</b>.</p></li></ul><div class="bar"><code>Rename this in every file.</code><span class="go"><svg viewBox="0 0 18 18" fill="none"><path d="M9 14V4M4.5 8.5 9 4l4.5 4.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div>
+<span class="node" style="grid-row:4/6">4</span>
+<div class="step l" style="--c:var(--c5);grid-row:5/7"><div class="hd"><h3>Keep your guardrails</h3></div><span class="tag fx-pill">The catch</span><ul class="mv"><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-shield-check"/></svg></span><p>Deny and ask rules check every call.</p></li><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-badge-check"/></svg></span><p>PreToolUse hooks still fire.</p></li><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-eye"/></svg></span><p>Auto mode reviews the script <b>before</b> it runs.</p></li><li><span class="t"><svg viewBox="0 0 24 24"><use href="#l-ban"/></svg></span><p>That review can't see run-time values.</p></li></ul><div class="bar"><code>List my deny rules first.</code><span class="go"><svg viewBox="0 0 18 18" fill="none"><path d="M9 14V4M4.5 8.5 9 4l4.5 4.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div>
+<span class="node" style="grid-row:5/7">5</span>
+<div class="note" style="--c:var(--c3);grid-column:3;grid-row:6"><p><b>Fewer round trips, same rules.</b> Try it on a branch first.</p></div>
+</section>
+</div></body></html>
