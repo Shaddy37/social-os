@@ -444,3 +444,24 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2026-12-05 | carousel-backup-321 | object + UI step carousel (Pascio style) | knowledge | 3-2-1 rule, 3 copies 2 storage 1 offsite, icloud google one backup, test restore monthly | CTA: Reply BACKUP |
 | 2026-12-06 | carousel-focus-session | object + UI step carousel (Pascio style) | knowledge | one task paper, phone other room, one tab, no lyrics music, 50 on 10 off, done log | CTA: Reply FOCUS |
 | 2026-12-07 | carousel-sunday-plan | object + UI step carousel (Pascio style) | knowledge | look back, calendar, 3 big tasks, time blocks, monday first task | CTA: Reply PLAN |
+| 2026-12-08 | quick-break | object collage (Pascio style) | humor | youtube up next, autoplay on, 1h 48m, controller latte noodles | CTA: longest 5 minute break |
+| 2026-12-08 | green-flags-coworker | labeled grid 2x3 (Pascio style) | relatable | coffee, notes, slack threads, agenda, end meetings early, done means done | CTA: tag the coworker |
+| 2026-12-09 | me-7pm-11pm | then vs now (Pascio style) | relatable | book shaker sleep mask vs phone controller pizza energy drink | CTA: what time you fall asleep |
+| 2026-12-09 | best-under-20 | hero object (Pascio style) | insight | stack of books, a book you finish not the 12 you bought | CTA: book on your nightstand |
+| 2026-12-10 | remote-expect-reality | split expectation vs reality (Pascio style) | relatable | laptop latte grass sneakers vs hoodie blanket noodles slack quick sync | CTA: which side tuesday |
+| 2026-12-10 | better-mornings | labeled ring (Pascio style) | wellbeing | water, outside 10 min, no phone 30 min, move, 3 priorities, coffee after breakfast | CTA: pick one tomorrow |
+| 2026-12-11 | notifications-16-21-27 | age rows with app icons (Pascio style) | relatable | 16 instagram snapchat whatsapp, 21 gmail linkedin spotify discord, 27 slack github stripe calendar zoom | CTA: which row |
+| 2026-12-11 | open-on-laptop | we ring apps (Pascio style) | relatable | chrome 47 tabs, slack 3 workspaces, spotify 2023, notion ignored, figma unfinished, vs code work, 9% battery | CTA: whats open on yours |
+| 2026-12-12 | developer-bag | labeled grid 3x3 (Pascio style) | relatable | laptop stickers, power bank 12%, airpods missing, usb-c, notebook, hoodie, energy drink, glasses, bottle | CTA: whats in your bag |
+| 2026-12-12 | two-minute-rule | hero object (Pascio style) | insight | timer cube, 2-minute rule david allen | CTA: 2 minute task avoiding |
+| 2026-12-13 | weekend-plans-did | then vs now (Pascio style) | relatable | passport running shoes books vs laptop noodles phone | CTA: what your weekend looked like |
+| 2026-12-13 | year-in-objects | object collage (Pascio style) | relatable | laptop 312 lattes books shoes passport mac mini 7 unfinished projects | CTA: rate 1 to 10 |
+| 2026-12-14 | home-vs-cafe | split two places (Pascio style) | relatable | home hoodie blanket noodles closed laptop vs cafe laptop latte airpods $7.40 | CTA: home or cafe |
+| 2026-12-14 | unsubscribe-one | hero object (Pascio style) | wellbeing | trash can, unsubscribe one email | CTA: comment done |
+| 2026-12-08 | carousel-tell-me-about-yourself | chat UI step carousel (Pascio style) | knowledge | present past future, 150 words 60 sec, end with a question | CTA: Reply INTRO |
+| 2026-12-09 | carousel-ai-scam-signs | phone + UI step carousel (Pascio style) | knowledge | urgent, gift cards crypto, voice clone, lookalike link, code request, move app, hang up call back | CTA: Reply SAFE |
+| 2026-12-10 | carousel-emails-answered | email UI step carousel (Pascio style) | knowledge | ask in subject, ask first, one question, 5 sentences, deadline, make yes easy | CTA: Reply EMAIL |
+| 2026-12-11 | carousel-free-content-tools | app tile step carousel (Pascio style) | knowledge | canva capcut davinci resolve obs blender figma | CTA: Reply TOOLS |
+| 2026-12-12 | carousel-first-1000 | object + UI step carousel (Pascio style) | knowledge | 1000/6 = 167 a month 5.50 a day, separate account, automate, cancel 2 subs, sell 3 things, track weekly | CTA: Reply SAVE |
+| 2026-12-13 | carousel-year-review | object + UI step carousel (Pascio style) | knowledge | best moment, finished, drained, stop doing, one word | CTA: Reply REVIEW |
+| 2026-12-14 | carousel-stop-overthinking | object + UI step carousel (Pascio style) | knowledge | 10-10-10 suzy welch, one-way two-way doors, deadline, worst case, dont re-decide | CTA: Reply DECIDE |
