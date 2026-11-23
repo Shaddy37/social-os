@@ -1,0 +1,49 @@
+MISSION 130 RUN (fb12), 2026-11-23 20:08 UTC
+bundle url found: yes
+zip 15430144 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2026-12-26-meme-cave-chatgpt (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-26-meme-tweet-copy-paste (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-26-meme-prompting-2023-2026 (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-26-meme-client-ai-feature (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-26-meme-demo-excuse-tier (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-27-meme-party-deploy-polaroid (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-27-meme-drake-local-model (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-27-meme-run-it-locally (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-27-meme-press-yes-quiz (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-27-meme-let-it-cook (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-28-meme-walking-into-2027 (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-28-meme-maintainer-day-400 (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-28-meme-google-two-days (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-28-meme-nye-alignment (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-28-meme-agent-database-chat (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-29-meme-astronaut-lost-file (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-29-meme-what-it-understood (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-29-meme-year-end-two-kinds (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-29-meme-launch-video-label (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-29-meme-nye-one-pr (facebook_group) 3 caption blocks
+board pieces now 504
+FINAL fbg-2026-12-26-meme-cave-chatgpt | due 2026-12-26 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-26-meme-tweet-copy-paste | due 2026-12-26 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-26-meme-prompting-2023-2026 | due 2026-12-26 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-26-meme-client-ai-feature | due 2026-12-26 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-26-meme-demo-excuse-tier | due 2026-12-26 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-27-meme-party-deploy-polaroid | due 2026-12-27 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-27-meme-drake-local-model | due 2026-12-27 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-27-meme-run-it-locally | due 2026-12-27 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-27-meme-press-yes-quiz | due 2026-12-27 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-27-meme-let-it-cook | due 2026-12-27 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-28-meme-walking-into-2027 | due 2026-12-28 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-28-meme-maintainer-day-400 | due 2026-12-28 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-28-meme-google-two-days | due 2026-12-28 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-28-meme-nye-alignment | due 2026-12-28 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-28-meme-agent-database-chat | due 2026-12-28 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-29-meme-astronaut-lost-file | due 2026-12-29 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-29-meme-what-it-understood | due 2026-12-29 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-29-meme-year-end-two-kinds | due 2026-12-29 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-29-meme-launch-video-label | due 2026-12-29 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-29-meme-nye-one-pr | due 2026-12-29 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 19 | memes 20 | problems 0
+COMMITTED
