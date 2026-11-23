@@ -1,0 +1,22 @@
+| 2026-12-04 | vsfact-dev-trust-gap | fact card (vs) | knowledge | Stack Overflow 2025 84% use AI vs 46% distrust accuracy, 3% highly trust |
+| 2026-12-04 | take-reading-code-skill | contrarian / truth card | contrarian | AI made reading code more valuable, everyone can generate 500 lines, few can tell which 20 are wrong |
+| 2026-12-05 | vsfact-google-30-vs-10 | fact card (vs) | knowledge | Google 30%+ of new code AI-generated April 2025 vs about 10% engineering velocity June 2025 Sundar Pichai |
+| 2026-12-05 | take-users-dont-care-model | contrarian / truth card | contrarian | users do not care which model you use, they care if the button works, pick one ship fix complaints |
+| 2026-12-06 | fact-typescript-number-one | fact card | knowledge | TypeScript #1 on GitHub August 2025 passed Python and JavaScript, +66% contributors, Octoverse 2025 |
+| 2026-12-06 | take-vibe-prototype-production | contrarian / truth card | contrarian | vibe coding perfect for prototypes production needs someone who reads the code, the demo is the easy 80% |
+| 2026-12-07 | fact-curl-twenty-billion | fact card | knowledge | curl over 20 billion installations cars TVs phones routers, started 1998 Daniel Stenberg |
+| 2026-12-07 | take-open-source-weekends | contrarian / truth card | contrarian | open source is not free someone pays with their weekends, star report bugs nicely sponsor |
+| 2026-12-08 | fact-knight-capital | fact card | knowledge | Knight Capital $440M in 45 minutes August 1 2012, old code reactivated on 1 of 8 servers |
+| 2026-12-08 | take-benchmarks-dont-ship | contrarian / truth card | contrarian | benchmarks do not ship your app, pick one model learn it deeply stop switching every week |
+| 2026-12-09 | fact-left-pad-eleven-lines | fact card | knowledge | left-pad 11 lines unpublished March 2016 broke builds React Babel npm |
+| 2026-12-09 | take-distribution-kills | contrarian / truth card | contrarian | side projects die because nobody hears about them, build 2 weeks tell people 2 weeks |
+| 2026-12-10 | fact-ai-xss-86 | fact card | knowledge | Veracode 2025 AI code failed XSS defense 86% of samples, Java 72% security failure, 100+ models |
+| 2026-12-10 | take-read-code-not-dead | contrarian / truth card | contrarian | learning to code is not dead, not being able to read code hurts you, know when a line is lying |
+| 2026-12-11 | fact-mars-orbiter-units | fact card | knowledge | Mars Climate Orbiter $125M lost 1999 imperial vs metric units pound-force seconds newton-seconds |
+| 2026-12-11 | take-explaining-clearly | contrarian / truth card | contrarian | prompting is not a new skill explaining clearly is, brief a junior developer goal context done |
+| 2026-12-12 | vsfact-apollo-4kb | fact card (vs) | knowledge | Apollo Guidance Computer about 4 KB erasable memory 2,048 words vs hundreds of MB chat app |
+| 2026-12-12 | take-four-subscriptions | contrarian / truth card | contrarian | you do not need 4 AI subscriptions you need to finish one project, tools do not ship focus does |
+| 2026-12-13 | fact-linux-top500 | fact card | knowledge | Linux 500 of 500 TOP500 supercomputers since November 2017 |
+| 2026-12-13 | take-local-models-control | contrarian / truth card | contrarian | local models are about owning your stack not saving money, no price change no surprise limits |
+| 2026-12-14 | fact-crowdstrike-8-5m | fact card | knowledge | CrowdStrike faulty update July 19 2024 8.5 million Windows devices airlines hospitals banks under 1% |
+| 2026-12-14 | take-free-tier-decides | contrarian / truth card | contrarian | free tiers pick your stack before you do, choose the tool you would pick at 10,000 users |

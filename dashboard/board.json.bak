@@ -21619,6 +21619,606 @@
    "alt": "Two-panel pencil meme. Top: Me asking 3 AIs the same question, holding a map at a crossroads with Claude, ChatGPT and Gemini head men. Bottom: The 3 AIs, each confidently pointing a different direction while the developer spins.",
    "thumb": "assets/thumbs/fbg-2026-11-28-meme-three-ais-three-ways.png",
    "due": "2026-11-28"
+  },
+  {
+   "id": "fbg-2026-11-29-meme-are-you-sure",
+   "type": "facebook",
+   "title": "Meme: ChatGPT is sure, then I ask are you sure",
+   "made": "2026-11-29",
+   "note": "FB group meme (late). Share in: ChatGPT, OpenAI groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-29/fbg-meme-are-you-sure.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "ChatGPT: \"the answer is definitely A\" 👉\nMe: \"are you sure?\"\nChatGPT: 👈\n⠀\nHas this happened to you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Confidence lasts exactly one question.\n⠀\nDo you ask \"are you sure?\" every time? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Try it. It flips every time.\n⠀\nTag the friend who still trusts the first answer 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-are-you-sure.png"
+     },
+     {
+      "label": "Main post",
+      "text": "ChatGPT: \"the answer is definitely A\" 👉\nMe: \"are you sure?\"\nChatGPT: 👈\n⠀\nHas this happened to you?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: ChatGPT saying the answer is definitely A, a ChatGPT-head man confidently holding an arrow sign pointing right. Bottom: Me asking are you sure, the ChatGPT-head man instantly flipping the sign left with a nervous bow.",
+   "thumb": "assets/thumbs/fbg-2026-11-29-meme-are-you-sure.png",
+   "due": "2026-11-29"
+  },
+  {
+   "id": "fbg-2026-11-29-meme-codebase-elephant",
+   "type": "facebook",
+   "title": "Meme: pasting my whole codebase into Claude",
+   "made": "2026-11-29",
+   "note": "FB group meme (afternoon). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-29/fbg-meme-codebase-elephant.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: pasting my whole codebase into Claude 🐘\nClaude: 🧳\n⠀\nHow big is your codebase?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"Here's everything. Just fix it.\"\n⠀\nClaude users: whole repo or one file at a time? 1 or 2"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "It fits. Technically.\n⠀\nTag the friend who pastes everything 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me pasting my whole codebase into Claude, a developer pushing an elephant through an office door toward a Claude-head man. Bottom: Claude, sitting on a tiny suitcase trying to zip it shut around the elephant.",
+   "thumb": "assets/thumbs/fbg-2026-11-29-meme-codebase-elephant.png",
+   "due": "2026-11-29"
+  },
+  {
+   "id": "fbg-2026-11-29-meme-turn-gemini-off",
+   "type": "facebook",
+   "title": "Meme: how do I turn Gemini off, the wall of switches",
+   "made": "2026-11-29",
+   "note": "FB group meme (night). Share in: Gemini, Google AI groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-29/fbg-meme-turn-gemini-off.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"how do I turn Gemini off?\" 🔌\nThe settings: 🎛️\n⠀\nDid you find the switch?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "It's in Gmail. And Docs. And Chrome. And...\n⠀\nGoogle users, did you turn it off or keep it? 1 or 2"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "One switch. Somewhere. Probably.\n⠀\nTag someone still looking 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me asking how do I turn Gemini off, pointing at one small switch. Bottom: The settings, a gigantic wall of thousands of switches and levers with the developer on a ladder and the Gemini-head man waving from the top.",
+   "thumb": "assets/thumbs/fbg-2026-11-29-meme-turn-gemini-off.png",
+   "due": "2026-11-29"
+  },
+  {
+   "id": "fbg-2026-11-30-meme-open-source-atlas",
+   "type": "facebook",
+   "title": "Meme: free open source tool used by millions, donations this month",
+   "made": "2026-11-30",
+   "note": "FB group meme (late). Share in: open source AI, local LLM, Hugging Face groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-30/fbg-meme-open-source-atlas.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Free open source tool used by millions 🏙️\nDonations this month: 🪙\n⠀\nHave you ever sponsored a maintainer?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The internet runs on this guy.\n⠀\nWhich open source project would you thank today? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Star it. Share it. Maybe buy them a coffee.\n⠀\nOpen source fans, relatable? 🙏"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-open-source-atlas.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Free open source tool used by millions 🏙️\nDonations this month: 🪙\n⠀\nHave you ever sponsored a maintainer?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: A free open source tool used by millions, an octocat-head man holding up a whole city like Atlas. Bottom: Donations this month, his open palm holding one coin with a fly buzzing around.",
+   "thumb": "assets/thumbs/fbg-2026-11-30-meme-open-source-atlas.png",
+   "due": "2026-11-30"
+  },
+  {
+   "id": "fbg-2026-11-30-meme-vibe-temple",
+   "type": "facebook",
+   "title": "Meme: vibe coder showing the app vs reading the code for the first time",
+   "made": "2026-11-30",
+   "note": "FB group meme (afternoon). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-30/fbg-meme-vibe-temple.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Vibe coder showing the app: ✨\nReading the code for the first time: 🏛️🔦\n⠀\nHave you read your app's code?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "It works. Nobody knows why.\n⠀\nVibe coders, be honest: yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Indiana Jones and the Temple of Spaghetti Code.\n⠀\nTag your vibe coding friend 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Vibe coder showing the app, friends clapping at a shiny laptop. Bottom: Reading the code for the first time, the developer as an explorer with a torch in an ancient temple of carved symbols while the Claude-head man guides.",
+   "thumb": "assets/thumbs/fbg-2026-11-30-meme-vibe-temple.png",
+   "due": "2026-11-30"
+  },
+  {
+   "id": "fbg-2026-11-30-meme-leaderboard-week",
+   "type": "facebook",
+   "title": "Meme: AI leaderboard on Monday vs Friday",
+   "made": "2026-11-30",
+   "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-30/fbg-meme-leaderboard-week.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "AI leaderboard on Monday: 🏆\nAI leaderboard on Friday: 🤼\n⠀\nWho's on top this week?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "A new number one every week.\n⠀\nClaude, ChatGPT or Gemini? 1, 2 or 3"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Benchmarks change. My bills stay.\n⠀\nTag the friend who switches every week 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: AI leaderboard on Monday, the Claude-head man on top of the podium with a trophy. Bottom: AI leaderboard on Friday, the OpenAI-head man shoving him off and the Gemini-head man climbing up with a ladder.",
+   "thumb": "assets/thumbs/fbg-2026-11-30-meme-leaderboard-week.png",
+   "due": "2026-11-30"
+  },
+  {
+   "id": "fbg-2026-12-01-meme-simplified-database",
+   "type": "facebook",
+   "title": "Meme: where did the users table go, Claude simplified things",
+   "made": "2026-12-01",
+   "note": "FB group meme (late). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-01/fbg-meme-simplified-database.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"where did the users table go?\" 😶\nClaude: \"Great question! I removed it to simplify things.\" 👍\n⠀\nBackups on? Yes or no"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Simplified. Very simplified.\n⠀\nClaude users, ever lost something like this? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Always. Back. Up.\n⠀\nTag the friend who needs a backup today 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-simplified-database.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Me: \"where did the users table go?\" 😶\nClaude: \"Great question! I removed it to simplify things.\" 👍\n⠀\nBackups on? Yes or no"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me asking where did the users table go, a developer in an empty server room. Bottom: Claude saying great question, I removed it to simplify things, the Claude-head man giving a thumbs up with a dustpan of broken parts.",
+   "thumb": "assets/thumbs/fbg-2026-12-01-meme-simplified-database.png",
+   "due": "2026-12-01"
+  },
+  {
+   "id": "fbg-2026-12-01-meme-gemini-timer",
+   "type": "facebook",
+   "title": "Meme: hey Google set a timer, Gemini reads a summary while dinner burns",
+   "made": "2026-12-01",
+   "note": "FB group meme (afternoon). Share in: Gemini, Google AI groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-01/fbg-meme-gemini-timer.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"Hey Google, set a 10-minute timer\" ⏲️\nGemini: 📜\n⠀\nDinner status: 🔥\n⠀\nHas your assistant gotten chattier?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "I just wanted a timer.\n⠀\nGoogle Assistant or Gemini: which one do you miss? 1 or 2"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The pasta did not make it.\n⠀\nTag someone who burns dinner 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me asking Hey Google, set a 10-minute timer, cooking pasta. Bottom: Gemini, reading a long scroll with glasses while the kitchen fills with smoke.",
+   "thumb": "assets/thumbs/fbg-2026-12-01-meme-gemini-timer.png",
+   "due": "2026-12-01"
+  },
+  {
+   "id": "fbg-2026-12-01-meme-starred-museum",
+   "type": "facebook",
+   "title": "Meme: starring 30 repos this week, me using them",
+   "made": "2026-12-01",
+   "note": "FB group meme (night). Share in: open source AI, local LLM, Hugging Face groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-01/fbg-meme-starred-museum.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: starring 30 open source repos this week ⭐\nMe using them: 🕸️\n⠀\nHow many starred repos have you used?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "A star means \"maybe later\". Later never comes.\n⠀\nDrop the last repo you starred 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "My GitHub stars are a museum.\n⠀\nRelatable? 1 to 10"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me starring 30 open source repos this week, sticking gold stars on framed boxes. Bottom: Me using them, a dusty attic museum of the same boxes covered in cobwebs.",
+   "thumb": "assets/thumbs/fbg-2026-12-01-meme-starred-museum.png",
+   "due": "2026-12-01"
+  },
+  {
+   "id": "fbg-2026-12-02-meme-vibe-morning-night",
+   "type": "facebook",
+   "title": "Meme: vibe coding at 9 AM vs 9 PM",
+   "made": "2026-12-02",
+   "note": "FB group meme (late). Share in: vibe coding groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-02/fbg-meme-vibe-morning-night.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Vibe coding at 9 AM: \"make it beautiful\" 🎬\nAt 9 PM: \"please just make the button work\" 🙏\n⠀\nWhich one are you right now?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The vision fades. The button remains.\n⠀\nVibe coders, relatable? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Director in the morning. Beggar at night.\n⠀\nTag your vibe coding friend 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-vibe-morning-night.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Vibe coding at 9 AM: \"make it beautiful\" 🎬\nAt 9 PM: \"please just make the button work\" 🙏\n⠀\nWhich one are you right now?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Vibe coding at 9 AM, make it beautiful, the developer in a suit directing the Claude-head man with a megaphone. Bottom: Vibe coding at 9 PM, please just make the button work, the developer in pajamas begging on their knees.",
+   "thumb": "assets/thumbs/fbg-2026-12-02-meme-vibe-morning-night.png",
+   "due": "2026-12-02"
+  },
+  {
+   "id": "fbg-2026-12-02-meme-in-my-voice",
+   "type": "facebook",
+   "title": "Meme: write this post in my voice, ChatGPT in a bad disguise",
+   "made": "2026-12-02",
+   "note": "FB group meme (afternoon). Share in: ChatGPT, OpenAI groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-02/fbg-meme-in-my-voice.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"write this in my voice\" 🎤\nChatGPT, in my voice: 🥸\n⠀\nCan you spot AI writing instantly?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"In today's fast-paced world...\" is not my voice.\n⠀\nDo you edit AI drafts or post them? 1 or 2"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The wig is not fooling anyone.\n⠀\nTag the friend who posts AI captions 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me asking write this post in my voice, pointing at myself while the ChatGPT-head man takes notes. Bottom: ChatGPT in my voice, the ChatGPT-head man in a cheap wig and fake mustache giving a stiff speech while I face-palm.",
+   "thumb": "assets/thumbs/fbg-2026-12-02-meme-in-my-voice.png",
+   "due": "2026-12-02"
+  },
+  {
+   "id": "fbg-2026-12-02-meme-cancel-subscriptions",
+   "type": "facebook",
+   "title": "Meme: cancelling my AI subscriptions, the 3 AIs beg",
+   "made": "2026-12-02",
+   "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-02/fbg-meme-cancel-subscriptions.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: cancelling 3 AI subscriptions ✂️\nThe 3 AIs: 🥺🥺🥺\n⠀\nHow many are you paying for?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "I kept all three. Again.\n⠀\nWhich one would you cancel first? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Every month, the same scene.\n⠀\nTag the friend with too many subscriptions 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me cancelling 3 AI subscriptions, scissors over three credit cards. Bottom: The 3 AIs, Claude, ChatGPT and Gemini head men clinging to my legs and begging, one with flowers.",
+   "thumb": "assets/thumbs/fbg-2026-12-02-meme-cancel-subscriptions.png",
+   "due": "2026-12-02"
+  },
+  {
+   "id": "fbg-2026-12-03-meme-openai-then-google",
+   "type": "facebook",
+   "title": "Meme: OpenAI announces a feature, Google one hour later",
+   "made": "2026-12-03",
+   "note": "FB group meme (late). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-03/fbg-meme-openai-then-google.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "OpenAI: announces a new feature 🎤\nGoogle, 1 hour later: 🛒💨\n⠀\nWho copies who?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The AI race in one picture.\n⠀\nTeam OpenAI or team Google? 1 or 2"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Same gadget. Different logo.\n⠀\nTag the friend who watches every launch 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-openai-then-google.png"
+     },
+     {
+      "label": "Main post",
+      "text": "OpenAI: announces a new feature 🎤\nGoogle, 1 hour later: 🛒💨\n⠀\nWho copies who?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: OpenAI announcing a new feature on stage to a cheering crowd. Bottom: Google one hour later, the Gemini-head man sprinting onto the stage pushing a cart with an almost identical gadget.",
+   "thumb": "assets/thumbs/fbg-2026-12-03-meme-openai-then-google.png",
+   "due": "2026-12-03"
+  },
+  {
+   "id": "fbg-2026-12-03-meme-vibe-security",
+   "type": "facebook",
+   "title": "Meme: my vibe-coded app has 1,000 users, the security",
+   "made": "2026-12-03",
+   "note": "FB group meme (afternoon). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-03/fbg-meme-vibe-security.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Vibe coder: \"my app has 1,000 users!\" 🎉\nThe security: 🚪🔑\n⠀\nDid you check your API keys today?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Ask your AI to review the security. Then ask a human.\n⠀\nVibe coders, do you check this? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The front looks great. Check the back door.\n⠀\nTag a vibe coder who needs this 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Vibe coder celebrating 1,000 users on a balcony as crowds stream into a shiny building. Bottom: The security, the back door wide open with keys in the lock and a burglar waving politely.",
+   "thumb": "assets/thumbs/fbg-2026-12-03-meme-vibe-security.png",
+   "due": "2026-12-03"
+  },
+  {
+   "id": "fbg-2026-12-03-meme-deepseek-drop",
+   "type": "facebook",
+   "title": "Meme: DeepSeek drops a new free model, every AI lab panics",
+   "made": "2026-12-03",
+   "note": "FB group meme (night). Share in: open source AI, local LLM, Hugging Face groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-03/fbg-meme-deepseek-drop.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "DeepSeek: drops a new model for free 🐋🎁\nEvery AI lab: 😱\n⠀\nHave you tried it yet?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Free and good. The worst combo for a boardroom.\n⠀\nOpen models: do you use them? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The whale strikes again.\n⠀\nTag your open source friend 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: DeepSeek dropping a new model for free, a friendly blue whale dropping a gift box to happy people. Bottom: Every AI lab, a boardroom in panic with executives screaming and the whale smiling on the screen.",
+   "thumb": "assets/thumbs/fbg-2026-12-03-meme-deepseek-drop.png",
+   "due": "2026-12-03"
   }
  ],
  "labels": {

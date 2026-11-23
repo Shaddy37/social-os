@@ -161,3 +161,4 @@ rv84 · 2026-11-23 · VO + shots r92-r95
 121 · 2026-11-23 · X: carousels removed (X has no carousels), 2 singles a day kept
 122 · 2026-11-23 · FB viral-style memes: 15, Nov 24 to 28 (5 a day total), 5 on X
 123 · 2026-11-23 · FB viral-style memes: 15, Nov 29 to Dec 3 (5 a day total), 5 on X
+124 · 2026-11-23 · FB fact + contrarian cards: 22, Dec 4 to 14

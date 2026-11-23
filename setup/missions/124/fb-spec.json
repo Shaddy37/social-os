@@ -1,0 +1,222 @@
+[
+ {
+  "id": "fbg-2026-12-04-vsfact-dev-trust-gap",
+  "folder": "2026-12-04-vsfact-dev-trust-gap",
+  "made": "2026-12-04",
+  "file": "fbg-vsfact-dev-trust-gap.png",
+  "title": "Fact card: 84% of developers use AI, 46% distrust it (Stack Overflow 2025)",
+  "note": "FB group fact card (vs) (late). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
+  "style": "fact card (vs)",
+  "alt": "Fact card. Pill: REAL NUMBERS. Headline: Developers use AI. They do not trust it. Two boxes: 84% use or plan to use AI tools. 46% actively distrust its accuracy. Punch: Only 3% highly trust the output. Source: Stack Overflow Developer Survey 2025."
+ },
+ {
+  "id": "fbg-2026-12-04-take-reading-code-skill",
+  "folder": "2026-12-04-take-reading-code-skill",
+  "made": "2026-12-04",
+  "file": "fbg-take-reading-code-skill.png",
+  "title": "Contrarian card: the skill AI made more valuable is reading code",
+  "note": "FB group contrarian / truth card (night). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+  "style": "contrarian / truth card",
+  "alt": "X-style card by Shadab Shams. Pill: UNPOPULAR OPINION. Text: AI did not make coding skills worthless. It made one skill more valuable: reading code. Sub: Everyone can generate 500 lines now. Few people can tell you which 20 are wrong."
+ },
+ {
+  "id": "fbg-2026-12-05-vsfact-google-30-vs-10",
+  "folder": "2026-12-05-vsfact-google-30-vs-10",
+  "made": "2026-12-05",
+  "file": "fbg-vsfact-google-30-vs-10.png",
+  "title": "Fact card: 30% of new Google code is AI, about 10% faster engineering",
+  "note": "FB group fact card (vs) (late). Share in: Gemini, Google AI groups. Facts checked, source in first comment.",
+  "style": "fact card (vs)",
+  "alt": "Fact card. Headline: Google, in their own words. Two boxes: 30%+ of new code at Google is AI-generated (April 2025). About 10% boost in engineering velocity (June 2025). Punch: More AI code does not mean that much faster. Source: Sundar Pichai, Alphabet Q1 2025 call and Lex Fridman podcast."
+ },
+ {
+  "id": "fbg-2026-12-05-take-users-dont-care-model",
+  "folder": "2026-12-05-take-users-dont-care-model",
+  "made": "2026-12-05",
+  "file": "fbg-take-users-dont-care-model.png",
+  "title": "Contrarian card: your users do not care which model you use",
+  "note": "FB group contrarian / truth card (night). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
+  "style": "contrarian / truth card",
+  "alt": "X-style card by Shadab Shams. Text: Your users do not care which model you use. They care if the button works. Sub: Claude, GPT, Gemini, open source. Pick one, ship, fix what users complain about."
+ },
+ {
+  "id": "fbg-2026-12-06-fact-typescript-number-one",
+  "folder": "2026-12-06-fact-typescript-number-one",
+  "made": "2026-12-06",
+  "file": "fbg-fact-typescript-number-one.png",
+  "title": "Fact card: TypeScript became #1 on GitHub in August 2025",
+  "note": "FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+  "style": "fact card",
+  "alt": "Fact card. Number: #1. Line: TypeScript passed Python and JavaScript as the most used language on GitHub in August 2025. Sub: plus 66% contributors year over year; GitHub links it to AI tools working better with typed code. Source: GitHub Octoverse 2025."
+ },
+ {
+  "id": "fbg-2026-12-06-take-vibe-prototype-production",
+  "folder": "2026-12-06-take-vibe-prototype-production",
+  "made": "2026-12-06",
+  "file": "fbg-take-vibe-prototype-production.png",
+  "title": "Contrarian card: vibe coding is perfect for prototypes, production needs someone who reads the code",
+  "note": "FB group contrarian / truth card (night). Share in: vibe coding groups. Facts checked, source in first comment.",
+  "style": "contrarian / truth card",
+  "alt": "X-style card by Shadab Shams. Pill: REAL TALK. Text: Vibe coding is perfect for prototypes. Production needs someone who reads the code. Sub: The demo is the easy 80%. Security, edge cases and the 2 AM bug are the other 80%."
+ },
+ {
+  "id": "fbg-2026-12-07-fact-curl-twenty-billion",
+  "folder": "2026-12-07-fact-curl-twenty-billion",
+  "made": "2026-12-07",
+  "file": "fbg-fact-curl-twenty-billion.png",
+  "title": "Fact card: curl runs in over 20 billion installations",
+  "note": "FB group fact card (late). Share in: open source, Linux, GitHub groups. Facts checked, source in first comment.",
+  "style": "fact card",
+  "alt": "Fact card. Number: 20 billion+. Line: installations of curl, the open source tool that moves data on almost every device. Sub: cars, TVs, phones, routers, game consoles. Started in 1998, still led by its creator Daniel Stenberg. Source: curl.se."
+ },
+ {
+  "id": "fbg-2026-12-07-take-open-source-weekends",
+  "folder": "2026-12-07-take-open-source-weekends",
+  "made": "2026-12-07",
+  "file": "fbg-take-open-source-weekends.png",
+  "title": "Truth card: open source is not free, someone pays with their weekends",
+  "note": "FB group contrarian / truth card (night). Share in: open source, Linux, GitHub groups. Facts checked, source in first comment.",
+  "style": "contrarian / truth card",
+  "alt": "X-style card by Shadab Shams. Text: Open source is not free. Someone is paying for it with their weekends. Sub: Star the repo. Report bugs nicely. Sponsor one project you use every day."
+ },
+ {
+  "id": "fbg-2026-12-08-fact-knight-capital",
+  "folder": "2026-12-08-fact-knight-capital",
+  "made": "2026-12-08",
+  "file": "fbg-fact-knight-capital.png",
+  "title": "Fact card: Knight Capital lost $440 million in 45 minutes from one deployment",
+  "note": "FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+  "style": "fact card",
+  "alt": "Fact card. Number: $440M. Line: lost by Knight Capital in about 45 minutes on August 1, 2012. Sub: old code switched back on during a deployment to 1 of 8 servers. The firm had to be rescued days later."
+ },
+ {
+  "id": "fbg-2026-12-08-take-benchmarks-dont-ship",
+  "folder": "2026-12-08-take-benchmarks-dont-ship",
+  "made": "2026-12-08",
+  "file": "fbg-take-benchmarks-dont-ship.png",
+  "title": "Contrarian card: benchmarks do not ship your app",
+  "note": "FB group contrarian / truth card (night). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
+  "style": "contrarian / truth card",
+  "alt": "X-style card by Shadab Shams. Pill: UNPOPULAR OPINION. Text: Benchmarks don't ship your app. Pick one model, learn it deeply, stop switching every week. Sub: Knowing how one model fails beats knowing every leaderboard."
+ },
+ {
+  "id": "fbg-2026-12-09-fact-left-pad-eleven-lines",
+  "folder": "2026-12-09-fact-left-pad-eleven-lines",
+  "made": "2026-12-09",
+  "file": "fbg-fact-left-pad-eleven-lines.png",
+  "title": "Fact card: 11 lines of code broke the npm ecosystem in 2016",
+  "note": "FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+  "style": "fact card",
+  "alt": "Fact card. Number: 11 lines. Line: left-pad, a tiny npm package, was unpublished in March 2016 and broke builds across the JavaScript world, including React and Babel. Source: npm blog, March 2016."
+ },
+ {
+  "id": "fbg-2026-12-09-take-distribution-kills",
+  "folder": "2026-12-09-take-distribution-kills",
+  "made": "2026-12-09",
+  "file": "fbg-take-distribution-kills.png",
+  "title": "Truth card: side projects die from no distribution, not bad code",
+  "note": "FB group contrarian / truth card (night). Share in: vibe coding groups. Facts checked, source in first comment.",
+  "style": "contrarian / truth card",
+  "alt": "X-style card by Shadab Shams. Text: Most side projects don't die from bad code. They die because nobody ever hears about them. Sub: Build for 2 weeks. Tell people for 2 weeks. Repeat."
+ },
+ {
+  "id": "fbg-2026-12-10-fact-ai-xss-86",
+  "folder": "2026-12-10-fact-ai-xss-86",
+  "made": "2026-12-10",
+  "file": "fbg-fact-ai-xss-86.png",
+  "title": "Fact card: AI code failed to defend against XSS in 86% of tests (Veracode 2025)",
+  "note": "FB group fact card (late). Share in: vibe coding groups. Facts checked, source in first comment.",
+  "style": "fact card",
+  "alt": "Fact card. Number: 86%. Line: of AI-generated code samples failed to defend against cross-site scripting in Veracode's tests of 100+ models. Sub: Java was the riskiest language with a 72% security failure rate. Source: Veracode 2025 GenAI Code Security Report."
+ },
+ {
+  "id": "fbg-2026-12-10-take-read-code-not-dead",
+  "folder": "2026-12-10-take-read-code-not-dead",
+  "made": "2026-12-10",
+  "file": "fbg-take-read-code-not-dead.png",
+  "title": "Contrarian card: learning to code is not dead",
+  "note": "FB group contrarian / truth card (night). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+  "style": "contrarian / truth card",
+  "alt": "X-style card by Shadab Shams. Pill: REAL TALK. Text: Learning to code isn't dead. Not being able to read code is what gets you hurt. Sub: You don't need to write every line. You need to know when a line is lying to you."
+ },
+ {
+  "id": "fbg-2026-12-11-fact-mars-orbiter-units",
+  "folder": "2026-12-11-fact-mars-orbiter-units",
+  "made": "2026-12-11",
+  "file": "fbg-fact-mars-orbiter-units.png",
+  "title": "Fact card: NASA lost a $125M Mars orbiter over metric vs imperial units",
+  "note": "FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+  "style": "fact card",
+  "alt": "Fact card. Number: $125M. Line: Mars Climate Orbiter, lost in 1999 because one team used imperial units and another used metric. Sub: the software sent pound-force seconds, the navigation expected newton-seconds."
+ },
+ {
+  "id": "fbg-2026-12-11-take-explaining-clearly",
+  "folder": "2026-12-11-take-explaining-clearly",
+  "made": "2026-12-11",
+  "file": "fbg-take-explaining-clearly.png",
+  "title": "Truth card: prompting is not a skill, explaining clearly is",
+  "note": "FB group contrarian / truth card (night). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
+  "style": "contrarian / truth card",
+  "alt": "X-style card by Shadab Shams. Text: Prompting isn't a new skill. Explaining clearly is. It always was. Sub: If you can brief a junior developer, you can brief an AI. Same rules: goal, context, done looks like."
+ },
+ {
+  "id": "fbg-2026-12-12-vsfact-apollo-4kb",
+  "folder": "2026-12-12-vsfact-apollo-4kb",
+  "made": "2026-12-12",
+  "file": "fbg-vsfact-apollo-4kb.png",
+  "title": "Fact card: Apollo 11 guidance computer had about 4 KB of RAM",
+  "note": "FB group fact card (vs) (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+  "style": "fact card (vs)",
+  "alt": "Fact card. Headline: Same planet, different priorities. Two boxes: About 4 KB of erasable memory on the Apollo Guidance Computer that landed on the Moon. Hundreds of MB for a chat app today. Punch: Constraints make great software. Source: NASA, Apollo Guidance Computer."
+ },
+ {
+  "id": "fbg-2026-12-12-take-four-subscriptions",
+  "folder": "2026-12-12-take-four-subscriptions",
+  "made": "2026-12-12",
+  "file": "fbg-take-four-subscriptions.png",
+  "title": "Contrarian card: you do not need 4 AI subscriptions, you need to finish one project",
+  "note": "FB group contrarian / truth card (night). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
+  "style": "contrarian / truth card",
+  "alt": "X-style card by Shadab Shams. Pill: UNPOPULAR OPINION. Text: You don't need 4 AI subscriptions. You need to finish one project. Sub: Tools don't ship. Focus does."
+ },
+ {
+  "id": "fbg-2026-12-13-fact-linux-top500",
+  "folder": "2026-12-13-fact-linux-top500",
+  "made": "2026-12-13",
+  "file": "fbg-fact-linux-top500.png",
+  "title": "Fact card: Linux runs 100% of the world's top 500 supercomputers",
+  "note": "FB group fact card (late). Share in: open source, Linux, GitHub groups. Facts checked, source in first comment.",
+  "style": "fact card",
+  "alt": "Fact card. Number: 500 of 500. Line: of the world's fastest supercomputers run Linux. Sub: Every system on the TOP500 list has run Linux since November 2017. Open source won the hardest computers on Earth."
+ },
+ {
+  "id": "fbg-2026-12-13-take-local-models-control",
+  "folder": "2026-12-13-take-local-models-control",
+  "made": "2026-12-13",
+  "file": "fbg-take-local-models-control.png",
+  "title": "Contrarian card: local models are not about saving money, they are about owning your stack",
+  "note": "FB group contrarian / truth card (night). Share in: open source, Linux, GitHub groups. Facts checked, source in first comment.",
+  "style": "contrarian / truth card",
+  "alt": "X-style card by Shadab Shams. Text: Local models aren't about saving money. They're about owning your stack. Sub: No price change, no surprise limits, no model removed overnight. Your laptop, your rules."
+ },
+ {
+  "id": "fbg-2026-12-14-fact-crowdstrike-8-5m",
+  "folder": "2026-12-14-fact-crowdstrike-8-5m",
+  "made": "2026-12-14",
+  "file": "fbg-fact-crowdstrike-8-5m.png",
+  "title": "Fact card: one update crashed about 8.5 million Windows devices (July 2024)",
+  "note": "FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+  "style": "fact card",
+  "alt": "Fact card. Number: 8.5M. Line: Windows devices crashed on July 19, 2024 after one faulty CrowdStrike security update. Sub: Airlines, hospitals and banks went down. Microsoft estimated under 1% of all Windows machines."
+ },
+ {
+  "id": "fbg-2026-12-14-take-free-tier-decides",
+  "folder": "2026-12-14-take-free-tier-decides",
+  "made": "2026-12-14",
+  "file": "fbg-take-free-tier-decides.png",
+  "title": "Contrarian card: free tiers decide your stack before you do",
+  "note": "FB group contrarian / truth card (night). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+  "style": "contrarian / truth card",
+  "alt": "X-style card by Shadab Shams. Text: Free tiers are the most expensive thing in tech. They pick your stack before you do. Sub: Choose the tool you would still pick at 10,000 users. Then use its free tier."
+ }
+]
