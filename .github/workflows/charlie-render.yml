@@ -1,0 +1,57 @@
+# Renders a post's Charlie-look versions on GitHub's computers with Charlie's own engine (Nov 23).
+# Needs ONE secret: CHARLIE_OS_TOKEN = a fine-grained GitHub token with read access to Shaddy37/charlie--os (Contents: read).
+# Trigger: push jobs/charlie-render.json {"post": "linkedin/posts/<folder>"}, or Run workflow with the folder.
+# It syncs his latest engine, installs my profile, renders <post>/charlie/v*.html and commits only <post>/charlie/*.png + render.log.
+name: charlie-render
+on:
+  push:
+    branches: [main]
+    paths: ["jobs/charlie-render.json"]
+  workflow_dispatch:
+    inputs:
+      post:
+        description: "linkedin/posts/<folder>"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: charlie-render
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Shaddy37/charlie--os
+          token: ${{ secrets.CHARLIE_OS_TOKEN }}
+          path: _charlie
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: sync Charlie's engine + my profile
+        run: |
+          node scripts/charlie-sync.mjs --from _charlie
+          cd design/charlie
+          npm ci || npm install
+          npm install --no-save @fontsource/inter
+          npm run setup:chrome --if-present
+          cd ../..
+          node scripts/charlie-sync.mjs --from _charlie
+      - name: render the versions
+        env:
+          INPUT_POST: ${{ github.event.inputs.post }}
+        run: |
+          POST="${INPUT_POST:-$(node -p 'require("./jobs/charlie-render.json").post')}"
+          echo "POST=$POST" >> "$GITHUB_ENV"
+          node scripts/charlie-render.mjs "$POST" || echo "RENDER_STATUS=$?" >> "$GITHUB_ENV"
+      - name: commit the PNGs
+        run: |
+          git config user.name brain-bot; git config user.email brain-bot@users.noreply.github.com
+          git add "$POST/charlie/"*.png "$POST/charlie/render.log" 2>/dev/null || true
+          git diff --cached --quiet && { echo "nothing rendered"; exit 1; }
+          git commit -qm "charlie-render: $POST"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 6; done
+          [ -z "${RENDER_STATUS:-}" ] || { echo "::warning::some versions failed Charlie's gate, see $POST/charlie/render.log"; }
