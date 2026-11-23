@@ -390,3 +390,15 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 80 | 2026-12-01 | Qwen Code: the open source coding agent that runs any model | Kinetic (kinetic type) | CTA: Send this to the friend who thinks good coding agents have to be closed. |
 | 81 | 2026-12-02 | Codex AGENTS.md: the file Codex reads before every task | Kinetic (kinetic type) | CTA: Save this before you explain your stack to Codex again. |
 | 82 | 2026-12-02 | Gemini CLI free tier moved: Antigravity CLI explained | Kinetic (kinetic type) | CTA: Send this to the friend still wondering where Gemini CLI's free tier went. |
+| 96 | 2026-11-24 | 10 photo edit codes for Nano Banana (Comment EDIT) | Code List | CTA: Comment EDIT and I'll DM you the full prompts. |
+| 97 | 2026-11-24 | 10 codes to understand any GitHub repo (Comment REPO) | Code List | CTA: Comment REPO and I'll DM you the full prompts. |
+| 98 | 2026-11-25 | 10 YouTube thumbnail codes (Comment THUMB) | Code List | CTA: Comment THUMB and I'll DM you the full prompts. |
+| 92 | 2026-11-25 | How to make the "In this town" videos (Comment TOWN) | Kinetic List | CTA: Comment TOWN and I'll DM you the full prompts. |
+| 93 | 2026-12-03 | How I vibe code a whole site: the 7 step loop | Orbit Dial | CTA: Save this for later and send it to the friend who needs it. |
+| 94 | 2026-12-03 | How to make carousels people swipe, for free | Swiss Editorial | CTA: Save this for later and send it to the friend who needs it. |
+| 95 | 2026-12-04 | How to automate your YouTube with Claude (Comment TUBE) | Kinetic Type | CTA: Comment TUBE and I'll DM you the full prompts. |
+| 88 | 2026-12-04 | OpenCode's Tab trick: plan first, then build | Kinetic Type | CTA: Save this for later and send it to the friend who needs it. |
+| 91 | 2026-12-05 | Fine-tune your own AI model for free with Unsloth | Swiss Editorial | CTA: Save this for later and send it to the friend who needs it. |
+| 83 | 2026-12-05 | The $589B Monday: the day DeepSeek shook Nvidia | Paper Halftone | CTA: Save this for later and send it to the friend who needs it. |
+| 84 | 2026-12-06 | Context engineering: prompting has a new name | Swiss Editorial | CTA: Save this for later and send it to the friend who needs it. |
+| 85 | 2026-12-06 | Ollama vs LM Studio: 5 rounds, run AI on your laptop | Fight Card | CTA: Save this for later and send it to the friend who needs it. |

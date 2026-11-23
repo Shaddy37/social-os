@@ -1,0 +1,6 @@
+@font-face{font-family:IT;src:url("file:///opt/sd-google-fonts/intertight/InterTight%5Bwght%5D.ttf");font-weight:100 900}
+@font-face{font-family:DM;src:url("file:///opt/sd-google-fonts/dmsans/DMSans%5Bopsz,wght%5D.ttf");font-weight:100 1000}
+@font-face{font-family:JB;src:url("file:///opt/sd-google-fonts/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#fff}
+#wm{position:absolute;left:0;width:1080px;top:1790px;text-align:center;font:800 44px IT;letter-spacing:-1px;color:rgba(0,0,0,.16);z-index:99}

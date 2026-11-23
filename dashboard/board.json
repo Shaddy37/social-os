@@ -30955,7 +30955,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/d467af5b-2ad0-5149-a945-e2ed207eda31/w01_edit_codes.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/62002603-1790-5026-989a-d8545596879d/reel-96_cover.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/f9a2cee7-efcd-51f1-b9c7-711dee8b391a/reel-96_pin.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/f9a2cee7-efcd-51f1-b9c7-711dee8b391a/reel-96_pin.jpg?view=open",
+    "pack": "files/packs/reel-96.txt"
    },
    "status": {
     "instagram": "ready",
@@ -31008,7 +31009,38 @@
    "alt": "A fast list reel on a white dotted background. A list of 10 slash codes lights up one by one in a purple to orange pill while edited versions of the same latte photo stack in on the right: golden-hour relight, anime repaint, snow outside, lilac product shot, tilt-shift miniature, pencil sketch, mountain lake background, zoomed-out café, phone removed, blueprint drawing. Ends on a comment box typing EDIT.",
    "thumb": "assets/thumbs/reel-96.jpg",
    "duration": 16,
-   "style": "Code List"
+   "style": "Code List",
+   "due": "2026-11-24",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Comment EDIT and I'll send you the full prompts."
+    },
+    {
+     "label": "Reply: someone comments EDIT",
+     "text": "Sent! Check your DMs."
+    },
+    {
+     "label": "DM: EDIT freebie",
+     "text": "Here you go! Attach files/freebies/EDIT_10_prompts.pdf to this DM.\n\nEvery code comes with its full prompt, swap the [brackets] for your own details.\n\nMore every week: shadabdoai.substack.com"
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. What should I break down next?"
+    }
+   ]
   },
   {
    "id": "reel-97",
@@ -31019,7 +31051,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/af29df7d-ae51-54f3-a799-2e0df5b7072b/w02_repo_codes.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/d2ce9f2a-fa2f-575b-af47-4019d521b2bf/reel-97_cover.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/61b0d0a7-9b90-5b00-9f78-1a3d43c2cf3d/reel-97_pin.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/61b0d0a7-9b90-5b00-9f78-1a3d43c2cf3d/reel-97_pin.jpg?view=open",
+    "pack": "files/packs/reel-97.txt"
    },
    "status": {
     "instagram": "ready",
@@ -31072,7 +31105,38 @@
    "alt": "A fast list reel on a white dotted background with ChatGPT and Claude logos. Ten slash codes light up one by one while matching diagrams of an online store app stack in on the right: architecture, request flow, sequence, database map, state machine, dependency map, folder tree, API map, deploy pipeline and onboarding path. Ends on a comment box typing REPO.",
    "thumb": "assets/thumbs/reel-97.jpg",
    "duration": 17,
-   "style": "Code List"
+   "style": "Code List",
+   "due": "2026-11-24",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Comment REPO and I'll send you the full prompts."
+    },
+    {
+     "label": "Reply: someone comments REPO",
+     "text": "Sent! Check your DMs."
+    },
+    {
+     "label": "DM: REPO freebie",
+     "text": "Here you go! Attach files/freebies/REPO_10_prompts.pdf to this DM.\n\nEvery code comes with its full prompt, swap the [brackets] for your own details.\n\nMore every week: shadabdoai.substack.com"
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. What should I break down next?"
+    }
+   ]
   },
   {
    "id": "reel-98",
@@ -31083,7 +31147,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/f528c2a0-5867-5e39-bcfd-621af71e7c19/w03_thumbnail_codes.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/28c4f001-115d-5888-9e21-58c6e4c3813e/reel-98_cover.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/ce78c1df-fc6e-5d0c-8c3a-656549f67111/reel-98_pin.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/ce78c1df-fc6e-5d0c-8c3a-656549f67111/reel-98_pin.jpg?view=open",
+    "pack": "files/packs/reel-98.txt"
    },
    "status": {
     "instagram": "ready",
@@ -31136,7 +31201,38 @@
    "alt": "A fast list reel on a white dotted background with a YouTube logo. Ten thumbnail codes light up one by one while YouTube feed cards with matching AI-made thumbnails stack in: VS layout, before and after, a giant 7, a zoomed play button, three-panel split, a red X mistake, a tier list, a $0 money shot, a day 1 to day 30 timeline and a giant question mark. Ends on a comment box typing THUMB.",
    "thumb": "assets/thumbs/reel-98.jpg",
    "duration": 15,
-   "style": "Code List"
+   "style": "Code List",
+   "due": "2026-11-25",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Comment THUMB and I'll send you the full prompts."
+    },
+    {
+     "label": "Reply: someone comments THUMB",
+     "text": "Sent! Check your DMs."
+    },
+    {
+     "label": "DM: THUMB freebie",
+     "text": "Here you go! Attach files/freebies/THUMB_10_prompts.pdf to this DM.\n\nEvery code comes with its full prompt, swap the [brackets] for your own details.\n\nMore every week: shadabdoai.substack.com"
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. What should I break down next?"
+    }
+   ]
   },
   {
    "id": "reel-92",
@@ -31147,7 +31243,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/56fb8c63-4bc6-51b3-a3d4-924f27f27cb0/r92_in_this_town_howto.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/938d1179-ba29-5f27-9177-60776f121e60/reel-92_cover.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/04d69918-e123-5c85-a674-4e4b27b7c6c1/reel-92_pin.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/04d69918-e123-5c85-a674-4e4b27b7c6c1/reel-92_pin.jpg?view=open",
+    "pack": "files/packs/reel-92.txt"
    },
    "status": {
     "instagram": "ready",
@@ -31200,7 +31297,38 @@
    "alt": "A step by step reel on a white dotted background with blocky toy-town AI images in a phone frame. Step chips 1 to 5 explain the format: a rule card, the craziest moment first, a seven beat timeline, a line to shot table, and 1 to 2 word captions with pop sounds. Ends on a comment box typing TOWN.",
    "thumb": "assets/thumbs/reel-92.jpg",
    "duration": 42,
-   "style": "Kinetic List"
+   "style": "Kinetic List",
+   "due": "2026-11-25",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Comment TOWN and I'll send you the full prompts."
+    },
+    {
+     "label": "Reply: someone comments TOWN",
+     "text": "Sent! Check your DMs."
+    },
+    {
+     "label": "DM: TOWN freebie",
+     "text": "Here you go! Attach files/freebies/TOWN_50_in_this_town_rules.pdf to this DM.\n\nEvery code comes with its full prompt, swap the [brackets] for your own details.\n\nMore every week: shadabdoai.substack.com"
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. What should I break down next?"
+    }
+   ]
   },
   {
    "id": "reel-93",
@@ -31211,7 +31339,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/71373e9a-2c32-5123-bbf5-4c2759140365/r93_vibe_code_a_site.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/fa0588b5-0019-569d-bc43-50789d7bc530/reel-93_cover.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/06bfd24f-d3c6-5275-9334-0e40a807c112/reel-93_pin.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/06bfd24f-d3c6-5275-9334-0e40a807c112/reel-93_pin.jpg?view=open",
+    "pack": "files/packs/reel-93.txt"
    },
    "status": {
     "instagram": "ready",
@@ -31264,7 +31393,34 @@
    "alt": "An orbit dial reel on a soft grey background. The gopickstack.com homepage rises in a browser card, then a metallic coin in the middle of a tick ring flips through 7 numbered steps arranged around the dial, from one page spec to push equals deploy, with stack logos and an AGENTS.md card. Ends on a Save coin.",
    "thumb": "assets/thumbs/reel-93.jpg",
    "duration": 39,
-   "style": "Orbit Dial"
+   "style": "Orbit Dial",
+   "due": "2026-12-03",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Which one are you trying first? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "gopickstack.com, built with coding agents. Want the link? I'll DM it."
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. What should I break down next?"
+    }
+   ]
   },
   {
    "id": "reel-94",
@@ -31275,7 +31431,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/06c95d7e-2d49-56e5-85d6-9602b1740554/r94_carousels_free.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/7f0eee29-bb3d-521a-bbb7-6f1d420fa4c1/reel-94_cover.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/aaffaead-d191-55ea-8bac-c37f99010954/reel-94_pin.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/aaffaead-d191-55ea-8bac-c37f99010954/reel-94_pin.jpg?view=open",
+    "pack": "files/packs/reel-94.txt"
    },
    "status": {
     "instagram": "ready",
@@ -31328,7 +31485,34 @@
    "alt": "A Swiss editorial reel in black, white and a purple to orange gradient. Big type and slide mockups show the rules: a hook slide with a giant 7, one idea per slide, a 1:1 frame growing to 4:5, real proof chips, three slides with the same layout, HTML turning into PNG files, 20 dots for 20 slides, and a comment bubble. Ends on Save this.",
    "thumb": "assets/thumbs/reel-94.jpg",
    "duration": 36,
-   "style": "Swiss Editorial"
+   "style": "Swiss Editorial",
+   "due": "2026-12-03",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Which one are you trying first? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "My carousel workflow. Want the link? I'll DM it."
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. What should I break down next?"
+    }
+   ]
   },
   {
    "id": "reel-95",
@@ -31339,7 +31523,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/dd234ff5-6aaa-5a09-b7f5-ad787def7051/r95_youtube_with_claude.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/07adb50b-c2a6-543f-b350-f23009ba2caf/reel-95_cover.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/7327e322-4e57-5543-86f6-6e4092e72c47/reel-95_pin.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/7327e322-4e57-5543-86f6-6e4092e72c47/reel-95_pin.jpg?view=open",
+    "pack": "files/packs/reel-95.txt"
    },
    "status": {
     "instagram": "ready",
@@ -31392,7 +31577,38 @@
    "alt": "A kinetic text reel on a white dotted background. A transcript card turns into a list of titles, description, chapters and tags, a thumbnail mock gets three text ideas, a terminal runs Claude Code, an upload.py card shows videos().insert with publishAt, and the real YouTube Data API docs appear. Ends on a comment box typing TUBE.",
    "thumb": "assets/thumbs/reel-95.jpg",
    "duration": 33,
-   "style": "Kinetic Type"
+   "style": "Kinetic Type",
+   "due": "2026-12-04",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Comment TUBE and I'll send you the full prompts."
+    },
+    {
+     "label": "Reply: someone comments TUBE",
+     "text": "Sent! Check your DMs."
+    },
+    {
+     "label": "DM: TUBE freebie",
+     "text": "Here are the exact prompts:\n\n1. Transcript: \"Here is my video transcript. Give me 5 title options under 60 characters, a 150 word description, chapters with timestamps, and 10 tags.\"\n2. Thumbnail: \"Give me 3 thumbnail text ideas, 4 words or less each, for this video.\"\n3. Claude Code: \"Write upload.py using the YouTube Data API v3 (videos.insert). Read title, description and tags from meta.json, upload video.mp4 as private and set status.publishAt to the time I pass in.\"\n\nMore every week: shadabdoai.substack.com"
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. What should I break down next?"
+    }
+   ]
   },
   {
    "id": "reel-88",
@@ -31403,7 +31619,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/af67503e-a6d8-5da6-9f16-b5972556beef/r88_opencode_tab.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/798295af-e996-5546-97ce-164c54bf017d/reel-88_cover.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/cc50c806-f5c1-54ff-bc49-8c2b9d3381b3/reel-88_pin.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/cc50c806-f5c1-54ff-bc49-8c2b9d3381b3/reel-88_pin.jpg?view=open",
+    "pack": "files/packs/reel-88.txt"
    },
    "status": {
     "instagram": "ready",
@@ -31456,7 +31673,34 @@
    "alt": "A kinetic text reel on a white dotted background about OpenCode. The GitHub card and star count appear, install lines type out, a giant Tab key gets pressed, Build and Plan agent cards swap, real README screenshots slide in and the desktop app section ends on Save this.",
    "thumb": "assets/thumbs/reel-88.jpg",
    "duration": 38,
-   "style": "Kinetic Type"
+   "style": "Kinetic Type",
+   "due": "2026-12-04",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Which one are you trying first? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "github.com/anomalyco/opencode. Want the link? I'll DM it."
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. What should I break down next?"
+    }
+   ]
   },
   {
    "id": "reel-91",
@@ -31467,7 +31711,8 @@
    "files": {
     "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/e37547f4-7eae-5d29-aa2c-ad3cda03852d/r91_unsloth_free_finetune.mp4?view=open",
     "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/78975515-b084-5556-b487-4cfba214c760/reel-91_cover.jpg?view=open",
-    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/10c9997a-37bb-5d77-b2e6-78ece9f39b22/reel-91_pin.jpg?view=open"
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/10c9997a-37bb-5d77-b2e6-78ece9f39b22/reel-91_pin.jpg?view=open",
+    "pack": "files/packs/reel-91.txt"
    },
    "status": {
     "instagram": "ready",
@@ -31520,7 +31765,310 @@
    "alt": "A Swiss editorial reel in black, white and a purple to orange gradient. Huge type shows $0, 2x faster, minus 70% VRAM, 250+ notebooks with model tags, a Colab cell being run, 3 GB, and an export chain from your model to GGUF to Ollama and LM Studio. Ends on Save this.",
    "thumb": "assets/thumbs/reel-91.jpg",
    "duration": 33,
-   "style": "Swiss Editorial"
+   "style": "Swiss Editorial",
+   "due": "2026-12-05",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Which one are you trying first? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "docs.unsloth.ai. Want the link? I'll DM it."
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. What should I break down next?"
+    }
+   ]
+  },
+  {
+   "id": "reel-83",
+   "type": "reel",
+   "title": "83 The $589B Monday: the day DeepSeek shook Nvidia",
+   "made": "2026-11-24",
+   "note": "Paper Halftone: Puck voice, real Yahoo Finance slips. Source: finance.yahoo.com (Jan 27, 2025). DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/904d4c37-0c93-5aec-a1c2-65cf7d29b9a3/r83_deepseek_day.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/e4f2b8e8-71c5-5bfb-9d89-23f9130023fa/reel-83_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/6acc8780-5b1f-5146-a5fe-ba65c2c748b9/reel-83_pin.jpg?view=open",
+    "pack": "files/packs/reel-83.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "January 27, 2025: the day a free model from China wiped $589 billion off Nvidia.\n⠀\nDeepSeek released R1, a free reasoning model, on January 20. Within a week its assistant passed ChatGPT on the App Store. It said one of its models cost $5.6 million to train. On January 27 Nvidia fell 17% and lost $589 billion, the biggest single-day drop in US stock market history.\n⠀\nSave this for later and send it to the friend who needs it.\n⠀\nSource: finance.yahoo.com (Jan 27, 2025)\n⠀\n#deepseek #nvidia #openmodels #aihistory #ai"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "The $589B Monday: the day DeepSeek shook Nvidia #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "January 27, 2025: the day a free model from China wiped $589 billion off Nvidia. DeepSeek released R1, a free reasoning model, on January 20. Within a week its assistant passed ChatGPT on the App Store. It said one of its models cost $5.6 million to train. On January 27 Nvidia fell 17% and lost $589 billion, the biggest single-day drop in US stock market history.\n\nSource: finance.yahoo.com (Jan 27, 2025)\n\n#deepseek #nvidia #openmodels"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "January 27, 2025: the day a free model from China wiped $589 billion off Nvidia. Save this for later and send it to the friend who needs it. #deepseek #nvidia #openmodels #aihistory #ai"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "January 27, 2025: the day a free model from China wiped $589 billion off Nvidia.\n\nDeepSeek released R1, a free reasoning model, on January 20. Within a week its assistant passed ChatGPT on the App Store. It said one of its models cost $5.6 million to train. On January 27 Nvidia fell 17% and lost $589 billion, the biggest single-day drop in US stock market history.\n\nSave this for later and send it to the friend who needs it."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "The $589B Monday: the day DeepSeek shook Nvidia"
+     },
+     {
+      "label": "Description",
+      "text": "January 27, 2025: the day a free model from China wiped $589 billion off Nvidia. DeepSeek released R1, a free reasoning model, on January 20. Within a week its assistant passed ChatGPT on the App Store. It said one of its models cost $5.6 million to train. On January 27 Nvidia fell 17% and lost $589 billion, the biggest single-day drop in US stock market history."
+     }
+    ]
+   },
+   "alt": "A paper halftone documentary reel. A halftone DeepSeek whale card, real Yahoo Finance slips with highlighted lines, an App Store rank swap, a $5.6M counter, a dark radar room asking who needs chips, a falling NVDA ticker at minus 17%, a giant $589B counter and the record-loss chart, ending on a network of every card.",
+   "thumb": "assets/thumbs/reel-83.jpg",
+   "duration": 45,
+   "style": "Paper Halftone",
+   "due": "2026-12-05",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Which one are you trying first? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "finance.yahoo.com (Jan 27, 2025). Want the link? I'll DM it."
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. What should I break down next?"
+    }
+   ]
+  },
+  {
+   "id": "reel-84",
+   "type": "reel",
+   "title": "84 Context engineering: prompting has a new name",
+   "made": "2026-11-24",
+   "note": "Swiss Editorial: Puck voice, Tobi Lutke + Karpathy cutouts. Source: the-decoder.com. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/c7a91fa4-1443-580f-b5a4-0f5b12a48c9e/r84_context_engineering.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/a548b384-1998-57e5-8dcf-39916b3e3904/reel-84_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/f413c05f-0cf6-510d-9dba-95a528f2bb11/reel-84_pin.jpg?view=open",
+    "pack": "files/packs/reel-84.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Prompt engineering has a new name: context engineering.\n⠀\nShopify CEO Tobi Lütke said he prefers the term, defining it as the art of providing all the context for the task to be plausibly solvable by the LLM. Andrej Karpathy gave it a +1. Context is everything around your prompt: task descriptions, examples, retrieved docs, tools, state and history. Too little and the model guesses; too much and costs go up while performance comes down.\n⠀\nSave this for later and send it to the friend who needs it.\n⠀\nSource: the-decoder.com\n⠀\n#contextengineering #promptengineering #llm #aitips #karpathy"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Context engineering: prompting has a new name #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Prompt engineering has a new name: context engineering. Shopify CEO Tobi Lütke said he prefers the term, defining it as the art of providing all the context for the task to be plausibly solvable by the LLM. Andrej Karpathy gave it a +1. Context is everything around your prompt: task descriptions, examples, retrieved docs, tools, state and history. Too little and the model guesses; too much and costs go up while performance comes down.\n\nSource: the-decoder.com\n\n#contextengineering #promptengineering #llm"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Prompt engineering has a new name: context engineering. Save this for later and send it to the friend who needs it. #contextengineering #promptengineering #llm #aitips #karpathy"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Prompt engineering has a new name: context engineering.\n\nShopify CEO Tobi Lütke said he prefers the term, defining it as the art of providing all the context for the task to be plausibly solvable by the LLM. Andrej Karpathy gave it a +1. Context is everything around your prompt: task descriptions, examples, retrieved docs, tools, state and history. Too little and the model guesses; too much and costs go up while performance comes down.\n\nSave this for later and send it to the friend who needs it."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Context engineering: prompting has a new name"
+     },
+     {
+      "label": "Description",
+      "text": "Prompt engineering has a new name: context engineering. Shopify CEO Tobi Lütke said he prefers the term, defining it as the art of providing all the context for the task to be plausibly solvable by the LLM. Andrej Karpathy gave it a +1. Context is everything around your prompt: task descriptions, examples, retrieved docs, tools, state and history. Too li"
+     }
+    ]
+   },
+   "alt": "A Swiss editorial reel in black, white and a purple to orange gradient with cutouts of Tobi Lütke and Andrej Karpathy. A dictionary entry defines context engineering, a prompt chip gets wrapped in context frames, a numbered list fills a context window bar, a slider swings from too little to too much, and real article quotes slide in. Ends on Save this.",
+   "thumb": "assets/thumbs/reel-84.jpg",
+   "duration": 41,
+   "style": "Swiss Editorial",
+   "due": "2026-12-06",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Which one are you trying first? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "the-decoder.com. Want the link? I'll DM it."
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. What should I break down next?"
+    }
+   ]
+  },
+  {
+   "id": "reel-85",
+   "type": "reel",
+   "title": "85 Ollama vs LM Studio: 5 rounds, run AI on your laptop",
+   "made": "2026-11-24",
+   "note": "Fight Card: Puck voice (flash-lite), 5 rounds. Source: ollama.com, lmstudio.ai. DM PACK attached.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/8597e542-8519-5285-8c82-44e2dff97362/r85_ollama_vs_lmstudio.mp4?view=open",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/2fe0f5bc-62de-5573-ac23-041306d5ec70/reel-85_cover.jpg?view=open",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/cc85ad73-474d-524d-bb2f-9e6d2c34e556/reel-85_pin.jpg?view=open",
+    "pack": "files/packs/reel-85.txt"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Ollama vs LM Studio: two free apps that run AI on your own computer.\n⠀\nPrice: tie, both free (LM Studio free at work since July 2025). License: Ollama is MIT, LM Studio app is closed source. Ease: LM Studio for beginners. Mac speed: LM Studio runs MLX and GGUF. Coding agents: ollama launch plugs into Codex or OpenCode. Result: 2-2 and a tie.\n⠀\nSave this for later and send it to the friend who needs it.\n⠀\nSource: ollama.com, lmstudio.ai\n⠀\n#ollama #lmstudio #localai #opensourceai #llm"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "Ollama vs LM Studio: 5 rounds, run AI on your laptop #shorts"
+     },
+     {
+      "label": "Description",
+      "text": "Ollama vs LM Studio: two free apps that run AI on your own computer. Price: tie, both free (LM Studio free at work since July 2025). License: Ollama is MIT, LM Studio app is closed source. Ease: LM Studio for beginners. Mac speed: LM Studio runs MLX and GGUF. Coding agents: ollama launch plugs into Codex or OpenCode. Result: 2-2 and a tie.\n\nSource: ollama.com, lmstudio.ai\n\n#ollama #lmstudio #localai"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Ollama vs LM Studio: two free apps that run AI on your own computer. Save this for later and send it to the friend who needs it. #ollama #lmstudio #localai #opensourceai #llm"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Ollama vs LM Studio: two free apps that run AI on your own computer.\n\nPrice: tie, both free (LM Studio free at work since July 2025). License: Ollama is MIT, LM Studio app is closed source. Ease: LM Studio for beginners. Mac speed: LM Studio runs MLX and GGUF. Coding agents: ollama launch plugs into Codex or OpenCode. Result: 2-2 and a tie.\n\nSave this for later and send it to the friend who needs it."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "Ollama vs LM Studio: 5 rounds, run AI on your laptop"
+     },
+     {
+      "label": "Description",
+      "text": "Ollama vs LM Studio: two free apps that run AI on your own computer. Price: tie, both free (LM Studio free at work since July 2025). License: Ollama is MIT, LM Studio app is closed source. Ease: LM Studio for beginners. Mac speed: LM Studio runs MLX and GGUF. Coding agents: ollama launch plugs into Codex or OpenCode. Result: 2-2 and a tie."
+     }
+    ]
+   },
+   "alt": "A fight card reel on a white dot grid. Ollama and LM Studio logos face off, then a scoreboard tracks 5 rounds: price tags, license rows, a model search card against a terminal, MLX and GGUF chips, and ollama launch commands. Ends 2-2 with verdict cards.",
+   "thumb": "assets/thumbs/reel-85.jpg",
+   "duration": 53,
+   "style": "Fight Card",
+   "due": "2026-12-06",
+   "pack": [
+    {
+     "label": "How to run this pack",
+     "text": "1. Pin the comment below right after posting.\n2. Answer every comment in the first hour, use the matching reply below and add one personal word.\n3. Heart every comment, even the ones you don't reply to."
+    },
+    {
+     "label": "Pinned comment",
+     "text": "Which one are you trying first? Source is in the caption."
+    },
+    {
+     "label": "Reply: \"source?\"",
+     "text": "ollama.com, lmstudio.ai. Want the link? I'll DM it."
+    },
+    {
+     "label": "Reply: \"wow / didn't know this\"",
+     "text": "Right? Most people never find this one. Who would you send it to?"
+    },
+    {
+     "label": "Reply: someone disagrees",
+     "text": "Fair point, thanks for adding it. Happy to be corrected if something changed."
+    },
+    {
+     "label": "Reply: \"make more like this\"",
+     "text": "On it. What should I break down next?"
+    }
+   ]
   }
  ],
  "labels": {

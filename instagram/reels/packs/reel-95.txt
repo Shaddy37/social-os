@@ -1,0 +1,31 @@
+REEL-95 · 95 How to automate your YouTube with Claude (Comment TUBE)
+============================================================
+
+## How to run this pack  (202 chars)
+1. Pin the comment below right after posting.
+2. Answer every comment in the first hour, use the matching reply below and add one personal word.
+3. Heart every comment, even the ones you don't reply to.
+
+## Pinned comment  (48 chars)
+Comment TUBE and I'll send you the full prompts.
+
+## Reply: someone comments TUBE  (21 chars)
+Sent! Check your DMs.
+
+## DM: TUBE freebie  (516 chars)
+Here are the exact prompts:
+
+1. Transcript: "Here is my video transcript. Give me 5 title options under 60 characters, a 150 word description, chapters with timestamps, and 10 tags."
+2. Thumbnail: "Give me 3 thumbnail text ideas, 4 words or less each, for this video."
+3. Claude Code: "Write upload.py using the YouTube Data API v3 (videos.insert). Read title, description and tags from meta.json, upload video.mp4 as private and set status.publishAt to the time I pass in."
+
+More every week: shadabdoai.substack.com
+
+## Reply: "wow / didn't know this"  (65 chars)
+Right? Most people never find this one. Who would you send it to?
+
+## Reply: someone disagrees  (77 chars)
+Fair point, thanks for adding it. Happy to be corrected if something changed.
+
+## Reply: "make more like this"  (37 chars)
+On it. What should I break down next?
