@@ -146,3 +146,18 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-12-08 | meme-search-2020-2026 | meme (viral) | humor | googling at a desk in 2020, relaxing on a sofa with sunglasses while ChatGPT-head searches with a butler towel |
 | 2026-12-08 | meme-hf-delivery | meme (viral) | humor | sitting with a few parcels too many open models, Hugging Face-head delivery truck dumps a mountain of parcels |
 | 2026-12-08 | meme-glue-pizza | meme (viral) | humor | asking how to keep cheese on pizza, Gemini-head chef squeezing white glue on pizza chef kiss |
+| 2026-12-09 | meme-few-comments | meme (viral) | humor | one sticky note add a few comments, Claude covers the whole room cat and my face in sticky notes |
+| 2026-12-09 | meme-chat-vs-code | meme (viral) | humor | Claude in full safety gear refusing a tiny puddle, Claude Code jumping a motorcycle over a canyon of fire |
+| 2026-12-09 | meme-thinking-yes | meme (viral) | humor | ChatGPT posed like The Thinker while I grow a beard waiting, then hands me one tiny card |
+| 2026-12-10 | meme-want-me-to-also | meme (viral) | humor | done asking for the check, ChatGPT waiter blocking the door with ten trays of extras |
+| 2026-12-10 | meme-google-graveyard | meme (viral) | humor | building a house on a new Google platform Gemini hands keys, then Gemini gravedigger patting a fresh grave in a cemetery |
+| 2026-12-10 | meme-edit-my-shirt | meme (viral) | humor | photo given to Gemini artist pointing at the shirt, painting returned with new face cowboy hat horse desert banana |
+| 2026-12-11 | meme-issues-vs-pr | meme (viral) | humor | angry crowd with megaphones at the octocat maintainer window, one person brings pizza and a toolbox maintainer cries with joy |
+| 2026-12-11 | meme-linux-dinner | meme (viral) | humor | normal dinner party quiet Tux-head guest, then Tux-head standing on the table giving a speech holding a USB stick |
+| 2026-12-11 | meme-error-hot-potato | meme (viral) | humor | tossing a crumpled error to Claude without looking, old bearded men in a field still tossing it back and forth |
+| 2026-12-12 | meme-interview-banana | meme (viral) | humor | interviewer pointing at an empty whiteboard, developer whispering into a banana like a phone behind the board |
+| 2026-12-12 | meme-basics-later | meme (viral) | humor | waving away beginner books while Claude codes, old man in rocking chair still dictating to Claude books in cobwebs |
+| 2026-12-12 | meme-chat-history | meme (viral) | humor | remembering a perfect answer light bulb, then an endless library of identical blank books with me on a ladder and a flashlight |
+| 2026-12-13 | meme-agent-flights | meme (viral) | humor | relaxing on the sofa telling the agent, then at the airport buried in suitcases holding many boarding passes while the agent hands more |
+| 2026-12-13 | meme-four-hours-30-seconds | meme (viral) | humor | exhausted at night 4 hours on a bug, Claude presses one key and walks away whistling while I lie on the floor |
+| 2026-12-13 | meme-keynote-features | meme (viral) | humor | excited in the keynote audience with a notebook, then everyone asleep while Gemini still presents on a mountain of slides |
