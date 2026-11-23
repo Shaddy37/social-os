@@ -1,0 +1,31 @@
+Here is your Git undo cheat sheet.
+
+UNDO CHANGES (before commit)
+git restore <file>  throw away changes in a file
+git restore --staged <file>  unstage, keep changes
+git stash  park changes
+git stash pop  bring them back
+git clean -n  preview untracked files to delete (-f to delete)
+
+FIX COMMITS
+git commit --amend  fix the last commit
+git reset --soft HEAD~1  undo last commit, keep work
+git revert <sha>  safely undo a pushed commit
+git reset --hard HEAD~1  delete last commit AND its work (careful)
+git cherry-pick <sha>  copy one commit here
+
+FIND THINGS
+git log --oneline  short history
+git diff  unstaged changes
+git blame <file>  who changed each line
+git reflog  find lost commits
+git bisect start  find the commit that broke it
+
+BRANCHES
+git switch -c <name>  new branch
+git branch -d <name>  delete merged branch
+git push -u origin <name>  first push of a branch
+git fetch --prune  forget deleted remote branches
+git pull --rebase  update without a merge commit
+
+Rule: run git status before anything scary.
