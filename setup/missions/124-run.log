@@ -1,0 +1,53 @@
+MISSION 124 RUN (fb6), 2026-11-23 18:53 UTC
+bundle url found: yes
+zip 2287849 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2026-12-04-vsfact-dev-trust-gap (facebook_group) 4 caption blocks
+ADDED fbg-2026-12-04-take-reading-code-skill (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-05-vsfact-google-30-vs-10 (facebook_group) 4 caption blocks
+ADDED fbg-2026-12-05-take-users-dont-care-model (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-06-fact-typescript-number-one (facebook_group) 4 caption blocks
+ADDED fbg-2026-12-06-take-vibe-prototype-production (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-07-fact-curl-twenty-billion (facebook_group) 4 caption blocks
+ADDED fbg-2026-12-07-take-open-source-weekends (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-08-fact-knight-capital (facebook_group) 4 caption blocks
+ADDED fbg-2026-12-08-take-benchmarks-dont-ship (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-09-fact-left-pad-eleven-lines (facebook_group) 4 caption blocks
+ADDED fbg-2026-12-09-take-distribution-kills (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-10-fact-ai-xss-86 (facebook_group) 4 caption blocks
+ADDED fbg-2026-12-10-take-read-code-not-dead (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-11-fact-mars-orbiter-units (facebook_group) 4 caption blocks
+ADDED fbg-2026-12-11-take-explaining-clearly (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-12-vsfact-apollo-4kb (facebook_group) 4 caption blocks
+ADDED fbg-2026-12-12-take-four-subscriptions (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-13-fact-linux-top500 (facebook_group) 4 caption blocks
+ADDED fbg-2026-12-13-take-local-models-control (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-14-fact-crowdstrike-8-5m (facebook_group) 4 caption blocks
+ADDED fbg-2026-12-14-take-free-tier-decides (facebook_group) 3 caption blocks
+board pieces now 396
+FINAL fbg-2026-12-04-vsfact-dev-trust-gap | due 2026-12-04 | tabs facebook_group | blocks 4 | empty none | missing none
+FINAL fbg-2026-12-04-take-reading-code-skill | due 2026-12-04 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-05-vsfact-google-30-vs-10 | due 2026-12-05 | tabs facebook_group | blocks 4 | empty none | missing none
+FINAL fbg-2026-12-05-take-users-dont-care-model | due 2026-12-05 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-06-fact-typescript-number-one | due 2026-12-06 | tabs facebook_group | blocks 4 | empty none | missing none
+FINAL fbg-2026-12-06-take-vibe-prototype-production | due 2026-12-06 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-07-fact-curl-twenty-billion | due 2026-12-07 | tabs facebook_group | blocks 4 | empty none | missing none
+FINAL fbg-2026-12-07-take-open-source-weekends | due 2026-12-07 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-08-fact-knight-capital | due 2026-12-08 | tabs facebook_group | blocks 4 | empty none | missing none
+FINAL fbg-2026-12-08-take-benchmarks-dont-ship | due 2026-12-08 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-09-fact-left-pad-eleven-lines | due 2026-12-09 | tabs facebook_group | blocks 4 | empty none | missing none
+FINAL fbg-2026-12-09-take-distribution-kills | due 2026-12-09 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-10-fact-ai-xss-86 | due 2026-12-10 | tabs facebook_group | blocks 4 | empty none | missing none
+FINAL fbg-2026-12-10-take-read-code-not-dead | due 2026-12-10 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-11-fact-mars-orbiter-units | due 2026-12-11 | tabs facebook_group | blocks 4 | empty none | missing none
+FINAL fbg-2026-12-11-take-explaining-clearly | due 2026-12-11 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-12-vsfact-apollo-4kb | due 2026-12-12 | tabs facebook_group | blocks 4 | empty none | missing none
+FINAL fbg-2026-12-12-take-four-subscriptions | due 2026-12-12 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-13-fact-linux-top500 | due 2026-12-13 | tabs facebook_group | blocks 4 | empty none | missing none
+FINAL fbg-2026-12-13-take-local-models-control | due 2026-12-13 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-14-fact-crowdstrike-8-5m | due 2026-12-14 | tabs facebook_group | blocks 4 | empty none | missing none
+FINAL fbg-2026-12-14-take-free-tier-decides | due 2026-12-14 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 22 | memes 22 | problems 0
+COMMITTED
