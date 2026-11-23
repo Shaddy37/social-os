@@ -1,8 +1,6 @@
 {"pages": [
- {"name": "hf-docs", "url": "https://huggingface.co/docs/hub/index", "needles": [["hf_count", "It hosts over 3M models"], ["hf_langs", "more than 8k languages"]]},
- {"name": "hf-pricing", "url": "https://huggingface.co/pricing", "needles": [["hf_gpu", "On-demand GPU hardware"]]},
- {"name": "llama-commit", "url": "https://github.com/ggml-org/llama.cpp/commit/26c084662903ddaca19bef982831bfb0856e8257", "needles": [["lc_commit", "Initial release"]]},
- {"name": "llama-readme-old", "url": "https://github.com/ggerganov/llama.cpp/blob/dc271c52ed65e7c8dfcbaaf84dabb1f788e4f3d0/README.md", "needles": [["lc_goal", "The main goal of"], ["lc_evening", "hacked in an evening"]]},
- {"name": "ars-llama", "url": "https://arstechnica.com/information-technology/2023/03/you-can-now-run-a-gpt-3-level-ai-model-on-your-laptop-phone-and-raspberry-pi/", "needles": [["lc_ars", "created a tool called"], ["lc_pi", "Raspberry Pi 4"]]},
- {"name": "opencode-gh", "url": "https://github.com/anomalyco/opencode", "needles": [["oc_agents", "two built-in agents"], ["oc_install", "curl -fsSL"], ["oc_desktop", "also available as a desktop application"]]}
+ {"name": "gps-home", "url": "https://gopickstack.com", "needles": []},
+ {"name": "yt-insert", "url": "https://developers.google.com/youtube/v3/docs/videos/insert", "needles": [["yt_insert", "Uploads a video to YouTube"]]},
+ {"name": "yt-resource", "url": "https://developers.google.com/youtube/v3/docs/videos", "needles": [["yt_publishat", "status.publishAt"]]},
+ {"name": "tanstack-start", "url": "https://tanstack.com/start/latest", "needles": []}
 ]}
