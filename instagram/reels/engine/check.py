@@ -97,7 +97,7 @@ def selftest():
         bad = os.path.join(tmp, 'bad.txt')
         open(bad, 'w', encoding='utf-8').write('x' * 130 + '\n\n#a #b #c #d #e #f \u2014 leverage\n')
         v = os.path.join(tmp, 'v.mp4')
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-i', 'color=c=white:s=1080x1350:r=25:d=3', v], check=True)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-i', 'color=c=white:s=1080x1350:r=25:d=3', '-c:v', 'libx264', '-preset', 'ultrafast', '-tune', 'stillimage', v], check=True)
         bad_ok = not run(v, bad, 'vo')
 
         bad_src = os.path.join(tmp, 'bad_src')
@@ -120,7 +120,7 @@ def selftest():
             'ffmpeg', '-y', '-loglevel', 'error',
             '-f', 'lavfi', '-i', 'color=c=white:s=1080x1920:r=30:d=39.2',
             '-f', 'lavfi', '-i', 'sine=frequency=440:duration=39.2',
-            '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p',
+            '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-c:v', 'libx264', '-preset', 'ultrafast', '-tune', 'stillimage', '-g', '300', '-pix_fmt', 'yuv420p',
             '-c:a', 'aac', '-shortest', gv
         ], check=True)
         good_ok = run(gv, good_cap, 'vo', source_dir=good_src)

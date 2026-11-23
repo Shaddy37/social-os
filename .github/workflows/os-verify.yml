@@ -14,7 +14,7 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -24,11 +24,12 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install Python verification deps (Pillow, pypdf) and check ffmpeg
+        env:
+          DEBIAN_FRONTEND: noninteractive
         run: |
-          python3 -m pip install --upgrade pip
-          python3 -m pip install pillow pypdf
+          python3 -m pip install --quiet pillow pypdf
           if ! command -v ffmpeg >/dev/null 2>&1; then
-            sudo apt-get update && sudo apt-get install -y ffmpeg
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           fi
           ffmpeg -version | head -n 1
           ffprobe -version | head -n 1
