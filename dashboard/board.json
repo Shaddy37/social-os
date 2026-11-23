@@ -8825,13 +8825,15 @@
    ],
    "thumb": "assets/thumbs/ig-2026-11-21-carousel-20-mcps.png",
    "status": {
-    "instagram": "ready",
+    "instagram": "posted",
     "tiktok": "ready",
     "pinterest": "ready",
     "linkedin": "ready",
     "x": "ready"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-21T13:33"
+   },
    "copy": {
     "instagram": [
      {
@@ -9105,9 +9107,11 @@
     "main": "files/2026-11-21/fb-nine-oh-four.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-21T13:26"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -9125,7 +9129,8 @@
     ]
    },
    "alt": "Two-panel ink comic on white. Top, captioned 9:00 AM: I'll write this one myself. Gotta stay sharp: a developer proudly cracks his knuckles at his laptop, eyes closed, sparkles around him. Bottom, captioned 9:04 AM: just fix it, with the Claude logo: the same developer hunches behind the laptop, side-eyeing guiltily with a sweat drop, quietly typing.",
-   "thumb": "assets/thumbs/fb-2026-11-21-nine-oh-four.png"
+   "thumb": "assets/thumbs/fb-2026-11-21-nine-oh-four.png",
+   "skipped": {}
   },
   {
    "id": "fb-2026-11-21-prompts-hour-3",
@@ -9729,13 +9734,17 @@
     "repost": "files/2026-11-21/li-ai-roadmap-repost.jpg"
    },
    "status": {
-    "linkedin": "ready",
+    "linkedin": "posted",
     "facebook": "ready",
-    "substack": "ready",
-    "x": "ready",
+    "substack": "posted",
+    "x": "posted",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-11-21T13:30",
+    "substack": "2026-11-21T13:31",
+    "x": "2026-11-21T13:32"
+   },
    "copy": {
     "linkedin": [
      {
@@ -9804,7 +9813,8 @@
     "substack_note": "assets/thumbs/note-image.jpg"
    },
    "due": "2026-11-21",
-   "x_slot": "19:00"
+   "x_slot": "19:00",
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-23-carousel-20-free-launch-tools",
