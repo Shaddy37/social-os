@@ -12,7 +12,10 @@ My Charlie OS repo has the PAID versions, several times longer (post-writer: 27 
 
 Paid skills to prefer: post-writer, hook-generator, post-formatter, post-scorer, post-strategist, linkedin-idea-validator, trend-fit,
 last30days, niche-research, content-matrix, voice-builder, voiceprint, spoken-voice, remove-ai-slop, anti-slop, linkedin-eval,
-linkedin-score, publish-check, profile-optimizer, infographic-lean, animated-graphic, infographic-to-carousel, cover-system.
+linkedin-score, publish-check, profile-optimizer, infographic-lean, animated-graphic, infographic-to-carousel, cover-system,
+and from v1.5.12: challenge (30-day posting challenge), world (object-scene infographics), close (end a session and save what it
+taught), plus the shape commands in `.claude/commands/` (/venn, /tierlist, /funnel, /oldnew, /quadrant, /wheel, /meme, /compare ...).
+His updater is now `aios-update` (/update in Claude Code). Version in use: `design/charlie/SYNCED.json`.
 
 ## When his skill and my rules disagree, MY rules win
 
