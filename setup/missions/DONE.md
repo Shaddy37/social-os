@@ -164,3 +164,4 @@ rv84 · 2026-11-23 · VO + shots r92-r95
 124 · 2026-11-23 · FB fact + contrarian cards: 22, Dec 4 to 14
 125 · 2026-11-23 · FB viral memes: 15, Dec 4 to 8 (5 a day); 22 fact/contrarian cards parked as optional backup
 126 · 2026-11-23 · FB viral memes: 15, Dec 9 to 13 (5 a day), 5 on X
+127 · 2026-11-23 · FB mixed-format memes: 18, Dec 14 to 17, 4 on X
