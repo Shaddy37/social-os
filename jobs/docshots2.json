@@ -1,6 +1,8 @@
 {"pages": [
- {"name": "yahoo-nvda", "url": "https://finance.yahoo.com/news/nvidia-stock-plummets-loses-record-589-billion-as-deepseek-prompts-questions-over-ai-spending-135105824.html", "needles": [["ds_record", "largest single-day loss in stock market history"], ["ds_cost", "cost just $5.6 million to train"], ["ds_excellent", "an excellent AI advancement"]]},
- {"name": "reuters-ds", "url": "https://www.reuters.com/technology/chinas-deepseek-sets-off-ai-market-rout-2025-01-27/", "needles": [["ds_appstore", "overtaken U.S. rival ChatGPT in downloads"]]},
- {"name": "decoder-ce", "url": "https://the-decoder.com/shopify-ceo-and-ex-openai-researcher-agree-that-context-engineering-beats-prompt-engineering/", "needles": [["ce_core", "Lütke calls it a"], ["ce_toomuch", "Too little or of the wrong form"]]},
- {"name": "lmstudio-free", "url": "https://lmstudio.ai/blog/free-for-work", "needles": [["lm_free", "Starting today, LM Studio is free to use both at home and at work"]]}
+ {"name": "hf-docs", "url": "https://huggingface.co/docs/hub/index", "needles": [["hf_count", "It hosts over 3M models"], ["hf_langs", "more than 8k languages"]]},
+ {"name": "hf-pricing", "url": "https://huggingface.co/pricing", "needles": [["hf_gpu", "On-demand GPU hardware"]]},
+ {"name": "llama-commit", "url": "https://github.com/ggml-org/llama.cpp/commit/26c084662903ddaca19bef982831bfb0856e8257", "needles": [["lc_commit", "Initial release"]]},
+ {"name": "llama-readme-old", "url": "https://github.com/ggerganov/llama.cpp/blob/dc271c52ed65e7c8dfcbaaf84dabb1f788e4f3d0/README.md", "needles": [["lc_goal", "The main goal of"], ["lc_evening", "hacked in an evening"]]},
+ {"name": "ars-llama", "url": "https://arstechnica.com/information-technology/2023/03/you-can-now-run-a-gpt-3-level-ai-model-on-your-laptop-phone-and-raspberry-pi/", "needles": [["lc_ars", "created a tool called"], ["lc_pi", "Raspberry Pi 4"]]},
+ {"name": "opencode-gh", "url": "https://github.com/anomalyco/opencode", "needles": [["oc_agents", "two built-in agents"], ["oc_install", "curl -fsSL"], ["oc_desktop", "also available as a desktop application"]]}
 ]}
