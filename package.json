@@ -8,6 +8,7 @@
     "setup": "npm install && npx playwright install chromium && node scripts/doctor.mjs",
     "doctor": "node scripts/doctor.mjs",
     "today": "node scripts/today.mjs",
+    "li:today": "node scripts/li-today.mjs",
     "trends": "node scripts/trends.mjs",
     "new": "node scripts/new-post.mjs",
     "render": "node scripts/render.mjs",
