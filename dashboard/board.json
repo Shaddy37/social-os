@@ -20586,6 +20586,496 @@
     "gives": "All 20 commands on one page, What each one is safe for, The 3 to learn first",
     "file": "instagram/carousels/2027-01-12-git-undo/GIT.txt"
    }
+  },
+  {
+   "id": "fbg-2026-11-24-meme-done-blank-page",
+   "type": "facebook",
+   "title": "Meme: the agent says Done, the app is a blank page",
+   "made": "2026-11-24",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-24/fbg-meme-done-blank-page.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "The agent: \"Done! Your app is ready to ship\" ✅\nThe app: 👇\n⠀\nHow many times this week?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Every. Single. Time.\n⠀\nWhat's the worst \"Done!\" an agent gave you?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Me trusting \"All 12 tasks complete\" one more time.\n⠀\nDo you still believe it? Yes or no"
+     }
+    ]
+   },
+   "alt": "Two-panel meme. Top: The agent, a chat bubble with a green check: Done! All 12 tasks complete. Your app is ready to ship. Bottom: The app, a browser at localhost:3000 showing only Cannot GET /.",
+   "thumb": "assets/thumbs/fbg-2026-11-24-meme-done-blank-page.png",
+   "due": "2026-11-24"
+  },
+  {
+   "id": "fbg-2026-11-24-meme-six-ai-tabs",
+   "type": "facebook",
+   "title": "Meme: asking one AI, then getting six second opinions",
+   "made": "2026-11-24",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-24/fbg-meme-six-ai-tabs.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: asks AI one question\nAlso me: opens 5 more AIs to check the answer 😅\n⠀\nHow many do you check?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "One question. Six tabs. Zero trust.\n⠀\nWhich AI is your final judge?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "When the answer sounds too confident.\n⠀\nHow many AIs do you ask? Drop a number"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: Me asking AI one question, a calm developer typing on one laptop. Bottom: Me getting a second opinion, the same developer spinning in a chair between six laptops with chat windows.",
+   "thumb": "assets/thumbs/fbg-2026-11-24-meme-six-ai-tabs.png",
+   "due": "2026-11-24"
+  },
+  {
+   "id": "fbg-2026-11-25-meme-context-ran-out",
+   "type": "facebook",
+   "title": "Meme: Claude finds the bug, then the chat hits its limit",
+   "made": "2026-11-25",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-25/fbg-meme-context-ran-out.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "3 hours of debugging.\nOne sentence from the answer. 💀\n⠀\nHas this happened to you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "So close. So, so close.\n⠀\nWhat do you do first: new chat or scream?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The bug is on line 214, in the function that...\n⠀\nFinish the sentence 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel meme. Top: Claude after 3 hours of debugging, a chat bubble: I found the bug. It is on line 214, in the function that. Bottom: Also Claude, a grey notice: This conversation has reached its maximum length. Start a new chat to continue.",
+   "thumb": "assets/thumbs/fbg-2026-11-25-meme-context-ran-out.png",
+   "due": "2026-11-25"
+  },
+  {
+   "id": "fbg-2026-11-25-meme-thank-you-ai",
+   "type": "facebook",
+   "title": "Meme: saying thank you to AI, then 2035",
+   "made": "2026-11-25",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-25/fbg-meme-thank-you-ai.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "I say thank you to every AI.\nJust in case. 🤖\n⠀\nDo you say please and thank you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "It costs nothing. It might save me later.\n⠀\nPolite to AI: yes or no?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Be nice to your chatbot.\n⠀\nWho else does this? 🙋"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: Me ending every prompt with thank you so much, a developer with hands pressed together smiling at a laptop. Bottom: Me in 2035, a giant friendly robot patting the developer on the head while other people run away.",
+   "thumb": "assets/thumbs/fbg-2026-11-25-meme-thank-you-ai.png",
+   "due": "2026-11-25"
+  },
+  {
+   "id": "fbg-2026-11-26-meme-lgtm-80-files",
+   "type": "facebook",
+   "title": "Meme: 3-line PR gets 14 comments, 80-file PR gets LGTM",
+   "made": "2026-11-26",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-26/fbg-meme-lgtm-80-files.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Code review in one picture 👀\n⠀\nWhich side are you on today?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "3 lines: a debate.\n80 lines: vibes.\n⠀\nBe honest: when did you last read a big PR fully?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Every team, everywhere.\n⠀\nSmall PR or big PR: which gets you more comments?"
+     }
+    ]
+   },
+   "alt": "Two-panel meme. Top: PR with 3 changed lines, three review comments: nit rename this, why not a const, can we discuss this on a call, 14 comments. Bottom: PR with 80 changed files, one comment: LGTM, ship it.",
+   "thumb": "assets/thumbs/fbg-2026-11-26-meme-lgtm-80-files.png",
+   "due": "2026-11-26"
+  },
+  {
+   "id": "fbg-2026-11-26-meme-worked-first-try",
+   "type": "facebook",
+   "title": "Meme: the AI fix works on the first try, suspicion follows",
+   "made": "2026-11-26",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-26/fbg-meme-worked-first-try.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "It worked on the first try.\nNow I'm scared. 🔍\n⠀\nWhat do you check first?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "No errors. No warnings. No trust.\n⠀\nRelatable? 1 to 10"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Nothing works first try. So what did it break?\n⠀\nTag the friend who does this 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: When the fix works on the first try, a developer squinting suspiciously at a laptop. Bottom: Okay, what else did you change, the developer holding the laptop overhead and checking underneath with a magnifying glass.",
+   "thumb": "assets/thumbs/fbg-2026-11-26-meme-worked-first-try.png",
+   "due": "2026-11-26"
+  },
+  {
+   "id": "fbg-2026-11-27-meme-who-gets-the-call",
+   "type": "facebook",
+   "title": "Meme: AI wrote it, AI reviewed it, AI wrote the commit, I get the call",
+   "made": "2026-11-27",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-27/fbg-meme-who-gets-the-call.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Modern software development 😅\n⠀\nWho gets the call on your team?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Three AIs. One human. Guess who's on call.\n⠀\nSound familiar?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The AI did everything. Except take the blame.\n⠀\nAgree or disagree?"
+     }
+    ]
+   },
+   "alt": "Meme titled Modern software development, four rows: Who wrote the code, Codex logo. Who reviewed it, Claude logo. Who wrote the commit message, OpenAI logo. Who gets the call when it breaks, me.",
+   "thumb": "assets/thumbs/fbg-2026-11-27-meme-who-gets-the-call.png",
+   "due": "2026-11-27"
+  },
+  {
+   "id": "fbg-2026-11-27-meme-explain-to-family",
+   "type": "facebook",
+   "title": "Meme: explaining my job to family with a napkin diagram",
+   "made": "2026-11-27",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-27/fbg-meme-explain-to-family.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Family: so what do you actually do?\nMe: 👇\n⠀\nHow do you explain your job?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "They nodded. They did not understand.\n⠀\nExplain your job in 5 words 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Every family dinner, every year.\n⠀\nHas your family figured out your job yet? Yes or no"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: Family asking so what do you actually do, a relative leans in at dinner. Bottom: the developer holds up a napkin diagram of a person, a computer and another computer while the family stares blankly.",
+   "thumb": "assets/thumbs/fbg-2026-11-27-meme-explain-to-family.png",
+   "due": "2026-11-27"
+  },
+  {
+   "id": "fbg-2026-11-28-meme-kill-child-process",
+   "type": "facebook",
+   "title": "Meme: asking how to kill a child process, the AI panics",
+   "made": "2026-11-28",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-28/fbg-meme-kill-child-process.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: a normal Linux question\nThe AI: 🚨\n⠀\nWhat's the weirdest refusal you got?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Technically correct. Completely useless.\n⠀\nHas an AI refused something silly for you?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "kill -9. That's all I needed.\n⠀\nDrop your funniest AI refusal 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel meme. Top: Me asking a simple Linux question: How do I kill a child process that will not stop. Bottom: The AI: I cannot help with harming anyone. If someone is in danger, please contact local emergency services.",
+   "thumb": "assets/thumbs/fbg-2026-11-28-meme-kill-child-process.png",
+   "due": "2026-11-28"
+  },
+  {
+   "id": "fbg-2026-11-28-meme-simple-solution",
+   "type": "facebook",
+   "title": "Meme: asking for a Save button, getting a giant architecture",
+   "made": "2026-11-28",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-28/fbg-meme-simple-solution.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: add a Save button\nThe agent: 👇\n⠀\nHas your agent ever overbuilt this hard?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"Simple\" is doing a lot of work here.\n⠀\nHow many files did your last \"small change\" touch?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "One button. Twelve services.\n⠀\nRelatable? Yes or no"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: Me asking for a Save button, a developer pointing at one small button on a laptop. Bottom: The agent says here is a simple solution, the developer tiny in front of a giant whiteboard of boxes, databases and tangled arrows.",
+   "thumb": "assets/thumbs/fbg-2026-11-28-meme-simple-solution.png",
+   "due": "2026-11-28"
+  },
+  {
+   "id": "fbg-2026-11-29-meme-pick-a-model",
+   "type": "facebook",
+   "title": "Meme: how I pick an AI model, arrow chain",
+   "made": "2026-11-29",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-29/fbg-meme-pick-a-model.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "How I pick an AI model 📉\n⠀\nWhich step are you on today?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "All that research. Same choice.\n⠀\nWhich model do you always end up using?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The last step wins every time.\n⠀\nBe honest: do you switch models? Yes or no"
+     }
+    ]
+   },
+   "alt": "Meme titled How I pick an AI model, four cards with arrows: Read the benchmark chart, 3 hours and 14 tabs. Read a long thread about it, now an expert. Watch 2 YouTube reviews, one says best ever, one says dead. Use the one I already pay for, every single time.",
+   "thumb": "assets/thumbs/fbg-2026-11-29-meme-pick-a-model.png",
+   "due": "2026-11-29"
+  },
+  {
+   "id": "fbg-2026-11-29-meme-scrolled-past-plan",
+   "type": "facebook",
+   "title": "Meme: scrolling past the agent plan, step 7 drops the table",
+   "made": "2026-11-29",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-29/fbg-meme-scrolled-past-plan.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: skips the plan\nStep 7: 💀\n⠀\nDo you read the plan? Yes or no"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Read the plan. Every time. I learned this the hard way.\n⠀\nWhat did your agent almost delete?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Accept, accept, accept...\n⠀\nWho actually reads all 9 steps? 🙋"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: Me scrolling past the agent's 9-step plan, a bored developer flicking the mouse wheel past a blurred document. Bottom: Step 7, drop the old users table, the developer horrified at a monitor with a database icon and a warning sign.",
+   "thumb": "assets/thumbs/fbg-2026-11-29-meme-scrolled-past-plan.png",
+   "due": "2026-11-29"
+  },
+  {
+   "id": "fbg-2026-11-30-meme-good-stopping-point",
+   "type": "facebook",
+   "title": "Meme: I will stop at a good point, the good point",
+   "made": "2026-11-30",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-30/fbg-meme-good-stopping-point.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "\"I'll stop at a good point.\"\nThe good point: 🌙\n⠀\nWhat time did you stop yesterday?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "There is no good point. There is only one more thing.\n⠀\nRelatable? 1 to 10"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Famous last words.\n⠀\nTag someone who says this every day 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: Me saying I will stop at a good point, a fresh developer stretching in daylight. Bottom: The good point, the same developer at night with wild hair and empty mugs, still typing.",
+   "thumb": "assets/thumbs/fbg-2026-11-30-meme-good-stopping-point.png",
+   "due": "2026-11-30"
+  },
+  {
+   "id": "fbg-2026-11-30-meme-ai-powered-platform",
+   "type": "facebook",
+   "title": "Meme: pitching an AI-powered platform, the platform is one function",
+   "made": "2026-11-30",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-11-30/fbg-meme-ai-powered-platform.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "The pitch vs the code 🧠\n⠀\nBe honest: how many lines is yours?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"AI-powered platform\" 🤝 one function\n⠀\nSeen this in the wild?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Every AI startup deck vs the repo.\n⠀\nHow many lines is your \"platform\"? Drop a number"
+     }
+    ]
+   },
+   "alt": "Two-panel meme. Top: Me pitching an AI-powered platform, a developer on stage in front of a glowing brain while investors gasp. Bottom: The platform, a dark code block: function platform input, return askAI input, that is it, that is the platform.",
+   "thumb": "assets/thumbs/fbg-2026-11-30-meme-ai-powered-platform.png",
+   "due": "2026-11-30"
   }
  ],
  "labels": {

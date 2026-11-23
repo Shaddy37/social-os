@@ -1,0 +1,142 @@
+[
+ {
+  "id": "fbg-2026-11-24-meme-done-blank-page",
+  "folder": "2026-11-24-meme-done-blank-page",
+  "made": "2026-11-24",
+  "file": "fbg-meme-done-blank-page.png",
+  "title": "Meme: the agent says Done, the app is a blank page",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel meme. Top: The agent, a chat bubble with a green check: Done! All 12 tasks complete. Your app is ready to ship. Bottom: The app, a browser at localhost:3000 showing only Cannot GET /."
+ },
+ {
+  "id": "fbg-2026-11-24-meme-six-ai-tabs",
+  "folder": "2026-11-24-meme-six-ai-tabs",
+  "made": "2026-11-24",
+  "file": "fbg-meme-six-ai-tabs.png",
+  "title": "Meme: asking one AI, then getting six second opinions",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Me asking AI one question, a calm developer typing on one laptop. Bottom: Me getting a second opinion, the same developer spinning in a chair between six laptops with chat windows."
+ },
+ {
+  "id": "fbg-2026-11-25-meme-context-ran-out",
+  "folder": "2026-11-25-meme-context-ran-out",
+  "made": "2026-11-25",
+  "file": "fbg-meme-context-ran-out.png",
+  "title": "Meme: Claude finds the bug, then the chat hits its limit",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel meme. Top: Claude after 3 hours of debugging, a chat bubble: I found the bug. It is on line 214, in the function that. Bottom: Also Claude, a grey notice: This conversation has reached its maximum length. Start a new chat to continue."
+ },
+ {
+  "id": "fbg-2026-11-25-meme-thank-you-ai",
+  "folder": "2026-11-25-meme-thank-you-ai",
+  "made": "2026-11-25",
+  "file": "fbg-meme-thank-you-ai.png",
+  "title": "Meme: saying thank you to AI, then 2035",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Me ending every prompt with thank you so much, a developer with hands pressed together smiling at a laptop. Bottom: Me in 2035, a giant friendly robot patting the developer on the head while other people run away."
+ },
+ {
+  "id": "fbg-2026-11-26-meme-lgtm-80-files",
+  "folder": "2026-11-26-meme-lgtm-80-files",
+  "made": "2026-11-26",
+  "file": "fbg-meme-lgtm-80-files.png",
+  "title": "Meme: 3-line PR gets 14 comments, 80-file PR gets LGTM",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel meme. Top: PR with 3 changed lines, three review comments: nit rename this, why not a const, can we discuss this on a call, 14 comments. Bottom: PR with 80 changed files, one comment: LGTM, ship it."
+ },
+ {
+  "id": "fbg-2026-11-26-meme-worked-first-try",
+  "folder": "2026-11-26-meme-worked-first-try",
+  "made": "2026-11-26",
+  "file": "fbg-meme-worked-first-try.png",
+  "title": "Meme: the AI fix works on the first try, suspicion follows",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: When the fix works on the first try, a developer squinting suspiciously at a laptop. Bottom: Okay, what else did you change, the developer holding the laptop overhead and checking underneath with a magnifying glass."
+ },
+ {
+  "id": "fbg-2026-11-27-meme-who-gets-the-call",
+  "folder": "2026-11-27-meme-who-gets-the-call",
+  "made": "2026-11-27",
+  "file": "fbg-meme-who-gets-the-call.png",
+  "title": "Meme: AI wrote it, AI reviewed it, AI wrote the commit, I get the call",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Meme titled Modern software development, four rows: Who wrote the code, Codex logo. Who reviewed it, Claude logo. Who wrote the commit message, OpenAI logo. Who gets the call when it breaks, me."
+ },
+ {
+  "id": "fbg-2026-11-27-meme-explain-to-family",
+  "folder": "2026-11-27-meme-explain-to-family",
+  "made": "2026-11-27",
+  "file": "fbg-meme-explain-to-family.png",
+  "title": "Meme: explaining my job to family with a napkin diagram",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Family asking so what do you actually do, a relative leans in at dinner. Bottom: the developer holds up a napkin diagram of a person, a computer and another computer while the family stares blankly."
+ },
+ {
+  "id": "fbg-2026-11-28-meme-kill-child-process",
+  "folder": "2026-11-28-meme-kill-child-process",
+  "made": "2026-11-28",
+  "file": "fbg-meme-kill-child-process.png",
+  "title": "Meme: asking how to kill a child process, the AI panics",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel meme. Top: Me asking a simple Linux question: How do I kill a child process that will not stop. Bottom: The AI: I cannot help with harming anyone. If someone is in danger, please contact local emergency services."
+ },
+ {
+  "id": "fbg-2026-11-28-meme-simple-solution",
+  "folder": "2026-11-28-meme-simple-solution",
+  "made": "2026-11-28",
+  "file": "fbg-meme-simple-solution.png",
+  "title": "Meme: asking for a Save button, getting a giant architecture",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Me asking for a Save button, a developer pointing at one small button on a laptop. Bottom: The agent says here is a simple solution, the developer tiny in front of a giant whiteboard of boxes, databases and tangled arrows."
+ },
+ {
+  "id": "fbg-2026-11-29-meme-pick-a-model",
+  "folder": "2026-11-29-meme-pick-a-model",
+  "made": "2026-11-29",
+  "file": "fbg-meme-pick-a-model.png",
+  "title": "Meme: how I pick an AI model, arrow chain",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Meme titled How I pick an AI model, four cards with arrows: Read the benchmark chart, 3 hours and 14 tabs. Read a long thread about it, now an expert. Watch 2 YouTube reviews, one says best ever, one says dead. Use the one I already pay for, every single time."
+ },
+ {
+  "id": "fbg-2026-11-29-meme-scrolled-past-plan",
+  "folder": "2026-11-29-meme-scrolled-past-plan",
+  "made": "2026-11-29",
+  "file": "fbg-meme-scrolled-past-plan.png",
+  "title": "Meme: scrolling past the agent plan, step 7 drops the table",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Me scrolling past the agent's 9-step plan, a bored developer flicking the mouse wheel past a blurred document. Bottom: Step 7, drop the old users table, the developer horrified at a monitor with a database icon and a warning sign."
+ },
+ {
+  "id": "fbg-2026-11-30-meme-good-stopping-point",
+  "folder": "2026-11-30-meme-good-stopping-point",
+  "made": "2026-11-30",
+  "file": "fbg-meme-good-stopping-point.png",
+  "title": "Meme: I will stop at a good point, the good point",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Me saying I will stop at a good point, a fresh developer stretching in daylight. Bottom: The good point, the same developer at night with wild hair and empty mugs, still typing."
+ },
+ {
+  "id": "fbg-2026-11-30-meme-ai-powered-platform",
+  "folder": "2026-11-30-meme-ai-powered-platform",
+  "made": "2026-11-30",
+  "file": "fbg-meme-ai-powered-platform.png",
+  "title": "Meme: pitching an AI-powered platform, the platform is one function",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel meme. Top: Me pitching an AI-powered platform, a developer on stage in front of a glowing brain while investors gasp. Bottom: The platform, a dark code block: function platform input, return askAI input, that is it, that is the platform."
+ }
+]
