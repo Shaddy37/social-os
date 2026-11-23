@@ -1,12 +1,6 @@
 #!/usr/bin/env python3
-# scripts/car_check.py: the carousel gate (Charlie's carousel-gate idea, rebuilt for instagram/carousels/<folder>).
-# Folder: still/s01.png.. (+ optional linkedin/s01.png.. + linkedin/*.pdf + linkedin/linkedin.txt), mp4/, caption-instagram.txt, data.json
-#   FAIL  slides not numbered s01, s02.. with no gaps; slides of different sizes; LinkedIn copy has a different slide count;
-#         PDF page count is not the slide count; caption points at a slide that does not exist ("Slide 9" in a 7-slide set);
-#         no "Comment KEYWORD" ask; the keyword is not on the last slide; the ask is caption line 1;
-#         any slide fails the picture check (empty band over 150px, blank, too small);
-#         MP4 not H.264 / yuv420p, under 3s or over 60s, under 23fps
-#   WARN  another creator's @handle in the caption, picture warnings, keyword only found in data.json (no OCR)
+# scripts/car_check.py: the carousel gate (rebuilt for instagram/carousels/<folder>).
+# Folder: still/s01.png.. (or legacy root s01.png.. with WARN) + optional linkedin/s01.png.. + linkedin/*.pdf + linkedin/linkedin.txt, mp4/, caption-instagram.txt, data.json
 # Usage: python3 scripts/car_check.py instagram/carousels/<folder>   Exit 0 pass, 1 fail, 3 cannot measure (no Pillow).
 import sys, os, re, json, glob, subprocess, shutil, importlib.util
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -19,7 +13,13 @@ def run(d):
     if pa.load() is None: return [("NOT MEASURED", "Pillow missing: pip install pillow", "")]
     from PIL import Image
     still = sorted(glob.glob(os.path.join(d, "still", "s*.png")))
-    if not still: add("FAIL", "no slides in still/ (s01.png, s02.png..)", "render the stills first"); return out
+    if not still:
+        root_stills = sorted(glob.glob(os.path.join(d, "s*.png")))
+        if root_stills:
+            still = root_stills
+            add("WARN", "slides found at folder root instead of still/ (move to still/s01.png.. for standard layout)", "")
+        else:
+            add("FAIL", "no slides in still/ (s01.png, s02.png..)", "render the stills first"); return out
     nums = [int(re.search(r"s(\d+)\.png$", p).group(1)) for p in still]
     if nums != list(range(1, len(nums) + 1)): add("FAIL", f"slide numbers have gaps or do not start at 1: {nums}", "renumber s01, s02, s03..")
     else: add("PASS", f"{len(nums)} slides, numbered in order", "")
