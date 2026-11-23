@@ -1,0 +1,49 @@
+MISSION 128 RUN (fb10), 2026-11-23 19:56 UTC
+bundle url found: yes
+zip 20126367 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2026-12-18-meme-renaissance-idea (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-18-meme-bug-fix-tier (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-18-meme-noir-which-ai (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-18-meme-nutrition-facts (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-18-meme-cat-reviewer (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-19-meme-great-wave-repo (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-19-meme-caution-ai-code (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-19-meme-robot-guitar-laundry (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-19-meme-perfect-ai-venn (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-19-meme-statue-prompt (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-20-meme-coding-wrapped (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-20-meme-kid-drawing-job (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-20-meme-captcha-own-code (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-20-meme-tapestry-bug (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-20-meme-ai-progress-bars (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-21-meme-wild-vibe-coder (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-21-meme-dear-santa (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-21-meme-tab-island (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-21-meme-two-kinds-users (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-21-meme-gemini-summary (facebook_group) 3 caption blocks
+board pieces now 464
+FINAL fbg-2026-12-18-meme-renaissance-idea | due 2026-12-18 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-18-meme-bug-fix-tier | due 2026-12-18 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-18-meme-noir-which-ai | due 2026-12-18 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-18-meme-nutrition-facts | due 2026-12-18 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-18-meme-cat-reviewer | due 2026-12-18 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-19-meme-great-wave-repo | due 2026-12-19 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-19-meme-caution-ai-code | due 2026-12-19 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-19-meme-robot-guitar-laundry | due 2026-12-19 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-19-meme-perfect-ai-venn | due 2026-12-19 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-19-meme-statue-prompt | due 2026-12-19 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-20-meme-coding-wrapped | due 2026-12-20 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-20-meme-kid-drawing-job | due 2026-12-20 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-20-meme-captcha-own-code | due 2026-12-20 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-20-meme-tapestry-bug | due 2026-12-20 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-20-meme-ai-progress-bars | due 2026-12-20 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-21-meme-wild-vibe-coder | due 2026-12-21 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-21-meme-dear-santa | due 2026-12-21 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-21-meme-tab-island | due 2026-12-21 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-21-meme-two-kinds-users | due 2026-12-21 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-21-meme-gemini-summary | due 2026-12-21 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 20 | memes 20 | problems 0
+COMMITTED
