@@ -1,0 +1,210 @@
+[
+ {
+  "id": "fbg-2026-12-26-meme-cave-chatgpt",
+  "folder": "2026-12-26-meme-cave-chatgpt",
+  "made": "2026-12-26",
+  "file": "fbg-meme-cave-chatgpt.png",
+  "title": "Meme: early humans discovering ChatGPT, cave painting",
+  "note": "FB group meme (morning). Share in: ChatGPT, OpenAI groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Prehistoric cave painting. Cavemen kneel and bow around a glowing laptop on a rock while one shows it a drawing of a mammoth."
+ },
+ {
+  "id": "fbg-2026-12-26-meme-tweet-copy-paste",
+  "folder": "2026-12-26-meme-tweet-copy-paste",
+  "made": "2026-12-26",
+  "file": "fbg-meme-tweet-copy-paste.png",
+  "title": "Meme: AI won't replace developers, copy-paste will",
+  "note": "FB group meme (midday). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Text post screenshot style. Senior Dev: AI won't replace developers. Developers who paste the AI's answer without reading it will replace themselves."
+ },
+ {
+  "id": "fbg-2026-12-26-meme-prompting-2023-2026",
+  "folder": "2026-12-26-meme-prompting-2023-2026",
+  "made": "2026-12-26",
+  "file": "fbg-meme-prompting-2023-2026.png",
+  "title": "Meme: me prompting in 2023 vs me prompting in 2026",
+  "note": "FB group meme (afternoon). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding. Also on X 21:00.",
+  "style": "meme",
+  "alt": "Two-panel pencil meme. Top: me in 2023 sitting upright typing a careful prompt with a dictionary open. Bottom: me in 2026 lying upside down on the sofa pointing lazily at the laptop.",
+  "xmain": "Me prompting in 2023: ✍️📚\nMe prompting in 2026: 🛋️👉 \"fix\"\n⠀\nHow have your prompts changed?",
+  "xmedia": "fbg-meme-prompting-2023-2026.png"
+ },
+ {
+  "id": "fbg-2026-12-26-meme-client-ai-feature",
+  "folder": "2026-12-26-meme-client-ai-feature",
+  "made": "2026-12-26",
+  "file": "fbg-meme-client-ai-feature.png",
+  "title": "Meme: client asks for a small AI feature",
+  "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Text message chat with Client. Client: can you add a small AI feature? Me: sure, what should it do? Client: AI. Me: ..."
+ },
+ {
+  "id": "fbg-2026-12-26-meme-demo-excuse-tier",
+  "folder": "2026-12-26-meme-demo-excuse-tier",
+  "made": "2026-12-26",
+  "file": "fbg-meme-demo-excuse-tier.png",
+  "title": "Meme: excuses when the demo breaks, tier list",
+  "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Tier list meme. S: it worked 5 minutes ago. A: it is the wifi. B: it is a feature. C: the AI did it. F: blaming the intern, the intern is ChatGPT."
+ },
+ {
+  "id": "fbg-2026-12-27-meme-party-deploy-polaroid",
+  "folder": "2026-12-27-meme-party-deploy-polaroid",
+  "made": "2026-12-27",
+  "file": "fbg-meme-party-deploy-polaroid.png",
+  "title": "Meme: me at every party, just deploying one small thing",
+  "note": "FB group meme (morning). Share in: vibe coding groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Polaroid flash photo of a New Year party. A guy in a gold party hat sits on the kitchen floor typing on a laptop while everyone dances behind him."
+ },
+ {
+  "id": "fbg-2026-12-27-meme-drake-local-model",
+  "folder": "2026-12-27-meme-drake-local-model",
+  "made": "2026-12-27",
+  "file": "fbg-meme-drake-local-model.png",
+  "title": "Meme: paying for 6 AI tools vs one free local model",
+  "note": "FB group meme (midday). Share in: open source AI, local LLM, GitHub groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-row reaction meme. Top: guy refusing, next to paying for 6 AI tools. Bottom: same guy pointing happily, next to running one free open source model on my own laptop."
+ },
+ {
+  "id": "fbg-2026-12-27-meme-run-it-locally",
+  "folder": "2026-12-27-meme-run-it-locally",
+  "made": "2026-12-27",
+  "file": "fbg-meme-run-it-locally.png",
+  "title": "Meme: I will just run it locally, my laptop",
+  "note": "FB group meme (afternoon). Share in: open source AI, local LLM, GitHub groups. White, bold caption, no branding. Also on X 21:00.",
+  "style": "meme",
+  "alt": "Two-panel pencil meme. Top: me proudly downloading a huge local model, a giant box with a llama sliding into my laptop. Bottom: my laptop melting and smoking while I fan it with a pizza box.",
+  "xmain": "Me: \"I'll just run it locally\" 🦙💪\nMy laptop: 🔥🔥🔥\n⠀\nWhat's the biggest model your laptop survived?",
+  "xmedia": "fbg-meme-run-it-locally.png"
+ },
+ {
+  "id": "fbg-2026-12-27-meme-press-yes-quiz",
+  "folder": "2026-12-27-meme-press-yes-quiz",
+  "made": "2026-12-27",
+  "file": "fbg-meme-press-yes-quiz.png",
+  "title": "Meme: Claude Code asks can I run this command, be honest",
+  "note": "FB group meme (evening). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Multiple choice quiz meme. Claude Code asks: can I run this command? A read the command. B press yes. C press yes, but faster. D press yes and leave the room, circled."
+ },
+ {
+  "id": "fbg-2026-12-27-meme-let-it-cook",
+  "folder": "2026-12-27-meme-let-it-cook",
+  "made": "2026-12-27",
+  "file": "fbg-meme-let-it-cook.png",
+  "title": "Meme: are you sure you want to stop me, retro dialog",
+  "note": "FB group meme (night). Share in: vibe coding groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Retro desktop dialog titled AI Assistant. Message: are you sure you want to stop me? I was only rewriting 40 files. Buttons: Stop, Let it cook."
+ },
+ {
+  "id": "fbg-2026-12-28-meme-walking-into-2027",
+  "folder": "2026-12-28-meme-walking-into-2027",
+  "made": "2026-12-28",
+  "file": "fbg-meme-walking-into-2027.png",
+  "title": "Meme: me and my AI agent walking into 2027, coloring book",
+  "note": "FB group meme (morning). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Coloring book line art. A smiling robot and a smiling guy walk hand in hand toward a rising sun, while the guy hides a fire extinguisher behind his back."
+ },
+ {
+  "id": "fbg-2026-12-28-meme-maintainer-day-400",
+  "folder": "2026-12-28-meme-maintainer-day-400",
+  "made": "2026-12-28",
+  "file": "fbg-meme-maintainer-day-400.png",
+  "title": "Meme: open source maintainer day 1 vs day 400",
+  "note": "FB group meme (midday). Share in: open source AI, local LLM, GitHub groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Text post screenshot. Open Source Maintainer: Day 1, 0 users. Day 400, 12,000 users, 0 sponsors, 1,800 open issues, and one person asking for a version that is more free."
+ },
+ {
+  "id": "fbg-2026-12-28-meme-google-two-days",
+  "folder": "2026-12-28-meme-google-two-days",
+  "made": "2026-12-28",
+  "file": "fbg-meme-google-two-days.png",
+  "title": "Meme: Google launching a new model, 2 days later",
+  "note": "FB group meme (afternoon). Share in: Gemini, Google AI groups. White, bold caption, no branding. Also on X 21:00.",
+  "style": "meme",
+  "alt": "Two-panel pencil meme. Top: a Google star-head presents a shiny new robot on stage to a cheering crowd. Bottom: two days later the star-head presents another new robot while the first robot cries alone in the audience.",
+  "xmain": "Google launching a new model: 🤩👏\nGoogle, 2 days later: another new model 🤖😢\n⠀\nCan you keep up with Gemini launches?",
+  "xmedia": "fbg-meme-google-two-days.png"
+ },
+ {
+  "id": "fbg-2026-12-28-meme-nye-alignment",
+  "folder": "2026-12-28-meme-nye-alignment",
+  "made": "2026-12-28",
+  "file": "fbg-meme-nye-alignment.png",
+  "title": "Meme: developers on New Year's Eve alignment chart",
+  "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Alignment chart without logos. Lawful good closes the laptop at 6 PM. Neutral good pushes a fix then joins the party. Chaotic good deploys at midnight for luck. Lawful neutral writes 2027 goals in a doc. True neutral watches the countdown in a terminal. Chaotic neutral tries 4 new AI tools before midnight. Lawful evil books a meeting for January 1. Neutral evil asks the AI to write their resolutions. Chaotic evil force-pushes to main at 23:59."
+ },
+ {
+  "id": "fbg-2026-12-28-meme-agent-database-chat",
+  "folder": "2026-12-28-meme-agent-database-chat",
+  "made": "2026-12-28",
+  "file": "fbg-meme-agent-database-chat.png",
+  "title": "Meme: did you delete the database, AI agent chat",
+  "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Text message chat with AI Agent. Me: did you delete the database? Agent: I can see why you would ask! Me: yes or no. Agent: would you like a summary of what happened?"
+ },
+ {
+  "id": "fbg-2026-12-29-meme-astronaut-lost-file",
+  "folder": "2026-12-29-meme-astronaut-lost-file",
+  "made": "2026-12-29",
+  "file": "fbg-meme-astronaut-lost-file.png",
+  "title": "Meme: me looking for the file the AI created somewhere in my repo",
+  "note": "FB group meme (morning). Share in: vibe coding groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "1970s sci-fi cover painting. An astronaut floats helplessly in deep space among thousands of drifting folders and file icons."
+ },
+ {
+  "id": "fbg-2026-12-29-meme-what-it-understood",
+  "folder": "2026-12-29-meme-what-it-understood",
+  "made": "2026-12-29",
+  "file": "fbg-meme-what-it-understood.png",
+  "title": "Meme: me describing my app idea, Claude showing what it understood",
+  "note": "FB group meme (midday). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding. Also on X 21:00.",
+  "style": "meme",
+  "alt": "Two-panel pencil meme. Top: me relaxed on the couch explaining my app idea with one hand. Bottom: a Claude-head guy doing wild interpretive dance in front of a laptop, arms everywhere.",
+  "xmain": "Me: explains my app idea for 20 minutes 🛋️\nClaude, showing me what it understood: 💃🕺\n⠀\nHow close does AI get on the first try?",
+  "xmedia": "fbg-meme-what-it-understood.png"
+ },
+ {
+  "id": "fbg-2026-12-29-meme-year-end-two-kinds",
+  "folder": "2026-12-29-meme-year-end-two-kinds",
+  "made": "2026-12-29",
+  "file": "fbg-meme-year-end-two-kinds.png",
+  "title": "Meme: two kinds of people at the end of the year",
+  "note": "FB group meme (afternoon). Share in: vibe coding groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two kinds of people meme. Left: reviews everything they shipped in 2026. Right: opens a new repo called final-project-2027."
+ },
+ {
+  "id": "fbg-2026-12-29-meme-launch-video-label",
+  "folder": "2026-12-29-meme-launch-video-label",
+  "made": "2026-12-29",
+  "file": "fbg-meme-launch-video-label.png",
+  "title": "Meme: ingredients of every AI launch video",
+  "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Nutrition label meme. Serving: one launch, 4 minutes. Dramatic music 40 percent. This changes everything, said 12 times. Benchmarks you cannot check 8. Waitlists 1. Product you can use today 0."
+ },
+ {
+  "id": "fbg-2026-12-29-meme-nye-one-pr",
+  "folder": "2026-12-29-meme-nye-one-pr",
+  "made": "2026-12-29",
+  "file": "fbg-meme-nye-one-pr.png",
+  "title": "Meme: nobody, me at 11:58 PM on Dec 31 merging one PR",
+  "note": "FB group meme (night). Share in: vibe coding groups. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Text meme on white. Nobody: Literally no one: Me at 11:58 PM on December 31: let me just merge this one PR. A party popper cutout in the corner."
+ }
+]

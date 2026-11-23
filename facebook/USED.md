@@ -219,3 +219,22 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-12-25 | meme-holiday-break-pie | meme (pie) | humor | pie chart holiday break resting eating checking code testing AI tools explaining AI to relatives |
 | 2026-12-25 | meme-dev-gift-venn | meme (venn) | humor | venn diagram developer gifts want need charger that reaches the sofa |
 | 2026-12-25 | meme-resolution-checkin | meme (progress) | humor | progress bars resolutions learn basics read docs finish side project try every AI tool |
+| 2026-12-26 | meme-cave-chatgpt | meme (full) | humor | cave painting cavemen bowing to glowing laptop mammoth drawing |
+| 2026-12-26 | meme-tweet-copy-paste | meme (tweet) | humor | text post AI will not replace developers, developers who paste without reading will replace themselves |
+| 2026-12-26 | meme-prompting-2023-2026 | meme (viral) | humor | careful 2023 prompt with dictionary, 2026 lying upside down on the sofa pointing at laptop |
+| 2026-12-26 | meme-client-ai-feature | meme (imsg) | humor | text chat client wants a small AI feature, what should it do, AI |
+| 2026-12-26 | meme-demo-excuse-tier | meme (tier) | humor | tier list demo excuses worked 5 minutes ago wifi feature AI did it intern is ChatGPT |
+| 2026-12-27 | meme-party-deploy-polaroid | meme (full) | humor | polaroid party guy in party hat coding on kitchen floor while people dance |
+| 2026-12-27 | meme-drake-local-model | meme (react) | humor | reaction meme refuse paying 6 AI tools, point at free open source local model |
+| 2026-12-27 | meme-press-yes-quiz | meme (quiz) | humor | quiz Claude Code can I run this command read press yes faster leave the room |
+| 2026-12-27 | meme-let-it-cook | meme (dialog) | humor | retro dialog are you sure you want to stop me I was only rewriting 40 files stop let it cook |
+| 2026-12-28 | meme-walking-into-2027 | meme (full) | humor | coloring book robot and guy hand in hand to sunrise hiding fire extinguisher |
+| 2026-12-28 | meme-maintainer-day-400 | meme (tweet) | humor | text post maintainer day 1 zero users day 400 thousands of users zero sponsors open issues |
+| 2026-12-28 | meme-google-two-days | meme (viral) | humor | Google star head presents new robot, two days later another robot, first robot crying in audience |
+| 2026-12-28 | meme-nye-alignment | meme (align) | humor | alignment chart developers New Year's Eve |
+| 2026-12-28 | meme-agent-database-chat | meme (imsg) | humor | chat did you delete the database, I can see why you would ask, yes or no, would you like a summary |
+| 2026-12-29 | meme-astronaut-lost-file | meme (full) | humor | astronaut floating in space among thousands of folders and files |
+| 2026-12-29 | meme-what-it-understood | meme (viral) | humor | relaxed guy explaining app idea, Claude head guy doing interpretive dance |
+| 2026-12-29 | meme-year-end-two-kinds | meme (kinds) | humor | two kinds of builders review 2026 vs new repo final project 2027 |
+| 2026-12-29 | meme-launch-video-label | meme (label) | humor | nutrition label AI launch video dramatic music this changes everything benchmarks waitlist product today 0 |
+| 2026-12-29 | meme-nye-one-pr | meme (nobody) | humor | nobody literally no one me at 11:58 PM Dec 31 merging one PR party popper |

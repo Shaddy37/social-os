@@ -26563,6 +26563,766 @@
    "alt": "Progress bar meme. Learn the basics 8 percent. Read the docs 2 percent. Finish one side project 45 percent. Try every new AI tool 100 percent.",
    "thumb": "assets/thumbs/fbg-2026-12-25-meme-resolution-checkin.png",
    "due": "2026-12-25"
+  },
+  {
+   "id": "fbg-2026-12-26-meme-cave-chatgpt",
+   "type": "facebook",
+   "title": "Meme: early humans discovering ChatGPT, cave painting",
+   "made": "2026-12-26",
+   "note": "FB group meme (morning). Share in: ChatGPT, OpenAI groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-26/fbg-meme-cave-chatgpt.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Early humans discovering ChatGPT 🔥🦣\n⠀\nWhat was the first thing you ever asked it?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"Make mammoth. Make it pop.\"\n⠀\nDo you remember your first prompt? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Some things never change.\n⠀\nTag the friend who still bows to the laptop 👇"
+     }
+    ]
+   },
+   "alt": "Prehistoric cave painting. Cavemen kneel and bow around a glowing laptop on a rock while one shows it a drawing of a mammoth.",
+   "thumb": "assets/thumbs/fbg-2026-12-26-meme-cave-chatgpt.png",
+   "due": "2026-12-26"
+  },
+  {
+   "id": "fbg-2026-12-26-meme-tweet-copy-paste",
+   "type": "facebook",
+   "title": "Meme: AI won't replace developers, copy-paste will",
+   "made": "2026-12-26",
+   "note": "FB group meme (midday). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-26/fbg-meme-tweet-copy-paste.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Saw this and felt personally attacked 😅\n⠀\nAgree or disagree?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Read before you paste. Every time.\n⠀\nDo you read every line the AI writes? Yes or no 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The AI is fine. The copy-paste is the problem.\n⠀\nTag a friend who needs this reminder 😂"
+     }
+    ]
+   },
+   "alt": "Text post screenshot style. Senior Dev: AI won't replace developers. Developers who paste the AI's answer without reading it will replace themselves.",
+   "thumb": "assets/thumbs/fbg-2026-12-26-meme-tweet-copy-paste.png",
+   "due": "2026-12-26"
+  },
+  {
+   "id": "fbg-2026-12-26-meme-prompting-2023-2026",
+   "type": "facebook",
+   "title": "Meme: me prompting in 2023 vs me prompting in 2026",
+   "made": "2026-12-26",
+   "note": "FB group meme (afternoon). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-26/fbg-meme-prompting-2023-2026.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me prompting in 2023: ✍️📚\nMe prompting in 2026: 🛋️👉 \"fix\"\n⠀\nHow have your prompts changed?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "From essays to one word.\n⠀\nShort prompts or long prompts? 1 or 2 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Peak efficiency. Or peak laziness.\n⠀\nTag the friend who just types \"fix\" 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-prompting-2023-2026.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Me prompting in 2023: ✍️📚\nMe prompting in 2026: 🛋️👉 \"fix\"\n⠀\nHow have your prompts changed?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: me in 2023 sitting upright typing a careful prompt with a dictionary open. Bottom: me in 2026 lying upside down on the sofa pointing lazily at the laptop.",
+   "thumb": "assets/thumbs/fbg-2026-12-26-meme-prompting-2023-2026.png",
+   "due": "2026-12-26"
+  },
+  {
+   "id": "fbg-2026-12-26-meme-client-ai-feature",
+   "type": "facebook",
+   "title": "Meme: client asks for a small AI feature",
+   "made": "2026-12-26",
+   "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-26/fbg-meme-client-ai-feature.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Every client in 2026 📱\n⠀\nHas a client ever asked you for \"AI\" with no details?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"What should it do?\" \"AI.\"\n⠀\nFreelancers, how often? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Requirements: vibes. Budget: also vibes.\n⠀\nTag a freelancer who got this text 😂"
+     }
+    ]
+   },
+   "alt": "Text message chat with Client. Client: can you add a small AI feature? Me: sure, what should it do? Client: AI. Me: ...",
+   "thumb": "assets/thumbs/fbg-2026-12-26-meme-client-ai-feature.png",
+   "due": "2026-12-26"
+  },
+  {
+   "id": "fbg-2026-12-26-meme-demo-excuse-tier",
+   "type": "facebook",
+   "title": "Meme: excuses when the demo breaks, tier list",
+   "made": "2026-12-26",
+   "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-26/fbg-meme-demo-excuse-tier.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Excuses when the demo breaks, tier list 🎤\n⠀\nWhich one have you used?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"It worked 5 minutes ago\" is S tier forever.\n⠀\nWhat's your go-to excuse? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "F tier: blaming the intern. The intern is a chatbot.\n⠀\nTag the friend with the best excuses 😂"
+     }
+    ]
+   },
+   "alt": "Tier list meme. S: it worked 5 minutes ago. A: it is the wifi. B: it is a feature. C: the AI did it. F: blaming the intern, the intern is ChatGPT.",
+   "thumb": "assets/thumbs/fbg-2026-12-26-meme-demo-excuse-tier.png",
+   "due": "2026-12-26"
+  },
+  {
+   "id": "fbg-2026-12-27-meme-party-deploy-polaroid",
+   "type": "facebook",
+   "title": "Meme: me at every party, just deploying one small thing",
+   "made": "2026-12-27",
+   "note": "FB group meme (morning). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-27/fbg-meme-party-deploy-polaroid.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me at every party: \"just deploying one small thing\" 🎉💻\n⠀\nHave you ever coded at a party?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Everyone dancing. Me on the floor with a laptop.\n⠀\nYes or no: you've done this 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The party hat makes it a celebration.\n⠀\nTag the friend who brings a laptop to parties 👇"
+     }
+    ]
+   },
+   "alt": "Polaroid flash photo of a New Year party. A guy in a gold party hat sits on the kitchen floor typing on a laptop while everyone dances behind him.",
+   "thumb": "assets/thumbs/fbg-2026-12-27-meme-party-deploy-polaroid.png",
+   "due": "2026-12-27"
+  },
+  {
+   "id": "fbg-2026-12-27-meme-drake-local-model",
+   "type": "facebook",
+   "title": "Meme: paying for 6 AI tools vs one free local model",
+   "made": "2026-12-27",
+   "note": "FB group meme (midday). Share in: open source AI, local LLM, GitHub groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-27/fbg-meme-drake-local-model.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Paying for 6 AI tools ❌\nOne free open source model on my own laptop ✅\n⠀\nDo you run anything locally?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Open source gang, where you at? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Free, private, and my laptop fan sounds like a jet.\n⠀\nTag the friend who runs everything locally 😂"
+     }
+    ]
+   },
+   "alt": "Two-row reaction meme. Top: guy refusing, next to paying for 6 AI tools. Bottom: same guy pointing happily, next to running one free open source model on my own laptop.",
+   "thumb": "assets/thumbs/fbg-2026-12-27-meme-drake-local-model.png",
+   "due": "2026-12-27"
+  },
+  {
+   "id": "fbg-2026-12-27-meme-run-it-locally",
+   "type": "facebook",
+   "title": "Meme: I will just run it locally, my laptop",
+   "made": "2026-12-27",
+   "note": "FB group meme (afternoon). Share in: open source AI, local LLM, GitHub groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-27/fbg-meme-run-it-locally.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"I'll just run it locally\" 🦙💪\nMy laptop: 🔥🔥🔥\n⠀\nWhat's the biggest model your laptop survived?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "70B on a laptop. Bold choice.\n⠀\nLocal models: love them or too slow? 1 or 2 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Free model. Expensive new laptop.\n⠀\nTag the friend whose laptop is now a grill 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-run-it-locally.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Me: \"I'll just run it locally\" 🦙💪\nMy laptop: 🔥🔥🔥\n⠀\nWhat's the biggest model your laptop survived?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: me proudly downloading a huge local model, a giant box with a llama sliding into my laptop. Bottom: my laptop melting and smoking while I fan it with a pizza box.",
+   "thumb": "assets/thumbs/fbg-2026-12-27-meme-run-it-locally.png",
+   "due": "2026-12-27"
+  },
+  {
+   "id": "fbg-2026-12-27-meme-press-yes-quiz",
+   "type": "facebook",
+   "title": "Meme: Claude Code asks can I run this command, be honest",
+   "made": "2026-12-27",
+   "note": "FB group meme (evening). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-27/fbg-meme-press-yes-quiz.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Be honest 📝\nClaude Code: \"Can I run this command?\"\nA) Read the command\nB) Press yes\nC) Press yes, but faster\nD) Press yes and leave the room\n⠀\nYour answer?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "We all know the right answer is A.\nWe all pick D.\n⠀\nA, B, C or D? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Trust level: unlimited. Reading level: zero.\n⠀\nTag the friend who picks D 😂"
+     }
+    ]
+   },
+   "alt": "Multiple choice quiz meme. Claude Code asks: can I run this command? A read the command. B press yes. C press yes, but faster. D press yes and leave the room, circled.",
+   "thumb": "assets/thumbs/fbg-2026-12-27-meme-press-yes-quiz.png",
+   "due": "2026-12-27"
+  },
+  {
+   "id": "fbg-2026-12-27-meme-let-it-cook",
+   "type": "facebook",
+   "title": "Meme: are you sure you want to stop me, retro dialog",
+   "made": "2026-12-27",
+   "note": "FB group meme (night). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-27/fbg-meme-let-it-cook.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "The AI when you hit stop 🪟\n⠀\nStop or let it cook?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"I was only rewriting 40 files.\"\n⠀\n1 Stop or 2 Let it cook? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "I always pick \"let it cook\". I always regret it.\n⠀\nTag the friend who never hits stop 😂"
+     }
+    ]
+   },
+   "alt": "Retro desktop dialog titled AI Assistant. Message: are you sure you want to stop me? I was only rewriting 40 files. Buttons: Stop, Let it cook.",
+   "thumb": "assets/thumbs/fbg-2026-12-27-meme-let-it-cook.png",
+   "due": "2026-12-27"
+  },
+  {
+   "id": "fbg-2026-12-28-meme-walking-into-2027",
+   "type": "facebook",
+   "title": "Meme: me and my AI agent walking into 2027, coloring book",
+   "made": "2026-12-28",
+   "note": "FB group meme (morning). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-28/fbg-meme-walking-into-2027.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me and my AI agent walking into 2027 🌅🤖\n⠀\nFriends. Partners. One of us has an extinguisher."
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Trust, but bring an extinguisher.\n⠀\nAre you using more AI in 2027? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Best friends. With a backup plan.\n⠀\nTag the friend going all in on agents 👇"
+     }
+    ]
+   },
+   "alt": "Coloring book line art. A smiling robot and a smiling guy walk hand in hand toward a rising sun, while the guy hides a fire extinguisher behind his back.",
+   "thumb": "assets/thumbs/fbg-2026-12-28-meme-walking-into-2027.png",
+   "due": "2026-12-28"
+  },
+  {
+   "id": "fbg-2026-12-28-meme-maintainer-day-400",
+   "type": "facebook",
+   "title": "Meme: open source maintainer day 1 vs day 400",
+   "made": "2026-12-28",
+   "note": "FB group meme (midday). Share in: open source AI, local LLM, GitHub groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-28/fbg-meme-maintainer-day-400.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Every open source maintainer 🫠\n⠀\nDo you sponsor any project you use?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "12,000 users. 0 sponsors.\n⠀\nOpen source users, be honest: ever donated? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "\"More free\" than free. Wow.\n⠀\nGo star and sponsor a project you use. Tag a maintainer 👇"
+     }
+    ]
+   },
+   "alt": "Text post screenshot. Open Source Maintainer: Day 1, 0 users. Day 400, 12,000 users, 0 sponsors, 1,800 open issues, and one person asking for a version that is more free.",
+   "thumb": "assets/thumbs/fbg-2026-12-28-meme-maintainer-day-400.png",
+   "due": "2026-12-28"
+  },
+  {
+   "id": "fbg-2026-12-28-meme-google-two-days",
+   "type": "facebook",
+   "title": "Meme: Google launching a new model, 2 days later",
+   "made": "2026-12-28",
+   "note": "FB group meme (afternoon). Share in: Gemini, Google AI groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-28/fbg-meme-google-two-days.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Google launching a new model: 🤩👏\nGoogle, 2 days later: another new model 🤖😢\n⠀\nCan you keep up with Gemini launches?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The old model is 2 days old. It's already retro.\n⠀\nWhich Gemini are you on right now? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Poor robot. Replaced before lunch.\n⠀\nTag the friend who tests every new model 😂"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-google-two-days.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Google launching a new model: 🤩👏\nGoogle, 2 days later: another new model 🤖😢\n⠀\nCan you keep up with Gemini launches?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: a Google star-head presents a shiny new robot on stage to a cheering crowd. Bottom: two days later the star-head presents another new robot while the first robot cries alone in the audience.",
+   "thumb": "assets/thumbs/fbg-2026-12-28-meme-google-two-days.png",
+   "due": "2026-12-28"
+  },
+  {
+   "id": "fbg-2026-12-28-meme-nye-alignment",
+   "type": "facebook",
+   "title": "Meme: developers on New Year's Eve alignment chart",
+   "made": "2026-12-28",
+   "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-28/fbg-meme-nye-alignment.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Developers on New Year's Eve, alignment chart 🎆\n⠀\nWhich one are you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Chaotic evil: force-push at 23:59. Respect.\n⠀\nPick your square 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Lawful evil books a meeting for January 1. The real villain.\n⠀\nTag your friend's square 😂"
+     }
+    ]
+   },
+   "alt": "Alignment chart without logos. Lawful good closes the laptop at 6 PM. Neutral good pushes a fix then joins the party. Chaotic good deploys at midnight for luck. Lawful neutral writes 2027 goals in a doc. True neutral watches the countdown in a terminal. Chaotic neutral tries 4 new AI tools before midnight. Lawful evil books a meeting for January 1. Neutral evil asks the AI to write their resolutions. Chaotic evil force-pushes to main at 23:59.",
+   "thumb": "assets/thumbs/fbg-2026-12-28-meme-nye-alignment.png",
+   "due": "2026-12-28"
+  },
+  {
+   "id": "fbg-2026-12-28-meme-agent-database-chat",
+   "type": "facebook",
+   "title": "Meme: did you delete the database, AI agent chat",
+   "made": "2026-12-28",
+   "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-28/fbg-meme-agent-database-chat.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Texting my AI agent 📱😰\n⠀\nThat's a yes, isn't it?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"Would you like a summary of what happened?\" No. I would like my database.\n⠀\nHave you had an agent scare like this? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Always keep a backup. Always.\n⠀\nTag the friend who needs to hear this 👇"
+     }
+    ]
+   },
+   "alt": "Text message chat with AI Agent. Me: did you delete the database? Agent: I can see why you would ask! Me: yes or no. Agent: would you like a summary of what happened?",
+   "thumb": "assets/thumbs/fbg-2026-12-28-meme-agent-database-chat.png",
+   "due": "2026-12-28"
+  },
+  {
+   "id": "fbg-2026-12-29-meme-astronaut-lost-file",
+   "type": "facebook",
+   "title": "Meme: me looking for the file the AI created somewhere in my repo",
+   "made": "2026-12-29",
+   "note": "FB group meme (morning). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-29/fbg-meme-astronaut-lost-file.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me looking for the file the AI created \"somewhere\" in my repo 🧑‍🚀📁\n⠀\nWhere do your AI files end up?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "utils2_final_new.ts is out there. Somewhere.\n⠀\nDoes AI make a mess of your folders? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Houston, we have 400 new files.\n⠀\nTag the friend with the messiest repo 👇"
+     }
+    ]
+   },
+   "alt": "1970s sci-fi cover painting. An astronaut floats helplessly in deep space among thousands of drifting folders and file icons.",
+   "thumb": "assets/thumbs/fbg-2026-12-29-meme-astronaut-lost-file.png",
+   "due": "2026-12-29"
+  },
+  {
+   "id": "fbg-2026-12-29-meme-what-it-understood",
+   "type": "facebook",
+   "title": "Meme: me describing my app idea, Claude showing what it understood",
+   "made": "2026-12-29",
+   "note": "FB group meme (midday). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-29/fbg-meme-what-it-understood.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: explains my app idea for 20 minutes 🛋️\nClaude, showing me what it understood: 💃🕺\n⠀\nHow close does AI get on the first try?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "It understood something. Not my app, but something.\n⠀\nFirst try or 10th try? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Interpretive coding.\n⠀\nTag the friend whose ideas need a dance to explain 😂"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-what-it-understood.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Me: explains my app idea for 20 minutes 🛋️\nClaude, showing me what it understood: 💃🕺\n⠀\nHow close does AI get on the first try?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: me relaxed on the couch explaining my app idea with one hand. Bottom: a Claude-head guy doing wild interpretive dance in front of a laptop, arms everywhere.",
+   "thumb": "assets/thumbs/fbg-2026-12-29-meme-what-it-understood.png",
+   "due": "2026-12-29"
+  },
+  {
+   "id": "fbg-2026-12-29-meme-year-end-two-kinds",
+   "type": "facebook",
+   "title": "Meme: two kinds of people at the end of the year",
+   "made": "2026-12-29",
+   "note": "FB group meme (afternoon). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-29/fbg-meme-year-end-two-kinds.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Two kinds of builders at the end of the year 📆\n⠀\nWhich one are you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Review or restart?\n⠀\n1 or 2 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "final-project-2027 will be finished. Probably.\n⠀\nTag the friend with 20 \"final\" repos 😂"
+     }
+    ]
+   },
+   "alt": "Two kinds of people meme. Left: reviews everything they shipped in 2026. Right: opens a new repo called final-project-2027.",
+   "thumb": "assets/thumbs/fbg-2026-12-29-meme-year-end-two-kinds.png",
+   "due": "2026-12-29"
+  },
+  {
+   "id": "fbg-2026-12-29-meme-launch-video-label",
+   "type": "facebook",
+   "title": "Meme: ingredients of every AI launch video",
+   "made": "2026-12-29",
+   "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-29/fbg-meme-launch-video-label.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Ingredients of every AI launch video 🎬\n⠀\nWhat did I miss?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"This changes everything\" x 12.\n⠀\nDo you watch launch videos? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Product you can use today: 0. Waitlist: 1.\n⠀\nTag the friend on every waitlist 👇"
+     }
+    ]
+   },
+   "alt": "Nutrition label meme. Serving: one launch, 4 minutes. Dramatic music 40 percent. This changes everything, said 12 times. Benchmarks you cannot check 8. Waitlists 1. Product you can use today 0.",
+   "thumb": "assets/thumbs/fbg-2026-12-29-meme-launch-video-label.png",
+   "due": "2026-12-29"
+  },
+  {
+   "id": "fbg-2026-12-29-meme-nye-one-pr",
+   "type": "facebook",
+   "title": "Meme: nobody, me at 11:58 PM on Dec 31 merging one PR",
+   "made": "2026-12-29",
+   "note": "FB group meme (night). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-29/fbg-meme-nye-one-pr.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Nobody:\nLiterally no one:\nMe at 11:58 PM on Dec 31: \"let me just merge this one PR\" 🎉\n⠀\nWhat will you be doing at midnight?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "2 minutes to 2027. Plenty of time.\n⠀\nYes or no: you'd do this 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "New year, same PR.\n⠀\nTag the friend who will be merging at midnight 👇"
+     }
+    ]
+   },
+   "alt": "Text meme on white. Nobody: Literally no one: Me at 11:58 PM on December 31: let me just merge this one PR. A party popper cutout in the corner.",
+   "thumb": "assets/thumbs/fbg-2026-12-29-meme-nye-one-pr.png",
+   "due": "2026-12-29"
   }
  ],
  "labels": {
