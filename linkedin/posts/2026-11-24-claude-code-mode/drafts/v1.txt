@@ -1,0 +1,14 @@
+Claude Code stopped making one tool call at a time.
+Code Mode is out. 5 steps to set it up right:
+⠀
+Claude Code has a new experimental mode that writes JavaScript to run its tools, so a big edit no longer needs dozens of separate calls, and it can run things in parallel and pass results along.
+⠀
+1. Update Claude Code to v2.1.323 or later.
+2. Set CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1.
+3. Watch the transcript, every call still shows.
+4. Use it for edits across many files, filtered searches and independent commands.
+5. Keep your deny rules and hooks on.
+⠀
+It looks like a big speed-up for anyone doing repo-wide work.
+⠀
+Repost this for a dev who lives in Claude Code.

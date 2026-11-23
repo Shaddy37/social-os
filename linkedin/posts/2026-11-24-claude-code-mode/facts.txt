@@ -1,0 +1,8 @@
+# number | what it is | source
+2.1.323 | Code Mode needs Claude Code v2.1.323 or later | https://www.infoq.com/news/2026/11/claude-code-mode/
+1 | env var CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 turns it on, off by default, experimental | https://www.infoq.com/news/2026/11/claude-code-mode/
+3 | the 3 recommended jobs: same edit across many files, searches that need filtering, independent commands | https://www.infoq.com/news/2026/11/claude-code-mode/
+2 hours | in auto or bypassPermissions mode a script can run in the background for up to 2 hours | https://www.infoq.com/news/2026/11/claude-code-mode/
+5 | the post's own 5 steps (structure, not a claim) | linkedin.txt
+# Not a number, still traceable: deny/ask rules and PreToolUse hooks still apply to each call; in auto mode the classifier reviews the script before it runs and cannot see values computed at run time; the transcript still shows each tool call and diff, the script sits in the transcript viewer. Same source.
+# Honest framing: Shadab has NOT tested Code Mode yet. No first-person results anywhere. Opinion lines only ("My take").

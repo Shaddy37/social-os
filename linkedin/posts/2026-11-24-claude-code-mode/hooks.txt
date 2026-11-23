@@ -1,0 +1,16 @@
+5 HOOK OPTIONS (line 1 + line 2). Swap the first 2 lines of linkedin.txt.
+⠀
+1) Claude Code stopped making one tool call at a time.
+Code Mode is out. 5 steps to set it up right:
+⠀
+2) Claude Code now writes code to drive its own tools.
+1 env var turns it on. Here are the 5 steps:
+⠀
+3) One env var changes how Claude Code runs your repo.
+5 steps to switch it on, and 1 catch to watch:
+⠀
+4) I'd use Claude Code's new Code Mode for 3 jobs only.
+And I'd keep 1 safety rule on the whole time:
+⠀
+5) Most people will turn on Code Mode and skip step 5.
+Step 5 is the one that keeps your repo safe:

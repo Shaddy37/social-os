@@ -1,0 +1,48 @@
+Claude Code stopped making one tool call at a time.
+Code Mode is out. 5 steps to set it up right:
+⠀
+Until now, a big edit meant dozens of separate calls.
+Read. Edit. Bash. Read again.
+⠀
+Code Mode changes the loop.
+Claude writes JavaScript that drives its own tools.
+One script runs commands in parallel.
+It passes one result straight into the next call.
+And it hands back only the output you need.
+⠀
+The setup:
+⠀
+1. Update Claude Code
+You need v2.1.323 or later.
+It's off by default and still experimental.
+⠀
+2. Set one env var
+CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1
+Unset it and you are back to normal calls.
+⠀
+3. Know what you will see
+Every tool call and diff still shows in the transcript.
+The script itself sits in the transcript viewer.
+⠀
+4. Give it the right 3 jobs
+The same edit across many files.
+Searches that need filtering.
+Commands that don't depend on each other.
+⠀
+5. Keep your guardrails on
+Deny and ask rules still check every call.
+PreToolUse hooks still fire.
+⠀
+Now the catch.
+In auto mode, the script is reviewed before it runs.
+That review can't see values made at run time.
+So a clean-looking script can still surprise you.
+⠀
+And in auto mode a script can run for up to 2 hours.
+That is a long time to not be watching.
+⠀
+My take:
+Try it on a branch first.
+Tighten your deny rules before you switch on auto.
+⠀
+Repost this for a dev who lives in Claude Code.

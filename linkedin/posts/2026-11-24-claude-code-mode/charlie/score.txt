@@ -1,0 +1,5 @@
+SCORE 89/100 (Premium Bar, scored by eye in the sandbox, not by Charlie's score-check)
+Concept 13/15 | Hierarchy 9/10 | Typography 11/12 | Spacing 9/10 | Density 9/10 | Craft 9/10 | Colour 8/8 | Assets 6/8 | Instructions 8/9 | Identity 7/8
+Below 95: the byline uses an MS monogram, not the headshot, and there is no real Claude Code logo.
+Fix: npm run charlie:render -- linkedin/posts/2026-11-24-claude-code-mode (stamps headshot.jpg), then npm run charlie:score for the real number.
+Template: Charlie lean/step-flow, 5 steps (rows 150px repeat(4,1fr) 120px). SPILL/OFFPAGE check: clean.
