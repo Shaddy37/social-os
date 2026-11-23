@@ -1,0 +1,49 @@
+MISSION 131 RUN (fb13), 2026-11-23 20:12 UTC
+bundle url found: yes
+zip 16853263 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2026-12-30-meme-fortune-cookie (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-30-meme-new-year-lock (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-30-meme-steam-ai-transformation (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-30-meme-no-ai-january (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-30-meme-resolution-tweet (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-31-meme-synthwave-projects (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-31-meme-nye-plans-chat (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-31-meme-dont-change-anything (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-31-meme-year-recap-pie (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-31-meme-letter-to-2027-me (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-01-meme-paper-mountain (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-01-meme-new-year-search (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-01-meme-ai-overview-scroll (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-01-meme-dev-resolution-starter (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-01-meme-context-window-def (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-02-meme-most-opened-podium (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-02-meme-agent-warning (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-02-meme-starred-never-opened (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-02-meme-new-year-quiz (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-02-meme-ai-wrapped-of-me (facebook_group) 3 caption blocks
+board pieces now 524
+FINAL fbg-2026-12-30-meme-fortune-cookie | due 2026-12-30 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-30-meme-new-year-lock | due 2026-12-30 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-30-meme-steam-ai-transformation | due 2026-12-30 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-30-meme-no-ai-january | due 2026-12-30 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-30-meme-resolution-tweet | due 2026-12-30 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-31-meme-synthwave-projects | due 2026-12-31 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-31-meme-nye-plans-chat | due 2026-12-31 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-31-meme-dont-change-anything | due 2026-12-31 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-31-meme-year-recap-pie | due 2026-12-31 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-31-meme-letter-to-2027-me | due 2026-12-31 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-01-meme-paper-mountain | due 2027-01-01 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-01-meme-new-year-search | due 2027-01-01 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-01-meme-ai-overview-scroll | due 2027-01-01 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-01-meme-dev-resolution-starter | due 2027-01-01 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-01-meme-context-window-def | due 2027-01-01 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-02-meme-most-opened-podium | due 2027-01-02 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-02-meme-agent-warning | due 2027-01-02 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-02-meme-starred-never-opened | due 2027-01-02 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-02-meme-new-year-quiz | due 2027-01-02 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-02-meme-ai-wrapped-of-me | due 2027-01-02 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 20 | memes 20 | problems 0
+COMMITTED
