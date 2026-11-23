@@ -199,3 +199,23 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-12-21 | meme-tab-island | meme (full) | humor | low poly island developer laptop ocean of browser tabs |
 | 2026-12-21 | meme-two-kinds-users | meme (kinds) | humor | two kinds of AI users please and thank you, types fix |
 | 2026-12-21 | meme-gemini-summary | meme (nobody) | humor | nobody not a single person Gemini summary of a 2 line email envelope |
+| 2026-12-22 | meme-anime-enter | meme (full) | humor | anime power up aura pressing enter on a long prompt |
+| 2026-12-22 | meme-tests-pass-quiz | meme (quiz) | humor | quiz AI says all tests pass, ship it, check if tests exist, ask nicer, pray |
+| 2026-12-22 | meme-dog-yesterday-code | meme (full) | humor | confused golden retriever in glasses at laptop reading yesterday's code |
+| 2026-12-22 | meme-prompt-words-podium | meme (podium) | humor | podium most used prompt words fix again please |
+| 2026-12-22 | meme-ai-horoscope | meme (horo) | humor | AI horoscope Claude ChatGPT Gemini DeepSeek Copilot local models |
+| 2026-12-23 | meme-toaster-architecture | meme (full) | humor | blueprint giant complicated machine connected to a tiny toaster |
+| 2026-12-23 | meme-vibe-error-window | meme (dialog) | humor | retro error dialog the app worked you clicked something it no longer works undo ask AI cry |
+| 2026-12-23 | meme-visit-production | meme (full) | humor | art deco travel poster visit production beach hotel on fire people running with laptops |
+| 2026-12-23 | meme-chatgpt-why | meme (search) | humor | google autocomplete chatgpt why great question 900 words table apologize confident |
+| 2026-12-23 | meme-prompt-engineer-def | meme (dictn) | humor | dictionary prompt engineer make it better 14 ways, please, LinkedIn title |
+| 2026-12-24 | meme-santa-ai-elves | meme (full) | humor | claymation Santa panics at endless scroll robot elves typing on laptops |
+| 2026-12-24 | meme-christmas-eve-lock | meme (lock) | humor | lock screen Christmas Eve Claude Code refactored 31 files GitHub build failed Vercel ChatGPT poem |
+| 2026-12-24 | meme-find-docs-reader | meme (full) | humor | seek and find crowded tech conference one person reading a book |
+| 2026-12-24 | meme-holiday-dev-starter | meme (starter) | humor | holiday break developer starter pack socks laptop gift cocoa phone blanket noodles tree |
+| 2026-12-24 | meme-two-kinds-holiday | meme (kinds) | humor | two kinds of developers on holiday laptop closed vs one small feature at dinner |
+| 2026-12-25 | meme-christmas-agent | meme (full) | humor | cozy cabin developer asleep by fireplace robot still typing on laptop |
+| 2026-12-25 | meme-eli5-sixth-time | meme (full) | humor | watercolor robot teacher picture book grown man tiny chair explain like I am 5 |
+| 2026-12-25 | meme-holiday-break-pie | meme (pie) | humor | pie chart holiday break resting eating checking code testing AI tools explaining AI to relatives |
+| 2026-12-25 | meme-dev-gift-venn | meme (venn) | humor | venn diagram developer gifts want need charger that reaches the sofa |
+| 2026-12-25 | meme-resolution-checkin | meme (progress) | humor | progress bars resolutions learn basics read docs finish side project try every AI tool |
