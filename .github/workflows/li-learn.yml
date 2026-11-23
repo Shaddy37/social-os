@@ -1,11 +1,11 @@
-# Rebuilds what the OS learns from YOUR posts (Nov 21, ideas from Charlie's OS): voiceprint, what performs, rules audit.
+# Rebuilds what the OS learns from YOUR posts (Nov 21 + 22, ideas from Charlie's OS): voiceprint, what performs, rules audit, picture audit.
 # Runs when the history or the 48h results change, when these scripts change, or by hand (Run workflow).
-# Commits only the three outputs. Never touches posts, the board or the rules.
+# Commits only the four outputs. Never touches posts, the board or the rules.
 name: li-learn
 on:
   push:
     branches: [main]
-    paths: ["data/me/study-linkedin.json", "linkedin/results.json", "scripts/voiceprint.mjs", "scripts/what-performs.mjs", "scripts/rules-audit.mjs", "scripts/lib/li-history.mjs"]
+    paths: ["data/me/study-linkedin.json", "linkedin/results.json", "scripts/voiceprint.mjs", "scripts/what-performs.mjs", "scripts/rules-audit.mjs", "scripts/lib/li-history.mjs", "scripts/pic_audit.py", "scripts/pic_rules_audit.py"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -21,17 +21,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: build voiceprint, what performs, rules audit
+      - name: build voiceprint, what performs, rules audit, picture audit
         run: |
+          pip install -q pillow
           node scripts/voiceprint.mjs || echo "voiceprint skipped"
           node scripts/what-performs.mjs > /dev/null
           node scripts/rules-audit.mjs > /dev/null
+          python3 scripts/pic_rules_audit.py > /dev/null
           echo "::group::what performs"; cat data/what-performs.md; echo "::endgroup::"
           echo "::group::rules audit"; cat data/rules-audit.md; echo "::endgroup::"
+          echo "::group::picture audit"; cat data/pic-audit.md; echo "::endgroup::"
       - name: commit the outputs
         run: |
           git config user.name brain-bot; git config user.email brain-bot@users.noreply.github.com
-          git add brand/voiceprint.json brand/VOICEPRINT.md data/what-performs.md data/rules-audit.md 2>/dev/null || true
+          git add brand/voiceprint.json brand/VOICEPRINT.md data/what-performs.md data/rules-audit.md data/pic-audit.md 2>/dev/null || true
           git diff --cached --quiet && { echo "nothing changed"; exit 0; }
-          git commit -qm "li-learn: voiceprint + what performs + rules audit rebuilt"
+          git commit -qm "li-learn: voiceprint + what performs + rules audit + picture audit rebuilt"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 6; done; exit 1
