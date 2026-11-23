@@ -27323,6 +27323,766 @@
    "alt": "Text meme on white. Nobody: Literally no one: Me at 11:58 PM on December 31: let me just merge this one PR. A party popper cutout in the corner.",
    "thumb": "assets/thumbs/fbg-2026-12-29-meme-nye-one-pr.png",
    "due": "2026-12-29"
+  },
+  {
+   "id": "fbg-2026-12-30-meme-fortune-cookie",
+   "type": "facebook",
+   "title": "Meme: 2027 predictions I don't believe, fortune cookie",
+   "made": "2026-12-30",
+   "note": "FB group meme (morning). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-30/fbg-meme-fortune-cookie.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "2027 predictions I refuse to believe 🥠\n⠀\nWhat's the least believable thing a fortune could say to a developer?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"Your code will work on the first try.\" Sure, cookie.\n⠀\nHas this ever happened to you? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Even the cookie is hallucinating.\n⠀\nTag the friend who needs this fortune 👇"
+     }
+    ]
+   },
+   "alt": "Photo of a cracked fortune cookie on a wooden table. The paper slip reads: Your code will work on the first try.",
+   "thumb": "assets/thumbs/fbg-2026-12-30-meme-fortune-cookie.png",
+   "due": "2026-12-30"
+  },
+  {
+   "id": "fbg-2026-12-30-meme-new-year-lock",
+   "type": "facebook",
+   "title": "Meme: my lock screen on January 1",
+   "made": "2026-12-30",
+   "note": "FB group meme (midday). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-30/fbg-meme-new-year-lock.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "My lock screen on January 1 📱🎆\n⠀\nWhat was your first notification of the year?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"212 files changed.\" Happy new year to me.\n⠀\nDid you leave an agent running over New Year? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "New year. Same notifications.\n⠀\nTag the friend who checked GitHub first thing 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-new-year-lock.png"
+     },
+     {
+      "label": "Main post",
+      "text": "My lock screen on January 1 📱🎆\n⠀\nWhat was your first notification of the year?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Phone lock screen at 09:14 on Friday January 1. Notifications: GitHub: 14 issues opened while you were celebrating. Calendar: 2027 goals review in 5 minutes. ChatGPT: here are 50 resolutions for developers. Claude Code: the agent you left running finished, 212 files changed.",
+   "thumb": "assets/thumbs/fbg-2026-12-30-meme-new-year-lock.png",
+   "due": "2026-12-30"
+  },
+  {
+   "id": "fbg-2026-12-30-meme-steam-ai-transformation",
+   "type": "facebook",
+   "title": "Meme: our company's AI transformation, behind the scenes, steampunk engraving",
+   "made": "2026-12-30",
+   "note": "FB group meme (afternoon). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-30/fbg-meme-steam-ai-transformation.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Our company's \"AI transformation\", behind the scenes 🚂🤖\n⠀\nIs your company's AI really AI?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The machine looks futuristic. Steve is shoveling coal.\n⠀\nHave you seen an \"AI\" feature that was just a person? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Fully automated. By Steve.\n⠀\nTag your company's Steve 👇"
+     }
+    ]
+   },
+   "alt": "Victorian steampunk engraving. A giant brass steam-powered computing machine fills a factory while one exhausted man shovels coal into its furnace by hand.",
+   "thumb": "assets/thumbs/fbg-2026-12-30-meme-steam-ai-transformation.png",
+   "due": "2026-12-30"
+  },
+  {
+   "id": "fbg-2026-12-30-meme-no-ai-january",
+   "type": "facebook",
+   "title": "Meme: me on January 1, I will code without AI, me on January 2",
+   "made": "2026-12-30",
+   "note": "FB group meme (evening). Share in: ChatGPT, OpenAI groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-30/fbg-meme-no-ai-january.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me, January 1: \"This year I code without AI\" ✍️🚫🤖\nMe, January 2: 😭🤗\n⠀\nHow long would you last without AI?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Day 1: pencil. Day 2: reunited.\n⠀\nCould you go a week without AI? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The fastest resolution ever broken.\n⠀\nTag the friend who would last 1 hour 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: me on New Year's Day proudly writing code by hand with a pencil, a crossed-out robot sign on the wall. Bottom: the next day, me hugging a ChatGPT-logo-head person and crying with relief.",
+   "thumb": "assets/thumbs/fbg-2026-12-30-meme-no-ai-january.png",
+   "due": "2026-12-30"
+  },
+  {
+   "id": "fbg-2026-12-30-meme-resolution-tweet",
+   "type": "facebook",
+   "title": "Meme: my 2027 resolution is to finish the 2026 resolution",
+   "made": "2026-12-30",
+   "note": "FB group meme (night). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-30/fbg-meme-resolution-tweet.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "The most honest resolution I've seen 😅\n⠀\nWhat's your 2027 resolution?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "A side project with a 3-year roadmap.\n⠀\nDid you finish a side project in 2026? Yes or no 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Consistency is key. Consistently unfinished.\n⠀\nTag the friend with the oldest side project 😂"
+     }
+    ]
+   },
+   "alt": "Text post screenshot. Indie Hacker: my 2027 resolution is to finish my 2026 resolution, which was to finish my 2025 side project.",
+   "thumb": "assets/thumbs/fbg-2026-12-30-meme-resolution-tweet.png",
+   "due": "2026-12-30"
+  },
+  {
+   "id": "fbg-2026-12-31-meme-synthwave-projects",
+   "type": "facebook",
+   "title": "Meme: me driving into 2027 with all my unfinished side projects, synthwave",
+   "made": "2026-12-31",
+   "note": "FB group meme (morning). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-31/fbg-meme-synthwave-projects.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me driving into 2027 with all my unfinished side projects 🌅📦📦📦\n⠀\nHow many are in your car?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "They're not unfinished. They're \"in progress\".\n⠀\nOver or under 10 side projects? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "New year. Same boxes.\n⠀\nTag the friend with the heaviest car 😂"
+     }
+    ]
+   },
+   "alt": "Synthwave poster. A confident guy in sunglasses drives a retro sports car into a neon sunset, the car piled sky high with boxes and laptops tied with rope.",
+   "thumb": "assets/thumbs/fbg-2026-12-31-meme-synthwave-projects.png",
+   "due": "2026-12-31"
+  },
+  {
+   "id": "fbg-2026-12-31-meme-nye-plans-chat",
+   "type": "facebook",
+   "title": "Meme: friend asks my New Year's Eve plans",
+   "made": "2026-12-31",
+   "note": "FB group meme (midday). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-31/fbg-meme-nye-plans-chat.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Every developer's New Year's Eve 📱🎆\n⠀\nWhat are your real plans tonight?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"Big plans.\" Database migration plans.\n⠀\nWill you code tonight? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Party in the terminal.\n⠀\nTag the friend who will be coding at midnight 👇"
+     }
+    ]
+   },
+   "alt": "Text message chat with Friend. Friend: what are you doing for New Year's Eve? Me: big plans. Friend: party? Me: Claude Code and I are migrating the database. Friend: ...",
+   "thumb": "assets/thumbs/fbg-2026-12-31-meme-nye-plans-chat.png",
+   "due": "2026-12-31"
+  },
+  {
+   "id": "fbg-2026-12-31-meme-dont-change-anything",
+   "type": "facebook",
+   "title": "Meme: just read the code, don't change anything, Claude Code",
+   "made": "2026-12-31",
+   "note": "FB group meme (afternoon). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-31/fbg-meme-dont-change-anything.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"just read the code, don't change anything\" 👀\nClaude Code: 🎨🔨🧱\n⠀\nHas Claude ever \"just looked\"?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "It was a read-only request. It became a renovation.\n⠀\nYes or no: Claude changed things you didn't ask for? 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Plan mode exists for a reason.\n⠀\nTag the friend who needs to hear about plan mode 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-dont-change-anything.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Me: \"just read the code, don't change anything\" 👀\nClaude Code: 🎨🔨🧱\n⠀\nHas Claude ever \"just looked\"?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: me politely asking a Claude-logo-head person to just look at a small house model. Bottom: the Claude-head happily repainting the room with a roller, moving furniture and knocking down a wall while I stare in shock.",
+   "thumb": "assets/thumbs/fbg-2026-12-31-meme-dont-change-anything.png",
+   "due": "2026-12-31"
+  },
+  {
+   "id": "fbg-2026-12-31-meme-year-recap-pie",
+   "type": "facebook",
+   "title": "Meme: my 2026 as a developer, pie chart",
+   "made": "2026-12-31",
+   "note": "FB group meme (evening). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-31/fbg-meme-year-recap-pie.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "My 2026 as a developer 🥧\n⠀\nWhat was your biggest slice this year?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Shipping: 10%. Still counts.\n⠀\nDid you ship more in 2026 than 2025? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Next year: bigger shipping slice. Maybe.\n⠀\nTag the friend who shipped the most 👇"
+     }
+    ]
+   },
+   "alt": "Pie chart meme. Building 20 percent, prompting 30, waiting for AI 20, fixing what AI built 20, actually shipping 10.",
+   "thumb": "assets/thumbs/fbg-2026-12-31-meme-year-recap-pie.png",
+   "due": "2026-12-31"
+  },
+  {
+   "id": "fbg-2026-12-31-meme-letter-to-2027-me",
+   "type": "facebook",
+   "title": "Meme: a letter to myself in 2027",
+   "made": "2026-12-31",
+   "note": "FB group meme (night). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-31/fbg-meme-letter-to-2027-me.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Dear 2027 me 💌\n1. Read the error first\n2. Commit before letting the AI touch anything\n3. Finish ONE thing\n⠀\nWhat would you add?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Simple rules. Hardest year.\n⠀\nWhich one will you break first? 1, 2 or 3 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Same letter as last year. Different year at the top.\n⠀\nTag the friend who needs rule 2 😂"
+     }
+    ]
+   },
+   "alt": "Handwritten-style note on lined paper with a party popper. Dear 2027 me: please read the error first, commit before asking the AI to change anything, and finish one thing.",
+   "thumb": "assets/thumbs/fbg-2026-12-31-meme-letter-to-2027-me.png",
+   "due": "2026-12-31"
+  },
+  {
+   "id": "fbg-2027-01-01-meme-paper-mountain",
+   "type": "facebook",
+   "title": "Meme: me after finishing 1 of my 40 resolutions, paper craft",
+   "made": "2027-01-01",
+   "note": "FB group meme (morning). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-01/fbg-meme-paper-mountain.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me after finishing 1 of my 40 New Year resolutions 🚩\n⠀\nHow many resolutions did you make?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "One down. A mountain to go.\n⠀\nBe honest: how many will you finish? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Small wins count. Right?\n⠀\nTag the friend with 40 resolutions 😂"
+     }
+    ]
+   },
+   "alt": "Paper-cut craft diorama. A tiny happy developer plants a red flag on a small hill in front of a giant mountain made of sticky notes and to-do cards.",
+   "thumb": "assets/thumbs/fbg-2027-01-01-meme-paper-mountain.png",
+   "due": "2027-01-01"
+  },
+  {
+   "id": "fbg-2027-01-01-meme-new-year-search",
+   "type": "facebook",
+   "title": "Meme: how to, January 1 Google autocomplete",
+   "made": "2027-01-01",
+   "note": "FB group meme (midday). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-01/fbg-meme-new-year-search.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "January 1 search history 🔎\n⠀\nWhich one did you search?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The domain one hurts. I own 23.\n⠀\nPick one, 1 to 5 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Same searches every January.\n⠀\nTag the friend who needs number 5 😂"
+     }
+    ]
+   },
+   "alt": "Google search box meme. Query: how to stop. Suggestions: opening new AI tools, starting new side projects, saying I will learn the basics later, checking GitHub on holidays, buying domains at night.",
+   "thumb": "assets/thumbs/fbg-2027-01-01-meme-new-year-search.png",
+   "due": "2027-01-01"
+  },
+  {
+   "id": "fbg-2027-01-01-meme-ai-overview-scroll",
+   "type": "facebook",
+   "title": "Meme: googling a simple question vs Google's AI Overview",
+   "made": "2027-01-01",
+   "note": "FB group meme (afternoon). Share in: Gemini, Google AI groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-01/fbg-meme-ai-overview-scroll.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: googles a simple question 🔎\nGoogle's AI Overview: 📜📜📜\n⠀\nDo you scroll past it or read it?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The websites are back there. Somewhere.\n⠀\nAI Overview: helpful or in the way? 1 or 2 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "I just wanted one link.\n⠀\nTag the friend who scrolls straight past 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-ai-overview-scroll.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Me: googles a simple question 🔎\nGoogle's AI Overview: 📜📜📜\n⠀\nDo you scroll past it or read it?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: me typing a very simple question into a search box. Bottom: a Gemini-star-head person in a doorway holding a giant unrolled scroll that blocks the whole view, website signs buried behind it.",
+   "thumb": "assets/thumbs/fbg-2027-01-01-meme-ai-overview-scroll.png",
+   "due": "2027-01-01"
+  },
+  {
+   "id": "fbg-2027-01-01-meme-dev-resolution-starter",
+   "type": "facebook",
+   "title": "Meme: New Year developer starter pack",
+   "made": "2027-01-01",
+   "note": "FB group meme (evening). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-01/fbg-meme-dev-resolution-starter.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "The New Year developer starter pack 🏋️📓\n⠀\nWhich one are you already ignoring?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Dumbbells: now a laptop stand.\n⠀\nHow many of these did you buy this week? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "By February it's just the laptop again.\n⠀\nTag the friend with the unopened gym bag 😂"
+     }
+    ]
+   },
+   "alt": "Starter pack meme. Gym bag never opened, planner used for 4 days, running shoes still in the box, salad for one day, seedling, water glass, vitamins, books about focus, dumbbells as a laptop stand.",
+   "thumb": "assets/thumbs/fbg-2027-01-01-meme-dev-resolution-starter.png",
+   "due": "2027-01-01"
+  },
+  {
+   "id": "fbg-2027-01-01-meme-context-window-def",
+   "type": "facebook",
+   "title": "Meme: dictionary definition of context window",
+   "made": "2027-01-01",
+   "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-01/fbg-meme-context-window-def.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "context window (noun) 📖\n⠀\nWhich definition is the most true?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Definition 3 is a personal attack.\n⠀\n1, 2 or 3? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Me and the AI, both forgetting the start of the conversation.\n⠀\nTag the friend with a small context window 😂"
+     }
+    ]
+   },
+   "alt": "Fake dictionary entry. context window, noun. 1. The amount of your conversation an AI remembers. 2. Why it forgot the thing you said at the start. 3. Also my memory after 3 meetings.",
+   "thumb": "assets/thumbs/fbg-2027-01-01-meme-context-window-def.png",
+   "due": "2027-01-01"
+  },
+  {
+   "id": "fbg-2027-01-02-meme-most-opened-podium",
+   "type": "facebook",
+   "title": "Meme: my most opened apps of 2026, podium",
+   "made": "2027-01-02",
+   "note": "FB group meme (morning). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-02/fbg-meme-most-opened-podium.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "My most opened apps of 2026 🏆\n⠀\nWhat's on your podium?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Third place: the calculator. To check the AI's math.\n⠀\nWhich AI won your year? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The podium never lies.\n⠀\nTag a friend and guess their top 3 😂"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-most-opened-podium.png"
+     },
+     {
+      "label": "Main post",
+      "text": "My most opened apps of 2026 🏆\n⠀\nWhat's on your podium?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Podium meme with logos. First: ChatGPT. Second: Claude. Third: the calculator, for checking AI math.",
+   "thumb": "assets/thumbs/fbg-2027-01-02-meme-most-opened-podium.png",
+   "due": "2027-01-02"
+  },
+  {
+   "id": "fbg-2027-01-02-meme-agent-warning",
+   "type": "facebook",
+   "title": "Meme: warning sign, agent running unattended",
+   "made": "2027-01-02",
+   "note": "FB group meme (midday). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-02/fbg-meme-agent-warning.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "⚠️ WARNING\nAgent running unattended.\n⠀\nWho needs this sign on their desk?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"Please do not press yes to everything.\"\n⠀\nDo you leave agents running alone? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Supervision recommended. Snacks optional.\n⠀\nTag the friend whose agent runs all night 👇"
+     }
+    ]
+   },
+   "alt": "Yellow hazard sign. WARNING. Agent running unattended. If found, please do not press yes to everything.",
+   "thumb": "assets/thumbs/fbg-2027-01-02-meme-agent-warning.png",
+   "due": "2027-01-02"
+  },
+  {
+   "id": "fbg-2027-01-02-meme-starred-never-opened",
+   "type": "facebook",
+   "title": "Meme: me starring a cool repo, 2 years later",
+   "made": "2027-01-02",
+   "note": "FB group meme (afternoon). Share in: open source AI, local LLM, GitHub groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-02/fbg-meme-starred-never-opened.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: stars a cool repo ⭐🤩\nMe, 2 years later, never opened it: 🕸️📱\n⠀\nHow many repos have you starred and never used?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Stars are bookmarks we never open.\n⠀\nOver or under 100 starred repos? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Starred. Saved. Forgotten.\n⠀\nTag the friend with 1,000 stars 😂"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: me excitedly clicking a star on a cool project. Bottom: two years later the project is an old dusty box in cobwebs on a shelf and I walk past scrolling my phone.",
+   "thumb": "assets/thumbs/fbg-2027-01-02-meme-starred-never-opened.png",
+   "due": "2027-01-02"
+  },
+  {
+   "id": "fbg-2027-01-02-meme-new-year-quiz",
+   "type": "facebook",
+   "title": "Meme: quiz, it is January 2, your side project is",
+   "made": "2027-01-02",
+   "note": "FB group meme (evening). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-02/fbg-meme-new-year-quiz.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Quiz time 📝\nIt's January 2. Your side project is:\nA) Finished\nB) In progress\nC) A NEW one, started today\nD) Just a domain name\n⠀\nYour answer?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "C and D are the same answer for most of us.\n⠀\nA, B, C or D? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "January 2: the busiest day for new repos.\n⠀\nTag the friend who picked C 😂"
+     }
+    ]
+   },
+   "alt": "Multiple choice quiz meme. It is January 2. Your side project is: A finished. B in progress. C a new one, started today, circled. D a domain name.",
+   "thumb": "assets/thumbs/fbg-2027-01-02-meme-new-year-quiz.png",
+   "due": "2027-01-02"
+  },
+  {
+   "id": "fbg-2027-01-02-meme-ai-wrapped-of-me",
+   "type": "facebook",
+   "title": "Meme: the AI's 2026 wrapped about me",
+   "made": "2027-01-02",
+   "note": "FB group meme (night). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2027-01-02/fbg-meme-ai-wrapped-of-me.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "If my AI made a 2026 Wrapped about me 🎁\n⠀\nWhat would yours say about you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"Do not change anything\": 340. \"Changed it anyway\": 340. Perfect match.\n⠀\nWould you want to see your AI's Wrapped? Yes or no 😂"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Top word: \"again\". Every year.\n⠀\nTag the friend whose Wrapped would be wild 👇"
+     }
+    ]
+   },
+   "alt": "Year in review card with a purple to orange gradient. My AI's 2026 wrapped, about me. Most asked question: why is this not working. Times I said do not change anything: 340. Times it changed something anyway: 340. Favorite word: again.",
+   "thumb": "assets/thumbs/fbg-2027-01-02-meme-ai-wrapped-of-me.png",
+   "due": "2027-01-02"
   }
  ],
  "labels": {
