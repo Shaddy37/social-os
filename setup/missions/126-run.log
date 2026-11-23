@@ -1,0 +1,39 @@
+MISSION 126 RUN (fb8), 2026-11-23 19:28 UTC
+bundle url found: yes
+zip 27936300 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2026-12-09-meme-few-comments (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-09-meme-chat-vs-code (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-09-meme-thinking-yes (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-10-meme-want-me-to-also (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-10-meme-google-graveyard (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-10-meme-edit-my-shirt (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-11-meme-issues-vs-pr (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-11-meme-linux-dinner (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-11-meme-error-hot-potato (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-12-meme-interview-banana (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-12-meme-basics-later (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-12-meme-chat-history (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-13-meme-agent-flights (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-13-meme-four-hours-30-seconds (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-13-meme-keynote-features (facebook_group) 3 caption blocks
+board pieces now 426
+FINAL fbg-2026-12-09-meme-few-comments | due 2026-12-09 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-09-meme-chat-vs-code | due 2026-12-09 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-09-meme-thinking-yes | due 2026-12-09 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-10-meme-want-me-to-also | due 2026-12-10 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-10-meme-google-graveyard | due 2026-12-10 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-10-meme-edit-my-shirt | due 2026-12-10 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-11-meme-issues-vs-pr | due 2026-12-11 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-11-meme-linux-dinner | due 2026-12-11 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-11-meme-error-hot-potato | due 2026-12-11 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-12-meme-interview-banana | due 2026-12-12 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-12-meme-basics-later | due 2026-12-12 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-12-meme-chat-history | due 2026-12-12 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-13-meme-agent-flights | due 2026-12-13 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-13-meme-four-hours-30-seconds | due 2026-12-13 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-13-meme-keynote-features | due 2026-12-13 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 15 | memes 15 | problems 0
+COMMITTED
