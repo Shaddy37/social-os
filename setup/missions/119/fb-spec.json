@@ -1,0 +1,142 @@
+[
+ {
+  "id": "fbg-2026-12-01-meme-tab-complete",
+  "folder": "2026-12-01-meme-tab-complete",
+  "made": "2026-12-01",
+  "file": "fbg-meme-tab-complete.png",
+  "title": "Meme: tab complete finishing my line, then my whole app",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Tab complete finishing my line, a ghost gently pressing the last key. Bottom: Tab complete finishing my whole app, the developer with arms crossed while ghost hands type and papers fly out."
+ },
+ {
+  "id": "fbg-2026-12-01-meme-commit-messages",
+  "folder": "2026-12-01-meme-commit-messages",
+  "made": "2026-12-01",
+  "file": "fbg-meme-commit-messages.png",
+  "title": "Meme: commit messages at 9 AM vs 9 PM",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel meme. Top: My commit messages at 9 AM, a clean line: feat: add user authentication with OAuth. Bottom: At 9 PM: fix, fix again, pls work, ok."
+ },
+ {
+  "id": "fbg-2026-12-02-meme-perfect-setup",
+  "folder": "2026-12-02-meme-perfect-setup",
+  "made": "2026-12-02",
+  "file": "fbg-meme-perfect-setup.png",
+  "title": "Meme: 6 hours on the dev setup, the project is a to-do list",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Me after 6 hours setting up the perfect dev environment, proud in front of three monitors and a glowing keyboard. Bottom: The project, a plain app with three checkboxes."
+ },
+ {
+  "id": "fbg-2026-12-02-meme-make-it-professional",
+  "folder": "2026-12-02-meme-make-it-professional",
+  "made": "2026-12-02",
+  "file": "fbg-meme-make-it-professional.png",
+  "title": "Meme: asking AI to make it professional, it adds seamless and elevate",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel meme. Top: Me asking: make my landing page copy sound more professional. Bottom: The AI: Elevate your workflow with our seamless, cutting-edge, robust solution. Unlock your potential today."
+ },
+ {
+  "id": "fbg-2026-12-03-meme-junior-then-now",
+  "folder": "2026-12-03-meme-junior-then-now",
+  "made": "2026-12-03",
+  "file": "fbg-meme-junior-then-now.png",
+  "title": "Meme: junior dev 2016 reads books, 2026 asks 3 AIs and picks one",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Junior dev in 2016, reading thick books next to an old computer. Bottom: Junior dev in 2026, pointing between three laptops with chat windows like eeny meeny miny moe."
+ },
+ {
+  "id": "fbg-2026-12-03-meme-trust-rows",
+  "folder": "2026-12-03-meme-trust-rows",
+  "made": "2026-12-03",
+  "file": "fbg-meme-trust-rows.png",
+  "title": "Meme: things I trust, the agent saying I tested it",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Meme titled Things I trust, rows: my compiler yes, my tests yes, my backups yes, the agent saying I tested it, no."
+ },
+ {
+  "id": "fbg-2026-12-04-meme-api-key-pushed",
+  "folder": "2026-12-04-meme-api-key-pushed",
+  "made": "2026-12-04",
+  "file": "fbg-meme-api-key-pushed.png",
+  "title": "Meme: git push, then realizing the API key was in the commit",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Me pressing git push, relaxed and smiling. Bottom: Me 4 seconds later, realizing my API key was in that commit, panicking as a glowing key flies away."
+ },
+ {
+  "id": "fbg-2026-12-04-meme-bug-fix-loop",
+  "folder": "2026-12-04-meme-bug-fix-loop",
+  "made": "2026-12-04",
+  "file": "fbg-meme-bug-fix-loop.png",
+  "title": "Meme: how I fix a bug in 2026, the loop",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Meme titled How I fix a bug in 2026, arrow chain: paste the error into the AI, it fixes it and adds 2 new bugs, paste those 2 errors, back to the original bug."
+ },
+ {
+  "id": "fbg-2026-12-05-meme-free-tier-bill",
+  "folder": "2026-12-05-meme-free-tier-bill",
+  "made": "2026-12-05",
+  "file": "fbg-meme-free-tier-bill.png",
+  "title": "Meme: it is on the free tier, then the bill after one viral post",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Me saying it is on the free tier, it is fine, relaxing in a beach chair with a laptop. Bottom: The bill after one viral post, an extremely long invoice unrolling across the floor."
+ },
+ {
+  "id": "fbg-2026-12-05-meme-readme-day-one",
+  "folder": "2026-12-05-meme-readme-day-one",
+  "made": "2026-12-05",
+  "file": "fbg-meme-readme-day-one.png",
+  "title": "Meme: README on day 1 vs after 6 months",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel meme. Top: My README on day 1, a tidy document with a title, badges, features, install, usage and contributing sections. Bottom: My README after 6 months: TODO write readme."
+ },
+ {
+  "id": "fbg-2026-12-06-meme-agent-waiting",
+  "folder": "2026-12-06-meme-agent-waiting",
+  "made": "2026-12-06",
+  "file": "fbg-meme-agent-waiting.png",
+  "title": "Meme: I start the agent and make coffee, it waited for permission the whole time",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel meme. Top: Me starting the agent and going to make coffee, whistling. Bottom: The agent the whole time, a terminal asking: Allow this command? npm install. y or n."
+ },
+ {
+  "id": "fbg-2026-12-06-meme-why-this-way",
+  "folder": "2026-12-06-meme-why-this-way",
+  "made": "2026-12-06",
+  "file": "fbg-meme-why-this-way.png",
+  "title": "Meme: explaining my code, then someone asks why",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Me in code review explaining my code, confident at the screen with a pointer. Bottom: Someone asks why did you do it this way, the developer sweating and checking a chat on a phone under the table."
+ },
+ {
+  "id": "fbg-2026-12-07-meme-sandcastle-users",
+  "folder": "2026-12-07-meme-sandcastle-users",
+  "made": "2026-12-07",
+  "file": "fbg-meme-sandcastle-users.png",
+  "title": "Meme: my code in testing vs my code meeting real users",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: My code in testing, a proud developer presenting a tall sandcastle on a sunny beach. Bottom: My code meeting real users, a giant wave and a crowd crashing over the sandcastle."
+ },
+ {
+  "id": "fbg-2026-12-07-meme-vibe-vs-read",
+  "folder": "2026-12-07-meme-vibe-vs-read",
+  "made": "2026-12-07",
+  "file": "fbg-meme-vibe-vs-read.png",
+  "title": "Meme: when vibe coding works vs when I have to read the code",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: When the vibe coding works, the developer dancing with headphones. Bottom: When I have to read the code, the developer crying in a mountain of printed code."
+ }
+]

@@ -51,3 +51,17 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-11-29 | meme-scrolled-past-plan | meme (two) | humor | scrolling past the 9-step plan bored mouse wheel blur, step 7 drop the old users table horror database warning |
 | 2026-11-30 | meme-good-stopping-point | meme (two) | humor | I will stop at a good point daylight stretch, the good point night wild hair many empty mugs still typing |
 | 2026-11-30 | meme-ai-powered-platform | meme (img_ui) | humor | pitching an AI-powered platform glowing brain stage investors, the platform function return askAI input that is the platform |
+| 2026-12-01 | meme-tab-complete | meme (two) | humor | tab complete ghost finishing my line, ghost hands typing whole app papers flying arms crossed |
+| 2026-12-01 | meme-commit-messages | meme (ui2) | humor | commit messages 9 AM feat add user authentication with OAuth, 9 PM fix, fix again, pls work, ok |
+| 2026-12-02 | meme-perfect-setup | meme (two) | humor | 6 hours setting up perfect dev environment three monitors glowing keyboard, the project plain to-do app three checkboxes |
+| 2026-12-02 | meme-make-it-professional | meme (ui2) | humor | make my landing page copy sound more professional, elevate your workflow seamless cutting-edge robust unlock your potential |
+| 2026-12-03 | meme-junior-then-now | meme (two) | humor | junior dev 2016 thick books old computer, 2026 three laptops with chat windows eeny meeny pick the most confident answer |
+| 2026-12-03 | meme-trust-rows | meme (rows) | humor | Things I trust rows, my compiler yes, my tests yes, my backups yes, the agent saying I tested it no |
+| 2026-12-04 | meme-api-key-pushed | meme (two) | humor | git push relaxed, 4 seconds later API key was in that commit, glowing key flying away panic |
+| 2026-12-04 | meme-bug-fix-loop | meme (chain) | humor | How I fix a bug in 2026 chain, paste the error, fixes it adds 2 new bugs, paste those, back to the original bug |
+| 2026-12-05 | meme-free-tier-bill | meme (two) | humor | it is on the free tier beach chair laptop sunglasses, the bill after one viral post very long invoice unrolling |
+| 2026-12-05 | meme-readme-day-one | meme (ui2) | humor | README on day 1 title badges features install usage contributing, after 6 months TODO write readme |
+| 2026-12-06 | meme-agent-waiting | meme (img_ui) | humor | starts the agent walks to coffee machine whistling, the agent the whole time allow this command npm install y n |
+| 2026-12-06 | meme-why-this-way | meme (two) | humor | code review confident pointer, someone asks why did you do it this way, sweating checking chat on phone under the table |
+| 2026-12-07 | meme-sandcastle-users | meme (two) | humor | my code in testing proud sandcastle sunny beach, meeting real users giant wave crowd crashing sandcastle |
+| 2026-12-07 | meme-vibe-vs-read | meme (two) | humor | when the vibe coding works dancing headphones music notes, when I have to read the code crying in a mountain of printed code |
