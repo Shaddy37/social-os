@@ -1,0 +1,37 @@
+MISSION 119 RUN (fb2), 2026-11-23 18:12 UTC
+bundle url found: yes
+zip 8963762 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2026-12-01-meme-tab-complete (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-01-meme-commit-messages (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-02-meme-perfect-setup (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-02-meme-make-it-professional (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-03-meme-junior-then-now (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-03-meme-trust-rows (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-04-meme-api-key-pushed (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-04-meme-bug-fix-loop (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-05-meme-free-tier-bill (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-05-meme-readme-day-one (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-06-meme-agent-waiting (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-06-meme-why-this-way (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-07-meme-sandcastle-users (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-07-meme-vibe-vs-read (facebook_group) 3 caption blocks
+board pieces now 330
+FINAL fbg-2026-12-01-meme-tab-complete | due 2026-12-01 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-01-meme-commit-messages | due 2026-12-01 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-02-meme-perfect-setup | due 2026-12-02 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-02-meme-make-it-professional | due 2026-12-02 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-03-meme-junior-then-now | due 2026-12-03 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-03-meme-trust-rows | due 2026-12-03 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-04-meme-api-key-pushed | due 2026-12-04 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-04-meme-bug-fix-loop | due 2026-12-04 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-05-meme-free-tier-bill | due 2026-12-05 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-05-meme-readme-day-one | due 2026-12-05 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-06-meme-agent-waiting | due 2026-12-06 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-06-meme-why-this-way | due 2026-12-06 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-07-meme-sandcastle-users | due 2026-12-07 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-07-meme-vibe-vs-read | due 2026-12-07 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 14 | memes 14 | problems 0
+COMMITTED
