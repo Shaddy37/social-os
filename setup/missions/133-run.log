@@ -1,0 +1,111 @@
+MISSION 133 RUN (fb15), 2026-11-23 20:22 UTC
+bundle url found: yes
+zip 23204006 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2027-01-08-meme-monk-copying (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-08-meme-tweet-junior-senior (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-08-meme-greek-vase-ai (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-08-meme-lock-morning (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-08-meme-cctv-done-for-today (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-09-meme-barbarian-config (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-09-meme-claude-jenga (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-09-meme-quiz-pr-review (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-09-meme-sloth-thinking (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-09-meme-oss-starter-pack (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-10-meme-duck-interview (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-10-meme-drake-commit (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-10-meme-evolution-dev (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-10-meme-claude-binder (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-10-meme-align-prompts (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-11-meme-sock-puppet-demo (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-11-meme-imsg-dev-friend (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-11-meme-chatgpt-dinner (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-11-meme-horo-vibe (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-11-meme-warn-prod (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-12-meme-hf-boxes (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-12-meme-progress-learning (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-12-meme-podium-excuses (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-12-meme-search-claude-code (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-12-meme-dictn-agent (facebook_group) 3 caption blocks
+board pieces now 574
+FINAL fbg-2027-01-08-meme-monk-copying | due 2027-01-08 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-08-meme-tweet-junior-senior | due 2027-01-08 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-08-meme-greek-vase-ai | due 2027-01-08 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-08-meme-lock-morning | due 2027-01-08 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-08-meme-cctv-done-for-today | due 2027-01-08 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-09-meme-barbarian-config | due 2027-01-09 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-09-meme-claude-jenga | due 2027-01-09 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-09-meme-quiz-pr-review | due 2027-01-09 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-09-meme-sloth-thinking | due 2027-01-09 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-09-meme-oss-starter-pack | due 2027-01-09 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-10-meme-duck-interview | due 2027-01-10 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-10-meme-drake-commit | due 2027-01-10 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-10-meme-evolution-dev | due 2027-01-10 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-10-meme-claude-binder | due 2027-01-10 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-10-meme-align-prompts | due 2027-01-10 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-11-meme-sock-puppet-demo | due 2027-01-11 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-11-meme-imsg-dev-friend | due 2027-01-11 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-11-meme-chatgpt-dinner | due 2027-01-11 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-11-meme-horo-vibe | due 2027-01-11 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-11-meme-warn-prod | due 2027-01-11 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-12-meme-hf-boxes | due 2027-01-12 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-12-meme-progress-learning | due 2027-01-12 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-12-meme-podium-excuses | due 2027-01-12 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-12-meme-search-claude-code | due 2027-01-12 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-12-meme-dictn-agent | due 2027-01-12 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 25 | memes 25 | problems 0
+COMMITTED
+DAY 2026-11-24 | memes 5 | on X 1
+DAY 2026-11-25 | memes 5 | on X 1
+DAY 2026-11-26 | memes 5 | on X 1
+DAY 2026-11-27 | memes 5 | on X 1
+DAY 2026-11-28 | memes 5 | on X 1
+DAY 2026-11-29 | memes 5 | on X 1
+DAY 2026-11-30 | memes 5 | on X 1
+DAY 2026-12-01 | memes 5 | on X 1
+DAY 2026-12-02 | memes 5 | on X 1
+DAY 2026-12-03 | memes 5 | on X 1
+DAY 2026-12-04 | memes 5 | on X 1
+DAY 2026-12-05 | memes 5 | on X 1
+DAY 2026-12-06 | memes 5 | on X 1
+DAY 2026-12-07 | memes 5 | on X 1
+DAY 2026-12-08 | memes 5 | on X 1
+DAY 2026-12-09 | memes 5 | on X 1
+DAY 2026-12-10 | memes 5 | on X 1
+DAY 2026-12-11 | memes 5 | on X 1
+DAY 2026-12-12 | memes 5 | on X 1
+DAY 2026-12-13 | memes 5 | on X 1
+DAY 2026-12-14 | memes 5 | on X 1
+DAY 2026-12-15 | memes 5 | on X 1
+DAY 2026-12-16 | memes 5 | on X 1
+DAY 2026-12-17 | memes 5 | on X 1
+DAY 2026-12-18 | memes 5 | on X 1
+DAY 2026-12-19 | memes 5 | on X 1
+DAY 2026-12-20 | memes 5 | on X 1
+DAY 2026-12-21 | memes 5 | on X 1
+DAY 2026-12-22 | memes 5 | on X 1
+DAY 2026-12-23 | memes 5 | on X 1
+DAY 2026-12-24 | memes 5 | on X 1
+DAY 2026-12-25 | memes 5 | on X 1
+DAY 2026-12-26 | memes 5 | on X 1
+DAY 2026-12-27 | memes 5 | on X 1
+DAY 2026-12-28 | memes 5 | on X 1
+DAY 2026-12-29 | memes 5 | on X 1
+DAY 2026-12-30 | memes 5 | on X 1
+DAY 2026-12-31 | memes 5 | on X 1
+DAY 2027-01-01 | memes 5 | on X 1
+DAY 2027-01-02 | memes 5 | on X 1
+DAY 2027-01-03 | memes 5 | on X 1
+DAY 2027-01-04 | memes 5 | on X 1
+DAY 2027-01-05 | memes 5 | on X 1
+DAY 2027-01-06 | memes 5 | on X 1
+DAY 2027-01-07 | memes 5 | on X 1
+DAY 2027-01-08 | memes 5 | on X 1
+DAY 2027-01-09 | memes 5 | on X 1
+DAY 2027-01-10 | memes 5 | on X 1
+DAY 2027-01-11 | memes 5 | on X 1
+DAY 2027-01-12 | memes 5 | on X 1
+SHUFFLE memes 250 | moved 250 | kept (posted) 0 | days 50 | problems 0
+SHUFFLE COMMITTED
