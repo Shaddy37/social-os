@@ -1,7 +1,7 @@
 // scripts/li-gate-selftest.mjs: breaks a good post on purpose, one way at a time. Every break must FAIL the gate.
 // If a break passes, that check is blind. If it fails for a DIFFERENT reason, that check is blind too (expected FAIL text per case).
 // Usage: npm run gate:selftest
-import fs from "node:fs"; import os from "node:os"; import path from "node:path"; import crypto from "node:crypto"; import { gate, verify } from "./li-gate.mjs";
+import fs from "node:fs"; import os from "node:os"; import path from "node:path"; import crypto from "node:crypto"; import { gate, verify, ideaSha } from "./li-gate.mjs"; import { spawnSync } from "node:child_process";
 const GOOD = {
   "linkedin.txt": ["5 Claude Code hooks saved me 40 minutes every day.", "I stopped retyping the same checks. The agent runs them now.", "\u2800",
     "I build GoPickStack alone with Claude Code. Every evening I was pasting the same test command, the same lint command and the same deploy check.",
@@ -41,7 +41,7 @@ const CASES = [
   ["review names no winner", f => { f["review.md"] = f["review.md"].replace(/^Compared against:.*$/m, "Compared against:"); }, /names no past winner/],
 ];
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "li-gate-")); let n = 0, bad = 0;
-const make = (name, files) => { const d = path.join(tmp, "2026-11-22-" + name.replace(/\W+/g, "-")); fs.mkdirSync(d);
+const make = (name, files, date = "2026-11-22") => { const d = path.join(tmp, date + "-" + name.replace(/\W+/g, "-")); fs.mkdirSync(d);
   const sha = crypto.createHash("sha256").update(files["linkedin.txt"] + (files.staleReview ? "\nedited later" : "")).digest("hex");
   for (const [k, v] of Object.entries(files)) if (k !== "staleReview") fs.writeFileSync(path.join(d, k), k === "review.md" ? v.replace("{SHA}", sha) : v);
   if (files.staleReview) fs.writeFileSync(path.join(d, "review.md"), files["review.md"].replace("{SHA}", crypto.createHash("sha256").update(files["linkedin.txt"]).digest("hex"))), fs.appendFileSync(path.join(d, "linkedin.txt"), "\nedited later");
@@ -54,6 +54,46 @@ for (const [name, brk, want] of CASES) { const f = { ...GOOD }; brk(f); const r 
   if (!r.fail) { bad++; console.log(`FAIL  BLIND: "${name}" passed the gate`); }
   else if (!fails.some(l => want.test(l))) { bad++; console.log(`FAIL  WRONG REASON: "${name}" failed, but not on ${want}:\n        ${fails.join("\n        ")}`); }
   else console.log(`PASS  caught: ${name}`); }
+// round 2 (folders from 2026-11-23): Idea + Layout in the brief, idea.md scored, real picture check
+const PY = spawnSync("python3", ["-c", `
+from PIL import Image, ImageDraw
+import sys
+def page(gap=False):
+    im = Image.new("RGB", (1080, 1350), "white"); d = ImageDraw.Draw(im)
+    for y in range(70, 1290, 40): d.rectangle([100, y, 980, y + 20], fill="#111")
+    if gap: d.rectangle([60, 500, 1020, 800], fill="white")
+    return im
+page().save(sys.argv[1]); page(True).save(sys.argv[2])`, path.join(tmp, "good.png"), path.join(tmp, "gap.png")], { encoding: "utf8" });
+if (PY.status !== 0) console.log("SKIP  round 2 picture cases: python3 + Pillow missing (pip install pillow)");
+else {
+  const IDEA = "5 Claude Code hooks that run my checks so I stop retyping them";
+  const B2 = GOOD["brief.txt"] + `Idea: ${IDEA}\nLayout: list\n`;
+  const IM = s => `# Idea check\n\nidea-sha: ${ideaSha(IDEA)}\nIdea: ${IDEA}\n\n## Auto\nProven fit: 2 /3 : closest: hooks post (1.5x)\nDuplicate: none in the last 30 days\n\n## You score these\n${s}\n\n## Verdict\nChange:\n`;
+  const SCORED = "Audience: 2 : solo devs stop for time saved\nFirst-hand edge: 2 : my own time log\nPositioning: 2 : builder shipping with agents\nFormat: 1 : a list fits 5 hooks";
+  const N2 = { ...GOOD, "brief.txt": B2, "idea.md": IM(SCORED), "visual.png": fs.readFileSync(path.join(tmp, "good.png")) };
+  const R2 = [
+    ["no Idea line", f => { f["brief.txt"] = GOOD["brief.txt"] + "Layout: list\n"; }, /no "Idea:" line/],
+    ["layout not named", f => { f["brief.txt"] = GOOD["brief.txt"] + `Idea: ${IDEA}\nLayout: nice\n`; }, /Layout:" must be one of/],
+    ["no idea.md", f => { delete f["idea.md"]; }, /idea.md is missing/],
+    ["idea.md not scored", f => { f["idea.md"] = IM("Audience: <<0-2>> : <<why>>\nFirst-hand edge: 2 : x\nPositioning: 2 : x\nFormat: 1 : x"); }, /not scored/],
+    ["idea scores a KILL", f => { f["idea.md"] = IM("Audience: 0 : nobody\nFirst-hand edge: 0 : generic\nPositioning: 1 : meh\nFormat: 0 : wrong").replace("Proven fit: 2", "Proven fit: 1"); }, /KILL \(2\/10\)/],
+    ["ADAPT with no change written", f => { f["idea.md"] = IM("Audience: 1 : some\nFirst-hand edge: 1 : some\nPositioning: 2 : yes\nFormat: 1 : yes"); }, /ADAPT \(7\/10\) and no Change/],
+    ["same idea went out last week", f => { f["idea.md"] = f["idea.md"].replace("Duplicate: none in the last 30 days", "Duplicate: KILL : same idea as 2026-11-18-hooks"); }, /KILL, the same idea/],
+    ["Idea changed after idea.md", f => { f["brief.txt"] = GOOD["brief.txt"] + "Idea: something else entirely now\nLayout: list\n"; }, /Idea line changed/],
+    ["picture with a big empty band", f => { f["visual.png"] = fs.readFileSync(path.join(tmp, "gap.png")); }, /visual.png: empty band/],
+    ["picture is not readable", f => { f["visual.png"] = "PNG"; }, /NOT MEASURED/],
+  ];
+  { const r = await gate(make("r2-good", N2, "2026-11-23"), { offline: true }); n++;
+    if (r.fail) { bad++; console.log("FAIL  the good round-2 post does not pass:\n" + r.log.filter(l => /FAIL|FIX/.test(l)).join("\n")); } else console.log("PASS  good round-2 post passes (idea GREENLIGHT, picture clean)"); }
+  { const f = { ...N2, "visual.png": fs.readFileSync(path.join(tmp, "gap.png")) }; f["review.md"] = f["review.md"].replace(/## Accepted trade-offs\n/, "## Accepted trade-offs\n- empty band under the title: it frames the one number on purpose\n");
+    const r = await gate(make("r2-traded", f, "2026-11-23"), { offline: true }); n++;
+    if (r.fail) { bad++; console.log("FAIL  an empty band written up as a trade-off still blocks:\n" + r.log.filter(l => /FAIL/.test(l)).join("\n")); } else console.log("PASS  empty band accepted as a trade-off only WARNs"); }
+  for (const [name, brk, want] of R2) { const f = { ...N2 }; brk(f); const r = await gate(make(name, f, "2026-11-23"), { offline: true }); n++;
+    const fails = r.log.filter(l => /^\s*FAIL/.test(l));
+    if (!r.fail) { bad++; console.log(`FAIL  BLIND: "${name}" passed the gate`); }
+    else if (!fails.some(l => want.test(l))) { bad++; console.log(`FAIL  WRONG REASON: "${name}" failed, but not on ${want}:\n        ${fails.join("\n        ")}`); }
+    else console.log(`PASS  caught: ${name}`); }
+}
 { const d = make("edit-after-pass", GOOD); fs.writeFileSync(path.join(d, ".gate.json"), JSON.stringify({ passed_at: "test", files: (await import("./li-gate.mjs")).fingerprint(d) }));
   n++; if (!verify(d).ok) { bad++; console.log("FAIL  verify rejects an untouched folder"); } else console.log("PASS  untouched folder verifies");
   fs.appendFileSync(path.join(d, "linkedin.txt"), "\nP.S. one more line"); n++;

@@ -30,6 +30,7 @@ const done = R.filter(r => r.impressions != null);
 say(`\n## Real 48h results (npm run result:li): ${done.length} posts`);
 if (done.length) { const base = med(done.map(r => r.impressions));
   table("By OS (the Charlie vs mine test)", by(done, r => r.os || "?"), base, "impressions");
+  const lz = done.filter(r => r.layout); if (lz.length) table("By picture layout (brief.txt Layout: line, Charlie's archetype idea)", by(lz, r => r.layout), med(lz.map(r => r.impressions)), "impressions");
   for (const k of ["outside_pct", "saves", "sends", "followers", "comments"]) { const g = by(done.filter(r => r[k] != null), r => r.os || "?"); if (Object.keys(g).length) table(`By OS: ${k}`, g, med(done.filter(r => r[k] != null).map(r => r[k])), k); }
   const last = done.map(r => r.posted).filter(Boolean).sort().pop(); if (last && daysAgo(last) > 14) say(`\n**WARNING: the newest logged result is ${daysAgo(last)} days old.** Log the last posts: npm run result:li -- <folder> ...`);
 } else say("\nNone logged yet. 48 hours after each post: npm run result:li -- <folder> --os mine|charlie --impressions N ...");

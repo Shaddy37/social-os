@@ -8,6 +8,10 @@
 import fs from "node:fs"; import path from "node:path"; import crypto from "node:crypto"; import { fileURLToPath, pathToFileURL } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const STRICT_FROM = "2026-11-22";
+// Round 2 of Charlie's winners (Nov 22): idea check, Idea + Layout in the brief, picture check. Folders dated 2026-11-23 or later.
+export const NEXT_FROM = "2026-11-23";
+export const LAYOUTS = ["table", "steps", "list", "grid", "flow", "hub", "before-after", "certificate", "screenshot", "chart", "quote", "other"];
+import { spawnSync } from "node:child_process";
 const STAMP = ".gate.json";
 const MEDIA = /\.(png|jpe?g|gif|mp4|webp|pdf)$/i;
 const TOOLS = /\b(claude( code)?|codex|opencode|cursor|github|vercel|supabase|cloudflare|gemini|gpt[- ]?\d*|openai|anthropic|mcp|hermes|copilot|playwright|ffmpeg|remotion|tanstack|react|tailwind|python|node(\.js)?|linkedin|substack|figma|notion|clickup|blender|three\.js|grok|antigravity)\b/i;
@@ -21,6 +25,8 @@ const wordCount = s => s.split(/\s+/).filter(Boolean).length;
 const norm = s => String(s).toLowerCase().replace(/[^a-z0-9]/g, "");
 const folderDate = dir => (path.basename(path.resolve(dir)).match(/^\d{4}-\d{2}-\d{2}/) || [""])[0];
 export const isStrict = dir => folderDate(dir) >= STRICT_FROM;
+export const isNext = dir => folderDate(dir) >= NEXT_FROM;
+export const ideaSha = t => crypto.createHash("sha256").update(String(t).trim()).digest("hex").slice(0, 16);
 const slop = () => { const m = { exports: {} }; new Function("module", fs.readFileSync(path.join(ROOT, "dashboard/assets/slopscan.js"), "utf8"))(m); return m.exports; };
 const rules = () => JSON.parse(fs.readFileSync(path.join(ROOT, "brand/rules.json"), "utf8"));
 
@@ -86,12 +92,40 @@ export async function gate(dir, opt = {}) {
   if (!c1) bad("c1.txt is missing", "write the first comment (all links, the source credit) in c1.txt"); else ok("c1.txt");
   const media = fs.readdirSync(dir).filter(f => MEDIA.test(f));
   if (!media.length && !fs.existsSync(path.join(dir, "visual.txt"))) bad("no visual in the folder (rule 6)", "add the portrait PNG or GIF, or visual.txt with its link"); else ok("visual: " + (media[0] || "visual.txt"));
+  if (isNext(dir)) { log.push("\npicture check (empty bands, blank first frame, size, edges)");
+    const pics = media.filter(f => /\.(png|jpe?g|gif|webp)$/i.test(f)); const rv = read(path.join(dir, "review.md")) || "";
+    const traded = /^- [^\n]*(empty band|white ?space|space)[^\n]*:\s*\S/mi.test(rv.split(/^## Accepted trade-offs/mi)[1] || "");
+    if (!pics.length) warn("no PNG/GIF in the folder to check (visual.txt only)");
+    for (const f of pics) { const r = spawnSync("python3", [path.join(ROOT, "scripts/pic_audit.py"), path.join(dir, f), "--json"], { encoding: "utf8" });
+      let j = null; try { j = JSON.parse(r.stdout); } catch {}
+      if (!j || !j.measured) { bad(`${f}: picture NOT MEASURED (${j ? j.why : "python3 missing"})`, "pip install pillow, then run the gate again"); continue; }
+      for (const l of j.lines) { if (l.level === "FAIL" && !(traded && /empty band/.test(l.msg))) bad(`${f}: ${l.msg}`, l.fix); else warn(`${f}: ${l.msg}${l.level === "FAIL" ? " (accepted trade-off in review.md)" : ""}`); }
+      if (!j.lines.some(l => l.level === "FAIL")) ok(`${f}: picture check (${j.size.join("x")}, ${j.warns} warnings)`); } }
 
   log.push("\nreader brief (brief.txt)");
   if (!brief) strictly("brief.txt is missing", "copy linkedin/TEMPLATE-brief.txt and fill it before writing");
   else { const need = ["Reader", "Pain", "After reading", "Proof"]; const miss = need.filter(k => { const m = brief.match(new RegExp("^" + k + "[^:\\n]*:\\s*(.+)$", "mi")); return !m || /<<|\bFILL\b|^\s*$/.test(m[1]); });
     if (miss.length) strictly("brief.txt is not filled: " + miss.join(", "), "one line each: who exactly reads this, their pain in their words, what they can do after, the proof they will believe");
-    else ok("reader brief filled"); }
+    else ok("reader brief filled");
+    if (isNext(dir)) { const f = k => ((brief.match(new RegExp("^" + k + "[^:\\n]*:\\s*(.+)$", "mi")) || [])[1] || "").trim();
+      if (!f("Idea") || /<</.test(f("Idea"))) bad('brief.txt has no "Idea:" line', "one sentence: what the post says and what the reader gets");
+      const lay = f("Layout").toLowerCase().split(/[\s,(]/)[0];
+      if (!LAYOUTS.includes(lay)) bad(`brief.txt "Layout:" must be one of: ${LAYOUTS.join(", ")}`, "name the picture's shape, so results can say which layout wins"); else ok("layout: " + lay); } }
+
+  if (isNext(dir)) { log.push("\nidea check (idea.md)");
+    const im = read(path.join(dir, "idea.md")); const idea = ((brief || "").match(/^Idea[^:\n]*:\s*(.+)$/mi) || [])[1] || "";
+    if (!im) bad("idea.md is missing", `npm run idea -- ${dir}, then score the 4 lines`);
+    else { const n = k => { const m = im.match(new RegExp("^" + k + ":\\s*(\\d+)\\s*(?:/\\s*\\d+)?\\s*:\\s*(\\S.*)$", "mi")); return m ? +m[1] : null; };
+      const max = { "Proven fit": 3, "Audience": 2, "First-hand edge": 2, "Positioning": 2, "Format": 1 };
+      const sc = Object.fromEntries(Object.keys(max).map(k => [k, n(k)])); const miss = Object.keys(max).filter(k => sc[k] == null || sc[k] > max[k]);
+      if (!im.includes("idea-sha: " + ideaSha(idea))) bad("the Idea line changed after idea.md was made", `npm run idea -- ${dir} --force, then score it again`);
+      else if (/^Duplicate:\s*KILL/mi.test(im)) bad("idea check: KILL, the same idea went out in the last 30 days", "pick another idea, or a new angle with a new Idea line");
+      else if (miss.length || /<</.test(im.split("## Verdict")[0])) bad("idea.md is not scored: " + (miss.join(", ") || "open <<slots>>"), "each line: Name: <number> : <one-line reason>");
+      else { const t = Object.values(sc).reduce((a, b) => a + b, 0);
+        if (t <= 4) bad(`idea check: KILL (${t}/10)`, "pick another idea");
+        else if (t <= 7) { const ch = ((im.match(/^Change:\s*(.*)$/mi) || [])[1] || "").trim(); if (!ch) bad(`idea check: ADAPT (${t}/10) and no Change: line`, "write what changes in the idea before writing the post"); else warn(`idea check: ADAPT (${t}/10): ${ch}`); }
+        else ok(`idea check: GREENLIGHT (${t}/10)`);
+        if (/^Duplicate:\s*RISK/mi.test(im)) warn("idea is close to a post from the last 14 days: make the angle clearly different"); } } }
 
   log.push("\nhook (rule 3)");
   const L = lines(li), l1 = L[0] || "", l2 = L[1] || "";
@@ -158,7 +192,7 @@ export async function gate(dir, opt = {}) {
       if (!D) strictly("review.md has no ## Defects section", "add it: one line per defect, - [ ] where: defect -> fix");
       else if (!/^\s*- \[[xX ]\]\s*\S|^\s*none found:[ \t]*\S/m.test(D)) strictly("no defects written", "name every gap against the winners, or write none found: <why this one is as good>");
       if (open) strictly(`${open} open defect(s) in review.md`, "fix each in the post and tick it [x], or move it to ## Accepted trade-offs with the reason");
-      const T = sec("accepted trade-offs"); if (T) T.split("\n").slice(1).filter(l => /^\s*- /.test(l)).forEach(l => { if (!/^\s*- [^:]+:\s*\S{3,}/.test(l)) strictly("trade-off without a reason: " + l.trim().slice(0, 60), "write it as - <flaw>: <why it stays>"); });
+      const T = sec("accepted trade-offs"); if (T) T.split("\n").slice(1).filter(l => /^\s*- /.test(l)).forEach(l => { if (!/^\s*- [^:]+:\s*\S.{2,}/.test(l)) strictly("trade-off without a reason: " + l.trim().slice(0, 60), "write it as - <flaw>: <why it stays>"); });
       if (fail === b && strict) ok("review done: 0 open defects, matches this version of the post"); } }
 
   log.push("\nvoice (brand/voiceprint.json)");

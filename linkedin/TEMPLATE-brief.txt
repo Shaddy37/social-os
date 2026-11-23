@@ -2,3 +2,5 @@ Reader: <<FILL: one person. Job + situation, e.g. "solo dev shipping a SaaS with
 Pain: <<FILL: their problem in their own words>>
 After reading: <<FILL: the one thing they can do after reading>>
 Proof: <<FILL: the number, screenshot or link they will believe>>
+Idea: <<FILL: one sentence, what the post says and what the reader gets. Then run: npm run idea -- <folder>>>
+Layout: <<FILL: table, steps, list, grid, flow, hub, before-after, certificate, screenshot, chart, quote or other>>

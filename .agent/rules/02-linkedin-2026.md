@@ -39,3 +39,10 @@ Every LinkedIn post ships with **5 hook options**: line 1 is 8 to 10 words with 
 24. Before Shadab posts: `npm run preview -- <folder>` and show him `_preview.html` (the feed card cut at see more, C1, C2, the flags).
 25. 48 hours after posting: `npm run result:li -- <folder> --os mine --impressions N --outside_pct N --saves N --sends N --followers N --comments N`. Charlie OS posts: same with `--os charlie` and id `charlie-<date>-<slug>`. Under 3 posts per side = no winner yet.
 26. Once a month, and after adding any rule: `npm run rules:audit`. A rule that blocks my winners is a suspect: show Shadab, he decides. Never loosen or tighten a rule just to make one post pass.
+
+## Round 2 (owner, Nov 22, more of Charlie's winners). Folders dated Nov 23 or later
+27. Idea first: `brief.txt` also has `Idea:` (one sentence) and `Layout:` (table, steps, list, grid, flow, hub, before-after, certificate, screenshot, chart, quote, other). Then `npm run idea -- <folder>` and score its 4 lines honestly. KILL (0 to 4, or the same idea in the last 30 days) = pick another idea. ADAPT (5 to 7) = write the `Change:` line first. Never inflate a score to pass.
+28. Picture check: the gate runs `scripts/pic_audit.py` on the post's PNG/GIF (needs `pip install pillow`). An empty band over 150px, a blank first GIF frame or a picture under 800px wide blocks. A gap kept on purpose goes in review.md `## Accepted trade-offs` with its reason.
+29. Carousels: `npm run car -- instagram/carousels/<folder>` before the board (slides in order, same size, LinkedIn copy and PDF match, the caption's slide numbers exist, `Comment KEYWORD` is on the last slide, MP4 is H.264 3 to 60s). `dashboard/add.mjs` refuses a carousel that fails.
+30. Daily Charlie vs mine pick: `npm run blind -- make <my picture> <charlie picture>`, look only at the composite, `npm run blind -- pick <id> A|B --why "..."`. `npm run blind -- score` shows the blind tally. Under 8 picks = no winner.
+31. Monthly with rule 26: `npm run pic:audit` runs the picture checks over everything already shipped. A picture rule that fails pictures Shadab likes is a suspect: show him, he decides.

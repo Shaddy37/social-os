@@ -15,6 +15,12 @@ if (a.captions && fs.existsSync(path.join(a.captions, 'linkedin.txt')) && /linke
   if (!g.ok) { console.log('BLOCKED  ' + a.captions + ': ' + g.why + '\n  FIX  npm run gate -- ' + a.captions + '   (fix every FAIL, then add again)'); process.exit(1); }
   console.log('gate OK  ' + g.why);
 }
+// Carousel lock (Nov 22, Charlie's carousel-gate idea): a carousel dated 2026-11-23 or later goes on the board only after car_check passes.
+{ const cdir = a.captions && path.resolve(a.captions).match(/instagram[\\/]carousels[\\/](\d{4}-\d{2}-\d{2})[^\\/]*/);
+  if (cdir && cdir[1] >= '2026-11-23') { const { spawnSync } = await import('node:child_process');
+    const root = path.resolve(a.captions).slice(0, path.resolve(a.captions).indexOf(cdir[0]) + cdir[0].length);
+    const r = spawnSync('python3', [path.join(path.dirname(fileURLToPath(import.meta.url)), '../scripts/car_check.py'), root], { encoding: 'utf8' });
+    if (r.status !== 0) { console.log((r.stdout || '') + (r.stderr || '') + '\nBLOCKED  ' + root + (r.status === 3 ? ': carousel NOT MEASURED (pip install pillow)' : ': fails the carousel gate') + '\n  FIX  npm run car -- ' + root); process.exit(1); } } }
 const b = JSON.parse(fs.readFileSync(BOARD, 'utf8'));
 const rd = f => fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').trim();
 function captions(d) {
