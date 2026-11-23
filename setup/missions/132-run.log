@@ -1,0 +1,59 @@
+MISSION 132 RUN (fb14), 2026-11-23 20:17 UTC
+bundle url found: yes
+zip 23227381 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2027-01-03-meme-monet-email-agent (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-03-meme-brain-debugging (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-03-meme-superhero-no-ai (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-03-meme-tweet-whats-new (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-03-meme-cloud-down-kawaii (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-04-meme-funnel-startups (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-04-meme-feedback-claude-vs-gpt (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-04-meme-vibe-coder-label (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-04-meme-whiteboard-simple-agent (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-04-meme-imsg-ai-girlfriend-code (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-05-meme-wanted-bug (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-05-meme-ai-search-terms (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-05-meme-gemini-everywhere (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-05-meme-captcha-ai-slop (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-05-meme-anime-hill-shipped (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-06-meme-snakes-ladders (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-06-meme-claude-stranger (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-06-meme-ai-model-tier (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-06-meme-nobody-new-model (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-06-meme-dialog-tokens (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-07-meme-facade-app (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-07-meme-ai-kinds-reply (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-07-meme-venn-senior-dev (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-07-meme-dictn-hallucination (facebook_group) 3 caption blocks
+ADDED fbg-2027-01-07-meme-pie-meeting (facebook_group) 3 caption blocks
+board pieces now 549
+FINAL fbg-2027-01-03-meme-monet-email-agent | due 2027-01-03 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-03-meme-brain-debugging | due 2027-01-03 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-03-meme-superhero-no-ai | due 2027-01-03 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-03-meme-tweet-whats-new | due 2027-01-03 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-03-meme-cloud-down-kawaii | due 2027-01-03 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-04-meme-funnel-startups | due 2027-01-04 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-04-meme-feedback-claude-vs-gpt | due 2027-01-04 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-04-meme-vibe-coder-label | due 2027-01-04 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-04-meme-whiteboard-simple-agent | due 2027-01-04 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-04-meme-imsg-ai-girlfriend-code | due 2027-01-04 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-05-meme-wanted-bug | due 2027-01-05 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-05-meme-ai-search-terms | due 2027-01-05 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-05-meme-gemini-everywhere | due 2027-01-05 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-05-meme-captcha-ai-slop | due 2027-01-05 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-05-meme-anime-hill-shipped | due 2027-01-05 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-06-meme-snakes-ladders | due 2027-01-06 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-06-meme-claude-stranger | due 2027-01-06 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-06-meme-ai-model-tier | due 2027-01-06 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-06-meme-nobody-new-model | due 2027-01-06 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-06-meme-dialog-tokens | due 2027-01-06 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-07-meme-facade-app | due 2027-01-07 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-07-meme-ai-kinds-reply | due 2027-01-07 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-07-meme-venn-senior-dev | due 2027-01-07 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-07-meme-dictn-hallucination | due 2027-01-07 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2027-01-07-meme-pie-meeting | due 2027-01-07 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 24 | memes 25 | problems 0
+COMMITTED
