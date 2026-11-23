@@ -1,0 +1,39 @@
+MISSION 123 RUN (fb5), 2026-11-23 18:41 UTC
+bundle url found: yes
+zip 26638103 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2026-11-29-meme-are-you-sure (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-29-meme-codebase-elephant (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-29-meme-turn-gemini-off (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-30-meme-open-source-atlas (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-30-meme-vibe-temple (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-30-meme-leaderboard-week (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-01-meme-simplified-database (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-01-meme-gemini-timer (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-01-meme-starred-museum (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-02-meme-vibe-morning-night (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-02-meme-in-my-voice (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-02-meme-cancel-subscriptions (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-03-meme-openai-then-google (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-03-meme-vibe-security (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-03-meme-deepseek-drop (facebook_group) 3 caption blocks
+board pieces now 374
+FINAL fbg-2026-11-29-meme-are-you-sure | due 2026-11-29 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-29-meme-codebase-elephant | due 2026-11-29 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-29-meme-turn-gemini-off | due 2026-11-29 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-30-meme-open-source-atlas | due 2026-11-30 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-30-meme-vibe-temple | due 2026-11-30 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-30-meme-leaderboard-week | due 2026-11-30 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-01-meme-simplified-database | due 2026-12-01 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-01-meme-gemini-timer | due 2026-12-01 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-01-meme-starred-museum | due 2026-12-01 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-02-meme-vibe-morning-night | due 2026-12-02 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-02-meme-in-my-voice | due 2026-12-02 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-02-meme-cancel-subscriptions | due 2026-12-02 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-03-meme-openai-then-google | due 2026-12-03 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-03-meme-vibe-security | due 2026-12-03 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-03-meme-deepseek-drop | due 2026-12-03 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 15 | memes 15 | problems 0
+COMMITTED
