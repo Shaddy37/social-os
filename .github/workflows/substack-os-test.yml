@@ -1,109 +1,38 @@
-# One-time idempotent routing integration + ongoing regression report.
-# No external downloads, secret use, publishing, scheduling or paid jobs.
+# Read-only regression checks for the Substack lane.
+# No external downloads, secret use, publishing, scheduling, or repository pushes.
 name: Substack OS checks
 on:
+  pull_request:
+    paths:
+      - 'scripts/substack*.mjs'
+      - 'substack/**'
+      - '.agents/skills/substack-editor/**'
+      - '.agent/workflows/substack.md'
+      - '.github/workflows/substack-os-test.yml'
   push:
     branches: [main]
     paths:
       - 'scripts/substack*.mjs'
-      - 'substack/README.md'
-      - 'substack/PROFILE.md'
-      - 'substack/VOICE.md'
-      - 'substack/RESEARCH.md'
-      - 'substack/VISUALS.md'
-      - 'substack/PLAYBOOK.md'
-      - 'substack/LEARNING.json'
-      - 'substack/radar.json'
+      - 'substack/**'
       - '.agents/skills/substack-editor/**'
       - '.agent/workflows/substack.md'
       - '.github/workflows/substack-os-test.yml'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency:
-  group: substack-os-checks
-  cancel-in-progress: false
+    group: substack-os-checks-${{ github.ref }}
+    cancel-in-progress: true
 jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Integrate the approved lane without replacing existing instructions
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import json,re
-          def block(file,marker,anchor,content):
-              p=Path(file);s=p.read_text()
-              if marker in s:return
-              if anchor not in s:raise SystemExit('Anchor missing, preserve file: '+file)
-              p.write_text(s.replace(anchor,content+'\n\n'+anchor,1))
-          block('AGENTS.md','## Substack channel routing','## Start every session with this', '''## Substack channel routing
-
-          Before the daily loop, identify the requested channel. For Substack/newsletter work, read `substack/README.md`, `.agent/workflows/substack.md` and `.agents/skills/substack-editor/SKILL.md`, then run `npm run substack -- status`. The LinkedIn loop below applies to LinkedIn/X requests, not every interaction with this repo. Do not divert an explicit Substack request into unrelated missions or a LinkedIn post.
-
-          Shared identity, proof, banned authored language, real face/logo rules and no autonomous publication remain in force. For Substack, the lane modules override short social line lengths, 2-line graphic headlines, 3 worlds, daily themes, four-day trends, C1/C2, caption limits, fixed social CTAs and mandatory personal interviews. Tool pricing may be explained with sources; Shadab's sales pitch/prices stay out of the article. Missing firsthand details are omitted, never invented. Current user instruction and confirmed scoped learnings beat historical handoffs. Provisional art and an MVP are not published gold. Follow `substack/PLAYBOOK.md` for actual issue checks and keep existing LinkedIn/Instagram judges intact.''')
-          block('GEMINI.md','## Substack request routing','# GEMINI.md', '''## Substack request routing
-
-          For Substack or newsletter requests, start at `substack/README.md` and `.agent/workflows/substack.md`. This channel route takes precedence over the LinkedIn-only numbered defaults below, including `npm run today`, caption geometry and graphic variants. Load shared identity/proof and Substack voice/research/visual/learning modules. Run `npm run substack -- status`. Do not invent personal experience or publication. Other channel workflows remain unchanged.''')
-          block('README.md','## Substack: a reusable editorial system','## Setup (once, about 10 minutes)', '''## Substack: a reusable editorial system
-
-          For a Substack article, Notes, research or revisions, type `/substack` and describe the job. New agents start at `substack/README.md`, not the LinkedIn daily loop. The lane shares Shadab's identity and proof, with its own long-form voice, Substack-native research, headline decisions, asset guide and scoped learning history.
-
-          Commands (the agent runs them): `npm run substack -- status`, `npm run substack -- topics`, `npm run substack -- new <slug> --title "Title"`, `npm run substack:check -- substack/issues/<slug>` and `npm run substack:selftest`. The topics command reads saved observations, not a hidden live crawler. The agent collects live sources when asked using authorized reading tools. No background schedule or publication is enabled.
-
-          See `data/substack-os-tests.json` for actual original/new-suite exits. A mechanical pass does not certify factual truth, personal voice, account walkthrough or Substack paste behavior. The existing issue 1 is an approved MVP, not final publishing gold. Root `/post` and the daily loop below still serve LinkedIn/X; Instagram keeps `/ig`.''')
-          block('.agent/workflows/help.md','**Substack system**','**Every day**', '''**Substack system**
-          - `/substack ideas`: native reader signals, primary facts and up to three supported topics.
-          - `/substack write <topic>`: researched article in Shadab's long-form voice, not a LinkedIn caption.
-          - `/substack visuals <issue>`: purposeful screenshots, diagrams, demonstrations and useful files.
-          - `/substack review <issue>`: mechanical and recorded editorial checks, no fake completed tests.
-          - `/substack learn <feedback>`: save scoped preferences/corrections and update applicable examples.
-          - `/substack status`: current files, real gaps and the next useful step.
-          Start at `substack/README.md`. No autonomous posting, scheduling or paid collection.''')
-          block('.agents/skills/README.md','## Repo-owned Substack editor','## Which step uses which skill', '''## Repo-owned Substack editor
-
-          `substack-editor/SKILL.md` is authored for this repo, not a vendored package. It powers `.agent/workflows/substack.md` and plain-language Substack requests. Read `substack/README.md` for the ordered context and scope. Unlike the LinkedIn tools below, this lane does not run inside `/post` or use its caption judge. Preserve this folder during vendor skill updates. Other imported skills retain their own licenses and sources.''')
-          p=Path('package.json');j=json.loads(p.read_text());j['description']="Shadab's editorial/design OS: LinkedIn, X, Instagram and a reusable Substack lane."
-          j.setdefault('scripts',{}).update({'substack':'node scripts/substack.mjs','substack:check':'node scripts/substack-check.mjs','substack:selftest':'node scripts/substack-selftest.mjs'})
-          p.write_text(json.dumps(j,indent=2)+'\n')
-          block('brand/LEARNED.md','## 2026-11-06 (Substack system integration)','## 2026-11-06 (16:05)', '''## 2026-11-06 (Substack system integration)
-          - His correction: "I want a total system in my os for the sub stack"; a fresh agent must know his name, voice, preferences, research method and visuals without this conversation. He approved the researched build and tests: "ok go build and test".
-          - Implemented route: `substack/README.md`, `/substack`, repo-owned `substack-editor`, PROFILE/VOICE/RESEARCH/VISUALS, typed LEARNING/radar, clean scaffolding and a separate checker. Shared identity/proof remain canonical; no duplicate biography or forced LinkedIn daily loop.
-          - Scope rules: native reader evidence plus actual work and primary facts, not generic web heat; long-form voice rather than caption geometry; useful graphics with provenance; missing personal stories/screenshots do not block drafting. An MVP is not final gold, riso is not permanently picked, and saved radar data is not a live scan.
-          - Learning is file-backed, not automatic training. Save actual user edits, scope and approval levels; apply durable corrections to the rule/example. Read `substack/LEARNING.json` and the relevant shared learnings before the next issue. A passing checker is not proof of truth or personal voice.
-          - Testing record: `data/substack-os-tests.json` records the real original and Substack suite exits. Do not claim a passing old suite or finished account/paste test unless the record shows it.''')
-          p=Path('brand/LEARNED.md');s=p.read_text();s=re.sub(r'^Where the last chat stopped:.*$', 'Where the last chat stopped: substack/README.md (reusable Substack system; shared identity, voice, native research, assets and scoped learning), with article continuation in substack/HANDOFF-2026-11-06-mvp-v2.md. Instagram remains in instagram/HANDOFF-2026-11-06.md.',s,count=1,flags=re.M);p.write_text(s)
-          print('Substack routing integrated; old text and existing command entries preserved.')
-          PY
-      - name: Run the unchanged old suite and new Substack suite
-        run: |
-          python3 - <<'PY'
-          import subprocess,json,datetime,os
-          from pathlib import Path
-          runs={}
-          for label,command in [('existing_os',['node','scripts/selftest.mjs']),('substack',['node','scripts/substack-selftest.mjs'])]:
-              p=subprocess.run(command,capture_output=True,text=True,timeout=300)
-              runs[label]={'command':' '.join(command),'exit_code':p.returncode,'stdout':p.stdout,'stderr':p.stderr}
-              print(label,p.returncode);print(p.stdout);print(p.stderr)
-          report={'checked_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'source_commit':os.environ.get('GITHUB_SHA'),'suites':runs,'all_passed':all(r['exit_code']==0 for r in runs.values()),'limits':'Regression fixtures only. No Substack account, publication, browser paste or tutorial run is implied.'}
-          Path('data').mkdir(exist_ok=True);Path('data/substack-os-tests.json').write_text(json.dumps(report,indent=2)+'\n')
-          if not report['all_passed']:raise SystemExit(1)
-          PY
-      - name: Save integration and honest test results
-        if: always()
-        run: |
-          git config user.name brain-bot
-          git config user.email brain-bot@users.noreply.github.com
-          git add AGENTS.md GEMINI.md README.md .agent/workflows/help.md .agents/skills/README.md package.json brand/LEARNED.md
-          if [ -f data/substack-os-tests.json ]; then git add data/substack-os-tests.json; fi
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Substack: integrate entrypoints and record regression results"
-          git pull --rebase origin main
-          git push origin HEAD:main
+      - name: Run Substack OS selftest (isolated fixtures)
+        run: npm run substack:selftest
+      - name: Check Substack lane status
+        run: npm run substack -- status

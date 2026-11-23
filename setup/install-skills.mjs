@@ -2,12 +2,13 @@
 // Usage: node setup/install-skills.mjs              install or update all of them
 //        node setup/install-skills.mjs --only humanizer
 //        node setup/install-skills.mjs --list       show what it would install
+//        node setup/install-skills.mjs --offline --src <dir>
 // Repos are cloned into a temp folder OUTSIDE this repo. Each skill keeps its LICENSE and gets a SOURCE.md (where it came from, the exact commit).
 import fs from "fs"; import path from "path"; import os from "os"; import { execFileSync } from "child_process"; import { fileURLToPath } from "url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const M = JSON.parse(fs.readFileSync(path.join(ROOT, "setup", "skills.json"), "utf8"));
 const args = process.argv.slice(2); const opt = n => { const i = args.indexOf("--" + n); return i >= 0 ? args[i + 1] : null; };
-const SRC = opt("src") || path.join(os.tmpdir(), "linkedin-os-skill-src"); const OFFLINE = args.includes("--offline");
+const SRC = opt("src") || path.join(os.tmpdir(), "social-os-skill-src"); const OFFLINE = args.includes("--offline");
 const DEST = path.join(ROOT, ".agents", "skills");
 const SKIP = new Set([".git", ".github", ".claude-plugin", ".cursor-plugin", "node_modules", "AGENTS.md", "CLAUDE.md", "GEMINI.md", ".DS_Store"]);
 const list = M.skills.filter(s => !opt("only") || s.name === opt("only"));
@@ -20,9 +21,15 @@ for (const s of list) {
   try {
     const rdir = path.join(SRC, s.repo.replace("/", "__"));
     if (!commits[s.repo]) {
-      if (!fs.existsSync(rdir)) { console.log(`clone ${s.repo}`); git(["clone", "--depth", "1", "-q", `https://github.com/${s.repo}.git`, rdir]); }
-      else if (!OFFLINE) git(["-C", rdir, "pull", "--ff-only", "-q"]);
-      commits[s.repo] = git(["-C", rdir, "rev-parse", "HEAD"], true).toString().trim(); }
+      if (!fs.existsSync(rdir)) {
+        if (OFFLINE) throw new Error(`offline mode: cached repo not found at ${rdir}`);
+        console.log(`clone ${s.repo}`);
+        git(["clone", "--depth", "1", "-q", `https://github.com/${s.repo}.git`, rdir]);
+      } else if (!OFFLINE) {
+        git(["-C", rdir, "pull", "--ff-only", "-q"]);
+      }
+      commits[s.repo] = git(["-C", rdir, "rev-parse", "HEAD"], true).toString().trim();
+    }
     const from = path.join(rdir, s.path || ""); const to = path.join(DEST, s.name);
     if (!fs.existsSync(path.join(from, "SKILL.md"))) throw new Error(`no SKILL.md in ${s.repo}/${s.path || ""}`);
     fs.rmSync(to, { recursive: true, force: true });
