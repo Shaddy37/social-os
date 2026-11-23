@@ -1,0 +1,39 @@
+MISSION 122 RUN (fb4), 2026-11-23 18:37 UTC
+bundle url found: yes
+zip 27605645 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2026-11-24-meme-typo-line-12 (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-24-meme-keep-it-short (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-24-meme-new-gemini-again (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-25-meme-open-source-free (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-25-meme-saas-in-one-hour (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-25-meme-gpt-bomb-claude-defuse (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-26-meme-break-permission (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-26-meme-gemini-everywhere (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-26-meme-chatgpt-memory (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-27-meme-run-it-locally (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-27-meme-vibe-day-30 (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-27-meme-dark-mode-rust (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-28-meme-fifty-k-stars (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-28-meme-architecture-whisper (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-28-meme-three-ais-three-ways (facebook_group) 3 caption blocks
+board pieces now 359
+FINAL fbg-2026-11-24-meme-typo-line-12 | due 2026-11-24 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-24-meme-keep-it-short | due 2026-11-24 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-24-meme-new-gemini-again | due 2026-11-24 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-25-meme-open-source-free | due 2026-11-25 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-25-meme-saas-in-one-hour | due 2026-11-25 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-25-meme-gpt-bomb-claude-defuse | due 2026-11-25 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-26-meme-break-permission | due 2026-11-26 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-26-meme-gemini-everywhere | due 2026-11-26 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-26-meme-chatgpt-memory | due 2026-11-26 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-27-meme-run-it-locally | due 2026-11-27 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-27-meme-vibe-day-30 | due 2026-11-27 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-27-meme-dark-mode-rust | due 2026-11-27 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-28-meme-fifty-k-stars | due 2026-11-28 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-28-meme-architecture-whisper | due 2026-11-28 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-28-meme-three-ais-three-ways | due 2026-11-28 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 15 | memes 15 | problems 0
+COMMITTED
