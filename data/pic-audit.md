@@ -1,5 +1,5 @@
 # Picture rule audit (auto-built by npm run pic:audit. Reports only, never blocks)
-Built 2026-11-23 04:47 UTC. Same checks the gate runs on new posts (scripts/pic_audit.py).
+Built 2026-11-23 05:26 UTC. Same checks the gate runs on new posts (scripts/pic_audit.py).
 
 ## LinkedIn posts: 8 pictures, 7 pass
 | would FAIL | pictures | share |

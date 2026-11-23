@@ -1,6 +1,6 @@
 # What performs on my LinkedIn (auto-built by npm run performs. Do not edit by hand)
 
-Built 2026-11-23 04:47 UTC. Medians only. Rows under 8 posts are thin: never quote them as fact.
+Built 2026-11-23 05:26 UTC. Medians only. Rows under 8 posts are thin: never quote them as fact.
 
 ## Published history: 250 posts, 2025-08-30 to 2026-11-04
 
