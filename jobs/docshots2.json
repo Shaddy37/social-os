@@ -1,6 +1,1 @@
-{"pages": [
- {"name": "gps-home", "url": "https://gopickstack.com", "needles": []},
- {"name": "yt-insert", "url": "https://developers.google.com/youtube/v3/docs/videos/insert", "needles": [["yt_insert", "Uploads a video to YouTube"]]},
- {"name": "yt-resource", "url": "https://developers.google.com/youtube/v3/docs/videos", "needles": [["yt_publishat", "status.publishAt"]]},
- {"name": "tanstack-start", "url": "https://tanstack.com/start/latest", "needles": []}
-]}
+{"pages": []}
