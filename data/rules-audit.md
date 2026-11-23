@@ -2,18 +2,14 @@
 
 250 posts you published, 2025-08-30 to 2026-11-04 (newest is 19 days old). Winners = your top 63 by lift.
 
-9/250 posts pass every rule. 1/63 winners pass every rule.
+111/250 posts pass every rule. 26/63 winners pass every rule.
 
 ## Rules that would have blocked your winners (each one is a suspect)
 
 | rule | winners blocked | all posts blocked | example winner hook |
 |---|---|---|---|
-| hook: N words | 45/63 | 165 | Most people use Claude like a search bar. Five features turn it into a (12.4x) |
-| hook: N characters | 42/63 | 144 | Most people use Claude like a search bar. Five features turn it into a (12.4x) |
-| hook: no number | 37/63 | 147 | Most people use Claude like a search bar. Five features turn it into a (12.4x) |
-| slop: No first person | 29/63 | 94 | Most people use Claude like a search bar. Five features turn it into a (12.4x) |
-| slop: Burned opener in line 1 | 9/63 | 36 | Most people use Claude like a search bar. Five features turn it into a (12.4x) |
-| hook: banned opener | 9/63 | 32 | Most people use Claude like a search bar. Five features turn it into a (12.4x) |
+| hook: N characters | 12/63 | 37 | Most people use Claude like a search bar. Five features turn it into a (12.4x) |
+| hook: N words | 10/63 | 46 | Most people use Claude like a search bar. Five features turn it into a (12.4x) |
 | slop: "Here's why / Here's the thing" setup | 7/63 | 45 | The creator of Claude Code just shared how his team trains AI agents a (105.6x) |
 | slop: No real number | 5/63 | 27 | I stopped applying to jobs manually. (4.2x) |
 | slop: Line 1 over 140 characters | 3/63 | 7 | Stop treating Claude like a basic chat window. To build production-gra (3.4x) |
@@ -21,9 +17,11 @@
 | slop: Em or en dash | 2/63 | 8 | Everyone is paying $20–$200/month for coding agent subscriptions. (3.1x) |
 | BANNED CLAIM: 200+ workflows | 2/63 | 5 | n8n has a ceiling. Nobody who sells n8n courses will tell you that. (9.3x) |
 | banned word: unlock | 2/63 | 3 | After deploying many AI workflows, here is what actually works for pro (2.5x) |
+| slop: Burned opener in line 1 | 1/63 | 6 | 99% of Claude users are leaving the best results on the table. (17.6x) |
 | dash: — | 1/63 | 6 | 80,000 GitHub stars in 72 hours. Then everything broke. (6.4x) |
 | banned phrase: changes everything | 1/63 | 6 | Claude Code just got a feature that changes everything about how you w (6.4x) |
 | slop: Arrow bullets everywhere | 1/63 | 5 | Everyone files Kimi K3 under "cheap open model." (2.5x) |
+| hook: banned opener | 1/63 | 5 | 99% of Claude users are leaving the best results on the table. (17.6x) |
 | BANNED CLAIM: $2,000 | 1/63 | 4 | 9 free courses to master Agentic AI in 2026: (13.6x) |
 | hook: names the source | 1/63 | 4 | After 200+ workflows, I found the combo that's changing how I build: (45.4x) |
 | slop: "Nobody talks about" | 1/63 | 4 | I just found the Claude Code cheat sheet I wish had existed when I sta (9x) |
