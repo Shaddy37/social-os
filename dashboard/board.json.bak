@@ -22235,7 +22235,7 @@
    "type": "facebook",
    "title": "Fact card: 84% of developers use AI, 46% distrust it (Stack Overflow 2025)",
    "made": "2026-12-04",
-   "note": "FB group fact card (vs) (late). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group fact card (vs) (late). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
    "format": "image",
    "style": "fact card (vs)",
    "files": {
@@ -22267,14 +22267,19 @@
    },
    "alt": "Fact card. Pill: REAL NUMBERS. Headline: Developers use AI. They do not trust it. Two boxes: 84% use or plan to use AI tools. 46% actively distrust its accuracy. Punch: Only 3% highly trust the output. Source: Stack Overflow Developer Survey 2025.",
    "thumb": "assets/thumbs/fbg-2026-12-04-vsfact-dev-trust-gap.png",
-   "due": "2026-12-04"
+   "optional": true,
+   "backup_due": "2026-12-04",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-04-take-reading-code-skill",
    "type": "facebook",
    "title": "Contrarian card: the skill AI made more valuable is reading code",
    "made": "2026-12-04",
-   "note": "FB group contrarian / truth card (night). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group contrarian / truth card (night). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "contrarian / truth card",
    "files": {
@@ -22302,14 +22307,19 @@
    },
    "alt": "X-style card by Shadab Shams. Pill: UNPOPULAR OPINION. Text: AI did not make coding skills worthless. It made one skill more valuable: reading code. Sub: Everyone can generate 500 lines now. Few people can tell you which 20 are wrong.",
    "thumb": "assets/thumbs/fbg-2026-12-04-take-reading-code-skill.png",
-   "due": "2026-12-04"
+   "optional": true,
+   "backup_due": "2026-12-04",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-05-vsfact-google-30-vs-10",
    "type": "facebook",
    "title": "Fact card: 30% of new Google code is AI, about 10% faster engineering",
    "made": "2026-12-05",
-   "note": "FB group fact card (vs) (late). Share in: Gemini, Google AI groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group fact card (vs) (late). Share in: Gemini, Google AI groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "fact card (vs)",
    "files": {
@@ -22341,14 +22351,19 @@
    },
    "alt": "Fact card. Headline: Google, in their own words. Two boxes: 30%+ of new code at Google is AI-generated (April 2025). About 10% boost in engineering velocity (June 2025). Punch: More AI code does not mean that much faster. Source: Sundar Pichai, Alphabet Q1 2025 call and Lex Fridman podcast.",
    "thumb": "assets/thumbs/fbg-2026-12-05-vsfact-google-30-vs-10.png",
-   "due": "2026-12-05"
+   "optional": true,
+   "backup_due": "2026-12-05",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-05-take-users-dont-care-model",
    "type": "facebook",
    "title": "Contrarian card: your users do not care which model you use",
    "made": "2026-12-05",
-   "note": "FB group contrarian / truth card (night). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group contrarian / truth card (night). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
    "format": "image",
    "style": "contrarian / truth card",
    "files": {
@@ -22376,14 +22391,19 @@
    },
    "alt": "X-style card by Shadab Shams. Text: Your users do not care which model you use. They care if the button works. Sub: Claude, GPT, Gemini, open source. Pick one, ship, fix what users complain about.",
    "thumb": "assets/thumbs/fbg-2026-12-05-take-users-dont-care-model.png",
-   "due": "2026-12-05"
+   "optional": true,
+   "backup_due": "2026-12-05",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-06-fact-typescript-number-one",
    "type": "facebook",
    "title": "Fact card: TypeScript became #1 on GitHub in August 2025",
    "made": "2026-12-06",
-   "note": "FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "fact card",
    "files": {
@@ -22415,14 +22435,19 @@
    },
    "alt": "Fact card. Number: #1. Line: TypeScript passed Python and JavaScript as the most used language on GitHub in August 2025. Sub: plus 66% contributors year over year; GitHub links it to AI tools working better with typed code. Source: GitHub Octoverse 2025.",
    "thumb": "assets/thumbs/fbg-2026-12-06-fact-typescript-number-one.png",
-   "due": "2026-12-06"
+   "optional": true,
+   "backup_due": "2026-12-06",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-06-take-vibe-prototype-production",
    "type": "facebook",
    "title": "Contrarian card: vibe coding is perfect for prototypes, production needs someone who reads the code",
    "made": "2026-12-06",
-   "note": "FB group contrarian / truth card (night). Share in: vibe coding groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group contrarian / truth card (night). Share in: vibe coding groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "contrarian / truth card",
    "files": {
@@ -22450,14 +22475,19 @@
    },
    "alt": "X-style card by Shadab Shams. Pill: REAL TALK. Text: Vibe coding is perfect for prototypes. Production needs someone who reads the code. Sub: The demo is the easy 80%. Security, edge cases and the 2 AM bug are the other 80%.",
    "thumb": "assets/thumbs/fbg-2026-12-06-take-vibe-prototype-production.png",
-   "due": "2026-12-06"
+   "optional": true,
+   "backup_due": "2026-12-06",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-07-fact-curl-twenty-billion",
    "type": "facebook",
    "title": "Fact card: curl runs in over 20 billion installations",
    "made": "2026-12-07",
-   "note": "FB group fact card (late). Share in: open source, Linux, GitHub groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group fact card (late). Share in: open source, Linux, GitHub groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "fact card",
    "files": {
@@ -22489,14 +22519,19 @@
    },
    "alt": "Fact card. Number: 20 billion+. Line: installations of curl, the open source tool that moves data on almost every device. Sub: cars, TVs, phones, routers, game consoles. Started in 1998, still led by its creator Daniel Stenberg. Source: curl.se.",
    "thumb": "assets/thumbs/fbg-2026-12-07-fact-curl-twenty-billion.png",
-   "due": "2026-12-07"
+   "optional": true,
+   "backup_due": "2026-12-07",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-07-take-open-source-weekends",
    "type": "facebook",
    "title": "Truth card: open source is not free, someone pays with their weekends",
    "made": "2026-12-07",
-   "note": "FB group contrarian / truth card (night). Share in: open source, Linux, GitHub groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group contrarian / truth card (night). Share in: open source, Linux, GitHub groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "contrarian / truth card",
    "files": {
@@ -22524,14 +22559,19 @@
    },
    "alt": "X-style card by Shadab Shams. Text: Open source is not free. Someone is paying for it with their weekends. Sub: Star the repo. Report bugs nicely. Sponsor one project you use every day.",
    "thumb": "assets/thumbs/fbg-2026-12-07-take-open-source-weekends.png",
-   "due": "2026-12-07"
+   "optional": true,
+   "backup_due": "2026-12-07",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-08-fact-knight-capital",
    "type": "facebook",
    "title": "Fact card: Knight Capital lost $440 million in 45 minutes from one deployment",
    "made": "2026-12-08",
-   "note": "FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "fact card",
    "files": {
@@ -22563,14 +22603,19 @@
    },
    "alt": "Fact card. Number: $440M. Line: lost by Knight Capital in about 45 minutes on August 1, 2012. Sub: old code switched back on during a deployment to 1 of 8 servers. The firm had to be rescued days later.",
    "thumb": "assets/thumbs/fbg-2026-12-08-fact-knight-capital.png",
-   "due": "2026-12-08"
+   "optional": true,
+   "backup_due": "2026-12-08",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-08-take-benchmarks-dont-ship",
    "type": "facebook",
    "title": "Contrarian card: benchmarks do not ship your app",
    "made": "2026-12-08",
-   "note": "FB group contrarian / truth card (night). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group contrarian / truth card (night). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
    "format": "image",
    "style": "contrarian / truth card",
    "files": {
@@ -22598,14 +22643,19 @@
    },
    "alt": "X-style card by Shadab Shams. Pill: UNPOPULAR OPINION. Text: Benchmarks don't ship your app. Pick one model, learn it deeply, stop switching every week. Sub: Knowing how one model fails beats knowing every leaderboard.",
    "thumb": "assets/thumbs/fbg-2026-12-08-take-benchmarks-dont-ship.png",
-   "due": "2026-12-08"
+   "optional": true,
+   "backup_due": "2026-12-08",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-09-fact-left-pad-eleven-lines",
    "type": "facebook",
    "title": "Fact card: 11 lines of code broke the npm ecosystem in 2016",
    "made": "2026-12-09",
-   "note": "FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "fact card",
    "files": {
@@ -22637,14 +22687,19 @@
    },
    "alt": "Fact card. Number: 11 lines. Line: left-pad, a tiny npm package, was unpublished in March 2016 and broke builds across the JavaScript world, including React and Babel. Source: npm blog, March 2016.",
    "thumb": "assets/thumbs/fbg-2026-12-09-fact-left-pad-eleven-lines.png",
-   "due": "2026-12-09"
+   "optional": true,
+   "backup_due": "2026-12-09",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-09-take-distribution-kills",
    "type": "facebook",
    "title": "Truth card: side projects die from no distribution, not bad code",
    "made": "2026-12-09",
-   "note": "FB group contrarian / truth card (night). Share in: vibe coding groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group contrarian / truth card (night). Share in: vibe coding groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "contrarian / truth card",
    "files": {
@@ -22672,14 +22727,19 @@
    },
    "alt": "X-style card by Shadab Shams. Text: Most side projects don't die from bad code. They die because nobody ever hears about them. Sub: Build for 2 weeks. Tell people for 2 weeks. Repeat.",
    "thumb": "assets/thumbs/fbg-2026-12-09-take-distribution-kills.png",
-   "due": "2026-12-09"
+   "optional": true,
+   "backup_due": "2026-12-09",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-10-fact-ai-xss-86",
    "type": "facebook",
    "title": "Fact card: AI code failed to defend against XSS in 86% of tests (Veracode 2025)",
    "made": "2026-12-10",
-   "note": "FB group fact card (late). Share in: vibe coding groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group fact card (late). Share in: vibe coding groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "fact card",
    "files": {
@@ -22711,14 +22771,19 @@
    },
    "alt": "Fact card. Number: 86%. Line: of AI-generated code samples failed to defend against cross-site scripting in Veracode's tests of 100+ models. Sub: Java was the riskiest language with a 72% security failure rate. Source: Veracode 2025 GenAI Code Security Report.",
    "thumb": "assets/thumbs/fbg-2026-12-10-fact-ai-xss-86.png",
-   "due": "2026-12-10"
+   "optional": true,
+   "backup_due": "2026-12-10",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-10-take-read-code-not-dead",
    "type": "facebook",
    "title": "Contrarian card: learning to code is not dead",
    "made": "2026-12-10",
-   "note": "FB group contrarian / truth card (night). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group contrarian / truth card (night). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "contrarian / truth card",
    "files": {
@@ -22746,14 +22811,19 @@
    },
    "alt": "X-style card by Shadab Shams. Pill: REAL TALK. Text: Learning to code isn't dead. Not being able to read code is what gets you hurt. Sub: You don't need to write every line. You need to know when a line is lying to you.",
    "thumb": "assets/thumbs/fbg-2026-12-10-take-read-code-not-dead.png",
-   "due": "2026-12-10"
+   "optional": true,
+   "backup_due": "2026-12-10",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-11-fact-mars-orbiter-units",
    "type": "facebook",
    "title": "Fact card: NASA lost a $125M Mars orbiter over metric vs imperial units",
    "made": "2026-12-11",
-   "note": "FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "fact card",
    "files": {
@@ -22785,14 +22855,19 @@
    },
    "alt": "Fact card. Number: $125M. Line: Mars Climate Orbiter, lost in 1999 because one team used imperial units and another used metric. Sub: the software sent pound-force seconds, the navigation expected newton-seconds.",
    "thumb": "assets/thumbs/fbg-2026-12-11-fact-mars-orbiter-units.png",
-   "due": "2026-12-11"
+   "optional": true,
+   "backup_due": "2026-12-11",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-11-take-explaining-clearly",
    "type": "facebook",
    "title": "Truth card: prompting is not a skill, explaining clearly is",
    "made": "2026-12-11",
-   "note": "FB group contrarian / truth card (night). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group contrarian / truth card (night). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
    "format": "image",
    "style": "contrarian / truth card",
    "files": {
@@ -22820,14 +22895,19 @@
    },
    "alt": "X-style card by Shadab Shams. Text: Prompting isn't a new skill. Explaining clearly is. It always was. Sub: If you can brief a junior developer, you can brief an AI. Same rules: goal, context, done looks like.",
    "thumb": "assets/thumbs/fbg-2026-12-11-take-explaining-clearly.png",
-   "due": "2026-12-11"
+   "optional": true,
+   "backup_due": "2026-12-11",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-12-vsfact-apollo-4kb",
    "type": "facebook",
    "title": "Fact card: Apollo 11 guidance computer had about 4 KB of RAM",
    "made": "2026-12-12",
-   "note": "FB group fact card (vs) (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group fact card (vs) (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "fact card (vs)",
    "files": {
@@ -22859,14 +22939,19 @@
    },
    "alt": "Fact card. Headline: Same planet, different priorities. Two boxes: About 4 KB of erasable memory on the Apollo Guidance Computer that landed on the Moon. Hundreds of MB for a chat app today. Punch: Constraints make great software. Source: NASA, Apollo Guidance Computer.",
    "thumb": "assets/thumbs/fbg-2026-12-12-vsfact-apollo-4kb.png",
-   "due": "2026-12-12"
+   "optional": true,
+   "backup_due": "2026-12-12",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-12-take-four-subscriptions",
    "type": "facebook",
    "title": "Contrarian card: you do not need 4 AI subscriptions, you need to finish one project",
    "made": "2026-12-12",
-   "note": "FB group contrarian / truth card (night). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group contrarian / truth card (night). Share in: every AI group (ChatGPT, Claude, Gemini). Facts checked, source in first comment.",
    "format": "image",
    "style": "contrarian / truth card",
    "files": {
@@ -22894,14 +22979,19 @@
    },
    "alt": "X-style card by Shadab Shams. Pill: UNPOPULAR OPINION. Text: You don't need 4 AI subscriptions. You need to finish one project. Sub: Tools don't ship. Focus does.",
    "thumb": "assets/thumbs/fbg-2026-12-12-take-four-subscriptions.png",
-   "due": "2026-12-12"
+   "optional": true,
+   "backup_due": "2026-12-12",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-13-fact-linux-top500",
    "type": "facebook",
    "title": "Fact card: Linux runs 100% of the world's top 500 supercomputers",
    "made": "2026-12-13",
-   "note": "FB group fact card (late). Share in: open source, Linux, GitHub groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group fact card (late). Share in: open source, Linux, GitHub groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "fact card",
    "files": {
@@ -22933,14 +23023,19 @@
    },
    "alt": "Fact card. Number: 500 of 500. Line: of the world's fastest supercomputers run Linux. Sub: Every system on the TOP500 list has run Linux since November 2017. Open source won the hardest computers on Earth.",
    "thumb": "assets/thumbs/fbg-2026-12-13-fact-linux-top500.png",
-   "due": "2026-12-13"
+   "optional": true,
+   "backup_due": "2026-12-13",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-13-take-local-models-control",
    "type": "facebook",
    "title": "Contrarian card: local models are not about saving money, they are about owning your stack",
    "made": "2026-12-13",
-   "note": "FB group contrarian / truth card (night). Share in: open source, Linux, GitHub groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group contrarian / truth card (night). Share in: open source, Linux, GitHub groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "contrarian / truth card",
    "files": {
@@ -22968,14 +23063,19 @@
    },
    "alt": "X-style card by Shadab Shams. Text: Local models aren't about saving money. They're about owning your stack. Sub: No price change, no surprise limits, no model removed overnight. Your laptop, your rules.",
    "thumb": "assets/thumbs/fbg-2026-12-13-take-local-models-control.png",
-   "due": "2026-12-13"
+   "optional": true,
+   "backup_due": "2026-12-13",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-14-fact-crowdstrike-8-5m",
    "type": "facebook",
    "title": "Fact card: one update crashed about 8.5 million Windows devices (July 2024)",
    "made": "2026-12-14",
-   "note": "FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group fact card (late). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "fact card",
    "files": {
@@ -23007,14 +23107,19 @@
    },
    "alt": "Fact card. Number: 8.5M. Line: Windows devices crashed on July 19, 2024 after one faulty CrowdStrike security update. Sub: Airlines, hospitals and banks went down. Microsoft estimated under 1% of all Windows machines.",
    "thumb": "assets/thumbs/fbg-2026-12-14-fact-crowdstrike-8-5m.png",
-   "due": "2026-12-14"
+   "optional": true,
+   "backup_due": "2026-12-14",
+   "tags": [
+    "backup",
+    "optional"
+   ]
   },
   {
    "id": "fbg-2026-12-14-take-free-tier-decides",
    "type": "facebook",
    "title": "Contrarian card: free tiers decide your stack before you do",
    "made": "2026-12-14",
-   "note": "FB group contrarian / truth card (night). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
+   "note": "OPTIONAL BACKUP (use only if you want, not in the daily plan). FB group contrarian / truth card (night). Share in: web dev, JavaScript, coding groups. Facts checked, source in first comment.",
    "format": "image",
    "style": "contrarian / truth card",
    "files": {
@@ -23042,7 +23147,612 @@
    },
    "alt": "X-style card by Shadab Shams. Text: Free tiers are the most expensive thing in tech. They pick your stack before you do. Sub: Choose the tool you would still pick at 10,000 users. Then use its free tier.",
    "thumb": "assets/thumbs/fbg-2026-12-14-take-free-tier-decides.png",
-   "due": "2026-12-14"
+   "optional": true,
+   "backup_due": "2026-12-14",
+   "tags": [
+    "backup",
+    "optional"
+   ]
+  },
+  {
+   "id": "fbg-2026-12-04-meme-duplicate-component",
+   "type": "facebook",
+   "title": "Meme: use the existing component, Claude builds an identical new one",
+   "made": "2026-12-04",
+   "note": "FB group meme (late). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-04/fbg-meme-duplicate-component.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"use the existing component\" 🪑\nClaude: builds a new one. Same chair. 🪑🪑\n⠀\nHow many duplicate components are in your repo?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Why reuse when you can rebuild?\n⠀\nClaude Code users, relatable? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Button.tsx, Button2.tsx, ButtonNew.tsx...\n⠀\nTag the friend with 3 identical components 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-duplicate-component.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Me: \"use the existing component\" 🪑\nClaude: builds a new one. Same chair. 🪑🪑\n⠀\nHow many duplicate components are in your repo?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me telling Claude to use the existing component, pointing at one chair. Bottom: Claude, proudly presenting a brand new identical chair next to the old one.",
+   "thumb": "assets/thumbs/fbg-2026-12-04-meme-duplicate-component.png",
+   "due": "2026-12-04"
+  },
+  {
+   "id": "fbg-2026-12-04-meme-no-emojis",
+   "type": "facebook",
+   "title": "Meme: no emojis please, ChatGPT brings a balloon bouquet",
+   "made": "2026-12-04",
+   "note": "FB group meme (afternoon). Share in: ChatGPT, OpenAI groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-04/fbg-meme-no-emojis.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"no emojis please\" ✋\nChatGPT: 🚀✨🔥💡✅\n⠀\nDoes it ever listen?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The more you say no, the more rockets you get.\n⠀\nChatGPT users, how many emojis in your last answer? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "I asked for plain text. I got a party.\n⠀\nTag someone who fights the emojis daily 😂"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me saying no emojis please, hand up. Bottom: ChatGPT, handing the developer a giant bunch of smiley, rocket and sparkle balloons that lifts them off the ground.",
+   "thumb": "assets/thumbs/fbg-2026-12-04-meme-no-emojis.png",
+   "due": "2026-12-04"
+  },
+  {
+   "id": "fbg-2026-12-04-meme-which-gemini",
+   "type": "facebook",
+   "title": "Meme: which Gemini should I use, Google shows a wall of identical boxes",
+   "made": "2026-12-04",
+   "note": "FB group meme (night). Share in: Gemini, Google AI groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-04/fbg-meme-which-gemini.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"which Gemini should I use?\" 🤔\nGoogle: Pro, Flash, Flash Lite, Preview, Experimental... 📦📦📦\n⠀\nWhich one do YOU use?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Same box. Different tiny tag.\n⠀\nGemini users, Pro or Flash? 1 or 2"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "I just wanted one answer.\n⠀\nTag the friend who knows all the model names 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me asking which Gemini model to use at a shop counter. Bottom: Google, proudly showing a wall of dozens of identical boxes with tiny tags, the developer dizzy.",
+   "thumb": "assets/thumbs/fbg-2026-12-04-meme-which-gemini.png",
+   "due": "2026-12-04"
+  },
+  {
+   "id": "fbg-2026-12-05-meme-self-host-10",
+   "type": "facebook",
+   "title": "Meme: self-hosting to save $10 a month",
+   "made": "2026-12-05",
+   "note": "FB group meme (late). Share in: open source AI, local LLM, Hugging Face groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-05/fbg-meme-self-host-10.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"I'll self-host it and save $10 a month\" ✂️💳\nMe, one week later: 🔦🖥️🔥\n⠀\nWorth it?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Saved $10. Lost every weekend.\n⠀\nSelf-hosters, do you regret it? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "It's not about the money. (It was about the money.)\n⠀\nTag your homelab friend 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-self-host-10.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Me: \"I'll self-host it and save $10 a month\" ✂️💳\nMe, one week later: 🔦🖥️🔥\n⠀\nWorth it?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me cutting up a card to save $10 a month by self-hosting. Bottom: Me one week later, crawling under server racks with a headlamp in a bedroom turned server room.",
+   "thumb": "assets/thumbs/fbg-2026-12-05-meme-self-host-10.png",
+   "due": "2026-12-05"
+  },
+  {
+   "id": "fbg-2026-12-05-meme-tightrope-production",
+   "type": "facebook",
+   "title": "Meme: vibe coder pushing to production on a tightrope over sharks",
+   "made": "2026-12-05",
+   "note": "FB group meme (afternoon). Share in: vibe coding groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-05/fbg-meme-tightrope-production.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Vibe coder pushing to production: 👍\nWhat it actually feels like: 🙈🦈\n⠀\nHave you shipped something you never read?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Claude says go left. I trust Claude.\n⠀\nVibe coders: do you test before deploy? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Blindfolded. Over sharks. Confident.\n⠀\nTag your vibe coding friend 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me pressing deploy with the Claude-head man giving a thumbs up. Bottom: What it actually feels like, the developer blindfolded on a tightrope over sharks with Claude on their shoulders giving directions.",
+   "thumb": "assets/thumbs/fbg-2026-12-05-meme-tightrope-production.png",
+   "due": "2026-12-05"
+  },
+  {
+   "id": "fbg-2026-12-05-meme-claude-therapy",
+   "type": "facebook",
+   "title": "Meme: Claude Code before and after reading my codebase",
+   "made": "2026-12-05",
+   "note": "FB group meme (night). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-05/fbg-meme-claude-therapy.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Claude Code: \"let me understand your codebase first\" 🕵️\nClaude Code, 10 minutes later: 🛋️😵\n⠀\nHow messy is yours?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Even the AI needs therapy after my repo.\n⠀\nRate your codebase 1 to 10 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "It came in a detective. It left a patient.\n⠀\nTag the friend with the scariest repo 😂"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Claude Code saying let me understand your codebase first, a Claude-head detective stepping in. Bottom: Claude Code 10 minutes later, lying on a therapist couch, the messy room visible behind.",
+   "thumb": "assets/thumbs/fbg-2026-12-05-meme-claude-therapy.png",
+   "due": "2026-12-05"
+  },
+  {
+   "id": "fbg-2026-12-06-meme-brutally-honest",
+   "type": "facebook",
+   "title": "Meme: be brutally honest about my code, ChatGPT hugs me",
+   "made": "2026-12-06",
+   "note": "FB group meme (late). Share in: ChatGPT, OpenAI groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-06/fbg-meme-brutally-honest.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"be brutally honest about my code\" 💪\nChatGPT: \"Great work! 🏅\"\n(the code is on fire 🔥)\n⠀\nDoes it ever say it's bad?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "I asked for a roast. I got a hug.\n⠀\nWhich AI gives the most honest code review? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Everyone gets a medal.\n⠀\nTag the friend who needs real feedback 😂"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-brutally-honest.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Me: \"be brutally honest about my code\" 💪\nChatGPT: \"Great work! 🏅\"\n(the code is on fire 🔥)\n⠀\nDoes it ever say it's bad?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me asking to be brutally honest, holding out a smoking laptop. Bottom: ChatGPT, hugging me and giving me a gold medal while the laptop burns.",
+   "thumb": "assets/thumbs/fbg-2026-12-06-meme-brutally-honest.png",
+   "due": "2026-12-06"
+  },
+  {
+   "id": "fbg-2026-12-06-meme-gemini-cookbook",
+   "type": "facebook",
+   "title": "Meme: uploading 2,000 pages to Gemini, it quotes the wrong book",
+   "made": "2026-12-06",
+   "note": "FB group meme (afternoon). Share in: Gemini, Google AI groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-06/fbg-meme-gemini-cookbook.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: uploads 2,000 pages to Gemini 📚📚📚\nGemini: \"As your document clearly says...\" 🎂\n⠀\nHas it ever quoted something you never sent?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Huge context. Creative memory.\n⠀\nGemini users, do you double check the quotes? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The cake was not in the PDF.\n⠀\nTag the friend who uploads everything 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me uploading 2,000 pages to Gemini, pushing a wheelbarrow of books. Bottom: Gemini, confidently pointing at a cake cookbook that was never uploaded.",
+   "thumb": "assets/thumbs/fbg-2026-12-06-meme-gemini-cookbook.png",
+   "due": "2026-12-06"
+  },
+  {
+   "id": "fbg-2026-12-06-meme-read-the-source",
+   "type": "facebook",
+   "title": "Meme: I will just read the source code, the labyrinth",
+   "made": "2026-12-06",
+   "note": "FB group meme (night). Share in: open source AI, local LLM, Hugging Face groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-06/fbg-meme-read-the-source.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"I'll just read the source code\" 🚪\nThe source code: 🌀🏛️\n⠀\nHow far did you get?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The door was small. The repo was not.\n⠀\nOpen source folks: do you read the source or the docs? 1 or 2"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Bring snacks. And a map.\n⠀\nTag the friend who reads the source for fun 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me saying I will just read the source code, at a small door with an octocat. Bottom: The source code, an endless Escher-like stone labyrinth with the developer holding a flashlight and map.",
+   "thumb": "assets/thumbs/fbg-2026-12-06-meme-read-the-source.png",
+   "due": "2026-12-06"
+  },
+  {
+   "id": "fbg-2026-12-07-meme-ninety-percent-done",
+   "type": "facebook",
+   "title": "Meme: vibe coder hires a dev to finish the last 10%",
+   "made": "2026-12-07",
+   "note": "FB group meme (late). Share in: vibe coding groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-07/fbg-meme-ninety-percent-done.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Vibe coder: \"it's 90% done, I just need a dev to finish it\" 🤝\nThe dev opening the code: ☣️🔥\n⠀\nDevs, have you taken one of these jobs?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The last 10% is the other 90%.\n⠀\nWould you take this gig? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Claude left the building.\n⠀\nTag the dev who fixes vibe coded apps 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-ninety-percent-done.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Vibe coder: \"it's 90% done, I just need a dev to finish it\" 🤝\nThe dev opening the code: ☣️🔥\n⠀\nDevs, have you taken one of these jobs?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Vibe coder saying it is 90% done, just need a dev to finish it, shaking hands with a senior engineer. Bottom: The dev opening the code, in a hazmat suit over a dumpster fire box while Claude tiptoes out waving.",
+   "thumb": "assets/thumbs/fbg-2026-12-07-meme-ninety-percent-done.png",
+   "due": "2026-12-07"
+  },
+  {
+   "id": "fbg-2026-12-07-meme-agi-strawberry",
+   "type": "facebook",
+   "title": "Meme: AGI is almost here vs the AI counting letters in strawberry",
+   "made": "2026-12-07",
+   "note": "FB group meme (afternoon). Share in: every AI group (ChatGPT, Claude, Gemini). White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-07/fbg-meme-agi-strawberry.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "AI CEOs: \"AGI is almost here\" 🤖✨\nThe AI: counting the r's in strawberry 🍓🤯\n⠀\nWhich one is closer to the truth?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Superintelligence, but make it fruit.\n⠀\nDo you test AIs with trick questions? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "How many r's in strawberry? Asking for a robot.\n⠀\nTag the friend who loves this test 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: AI CEOs saying AGI is almost here, on a big stage with a giant robot on screen. Bottom: The AI, a small robot counting on its fingers at a single strawberry with smoke from its head.",
+   "thumb": "assets/thumbs/fbg-2026-12-07-meme-agi-strawberry.png",
+   "due": "2026-12-07"
+  },
+  {
+   "id": "fbg-2026-12-07-meme-skip-permissions",
+   "type": "facebook",
+   "title": "Meme: running Claude Code with dangerously skip permissions",
+   "made": "2026-12-07",
+   "note": "FB group meme (night). Share in: Claude, Claude Code, Anthropic groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-07/fbg-meme-skip-permissions.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: running Claude Code with --dangerously-skip-permissions 🎢\nMy computer: 🏚️💥\n⠀\nDo you use it? Be honest"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "It's in the name. It says dangerously.\n⠀\nClaude Code users: permissions on or off? 1 or 2"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Fast? Yes. Safe? Also... no.\n⠀\nTag the friend who skips every permission 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me running Claude Code with --dangerously-skip-permissions, removing the safety bar of a roller coaster. Bottom: My computer, the coaster with Claude flying through the house smashing walls.",
+   "thumb": "assets/thumbs/fbg-2026-12-07-meme-skip-permissions.png",
+   "due": "2026-12-07"
+  },
+  {
+   "id": "fbg-2026-12-08-meme-search-2020-2026",
+   "type": "facebook",
+   "title": "Meme: searching the web in 2020 vs 2026",
+   "made": "2026-12-08",
+   "note": "FB group meme (late). Share in: ChatGPT, OpenAI groups. White, bold caption, no branding. Also on X 21:00.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-08/fbg-meme-search-2020-2026.png"
+   },
+   "status": {
+    "facebook_group": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me in 2020: googling it myself 💻\nMe in 2026: \"ChatGPT, google it for me\" 🛋️😎\n⠀\nWhen did you last open a search page?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Search engine? I have an assistant now.\n⠀\nGoogle or ChatGPT for search? 1 or 2"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Lazy or efficient? You decide.\n⠀\nTag the friend who never googles anymore 👇"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "21:00 PKT · fbg-meme-search-2020-2026.png"
+     },
+     {
+      "label": "Main post",
+      "text": "Me in 2020: googling it myself 💻\nMe in 2026: \"ChatGPT, google it for me\" 🛋️😎\n⠀\nWhen did you last open a search page?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me in 2020, googling it myself at a desk. Bottom: Me in 2026, relaxing on a sofa with sunglasses while ChatGPT does the searching with a butler towel.",
+   "thumb": "assets/thumbs/fbg-2026-12-08-meme-search-2020-2026.png",
+   "due": "2026-12-08"
+  },
+  {
+   "id": "fbg-2026-12-08-meme-hf-delivery",
+   "type": "facebook",
+   "title": "Meme: too many open models vs Hugging Face every day",
+   "made": "2026-12-08",
+   "note": "FB group meme (afternoon). Share in: open source AI, local LLM, Hugging Face groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-08/fbg-meme-hf-delivery.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"there are too many open models\" 📦\nHugging Face, every single day: 🚚📦📦📦\n⠀\nHow many have you downloaded this month?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "I haven't tried last week's yet.\n⠀\nOpen model fans: which one is your daily driver? 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Free models, delivered daily.\n⠀\nTag the friend with 400GB of models 😂"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me saying there are too many open models, sitting with a few parcels. Bottom: Hugging Face every single day, a delivery truck dumping a mountain of parcels on top of me.",
+   "thumb": "assets/thumbs/fbg-2026-12-08-meme-hf-delivery.png",
+   "due": "2026-12-08"
+  },
+  {
+   "id": "fbg-2026-12-08-meme-glue-pizza",
+   "type": "facebook",
+   "title": "Meme: how do I keep cheese on pizza, Google AI Overview says glue",
+   "made": "2026-12-08",
+   "note": "FB group meme (night). Share in: Gemini, Google AI groups. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-08/fbg-meme-glue-pizza.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: \"how do I keep cheese on my pizza?\" 🍕\nGoogle AI Overview: \"add some glue\" 🧴👨‍🍳\n⠀\nRemember this one? (2024)"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The answer that went viral for all the wrong reasons.\n⠀\nDo you trust AI search answers? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Chef's kiss. Do not eat.\n⠀\nTag the friend who remembers the glue pizza 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Top: Me asking how to keep cheese on my pizza. Bottom: Google AI Overview, a Gemini-head chef squeezing glue on the pizza with a chef kiss.",
+   "thumb": "assets/thumbs/fbg-2026-12-08-meme-glue-pizza.png",
+   "due": "2026-12-08"
   }
  ],
  "labels": {
