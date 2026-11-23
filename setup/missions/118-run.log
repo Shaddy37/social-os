@@ -1,0 +1,37 @@
+MISSION 118 RUN (fb1), 2026-11-23 18:08 UTC
+bundle url found: yes
+zip 8390436 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2026-11-24-meme-done-blank-page (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-24-meme-six-ai-tabs (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-25-meme-context-ran-out (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-25-meme-thank-you-ai (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-26-meme-lgtm-80-files (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-26-meme-worked-first-try (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-27-meme-who-gets-the-call (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-27-meme-explain-to-family (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-28-meme-kill-child-process (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-28-meme-simple-solution (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-29-meme-pick-a-model (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-29-meme-scrolled-past-plan (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-30-meme-good-stopping-point (facebook_group) 3 caption blocks
+ADDED fbg-2026-11-30-meme-ai-powered-platform (facebook_group) 3 caption blocks
+board pieces now 316
+FINAL fbg-2026-11-24-meme-done-blank-page | due 2026-11-24 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-24-meme-six-ai-tabs | due 2026-11-24 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-25-meme-context-ran-out | due 2026-11-25 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-25-meme-thank-you-ai | due 2026-11-25 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-26-meme-lgtm-80-files | due 2026-11-26 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-26-meme-worked-first-try | due 2026-11-26 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-27-meme-who-gets-the-call | due 2026-11-27 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-27-meme-explain-to-family | due 2026-11-27 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-28-meme-kill-child-process | due 2026-11-28 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-28-meme-simple-solution | due 2026-11-28 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-29-meme-pick-a-model | due 2026-11-29 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-29-meme-scrolled-past-plan | due 2026-11-29 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-30-meme-good-stopping-point | due 2026-11-30 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-11-30-meme-ai-powered-platform | due 2026-11-30 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 14 | memes 14 | problems 0
+COMMITTED
