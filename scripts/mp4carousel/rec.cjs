@@ -1,5 +1,5 @@
 // Render one MP4-carousel slide to JPEG frames: node rec.cjs <carousel dir> <slide e.g. s02> [fps=30] [seconds=8]
-// Then: ffmpeg -framerate 30 -i <dir>/fr_s02/%04d.jpg -c:v libx264 -pix_fmt yuv420p -crf 18 -movflags +faststart <dir>/mp4/s02.mp4
+// Then: ffmpeg -framerate 30 -i <dir>/fr_s02/%04d.jpg -vf format=yuv420p -c:v libx264 -pix_fmt yuv420p -color_range tv -crf 18 -movflags +faststart <dir>/mp4/s02.mp4
 // Portable Playwright & Chromium resolution: uses repo's playwright by default, or PW / CHROME / CHROME_PATH env overrides.
 const fs = require('fs');
 const path = require('path');

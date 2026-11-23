@@ -54,15 +54,17 @@ function pack() {
   return ok;
 }
 function packBare() {
-  const dir = path.join(TMP, 'posts', '2026-11-09-pack-bare');
+  const dir = path.join(TMP, 'posts', '2026-11-10-pack-bare');
   const files = base();
   files['post.json'].slug = 'x-bare';
+  files['post.json'].date = '2026-11-10';
+  files['post.json'].angle = 'humor';
   files['post.json'].motifs = ['bare meme image test'];
   files['out/x.png'] = 'png-bare';
   for (const [f, v] of Object.entries(files)) { fs.mkdirSync(path.dirname(path.join(dir, f)), { recursive: true }); fs.writeFileSync(path.join(dir, f), typeof v === 'string' ? v : JSON.stringify(v)); }
   const LIB = path.join(TMP, 'lib-bare'), env = { ...process.env, FB_DATA: DATA, IG_USED: IG, FB_LIB: LIB };
   const r = spawnSync(process.execPath, [path.join(HERE, 'pack.mjs'), dir], { env, encoding: 'utf8' });
-  const out = path.join(LIB, 'posts', '2026-11-09-pack-bare');
+  const out = path.join(LIB, 'posts', '2026-11-10-pack-bare');
   const ok = r.status === 0 && r.stdout.includes('PACKED') && fs.existsSync(path.join(out, 'card.png'));
   console.log(`${ok ? 'PASS' : 'FAIL'} pack accepts --bare render output (out/x.png)`);
   if (!ok) console.log((r.stdout + r.stderr).split('\n').map(l => '     ' + l).join('\n'));

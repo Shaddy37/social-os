@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // npm run os:verify: end-to-end verification of every non-LinkedIn Social OS subsystem.
 // Checks syntax, package.json script targets, Reels judge + faceless template, Facebook selftest,
-// X validator selftest + daily files, Substack selftest, IG/FB USED ledgers, MP4 carousel gate,
+// X validator selftest + daily files, Substack selftest, IG/FB USED ledgers, MP4 carousel gate selftest,
 // Dashboard board.json integrity, and a live Dashboard HTTP smoke test.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -103,14 +103,13 @@ runStep('Substack OS selftest', process.execPath, ['scripts/substack-selftest.mj
 // 8. IG + FB USED ledgers check
 runStep('IG & FB USED ledgers integrity', process.execPath, ['scripts/ig-used-check.mjs']);
 
-// 9. MP4 Carousel gate on complete Nov 21 carousel (skip gracefully if Pillow absent)
+// 9. MP4 Carousel gate selftest (skip gracefully if Pillow absent)
 {
   const hasPil = spawnSync('python3', ['-c', 'import PIL'], { stdio: 'ignore' }).status === 0;
-  const mcpDir = path.join(ROOT, 'instagram/carousels/2026-11-21-20-mcps');
-  if (hasPil && fs.existsSync(mcpDir)) {
-    runStep('MP4 Carousel gate (2026-11-21-20-mcps)', 'python3', ['scripts/car_check.py', 'instagram/carousels/2026-11-21-20-mcps']);
+  if (hasPil) {
+    runStep('MP4 Carousel gate selftest (Pillow + pic_audit + H.264 yuv420p)', 'python3', ['scripts/car_check.py', '--selftest']);
   } else {
-    console.log('SKIP  MP4 Carousel gate (Pillow or sample carousel not installed)');
+    console.log('SKIP  MP4 Carousel gate selftest (Pillow not installed)');
     skipped++;
   }
 }
