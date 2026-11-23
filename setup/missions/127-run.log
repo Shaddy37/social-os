@@ -1,0 +1,45 @@
+MISSION 127 RUN (fb9), 2026-11-23 19:49 UTC
+bundle url found: yes
+zip 14483944 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2026-12-14-meme-docs-drake (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-14-meme-this-is-fine-done (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-14-meme-second-opinion (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-15-meme-galaxy-brain (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-15-meme-vibe-starter-pack (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-15-meme-distracted-new-tool (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-15-meme-assistant-alignment (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-15-meme-chatgpt-session-pie (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-16-meme-change-my-mind-subs (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-16-meme-agents-demo-vs-me (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-16-meme-tell-my-boss (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-16-meme-vibe-coding-definition (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-16-meme-two-buttons-learn (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-17-meme-vibe-four-steps (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-17-meme-prod-only-boss (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-17-meme-agent-overnight (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-17-meme-is-this-ai (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-17-meme-github-two-kinds (facebook_group) 3 caption blocks
+board pieces now 444
+FINAL fbg-2026-12-14-meme-docs-drake | due 2026-12-14 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-14-meme-this-is-fine-done | due 2026-12-14 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-14-meme-second-opinion | due 2026-12-14 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-15-meme-galaxy-brain | due 2026-12-15 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-15-meme-vibe-starter-pack | due 2026-12-15 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-15-meme-distracted-new-tool | due 2026-12-15 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-15-meme-assistant-alignment | due 2026-12-15 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-15-meme-chatgpt-session-pie | due 2026-12-15 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-16-meme-change-my-mind-subs | due 2026-12-16 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-16-meme-agents-demo-vs-me | due 2026-12-16 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-16-meme-tell-my-boss | due 2026-12-16 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-16-meme-vibe-coding-definition | due 2026-12-16 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-16-meme-two-buttons-learn | due 2026-12-16 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-17-meme-vibe-four-steps | due 2026-12-17 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-17-meme-prod-only-boss | due 2026-12-17 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-17-meme-agent-overnight | due 2026-12-17 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-17-meme-is-this-ai | due 2026-12-17 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-17-meme-github-two-kinds | due 2026-12-17 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 18 | memes 18 | problems 0
+COMMITTED
