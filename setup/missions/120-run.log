@@ -1,0 +1,37 @@
+MISSION 120 RUN (fb3), 2026-11-23 18:16 UTC
+bundle url found: yes
+zip 10447863 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2026-12-08-meme-long-prompt (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-08-meme-auto-approve (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-09-meme-standup-truth (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-09-meme-ai-subscriptions (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-10-meme-demo-curse (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-10-meme-browser-tabs (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-11-meme-dark-mode-vampire (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-11-meme-quick-fix-grows (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-12-meme-two-hour-estimate (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-12-meme-errors-then-now (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-13-meme-copy-paste-monster (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-13-meme-attempt-five (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-14-meme-clean-broken (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-14-meme-hackathon-ai (facebook_group) 3 caption blocks
+board pieces now 344
+FINAL fbg-2026-12-08-meme-long-prompt | due 2026-12-08 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-08-meme-auto-approve | due 2026-12-08 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-09-meme-standup-truth | due 2026-12-09 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-09-meme-ai-subscriptions | due 2026-12-09 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-10-meme-demo-curse | due 2026-12-10 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-10-meme-browser-tabs | due 2026-12-10 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-11-meme-dark-mode-vampire | due 2026-12-11 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-11-meme-quick-fix-grows | due 2026-12-11 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-12-meme-two-hour-estimate | due 2026-12-12 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-12-meme-errors-then-now | due 2026-12-12 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-13-meme-copy-paste-monster | due 2026-12-13 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-13-meme-attempt-five | due 2026-12-13 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-14-meme-clean-broken | due 2026-12-14 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-14-meme-hackathon-ai | due 2026-12-14 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 14 | memes 14 | problems 0
+COMMITTED
