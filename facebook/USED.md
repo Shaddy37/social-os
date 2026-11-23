@@ -238,3 +238,23 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-12-29 | meme-year-end-two-kinds | meme (kinds) | humor | two kinds of builders review 2026 vs new repo final project 2027 |
 | 2026-12-29 | meme-launch-video-label | meme (label) | humor | nutrition label AI launch video dramatic music this changes everything benchmarks waitlist product today 0 |
 | 2026-12-29 | meme-nye-one-pr | meme (nobody) | humor | nobody literally no one me at 11:58 PM Dec 31 merging one PR party popper |
+| 2026-12-30 | meme-fortune-cookie | meme (full) | humor | fortune cookie your code will work on the first try |
+| 2026-12-30 | meme-new-year-lock | meme (lock) | humor | lock screen January 1 GitHub issues calendar goals ChatGPT resolutions Claude Code 212 files |
+| 2026-12-30 | meme-steam-ai-transformation | meme (full) | humor | steampunk engraving giant brass machine man shoveling coal into furnace |
+| 2026-12-30 | meme-no-ai-january | meme (viral) | humor | writing code by hand with pencil no AI sign, next day hugging ChatGPT head crying |
+| 2026-12-30 | meme-resolution-tweet | meme (tweet) | humor | text post resolution finish 2026 resolution finish 2025 side project |
+| 2026-12-31 | meme-synthwave-projects | meme (full) | humor | synthwave car piled with boxes and laptops driving into neon sunset |
+| 2026-12-31 | meme-nye-plans-chat | meme (imsg) | humor | chat friend asks New Year plans, me Claude Code and I are migrating the database |
+| 2026-12-31 | meme-dont-change-anything | meme (viral) | humor | asking Claude head to just look at a house model, Claude repaints room moves furniture knocks down wall |
+| 2026-12-31 | meme-year-recap-pie | meme (pie) | humor | pie chart 2026 developer building prompting waiting fixing shipping |
+| 2026-12-31 | meme-letter-to-2027-me | meme (letter) | humor | letter to 2027 me read the error commit before AI finish one thing |
+| 2027-01-01 | meme-paper-mountain | meme (full) | humor | paper craft tiny developer planting flag on small hill in front of mountain of sticky notes |
+| 2027-01-01 | meme-new-year-search | meme (search) | humor | google autocomplete how to stop opening new AI tools side projects basics checking GitHub buying domains |
+| 2027-01-01 | meme-ai-overview-scroll | meme (viral) | humor | typing simple question, Gemini star head holding giant scroll blocking websites |
+| 2027-01-01 | meme-dev-resolution-starter | meme (starter) | humor | new year developer starter pack gym bag planner shoes salad seedling water vitamins books dumbbells |
+| 2027-01-01 | meme-context-window-def | meme (dictn) | humor | dictionary context window AI memory forgot the start my memory after 3 meetings |
+| 2027-01-02 | meme-most-opened-podium | meme (podium) | humor | podium most opened apps ChatGPT Claude calculator to check AI math |
+| 2027-01-02 | meme-agent-warning | meme (warn) | humor | warning sign agent running unattended do not press yes to everything |
+| 2027-01-02 | meme-starred-never-opened | meme (viral) | humor | excited starring a project, two years later dusty box in cobwebs walking past |
+| 2027-01-02 | meme-new-year-quiz | meme (quiz) | humor | quiz January 2 side project finished in progress new one domain name |
+| 2027-01-02 | meme-ai-wrapped-of-me | meme (wrapped) | humor | AI wrapped about me why is this not working, do not change anything 340, changed anyway 340, again |
