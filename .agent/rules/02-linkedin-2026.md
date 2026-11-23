@@ -8,7 +8,7 @@ Why: `linkedin/ALGORITHM-2026-11.md`. How to write: `03-writing-2026.md` and the
 
 1. Topics come from anywhere (owner, Nov 17): AI news, model and tool releases, other builders' projects, research, viral demos, his own builds. No need to center Shadab. Claude Code + AI agents stays the home topic. Credit the source by name in C1, never in the hook.
 2. Lead with the most surprising fact or result, with its number. Give the reader something to keep: a step to copy, a checked number, a twist. Never a pure link roundup.
-3. Hook: line 1 is 8 to 10 words, under 60 characters, and has a number. Never mention "a video", "a post" or the source in the hook. Line 2 rehooks: a twist, a cost or a surprise, lines 1 + 2 under 140 characters. Name the tool in the first 3 lines. Banned openers: "Most people", "Stop", "99% of", "Here's why", "BREAKING", any question.
+3. Hook (tuned Nov 23 to my 250 posts, see rule 32): line 1 is 6 to 16 words and 100 characters or fewer (my winners run 56 to 98). A number is preferred, not required (41% of my winners have one). Never mention "a video", "a post" or the source in the hook. Line 2 rehooks: a twist, a cost or a surprise; lines 1 + 2 under 210 characters (LinkedIn's mobile cut; under 140 reads fastest). Name the tool in the first 3 lines. Banned openers: "99% of", "Here's why", "BREAKING", any question. "Most people" and "Stop" are allowed again: they opened 9 of my 63 winners.
 4. Length: 1,300 to 2,000 characters when the material is there. Never pad. Under 300 only when the visual carries it.
 5. Shape: short normal paragraphs. Max one list block per post. ✦ and ↳ are optional, never the whole post (arrow bullets are a known AI tell in 2026).
 6. Always one visual: portrait 4:5 image or a smooth GIF. Documents only at 11+ pages and worth saving. The visual headline says plainly what the post is ("27 Claude Code use cases"), no gimmick structures.
@@ -24,8 +24,8 @@ Why: `linkedin/ALGORITHM-2026-11.md`. How to write: `03-writing-2026.md` and the
 16. Human test before shipping: `node scripts/slop-scan.mjs` shows zero red, and the post holds one thing the reader can't get elsewhere (a checked number, a twist, a step to copy). After posting, check analytics for an AI-slop tip.
 17. Judge posts by out-of-network %, saves, sends, profile viewers, followers gained. Likes last.
 
-## Hook menu (owner, Nov 18)
-Every LinkedIn post ships with **5 hook options**: line 1 is 8 to 10 words with a number, never names the source (no "I found a tweet / a video"), and each comes with its own line 2 rehook. The strongest goes in the post; all 5 go in the piece notes on the board and in hooks.txt next to the caption.
+## Hook menu (owner, Nov 18; lengths tuned Nov 23)
+Every LinkedIn post ships with **5 hook options**: line 1 is 6 to 16 words (a number when it fits), never names the source (no "I found a tweet / a video"), and each comes with its own line 2 rehook. The strongest goes in the post; all 5 go in the piece notes on the board and in hooks.txt next to the caption. Read my 5 best hooks in `brand/VOICEPRINT.md` first.
 
 ## Ship gate (owner, Nov 21, ideas from Charlie's OS)
 18. Every `linkedin/posts/<folder>` dated Nov 22 or later starts with `brief.txt` (copy `linkedin/TEMPLATE-brief.txt`: reader, pain, after reading, proof) BEFORE the caption is written, and has `facts.txt` (copy `linkedin/TEMPLATE-facts.txt`): every number in the post with its source.
@@ -46,3 +46,6 @@ Every LinkedIn post ships with **5 hook options**: line 1 is 8 to 10 words with 
 29. Carousels: `npm run car -- instagram/carousels/<folder>` before the board (slides in order, same size, LinkedIn copy and PDF match, the caption's slide numbers exist, `Comment KEYWORD` is on the last slide, MP4 is H.264 3 to 60s). `dashboard/add.mjs` refuses a carousel that fails.
 30. Daily Charlie vs mine pick: `npm run blind -- make <my picture> <charlie picture>`, look only at the composite, `npm run blind -- pick <id> A|B --why "..."`. `npm run blind -- score` shows the blind tally. Under 8 picks = no winner.
 31. Monthly with rule 26: `npm run pic:audit` runs the picture checks over everything already shipped. A picture rule that fails pictures Shadab likes is a suspect: show him, he decides.
+
+## Tuned to my data (owner, Nov 23)
+32. The Nov 23 rules audit ran every rule over my 250 published posts: only 1 of my 63 winners passed the old hook rule (8 to 10 words, under 60 characters, number required, "Most people" / "Stop" banned, no-I = red). Shadab approved tuning it to the winners (rule 3 above). Every ban that only ever hit weaker posts stays exactly as it was: em dashes, banned claims, "It's not X, it's Y", question hooks, the AI word list. Re-run `npm run rules:audit` after any rule change; GitHub re-runs it on its own when the gate or the slop scan changes.
