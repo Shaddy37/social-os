@@ -1,0 +1,77 @@
+﻿===== X POST 1 · 19:00 PKT · media: ig-error-dialogs.png =====
+MAIN POST
+Error messages I deserve 🛑
+⠀
+"It's 1:40 AM. The bug will still be here at 9 AM. You won't be."
+"You copied this code. Do you know what it does?"
+
+
+
+===== X POST 2 · 21:00 PKT · media: s01.png, s02.png, s03.png, s04.png =====
+MAIN POST
+20 SQL basics in plain English.
+⠀
+Full list in the replies 👇
+
+REPLY 1
+SQL
+⠀
+VERSION 1
+Here you go! 20 SQL basics with an example each:
+⠀
+READ
+SELECT * FROM users;
+SELECT name, email FROM users;
+SELECT * FROM users WHERE country = 'US';
+SELECT * FROM posts ORDER BY created_at DESC;
+SELECT * FROM posts LIMIT 10;
+⠀
+COUNT AND GROUP
+
+REPLY 2
+SELECT COUNT(*) FROM users;
+SELECT SUM(price) FROM orders;
+SELECT AVG(price) FROM orders;
+SELECT country, COUNT(*) FROM users GROUP BY country;
+... GROUP BY country HAVING COUNT(*) > 5;
+⠀
+CHANGE (careful)
+INSERT INTO users (name, email) VALUES ('Sam', 'sam@x.com');
+
+REPLY 3
+UPDATE users SET plan = 'pro' WHERE id = 42;
+DELETE FROM users WHERE id = 42;
+BEGIN; UPDATE ...; UPDATE ...; COMMIT;
+ROLLBACK; (undo since BEGIN)
+⠀
+TABLES
+SELECT * FROM users JOIN orders ON orders.user_id = users.id;
+LEFT JOIN keeps users with no orders
+
+REPLY 4
+CREATE TABLE notes (id serial primary key, body text);
+CREATE INDEX ON users (email);
+SELECT DISTINCT country FROM users;
+⠀
+Rule: write the WHERE before you write UPDATE or DELETE.
+Practice free: https://sqlbolt.com
+⠀
+VERSION 2
+
+REPLY 5
+Sent! Learn SELECT and WHERE first. And before any UPDATE or DELETE, run the same WHERE as a SELECT to see which rows you'll change.
+
+
+
+===== X POST 3 · 23:00 PKT · media: ig-domain-impulse.png =====
+MAIN POST
+Nobody:
+⠀
+Me, buying a domain for an idea I had 4 minutes ago 😅
+⠀
+(the idea is already gone. the domain renews yearly.)
+
+REPLY 1
+I send free notes on how I build with AI: https://shadabdoai.substack.com
+
+

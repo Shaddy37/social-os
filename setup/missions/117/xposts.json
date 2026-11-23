@@ -1,0 +1,2110 @@
+{
+ "ig-2026-11-23-carousel-20-free-launch-tools": {
+  "day": "2026-11-23",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 free tools to launch your app",
+  "main": "20 free tools to launch your app.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "STACK\n⠀\nVERSION 1\nHere you go! All 20, in the order I'd connect them:\n⠀\nBUILD IT\nGitHub: https://github.com\nVS Code: https://code.visualstudio.com\nClaude: https://claude.ai\nFigma: https://www.figma.com\nv0: https://v0.app\n⠀\nSTORE THE DATA\nSupabase: https://supabase.com",
+   "Neon: https://neon.com\nFirebase: https://firebase.google.com\nClerk: https://clerk.com\nAuth0: https://auth0.com\n⠀\nPUT IT ONLINE\nVercel: https://vercel.com\nNetlify: https://www.netlify.com\nCloudflare: https://www.cloudflare.com\nRender: https://render.com",
+   "Namecheap (domain): https://www.namecheap.com\n⠀\nGROW IT\nPostHog: https://posthog.com\nSentry: https://sentry.io\nResend: https://resend.com\nSearch Console: https://search.google.com/search-console\nStripe: https://stripe.com",
+   "Day one: GitHub, then Supabase, then Vercel. Add the rest when you need them.\n⠀\nVERSION 2",
+   "Sent! Start with 3: push your code to GitHub, add Supabase for the database and login, connect the repo to Vercel for a live link. The full 20 links are below. Free plans change, so check each pricing page before you build on it."
+  ],
+  "media": [
+   "files/2026-11-23/carousel-20-free-launch-tools/s01.png",
+   "files/2026-11-23/carousel-20-free-launch-tools/s02.png",
+   "files/2026-11-23/carousel-20-free-launch-tools/s03.png",
+   "files/2026-11-23/carousel-20-free-launch-tools/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-11-24-carousel-side-project-life": {
+  "day": "2026-11-24",
+  "type": "carousel",
+  "title": "Carousel: The life of every side project",
+  "main": "The life of every side project, in 6 objects. Which week are you in?",
+  "replies": [
+   "Day 1: the idea hits at 11 PM\nDay 2: buy the domain first\nWeek 2: the login page eats a week\nWeek 3: research a new framework\nWeek 6: launch day, 3 signups, 2 are test emails\nWeek 7: a new idea appears"
+  ],
+  "media": [
+   "files/2026-11-24/carousel-side-project-life/s01.png",
+   "files/2026-11-24/carousel-side-project-life/s02.png",
+   "files/2026-11-24/carousel-side-project-life/s03.png",
+   "files/2026-11-24/carousel-side-project-life/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-11-25-carousel-builder-lies": {
+  "day": "2026-11-25",
+  "type": "carousel",
+  "title": "Carousel: 5 lies I tell myself as a builder.",
+  "main": "5 lies I tell myself as a builder. Which one is yours?",
+  "replies": [
+   "1. I'll fix it properly later\n2. This will take 10 minutes\n3. I'll read the docs first\n4. I don't need tests yet\n5. Nobody will use it anyway"
+  ],
+  "media": [
+   "files/2026-11-25/carousel-builder-lies/s01.png",
+   "files/2026-11-25/carousel-builder-lies/s02.png",
+   "files/2026-11-25/carousel-builder-lies/s03.png",
+   "files/2026-11-25/carousel-builder-lies/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-11-27-carousel-productive-buys": {
+  "day": "2026-11-27",
+  "type": "carousel",
+  "title": "Carousel: 6 things I bought to be productive",
+  "main": "6 things I bought to be productive. What's yours?",
+  "replies": [
+   "A ring light (now lights my snacks)\nA fancy notebook (pages 3 to 200 still blank)\nA loud mechanical keyboard (the AI types most of it)\nA focus timer (checked my phone at minute 3)\nAn ergonomic mouse (great wrist, bad aim)\nA weekly planner (gone by Wednesday)"
+  ],
+  "media": [
+   "files/2026-11-27/carousel-productive-buys/s01.png",
+   "files/2026-11-27/carousel-productive-buys/s02.png",
+   "files/2026-11-27/carousel-productive-buys/s03.png",
+   "files/2026-11-27/carousel-productive-buys/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-11-28-carousel-2016-vs-2026": {
+  "day": "2026-11-28",
+  "type": "carousel",
+  "title": "Carousel: Building an app: 2016 vs 2026",
+  "main": "Building an app in 2016 vs 2026. One thing never changed.",
+  "replies": [
+   "Stuck on a bug: forum searching vs paste the error into AI, then check it\nThe first page: HTML by hand vs one sentence and an afternoon of details\nLearning a new tool: a 40-hour course vs build something today",
+   "Going live: a weekend setting up a server vs connect the repo and push\nThe hard part: finding people who want it. Same in both years."
+  ],
+  "media": [
+   "files/2026-11-28/carousel-2016-vs-2026/s01.png",
+   "files/2026-11-28/carousel-2016-vs-2026/s02.png",
+   "files/2026-11-28/carousel-2016-vs-2026/s03.png",
+   "files/2026-11-28/carousel-2016-vs-2026/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-11-26-carousel-http-codes": {
+  "day": "2026-11-26",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 website error codes in plain English",
+  "main": "20 website error codes in plain English.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "CODES\n⠀\nVERSION 1\nHere you go! The 20 codes on one page:\n⠀\n2xx IT WORKED\n200 OK: it worked, here is the data\n201 Created: it worked and made something new\n202 Accepted: received, finishing later\n204 No Content: done, nothing to send back",
+   "206 Partial Content: one piece of a big file\n⠀\n3xx IT MOVED\n301 Moved Permanently: new address forever, update links\n302 Found: temporary new address\n304 Not Modified: nothing changed, use your saved copy\n307 Temporary Redirect: go there, same request",
+   "308 Permanent Redirect: moved forever, same request\n⠀\n4xx YOUR SIDE (check the request)\n400 Bad Request: check the data you sent\n401 Unauthorized: log in or send your token\n403 Forbidden: logged in, but no permission\n404 Not Found: check the URL or the route",
+   "429 Too Many Requests: wait, then retry slower\n⠀\n5xx SERVER SIDE (check the logs)\n500 Internal Server Error: read the server logs\n501 Not Implemented: the server doesn't support it\n502 Bad Gateway: the server behind it failed",
+   "503 Service Unavailable: busy or in maintenance\n504 Gateway Timeout: the server behind it was too slow\n⠀\nFull reference: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status\n⠀\nVERSION 2",
+   "Sent! Quick rule first: the first digit tells the story. 2 good, 3 moved, 4 your side, 5 server side. Full list with all 20 below, plus MDN's reference: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
+  ],
+  "media": [
+   "files/2026-11-26/carousel-http-codes/s01.png",
+   "files/2026-11-26/carousel-http-codes/s02.png",
+   "files/2026-11-26/carousel-http-codes/s03.png",
+   "files/2026-11-26/carousel-http-codes/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-11-29-carousel-terminal-basics": {
+  "day": "2026-11-29",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 terminal commands every beginner needs",
+  "main": "20 terminal commands every beginner needs.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "TERMINAL\n⠀\nVERSION 1\nHere you go! 20 terminal commands, one page (Mac and Linux):\n⠀\nMOVE AROUND\npwd: where am I?\nls: what's in this folder?\ncd projects: go into a folder\ncd ..: go up one level\nclear: clean the screen\n⠀\nFILES\nmkdir my-app: new folder",
+   "touch notes.txt: new empty file\ncp a.txt b.txt: copy\nmv old.txt new.txt: move or rename\nrm notes.txt: delete (no trash can, careful)\n⠀\nLOOK INSIDE\ncat notes.txt: print a file\nhead -n 5 log.txt: first 5 lines\ngrep \"error\" log.txt: find lines with a word",
+   "find . -name \"*.js\": find files by name\nwc -l notes.txt: count lines\n⠀\nPOWER MOVES\nls -la: show hidden files\nhistory: your past commands\n!!: run the last command again\nman ls: the manual for any command\nwhich node: where a program lives",
+   "Start with pwd, ls and cd. Practice: https://linuxjourney.com\n⠀\nVERSION 2\nSent! Learn pwd, ls and cd first, they cover most of day one. The full 20 are below. On Windows, use WSL or Git Bash and they all work the same."
+  ],
+  "media": [
+   "files/2026-11-29/carousel-terminal-basics/s01.png",
+   "files/2026-11-29/carousel-terminal-basics/s02.png",
+   "files/2026-11-29/carousel-terminal-basics/s03.png",
+   "files/2026-11-29/carousel-terminal-basics/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-11-23-small-change": {
+  "day": "2026-11-23",
+  "type": "single",
+  "title": "Single: I asked for one small change (chat with Claude)",
+  "main": "I asked my AI for one small change 😅\n⠀\nMake the button blue.\nIt rewrote the login, moved 14 files and added dark mode.\nThen it reverted all 14.\n⠀\nThe button is still not blue.",
+  "replies": [],
+  "media": [
+   "files/2026-11-23/ig-small-change.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-23-how-to-undo": {
+  "day": "2026-11-23",
+  "type": "single",
+  "title": "Single: how to undo... (search autocomplete)",
+  "main": "Every developer's search history 😅\n⠀\nhow to undo git commit\nhow to undo what the AI just did\nhow to undo telling my boss it's done\n⠀\nThere is no undo for the last one.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-23/ig-how-to-undo.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-11-24-reviewing-ai-code": {
+  "day": "2026-11-24",
+  "type": "single",
+  "title": "Single: the AI wrote 2,000 lines in 4 minutes (tweet card)",
+  "main": "The AI wrote 2,000 lines in 4 minutes.\n⠀\nI've been reading them for 3 days. 😅",
+  "replies": [],
+  "media": [
+   "files/2026-11-24/ig-reviewing-ai-code.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-24-founder-survival-kit": {
+  "day": "2026-11-24",
+  "type": "single",
+  "title": "Single: the solo founder's survival kit (object collage)",
+  "main": "The solo founder's survival kit 🧰\n⠀\nDuct tape: fixes production\nRubber duck: the only reviewer who listens\nFire extinguisher: for launch day\nStress ball: for the cloud bill\n⠀\nWhat would you add?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-24/ig-founder-survival-kit.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-11-25-ai-settings-wishlist": {
+  "day": "2026-11-25",
+  "type": "single",
+  "title": "Single: settings I wish my AI agent had (toggles)",
+  "main": "Settings I wish my AI agent had ⚙️\n⠀\nOnly change what I asked: ON\nSay \"I don't know\": ON\nRewrite the whole app: hidden, forever\n⠀\nWhich switch would you add?",
+  "replies": [],
+  "media": [
+   "files/2026-11-25/ig-ai-settings-wishlist.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-25-confidence-chart": {
+  "day": "2026-11-25",
+  "type": "single",
+  "title": "Single: my confidence while coding with AI (chart joke)",
+  "main": "My confidence while coding with AI 📈\n⠀\nPrompt 1: this is easy\nPrompt 14: fixed it again?\nPrompt 22: finally read the code. I get it now.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-25/ig-confidence-chart.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-11-26-new-framework-receipt": {
+  "day": "2026-11-26",
+  "type": "single",
+  "title": "Single: learning one new framework (receipt)",
+  "main": "Learning one new framework, the receipt 🧾\n⠀\nSetting up the project: 2h 10m\nFighting one error: 3h 05m\nReading the docs, finally: 25m\n⠀\nThe docs had the answer at minute 3.",
+  "replies": [],
+  "media": [
+   "files/2026-11-26/ig-new-framework-receipt.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-26-sixth-ai-tool": {
+  "day": "2026-11-26",
+  "type": "single",
+  "title": "Single: Nobody: / Me, adding a 6th AI tool (meme)",
+  "main": "Nobody:\n⠀\nMe, adding a 6th AI tool to my workflow 😅\n⠀\n(the actual work has not started)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-26/ig-sixth-ai-tool.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-11-27-junior-job-post": {
+  "day": "2026-11-27",
+  "type": "single",
+  "title": "Single: every junior job post lately (job card)",
+  "main": "Every junior developer job post lately 😅\n⠀\n5 years with a tool that came out last year.\nBuild a full app for the interview, by Monday.\nFree office snacks (we are fully remote).",
+  "replies": [],
+  "media": [
+   "files/2026-11-27/ig-junior-job-post.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-27-one-more-prompt": {
+  "day": "2026-11-27",
+  "type": "single",
+  "title": "Single: one more prompt before bed (two-panel meme)",
+  "main": "11:00 PM: one small fix, then sleep. Promise.\n⠀\n4:00 AM: rebuilt the whole app. Same bug. New font. 😅",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-27/ig-one-more-prompt.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-11-28-deploy-forecast": {
+  "day": "2026-11-28",
+  "type": "single",
+  "title": "Single: this week's deploy forecast (weather app)",
+  "main": "This week's deploy forecast 🌪️\n⠀\nWed: thunderstorms, merge conflict on main\nThu: heavy fog, nobody knows why it works\nFri: tornado warning, someone says \"small change\"",
+  "replies": [],
+  "media": [
+   "files/2026-11-28/ig-deploy-forecast.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-28-focus-gear": {
+  "day": "2026-11-28",
+  "type": "single",
+  "title": "Single: things that help me focus (object collage)",
+  "main": "Things that help me focus, supposedly 🕯️\n⠀\nLava lamp: stared at it for 40 minutes\nFocus candle: smells like procrastination\nBonsai: I watch it grow instead\n⠀\nWork done today: one commit.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-28/ig-focus-gear.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-11-29-not-live-tier": {
+  "day": "2026-11-29",
+  "type": "single",
+  "title": "Single: why my app isn't live yet (tier list)",
+  "main": "Why my app isn't live yet, ranked 😅\n⠀\nThe logo isn't perfect.\nA better framework came out.\nMercury is in retrograde.\nScared nobody will use it (the real one).",
+  "replies": [],
+  "media": [
+   "files/2026-11-29/ig-not-live-tier.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-29-founder-notifications": {
+  "day": "2026-11-29",
+  "type": "single",
+  "title": "Single: notifications that stop a founder's heart (iOS notifications)",
+  "main": "Notifications that stop a founder's heart 💔\n⠀\nSentry: new issue in production\nGmail: Re: refund request\nApp Store Connect: your app was rejected\n⠀\nWhich one gets you first?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-29/ig-founder-notifications.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-01-carousel-chrome-shortcuts": {
+  "day": "2026-12-01",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 Chrome shortcuts that save hours",
+  "main": "20 Chrome shortcuts that save hours.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "KEYS\n⠀\nVERSION 1\nHere you go! 20 Chrome shortcuts (Windows | Mac):\n⠀\nTABS\nNew tab: Ctrl+T | Cmd+T\nReopen closed tab: Ctrl+Shift+T | Cmd+Shift+T\nClose tab: Ctrl+W | Cmd+W\nFirst tab: Ctrl+1 | Cmd+1\nLast tab: Ctrl+9 | Cmd+9\n⠀\nTHE PAGE\nAddress bar: Ctrl+L | Cmd+L",
+   "Find on page: Ctrl+F | Cmd+F\nReload: Ctrl+R | Cmd+R\nHard reload: Ctrl+Shift+R | Cmd+Shift+R\nReset zoom: Ctrl+0 | Cmd+0\n⠀\nSAVE IT\nBookmark: Ctrl+D | Cmd+D\nSave page: Ctrl+S | Cmd+S\nPrint or PDF: Ctrl+P | Cmd+P\nBookmarks bar: Ctrl+Shift+B | Cmd+Shift+B",
+   "Search tabs: Ctrl+Shift+A | Cmd+Shift+A\n⠀\nWINDOWS AND MORE\nNew window: Ctrl+N | Cmd+N\nIncognito: Ctrl+Shift+N | Cmd+Shift+N\nClose window: Ctrl+Shift+W | Cmd+Shift+W\nClear data: Ctrl+Shift+Delete | Cmd+Shift+Delete\nNext tab: Ctrl+Tab | Ctrl+Tab (yes, Ctrl on Mac too)",
+   "Full list from Google: https://support.google.com/chrome/answer/157179\n⠀\nVERSION 2\nSent! Start with Ctrl+Shift+T, Ctrl+L and Ctrl+F this week. All 20 with the Mac keys are below."
+  ],
+  "media": [
+   "files/2026-12-01/carousel-chrome-shortcuts/s01.png",
+   "files/2026-12-01/carousel-chrome-shortcuts/s02.png",
+   "files/2026-12-01/carousel-chrome-shortcuts/s03.png",
+   "files/2026-12-01/carousel-chrome-shortcuts/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-03-carousel-launch-checklist": {
+  "day": "2026-12-03",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 checks before you launch your website",
+  "main": "20 checks before you launch your website.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "LAUNCH\n⠀\nVERSION 1\nHere you go! 20 checks before launch, with a free tool for each:\n⠀\nLOOKS RIGHT\n[ ] Page title + meta description: check with https://search.google.com/test/rich-results or view source\n[ ] Social preview image: https://www.opengraph.xyz",
+   "[ ] Phone check: open it on your real phone\n[ ] A real 404 page: visit yoursite.com/nothing-here\n⠀\nFAST\n[ ] Compressed images: https://squoosh.app\n[ ] Lighthouse: Chrome DevTools > Lighthouse\n[ ] Loading states: click everything on a slow connection",
+   "[ ] Slow network test: DevTools > Network > Slow 4G\n[ ] Fonts: only the weights you use\n⠀\nSAFE\n[ ] HTTPS on (your host usually does it free)\n[ ] No keys in the code: search your repo for 'sk-' and 'key'\n[ ] Login tested: sign up, log out, reset password",
+   "[ ] Backups on: test one restore\n[ ] Email on your domain\n⠀\nFINDABLE\n[ ] sitemap.xml\n[ ] robots.txt\n[ ] Google Search Console: https://search.google.com/search-console\n[ ] Analytics\n[ ] Error alerts\n⠀\nDo the phone check, HTTPS and Search Console first.\n⠀\nVERSION 2",
+   "Sent! If you only do 3 today: open it on your phone, make sure HTTPS is on, add it to Google Search Console. The full checklist is below."
+  ],
+  "media": [
+   "files/2026-12-03/carousel-launch-checklist/s01.png",
+   "files/2026-12-03/carousel-launch-checklist/s02.png",
+   "files/2026-12-03/carousel-launch-checklist/s03.png",
+   "files/2026-12-03/carousel-launch-checklist/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-06-carousel-builder-words": {
+  "day": "2026-12-06",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 words every vibe coder should know",
+  "main": "20 words every vibe coder should know.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "WORDS\n⠀\nVERSION 1\nHere you go! 20 words, plain English, with an example:\n⠀\nTHE APP\nFrontend: the screens you click (your login page)\nBackend: code on a server (checks the password)\nDatabase: where data is saved (your users table)",
+   "API: how apps talk (your app asks Stripe to charge a card)\nServer: an always-on computer that runs the backend\n⠀\nGOING LIVE\nDeploy: put it online (push to Vercel)\nDomain: your address (yourapp.com)\nDNS: points the domain to your server",
+   "Localhost: your app on your own computer (localhost:3000)\nEnvironment variable: a secret setting (your API key) kept out of the code\n⠀\nCODE HISTORY\nRepo: the project folder with history (on GitHub)\nCommit: a saved checkpoint (\"add login page\")",
+   "Branch: a safe copy to try ideas\nPull request: asking to merge your branch\nDependency: a package your app uses (React)\n⠀\nAI WORDS\nPrompt: what you ask\nToken: a chunk of text, roughly 3 to 4 characters in English\nContext window: how much the AI reads at once",
+   "Model: the AI itself (Claude, GPT, Gemini)\nAgent: an AI that does things (edits files, runs commands)\n⠀\nVERSION 2\nSent! Learn frontend, deploy and commit first. Then ask your AI: explain these 20 words using my own project as the example."
+  ],
+  "media": [
+   "files/2026-12-06/carousel-builder-words/s01.png",
+   "files/2026-12-06/carousel-builder-words/s02.png",
+   "files/2026-12-06/carousel-builder-words/s03.png",
+   "files/2026-12-06/carousel-builder-words/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-11-30-carousel-agent-6-objects": {
+  "day": "2026-11-30",
+  "type": "carousel",
+  "title": "Carousel: How an AI agent works, in 6 objects",
+  "main": "How an AI agent works, in 6 objects. Save this.",
+  "replies": [
+   "A recipe card: the prompt\nA checklist: the plan\nA pocket knife: the tools\nA walkie-talkie: the connections to your other apps\nA filing cabinet: the memory\nA rubber stamp: your approval"
+  ],
+  "media": [
+   "files/2026-11-30/carousel-agent-6-objects/s01.png",
+   "files/2026-11-30/carousel-agent-6-objects/s02.png",
+   "files/2026-11-30/carousel-agent-6-objects/s03.png",
+   "files/2026-11-30/carousel-agent-6-objects/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-02-carousel-bug-stages": {
+  "day": "2026-12-02",
+  "type": "carousel",
+  "title": "Carousel: The 6 stages of fixing a bug",
+  "main": "The 6 stages of fixing a bug. Which stage are you in?",
+  "replies": [
+   "1. Denial: works on my machine\n2. Anger: why are you like this?\n3. Bargaining: please, just once\n4. Sadness: I should quit coding\n5. Acceptance: fine, I'll read the error\n6. The truth: it said line 42 the whole time"
+  ],
+  "media": [
+   "files/2026-12-02/carousel-bug-stages/s01.png",
+   "files/2026-12-02/carousel-bug-stages/s02.png",
+   "files/2026-12-02/carousel-bug-stages/s03.png",
+   "files/2026-12-02/carousel-bug-stages/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-04-carousel-builder-habits": {
+  "day": "2026-12-04",
+  "type": "carousel",
+  "title": "Carousel: 6 habits that made me a better builder",
+  "main": "6 habits that made me a better builder. None is an app.",
+  "replies": [
+   "1. Plan it on paper first\n2. Walk away when you're stuck\n3. Read the docs, not the forum thread\n4. Read your code like a stranger\n5. Ship the small version\n6. Sleep on the hard bug"
+  ],
+  "media": [
+   "files/2026-12-04/carousel-builder-habits/s01.png",
+   "files/2026-12-04/carousel-builder-habits/s02.png",
+   "files/2026-12-04/carousel-builder-habits/s03.png",
+   "files/2026-12-04/carousel-builder-habits/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-05-carousel-junior-vs-senior-ai": {
+  "day": "2026-12-05",
+  "type": "carousel",
+  "title": "Carousel: Using AI to code: junior vs senior",
+  "main": "Using AI to code: junior vs senior. Which one are you?",
+  "replies": [
+   "The ask: the whole app vs one function at a time\nWhen it breaks: paste the error again vs read it, then give the exact line\nThe review: accept everything vs read every change\nThe prompt: \"make it work\" vs the file, the goal, the rule and an example",
+   "When AI is wrong: argue for an hour vs start a fresh chat with better context"
+  ],
+  "media": [
+   "files/2026-12-05/carousel-junior-vs-senior-ai/s01.png",
+   "files/2026-12-05/carousel-junior-vs-senior-ai/s02.png",
+   "files/2026-12-05/carousel-junior-vs-senior-ai/s03.png",
+   "files/2026-12-05/carousel-junior-vs-senior-ai/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-11-30-agent-playlist": {
+  "day": "2026-11-30",
+  "type": "single",
+  "title": "Single: what plays while my agent works (playlist)",
+  "main": "What plays while my AI agent works 🎧\n⠀\n1. Thinking (12 minute version)\n2. npm install (extended mix)\n3. Tests Failed (acoustic)\n⠀\nWhat would you add?",
+  "replies": [],
+  "media": [
+   "files/2026-11-30/ig-agent-playlist.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-11-30-junk-drawer": {
+  "day": "2026-11-30",
+  "type": "single",
+  "title": "Single: every developer's junk drawer (object collage)",
+  "main": "Every developer's junk drawer 😅\n⠀\nCables: none fit anything I own\n3 keys: no idea what they open\nLaptop stickers: saving them for the right laptop\n⠀\nWhat's in yours?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-11-30/ig-junk-drawer.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-01-hows-the-app": {
+  "day": "2026-12-01",
+  "type": "single",
+  "title": "Single: so... how's the app? (tweet card)",
+  "main": "Told my friends I'm building a startup.\n⠀\nNow every time we meet they ask \"so... how's the app?\"\n⠀\nLike it's a sick relative. 😅",
+  "replies": [],
+  "media": [
+   "files/2026-12-01/ig-hows-the-app.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-01-founder-week-calendar": {
+  "day": "2026-12-01",
+  "type": "single",
+  "title": "Single: my week as a solo founder (calendar)",
+  "main": "My week as a solo founder 📅\n⠀\nTue: marketing (planned). Built a new feature instead.\nThu: deep work. Watched a video about deep work.\nFri: launch! Moved to next Friday.\n⠀\nNext week will be different.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-01/ig-founder-week-calendar.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-02-feel-productive-matrix": {
+  "day": "2026-12-02",
+  "type": "single",
+  "title": "Single: things I do to feel productive (2x2 matrix)",
+  "main": "Things I do to feel productive, sorted honestly 📊\n⠀\nThe trap: renaming folders, color-coding notes\nSecretly genius: a 20 minute walk, sleeping 8 hours\n⠀\nWhere does your day go?",
+  "replies": [],
+  "media": [
+   "files/2026-12-02/ig-feel-productive-matrix.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-02-party-side-project": {
+  "day": "2026-12-02",
+  "type": "single",
+  "title": "Single: Nobody: / Me, explaining my side project at a party (meme)",
+  "main": "Nobody:\n⠀\nMe, explaining my side project at a party 😅\n⠀\n(30 minutes in, still on the database)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-02/ig-party-side-project.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-03-honest-feedback": {
+  "day": "2026-12-03",
+  "type": "single",
+  "title": "Single: I asked AI for honest feedback (chat)",
+  "main": "I asked AI for honest feedback 😅\n⠀\nMe: It's a to-do list app.\nAI: A bold, innovative to-do list app with huge potential!\nMe: Be brutally honest.\nAI: Brutally honest: I love it.",
+  "replies": [],
+  "media": [
+   "files/2026-12-03/ig-honest-feedback.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-03-git-log-life": {
+  "day": "2026-12-03",
+  "type": "single",
+  "title": "Single: the git log of my life (terminal)",
+  "main": "The git log of my life 😅\n⠀\ninitial commit: big dreams\nrevert everything\nfinal\nfinal final\nfinal final (for real this time)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-03/ig-git-log-life.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-04-builder-morning": {
+  "day": "2026-12-04",
+  "type": "single",
+  "title": "Single: build your builder morning (pick one per row)",
+  "main": "Build your builder morning ☕ Pick one per row:\n⠀\nA: 5 AM / 7 AM / 9 AM / noon\nB: coffee / green tea / water / energy drink\nC: email / GitHub / X / Claude\nD: desk / café / couch / bed\n⠀\nMine: A2 B1 C4 D1. Yours?",
+  "replies": [],
+  "media": [
+   "files/2026-12-04/ig-builder-morning.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-04-rocket-vs-boat": {
+  "day": "2026-12-04",
+  "type": "single",
+  "title": "Single: my startup, in my head vs real life (two-panel meme)",
+  "main": "My startup 🚀\n⠀\nIn my head: a rocket. Launching any day now.\nIn real life: a paper boat. It floats. Mostly.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-04/ig-rocket-vs-boat.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-05-why-is-my-code": {
+  "day": "2026-12-05",
+  "type": "single",
+  "title": "Single: why is my code... (search autocomplete)",
+  "main": "Why is my code...\n⠀\nnot working\nworking (the scary one)\nworking now but not before\nwritten by me 😅",
+  "replies": [],
+  "media": [
+   "files/2026-12-05/ig-why-is-my-code.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-05-brain-power": {
+  "day": "2026-12-05",
+  "type": "single",
+  "title": "Single: where my brain power goes (usage bars)",
+  "main": "Where my brain power goes 🧠\n⠀\nFixing what the AI fixed: 28%\nThinking about lunch: 21%\nNaming one variable: 18%\nActual coding: 9%",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-05/ig-brain-power.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-06-client-words-tier": {
+  "day": "2026-12-06",
+  "type": "single",
+  "title": "Single: scariest words from a client (tier list)",
+  "main": "Scariest words from a client 😱\n⠀\n\"Quick change.\"\n\"Just make it pop.\"\n\"My nephew could build this.\"\n\"Love it. Ship it.\" (never said)",
+  "replies": [],
+  "media": [
+   "files/2026-12-06/ig-client-words-tier.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-06-code-six-months": {
+  "day": "2026-12-06",
+  "type": "single",
+  "title": "Single: my code, then vs 6 months later (two-panel meme)",
+  "main": "My code 🥀\n⠀\nThe day I wrote it: so clean. Honestly? Art.\n6 months later: who wrote this? (it was me)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-06/ig-code-six-months.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-08-carousel-sql-basics": {
+  "day": "2026-12-08",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 SQL basics in plain English",
+  "main": "20 SQL basics in plain English.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "SQL\n⠀\nVERSION 1\nHere you go! 20 SQL basics with an example each:\n⠀\nREAD\nSELECT * FROM users;\nSELECT name, email FROM users;\nSELECT * FROM users WHERE country = 'US';\nSELECT * FROM posts ORDER BY created_at DESC;\nSELECT * FROM posts LIMIT 10;\n⠀\nCOUNT AND GROUP",
+   "SELECT COUNT(*) FROM users;\nSELECT SUM(price) FROM orders;\nSELECT AVG(price) FROM orders;\nSELECT country, COUNT(*) FROM users GROUP BY country;\n... GROUP BY country HAVING COUNT(*) > 5;\n⠀\nCHANGE (careful)\nINSERT INTO users (name, email) VALUES ('Sam', 'sam@x.com');",
+   "UPDATE users SET plan = 'pro' WHERE id = 42;\nDELETE FROM users WHERE id = 42;\nBEGIN; UPDATE ...; UPDATE ...; COMMIT;\nROLLBACK; (undo since BEGIN)\n⠀\nTABLES\nSELECT * FROM users JOIN orders ON orders.user_id = users.id;\nLEFT JOIN keeps users with no orders",
+   "CREATE TABLE notes (id serial primary key, body text);\nCREATE INDEX ON users (email);\nSELECT DISTINCT country FROM users;\n⠀\nRule: write the WHERE before you write UPDATE or DELETE.\nPractice free: https://sqlbolt.com\n⠀\nVERSION 2",
+   "Sent! Learn SELECT and WHERE first. And before any UPDATE or DELETE, run the same WHERE as a SELECT to see which rows you'll change."
+  ],
+  "media": [
+   "files/2026-12-08/carousel-sql-basics/s01.png",
+   "files/2026-12-08/carousel-sql-basics/s02.png",
+   "files/2026-12-08/carousel-sql-basics/s03.png",
+   "files/2026-12-08/carousel-sql-basics/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-10-carousel-before-you-build": {
+  "day": "2026-12-10",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 questions before you build any app",
+  "main": "20 questions before you build any app.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "IDEA\n⠀\nVERSION 1\nHere you go! The 20-question worksheet. Copy it into a doc and answer each in a line or two:\n⠀\nTHE PROBLEM\n1. Who has this problem? (name a real person)\n2. How much does it hurt? (annoying or urgent?)\n3. How do they solve it today?",
+   "4. Do people search for it? (check Google autocomplete)\n5. Did 5 people say yes they'd use it?\n⠀\nTHE PRODUCT\n6. What's the one main job?\n7. What can you cut?\n8. Can you ship in 2 weeks?\n9. What will the AI build, and what will you check yourself?",
+   "10. What's the first screen? (sketch it)\n⠀\nTHE MONEY\n11. Will they pay?\n12. What's the price?\n13. Once, or every month?\n14. What does it cost you to run each month?\n15. How many paying users to break even?\n⠀\nTHE LAUNCH\n16. Where do your users hang out online?",
+   "17. Who are your first 10 users? (names)\n18. How will you keep in touch? (email list)\n19. What one number means success?\n20. On what date will you decide to keep going or stop?\n⠀\nVERSION 2",
+   "Sent! If you only answer 3 today: who has the problem, did 5 people say yes, and can you ship a first version in 2 weeks. All 20 are below."
+  ],
+  "media": [
+   "files/2026-12-10/carousel-before-you-build/s01.png",
+   "files/2026-12-10/carousel-before-you-build/s02.png",
+   "files/2026-12-10/carousel-before-you-build/s03.png",
+   "files/2026-12-10/carousel-before-you-build/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-12-carousel-plan-prompts": {
+  "day": "2026-12-12",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 prompts to plan your app first",
+  "main": "20 prompts to plan your app before you code.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "PLAN\n⠀\nVERSION 1\nHere you go! 20 prompts, in order. Start each chat with one line about your app, then paste:\n⠀\nTHE IDEA\n01 Explain my app idea back to me in one sentence.\n02 List 5 apps that already do this. How is mine different?",
+   "03 Describe 3 real people who'd use this.\n04 What's the smallest version that's still useful?\n05 What are the 3 biggest risks in this idea?\n⠀\nTHE FEATURES\n06 List every feature. Mark each must-have or later.\n07 Write the steps from signup to the first win.",
+   "08 What screens do I need, in order?\n09 What can go wrong on each screen?\n10 Write 5 user stories I can build one at a time.\n⠀\nTHE TECH\n11 Suggest the simplest stack for this, and why.\n12 Design the database tables with example rows.\n13 Who can see and change what?",
+   "14 Which parts need a paid API? Estimate the monthly cost.\n15 Turn this into steps. Each one must be testable.\n⠀\nTHE LAUNCH\n16 Write 5 versions of the landing page headline.\n17 Where do my users hang out online? List 10 places.",
+   "18 Write a short launch post for each place.\n19 What should I measure in the first week?\n20 Act as a picky user and roast this plan.\n⠀\nVERSION 2\nSent! Start with 04, 06 and 15. Then give your coding agent the plan from 15 one step at a time."
+  ],
+  "media": [
+   "files/2026-12-12/carousel-plan-prompts/s01.png",
+   "files/2026-12-12/carousel-plan-prompts/s02.png",
+   "files/2026-12-12/carousel-plan-prompts/s03.png",
+   "files/2026-12-12/carousel-plan-prompts/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-07-carousel-website-loads": {
+  "day": "2026-12-07",
+  "type": "carousel",
+  "title": "Carousel: How a website loads, in 6 objects",
+  "main": "How a website loads, in 6 objects. Save this.",
+  "replies": [
+   "An envelope: your request\nAn address book: DNS\nA delivery van: the internet\nA mailbox: the server\nA parcel: the response\nReading glasses: your browser"
+  ],
+  "media": [
+   "files/2026-12-07/carousel-website-loads/s01.png",
+   "files/2026-12-07/carousel-website-loads/s02.png",
+   "files/2026-12-07/carousel-website-loads/s03.png",
+   "files/2026-12-07/carousel-website-loads/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-09-carousel-founder-day": {
+  "day": "2026-12-09",
+  "type": "carousel",
+  "title": "Carousel: A day in the life of a solo founder",
+  "main": "A day in the life of a solo founder. Which panel was your day?",
+  "replies": [
+   "7:00 AM: check the sales before opening both eyes\n7:01 AM: zero. Again.\n10:00 AM: build like a machine\n2:00 PM: a user call. Nobody joined.\n9:00 PM: it shipped!\n11:00 PM: celebrate. Alone. One cupcake."
+  ],
+  "media": [
+   "files/2026-12-09/carousel-founder-day/s01.png",
+   "files/2026-12-09/carousel-founder-day/s02.png",
+   "files/2026-12-09/carousel-founder-day/s03.png",
+   "files/2026-12-09/carousel-founder-day/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-11-carousel-launch-truths": {
+  "day": "2026-12-11",
+  "type": "carousel",
+  "title": "Carousel: 5 things nobody tells you before you launch.",
+  "main": "5 things nobody tells you before you launch.",
+  "replies": [
+   "1. Launch day is quiet\n2. Your first users find weird bugs\n3. Nobody reads your landing page\n4. They love the wrong feature\n5. Week 2 is the real launch"
+  ],
+  "media": [
+   "files/2026-12-11/carousel-launch-truths/s01.png",
+   "files/2026-12-11/carousel-launch-truths/s02.png",
+   "files/2026-12-11/carousel-launch-truths/s03.png",
+   "files/2026-12-11/carousel-launch-truths/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-13-carousel-tutorial-vs-real": {
+  "day": "2026-12-13",
+  "type": "carousel",
+  "title": "Carousel: Coding: tutorial vs real project",
+  "main": "Coding: tutorial vs real project. Build one real thing.",
+  "replies": [
+   "The data: 3 perfect test users vs a user named \"asdf\"\nWhen it breaks: never vs in ways no tutorial covered\nThe setup: one command vs two hours of version errors\nThe ending: \"and that's it!\" vs there's always one more thing",
+   "The payoff: how to follow along vs how to figure things out"
+  ],
+  "media": [
+   "files/2026-12-13/carousel-tutorial-vs-real/s01.png",
+   "files/2026-12-13/carousel-tutorial-vs-real/s02.png",
+   "files/2026-12-13/carousel-tutorial-vs-real/s03.png",
+   "files/2026-12-13/carousel-tutorial-vs-real/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-07-flight-to-production": {
+  "day": "2026-12-07",
+  "type": "single",
+  "title": "Single: my app's flight to production (boarding pass)",
+  "main": "My app's flight to production ✈️\n⠀\nFrom: localhost\nTo: production\nBags: 3 unfinished features\n⠀\nStatus: DELAYED. Reason: one more feature.",
+  "replies": [],
+  "media": [
+   "files/2026-12-07/ig-flight-to-production.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-07-agent-coworker": {
+  "day": "2026-12-07",
+  "type": "single",
+  "title": "Single: my AI agent works 24/7 (tweet card)",
+  "main": "My AI agent works 24/7, never complains and costs less than my phone bill.\n⠀\nIt also deleted my homepage on Tuesday. 😅",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-07/ig-agent-coworker.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-08-error-dialogs": {
+  "day": "2026-12-08",
+  "type": "single",
+  "title": "Single: error messages I deserve (macOS dialogs)",
+  "main": "Error messages I deserve 🛑\n⠀\n\"It's 1:40 AM. The bug will still be here at 9 AM. You won't be.\"\n\"You copied this code. Do you know what it does?\"",
+  "replies": [],
+  "media": [
+   "files/2026-12-08/ig-error-dialogs.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-08-domain-impulse": {
+  "day": "2026-12-08",
+  "type": "single",
+  "title": "Single: Nobody: / Me, buying a domain for a 4-minute-old idea (meme)",
+  "main": "Nobody:\n⠀\nMe, buying a domain for an idea I had 4 minutes ago 😅\n⠀\n(the idea is already gone. the domain renews yearly.)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-08/ig-domain-impulse.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-09-app-order-tracker": {
+  "day": "2026-12-09",
+  "type": "single",
+  "title": "Single: tracking my app like a food order (order tracker)",
+  "main": "Tracking my app like a food order 🛵\n⠀\nIdea confirmed ✓\nDomain purchased ✓\nCooking the code ✓\nBack in the kitchen: \"one small bug\"\nDelivered to users: soon",
+  "replies": [],
+  "media": [
+   "files/2026-12-09/ig-app-order-tracker.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-09-founder-hats": {
+  "day": "2026-12-09",
+  "type": "single",
+  "title": "Single: every hat I wear as a solo founder (object collage)",
+  "main": "Every hat I wear as a solo founder 👑\n⠀\nFinance: the piggy bank (it's empty)\nStrategy: the magic 8 ball (ask again later)\nCustomer support: the rubber chicken (screams quietly)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-09/ig-founder-hats.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-10-dev-rings": {
+  "day": "2026-12-10",
+  "type": "single",
+  "title": "Single: my developer activity rings (fitness rings)",
+  "main": "My developer activity rings 💍\n⠀\nMove: 2 / 10 commits\nExercise: 4 / 30 minutes away from the screen\nStand: 1 / 12 hours\n⠀\nTomorrow: one walk, no laptop.",
+  "replies": [],
+  "media": [
+   "files/2026-12-10/ig-dev-rings.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-10-explain-my-code": {
+  "day": "2026-12-10",
+  "type": "single",
+  "title": "Single: I asked AI to explain my own code (chat)",
+  "main": "I asked AI to explain my own code 😅\n⠀\nAI: It looks like it was written in a hurry.\nMe: I wrote it this morning.\nAI: That tracks.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-10/ig-explain-my-code.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-11-route-to-production": {
+  "day": "2026-12-11",
+  "type": "single",
+  "title": "Single: directions to production (maps route)",
+  "main": "Directions to production 🗺️\n⠀\nlocalhost > npm install > merge conflict > code review > one more feature > production\n⠀\nUsually 2 days. Today: 3 weeks.",
+  "replies": [],
+  "media": [
+   "files/2026-12-11/ig-route-to-production.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-11-npm-install": {
+  "day": "2026-12-11",
+  "type": "single",
+  "title": "Single: I just wanted one package (terminal)",
+  "main": "I just wanted one package 😅\n⠀\nadded 1,284 packages\n9 vulnerabilities\nnpm audit fix --force\nthe app no longer starts",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-11/ig-npm-install.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-12-read-the-error": {
+  "day": "2026-12-12",
+  "type": "single",
+  "title": "Single: AI won't replace you (tweet card)",
+  "main": "AI won't replace you.\n⠀\nA person who actually reads the error message will.",
+  "replies": [],
+  "media": [
+   "files/2026-12-12/ig-read-the-error.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-12-pick-startup-idea": {
+  "day": "2026-12-12",
+  "type": "single",
+  "title": "Single: pick your next startup idea (pick one per row)",
+  "main": "Pick your next startup idea 💡 One per row:\n⠀\nA: AI for dogs / lawyers / plants / your mom\nB: monthly / ads / one-time / \"later\"\nC: Product Hunt / Reddit / X / Hacker News\nD: ships in 1 week / 1 month / 1 year / never\n⠀\nComment your combo.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-12/ig-pick-startup-idea.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-13-is-it-normal": {
+  "day": "2026-12-13",
+  "type": "single",
+  "title": "Single: is it normal to... (search autocomplete)",
+  "main": "Is it normal to...\n⠀\ntalk to my code\nsay thank you to ChatGPT\nhave 9 unfinished side projects\nname variables after snacks 😅",
+  "replies": [],
+  "media": [
+   "files/2026-12-13/ig-is-it-normal.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-13-monday-vs-friday": {
+  "day": "2026-12-13",
+  "type": "single",
+  "title": "Single: my focus, Monday vs Friday (two-panel meme)",
+  "main": "My focus 🍦\n⠀\nMonday, 9 AM: big plans, full focus.\nFriday, 4 PM: just vibes now. Reading the same line for 20 minutes.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-13/ig-monday-vs-friday.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-14-side-project-owns-you": {
+  "day": "2026-12-14",
+  "type": "single",
+  "title": "Single: signs your side project owns you now (object cutout checklist)",
+  "main": "Signs your side project owns you now:\n⠀\n☑ your GitHub is greener than your plants\n☑ Do Not Disturb has been on since March\n☑ you cancel dinner to fix one bug\n⠀\nHow many did you tick?",
+  "replies": [],
+  "media": [
+   "files/2026-12-14/ig-side-project-owns-you.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-15-stages-of-shipping": {
+  "day": "2026-12-15",
+  "type": "single",
+  "title": "Single: the stages of shipping a feature (object cutout chart)",
+  "main": "The stages of shipping a feature 📈\n⠀\nidea in the shower → first commit → works on my machine → build failed → ask an agent → first user finds a bug → one user says thanks\n⠀\nWhich stage are you in?",
+  "replies": [],
+  "media": [
+   "files/2026-12-15/ig-stages-of-shipping.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-16-what-do-you-do-all-day": {
+  "day": "2026-12-16",
+  "type": "single",
+  "title": "Single: \"so what do you actually do all day?\" (object cutout collage)",
+  "main": "\"so what do you actually do all day?\"\n⠀\nme: hoodie, espresso, laptop, Do Not Disturb, rubber duck, one sticky note, one deploy.\n⠀\nWhat would be in yours?",
+  "replies": [],
+  "media": [
+   "files/2026-12-16/ig-what-do-you-do-all-day.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-17-builder-math": {
+  "day": "2026-12-17",
+  "type": "single",
+  "title": "Single: builder math (object cutout picture sum)",
+  "main": "Builder math:\n⠀\n💻 + ☕ = deployed\n🐛 + 🦆 = fixed (no idea how)\n💡 + new domain = still no product",
+  "replies": [],
+  "media": [
+   "files/2026-12-17/ig-builder-math.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-18-gifts-devs-want": {
+  "day": "2026-12-18",
+  "type": "single",
+  "title": "Single: gifts devs want vs gifts devs get (object cutout)",
+  "main": "Gifts devs want vs gifts devs get 🎁\n⠀\nheadphones → socks. again.\na real desk chair → a coding book from 2009\na mechanical keyboard → a mug\n⠀\nSend this to whoever is buying your gift.",
+  "replies": [],
+  "media": [
+   "files/2026-12-18/ig-gifts-devs-want.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-19-builder-fuel-pyramid": {
+  "day": "2026-12-19",
+  "type": "single",
+  "title": "Single: the builder fuel pyramid (object cutout)",
+  "main": "The builder fuel pyramid:\n⠀\ntop: water (rare)\nmatcha (good days)\nespresso\nenergy drink + pizza\nbase: whatever is in the kitchen\n⠀\nDrink some water today.",
+  "replies": [],
+  "media": [
+   "files/2026-12-19/ig-builder-fuel-pyramid.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-20-nothing-much-weekend": {
+  "day": "2026-12-20",
+  "type": "single",
+  "title": "Single: \"what did you do this weekend?\" \"nothing much\" (object cutout)",
+  "main": "\"what did you do this weekend?\"\n\"nothing much\"\n⠀\nwhat I actually did: too many commits, 5 espressos, shipped v2 at 23:58, rewrote the plan 3 times, sat on the sofa once.",
+  "replies": [],
+  "media": [
+   "files/2026-12-20/ig-nothing-much-weekend.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-14-clean-todo-list": {
+  "day": "2026-12-14",
+  "type": "single",
+  "title": "Single: started with a clean to-do list, ended with a new side project (tweet card)",
+  "main": "Started the day with a clean to-do list.\nEnded it with a new side project.\n⠀\nHow many are open right now?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-14/ig-clean-todo-list.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-15-builder-job-post": {
+  "day": "2026-12-15",
+  "type": "single",
+  "title": "Single: if being a solo builder was a job post (job card)",
+  "main": "If being a solo builder was a job post:\n⠀\n- CEO, dev, designer and support. You.\n- fix production from your phone\n- equity: 100% of nothing (yet)\n- unlimited vacation (you will not take it)\n⠀\nWould you apply?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-15/ig-builder-job-post.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-16-motivation-forecast": {
+  "day": "2026-12-16",
+  "type": "single",
+  "title": "Single: my motivation forecast this week (weather app)",
+  "main": "My motivation forecast this week:\n⠀\nMon ☀️ new week energy\nTue ⛅ one meeting too many\nWed 🌫️ what was I building again?\nThu ⛈️ an old bug is back\nFri 🌈 it works, nobody knows why",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-16/ig-motivation-forecast.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-17-code-freeze-playlist": {
+  "day": "2026-12-17",
+  "type": "single",
+  "title": "Single: songs for the holiday code freeze (playlist)",
+  "main": "Songs for the holiday code freeze 🎄\n⠀\n1. All I Want for Christmas Is Green Tests\n2. Last Commit Before the Break\n3. Silent Night (No Alerts, Please)\n4. Deck the Halls with Merge Conflicts\n5. I'll Be Home for Christmas (After This Deploy)\n⠀\nAdd one more song 👇",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-17/ig-code-freeze-playlist.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-18-free-side-project-receipt": {
+  "day": "2026-12-18",
+  "type": "single",
+  "title": "Single: the real cost of my free side project (receipt)",
+  "main": "The real cost of my \"free\" side project 🧾\n⠀\nDomain: ~$12/year\nHosting: free (until it isn't)\nDatabase: hobby plan\nMy weekends: all of them",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-18/ig-free-side-project-receipt.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-19-holiday-rest-matrix": {
+  "day": "2026-12-19",
+  "type": "single",
+  "title": "Single: how builders spend the holidays (2x2 matrix)",
+  "main": "How builders spend the holidays:\n⠀\nreal rest: sleep 9 hours, a walk with no podcast\nfake rest: checking analytics \"just once\"\nsecret work: a coding course on the couch\n⠀\nWhich square is yours?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-19/ig-holiday-rest-matrix.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-20-holiday-mode-settings": {
+  "day": "2026-12-20",
+  "type": "single",
+  "title": "Single: holiday mode settings for builders (toggles)",
+  "main": "Holiday mode settings:\n⠀\nCheck analytics every hour: OFF\nReply to work chats: OFF\nOpen laptop \"for 5 minutes\": LOCKED\nSleep past 8 AM: ON\n⠀\nWhich one is hardest to turn off?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-20/ig-holiday-mode-settings.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-14-carousel-winter-arc": {
+  "day": "2026-12-14",
+  "type": "carousel",
+  "title": "Carousel: Winter {{arc}} for builders",
+  "main": "Winter arc for builders, in 8 objects 🧊 Save this.",
+  "replies": [
+   "A black hoodie (the uniform). Noise cancelling headphones (focus on demand). A big water bottle (you forget to drink). Dumbbells (10 minutes between commits). A wool beanie (walks count). A warm mug (one, not five). Running shoes (move before you code).",
+   "A sleep mask (sleep is a feature)."
+  ],
+  "media": [
+   "files/2026-12-14/carousel-winter-arc/s01.png",
+   "files/2026-12-14/carousel-winter-arc/s02.png",
+   "files/2026-12-14/carousel-winter-arc/s03.png",
+   "files/2026-12-14/carousel-winter-arc/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-15-carousel-holiday-break": {
+  "day": "2026-12-15",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 things to do before your holiday break",
+  "main": "20 things to do before your holiday break.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "BREAK\n⠀\nVERSION 1\nHere you go! 20 things to do before your holiday break:\n⠀\nYOUR CODE\n[ ] Push everything\n[ ] Write a \"next step\" note\n[ ] Close or label open PRs\n[ ] Pin your dependency versions\n[ ] Tag a stable release\n⠀\nYOUR APP\n[ ] Renew domains (turn on auto renew)",
+   "[ ] Check card expiry on paid tools\n[ ] Turn on uptime alerts\n[ ] Test one backup restore\n[ ] Freeze deploys\n⠀\nYOUR PEOPLE\n[ ] Away message\n[ ] Tell users support is slower\n[ ] Hand off on-call (or turn alerts off)\n[ ] Schedule posts (only if written)",
+   "[ ] Thank the people who helped\n⠀\nYOURSELF\n[ ] Work apps off your phone\n[ ] Clean the home screen\n[ ] Write 3 wins from this year\n[ ] Pick ONE goal for January\n[ ] Close the laptop\n⠀\nCOPY-PASTE AWAY MESSAGE",
+   "Hi! I am offline until [date] for the holidays. Replies will be slower until then. If it is urgent, [what to do]. Happy holidays!\n⠀\nVERSION 2",
+   "Sent! If you only do 3: renew your domains, freeze deploys, and write a one-line note for January you. Full list and an away message below."
+  ],
+  "media": [
+   "files/2026-12-15/carousel-holiday-break/s01.png",
+   "files/2026-12-15/carousel-holiday-break/s02.png",
+   "files/2026-12-15/carousel-holiday-break/s03.png",
+   "files/2026-12-15/carousel-holiday-break/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-16-carousel-wfh-imagined-reality": {
+  "day": "2026-12-16",
+  "type": "carousel",
+  "title": "Carousel: Working from home",
+  "main": "Working from home: imagined vs reality. Which one is you?",
+  "replies": [
+   "Imagined: a standing desk. Reality: the sofa. Imagined: a green smoothie. Reality: instant noodles at 4 PM. Imagined: a real office chair. Reality: a pillow on the bed. Imagined: a lunch run. Reality: a donut. Imagined: deep focus. Reality: phone face up."
+  ],
+  "media": [
+   "files/2026-12-16/carousel-wfh-imagined-reality/s01.png",
+   "files/2026-12-16/carousel-wfh-imagined-reality/s02.png",
+   "files/2026-12-16/carousel-wfh-imagined-reality/s03.png",
+   "files/2026-12-16/carousel-wfh-imagined-reality/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-17-carousel-last-deploy-holidays": {
+  "day": "2026-12-17",
+  "type": "carousel",
+  "title": "Carousel: The last deploy before the holidays",
+  "main": "The last deploy before the holidays 🎄 a developer comic. Has this happened to you?",
+  "replies": [
+   "One tiny deploy. Laptop closed. Dinner with friends. The phone buzzes. Fixing production in the kitchen in a party hat. And the lesson, on a sticky note: no deploys after Dec 20."
+  ],
+  "media": [
+   "files/2026-12-17/carousel-last-deploy-holidays/s01.png",
+   "files/2026-12-17/carousel-last-deploy-holidays/s02.png",
+   "files/2026-12-17/carousel-last-deploy-holidays/s03.png",
+   "files/2026-12-17/carousel-last-deploy-holidays/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-18-carousel-builder-kit-2027": {
+  "day": "2026-12-18",
+  "type": "carousel",
+  "title": "Carousel: Build your 2027 builder {{kit}}",
+  "main": "Build your 2027 builder kit. Comment your combo.",
+  "replies": [
+   "Fuel: espresso, matcha or an energy drink. Desk: standing desk, sofa or a real chair. Soundtrack: headphones, earbuds or silence. Editor: VS Code, Cursor or Neovim. Coding agent: Claude Code, Codex or OpenCode. Break: a run, dumbbells or the sofa."
+  ],
+  "media": [
+   "files/2026-12-18/carousel-builder-kit-2027/s01.png",
+   "files/2026-12-18/carousel-builder-kit-2027/s02.png",
+   "files/2026-12-18/carousel-builder-kit-2027/s03.png",
+   "files/2026-12-18/carousel-builder-kit-2027/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-19-carousel-app-kitchen": {
+  "day": "2026-12-19",
+  "type": "carousel",
+  "title": "Carousel: How an app gets built, in 6 kitchen objects",
+  "main": "How an app gets built, in 6 kitchen objects. Save this.",
+  "replies": [
+   "A recipe card: the spec. A chef's knife: cutting scope. A cooking pot: building it. A wooden spoon: testing (taste as you go). An hourglass: the deadline. A clean plate: shipping it to users."
+  ],
+  "media": [
+   "files/2026-12-19/carousel-app-kitchen/s01.png",
+   "files/2026-12-19/carousel-app-kitchen/s02.png",
+   "files/2026-12-19/carousel-app-kitchen/s03.png",
+   "files/2026-12-19/carousel-app-kitchen/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-20-carousel-calmer-2027-apps": {
+  "day": "2026-12-20",
+  "type": "carousel",
+  "title": "Carousel: a calmer 2027",
+  "main": "6 free apps for a calmer 2027. Which one do you use?",
+  "replies": [
+   "Bitwarden: a free, open source password manager. Obsidian: notes saved as plain Markdown files on your own device. Excalidraw: a free whiteboard for quick sketches and diagrams. Raycast: a fast launcher for your Mac. Todoist: a simple to-do list with a free plan.",
+   "Google Calendar: put your focus time on the calendar."
+  ],
+  "media": [
+   "files/2026-12-20/carousel-calmer-2027-apps/s01.png",
+   "files/2026-12-20/carousel-calmer-2027-apps/s02.png",
+   "files/2026-12-20/carousel-calmer-2027-apps/s03.png",
+   "files/2026-12-20/carousel-calmer-2027-apps/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-21-signs-you-need-a-break": {
+  "day": "2026-12-21",
+  "type": "single",
+  "title": "Single: signs you need a break (object cutout checklist)",
+  "main": "Signs you need a break:\n⠀\n☑ your coffee went cold 3 times today\n☑ you googled \"how to relax without a laptop\"\n☑ you snoozed your break alarm\n☑ weekends: off\n⠀\n3 or more? Close the laptop this week.",
+  "replies": [],
+  "media": [
+   "files/2026-12-21/ig-signs-you-need-a-break.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-22-what-do-you-want-christmas": {
+  "day": "2026-12-22",
+  "type": "single",
+  "title": "Single: \"what do you want for Christmas?\" (object cutout collage)",
+  "main": "\"what do you want for Christmas?\"\n⠀\nme: 8 hours of sleep, 1 new user, no meetings, 0 bugs, a blanket.\n⠀\nWhat is on your list?",
+  "replies": [],
+  "media": [
+   "files/2026-12-22/ig-what-do-you-want-christmas.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-23-holiday-energy-chart": {
+  "day": "2026-12-23",
+  "type": "single",
+  "title": "Single: my energy over the holidays (object cutout chart)",
+  "main": "My energy over the holidays:\n⠀\nlaptop closed 📈\nbig dinner 📉\nnew idea in the shower 📈\n\"just checking\" analytics 📉\nNew Year fireworks 📈\nfirst January alarm 📉",
+  "replies": [],
+  "media": [
+   "files/2026-12-23/ig-holiday-energy-chart.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-24-merry-christmas-reply": {
+  "day": "2026-12-24",
+  "type": "single",
+  "title": "Single: \"what are you up to?\" \"relaxing, finally\" (object cutout)",
+  "main": "\"Merry Christmas! What are you up to?\"\n\"relaxing, finally\"\n⠀\nwhat I am actually doing: fixing one tiny thing, checking sign-ups every hour, rewriting the onboarding, laptop open \"for 5 minutes\"",
+  "replies": [],
+  "media": [
+   "files/2026-12-24/ig-merry-christmas-reply.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-25-free-things-better-builder": {
+  "day": "2026-12-25",
+  "type": "single",
+  "title": "Single: free things that make you a better builder (object cutout list)",
+  "main": "Free things that make you a better builder:\n⠀\n😴 sleep 8 hours\n🚶 a walk, no podcast\n🦆 explain it to a rubber duck\n📝 write it down\n📖 read the docs\n🗣️ talk to one user\n💻 close the laptop",
+  "replies": [],
+  "media": [
+   "files/2026-12-25/ig-free-things-better-builder.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-26-boxing-day-bought-needed": {
+  "day": "2026-12-26",
+  "type": "single",
+  "title": "Single: Boxing Day, what I bought vs what I needed (object cutout)",
+  "main": "Boxing Day sales:\n⠀\nbought: a ring light → needed: sleep\nbought: a 4th keyboard → needed: a walk\nbought: 3 courses → needed: to finish 1 project",
+  "replies": [],
+  "media": [
+   "files/2026-12-26/ig-boxing-day-bought-needed.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-27-when-youre-stuck-map": {
+  "day": "2026-12-27",
+  "type": "single",
+  "title": "Single: what to do when you are stuck (object cutout map)",
+  "main": "What to do when you are stuck:\n⠀\nbug you can't find → rubber duck\nfeature too big → cut the scope\nno motivation → 10-minute walk\nidea won't leave → write it down, sleep\n9 tools open → pick one",
+  "replies": [],
+  "media": [
+   "files/2026-12-27/ig-when-youre-stuck-map.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-21-explain-my-job-search": {
+  "day": "2026-12-21",
+  "type": "single",
+  "title": "Single: how to explain my job to my family (search autocomplete)",
+  "main": "how to explain my job to my family...\n⠀\n🔍 at Christmas dinner\n🔍 without saying \"AI\"\n🔍 so they stop asking if I am a hacker\n🔍 so they stop asking when I get a real job",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-21/ig-explain-my-job-search.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-22-holiday-break-calendar": {
+  "day": "2026-12-22",
+  "type": "single",
+  "title": "Single: my holiday break, as planned (calendar)",
+  "main": "My holiday break:\n⠀\nMon: rest → fixed one tiny thing\nTue: family → explained my job 4 times\nWed: read a book → read the docs\nThu: no laptop → laptop \"for 5 minutes\"\nFri: plan 2027 → new side project",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-22/ig-holiday-break-calendar.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-23-holiday-error-messages": {
+  "day": "2026-12-23",
+  "type": "single",
+  "title": "Single: error messages for the holidays (dialogs)",
+  "main": "Error messages I need over the holidays:\n⠀\n⚠️ It is Christmas Eve. Open the terminal anyway?\n⛔ Deploy blocked: code freeze until Jan 2\n⏱️ \"5 minutes\" was 40 minutes ago",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-23/ig-holiday-error-messages.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-24-tracking-santa-deploy": {
+  "day": "2026-12-24",
+  "type": "single",
+  "title": "Single: tracking Santa like a deploy (order tracker)",
+  "main": "Tracking Santa like a deploy 🎅\n⠀\n✅ gifts built\n✅ QA by the elves\n✅ sleigh deployed\n↩️ chimney incident: rolled back\n⏳ retrying on a different chimney",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-24/ig-tracking-santa-deploy.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-25-christmas-morning-uptime": {
+  "day": "2026-12-25",
+  "type": "single",
+  "title": "Single: Nobody: / Me on Christmas morning, checking my app is up (meme)",
+  "main": "Nobody:\n⠀\nMe on Christmas morning: checking if my app is still up 🎄\n⠀\n(all green. back to the presents.)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-25/ig-christmas-morning-uptime.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-26-git-log-holidays": {
+  "day": "2026-12-26",
+  "type": "single",
+  "title": "Single: the git log of my holidays (terminal)",
+  "main": "git log --holidays\n⠀\neat\nsleep\neat again\nopen laptop \"for 5 minutes\"\nrevert: close laptop\nadd: new side project idea (do not merge)",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-26/ig-git-log-holidays.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-27-holiday-time-usage": {
+  "day": "2026-12-27",
+  "type": "single",
+  "title": "Single: where my holiday time went (usage bars)",
+  "main": "Where my holiday time went:\n⠀\n🍕 eating: 38%\n🗣️ explaining my job: 22%\n📈 checking if my app is up: 18%\n😴 sleeping: 14%\n🛋️ actually resting: 8%",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-27/ig-holiday-time-usage.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-21-carousel-holiday-promises": {
+  "day": "2026-12-21",
+  "type": "carousel",
+  "title": "Carousel: 5 promises every builder makes before the holidays.",
+  "main": "5 promises builders make before the holidays. Which do you break first?",
+  "replies": [
+   "\"I won't open my laptop.\" \"I'll finally rest.\" \"No new projects.\" \"I'll reply in January.\" \"I'll plan 2027 properly.\" Swipe for the reality of each one."
+  ],
+  "media": [
+   "files/2026-12-21/carousel-holiday-promises/s01.png",
+   "files/2026-12-21/carousel-holiday-promises/s02.png",
+   "files/2026-12-21/carousel-holiday-promises/s03.png",
+   "files/2026-12-21/carousel-holiday-promises/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-22-carousel-cozy-coding-setup": {
+  "day": "2026-12-22",
+  "type": "carousel",
+  "title": "Carousel: Cozy {{coding}} setup",
+  "main": "A cozy coding setup, in 8 objects. Which one is on your desk?",
+  "replies": [
+   "A chunky blanket. A candle. One warm mug. A desk lamp with warm light. A plant you will remember to water. A lava lamp for thinking. Sticky notes for the one thing that matters. Earbuds for quiet focus."
+  ],
+  "media": [
+   "files/2026-12-22/carousel-cozy-coding-setup/s01.png",
+   "files/2026-12-22/carousel-cozy-coding-setup/s02.png",
+   "files/2026-12-22/carousel-cozy-coding-setup/s03.png",
+   "files/2026-12-22/carousel-cozy-coding-setup/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-23-carousel-tiny-holiday-projects": {
+  "day": "2026-12-23",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 tiny projects to build over the holidays",
+  "main": "20 tiny projects to build over the holidays.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "TINY\n⠀\nVERSION 1\nHere you go! 20 tiny projects to build over the holidays, each with a first prompt you can paste into your coding agent:\n⠀\nFOR YOU\n01 Habit tracker: \"Build a one-page habit tracker with 5 habits and a checkbox per day, saved in the browser.\"",
+   "02 Reading list: \"Build a reading list page with title, author and a done button, saved in the browser.\"\n03 Recipe box: \"Build a recipe box where I can add, search and view 10 recipes.\"",
+   "04 Expense splitter: \"Build an expense splitter: add people and costs, show who owes who.\"\n05 Workout log: \"Build a workout log with exercise, sets, reps and date.\"\n⠀\nFOR FAMILY",
+   "06 Shared gift list: \"Build a gift list where each person adds ideas for others but cannot see ideas for themselves.\"\n07 Chore wheel: \"Build a spinning wheel that picks a chore and a person.\"",
+   "08 Trip planner: \"Build a trip planner with dates, places and a packing checklist.\"\n09 Grocery list: \"Build a shared grocery list that several people can edit.\"\n10 Family photo page: \"Build a simple private photo gallery page.\"\n⠀\nFOR FUN\n11 Falling snow page",
+   "12 Advent calendar\n13 Typing game\n14 Playlist picker\n15 Joke of the day\n⠀\nTO LEARN\n16 A tiny API with one endpoint\n17 A browser extension that changes one site\n18 A command line tool that cleans your Downloads folder\n19 A Discord bot with one command",
+   "20 A page that charts your own exported data\n⠀\nStart with 01, 06 or 18.\n⠀\nVERSION 2\nSent! If you only have one day: build the habit tracker. Paste the first prompt into your coding agent and finish it before dinner. Full list below."
+  ],
+  "media": [
+   "files/2026-12-23/carousel-tiny-holiday-projects/s01.png",
+   "files/2026-12-23/carousel-tiny-holiday-projects/s02.png",
+   "files/2026-12-23/carousel-tiny-holiday-projects/s03.png",
+   "files/2026-12-23/carousel-tiny-holiday-projects/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-24-carousel-christmas-kid-vs-builder": {
+  "day": "2026-12-24",
+  "type": "carousel",
+  "title": "Carousel: Christmas",
+  "main": "Christmas as a kid vs Christmas as a builder 🎄 Merry Christmas, builders.",
+  "replies": [
+   "As a kid: up at 6 AM for presents. As a builder: up at 6 AM to check sign-ups. As a kid: wishing for a toy car. As a builder: wishing for one more user. As a kid: staying up to see Santa. As a builder: staying up to fix one tiny thing."
+  ],
+  "media": [
+   "files/2026-12-24/carousel-christmas-kid-vs-builder/s01.png",
+   "files/2026-12-24/carousel-christmas-kid-vs-builder/s02.png",
+   "files/2026-12-24/carousel-christmas-kid-vs-builder/s03.png",
+   "files/2026-12-24/carousel-christmas-kid-vs-builder/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-25-carousel-holidays-before-vs-now": {
+  "day": "2026-12-25",
+  "type": "carousel",
+  "title": "Carousel: Holidays: before I built things vs now",
+  "main": "Holidays before I started building vs now. Merry Christmas.",
+  "replies": [
+   "Days off: before, real days off. Now, days \"mostly off\". Family dinner: before, small talk. Now, explaining my job. Gifts: before, a wish list. Now, a feature list. New Year: before, resolutions. Now, a roadmap. The best part has not changed: people around the table."
+  ],
+  "media": [
+   "files/2026-12-25/carousel-holidays-before-vs-now/s01.png",
+   "files/2026-12-25/carousel-holidays-before-vs-now/s02.png",
+   "files/2026-12-25/carousel-holidays-before-vs-now/s03.png",
+   "files/2026-12-25/carousel-holidays-before-vs-now/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-26-carousel-perfect-holiday-pick": {
+  "day": "2026-12-26",
+  "type": "carousel",
+  "title": "Carousel: Build your perfect {{holiday}}",
+  "main": "Build your perfect holiday. Comment your combo.",
+  "replies": [
+   "Morning: sleep in, a run, or coffee in bed. Food: pizza, noodles or donuts. Screen time: no laptop, one hour, or \"just checking\". Evening: a book, the sofa, or tree lights. Mine: A-A-B-C."
+  ],
+  "media": [
+   "files/2026-12-26/carousel-perfect-holiday-pick/s01.png",
+   "files/2026-12-26/carousel-perfect-holiday-pick/s02.png",
+   "files/2026-12-26/carousel-perfect-holiday-pick/s03.png",
+   "files/2026-12-26/carousel-perfect-holiday-pick/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-27-carousel-year-review-questions": {
+  "day": "2026-12-27",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 questions to review your year as a builder",
+  "main": "20 questions to review your year as a builder.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "REVIEW\n⠀\nVERSION 1\nHere you go! Your year-end review template. Copy it into your notes and answer with a coffee:\n⠀\nWHAT WORKED\n1. What did I ship this year?\n2. What am I proud of?\n3. My best decision?\n4. Who helped me? (thank them)\n5. My best day, and why?\n⠀\nWHAT DIDN'T",
+   "6. What did I quit? Was it right?\n7. What drained me?\n8. Money I wasted (cancel it now)?\n9. What did I avoid?\n10. My worst week, and what I would tell myself?\n⠀\nWHAT I LEARNED\n11. Best tool this year?\n12. Best mistake?\n13. A new skill?\n14. Best advice I got?",
+   "15. What changed my mind?\n⠀\nWHAT'S NEXT\n16. One goal for 2027\n17. What I will stop\n18. What I will start (smallest version)\n19. Who I should meet\n20. How I will rest (on the calendar)\n⠀\nStart with 1, 9 and 16.\n⠀\nVERSION 2",
+   "Sent! Only 10 minutes? Answer just 3: what did I ship, what did I avoid, and one goal for 2027. Full template below."
+  ],
+  "media": [
+   "files/2026-12-27/carousel-year-review-questions/s01.png",
+   "files/2026-12-27/carousel-year-review-questions/s02.png",
+   "files/2026-12-27/carousel-year-review-questions/s03.png",
+   "files/2026-12-27/carousel-year-review-questions/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-28-signs-builder-year": {
+  "day": "2026-12-28",
+  "type": "single",
+  "title": "Single: signs 2026 was a builder year (object cutout checklist)",
+  "main": "Signs 2026 was a builder year:\n⠀\n☑ your contribution graph is full\n☑ more keyboards than plants\n☑ you googled \"how to name a variable\"\n☑ 3 domains renew the same week\n⠀\nHow many did you tick?",
+  "replies": [],
+  "media": [
+   "files/2026-12-28/ig-signs-builder-year.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-29-resolutions-jan-vs-feb": {
+  "day": "2026-12-29",
+  "type": "single",
+  "title": "Single: New Year resolutions, January vs February (object cutout)",
+  "main": "New Year resolutions:\n⠀\nJanuary: yoga mat, salad, guitar, saving money\nFebruary: sofa, pizza, guitar videos, another AI subscription\n⠀\nWhich one are you keeping this year?",
+  "replies": [],
+  "media": [
+   "files/2026-12-29/ig-resolutions-jan-vs-feb.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-30-goals-for-2027-collage": {
+  "day": "2026-12-30",
+  "type": "single",
+  "title": "Single: \"what are your goals for 2027?\" (object cutout collage)",
+  "main": "\"what are your goals for 2027?\"\n⠀\nme: ship v1, 100 real users, run more, sleep more, learn guitar (again).\n⠀\nYour top one?",
+  "replies": [],
+  "media": [
+   "files/2026-12-30/ig-goals-for-2027-collage.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-31-my-year-as-a-builder-chart": {
+  "day": "2026-12-31",
+  "type": "single",
+  "title": "Single: my 2026 as a builder (object cutout chart)",
+  "main": "My 2026 as a builder:\n⠀\nJan big plans 📈\nMar first launch 🚀\nMay nobody came 📉\nJul learned agents 📈\nSep first real user 🎉\nNov tired 📉\nDec back, with a short list\n⠀\nWhat did your line look like?",
+  "replies": [],
+  "media": [
+   "files/2026-12-31/ig-my-year-as-a-builder-chart.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-01-rules-for-2027": {
+  "day": "2027-01-01",
+  "type": "single",
+  "title": "Single: 7 rules for my 2027 as a builder (object cutout list)",
+  "main": "7 rules for my 2027:\n⠀\n1. ship small\n2. talk to users\n3. sleep\n4. one project at a time\n5. write it down\n6. back it up\n7. celebrate small wins\n⠀\nWhich rule would you add?",
+  "replies": [],
+  "media": [
+   "files/2027-01-01/ig-rules-for-2027.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-02-2027-math": {
+  "day": "2027-01-02",
+  "type": "single",
+  "title": "Single: 2027 math for builders (object cutout picture sum)",
+  "main": "2027 math:\n⠀\n💡 + 1 weekend = a tiny shipped project\n🌱 + water + time = a real product\n⏳ 10 min a day + 1 year = a new skill\n⠀\nSmall and boring wins.",
+  "replies": [],
+  "media": [
+   "files/2027-01-02/ig-2027-math.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-03-builder-priority-pyramid": {
+  "day": "2027-01-03",
+  "type": "single",
+  "title": "Single: the 2027 builder priority pyramid (object cutout)",
+  "main": "The 2027 builder pyramid (bottom to top):\n⠀\n1. sleep\n2. health\n3. your people\n4. shipping\n5. new tools (last)\n⠀\nMost of us build it upside down.",
+  "replies": [],
+  "media": [
+   "files/2027-01-03/ig-builder-priority-pyramid.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2026-12-28-builder-moments-ranked": {
+  "day": "2026-12-28",
+  "type": "single",
+  "title": "Single: 2026 builder moments, ranked (tier list)",
+  "main": "2026 builder moments, ranked:\n⠀\nS: a stranger signs up\nA: deploy works the first time\nB: deleting 300 lines\nC: renaming the project again\nD: a weekend lost to a missing comma\n⠀\nYour S tier?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-28/ig-builder-moments-ranked.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-29-flight-to-2027": {
+  "day": "2026-12-29",
+  "type": "single",
+  "title": "Single: boarding pass from 2026 to 2027 (boarding pass)",
+  "main": "Boarding pass ✈️\n2026 → 2027\n⠀\nPassenger: 1 builder\nBaggage: 3 unfinished side projects (checked)\nStatus: boarding\n⠀\nWhat are you leaving behind in 2026?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-29/ig-flight-to-2027.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-30-year-end-rings": {
+  "day": "2026-12-30",
+  "type": "single",
+  "title": "Single: my year-end activity rings (activity rings)",
+  "main": "My year-end rings:\n⠀\n🔴 Ship: 11 of 12 months\n🟢 Learn: closed\n🔵 Rest: 2 of 52 weekends\n⠀\nWhich ring is open for you?",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-30/ig-year-end-rings.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-31-new-year-new-me-tweet": {
+  "day": "2026-12-31",
+  "type": "single",
+  "title": "Single: new year, same 4 side projects (tweet card)",
+  "main": "Dec 31: new year, new me.\nJan 2: opens the same 4 side projects.\n⠀\nHappy New Year, builders 🎆",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2026-12-31/ig-new-year-new-me-tweet.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-01-route-to-resolution": {
+  "day": "2027-01-01",
+  "type": "single",
+  "title": "Single: directions to keeping a resolution (map route)",
+  "main": "Directions to keeping a resolution:\n⠀\n📍 \"this year is different\"\n➡️ \"start Monday\"\n⚠️ missed 2 days\n➡️ \"start over Monday\"\n✅ made it smaller\n⠀\nThe smaller one wins.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-01/ig-route-to-resolution.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-02-pick-one-project-chat": {
+  "day": "2027-01-02",
+  "type": "single",
+  "title": "Single: asked AI to help me pick one project (chat)",
+  "main": "me: help me pick ONE project for 2027\nAI: which one would you open on a bad day?\nme: ...all 9\nAI: so none of them yet.\n⠀\nThat question is the whole trick.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-02/ig-pick-one-project-chat.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-03-pick-2027-builder-plan": {
+  "day": "2027-01-03",
+  "type": "single",
+  "title": "Single: pick your 2027 builder plan (pick one)",
+  "main": "Pick your 2027 plan:\n⠀\nA: SaaS / free tool / extension / content site\nB: agents / design / marketing / a new language\nC: ship weekly / monthly / once / \"when ready\"\nD: X / LinkedIn / Reddit / Product Hunt\n⠀\nDrop your combo 👇",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-03/ig-pick-2027-builder-plan.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2026-12-28-carousel-reset-kit-2026": {
+  "day": "2026-12-28",
+  "type": "carousel",
+  "title": "Carousel: The {{reset}} kit for the last week of 2026",
+  "main": "The reset kit for the last week of 2026 📦 8 objects, 8 small jobs: archive, clean, delete, change, lock, review, write, start small.",
+  "replies": [
+   "Archive old projects. Clean your desktop. Delete accounts you never use. Change your oldest password. Turn on 2FA. Look back at your year. Write one goal. Start small."
+  ],
+  "media": [
+   "files/2026-12-28/carousel-reset-kit-2026/s01.png",
+   "files/2026-12-28/carousel-reset-kit-2026/s02.png",
+   "files/2026-12-28/carousel-reset-kit-2026/s03.png",
+   "files/2026-12-28/carousel-reset-kit-2026/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-29-carousel-vscode-shortcuts": {
+  "day": "2026-12-29",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 VS Code shortcuts for a faster 2027",
+  "main": "20 VS Code shortcuts for 2027 ⌨️ Learn 3 this week: Ctrl+P, Ctrl+D, Ctrl+`.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "The full VS Code cheat sheet.\n⠀\nFIND THINGS\nCtrl+P  open any file\nCtrl+Shift+P  command palette\nCtrl+Shift+F  search all files\nCtrl+G  go to line\nCtrl+Shift+O  go to a function\n⠀\nEDIT FASTER\nAlt+Up/Down  move line\nShift+Alt+Down  copy line\nCtrl+Shift+K  delete line",
+   "Ctrl+/  comment\nCtrl+Enter  new line below\n⠀\nMANY AT ONCE\nCtrl+D  next match\nCtrl+Shift+L  all matches\nAlt+Click  extra cursor\nF2  rename everywhere\nShift+Alt+F  format file\n⠀\nTHE WINDOW\nCtrl+`  terminal\nCtrl+B  sidebar\nCtrl+\\  split editor\nF12  go to definition",
+   "Ctrl+K then Z  zen mode\n⠀\nOn a Mac: Ctrl is Cmd, Alt is Option (terminal stays Ctrl+`, go to line is Ctrl+G).\nStart with Ctrl+P, Ctrl+D and Ctrl+`."
+  ],
+  "media": [
+   "files/2026-12-29/carousel-vscode-shortcuts/s01.png",
+   "files/2026-12-29/carousel-vscode-shortcuts/s02.png",
+   "files/2026-12-29/carousel-vscode-shortcuts/s03.png",
+   "files/2026-12-29/carousel-vscode-shortcuts/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-30-carousel-resolution-comic": {
+  "day": "2026-12-30",
+  "type": "carousel",
+  "title": "Carousel: My New Year resolution",
+  "main": "My New Year resolution, a comic 🎆 Goal: finish ONE project. Day 10: four projects.",
+  "replies": [
+   "Dec 31: one sticky note. Jan 1: fully motivated. Jan 2: a new AI tool. Jan 3: a brand new project, just to try it. Jan 10: four projects, none finished. Jan 11: the sticky note falls off."
+  ],
+  "media": [
+   "files/2026-12-30/carousel-resolution-comic/s01.png",
+   "files/2026-12-30/carousel-resolution-comic/s02.png",
+   "files/2026-12-30/carousel-resolution-comic/s03.png",
+   "files/2026-12-30/carousel-resolution-comic/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2026-12-31-carousel-2026-me-vs-2027-me": {
+  "day": "2026-12-31",
+  "type": "carousel",
+  "title": "Carousel: 2026 me",
+  "main": "2026 me vs 2027 me 🎆 Five swaps: 1 project not 9, sleep by 11, real lunch, move on breaks, cancel the subscriptions.",
+  "replies": [
+   "Nine side projects at 80% becomes one project, shipped. Shipping at midnight becomes asleep by 11. Noodles at 4 PM becomes a real lunch. Scrolling breaks become moving breaks. Forgotten subscriptions become a piggy bank."
+  ],
+  "media": [
+   "files/2026-12-31/carousel-2026-me-vs-2027-me/s01.png",
+   "files/2026-12-31/carousel-2026-me-vs-2027-me/s02.png",
+   "files/2026-12-31/carousel-2026-me-vs-2027-me/s03.png",
+   "files/2026-12-31/carousel-2026-me-vs-2027-me/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2027-01-01-carousel-2027-in-6-objects": {
+  "day": "2027-01-01",
+  "type": "carousel",
+  "title": "Carousel: Your 2027, in 6 objects",
+  "main": "Your 2027 in 6 objects 🌱🎯🔑⏳🔍🏆 Start small, one target, one key, protect time, review monthly, celebrate wins.",
+  "replies": [
+   "A seedling: start small. A dartboard: one target. A key: the one thing that unlocks the rest. An hourglass: protect your time. A magnifying glass: review every month. A trophy: celebrate small wins."
+  ],
+  "media": [
+   "files/2027-01-01/carousel-2027-in-6-objects/s01.png",
+   "files/2027-01-01/carousel-2027-in-6-objects/s02.png",
+   "files/2027-01-01/carousel-2027-in-6-objects/s03.png",
+   "files/2027-01-01/carousel-2027-in-6-objects/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2027-01-02-carousel-2027-learning-plan-pick": {
+  "day": "2027-01-02",
+  "type": "carousel",
+  "title": "Carousel: Your 2027 learning {{plan}}",
+  "main": "Build your 2027 learning plan: pick one per slide, comment your combo 👇",
+  "replies": [
+   "Your language: Python, JavaScript or Go. Your skill: AI agents, design or marketing. Your project: a SaaS, a free tool or a content site. Your hours: 2, 5 or 10 a week. Your way to learn: docs, courses, or building and breaking things."
+  ],
+  "media": [
+   "files/2027-01-02/carousel-2027-learning-plan-pick/s01.png",
+   "files/2027-01-02/carousel-2027-learning-plan-pick/s02.png",
+   "files/2027-01-02/carousel-2027-learning-plan-pick/s03.png",
+   "files/2027-01-02/carousel-2027-learning-plan-pick/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2027-01-03-carousel-digital-cleanup": {
+  "day": "2027-01-03",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): Clean up your digital life in 20 checks",
+  "main": "Digital cleanup in 20 checks 🧹 Start with 3: 2FA, rotate old API keys, cancel unused subscriptions.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "The full digital cleanup checklist.\n⠀\nFILES\n[ ] Empty Downloads\n[ ] Sort screenshots into one folder\n[ ] One folder per project\n[ ] Back up to a second place\n[ ] Empty the trash\n⠀\nACCOUNTS\n[ ] Password manager (Bitwarden has a free plan)",
+   "[ ] 2FA on email, GitHub, bank, domain registrar\n[ ] Delete accounts you do not use\n[ ] Cancel unused subscriptions (check your card statement)\n[ ] Remove apps with access to your accounts\n⠀\nCODE\n[ ] Archive dead repos\n[ ] Delete stale branches",
+   "[ ] Update dependencies, one project at a time\n[ ] Rotate old API keys\n[ ] Write a README for your main project\n⠀\nPHONE\n[ ] Unsubscribe from 10 emails\n[ ] Notifications from people only\n[ ] Delete apps unused for 3 months\n[ ] Clean the home screen",
+   "[ ] Screen time limits on 2 apps\n⠀\nStart with: 2FA, rotate API keys, cancel subscriptions."
+  ],
+  "media": [
+   "files/2027-01-03/carousel-digital-cleanup/s01.png",
+   "files/2027-01-03/carousel-digital-cleanup/s02.png",
+   "files/2027-01-03/carousel-digital-cleanup/s03.png",
+   "files/2027-01-03/carousel-digital-cleanup/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2027-01-04-signs-youre-back-at-work": {
+  "day": "2027-01-04",
+  "type": "single",
+  "title": "Single: signs you are back at work (object cutout checklist)",
+  "main": "Signs you are back at work:\n⠀\n☑ the alarm is back, you are not\n☑ 128 unread emails\n☑ coffee #3 before 10 AM\n☑ a meeting to plan the meetings\n☑ your own \"next step\" note makes no sense\n⠀\nHow many?",
+  "replies": [],
+  "media": [
+   "files/2027-01-04/ig-signs-youre-back-at-work.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-05-january-motivation-chart": {
+  "day": "2027-01-05",
+  "type": "single",
+  "title": "Single: my motivation in January (object cutout chart)",
+  "main": "My January motivation:\n⠀\nJan 1 🎉 big plans\nJan 3 📈 all in\nJan 7 ⏰ the alarm wins\nJan 12 🐛 first bug of the year\nJan 15 💬 a user says thanks\nJan 19 🛋 the sofa\nJan 31 🚀 shipped v1",
+  "replies": [],
+  "media": [
+   "files/2027-01-05/ig-january-motivation-chart.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-06-focus-math": {
+  "day": "2027-01-06",
+  "type": "single",
+  "title": "Single: focus math for builders (object cutout picture sum)",
+  "main": "Focus math:\n⠀\n📱 + another room = 2 real hours\n🎧 + one tab = deep work\n☕ + no meetings = shipped\n⠀\nWhich one are you trying this week?",
+  "replies": [],
+  "media": [
+   "files/2027-01-06/ig-focus-math.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-07-productive-week-reply": {
+  "day": "2027-01-07",
+  "type": "single",
+  "title": "Single: \"how was your first week back?\" \"productive\" (object cutout)",
+  "main": "\"how was your first week back?\"\n\"productive\"\n⠀\nproductive:\n📥 archived 400 emails\n📝 rewrote the to-do list 3 times\n🎨 changed the editor theme\n💾 1 commit: \"wip\"\n☕ 11 espressos",
+  "replies": [],
+  "media": [
+   "files/2027-01-07/ig-productive-week-reply.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-08-normal-job-collage": {
+  "day": "2027-01-08",
+  "type": "single",
+  "title": "Single: \"why don't you just get a normal job?\" (object cutout collage)",
+  "main": "\"why don't you just get a normal job?\"\n⠀\nme: 🚀 the first launch, 👤 the first real user, 💡 an idea that would not leave, 🌱 learning every week.\n⠀\nHave you heard this one?",
+  "replies": [],
+  "media": [
+   "files/2027-01-08/ig-normal-job-collage.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-09-learn-anything-faster": {
+  "day": "2027-01-09",
+  "type": "single",
+  "title": "Single: 7 ways to learn anything faster in 2027 (object cutout list)",
+  "main": "7 ways to learn faster:\n⠀\n1. read page one of the docs\n2. explain it out loud\n3. build something tiny\n4. write one line about it\n5. 25-minute blocks\n6. read other people's code\n7. sleep on it",
+  "replies": [],
+  "media": [
+   "files/2027-01-09/ig-learn-anything-faster.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-10-learning-pyramid": {
+  "day": "2027-01-10",
+  "type": "single",
+  "title": "Single: the learning pyramid for builders (object cutout)",
+  "main": "The learning pyramid (bottom = learn most):\n⠀\n1. build things\n2. fix your own bugs\n3. read other people's code\n4. watch tutorials\n5. buy courses (least, on its own)\n⠀\nWhere do you spend your time?",
+  "replies": [],
+  "media": [
+   "files/2027-01-10/ig-learning-pyramid.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-11-desk-january-vs-december": {
+  "day": "2027-01-11",
+  "type": "single",
+  "title": "Single: my desk in January vs December (object cutout)",
+  "main": "My desk:\n⠀\nJanuary: a living plant, a full water bottle, 1 sticky note\nDecember: a dead plant, 4 cold mugs, 40 sticky notes\n⠀\nWhich month is your desk in right now?",
+  "replies": [],
+  "media": [
+   "files/2027-01-11/ig-desk-january-vs-december.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-12-bad-habit-better-habit": {
+  "day": "2027-01-12",
+  "type": "single",
+  "title": "Single: bad habit to better habit, builder edition (object cutout map)",
+  "main": "Bad habit → better habit:\n⠀\n📱 phone by the laptop → another room\n🆕 new project → finish this one\n🌙 coding past midnight → stop at 10\n🤖 AI first → try 10 minutes first\n📈 analytics hourly → Fridays only",
+  "replies": [],
+  "media": [
+   "files/2027-01-12/ig-bad-habit-better-habit.png"
+  ],
+  "time": "19:00"
+ },
+ "ig-2027-01-04-first-monday-notifications": {
+  "day": "2027-01-04",
+  "type": "single",
+  "title": "Single: first Monday back, the notifications (notification stack)",
+  "main": "First Monday back, the notifications:\n⠀\n🔴 Sentry: 23 new errors\n📧 Gmail: \"quick question\" (Dec 24)\n🐙 GitHub: 6 new issues\n📅 Calendar: 4 meetings today\n💬 Slack: 312 messages\n⠀\nCoffee first.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-04/ig-first-monday-notifications.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-05-january-forecast": {
+  "day": "2027-01-05",
+  "type": "single",
+  "title": "Single: January motivation forecast (weather)",
+  "main": "January motivation forecast ☀️⛅🌫⛈🌈\n⠀\nWeek 1: sunny, big plans\nWeek 2: cloudy, emails\nWeek 3: foggy, what was the goal?\nWeek 4: storms, a real bug\nJan 31: rainbow, shipped\n⠀\nPack a system.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-05/ig-january-forecast.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-06-first-week-receipt": {
+  "day": "2027-01-06",
+  "type": "single",
+  "title": "Single: receipt for my first week of 2027 (receipt)",
+  "main": "Receipt: my first week of 2027\n⠀\nnew notebook (my 5th) ....... 1\nproductivity app ........ free trial\nplanning ........ 6 hours\ndoing ........ 40 minutes\nlines of code ........ 12\n⠀\nTOTAL: one great plan",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-06/ig-first-week-receipt.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-07-how-to-focus-search": {
+  "day": "2027-01-07",
+  "type": "single",
+  "title": "Single: how to focus when... (search autocomplete)",
+  "main": "how to focus when...\n⠀\n🔍 your phone is right there\n🔍 you have 9 side projects\n🔍 a new AI model just dropped\n🔍 the bug is in code you wrote last year\n⠀\nreal answer: one tab, one task.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-07/ig-how-to-focus-search.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-08-what-to-learn-matrix": {
+  "day": "2027-01-08",
+  "type": "single",
+  "title": "Single: what to learn in 2027, the matrix (2x2)",
+  "main": "What to learn in 2027:\n⠀\n✅ quick wins: Git, SQL, clear prompts\n🧗 worth the climb: AI agents, system design, selling\n✨ distractions: a new framework every month\n⛔ skip: \"just in case\" learning",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-08/ig-what-to-learn-matrix.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-09-focus-mode-settings": {
+  "day": "2027-01-09",
+  "type": "single",
+  "title": "Single: focus mode settings for builders (settings)",
+  "main": "Focus mode settings:\n⠀\n📱 phone in another room: ON\n🔔 app notifications: OFF\n🤖 new model news: after 5 PM\n📧 email: twice a day\n🔒 new side project: locked until this one ships",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-09/ig-focus-mode-settings.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-10-nobody-new-notebook": {
+  "day": "2027-01-10",
+  "type": "single",
+  "title": "Single: nobody / me buying a 5th notebook (nobody meme)",
+  "main": "Nobody:\n⠀\nMe in January: setting up the same project in 4 apps before writing one line of code.\n⠀\nTag the friend who does this.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-10/ig-nobody-new-notebook.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-11-first-week-back-git-log": {
+  "day": "2027-01-11",
+  "type": "single",
+  "title": "Single: git log of my first week back (terminal)",
+  "main": "git log, first week back:\n⠀\ninit: new year, new repo\nrename project\nrevert: rename project\nadd: 4 productivity apps\nfeat: the first real feature (finally)\n⠀\nOne real commit is enough.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-11/ig-first-week-back-git-log.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-12-second-week-calendar": {
+  "day": "2027-01-12",
+  "type": "single",
+  "title": "Single: my second week of January, as planned (calendar)",
+  "main": "My week 2 plan:\n⠀\n🌅 mornings: build (phone away)\n📧 afternoons: emails + calls\n💬 Wed: talk to 1 user\n🚀 Fri: ship something small\n📈 Fri: numbers, once\n⠀\nSteal it.",
+  "replies": [
+   "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+  ],
+  "media": [
+   "files/2027-01-12/ig-second-week-calendar.png"
+  ],
+  "time": "23:00"
+ },
+ "ig-2027-01-04-carousel-back-to-work-pack": {
+  "day": "2027-01-04",
+  "type": "carousel",
+  "title": "Carousel: The back-to-work {{starter}} pack",
+  "main": "Back-to-work starter pack 🎒 8 objects for your first Monday of 2027.",
+  "replies": [
+   "A full water bottle. Big headphones. One sticky note with one goal. A warm desk lamp. A notebook for the messy thinking. A plant you will keep alive. A gentler alarm. One espresso, not five."
+  ],
+  "media": [
+   "files/2027-01-04/carousel-back-to-work-pack/s01.png",
+   "files/2027-01-04/carousel-back-to-work-pack/s02.png",
+   "files/2027-01-04/carousel-back-to-work-pack/s03.png",
+   "files/2027-01-04/carousel-back-to-work-pack/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2027-01-05-carousel-developer-habits": {
+  "day": "2027-01-05",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 tiny habits that make you a better developer",
+  "main": "20 tiny developer habits, 5 minutes or less each 🧠 Start with 3: read the full error, commit small, stop while it works.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "Here are your 20 tiny developer habits.\n⠀\nBEFORE CODING\n01 Write the goal in one line\n02 Pull before you start\n03 Close the tabs you don't need\n04 Phone in another room\n05 Set a 25-minute timer\n⠀\nWHILE CODING\n06 Commit small and often\n07 Read the full error",
+   "08 Name things for tired you\n09 Test the boring case first\n10 Ask AI to explain, not just fix\n⠀\nAFTER CODING\n11 Write a next-step note\n12 Push your branch\n13 Delete the dead code you added\n14 Log one thing you learned\n15 Stop while it still works\n⠀\nEVERY WEEK",
+   "16 Read someone else's code\n17 Update one dependency\n18 Clean up old branches\n19 Ship one small thing\n20 Take a full day off\n⠀\nStart with 07, 06 and 15."
+  ],
+  "media": [
+   "files/2027-01-05/carousel-developer-habits/s01.png",
+   "files/2027-01-05/carousel-developer-habits/s02.png",
+   "files/2027-01-05/carousel-developer-habits/s03.png",
+   "files/2027-01-05/carousel-developer-habits/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2027-01-06-carousel-free-ai-learning": {
+  "day": "2027-01-06",
+  "type": "carousel",
+  "title": "Carousel: learn AI in 2027",
+  "main": "6 free places to learn AI in 2027 🧠 Hugging Face, Kaggle, Google ML Crash Course, GitHub Skills, OpenAI Cookbook, the Python Tutorial.",
+  "replies": [
+   "Hugging Face Learn: free courses on LLMs and agents. Kaggle Learn: short hands-on courses in the browser. Google Machine Learning Crash Course: the classic intro, free. GitHub Skills: free interactive courses inside GitHub. OpenAI Cookbook:",
+   "copy-paste examples for the API. The Python Tutorial: the official one, free."
+  ],
+  "media": [
+   "files/2027-01-06/carousel-free-ai-learning/s01.png",
+   "files/2027-01-06/carousel-free-ai-learning/s02.png",
+   "files/2027-01-06/carousel-free-ai-learning/s03.png",
+   "files/2027-01-06/carousel-free-ai-learning/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2027-01-07-carousel-january-promises": {
+  "day": "2027-01-07",
+  "type": "carousel",
+  "title": "Carousel: 5 things every builder says in January.",
+  "main": "5 things builders say in January (and what happens by the 31st) 😅 Which one is yours?",
+  "replies": [
+   "\"I'll document everything.\" \"Only one project this year.\" \"Tests first, always.\" \"I'll post every day.\" \"This is the year I learn Rust.\""
+  ],
+  "media": [
+   "files/2027-01-07/carousel-january-promises/s01.png",
+   "files/2027-01-07/carousel-january-promises/s02.png",
+   "files/2027-01-07/carousel-january-promises/s03.png",
+   "files/2027-01-07/carousel-january-promises/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2027-01-08-carousel-learning-to-code-vs": {
+  "day": "2027-01-08",
+  "type": "carousel",
+  "title": "Carousel: Learning to code",
+  "main": "Learning to code: expectation vs what actually works 📚🦆 Build tiny things, cut problems smaller, sleep.",
+  "replies": [
+   "Read the whole book first, or build and break things. One giant course, or tiny projects. Mastery in 30 days, or better every week. Understand everything first, or cut the problem smaller. Study all night, or sleep so it sticks."
+  ],
+  "media": [
+   "files/2027-01-08/carousel-learning-to-code-vs/s01.png",
+   "files/2027-01-08/carousel-learning-to-code-vs/s02.png",
+   "files/2027-01-08/carousel-learning-to-code-vs/s03.png",
+   "files/2027-01-08/carousel-learning-to-code-vs/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2027-01-09-carousel-first-10-users": {
+  "day": "2027-01-09",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 ways to get your first 10 users",
+  "main": "20 ways to get your first 10 users (no ads) 👥 Start with 3: 5 personal messages, answer questions in communities, a 60-second demo.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "Here are 20 ways to get your first 10 users.\n⠀\nPEOPLE YOU KNOW\n1 Message 5 people personally\n2 Ask each for one intro\n3 Post on your own profile\n4 Email old coworkers\n5 Set it up for them, live\n⠀\nCOMMUNITIES\n6 Answer questions on Reddit",
+   "7 Share in a Discord or Slack where you already help\n8 Post a \"what I built\" story\n9 Reply helpfully on X\n10 Join one niche forum\n⠀\nCONTENT\n11 Write how you built it\n12 Record a 60-second demo\n13 Make a free mini version\n14 Post a before and after",
+   "15 Share your real numbers\n⠀\nPRODUCT\n16 Add a share button\n17 Ask who to invite\n18 Launch on Product Hunt\n19 List it in directories\n20 Reply to every user yourself\n⠀\nCopy-paste first message:",
+   "\"Hey [name], I built a small tool that [does X] for [people like you]. Would you try it for 5 minutes and tell me what is confusing? No pressure at all.\""
+  ],
+  "media": [
+   "files/2027-01-09/carousel-first-10-users/s01.png",
+   "files/2027-01-09/carousel-first-10-users/s02.png",
+   "files/2027-01-09/carousel-first-10-users/s03.png",
+   "files/2027-01-09/carousel-first-10-users/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2027-01-10-carousel-focus-setup-pick": {
+  "day": "2027-01-10",
+  "type": "carousel",
+  "title": "Carousel: Build your perfect {{focus}} setup",
+  "main": "Build your focus setup: pick one per slide, comment your combo 👇",
+  "replies": [
+   "Sound: big headphones, earbuds or silence. Light: desk lamp, candle or lava lamp. Drink: water, espresso or matcha. Phone: face down, focus mode or another room. Break: jump rope, a walk or the sofa."
+  ],
+  "media": [
+   "files/2027-01-10/carousel-focus-setup-pick/s01.png",
+   "files/2027-01-10/carousel-focus-setup-pick/s02.png",
+   "files/2027-01-10/carousel-focus-setup-pick/s03.png",
+   "files/2027-01-10/carousel-focus-setup-pick/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2027-01-11-carousel-debugging-objects": {
+  "day": "2027-01-11",
+  "type": "carousel",
+  "title": "Carousel: Debugging, explained with 6 objects",
+  "main": "Debugging in 6 objects 🔍🦆🧹🔪🔑🔒 Find it, explain it, clear the noise, shrink it, fix it, lock it with a test.",
+  "replies": [
+   "A magnifying glass: find where it breaks. A rubber duck: explain it out loud. A broom: clear the noise. A knife: cut it down to the smallest case. A key: the fix. A padlock: lock it in with a test."
+  ],
+  "media": [
+   "files/2027-01-11/carousel-debugging-objects/s01.png",
+   "files/2027-01-11/carousel-debugging-objects/s02.png",
+   "files/2027-01-11/carousel-debugging-objects/s03.png",
+   "files/2027-01-11/carousel-debugging-objects/s04.png"
+  ],
+  "time": "21:00"
+ },
+ "ig-2027-01-12-carousel-git-undo": {
+  "day": "2027-01-12",
+  "type": "carousel",
+  "title": "Carousel (MP4 + still): 20 Git commands to undo your mistakes",
+  "main": "20 Git commands to undo your mistakes 🛟 Learn 3 first: git restore, git revert, git reflog.\n⠀\nFull list in the replies 👇",
+  "replies": [
+   "The full Git undo cheat sheet.\n⠀\nUNDO CHANGES (before commit)\ngit restore <file>  throw away changes in a file\ngit restore --staged <file>  unstage, keep changes\ngit stash  park changes\ngit stash pop  bring them back",
+   "git clean -n  preview untracked files to delete (-f to delete)\n⠀\nFIX COMMITS\ngit commit --amend  fix the last commit\ngit reset --soft HEAD~1  undo last commit, keep work\ngit revert <sha>  safely undo a pushed commit",
+   "git reset --hard HEAD~1  delete last commit AND its work (careful)\ngit cherry-pick <sha>  copy one commit here\n⠀\nFIND THINGS\ngit log --oneline  short history\ngit diff  unstaged changes\ngit blame <file>  who changed each line\ngit reflog  find lost commits",
+   "git bisect start  find the commit that broke it\n⠀\nBRANCHES\ngit switch -c <name>  new branch\ngit branch -d <name>  delete merged branch\ngit push -u origin <name>  first push of a branch\ngit fetch --prune  forget deleted remote branches",
+   "git pull --rebase  update without a merge commit\n⠀\nRule: run git status before anything scary."
+  ],
+  "media": [
+   "files/2027-01-12/carousel-git-undo/s01.png",
+   "files/2027-01-12/carousel-git-undo/s02.png",
+   "files/2027-01-12/carousel-git-undo/s03.png",
+   "files/2027-01-12/carousel-git-undo/s04.png"
+  ],
+  "time": "21:00"
+ }
+}

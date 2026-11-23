@@ -153,3 +153,4 @@ rv83 · 2026-11-23 · VO + shots r86-r88
 114 · 2026-11-23 · month batch w5: IG singles + carousels on the board (no reels), week 4 cutouts recolored
 115 · 2026-11-23 · month batch w6: IG singles + carousels on the board (no reels)
 116 · 2026-11-23 · month batch w7: IG singles + carousels on the board (no reels)
+117 · 2026-11-23 · X lane for the month batch: 153 posts, 3 a day, Nov 23 to Jan 12
