@@ -1,0 +1,22 @@
+MISSION rv85 RUN, 2026-11-23 19:59 UTC
+VOICE OK w01_edit_codes gemini-3.8-flash-tts 700828 bytes
+VOICE OK w02_repo_codes gemini-3.8-flash-tts 865948 bytes
+VOICE OK w03_thumb_codes gemini-3.8-flash-tts 766108 bytes
+avatar google-gemini ok
+avatar openai ok
+avatar github ok
+total 2324
+drwxr-xr-x  2 runner runner   4096 Nov 23 19:59 .
+drwxrwxrwt 13 root   root     4096 Nov 23 19:59 ..
+-rw-r--r--  1 runner runner  13138 Nov 23 19:59 av_github.png
+-rw-r--r--  1 runner runner   3559 Nov 23 19:59 av_google-gemini.png
+-rw-r--r--  1 runner runner   4174 Nov 23 19:59 av_openai.png
+-rw-r--r--  1 runner runner 700828 Nov 23 19:59 w01_edit_codes_vo.wav
+-rw-r--r--  1 runner runner 865948 Nov 23 19:59 w02_repo_codes_vo.wav
+-rw-r--r--  1 runner runner 766108 Nov 23 19:59 w03_thumb_codes_vo.wav
+UPLOADED av_github.png
+UPLOADED av_google-gemini.png
+UPLOADED av_openai.png
+UPLOADED w01_edit_codes_vo.wav
+UPLOADED w02_repo_codes_vo.wav
+UPLOADED w03_thumb_codes_vo.wav
