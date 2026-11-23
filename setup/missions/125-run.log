@@ -1,0 +1,40 @@
+MISSION 125 RUN (fb7), 2026-11-23 19:23 UTC
+bundle url found: yes
+zip 26226939 bytes
+unzipped
+routing keys: reel, carousel, single, linkedin, facebook, x, substack, note
+using type facebook -> facebook_group
+ADDED fbg-2026-12-04-meme-duplicate-component (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-04-meme-no-emojis (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-04-meme-which-gemini (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-05-meme-self-host-10 (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-05-meme-tightrope-production (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-05-meme-claude-therapy (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-06-meme-brutally-honest (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-06-meme-gemini-cookbook (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-06-meme-read-the-source (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-07-meme-ninety-percent-done (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-07-meme-agi-strawberry (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-07-meme-skip-permissions (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-08-meme-search-2020-2026 (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-08-meme-hf-delivery (facebook_group) 3 caption blocks
+ADDED fbg-2026-12-08-meme-glue-pizza (facebook_group) 3 caption blocks
+board pieces now 411
+FINAL fbg-2026-12-04-meme-duplicate-component | due 2026-12-04 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-04-meme-no-emojis | due 2026-12-04 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-04-meme-which-gemini | due 2026-12-04 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-05-meme-self-host-10 | due 2026-12-05 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-05-meme-tightrope-production | due 2026-12-05 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-05-meme-claude-therapy | due 2026-12-05 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-06-meme-brutally-honest | due 2026-12-06 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-06-meme-gemini-cookbook | due 2026-12-06 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-06-meme-read-the-source | due 2026-12-06 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-07-meme-ninety-percent-done | due 2026-12-07 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-07-meme-agi-strawberry | due 2026-12-07 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-07-meme-skip-permissions | due 2026-12-07 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-08-meme-search-2020-2026 | due 2026-12-08 | tabs facebook_group,x | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-08-meme-hf-delivery | due 2026-12-08 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL fbg-2026-12-08-meme-glue-pizza | due 2026-12-08 | tabs facebook_group | blocks 3 | empty none | missing none
+FINAL USED rows 15 | memes 15 | problems 0
+FINAL cards parked as optional backup 22
+COMMITTED
