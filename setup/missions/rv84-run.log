@@ -1,0 +1,59 @@
+MISSION rv84 RUN, 2026-11-23 18:25 UTC
+VOICE OK r92_in_this_town gemini-3.8-flash-tts 2039068 bytes
+VOICE OK r93_vibe_code_site gemini-3.8-flash-tts 1887388 bytes
+VOICE OK r94_carousels gemini-3.8-flash-tts 1818268 bytes
+VOICE OK r95_youtube_claude gemini-3.8-flash-tts 1536028 bytes
+yt icon ok
+avatar TanStack ok
+avatar cloudflare ok
+avatar tailwindlabs ok
+avatar facebook ok
+avatar anthropics ok
+og TanStack_router failed
+og cloudflare_workers-sdk ok
+og microsoft_playwright ok
+SHOT gps-home-top | GoPickStack | Honest SaaS & AI Tool Reviews and Top Picks
+SHOT yt-insert-top | Videos: insert  |  YouTube Data API  |  Google for Developers
+SHOT yt_insert
+SHOT yt-resource-top | Videos  |  YouTube Data API  |  Google for Developers
+SHOT yt_publishat
+SHOT tanstack-start-top | TanStack Start | Full-stack React and Solid Framework
+total 12612
+drwxr-xr-x  2 runner runner    4096 Nov 23 18:27 .
+drwxrwxrwt 13 root   root      4096 Nov 23 18:27 ..
+-rw-r--r--  1 runner runner   13487 Nov 23 18:26 av_TanStack.png
+-rw-r--r--  1 runner runner   11331 Nov 23 18:26 av_anthropics.png
+-rw-r--r--  1 runner runner    6346 Nov 23 18:26 av_cloudflare.png
+-rw-r--r--  1 runner runner    3327 Nov 23 18:26 av_facebook.png
+-rw-r--r--  1 runner runner   13157 Nov 23 18:26 av_tailwindlabs.png
+-rw-r--r--  1 runner runner 4406684 Nov 23 18:27 gps-home-top.png
+-rw-r--r--  1 runner runner   58852 Nov 23 18:26 og_cloudflare_workers-sdk.png
+-rw-r--r--  1 runner runner   56671 Nov 23 18:26 og_microsoft_playwright.png
+-rw-r--r--  1 runner runner 2039068 Nov 23 18:25 r92_in_this_town_vo.wav
+-rw-r--r--  1 runner runner 1887388 Nov 23 18:25 r93_vibe_code_site_vo.wav
+-rw-r--r--  1 runner runner 1818268 Nov 23 18:26 r94_carousels_vo.wav
+-rw-r--r--  1 runner runner 1536028 Nov 23 18:26 r95_youtube_claude_vo.wav
+-rw-r--r--  1 runner runner  269658 Nov 23 18:27 tanstack-start-top.png
+-rw-r--r--  1 runner runner  355761 Nov 23 18:27 yt-insert-top.png
+-rw-r--r--  1 runner runner  343351 Nov 23 18:27 yt-resource-top.png
+-rw-r--r--  1 runner runner     974 Nov 23 18:26 yt_icon.svg
+-rw-r--r--  1 runner runner   51721 Nov 23 18:27 yt_insert.png
+-rw-r--r--  1 runner runner    6050 Nov 23 18:27 yt_publishat.png
+UPLOADED av_TanStack.png
+UPLOADED av_anthropics.png
+UPLOADED av_cloudflare.png
+UPLOADED av_facebook.png
+UPLOADED av_tailwindlabs.png
+UPLOADED gps-home-top.png
+UPLOADED og_cloudflare_workers-sdk.png
+UPLOADED og_microsoft_playwright.png
+UPLOADED r92_in_this_town_vo.wav
+UPLOADED r93_vibe_code_site_vo.wav
+UPLOADED r94_carousels_vo.wav
+UPLOADED r95_youtube_claude_vo.wav
+UPLOADED tanstack-start-top.png
+UPLOADED yt-insert-top.png
+UPLOADED yt-resource-top.png
+UPLOADED yt_icon.svg
+UPLOADED yt_insert.png
+UPLOADED yt_publishat.png
