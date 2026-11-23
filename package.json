@@ -20,6 +20,8 @@
     "car": "python3 scripts/car_check.py",
     "blind": "python3 scripts/blind_ab.py",
     "judge": "python3 scripts/blind_judge.py",
+    "design:audit": "node scripts/design-audit.mjs",
+    "design:selftest": "node scripts/design-audit-selftest.mjs",
     "pic:selftest": "python3 scripts/pic_selftest.py",
     "pic:audit": "python3 scripts/pic_rules_audit.py",
     "review:li": "node scripts/li-review.mjs",
