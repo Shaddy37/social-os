@@ -21076,6 +21076,496 @@
    "alt": "Two-panel meme. Top: Me pitching an AI-powered platform, a developer on stage in front of a glowing brain while investors gasp. Bottom: The platform, a dark code block: function platform input, return askAI input, that is it, that is the platform.",
    "thumb": "assets/thumbs/fbg-2026-11-30-meme-ai-powered-platform.png",
    "due": "2026-11-30"
+  },
+  {
+   "id": "fbg-2026-12-01-meme-tab-complete",
+   "type": "facebook",
+   "title": "Meme: tab complete finishing my line, then my whole app",
+   "made": "2026-12-01",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-01/fbg-meme-tab-complete.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Tab: finishes my line 🙂\nTab: finishes my whole app 😶\n⠀\nHow far do you let it go?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "I pressed Tab once. Now there are 40 new files.\n⠀\nAccept all or read first?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "When autocomplete gets ambitious.\n⠀\nRelatable? 1 to 10"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: Tab complete finishing my line, a ghost gently pressing the last key. Bottom: Tab complete finishing my whole app, the developer with arms crossed while ghost hands type and papers fly out.",
+   "thumb": "assets/thumbs/fbg-2026-12-01-meme-tab-complete.png",
+   "due": "2026-12-01"
+  },
+  {
+   "id": "fbg-2026-12-01-meme-commit-messages",
+   "type": "facebook",
+   "title": "Meme: commit messages at 9 AM vs 9 PM",
+   "made": "2026-12-01",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-01/fbg-meme-commit-messages.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "My commit history tells a story 📉\n⠀\nWhat's your last commit message?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "9 AM me is a professional.\n9 PM me is just typing words.\n⠀\nDrop your worst commit message 👇"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Same person. Same day.\n⠀\nWhich one are you right now?"
+     }
+    ]
+   },
+   "alt": "Two-panel meme. Top: My commit messages at 9 AM, a clean line: feat: add user authentication with OAuth. Bottom: At 9 PM: fix, fix again, pls work, ok.",
+   "thumb": "assets/thumbs/fbg-2026-12-01-meme-commit-messages.png",
+   "due": "2026-12-01"
+  },
+  {
+   "id": "fbg-2026-12-02-meme-perfect-setup",
+   "type": "facebook",
+   "title": "Meme: 6 hours on the dev setup, the project is a to-do list",
+   "made": "2026-12-02",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-02/fbg-meme-perfect-setup.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "6 hours of setup.\nThe project: 👇\n⠀\nHow long did your last setup take?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Three monitors. One to-do list.\n⠀\nBe honest: setup or shipping, which do you enjoy more?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The setup is the hobby. The app is the excuse.\n⠀\nTag a friend who does this 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: Me after 6 hours setting up the perfect dev environment, proud in front of three monitors and a glowing keyboard. Bottom: The project, a plain app with three checkboxes.",
+   "thumb": "assets/thumbs/fbg-2026-12-02-meme-perfect-setup.png",
+   "due": "2026-12-02"
+  },
+  {
+   "id": "fbg-2026-12-02-meme-make-it-professional",
+   "type": "facebook",
+   "title": "Meme: asking AI to make it professional, it adds seamless and elevate",
+   "made": "2026-12-02",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-02/fbg-meme-make-it-professional.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: make it professional\nThe AI: 👇\n⠀\nWhich word do you delete first?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Seamless. Elevate. Unlock. Robust.\nEvery time. 😭\n⠀\nWhat's the most AI word you know?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "You can spot this copy from space.\n⠀\nDrop the word you're banning 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel meme. Top: Me asking: make my landing page copy sound more professional. Bottom: The AI: Elevate your workflow with our seamless, cutting-edge, robust solution. Unlock your potential today.",
+   "thumb": "assets/thumbs/fbg-2026-12-02-meme-make-it-professional.png",
+   "due": "2026-12-02"
+  },
+  {
+   "id": "fbg-2026-12-03-meme-junior-then-now",
+   "type": "facebook",
+   "title": "Meme: junior dev 2016 reads books, 2026 asks 3 AIs and picks one",
+   "made": "2026-12-03",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-03/fbg-meme-junior-then-now.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Junior dev in 2016 vs 2026 😂\n⠀\nWhich one were you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "2016: read the docs.\n2026: ask 3 AIs, pick the most confident.\n⠀\nIs this good or bad? 1 or 2"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Same error. Very different method.\n⠀\nHow did YOU learn? Books or chat?"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: Junior dev in 2016, reading thick books next to an old computer. Bottom: Junior dev in 2026, pointing between three laptops with chat windows like eeny meeny miny moe.",
+   "thumb": "assets/thumbs/fbg-2026-12-03-meme-junior-then-now.png",
+   "due": "2026-12-03"
+  },
+  {
+   "id": "fbg-2026-12-03-meme-trust-rows",
+   "type": "facebook",
+   "title": "Meme: things I trust, the agent saying I tested it",
+   "made": "2026-12-03",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-03/fbg-meme-trust-rows.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Trust issues, developer edition 😅\n⠀\nWhat's on your list?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "\"I tested it.\" Sure you did.\n⠀\nDo you trust your agent's tests? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "My trust levels, ranked.\n⠀\nWhat would you add? 👇"
+     }
+    ]
+   },
+   "alt": "Meme titled Things I trust, rows: my compiler yes, my tests yes, my backups yes, the agent saying I tested it, no.",
+   "thumb": "assets/thumbs/fbg-2026-12-03-meme-trust-rows.png",
+   "due": "2026-12-03"
+  },
+  {
+   "id": "fbg-2026-12-04-meme-api-key-pushed",
+   "type": "facebook",
+   "title": "Meme: git push, then realizing the API key was in the commit",
+   "made": "2026-12-04",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-04/fbg-meme-api-key-pushed.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: git push 😌\nMe, 4 seconds later: 😱\n⠀\nHas this happened to you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Rotate your keys. Now. Then add a .gitignore.\n⠀\nWhat did you leak first time?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The fastest I have ever moved.\n⠀\nTag the friend who did this 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: Me pressing git push, relaxed and smiling. Bottom: Me 4 seconds later, realizing my API key was in that commit, panicking as a glowing key flies away.",
+   "thumb": "assets/thumbs/fbg-2026-12-04-meme-api-key-pushed.png",
+   "due": "2026-12-04"
+  },
+  {
+   "id": "fbg-2026-12-04-meme-bug-fix-loop",
+   "type": "facebook",
+   "title": "Meme: how I fix a bug in 2026, the loop",
+   "made": "2026-12-04",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-04/fbg-meme-bug-fix-loop.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "How I fix a bug in 2026 🔁\n⠀\nWhich step are you stuck on?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The loop never ends.\n⠀\nHow many rounds before you read the code yourself?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Paste. Fix. Break. Repeat.\n⠀\nRelatable? 1 to 10"
+     }
+    ]
+   },
+   "alt": "Meme titled How I fix a bug in 2026, arrow chain: paste the error into the AI, it fixes it and adds 2 new bugs, paste those 2 errors, back to the original bug.",
+   "thumb": "assets/thumbs/fbg-2026-12-04-meme-bug-fix-loop.png",
+   "due": "2026-12-04"
+  },
+  {
+   "id": "fbg-2026-12-05-meme-free-tier-bill",
+   "type": "facebook",
+   "title": "Meme: it is on the free tier, then the bill after one viral post",
+   "made": "2026-12-05",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-05/fbg-meme-free-tier-bill.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "\"It's on the free tier, it's fine.\" 😎\nThe bill: 📜\n⠀\nSet a spending limit yet?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Free until it isn't.\n⠀\nHas a surprise bill ever hit you? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Going viral: great for traffic, terrible for the bill.\n⠀\nTag someone who needs a budget alert 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: Me saying it is on the free tier, it is fine, relaxing in a beach chair with a laptop. Bottom: The bill after one viral post, an extremely long invoice unrolling across the floor.",
+   "thumb": "assets/thumbs/fbg-2026-12-05-meme-free-tier-bill.png",
+   "due": "2026-12-05"
+  },
+  {
+   "id": "fbg-2026-12-05-meme-readme-day-one",
+   "type": "facebook",
+   "title": "Meme: README on day 1 vs after 6 months",
+   "made": "2026-12-05",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-05/fbg-meme-readme-day-one.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Every repo I have ever made 📄\n⠀\nWhat does your README say right now?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Day 1: documentation.\nMonth 6: vibes.\n⠀\nWho actually keeps their README updated? 🙋"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Docs age faster than milk.\n⠀\nRelatable? Yes or no"
+     }
+    ]
+   },
+   "alt": "Two-panel meme. Top: My README on day 1, a tidy document with a title, badges, features, install, usage and contributing sections. Bottom: My README after 6 months: TODO write readme.",
+   "thumb": "assets/thumbs/fbg-2026-12-05-meme-readme-day-one.png",
+   "due": "2026-12-05"
+  },
+  {
+   "id": "fbg-2026-12-06-meme-agent-waiting",
+   "type": "facebook",
+   "title": "Meme: I start the agent and make coffee, it waited for permission the whole time",
+   "made": "2026-12-06",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-06/fbg-meme-agent-waiting.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me: starts the agent, makes coffee ☕\nThe agent, the whole time: 👇\n⠀\nHas this happened to you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "20 minutes. Zero progress. One question.\n⠀\nDo you let it run commands without asking? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Came back to a question, not a feature.\n⠀\nTag the friend who does this 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel meme. Top: Me starting the agent and going to make coffee, whistling. Bottom: The agent the whole time, a terminal asking: Allow this command? npm install. y or n.",
+   "thumb": "assets/thumbs/fbg-2026-12-06-meme-agent-waiting.png",
+   "due": "2026-12-06"
+  },
+  {
+   "id": "fbg-2026-12-06-meme-why-this-way",
+   "type": "facebook",
+   "title": "Meme: explaining my code, then someone asks why",
+   "made": "2026-12-06",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-06/fbg-meme-why-this-way.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "Me explaining my code: 😎\nSomeone: \"why this way?\"\nMe: 👇\n⠀\nBe honest, has this been you?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Understand your code before the meeting.\nAsk me how I know.\n⠀\nRelatable? 1 to 10"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "The question nobody wants in review.\n⠀\nTag a friend who needs to see this 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: Me in code review explaining my code, confident at the screen with a pointer. Bottom: Someone asks why did you do it this way, the developer sweating and checking a chat on a phone under the table.",
+   "thumb": "assets/thumbs/fbg-2026-12-06-meme-why-this-way.png",
+   "due": "2026-12-06"
+  },
+  {
+   "id": "fbg-2026-12-07-meme-sandcastle-users",
+   "type": "facebook",
+   "title": "Meme: my code in testing vs my code meeting real users",
+   "made": "2026-12-07",
+   "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-07/fbg-meme-sandcastle-users.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "My code in testing: 🏰\nMy code meeting real users: 🌊\n⠀\nWhat broke first in yours?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "Users find the bug you never imagined.\nEvery. Time.\n⠀\nWhat's the weirdest bug a user found for you?"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Ship anyway. Then fix.\n⠀\nRelatable? Yes or no"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: My code in testing, a proud developer presenting a tall sandcastle on a sunny beach. Bottom: My code meeting real users, a giant wave and a crowd crashing over the sandcastle.",
+   "thumb": "assets/thumbs/fbg-2026-12-07-meme-sandcastle-users.png",
+   "due": "2026-12-07"
+  },
+  {
+   "id": "fbg-2026-12-07-meme-vibe-vs-read",
+   "type": "facebook",
+   "title": "Meme: when vibe coding works vs when I have to read the code",
+   "made": "2026-12-07",
+   "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+   "format": "image",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-07/fbg-meme-vibe-vs-read.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (rotate across groups)",
+      "text": "When the vibe coding works: 💃\nWhen I have to read the code: 😭\n⠀\nWhich one is you today?"
+     },
+     {
+      "label": "Version 2 (rotate across groups)",
+      "text": "The vibes were great. The code was 3,000 lines.\n⠀\nDo you read what the AI writes? Yes or no"
+     },
+     {
+      "label": "Version 3 (rotate across groups)",
+      "text": "Vibes ship. Reading pays the bill.\n⠀\nTag your vibe coding friend 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel ink comic. Top: When the vibe coding works, the developer dancing with headphones. Bottom: When I have to read the code, the developer crying in a mountain of printed code.",
+   "thumb": "assets/thumbs/fbg-2026-12-07-meme-vibe-vs-read.png",
+   "due": "2026-12-07"
   }
  ],
  "labels": {

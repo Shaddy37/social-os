@@ -65,3 +65,17 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-12-06 | meme-why-this-way | meme (two) | humor | code review confident pointer, someone asks why did you do it this way, sweating checking chat on phone under the table |
 | 2026-12-07 | meme-sandcastle-users | meme (two) | humor | my code in testing proud sandcastle sunny beach, meeting real users giant wave crowd crashing sandcastle |
 | 2026-12-07 | meme-vibe-vs-read | meme (two) | humor | when the vibe coding works dancing headphones music notes, when I have to read the code crying in a mountain of printed code |
+| 2026-12-08 | meme-long-prompt | meme (two) | humor | prompt with 2,000 words of context giant scroll small robot, AI uses none of it watching a butterfly |
+| 2026-12-08 | meme-auto-approve | meme (ui2) | humor | auto-approve all commands toggle on, the agent 10 seconds later rm -rf ./src cleaning up unused files |
+| 2026-12-09 | meme-standup-truth | meme (two) | humor | standup what did you do yesterday colleagues with coffee, flashback sofa popcorn laptop coding by itself |
+| 2026-12-09 | meme-ai-subscriptions | meme (rows) | humor | My AI subscriptions rows ChatGPT Plus OpenAI, Claude Pro, Cursor Pro, Gemini, apps I shipped this month 0 |
+| 2026-12-10 | meme-demo-curse | meme (two) | humor | demo on my laptop sparkling, demo on the client call laptop smoking spinners four serious clients |
+| 2026-12-10 | meme-browser-tabs | meme (rows) | humor | My browser tabs right now rows Docs 2, AI chats 38, Tutorials I will watch later 14, The app I am building 1 |
+| 2026-12-11 | meme-dark-mode-vampire | meme (two) | humor | after 6 hours in dark mode calm, someone sends a link with a white background vampire recoil blinding light |
+| 2026-12-11 | meme-quick-fix-grows | meme (chain) | humor | How a quick fix grows chain change one button color, update the theme file, refactor every component, build a design system, button still the old color |
+| 2026-12-12 | meme-two-hour-estimate | meme (two) | humor | manager how long me 2 hours two fingers, still on it long beard calendar pages flying |
+| 2026-12-12 | meme-errors-then-now | meme (ui2) | humor | errors in 2016 segmentation fault core dumped, errors in 2026 Claude this should work now |
+| 2026-12-13 | meme-copy-paste-monster | meme (two) | humor | copying code from 4 different AI chats puzzle pieces into a box, my project patchwork Frankenstein monster lab lightning |
+| 2026-12-13 | meme-attempt-five | meme (two) | humor | explaining what I want to the AI attempt 1 calm patient, attempt 5 standing on chair drawing arrows on screen with marker |
+| 2026-12-14 | meme-clean-broken | meme (two) | humor | before the refactor messy room tangled cables happy machine works, after the refactor clean room machine on fire broom |
+| 2026-12-14 | meme-hackathon-ai | meme (two) | humor | hackathon demo fully automated AI impressed judges, behind the curtain teammate typing replies by hand energy drinks |

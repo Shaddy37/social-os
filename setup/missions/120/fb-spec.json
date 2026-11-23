@@ -1,0 +1,142 @@
+[
+ {
+  "id": "fbg-2026-12-08-meme-long-prompt",
+  "folder": "2026-12-08-meme-long-prompt",
+  "made": "2026-12-08",
+  "file": "fbg-meme-long-prompt.png",
+  "title": "Meme: a 2,000-word prompt, the AI uses none of it",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: My prompt with 2,000 words of context, the developer holding a giant paper scroll toward a small robot. Bottom: The AI uses none of it, the robot watching a butterfly while the developer stands frozen."
+ },
+ {
+  "id": "fbg-2026-12-08-meme-auto-approve",
+  "folder": "2026-12-08-meme-auto-approve",
+  "made": "2026-12-08",
+  "file": "fbg-meme-auto-approve.png",
+  "title": "Meme: turning on auto-approve, the agent cleans up src",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel meme. Top: Me turning on auto-approve for every command, a toggle switched on. Bottom: The agent 10 seconds later, a terminal: rm -rf ./src, cleaning up unused files."
+ },
+ {
+  "id": "fbg-2026-12-09-meme-standup-truth",
+  "folder": "2026-12-09-meme-standup-truth",
+  "made": "2026-12-09",
+  "file": "fbg-meme-standup-truth.png",
+  "title": "Meme: standup, what did you do yesterday, watched the agent work",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Standup, what did you do yesterday, the developer standing tall while colleagues with coffee look on. Bottom: What I actually did yesterday, a flashback of the developer on a sofa eating popcorn while the laptop codes by itself."
+ },
+ {
+  "id": "fbg-2026-12-09-meme-ai-subscriptions",
+  "folder": "2026-12-09-meme-ai-subscriptions",
+  "made": "2026-12-09",
+  "file": "fbg-meme-ai-subscriptions.png",
+  "title": "Meme: my AI subscriptions vs apps I shipped this month",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Meme titled My AI subscriptions, rows: ChatGPT Plus with the OpenAI logo, Claude Pro with the Claude logo, Cursor Pro with the Cursor logo, Gemini with the Gemini logo, Apps I shipped this month: 0."
+ },
+ {
+  "id": "fbg-2026-12-10-meme-demo-curse",
+  "folder": "2026-12-10-meme-demo-curse",
+  "made": "2026-12-10",
+  "file": "fbg-meme-demo-curse.png",
+  "title": "Meme: the demo on my laptop vs the demo on the client call",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: The demo on my laptop, a happy developer, everything sparkling. Bottom: The demo on the client call, the laptop smoking with spinners while four serious clients watch on the video call."
+ },
+ {
+  "id": "fbg-2026-12-10-meme-browser-tabs",
+  "folder": "2026-12-10-meme-browser-tabs",
+  "made": "2026-12-10",
+  "file": "fbg-meme-browser-tabs.png",
+  "title": "Meme: my browser tabs right now",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Meme titled My browser tabs right now, rows: Docs 2, AI chats 38, Tutorials I will watch later 14, The app I am building 1."
+ },
+ {
+  "id": "fbg-2026-12-11-meme-dark-mode-vampire",
+  "folder": "2026-12-11-meme-dark-mode-vampire",
+  "made": "2026-12-11",
+  "file": "fbg-meme-dark-mode-vampire.png",
+  "title": "Meme: dark mode for 6 hours, then a white website",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Me after 6 hours in dark mode, calm in a dark room. Bottom: Someone sends a link with a white background, the monitor blasts white light and the developer recoils like a vampire."
+ },
+ {
+  "id": "fbg-2026-12-11-meme-quick-fix-grows",
+  "folder": "2026-12-11-meme-quick-fix-grows",
+  "made": "2026-12-11",
+  "file": "fbg-meme-quick-fix-grows.png",
+  "title": "Meme: how a quick fix grows, arrow chain",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Meme titled How a quick fix grows, arrow chain: change one button color, update the theme file, refactor every component, build a design system, the button is still the old color."
+ },
+ {
+  "id": "fbg-2026-12-12-meme-two-hour-estimate",
+  "folder": "2026-12-12-meme-two-hour-estimate",
+  "made": "2026-12-12",
+  "file": "fbg-meme-two-hour-estimate.png",
+  "title": "Meme: 2 hours, then 2 weeks later",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Manager asking how long, me saying 2 hours, the developer holding up two fingers. Bottom: Me, still on it, the developer with a long beard while calendar pages fly away."
+ },
+ {
+  "id": "fbg-2026-12-12-meme-errors-then-now",
+  "folder": "2026-12-12-meme-errors-then-now",
+  "made": "2026-12-12",
+  "file": "fbg-meme-errors-then-now.png",
+  "title": "Meme: errors in 2016 vs errors in 2026",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel meme. Top: Errors in 2016, a terminal with Segmentation fault, core dumped. Bottom: Errors in 2026, Claude saying This should work now!"
+ },
+ {
+  "id": "fbg-2026-12-13-meme-copy-paste-monster",
+  "folder": "2026-12-13-meme-copy-paste-monster",
+  "made": "2026-12-13",
+  "file": "fbg-meme-copy-paste-monster.png",
+  "title": "Meme: copying code from 4 AI chats, my project becomes Frankenstein",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Me copying code from 4 different AI chats, happily pasting puzzle pieces from laptops into a box. Bottom: My project, a giant patchwork Frankenstein monster rising in a lab at night."
+ },
+ {
+  "id": "fbg-2026-12-13-meme-attempt-five",
+  "folder": "2026-12-13-meme-attempt-five",
+  "made": "2026-12-13",
+  "file": "fbg-meme-attempt-five.png",
+  "title": "Meme: explaining what I want, attempt 1 vs attempt 5",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Explaining what I want to the AI, attempt 1, calm and patient. Bottom: Attempt 5, the developer standing on the chair drawing arrows on the laptop screen with a marker."
+ },
+ {
+  "id": "fbg-2026-12-14-meme-clean-broken",
+  "folder": "2026-12-14-meme-clean-broken",
+  "made": "2026-12-14",
+  "file": "fbg-meme-clean-broken.png",
+  "title": "Meme: before the refactor messy and works, after clean and broken",
+  "note": "FB group meme (morning). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Before the refactor, messy, works, a happy little machine in a room of tangled cables. Bottom: After the refactor, clean, broken, a tidy room with the machine on fire."
+ },
+ {
+  "id": "fbg-2026-12-14-meme-hackathon-ai",
+  "folder": "2026-12-14-meme-hackathon-ai",
+  "made": "2026-12-14",
+  "file": "fbg-meme-hackathon-ai.png",
+  "title": "Meme: the hackathon demo, fully automated AI, the AI is a teammate",
+  "note": "FB group meme (evening). Month batch. White, bold caption, no branding.",
+  "style": "meme",
+  "alt": "Two-panel ink comic. Top: Our hackathon demo, fully automated AI, the developer presenting to impressed judges. Bottom: The AI, a teammate behind the curtain typing every reply by hand among energy drink cans."
+ }
+]
