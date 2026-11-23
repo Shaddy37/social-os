@@ -20,7 +20,7 @@ function runStep(name, cmd, args, opts = {}) {
   }
   console.log(`FAIL  ${name} (exit ${r.status})`);
   const out = ((r.stdout || '') + '\n' + (r.stderr || '')).trim();
-  if (out) console.log(out.split('\n').slice(-15).map(l => '      ' + l).join('\n'));
+  if (out) console.log(out.split('\n').slice(-20).map(l => '      ' + l).join('\n'));
   failed++;
   return false;
 }
@@ -106,9 +106,9 @@ runStep('IG & FB USED ledgers integrity', process.execPath, ['scripts/ig-used-ch
 // 9. MP4 Carousel gate on complete Nov 21 carousel (skip gracefully if Pillow absent)
 {
   const hasPil = spawnSync('python3', ['-c', 'import PIL'], { stdio: 'ignore' }).status === 0;
-  const mcpDir = path.join(ROOT, 'instagram/carousels/2026-11-21-mcp-explained');
+  const mcpDir = path.join(ROOT, 'instagram/carousels/2026-11-21-20-mcps');
   if (hasPil && fs.existsSync(mcpDir)) {
-    runStep('MP4 Carousel gate (2026-11-21-mcp-explained)', 'python3', ['scripts/car_check.py', 'instagram/carousels/2026-11-21-mcp-explained']);
+    runStep('MP4 Carousel gate (2026-11-21-20-mcps)', 'python3', ['scripts/car_check.py', 'instagram/carousels/2026-11-21-20-mcps']);
   } else {
     console.log('SKIP  MP4 Carousel gate (Pillow or sample carousel not installed)');
     skipped++;

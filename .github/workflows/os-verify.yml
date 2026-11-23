@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  pull-requests: write
 concurrency:
   group: os-verify-${{ github.ref }}
   cancel-in-progress: true
@@ -34,4 +35,22 @@ jobs:
           ffmpeg -version | head -n 1
           ffprobe -version | head -n 1
       - name: Verify all non-LinkedIn Social OS lanes
-        run: npm run os:verify
+        id: verify
+        run: |
+          set +e
+          npm run os:verify 2>&1 | tee /tmp/os-verify.log
+          rc=${PIPESTATUS[0]}
+          echo "exit_code=$rc" >> "$GITHUB_OUTPUT"
+          exit $rc
+      - name: Post verification report on PR
+        if: always() && github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          {
+            echo "### Social OS Verify Report (exit ${{ steps.verify.outputs.exit_code }})"
+            echo '```'
+            tail -n 120 /tmp/os-verify.log
+            echo '```'
+          } > /tmp/pr-comment.md
+          gh pr comment "${{ github.event.pull_request.number }}" --body-file /tmp/pr-comment.md
