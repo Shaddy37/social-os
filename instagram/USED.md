@@ -423,3 +423,24 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2026-11-28 | carousel-money-habits-20 | object + UI step carousel (Pascio style) | knowledge | pay yourself first, subscription audit, emergency fund 3-6 months, 48 hour rule, skills not gadgets | CTA: Reply MONEY |
 | 2026-11-29 | carousel-phone-declutter | object + UI step carousel (Pascio style) | knowledge | delete unused apps, notifications off, one home screen, grayscale, unsubscribe 20, charge outside bedroom | CTA: Reply PHONE |
 | 2026-11-30 | carousel-monthly-reset | object + UI step carousel (Pascio style) | knowledge | bank, backups, passwords 2fa, renewals, 3 numbers, one goal | CTA: Reply RESET |
+| 2026-12-01 | december-first-energy | object collage (Pascio style) | humor | planner running shoes shaker salad, 5:30 gym block, 12 goals, see you dec 3 | CTA: how many goals |
+| 2026-12-01 | ai-tools-not-chatgpt | labeled grid 2x3 (Pascio style) | knowledge | perplexity claude gemini deepseek ollama hugging face | CTA: which one most |
+| 2026-12-02 | learning-school-vs-25 | then vs now (Pascio style) | relatable | books pencil notebook vs youtube 2x airpods explain like im 5 | CTA: what school never taught |
+| 2026-12-02 | hack-nobody-sells | hero object (Pascio style) | wellbeing | sleep mask pillow, 8 hours of sleep free | CTA: what time did you sleep |
+| 2026-12-03 | developer-2016-2026 | split then vs now (Pascio style) | relatable | 2016 stack overflow books keyboard mug 47 tabs vs 2026 claude cursor airpods latte fix it | CTA: which year you started |
+| 2026-12-03 | no-burnout-builder | labeled ring (Pascio style) | wellbeing | hard stop 7pm, walk after lunch, no work chat phone, lift heavy, same bedtime, 3 tasks tonight | CTA: save for the week |
+| 2026-12-04 | desk-18-22-26 | age rows with objects (Pascio style) | relatable | 18 controller energy pizza, 22 laptop latte ring light, 26 monitor keyboard plant water | CTA: 18 22 or 26 |
+| 2026-12-04 | free-life-changers | labeled grid 2x3 (Pascio style) | wellbeing | sleep before midnight, 20 min walk, library books, water before coffee, delete one app, write it down | CTA: which one this week |
+| 2026-12-05 | when-i-say-working | we ring apps as excuses (Pascio style) | humor | youtube research, x market research, spotify focus, chatgpt brainstorming, instagram competitor analysis, netflix break | CTA: tag the coworker |
+| 2026-12-05 | monday-friday-me | then vs now (Pascio style) | relatable | planner shaker running shoes salad vs pizza controller blanket | CTA: which day today |
+| 2026-12-06 | underrated-flex | hero object (Pascio style) | wellbeing | phone, bed without checking phone | CTA: yes or no tonight |
+| 2026-12-06 | signs-youre-builder | labeled grid 3x3 (Pascio style) | relatable | mac mini server, two monitors, switches, green squares, stripe before instagram, domain before gym, 1am ideas, coffee expense, deploy notifications | CTA: how many out of 9 |
+| 2026-12-07 | weekday-weekend-sleep | then vs now (Pascio style) | relatable | alarm latte phone vs sleep mask blanket | CTA: what time did you wake |
+| 2026-12-07 | sunday-reset | object collage (Pascio style) | wellbeing | broom planner salad, work notifications off, plan the week 20 min, laptop closed candle grass | CTA: your sunday reset |
+| 2026-12-01 | carousel-shortcuts-hour | object + keycap step carousel (Pascio style) | knowledge | ctrl shift t, ctrl l, cmd k, win v, cmd shift 4 win shift s, alt tab, ctrl f | CTA: Reply KEYS |
+| 2026-12-02 | carousel-prompt-5-parts | chat UI step carousel (Pascio style) | knowledge | role task context example format, fitness coach example | CTA: Reply PROMPT |
+| 2026-12-03 | carousel-website-weekend | object + UI step carousel (Pascio style) | knowledge | 3 sections, astro template, github, cloudflare pages, 3 best things, share 5 times | CTA: Reply SITE |
+| 2026-12-04 | carousel-learn-20-hours | object + UI step carousel (Pascio style) | knowledge | first 20 hours kaufman, goal, parts, self-correct, barriers, 45 min a day 27 days | CTA: Reply SKILL |
+| 2026-12-05 | carousel-backup-321 | object + UI step carousel (Pascio style) | knowledge | 3-2-1 rule, 3 copies 2 storage 1 offsite, icloud google one backup, test restore monthly | CTA: Reply BACKUP |
+| 2026-12-06 | carousel-focus-session | object + UI step carousel (Pascio style) | knowledge | one task paper, phone other room, one tab, no lyrics music, 50 on 10 off, done log | CTA: Reply FOCUS |
+| 2026-12-07 | carousel-sunday-plan | object + UI step carousel (Pascio style) | knowledge | look back, calendar, 3 big tasks, time blocks, monday first task | CTA: Reply PLAN |
