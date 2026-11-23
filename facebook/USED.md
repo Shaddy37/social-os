@@ -79,3 +79,18 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-12-13 | meme-attempt-five | meme (two) | humor | explaining what I want to the AI attempt 1 calm patient, attempt 5 standing on chair drawing arrows on screen with marker |
 | 2026-12-14 | meme-clean-broken | meme (two) | humor | before the refactor messy room tangled cables happy machine works, after the refactor clean room machine on fire broom |
 | 2026-12-14 | meme-hackathon-ai | meme (two) | humor | hackathon demo fully automated AI impressed judges, behind the curtain teammate typing replies by hand energy drinks |
+| 2026-11-24 | meme-typo-line-12 | meme (viral) | humor | fix the typo on line 12, Claude-head man renovates the whole room, wall knocked down, chandelier, new staircase |
+| 2026-11-24 | meme-keep-it-short | meme (viral) | humor | keep it short, ChatGPT-head man unrolls a giant scroll of headings out the window, developer buried in paper |
+| 2026-11-24 | meme-new-gemini-again | meme (viral) | humor | finally learned the new Gemini model medal, Google next morning Gemini-head man pushes a cart of new boxes |
+| 2026-11-25 | meme-open-source-free | meme (viral) | humor | big AI lab robot in glass case velvet rope price tag, open source Hugging Face head handing out free robots to a line |
+| 2026-11-25 | meme-saas-in-one-hour | meme (viral) | humor | I built a full SaaS in 1 hour glass house confetti, the SaaS cardboard front held with sticks and tape Claude-head holding it |
+| 2026-11-25 | meme-gpt-bomb-claude-defuse | meme (viral) | humor | ChatGPT-head hands a gift box bomb with lit fuse and alarm clock, Claude-head in bomb vest cutting wires developer hiding |
+| 2026-11-26 | meme-break-permission | meme (viral) | humor | finally taking a break bubble bath cucumber slices, Claude-head man at the door with a clipboard, a line of more behind him |
+| 2026-11-26 | meme-gemini-everywhere | meme (viral) | humor | opening Gmail to send one email kitchen, Gemini star heads pop out of laptop fridge cupboard window and coffee mug |
+| 2026-11-26 | meme-chatgpt-memory | meme (viral) | humor | ChatGPT remembering my name sticky note, remembering the dumb question from 2023 dusty folder from a wall of filing cabinets |
+| 2026-11-27 | meme-run-it-locally | meme (viral) | humor | I will just run DeepSeek locally blue whale figurine, laptop becomes a rocket engine with flames developer clinging on |
+| 2026-11-27 | meme-vibe-day-30 | meme (viral) | humor | vibe coding day 1 sunglasses throws programming book in trash, day 30 crying digging the book out Claude-head pats shoulder |
+| 2026-11-27 | meme-dark-mode-rust | meme (viral) | humor | add a dark mode toggle light switch thumbs up, Claude rewrote the app in Rust giant orange crab fills the room |
+| 2026-11-28 | meme-fifty-k-stars | meme (viral) | humor | open source repo 50k stars trophy wall octocat head, the install guide box of loose screws and parts no instructions |
+| 2026-11-28 | meme-architecture-whisper | meme (viral) | humor | vibe coder explains architecture at whiteboard, Claude-head hiding under the table whispering with cue cards |
+| 2026-11-28 | meme-three-ais-three-ways | meme (viral) | humor | asking 3 AIs the same question crossroads map, Claude ChatGPT Gemini heads point three different directions |

@@ -159,3 +159,4 @@ rv83 · 2026-11-23 · VO + shots r86-r88
 120 · 2026-11-23 · FB group memes batch 3: 14 memes, Dec 8 to Dec 14
 rv84 · 2026-11-23 · VO + shots r92-r95
 121 · 2026-11-23 · X: carousels removed (X has no carousels), 2 singles a day kept
+122 · 2026-11-23 · FB viral-style memes: 15, Nov 24 to 28 (5 a day total), 5 on X
