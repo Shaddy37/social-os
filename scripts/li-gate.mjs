@@ -32,9 +32,11 @@ const rules = () => JSON.parse(fs.readFileSync(path.join(ROOT, "brand/rules.json
 
 // rule 3 for one hook line. Exported for rules-audit.mjs
 export const hookProblems = h => { const p = []; const w = wordCount(h);
-  if (w < 8 || w > 10) p.push(`${w} words (need 8 to 10)`); if (h.length >= 60) p.push(`${h.length} characters (need under 60)`); if (!/\d/.test(h)) p.push("no number");
+  if (w < 6 || w > 16) p.push(`${w} words (need 6 to 16)`); if (h.length > 100) p.push(`${h.length} characters (need 100 or fewer)`);
   if (/\b(a|this|the|that) (video|post|tweet|thread|reel|article)\b|\bi (found|saw|watched|read)\b/i.test(h)) p.push("names the source");
-  if (/\?\s*$/.test(h) || /^(most people|stop\b|99% of|here'?s why|breaking)/i.test(h)) p.push("banned opener"); return p; };
+  if (/\?\s*$/.test(h) || /^(99% of|here'?s why|breaking)/i.test(h)) p.push("banned opener"); return p; };
+// Nudges, not blocks (Nov 23 rules audit on 250 posts: "no number" would have blocked 37 of 63 winners, "Most people" / "Stop" 9).
+export const hookNudges = h => { const p = []; if (!/\d/.test(h)) p.push("no number (41% of your winners have one)"); return p; };
 // brand/rules.json words, phrases, claims, dashes. Exported for rules-audit.mjs
 export function brandHits(t, R) { const out = []; const low = blank(t).toLowerCase();
   R.banned_words.forEach(w => { if (new RegExp(`(^|[^a-z])${w.replace(/[-]/g, "\\-")}([^a-z]|$)`).test(low)) out.push({ kind: "banned word", w }); });
@@ -129,8 +131,8 @@ export async function gate(dir, opt = {}) {
 
   log.push("\nhook (rule 3)");
   const L = lines(li), l1 = L[0] || "", l2 = L[1] || "";
-  { const p = hookProblems(l1); if (p.length) bad("line 1: " + p.join(", "), "8 to 10 words, under 60 characters, one number, no source, no question"); else ok(`line 1: ${wordCount(l1)} words, ${l1.length} chars`); }
-  if ((l1 + l2).length >= 140) bad(`lines 1 + 2 are ${(l1 + l2).length} characters (need under 140)`, "cut line 2 to one twist"); else ok("lines 1 + 2 above the fold");
+  { const p = hookProblems(l1); if (p.length) bad("line 1: " + p.join(", "), "6 to 16 words, 100 characters or fewer, no source, no question (your winners run 56 to 98 chars)"); else ok(`line 1: ${wordCount(l1)} words, ${l1.length} chars`); hookNudges(l1).forEach(n => warn("line 1: " + n)); }
+  { const n = (l1 + l2).length; if (n > 210) bad(`lines 1 + 2 are ${n} characters: LinkedIn cuts at about 210 on mobile`, "cut line 2 to one twist"); else { ok("lines 1 + 2 above the fold"); if (n >= 140) warn(`lines 1 + 2 are ${n} characters (under 140 reads fastest)`); } }
   if (!TOOLS.test(L.slice(0, 3).join(" "))) warn("no tool named in the first 3 lines (rule 3)");
 
   log.push("\nhook menu (hooks.txt)");

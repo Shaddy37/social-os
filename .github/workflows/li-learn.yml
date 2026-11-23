@@ -5,7 +5,7 @@ name: li-learn
 on:
   push:
     branches: [main]
-    paths: ["data/me/study-linkedin.json", "linkedin/results.json", "scripts/voiceprint.mjs", "scripts/what-performs.mjs", "scripts/rules-audit.mjs", "scripts/lib/li-history.mjs", "scripts/pic_audit.py", "scripts/pic_rules_audit.py"]
+    paths: ["data/me/study-linkedin.json", "linkedin/results.json", "scripts/voiceprint.mjs", "scripts/what-performs.mjs", "scripts/rules-audit.mjs", "scripts/lib/li-history.mjs", "scripts/pic_audit.py", "scripts/pic_rules_audit.py", "scripts/li-gate.mjs", "dashboard/assets/slopscan.js", "brand/rules.json"]
   workflow_dispatch:
 permissions:
   contents: write

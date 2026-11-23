@@ -36,7 +36,8 @@
     [/\b(in|for) 20\d\d and beyond\b/i, '"in 2026 and beyond"', 'Delete it'],
     [/\b(buckle up|strap in|read that again)\b/i, 'Hype filler', 'Delete it']
   ];
-  var OPENER = /^\s*(most (people|devs|developers|founders)|9\d% of|stop\b|here'?s\b|breaking|unpopular opinion|you need to|have you ever|what if|are you|do you|in today|i'?m (so )?excited|i wanted to share|let'?s talk|imagine\b|ever wondered)/i;
+  // Nov 23 rules audit (250 posts): "Most people ..." and "Stop ..." opened 9 of the 63 winners (up to 21x), so they are no longer burned.
+  var OPENER = /^\s*(9\d% of|here'?s\b|breaking|unpopular opinion|you need to|have you ever|what if|are you|do you|in today|i'?m (so )?excited|i wanted to share|let'?s talk|imagine\b|ever wondered)/i;
   var ASKS = [/\bsave this\b/i, /\brepost\b/i, /\bfollow (me|for)\b/i, /\bshare (this|it) with\b/i, /\b[Cc]omment\s+["']?[A-Z]{3,}\b/, /(^|\n)[^\w\n]{0,4}\s*follow\b/i];
 
   function lines(t) { return t.replace(/\r/g, '').split('\n'); }
@@ -55,8 +56,8 @@
     if (OPENER.test(l1)) add('red', 'Burned opener in line 1', 'Lead with what you did, saw or broke', l1.slice(0, 60));
     if (/\?\s*$/.test(l1)) add('red', 'Line 1 is a question', 'Claim first, question later (questions open 6 to 17% worse)', l1.slice(0, 60));
     if (/^\s*(you|your)\b/i.test(l1)) add('amber', 'Line 1 talks at the reader', 'First person reads 19% better: "I...", "My..."', l1.slice(0, 60));
-    if (l1.length > 140) add('red', 'Line 1 over 140 characters', 'Cut it to one idea, 4 to 10 words', l1.length + ' chars');
-    else if (l1.length > 80) add('amber', 'Line 1 is long', 'Under 40 to 60 characters works best', l1.length + ' chars');
+    if (l1.length > 140) add('red', 'Line 1 over 140 characters', 'Cut it to one idea, 6 to 16 words', l1.length + ' chars');
+    else if (l1.length > 100) add('amber', 'Line 1 is long', 'Your winners run 56 to 98 characters', l1.length + ' chars');
     else add('ok', 'Line 1 length', '', l1.length + ' chars, ' + words(l1) + ' words');
     if (stats.fold > 150) add('amber', 'Lines 1 + 2 run past the mobile fold', 'Keep both under ~140 characters', stats.fold + ' chars');
     if (/[A-Z]{4,}/.test(l1.replace(/\b(AI|API|MCP|CLI|GPT|SQL|SEO|UI|UX|PR|CSS|HTML|JSON|YAML|SDK|LLM|LLMS|AWS|GCP|IDE|URL|PDF|GIF|MP4|CEO|CTO)\b/g, ''))) add('amber', 'ALL CAPS word in line 1', 'All caps in line 1 indexed 0.84', '');
@@ -109,7 +110,7 @@
     else add('ok', 'Has a number', '', '');
     if (!TOOLS.test(text)) add('amber', 'No named tool', 'Name the tool in the first 3 lines', '');
     var I = count(text, /\b(i|i'm|i've|i'd|my|me)\b/i), you = count(text, /\b(you|your|you're)\b/i);
-    if (!I) add('red', 'No first person', 'Write what you did: "I built", "my agent"', '');
+    if (!I) add('amber', 'No first person', 'Say what you did if you can (44% of your winners use I/my early)', '');
     else if (you > 2 * I + 2) add('amber', 'Lecturing tone', 'More "I did" than "you should"', I + ' I/my vs ' + you + ' you/your');
     var we = count(text, /\bwe\b/i);
     if (we > 2) add('amber', '"We" on a personal post', 'Say "I"', we + ' times');
