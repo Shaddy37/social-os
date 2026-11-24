@@ -1,0 +1,23 @@
+﻿===== X POST 1 · 19:00 PKT · Architecture =====
+MAIN POST
+classic webhook bug in AI apps: the provider times out at 30s, retries the webhook, and your handler happily runs the paid LLM pipeline twice.
+⠀
+store an idempotency key in Postgres with a UNIQUE constraint before doing work.
+
+
+===== X POST 2 · 22:00 PKT · Humor =====
+MAIN POST
+nobody talks about the emotional damage of paying $18 in API usage just to realize the bug was a missing comma in .env.
+
+
+===== X POST 3 · 23:00 PKT · Takes =====
+MAIN POST
+n8n and Make were awesome training wheels for wiring APIs together.
+⠀
+once coding agents got good at writing real TypeScript, debugging 50 tiny visual boxes became slower than owning a clean git repo.
+
+REPLY 1
+keep no-code for tiny 2-step internal glue. build anything customer-facing in real code you own.
+
+REPLY 2
+Weekly solo builder notes: https://shadabdoai.substack.com

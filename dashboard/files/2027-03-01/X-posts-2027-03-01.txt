@@ -1,0 +1,23 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+subtle trap with LLM JSON outputs on long lists:
+⠀
+asking a single call to generate 100 unique items degrades quality hard after item 30: examples get repetitive and lazy.
+
+REPLY 1
+fix: generate in batches of 15 to 20, pass a compact list of already-used titles/angles to block repeats, and dedupe programmatically in code.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+nothing ages faster than a 2024 thread titled 'The 17 AI Prompt Frameworks That Will Make You Rich Forever'.
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+always validate environment variables at app startup with Zod (or a 15-line boot check).
+⠀
+failing loudly in 1 second on deploy beats discovering a missing API key 4 days later when a paying user clicks checkout.
+
+REPLY 1
+Weekly real-world engineering notes: https://shadabdoai.substack.com

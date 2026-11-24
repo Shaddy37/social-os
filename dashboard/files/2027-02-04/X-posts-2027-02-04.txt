@@ -1,0 +1,25 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+how to make coding agents write actually useful tests (instead of tautological junk):
+⠀
+don't say 'write unit tests for this file'. give 3 specific failure modes you care about (bad input, auth mismatch, duplicate call).
+
+REPLY 1
+even better: write 1 failing test describing the bug first, then tell Claude Code or Codex not to stop until that test passes without editing the test file.
+
+
+===== X POST 2 · 22:00 PKT · Humor =====
+MAIN POST
+me: closes 47 Chrome tabs to clear my mind
+⠀
+also me 6 minutes later: 52 Chrome tabs open, 19 of them are localhost:3000
+
+
+===== X POST 3 · 23:00 PKT · Takes =====
+MAIN POST
+writing plain English with zero corporate filler is somehow a competitive moat on X now.
+⠀
+most AI accounts sound like they were trained exclusively on McKinsey slide decks and LinkedIn broetry.
+
+REPLY 1
+No-fluff builder notes every week: https://shadabdoai.substack.com

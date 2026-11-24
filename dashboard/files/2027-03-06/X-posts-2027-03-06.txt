@@ -1,0 +1,23 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+why I stopped writing giant monolithic READMEs for coding agents:
+⠀
+instead, drop a tiny 15-line LOCAL-RULES.md inside tricky subdirectories (like /migrations or /billing) so rules appear right when the agent enters that folder.
+
+REPLY 1
+local context beats global walls of text every single time.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+every time a startup announces 'zero-code AI agents for enterprise', 14 senior engineers silently update their consulting rates.
+
+
+===== X POST 3 · 23:00 PKT · Economics =====
+MAIN POST
+building solo with 0 employees means your break-even point is tiny.
+⠀
+keep infra near $0 (Cloudflare Workers + lean Postgres + smart model routing) so you never get forced into bad short-term decisions just to pay server bills.
+
+REPLY 1
+Weekly lean solo builder notes: https://shadabdoai.substack.com

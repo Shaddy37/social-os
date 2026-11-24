@@ -1,0 +1,22 @@
+﻿===== X POST 1 · 19:00 PKT · Architecture =====
+MAIN POST
+TanStack Start + typed server functions quietly kills an entire layer of boilerplate.
+⠀
+no manually keeping REST URLs, fetch wrappers, and frontend response types in sync: change the server return type and TypeScript flags every consumer immediately.
+
+
+===== X POST 2 · 22:00 PKT · Humor =====
+MAIN POST
+"why did you spend 6 hours automating a 10-minute weekly task?"
+⠀
+because out of principle I refuse to click those 4 buttons manually ever again.
+
+
+===== X POST 3 · 23:00 PKT · Harness =====
+MAIN POST
+never let an agent run an open-ended 'explore the whole repo and suggest improvements' prompt before a real task.
+⠀
+you will burn half your context window on generic advice before writing 1 useful line.
+
+REPLY 1
+Sharp coding agent workflows weekly: https://shadabdoai.substack.com

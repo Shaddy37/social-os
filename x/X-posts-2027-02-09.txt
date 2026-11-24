@@ -3,7 +3,7 @@ MAIN POST
 client-side hydration mismatches in SSR React apps usually trace back to 2 silly culprits: Date.now() / locale formatting rendered during SSR, or browser-only window checks outside useEffect.
 
 
-===== X POST 2 · 21:00 PKT · Humor =====
+===== X POST 2 · 22:00 PKT · Humor =====
 MAIN POST
 nothing says 'senior engineer in 2026' like aggressively pressing Esc to stop a coding agent before it edits the wrong file.
 
@@ -16,4 +16,3 @@ it raised the value of taste 10x, because anyone can now generate 5,000 lines of
 
 REPLY 1
 Weekly notes on building sharp products solo: https://shadabdoai.substack.com
-

@@ -10,7 +10,7 @@ command: git worktree add ../repo-feat-a feat-a
 let Claude Code build feature A in one folder while Codex fixes bugs in another, then review two clean PRs.
 
 
-===== X POST 2 · 21:00 PKT · Humor =====
+===== X POST 2 · 22:00 PKT · Humor =====
 MAIN POST
 "I replaced my entire 12-person team with AI agents"
 ⠀
@@ -28,4 +28,3 @@ rule: keep static instructions and examples at the top so prefix caching hits ev
 
 REPLY 2
 More real AI engineering economics: https://shadabdoai.substack.com
-

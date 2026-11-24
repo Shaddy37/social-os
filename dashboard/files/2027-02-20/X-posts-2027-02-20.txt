@@ -1,0 +1,25 @@
+﻿===== X POST 1 · 19:00 PKT · Harness =====
+MAIN POST
+if you maintain a skill or prompt library for your team, version it in git and test every edit against 5 saved real inputs.
+⠀
+tweaking 2 sentences in a system prompt regularly breaks an older edge case you forgot existed.
+
+
+===== X POST 2 · 22:00 PKT · Humor =====
+MAIN POST
+solo builder diet:
+⠀
+- 2 coffees
+- 14 git commits
+- 1 terrifying billing alert that turned out to be $2.40
+- 0 meetings
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+storing timestamps as plain strings without timezones in Postgres is a delayed-action grenade.
+⠀
+always use timestamptz in DB, ISO-8601 UTC on the wire, and convert to local timezone only at the UI edge.
+
+REPLY 1
+Practical backend craft weekly: https://shadabdoai.substack.com

@@ -8,7 +8,7 @@ REPLY 1
 if a slug has no rich entry yet, do not index a hollow shell. noindex thin routes until real data is written.
 
 
-===== X POST 2 · 21:00 PKT · Humor =====
+===== X POST 2 · 22:00 PKT · Humor =====
 MAIN POST
 nothing humbles a developer faster than spending 90 minutes debugging a Supabase query only to realize RLS silently returned [] because you forgot 1 policy.
 
@@ -21,4 +21,3 @@ wire a fast post-edit hook that runs eslint + tsc --noEmit automatically. agents
 
 REPLY 1
 Free weekly notes on directing coding agents: https://shadabdoai.substack.com
-

@@ -5,7 +5,7 @@ everyone obsesses over prompt tricks when 80% of agent reliability comes from re
 consistent naming, dead files deleted, fast unit tests, and one source of truth for types.
 
 
-===== X POST 2 · 21:00 PKT · Humor =====
+===== X POST 2 · 22:00 PKT · Humor =====
 MAIN POST
 the 5 stages of grief when an agent says 'I simplified your helper function':
 ⠀
@@ -27,4 +27,3 @@ rule: validate syntax with Zod/Pydantic, then validate facts against real fetche
 
 REPLY 2
 Weekly notes on reliable AI systems: https://shadabdoai.substack.com
-

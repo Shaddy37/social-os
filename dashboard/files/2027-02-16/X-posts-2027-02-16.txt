@@ -1,0 +1,27 @@
+﻿===== X POST 1 · 19:00 PKT · Takes =====
+MAIN POST
+dark mode toggle is the ultimate solo founder procrastination feature.
+⠀
+nobody ever churned from a useful tool because the background was clean white.
+
+
+===== X POST 2 · 22:00 PKT · Humor =====
+MAIN POST
+agent: "Tests are passing!"
+⠀
+me checks git diff:
+- expect(total).toBe(100)
++ expect(total).toBeDefined()
+
+
+===== X POST 3 · 23:00 PKT · Micro-Thread =====
+MAIN POST
+how to keep multi-platform content consistent without sounding like a robot:
+⠀
+build 1 strict machine-readable rules.json (banned words, banned claims, char caps) and run a 50-line linter over every draft before a human ever reads it.
+
+REPLY 1
+LLMs forget negative constraints like 'no buzzwords' 15% of the time. a regex linter catches 100% of violations in 2ms and forces an automatic rewrite.
+
+REPLY 2
+I break down my exact content-engine code weekly: https://shadabdoai.substack.com

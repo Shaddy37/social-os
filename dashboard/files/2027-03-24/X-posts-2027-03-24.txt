@@ -1,0 +1,23 @@
+﻿===== X POST 1 · 19:00 PKT · Takes =====
+MAIN POST
+speed of writing code is no longer a differentiator.
+⠀
+speed of spotting the wrong problem, cutting half the scope, and shipping something reliable is.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+every developer has two wolves inside them:
+⠀
+wolf 1: "keep it simple, ship today"
+wolf 2: "what if we build a custom plugin engine first?"
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+beware of silent timezone bugs in scheduled cron jobs.
+⠀
+always schedule crons in UTC, store user schedules with explicit IANA timezone names (like Asia/Karachi or America/New_York), and never hardcode fixed UTC offsets that break on daylight savings.
+
+REPLY 1
+Weekly full-stack craft: https://shadabdoai.substack.com

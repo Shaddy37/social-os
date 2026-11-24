@@ -8,7 +8,7 @@ REPLY 1
 pattern that works: root file holds only stack, build commands, and top 10 hard bans. move route rules, DB rules, and UI rules into separate small files loaded only when editing that folder.
 
 
-===== X POST 2 · 21:00 PKT · Humor =====
+===== X POST 2 · 22:00 PKT · Humor =====
 MAIN POST
 claude code: "Great catch! I broke prod."
 ⠀
@@ -28,4 +28,3 @@ fix: wrap auth.uid() in (select auth.uid()) so Postgres evaluates it once per qu
 
 REPLY 2
 I break down real solo AI + full-stack patterns every week: https://shadabdoai.substack.com
-

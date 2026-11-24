@@ -1,0 +1,30 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+want to run 2 coding agents on the same repo without merge-conflict chaos?
+⠀
+stop running them in the same folder. spin up git worktrees so each agent gets its own isolated branch and directory.
+
+REPLY 1
+command: git worktree add ../repo-feat-a feat-a
+⠀
+let Claude Code build feature A in one folder while Codex fixes bugs in another, then review two clean PRs.
+
+
+===== X POST 2 · 22:00 PKT · Humor =====
+MAIN POST
+"I replaced my entire 12-person team with AI agents"
+⠀
+translation: I now spend 11 hours a day babysitting 4 terminals that freeze whenever a JSON comma goes missing.
+
+
+===== X POST 3 · 23:00 PKT · Economics =====
+MAIN POST
+biggest hidden cost multiplier in LLM apps isn't the model price per million.
+⠀
+it is cache misses from putting dynamic timestamps or random IDs at the very top of your system prompt instead of the bottom.
+
+REPLY 1
+rule: keep static instructions and examples at the top so prefix caching hits every call; put variable user data and dates at the very end.
+
+REPLY 2
+More real AI engineering economics: https://shadabdoai.substack.com

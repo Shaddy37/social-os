@@ -1,0 +1,31 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+the 3-layer guardrail stack every production AI feature needs:
+⠀
+1. input cap (block giant junk payloads)
+2. output validator (strict types + business rules)
+3. graceful fallback (plain error UI, never a raw crash)
+
+REPLY 1
+skip any one of those three and one weird user paste will break your whole route.
+
+
+===== X POST 2 · 22:00 PKT · Humor =====
+MAIN POST
+client: "can we add AI to our dashboard?"
+⠀
+me: "what problem does it solve?"
+⠀
+client: "investors asked if we have AI"
+⠀
+me: "that will be a very clean SQL filter with a sparkle icon"
+
+
+===== X POST 3 · 23:00 PKT · Economics =====
+MAIN POST
+streaming responses don't make a slow model finish faster, yet users rate streaming UIs 2x faster.
+⠀
+perceived responsiveness matters as much as raw clock speed: stream early, show clear progress states.
+
+REPLY 1
+More real product + AI engineering weekly: https://shadabdoai.substack.com

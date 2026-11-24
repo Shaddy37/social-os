@@ -1,0 +1,20 @@
+﻿===== X POST 1 · 19:00 PKT · Economics =====
+MAIN POST
+before building a multi-tenant enterprise feature set on week 1, ask how many companies have actually paid you $1.
+⠀
+most solo SaaS codebases drown under imaginary enterprise abstractions nobody requested.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+nothing humbles an AI engineer faster than a user typing 'hey' into a carefully crafted 14-step multi-agent workflow and watching the whole graph crash.
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+use database constraints (NOT NULL, UNIQUE, CHECK, FOREIGN KEY) as your last line of defense, not just frontend form validation.
+⠀
+coding agents will eventually add a new server route that skips your UI validator; Postgres never forgets.
+
+REPLY 1
+Weekly engineering fundamentals: https://shadabdoai.substack.com

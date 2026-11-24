@@ -1,0 +1,23 @@
+﻿===== X POST 1 · 19:00 PKT · Economics =====
+MAIN POST
+before building a custom billing UI from scratch, use hosted checkout + customer portal.
+⠀
+hours spent rebuilding invoice PDFs and card-update forms earn $0 extra revenue.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+every time I delete 500 lines of overengineered code I wrote 3 months ago, I feel 4 years younger.
+
+
+===== X POST 3 · 23:00 PKT · Micro-Thread =====
+MAIN POST
+how to catch silent regressions when updating prompts in an AI product:
+⠀
+keep 10 real inputs + expected pass criteria in a local eval script and run it before deploying any prompt tweak.
+
+REPLY 1
+changing 1 word to fix edge case #7 routinely breaks cases #2 and #4 if you only eyeball 1 test.
+
+REPLY 2
+Weekly AI engineering & eval notes: https://shadabdoai.substack.com

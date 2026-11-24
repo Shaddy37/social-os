@@ -1,0 +1,22 @@
+﻿===== X POST 1 · 19:00 PKT · Takes =====
+MAIN POST
+the best technical documentation in 2026 isn't written for marketing landing pages.
+⠀
+it's clean, concise markdown with real copyable examples that both a tired developer AND a coding agent can parse in 5 seconds.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+me: "why did this page take 7 seconds to load?"
+⠀
+my own code running a loop of 18 sequential awaits while rendering a 6 MB unresized PNG: "no idea boss"
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+when designing a webhook consumer for payments or AI jobs, always return HTTP 200 fast after persisting the raw event to Postgres, then process asynchronously.
+⠀
+doing heavy work inline causes upstream timeouts and duplicate retries.
+
+REPLY 1
+Weekly real-world backend craft: https://shadabdoai.substack.com

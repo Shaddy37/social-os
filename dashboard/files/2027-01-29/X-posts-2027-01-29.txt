@@ -1,0 +1,20 @@
+﻿===== X POST 1 · 19:00 PKT · Economics =====
+MAIN POST
+when testing 224+ AI tools hands-on, the fastest way to spot real software vs hype:
+⠀
+upload a messy 200-row real file with missing fields and weird characters. wrappers fold in 10 seconds.
+
+
+===== X POST 2 · 22:00 PKT · Humor =====
+MAIN POST
+nothing builds character like explaining to a coding agent for the 4th time that 'do not edit package.json' literally means do not edit package.json.
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+stop storing long prompt strings scattered across 19 route handlers.
+⠀
+keep versioned prompt files in one /prompts folder with input/output fixtures so you can diff prompt changes in git just like real code.
+
+REPLY 1
+Clean AI architecture notes every week: https://shadabdoai.substack.com

@@ -1,0 +1,25 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+how to keep AI-generated UI from looking like obvious template slop:
+⠀
+stop letting the model invent design decisions. give it a 25-line CSS token file with exact background, border, text contrast, and spacing values.
+
+REPLY 1
+also ban three specific AI defaults explicitly in your repo rules: glowing box-shadows, multi-color gradient headings, and icon-plus-title 3-column filler grids.
+
+
+===== X POST 2 · 22:00 PKT · Humor =====
+MAIN POST
+founder: "we built a proprietary AI reasoning engine"
+⠀
+network tab: POST /v1/messages with temperature: 0.7 and a 4-sentence system prompt
+
+
+===== X POST 3 · 23:00 PKT · Economics =====
+MAIN POST
+BYOK (bring your own key) tools are quietly beating $49/mo closed wrappers among real developers.
+⠀
+zero markup panic, transparent provider bills, and you switch models the afternoon a cheaper open-weight release drops.
+
+REPLY 1
+More honest AI tool economics weekly: https://shadabdoai.substack.com

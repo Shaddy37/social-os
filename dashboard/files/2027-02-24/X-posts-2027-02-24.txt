@@ -1,0 +1,23 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+why 'zero-shot perfection' is the wrong mental model for AI coding:
+⠀
+treat the first pass as a fast draft, then run 3 automated gates (typecheck, lint, unit tests) so the agent fixes 80% of its own mistakes before you even review.
+
+REPLY 1
+your human attention is the scarcest resource in the loop. spend it on architecture and final diff review, not spotting missing imports.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+startup idea: an AI agent that automatically closes 14 Slack tabs and slaps your hand every time you try to rewrite a working app in Rust.
+
+
+===== X POST 3 · 23:00 PKT · Harness =====
+MAIN POST
+watch out for 'helpful' coding agents silently upgrading major package versions in package.json to fix a tiny type error.
+⠀
+lock dependency edits behind explicit approval in your repo rules.
+
+REPLY 1
+Daily coding agent lessons weekly: https://shadabdoai.substack.com

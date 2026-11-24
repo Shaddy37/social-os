@@ -5,7 +5,7 @@ soft-deletes (deleted_at) sound smart until every single query and unique email 
 for most tables, a partial unique index WHERE deleted_at IS NULL saves hours of weird signup bugs.
 
 
-===== X POST 2 · 21:00 PKT · Humor =====
+===== X POST 2 · 22:00 PKT · Humor =====
 MAIN POST
 testing your own SaaS on an iPhone for the first time after 2 weeks on a 27-inch monitor is an instant horror movie.
 
@@ -18,4 +18,3 @@ deduplicate and normalize inputs before calling the model. half of messy real-wo
 
 REPLY 1
 Real AI cost engineering weekly: https://shadabdoai.substack.com
-

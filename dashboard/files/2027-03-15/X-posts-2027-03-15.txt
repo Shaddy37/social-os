@@ -1,0 +1,25 @@
+﻿===== X POST 1 · 19:00 PKT · Economics =====
+MAIN POST
+why many AI browser-automation demos look slick in a 20-second clip and break weekly in prod:
+⠀
+DOM selectors shift constantly. whenever an official API, RSS feed, or structured export exists, skip browser clicking completely.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+"we are pivoting to an AI-first workflow"
+⠀
+translation: we put a chatbox in the bottom-right corner that nobody has clicked since April.
+
+
+===== X POST 3 · 23:00 PKT · Micro-Thread =====
+MAIN POST
+one habit that separates reliable AI tools from flaky toys: strict output grading before showing results to users.
+⠀
+if a generated output fails length, format, or factual-grounding checks, retry silently once with the exact error reason.
+
+REPLY 1
+if retry 2 still fails, degrade gracefully instead of shipping garbage to the user's screen.
+
+REPLY 2
+More real AI systems engineering weekly: https://shadabdoai.substack.com

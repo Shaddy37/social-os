@@ -1,0 +1,26 @@
+﻿===== X POST 1 · 19:00 PKT · Economics =====
+MAIN POST
+two numbers I check on every AI SaaS tool I review for GoPickStack:
+⠀
+1. cost per 100 real outputs (not marketing 'credits')
+2. how clean the export is if you cancel next Tuesday
+⠀
+half of glossy launches fail check 2.
+
+
+===== X POST 2 · 22:00 PKT · Humor =====
+MAIN POST
+2026 software engineering interview:
+⠀
+interviewer: "invert a binary tree"
+me: "watch me make Claude Code invert it while Codex writes the edge-case tests in parallel"
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+put explicit timeouts on every outbound fetch() in server routes.
+⠀
+Node and edge defaults can hang for 30+ seconds when a third-party API stalls, locking up user requests and blowing serverless wall-time limits.
+
+REPLY 1
+Weekly full-stack reliability notes: https://shadabdoai.substack.com

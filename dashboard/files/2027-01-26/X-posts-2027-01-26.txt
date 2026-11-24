@@ -1,0 +1,20 @@
+﻿===== X POST 1 · 19:00 PKT · Harness =====
+MAIN POST
+most people evaluate coding agents on greenfield toy apps ('build me a todo app').
+⠀
+that tests nothing. real agent quality only shows up on a messy 80-file repo with existing conventions, auth rules, and strict types.
+
+
+===== X POST 2 · 22:00 PKT · Humor =====
+MAIN POST
+my laptop fan spinning up at 2 AM is basically a tiny jet engine powered by unindexed SQL queries and bad decisions.
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+connection pooling gotcha when pairing Cloudflare Workers with Postgres:
+⠀
+serverless isolates open short-lived connections fast. route through Supavisor / Hyperdrive (transaction pooling) or watch your DB hit max_connections under a tiny spike.
+
+REPLY 1
+Real full-stack edge notes every week: https://shadabdoai.substack.com

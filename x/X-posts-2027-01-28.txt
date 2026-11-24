@@ -5,7 +5,7 @@ if your web app loads 4 independent queries sequentially with 4 awaits, you just
 fire independent reads with Promise.all and push non-blocking UI into streamed boundaries.
 
 
-===== X POST 2 · 21:00 PKT · Humor =====
+===== X POST 2 · 22:00 PKT · Humor =====
 MAIN POST
 AI influencers: "coding is dead, nobody needs to understand software anymore"
 ⠀
@@ -20,4 +20,3 @@ an agent with no ceiling and a flaky external tool will cheerfully loop 90 times
 
 REPLY 1
 Practical agent guardrails every week: https://shadabdoai.substack.com
-

@@ -1,0 +1,20 @@
+﻿===== X POST 1 · 19:00 PKT · Architecture =====
+MAIN POST
+never assume third-party webhooks arrive in exact order.
+⠀
+a 'subscription.updated' event can hit your server 200ms before 'subscription.created'. compare timestamps or fetch canonical state on conflict.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+the gap between 'working demo recorded for X' and 'survives 12 real users clicking random buttons' is roughly 400 edge cases and 2 weekends.
+
+
+===== X POST 3 · 23:00 PKT · Harness =====
+MAIN POST
+when directing coding agents on CSS or layout fixes, explicitly say 'do not add !important or magic negative margins.'
+⠀
+otherwise agents patch over broken flex layouts with duct tape that explodes on mobile.
+
+REPLY 1
+Weekly coding agent craft: https://shadabdoai.substack.com

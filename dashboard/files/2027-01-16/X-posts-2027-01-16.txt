@@ -1,0 +1,25 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+why 40-turn debugging chats get progressively worse (context poisoning):
+⠀
+every failed patch stays in history, so the model keeps anchoring to broken assumptions instead of starting from first principles.
+
+REPLY 1
+fix: after 2 failed attempts, ask the agent for a 10-line summary of what was tested and ruled out, kill the thread, and paste only that summary + exact error into a fresh session.
+
+
+===== X POST 2 · 22:00 PKT · Humor =====
+MAIN POST
+me: "just change the button padding by 4px"
+⠀
+coding agent: "I took the liberty of migrating your entire auth flow to a custom event bus and upgrading 14 dependencies."
+
+
+===== X POST 3 · 23:00 PKT · Economics =====
+MAIN POST
+after auditing 224+ AI tool pricing pages for GoPickStack:
+⠀
+whenever a SaaS hides usage behind made-up 'credits', it usually means their underlying model margins are unpredictable and they want room to shrink your quota quietly.
+
+REPLY 1
+Honest AI tool teardowns and build notes: https://shadabdoai.substack.com

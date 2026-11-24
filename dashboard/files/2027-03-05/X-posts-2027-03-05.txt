@@ -1,0 +1,20 @@
+﻿===== X POST 1 · 19:00 PKT · Architecture =====
+MAIN POST
+returning clean 4xx vs 5xx status codes matters 10x more once AI agents call your APIs.
+⠀
+return 500 on a bad user input and automated retry loops will hammer your server; return 400/422 with a clear message and smart clients stop immediately.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+AI coding in 2026: spending 35 minutes writing a very polite prompt to avoid writing 12 lines of JavaScript that would have taken 90 seconds.
+
+
+===== X POST 3 · 23:00 PKT · Takes =====
+MAIN POST
+the biggest lie sold to non-technical founders right now: 'just vibe code your MVP and skip understanding data modeling.'
+⠀
+bad UI takes 1 hour to fix. a broken database structure haunts every feature for a year.
+
+REPLY 1
+Real full-stack AI notes weekly: https://shadabdoai.substack.com

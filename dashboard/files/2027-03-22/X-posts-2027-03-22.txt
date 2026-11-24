@@ -1,0 +1,20 @@
+﻿===== X POST 1 · 19:00 PKT · Harness =====
+MAIN POST
+give coding agents explicit negative constraints on scope: 'only modify files inside src/routes/billing/; if another file needs changes, stop and ask first.'
+⠀
+that one boundary stops 90% of sprawling unwanted refactors.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+spent 4 hours optimizing a database query from 18ms down to 4ms for an app currently serving 3 daily active users (2 of them are my own browsers).
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+when rendering dynamic charts, scorecards, or social graphics in code instead of AI image generators:
+⠀
+HTML + CSS -> headless render or SVG -> PNG gives razor-sharp exact numbers, real logos, and 0 garbled letters every single time.
+
+REPLY 1
+More real visual & code systems weekly: https://shadabdoai.substack.com
