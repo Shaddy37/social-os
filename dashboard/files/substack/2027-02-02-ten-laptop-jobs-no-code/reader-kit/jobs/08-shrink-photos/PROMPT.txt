@@ -1,0 +1,8 @@
+JOB 08: SHRINK PHONE PHOTOS FOR EMAIL OR A WEBSITE (AND REMOVE YOUR LOCATION)
+Time: 1 minute for 100 photos. Converts iPhone HEIC to JPG, removes GPS location, keeps originals.
+
+---------- PRACTICE FIRST ----------
+Read CLAUDE.md and follow it. practice/08-big-photos has 12 full-size phone photos, some HEIC. Make small copies in output/08-small-photos: every photo as a .jpg with the same name, longest side 1600 pixels (keep the shape, never stretch), under 500 KB each, upright (apply the rotation for real), and with GPS location removed. Do not touch the originals. If you need a free tool for HEIC (Pillow with pillow-heif, or ImageMagick), ask me first. When done, run: python3 jobs/08-shrink-photos/check.py practice/08-big-photos output/08-small-photos --practice and fix anything that fails.
+
+---------- YOUR REAL PHOTOS ----------
+Read CLAUDE.md and follow it. My photos are in [folder path]. I need them for [email / my website / a marketplace listing / a printed album]. Make small copies in a new folder next to it called "[folder name]-small": .jpg, same names, longest side [1600] pixels, under [500] KB each, upright, GPS location removed, originals untouched. When done, run: python3 jobs/08-shrink-photos/check.py "[photo folder]" "[small folder]" --max-edge [1600] --max-kb [500] and fix anything that fails.

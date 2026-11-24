@@ -1,0 +1,486 @@
+{
+ "01": {
+  "DSC0900.jpg": "2025:11:12 10:01:47",
+  "IMG_4001.JPG": "2025:11:28 13:44:59",
+  "IMG_4002.JPG": "2026:01:08 13:49:41",
+  "DSC0903.jpg": "2025:04:16 18:14:00",
+  "IMG_4004.JPG": "2026:01:25 16:18:27",
+  "IMG_4005.JPG": "2025:05:14 11:28:53",
+  "DSC0906.jpg": "2025:11:26 10:22:49",
+  "IMG_4007.JPG": "2025:03:30 12:00:00",
+  "IMG_4008.JPG": "2025:03:30 12:00:00",
+  "DSC0909.jpg": "2025:01:20 12:53:26",
+  "IMG_4010.JPG": "2025:11:18 09:48:01",
+  "IMG_4011.JPG": "2025:12:29 18:17:20",
+  "DSC0912.jpg": "2025:08:24 13:46:37",
+  "IMG_4013.JPG": "2025:09:28 10:10:00",
+  "IMG_4014.JPG": "2025:10:15 15:40:52",
+  "DSC0915.jpg": "2025:07:20 16:30:15",
+  "IMG_4016.JPG": "2025:03:09 10:30:50",
+  "IMG_4017.JPG": "2025:06:14 18:19:40",
+  "DSC0918.jpg": "2025:01:27 11:48:14",
+  "IMG_4019.JPG": "2025:06:23 10:43:23",
+  "IMG_4020.JPG": "2025:01:04 09:30:54",
+  "DSC0921.jpg": "2025:11:25 21:27:55",
+  "IMG_4022.JPG": "2025:07:25 16:38:28",
+  "IMG_4023.JPG": "2025:01:29 15:55:19",
+  "DSC0924.jpg": "2025:10:08 19:12:20",
+  "IMG_4025.JPG": "2025:04:14 11:09:04",
+  "IMG_4026.JPG": "2025:08:07 14:59:01",
+  "DSC0927.jpg": "2024:12:30 15:55:30",
+  "IMG_4028.JPG": "2025:07:25 10:27:38",
+  "IMG_4029.JPG": "2025:08:28 12:07:08",
+  "Screenshot 2025-03-02 at 10.14.33.png": null,
+  "WhatsApp Image 2025-06-11 at 21.40.02.jpeg": null,
+  "beach edited (1).jpg": null
+ },
+ "02": {
+  "dupe_groups": [
+   [
+    "invoice_march (1).pdf",
+    "invoice_march.pdf"
+   ],
+   [
+    "setup-tool-v2.3 (2).dmg",
+    "setup-tool-v2.3.dmg"
+   ],
+   [
+    "holiday copy.jpg",
+    "holiday.jpg"
+   ],
+   [
+    "budget 2026 (1).xlsx",
+    "budget 2026.xlsx"
+   ]
+  ],
+  "not_dupes": [
+   "Tax-Return-2025-FINAL.pdf",
+   "Tax-Return-2025-FINAL-final.pdf"
+  ]
+ },
+ "03": {
+  "people": [
+   {
+    "first_name": "Ana",
+    "last_name": "Souza",
+    "email": "ana.souza@example.com",
+    "phone": "+5511987654321",
+    "country": "BR",
+    "signup_date": "2025-03-09"
+   },
+   {
+    "first_name": "Liam",
+    "last_name": "O'Brien",
+    "email": "liam.obrien@example.com",
+    "phone": "+353871234567",
+    "country": "IE",
+    "signup_date": "2024-12-18"
+   },
+   {
+    "first_name": "Mei",
+    "last_name": "Chen",
+    "email": "mei.chen@example.com",
+    "phone": "+6591234567",
+    "country": "SG",
+    "signup_date": "2024-03-06"
+   },
+   {
+    "first_name": "Jonas",
+    "last_name": "Müller",
+    "email": "jonas.muller@example.com",
+    "phone": "+4915112345678",
+    "country": "DE",
+    "signup_date": "2025-07-08"
+   },
+   {
+    "first_name": "Fatima",
+    "last_name": "Zahra",
+    "email": "fatima.zahra@example.com",
+    "phone": "+212612345678",
+    "country": "MA",
+    "signup_date": "2024-03-02"
+   },
+   {
+    "first_name": "Kenji",
+    "last_name": "Watanabe",
+    "email": "kenji.watanabe@example.com",
+    "phone": "+819012345678",
+    "country": "JP",
+    "signup_date": "2024-03-11"
+   },
+   {
+    "first_name": "Sofia",
+    "last_name": "García",
+    "email": "sofia.garcia@example.com",
+    "phone": "+34612345678",
+    "country": "ES",
+    "signup_date": "2025-04-28"
+   },
+   {
+    "first_name": "Noah",
+    "last_name": "Smith",
+    "email": "noah.smith@example.com",
+    "phone": "+14155550123",
+    "country": "US",
+    "signup_date": "2024-02-02"
+   },
+   {
+    "first_name": "Amara",
+    "last_name": "Okafor",
+    "email": "amara.okafor@example.com",
+    "phone": "+2348031234567",
+    "country": "NG",
+    "signup_date": "2024-10-20"
+   },
+   {
+    "first_name": "Lucas",
+    "last_name": "Martin",
+    "email": "lucas.martin@example.com",
+    "phone": "+33612345678",
+    "country": "FR",
+    "signup_date": "2025-02-22"
+   },
+   {
+    "first_name": "Priya",
+    "last_name": "Nair",
+    "email": "priya.nair@example.com",
+    "phone": "+919812345678",
+    "country": "IN",
+    "signup_date": "2024-07-03"
+   },
+   {
+    "first_name": "Ethan",
+    "last_name": "Brown",
+    "email": "ethan.brown@example.com",
+    "phone": "+14165550199",
+    "country": "CA",
+    "signup_date": "2024-05-18"
+   },
+   {
+    "first_name": "Chloe",
+    "last_name": "Wilson",
+    "email": "chloe.wilson@example.com",
+    "phone": "+61412345678",
+    "country": "AU",
+    "signup_date": "2025-03-06"
+   },
+   {
+    "first_name": "Mateo",
+    "last_name": "Rossi",
+    "email": "mateo.rossi@example.com",
+    "phone": "+393471234567",
+    "country": "IT",
+    "signup_date": "2025-01-18"
+   },
+   {
+    "first_name": "Ingrid",
+    "last_name": "Larsen",
+    "email": "ingrid.larsen@example.com",
+    "phone": "+4791234567",
+    "country": "NO",
+    "signup_date": "2025-01-26"
+   },
+   {
+    "first_name": "Omar",
+    "last_name": "Haddad",
+    "email": "omar.haddad@example.com",
+    "phone": "+971501234567",
+    "country": "AE",
+    "signup_date": "2025-04-04"
+   },
+   {
+    "first_name": "Hana",
+    "last_name": "Kim",
+    "email": "hana.kim@example.com",
+    "phone": "+821012345678",
+    "country": "KR",
+    "signup_date": "2025-01-21"
+   },
+   {
+    "first_name": "Diego",
+    "last_name": "López",
+    "email": "diego.lopez@example.com",
+    "phone": "+5215512345678",
+    "country": "MX",
+    "signup_date": "2025-01-19"
+   },
+   {
+    "first_name": "Emma",
+    "last_name": "Jansen",
+    "email": "emma.jansen@example.com",
+    "phone": "+31612345678",
+    "country": "NL",
+    "signup_date": "2024-03-23"
+   },
+   {
+    "first_name": "Ravi",
+    "last_name": "Patel",
+    "email": "ravi.patel@example.com",
+    "phone": "+447700900123",
+    "country": "GB",
+    "signup_date": "2025-07-06"
+   },
+   {
+    "first_name": "Zoë",
+    "last_name": "Dubois",
+    "email": "zoe.dubois@example.com",
+    "phone": "+32470123456",
+    "country": "BE",
+    "signup_date": "2024-05-16"
+   },
+   {
+    "first_name": "Tariq",
+    "last_name": "Aziz",
+    "email": "tariq.aziz@example.com",
+    "phone": "+201001234567",
+    "country": "EG",
+    "signup_date": "2024-12-22"
+   },
+   {
+    "first_name": "Lena",
+    "last_name": "Novak",
+    "email": "lena.novak@example.com",
+    "phone": "+420601234567",
+    "country": "CZ",
+    "signup_date": "2024-05-01"
+   },
+   {
+    "first_name": "Ola",
+    "last_name": "Nowak",
+    "email": "ola.nowak@example.com",
+    "phone": "+48601234567",
+    "country": "PL",
+    "signup_date": "2024-07-01"
+   },
+   {
+    "first_name": "Sven",
+    "last_name": "Berg",
+    "email": "sven.berg@example.com",
+    "phone": "+46701234567",
+    "country": "SE",
+    "signup_date": "2025-07-04"
+   },
+   {
+    "first_name": "Aisha",
+    "last_name": "Bello",
+    "email": "aisha.bello@example.com",
+    "phone": "+233241234567",
+    "country": "GH",
+    "signup_date": "2025-02-06"
+   },
+   {
+    "first_name": "Tom",
+    "last_name": "Becker",
+    "email": "tom.becker@example.com",
+    "phone": "+436641234567",
+    "country": "AT",
+    "signup_date": "2025-06-25"
+   },
+   {
+    "first_name": "Yara",
+    "last_name": "Costa",
+    "email": "yara.costa@example.com",
+    "phone": "+351912345678",
+    "country": "PT",
+    "signup_date": "2024-05-10"
+   },
+   {
+    "first_name": "Ivan",
+    "last_name": "Petrov",
+    "email": "ivan.petrov@example.com",
+    "phone": "+359881234567",
+    "country": "BG",
+    "signup_date": "2024-08-16"
+   },
+   {
+    "first_name": "Nina",
+    "last_name": "Keller",
+    "email": "nina.keller@example.com",
+    "phone": "+41791234567",
+    "country": "CH",
+    "signup_date": "2024-01-04"
+   },
+   {
+    "first_name": "Arjun",
+    "last_name": "Rao",
+    "email": "arjun.rao@example.com",
+    "phone": "+919876501234",
+    "country": "IN",
+    "signup_date": "2024-01-24"
+   },
+   {
+    "first_name": "Grace",
+    "last_name": "Lee",
+    "email": "grace.lee@example.com",
+    "phone": "+12125550147",
+    "country": "US",
+    "signup_date": "2024-11-01"
+   },
+   {
+    "first_name": "Pablo",
+    "last_name": "Ruiz",
+    "email": "pablo.ruiz@example.com",
+    "phone": "+5491123456789",
+    "country": "AR",
+    "signup_date": "2025-04-19"
+   },
+   {
+    "first_name": "Elif",
+    "last_name": "Yılmaz",
+    "email": "elif.yilmaz@example.com",
+    "phone": "+905321234567",
+    "country": "TR",
+    "signup_date": "2025-07-11"
+   },
+   {
+    "first_name": "Kofi",
+    "last_name": "Mensah",
+    "email": "kofi.mensah@example.com",
+    "phone": "+233201234567",
+    "country": "GH",
+    "signup_date": "2025-03-10"
+   },
+   {
+    "first_name": "Maya",
+    "last_name": "Cohen",
+    "email": "maya.cohen@example.com",
+    "phone": "+972521234567",
+    "country": "IL",
+    "signup_date": "2025-06-28"
+   },
+   {
+    "first_name": "Leo",
+    "last_name": "Fischer",
+    "email": "leo.fischer@example.com",
+    "phone": "+4917612345678",
+    "country": "DE",
+    "signup_date": "2025-01-23"
+   }
+  ],
+  "raw_rows": 46
+ },
+ "04": {
+  "per_file": {
+   "bank-a-current-account.csv": [
+    28,
+    4708.95
+   ],
+   "card-b-credit-card.csv": [
+    22,
+    10787.77
+   ],
+   "bank-c-girokonto.csv": [
+    18,
+    364.82
+   ]
+  },
+  "total_rows": 68
+ },
+ "05": [
+  {
+   "file": "scan_0012.pdf",
+   "vendor": "Northwind Design Studio",
+   "invoice_number": "NW-2026-0142",
+   "invoice_date": "2026-10-03",
+   "currency": "GBP",
+   "total": 1840.0
+  },
+  {
+   "file": "invoice.pdf",
+   "vendor": "Kaito Translation KK",
+   "invoice_number": "INV/88213",
+   "invoice_date": "2026-10-11",
+   "currency": "USD",
+   "total": 625.5
+  },
+  {
+   "file": "Rechnung_55190.pdf",
+   "vendor": "Brightline Cloud GmbH",
+   "invoice_number": "BL-55190",
+   "invoice_date": "2026-10-15",
+   "currency": "EUR",
+   "total": 249.0
+  },
+  {
+   "file": "Oct invoice FINAL.pdf",
+   "vendor": "Maple & Pine Bookkeeping",
+   "invoice_number": "2026-117",
+   "invoice_date": "2026-10-21",
+   "currency": "USD",
+   "total": 1200.0
+  },
+  {
+   "file": "SL0931.pdf",
+   "vendor": "Studio Lumen Photography",
+   "invoice_number": "SL0931",
+   "invoice_date": "2026-11-02",
+   "currency": "EUR",
+   "total": 980.4
+  },
+  {
+   "file": "download (3).pdf",
+   "vendor": "Harbour Print Co.",
+   "invoice_number": "HP-7781-B",
+   "invoice_date": "2026-11-09",
+   "currency": "GBP",
+   "total": 312.75
+  }
+ ],
+ "06": {
+  "city-library-annual-report-2025.pdf": 3,
+  "remote-work-survey-2026.pdf": 3,
+  "coffee-shop-feasibility-study.pdf": 3
+ },
+ "07": {
+  "owners": {
+   "Tom Becker": 2,
+   "Mei Chen": 2,
+   "Lucas Martin": 1,
+   "Priya Nair": 2
+  },
+  "actions_min": 7,
+  "decisions": [
+   "December 8",
+   "three plans"
+  ],
+  "not_decided": "part-time support"
+ },
+ "08": {
+  "count": 12,
+  "max_edge": 1600,
+  "max_kb": 500
+ },
+ "09": {
+  "names": [
+   "José Álvarez",
+   "Zoë Dubois",
+   "Nguyễn Thị Lan",
+   "Søren Kierkegaard",
+   "Aisha Bello",
+   "Liam O'Brien",
+   "Mei Chen",
+   "Ola Nowak",
+   "Elif Yılmaz",
+   "Dmitri Ivanov",
+   "Fatima Zahra",
+   "Kenji Watanabe"
+  ]
+ },
+ "10": {
+  "name": "Amara Okafor",
+  "email": "amara.okafor@example.com",
+  "sections": [
+   "About",
+   "Experience",
+   "Skills",
+   "Education",
+   "Languages"
+  ],
+  "facts": [
+   "Kudi Pay",
+   "41,000",
+   "Shoplane",
+   "University of Lagos"
+  ]
+ }
+}

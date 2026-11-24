@@ -1,6 +1,6 @@
 # Every Substack issue (Shadab Do AI)
 
-21 complete issues, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
+22 complete issues, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
 Each folder has: 02-ARTICLE-TO-PASTE.html (open in Chrome, copy all, paste into Substack), 01 reading copy, 03 plain text,
 04 title + subtitle + SEO, IMAGE-PLACEMENT, START-HERE, images/, and reader-kit/ (the free download).
 
@@ -79,6 +79,10 @@ Security researchers beat five skill scanners in 2026, most in under an hour. He
 ## 2027-01-31 · I Stopped Paying for After Effects: How to Render 60fps Product Launch Videos From One HTML File
 Skip $5K motion agencies and blurry AI video morphing. Use a deterministic window.seek(t) HTML stage, Playwright, and FFmpeg to export razor-sharp 16:9 and 9:16 launch videos in 15 minutes.
 1,313 words · reader kit 4 files · `dashboard/files/substack/2027-01-31-html-60fps-launch-films/` · board card `substack-2027-01-31-html-60fps-launch-films`
+
+## 2027-02-02 · 10 Jobs Claude Can Do on Your Laptop Tonight Without You Writing Code (The Exact Words to Type, Plus a Checker That Proves It Worked)
+Rename 400 photos by the date they were taken. Merge three banks' statements into one budget that adds up to the cent. Pull the real totals out of 50 invoices. Every job comes with practice files, a copy-paste prompt, and a strict checker I tried to fool 16 times.
+5,558 words · reader kit 106 files · `dashboard/files/substack/2027-02-02-ten-laptop-jobs-no-code/` · board card `substack-2027-02-02-ten-laptop-jobs-no-code`
 
 ## 2027-02-07 · If I Had $0 Tomorrow, Here Is the Exact Free AI Builder Stack I Would Ship Production Apps With
 Stop burning $250/month on cloud bills before user #1 pays you. Every verified free tier (Cloudflare Workers, Supabase, Resend, PostHog, OpenCode), the hidden caps that bite founders, and a local stack-check CLI.

@@ -1,0 +1,8 @@
+JOB 06: SUMMARISE A STACK OF PDFs, WITH QUOTES YOU CAN CHECK
+Time: 2 to 10 minutes depending on the pile. Every quote is checked against the exact page it cites, so nothing is made up.
+
+---------- PRACTICE FIRST ----------
+Read CLAUDE.md and follow it. Read every PDF in practice/06-pdf-stack. Write output/06-summary/summary.md with: a 5-line overview at the top; one section per document with its 3 to 5 most important points; and a final section called "Where they agree and disagree". Every point must include a word-for-word quote from the document in this exact format: "exact words from the PDF" (file-name.pdf, p. 3) using the real page number. Never put anything inside quote marks that is not copied exactly. When done, run: python3 jobs/06-pdf-stack-summary/check.py practice/06-pdf-stack output/06-summary/summary.md --practice and fix anything that fails.
+
+---------- YOUR REAL PDFs ----------
+Read CLAUDE.md and follow it. My PDFs are in [folder path]. I need this summary for [what for: a decision, a meeting, a client, studying]. Write [folder]/summary.md with: a 5-line overview; one section per document with the points that matter for what I need; a section called "Where they agree and disagree"; and a section called "What I should decide or ask next". Every point needs a word-for-word quote in this format: "exact words" (file-name.pdf, p. 3) with the real page number. If a PDF is a scan with no text, tell me instead of guessing. When done, run: python3 jobs/06-pdf-stack-summary/check.py "[PDF folder]" "[the new summary.md]" and fix anything that fails.

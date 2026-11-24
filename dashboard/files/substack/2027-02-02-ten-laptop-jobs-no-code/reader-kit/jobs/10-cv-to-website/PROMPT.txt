@@ -1,0 +1,8 @@
+JOB 10: TURN YOUR CV INTO A ONE-PAGE PERSONAL WEBSITE
+Time: 5 minutes. One file, works offline, looks good on a phone, nothing invented.
+
+---------- PRACTICE FIRST ----------
+Read CLAUDE.md and follow it. Read practice/10-cv-website/cv.txt. Build a one-page personal website in output/10-website/index.html for this person: clean, calm, easy to read on a phone and a laptop, with sections for About, Experience, Skills, Education and Languages, and the email as a clickable link. Everything in one file: no fonts, scripts or images loaded from other websites (use system fonts). Use only facts and numbers from the CV, copied exactly, nothing invented or rounded. Set the language and a page title with the person's name. When done, open it in my browser, then run: python3 jobs/10-cv-to-website/check.py practice/10-cv-website/cv.txt output/10-website --practice and fix anything that fails.
+
+---------- YOUR REAL CV ----------
+Read CLAUDE.md and follow it. My CV is [path to your CV; if it is a PDF or Word file, first save a plain-text copy called cv.txt next to it]. Build a one-page personal website in a new folder next to it called "website", file index.html, following the same rules (phone-friendly, one file, nothing loaded from other sites, only facts and numbers from my CV copied exactly). Style: [calm and minimal / bold / like this site I like: link]. Add a short "What I am looking for" line: [write it here]. When done, open it in my browser, run: python3 jobs/10-cv-to-website/check.py "[cv.txt]" "[the website folder]" and fix anything that fails. Then tell me in 3 steps how to publish it free (Netlify Drop or GitHub Pages) but do not publish anything yourself.

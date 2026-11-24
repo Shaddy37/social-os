@@ -1,0 +1,8 @@
+JOB 07: TURN A MEETING TRANSCRIPT INTO DECISIONS AND A TO-DO LIST
+Time: 1 minute. Use the transcript from Zoom, Google Meet, Teams, Otter or your phone's recorder (save it as a .txt file).
+
+---------- PRACTICE FIRST ----------
+Read CLAUDE.md and follow it. Read practice/07-meeting/product-sync-2026-11-03.txt. Write output/07-meeting/meeting-notes.md with exactly three sections: "## Decisions", "## Action items" and "## Open questions". A decision is only something the group clearly agreed; each decision includes the exact quote where it was decided, in quote marks. Each action item is one line in exactly this format: - [ ] Full Name: what they will do (due: when) | "the exact words where they agreed to it". Only people who were in the meeting can own an action. Anything someone suggested but nobody agreed, goes under Open questions, not Decisions. When done, run: python3 jobs/07-meeting-to-actions/check.py practice/07-meeting/product-sync-2026-11-03.txt output/07-meeting/meeting-notes.md --practice and fix anything that fails.
+
+---------- YOUR REAL MEETING ----------
+Read CLAUDE.md and follow it. My transcript is [path to the .txt file]. Write meeting-notes.md next to it with exactly three sections: "## Decisions", "## Action items" and "## Open questions", following the same rules (exact quotes, the - [ ] Full Name: task (due: when) | "quote" format, only real attendees as owners, suggestions without agreement go to Open questions). Then write follow-up-email.txt: a short, friendly email I can send to everyone with the decisions and each person's actions. When done, run: python3 jobs/07-meeting-to-actions/check.py "[transcript]" "[the new meeting-notes.md]" and fix anything that fails.

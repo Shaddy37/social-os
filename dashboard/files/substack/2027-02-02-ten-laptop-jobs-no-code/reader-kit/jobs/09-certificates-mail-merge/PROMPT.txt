@@ -1,0 +1,8 @@
+JOB 09: MAKE A PERSONALISED PDF FOR EVERY ROW OF A SPREADSHEET (CERTIFICATES, LETTERS, INVITES)
+Time: 3 minutes for 200 people. Names with accents and non-Latin letters come out right.
+
+---------- PRACTICE FIRST ----------
+Read CLAUDE.md and follow it. practice/09-certificates/attendees.csv lists 12 people who finished a course, including names like José Álvarez, Nguyễn Thị Lan and Elif Yılmaz. Make one certificate PDF per person in output/09-certificates, named exactly "Certificate - Full Name.pdf". Each one page, landscape, clean and simple: the words "Certificate of completion", the person's full name large, the course, and the completion date. Use a font that includes every accented letter (for example Noto Sans or DejaVu Sans) and check the tricky names yourself. Show me the first one before making the rest. When done, run: python3 jobs/09-certificates-mail-merge/check.py practice/09-certificates/attendees.csv output/09-certificates --practice and fix anything that fails.
+
+---------- YOUR REAL LIST ----------
+Read CLAUDE.md and follow it. My spreadsheet is [path to CSV or Excel] and I need [certificates / thank-you letters / event invitations / name badges]. Make one PDF per row in a new folder next to it, named "[Certificate] - Full Name.pdf". Use every column from the row in the document. Design: [describe it, or "simple and elegant, my brand colour is #6D28D9", or "match this example: path to an image or PDF"]. Use a font with all accented letters and check the hardest names. Show me the first one and wait for my OK before making the rest. When done, run: python3 jobs/09-certificates-mail-merge/check.py "[spreadsheet as CSV]" "[the new folder]" and fix anything that fails. (If my file is Excel, save a CSV copy for the check.)
