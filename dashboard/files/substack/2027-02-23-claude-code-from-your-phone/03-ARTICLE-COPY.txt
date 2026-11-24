@@ -13,7 +13,7 @@ This issue gets you the first without the second. First the four ways that actua
 - phone-start for macOS, Linux and WSL, and a PowerShell version for Windows: one command that starts Remote Control with a worktree per session, the safe settings, a readable name, and the machine kept awake.
 - phone-safe.json: sandbox on, secrets and SSH keys unreadable, no force pushes, no pushes to main, no rm -rf, every other push asks.
 - The phone-mode skill and a short list of messages that work well from a phone.
-- 14 tests, run against a fake claude so the kit can be checked without starting anything.
+- 16 tests, run against a fake claude so the kit can be checked without starting anything.
 
 Every week I publish one complete build you can hand to Claude: the files, the prompts and the checks. Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
 
@@ -231,7 +231,7 @@ Everything the phone session did is on its own worktree branch. Before any of it
 
 ## What I did and did not test
 
-I tested the kit itself: 14 checks against a fake claude on the command line, covering a missing Claude Code, an old version, a gateway variable, the default endpoint, disabled traffic, Bedrock, a variable hiding in a settings.json env block, a non-git folder, uncommitted work, the exact arguments passed to claude remote-control, the plan and no-settings switches, refusing to start when the check fails, the dry run, the safe settings and the skill's format. The keep-awake step was tested on Linux only, where it correctly backs off when systemd is not reachable.
+I tested the kit itself: 16 checks against a fake claude on the command line, covering a missing Claude Code, an old version, a gateway variable, the default endpoint, disabled traffic, Bedrock, a variable hiding in a settings.json env block, a non-git folder, uncommitted work, the exact arguments passed to claude remote-control, the plan and no-settings switches, refusing to start when the check fails, the dry run, the safe settings and the skill's format. The keep-awake step was tested on Linux only, where it correctly backs off when systemd is not reachable.
 
 What I could not test here is a live connection to a phone, because that needs your account and your phone. The first message in the kit's "before you leave" prompt is a 30-second live test. Do it once at your desk before you trust it on the train.
 

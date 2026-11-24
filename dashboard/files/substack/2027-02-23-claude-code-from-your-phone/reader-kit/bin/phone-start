@@ -17,7 +17,7 @@ if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then ARGS+=(--spawn work
 [ -n "$SETTINGS" ] && ARGS+=(--settings "$SETTINGS")
 WRAP=()
 if [ "$(uname)" = "Darwin" ] && command -v caffeinate >/dev/null; then WRAP=(caffeinate -i)
-elif command -v systemd-inhibit >/dev/null 2>&1 && timeout 3 systemd-inhibit --no-ask-password --what=idle --why=test true </dev/null >/dev/null 2>&1; then WRAP=(systemd-inhibit --no-ask-password --what=sleep:idle --why="Claude Code Remote Control")
+elif [ -z "${PHONE_KIT_NO_INHIBIT:-}" ] && command -v systemd-inhibit >/dev/null 2>&1 && timeout 3 systemd-inhibit --no-ask-password --what=sleep:idle --why=test true </dev/null >/dev/null 2>&1; then WRAP=(systemd-inhibit --no-ask-password --what=sleep:idle --why="Claude Code Remote Control")
 else echo "Note: could not keep this machine awake automatically. Turn off auto-suspend while you are away."
 fi
 echo; echo "Starting: ${WRAP[*]:-} claude ${ARGS[*]}"

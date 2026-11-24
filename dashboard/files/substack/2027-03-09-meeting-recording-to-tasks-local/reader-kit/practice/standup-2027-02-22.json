@@ -1,0 +1,20 @@
+{"source": "practice/standup-2027-02-22.m4a", "backend": "faster-whisper", "model": "small", "meeting_date": "2027-02-22", "segments": [
+{"start": 2.1, "end": 6.4, "text": "Okay, let's start. Quick one today, we have the launch review at eleven."},
+{"start": 6.8, "end": 12.9, "text": "First thing, the launch date. Marketing can't be ready for the twenty fourth."},
+{"start": 13.2, "end": 19.0, "text": "So are we agreed? The launch moves to March 3rd."},
+{"start": 19.3, "end": 21.2, "text": "Agreed. March 3rd it is."},
+{"start": 21.8, "end": 27.5, "text": "Good. Marco, the checkout bug on Safari is still open, is that yours?"},
+{"start": 27.9, "end": 33.6, "text": "Yes, that's mine. I'll have it fixed by Wednesday, the fix is small."},
+{"start": 34.0, "end": 40.2, "text": "Priya, can you send the new pricing sheet to Tom by Thursday? He needs it for the partner call."},
+{"start": 40.5, "end": 42.9, "text": "Sure, Thursday works."},
+{"start": 43.5, "end": 50.8, "text": "Maybe we should also redo the onboarding emails before launch. Let's think about it and decide next week."},
+{"start": 51.2, "end": 57.0, "text": "Honestly, if this slips again I'm moving to a farm and raising goats."},
+{"start": 57.3, "end": 59.1, "text": "Ha, you'd last two days."},
+{"start": 60.0, "end": 66.4, "text": "Someone should update the status page so customers see the new date."},
+{"start": 66.9, "end": 73.5, "text": "We also decided to keep the free plan. No changes to free for this launch."},
+{"start": 74.0, "end": 80.2, "text": "Lena, can you write the release notes? First draft by Friday is fine."},
+{"start": 80.6, "end": 83.0, "text": "Yep, I can do that."},
+{"start": 83.6, "end": 90.1, "text": "One open thing: do we need legal to review the new terms, or is that only for paid plans?"},
+{"start": 90.5, "end": 95.7, "text": "Not sure. I'll ask around but nobody owns that yet."},
+{"start": 96.2, "end": 101.0, "text": "Okay, that's it. Thanks everyone."}
+]}

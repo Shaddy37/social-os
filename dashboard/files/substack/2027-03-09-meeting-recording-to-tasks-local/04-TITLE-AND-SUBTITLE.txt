@@ -1,0 +1,19 @@
+﻿TITLE:
+Turn a Meeting Recording Into Tasks Without Uploading the Audio: Local Whisper, One Strict Prompt, and a Checker That Catches Invented Tasks
+
+SUBTITLE:
+AI meeting notes have one bad habit: they write down tasks nobody agreed to. Here is a free kit that transcribes on your own machine, makes every task point at the second it was said, and fails any line it cannot trace back to the recording.
+
+ALTERNATE TITLES:
+- Your AI notetaker invents tasks. Here is the free local setup where every task has to prove it was said.
+- Meeting to task list in 5 commands, audio never leaves your laptop, every task cites its timestamp.
+- I tried to sneak a goat farm into the action items. The checker caught it.
+
+SEO TITLE:
+Meeting Recording to Tasks Locally: Whisper Transcription, Claude Prompt and a Task Checker (Free Kit)
+
+SEO DESCRIPTION:
+Transcribe meetings locally with faster-whisper or whisper.cpp, extract decisions and action items with one strict prompt, verify every task against a timestamped quote, and export a CSV for ClickUp, Asana, Trello or Notion.
+
+TAGS:
+Whisper, Meeting Notes, Claude, Productivity, Local AI

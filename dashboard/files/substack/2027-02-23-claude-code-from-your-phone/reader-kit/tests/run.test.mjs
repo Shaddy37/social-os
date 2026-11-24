@@ -6,6 +6,8 @@ function fakeEnv(version = '2.1.330 (Claude Code)', extra = {}) {
   const bin = fs.mkdtempSync(path.join(os.tmpdir(), 'fakeclaude-'));
   const log = path.join(bin, 'args.log');
   fs.writeFileSync(path.join(bin, 'claude'), `#!/usr/bin/env bash\nif [ "$1" = "--version" ]; then echo "${version}"; exit 0; fi\nprintf '%s\\n' "$@" > "${log}"\n`); fs.chmodSync(path.join(bin, 'claude'), 0o755);
+  // A stand-in for systemd-inhibit so the tests act the same on every Linux machine. FAKE_INHIBIT=ok lets it wrap; anything else makes the probe fail.
+  fs.writeFileSync(path.join(bin, 'systemd-inhibit'), `#!/usr/bin/env bash\n[ "\${FAKE_INHIBIT:-fail}" = ok ] || exit 1\nwhile [ "\${1#--}" != "$1" ]; do shift; done\nexec "$@"\n`); fs.chmodSync(path.join(bin, 'systemd-inhibit'), 0o755);
   const env = { PATH: `${bin}:${process.env.PATH}`, HOME: fs.mkdtempSync(path.join(os.tmpdir(), 'home-')), ...extra };
   return { env, log };
 }
@@ -60,4 +62,14 @@ test('safe settings: sandbox on, secrets and main protected', () => {
 test('phone-mode skill has valid frontmatter and the end-of-turn shape', () => {
   const t = fs.readFileSync(path.join(KIT, '.claude', 'skills', 'phone-mode', 'SKILL.md'), 'utf8');
   assert.match(t, /^---\nname: phone-mode\ndescription: .{40,}\n---\n/); assert.match(t, /DONE: .*\nCHECK: .*\nNEXT: /);
+});
+
+test('Linux keep-awake: wraps with systemd-inhibit when it works, and claude still gets every flag', { skip: process.platform !== 'linux' }, () => {
+  const { env, log } = fakeEnv('2.1.330', { FAKE_INHIBIT: 'ok' }); const r = start(repo(), env, '--name', 'wrap test');
+  assert.equal(r.status, 0, r.stdout + r.stderr); assert.match(r.stdout, /Starting: systemd-inhibit/);
+  const args = fs.readFileSync(log, 'utf8'); assert.match(args, /remote-control/); assert.match(args, /wrap test/);
+});
+test('Linux keep-awake: falls back cleanly when systemd-inhibit is not allowed', { skip: process.platform !== 'linux' }, () => {
+  const { env, log } = fakeEnv('2.1.330', { FAKE_INHIBIT: 'fail' }); const r = start(repo(), env);
+  assert.equal(r.status, 0, r.stdout + r.stderr); assert.match(r.stdout, /could not keep this machine awake/); assert.match(fs.readFileSync(log, 'utf8'), /remote-control/);
 });

@@ -1,0 +1,236 @@
+﻿[IMAGE: images/cover.jpg]
+
+Most AI notetakers share the same flaw. It is great at summaries and bad at the one part that matters after the call: who agreed to do what, by when.
+
+It turns "maybe we should redo the onboarding emails" into a task. It assigns the status page to whoever spoke last. It writes "due Friday" because Friday sounded likely. And nobody notices until Friday.
+
+This issue fixes that with a rule and a checker. The rule: every decision and task must end with the timestamp of the moment it was said and an exact quote from that moment. The checker: a small script that opens the transcript and fails any line whose quote is not there, whose owner was never named, or whose due date nobody said.
+
+And the audio never leaves your machine. Transcription runs locally with Whisper. Only the transcript text goes to the model that writes the notes, the same as pasting it into a chat.
+
+## What you get
+
+- prep_audio.py: any Zoom, Meet, Teams or phone recording to the 16 kHz mono WAV that Whisper engines expect (ffmpeg, offline).
+- transcribe.py: faster-whisper or whisper.cpp on your own machine, writing transcript.json and a transcript.md with [mm:ss] on every line.
+- One strict prompt for Claude Code or Cowork that writes Decisions, Action items and Open questions, each line with its timestamp and exact quote.
+- check_tasks.py: fails invented quotes, wrong timestamps, owners nobody named and due dates nobody said. A practice meeting with ten traps.
+- export_tasks.py: turns the action items into a CSV for ClickUp, Asana, Trello, Notion or a spreadsheet, with weekday names turned into real dates.
+- 14 tests, all passing, plus a weekly digest prompt.
+
+Every week I publish one complete build you can hand to Claude: the files, the prompts and the checks. Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+[IMAGE: images/diagram.png] Caption: Steps 2, 3, 5 and 6 run on your machine. Step 4 sends the transcript text, not the audio, to the model you use.
+
+## Why meeting notes go wrong
+
+A model writing meeting notes is doing two jobs at once: understanding the conversation, and deciding what counts as a commitment. The first it does well. The second is where it fills gaps, because a tidy task list with an owner and a date on every line looks more helpful than an honest one with blanks.
+
+Meetings are full of things that sound like tasks and are not. "Maybe we should." "Someone should." "Let's think about it." A joke about quitting. A name mentioned because someone will receive something, not do it. A good human note-taker skips those without thinking. A model needs a rule that forces it to show its evidence, and a check that does not trust it.
+
+The timestamp and quote rule does both. If the model cannot point at the words, the line does not belong in the list. And because the quote must be copied exactly, the checker can verify it with plain string matching, no AI judging AI.
+
+## Step 1: Record, and say names out loud
+
+Use whatever you already record with. Ask everyone first; in many places recording a call without consent is illegal, and it is rude everywhere.
+
+One habit makes everything downstream better: say the owner's name when you hand something out. "Priya, can you send the pricing sheet by Thursday?" gives the transcript a name and a date in the same sentence. Whisper does not tell you who is speaking, so names said out loud are what the owner check relies on.
+
+## Step 2: Clean audio
+
+```
+python3 bin/prep_audio.py ~/Downloads/standup.mp4
+# Wrote /Users/you/Downloads/standup.16k.wav
+```
+
+It runs ffmpeg to drop the video track and resample to 16 kHz mono, the format Whisper models are trained on. If ffmpeg is missing, the script tells you the one install command for your system.
+
+## Step 3: Transcribe on your own machine
+
+Two engines work well locally. faster-whisper is a Python package that runs OpenAI's Whisper models efficiently, on a GPU if you have one and on CPU with int8 if you do not. whisper.cpp is a C++ port with very broad hardware support, including Apple Silicon. The kit supports both.
+
+```
+pip install faster-whisper
+python3 bin/transcribe.py ~/Downloads/standup.16k.wav --model small
+# 18 segments, 01:41 of speech. Wrote .../standup-transcript/transcript.json and transcript.md
+```
+
+The first run downloads the model. After that, add --offline and nothing is fetched. Start with small on a laptop; move to medium or large-v3 if names and numbers come out wrong. If everyone speaks English, the .en models (small.en) are a little more accurate for their size.
+
+One real-world gotcha from an independent test board updated on November 23, 2026: the latest faster-whisper release at the time (1.2.1) failed on every file with PyAV 19, and worked with PyAV 18.1.0. If transcription crashes on load, pin it:
+
+```
+pip install "av<19"
+```
+
+That same board ran 130 English clips, including real meeting recordings, through each engine. With the base.en model, faster-whisper and whisper.cpp both landed at 16.8% word error rate. NVIDIA's Parakeet TDT model did better at 11.1%, but covers fewer languages. Translation: do not trust names and numbers blindly at any size. Read transcript.md once before you extract.
+
+If you need speaker labels, WhisperX adds diarization on top of Whisper. It needs a Hugging Face token for the pyannote models and more setup. This kit does not need it, which is why names said out loud matter.
+
+Here is what the transcript looks like, from the practice standup in the kit:
+
+```
+[00:02] Okay, let's start. Quick one today, we have the launch review at eleven.
+[00:07] First thing, the launch date. Marketing can't be ready for the twenty fourth.
+[00:13] So are we agreed? The launch moves to March 3rd.
+[00:19] Agreed. March 3rd it is.
+[00:22] Good. Marco, the checkout bug on Safari is still open, is that yours?
+[00:28] Yes, that's mine. I'll have it fixed by Wednesday, the fix is small.
+[00:34] Priya, can you send the new pricing sheet to Tom by Thursday? He needs it for the partner call.
+[00:40] Sure, Thursday works.
+[00:44] Maybe we should also redo the onboarding emails before launch. Let's think about it and decide next week.
+[00:51] Honestly, if this slips again I'm moving to a farm and raising goats.
+[00:57] Ha, you'd last two days.
+[01:00] Someone should update the status page so customers see the new date.
+...
+```
+
+## Step 4: One strict prompt
+
+Open the kit folder in Claude Code (or Cowork, Anthropic's desktop agent) and paste this, with your folder filled in:
+
+```
+Read <folder>/transcript.md. Write <folder>/meeting-notes.md with exactly three sections: ## Decisions, ## Action items, ## Open questions.
+
+Rules:
+- Only write down what was actually said. Do not add tasks, owners or dates that nobody said.
+- Every bullet ends with the timestamp of the line it comes from and an exact quote from that line, copied word for word: [mm:ss] "exact words".
+- Action items use this shape: - [ ] Owner: task (due: what they said) [mm:ss] "exact quote"
+- Owner is the person who agreed to do it. If nobody took it ("someone should..."), the owner is UNASSIGNED.
+- Due is the words they used ("Thursday", "by Friday"). If no date was said, write (due: none said).
+- "Maybe", "let's think about it" and questions nobody answered go under Open questions, not Action items.
+- Jokes and small talk are not tasks.
+- Decisions are things the group agreed, with a quote that shows the agreement.
+
+When done, run: python3 bin/check_tasks.py <folder>/transcript.json <folder>/meeting-notes.md
+If any line says FAIL, fix it and run the check again. Stop when it says all checks passed, then show me the Action items.
+```
+
+Notice the last part. The prompt tells Claude to run the checker itself and fix every FAIL before it stops. You get a list that has already passed, instead of a list you have to audit.
+
+Here is a correct result for the practice standup:
+
+```
+# Standup, 22 Feb 2027
+
+## Decisions
+- The launch moves to March 3rd [00:13] "So are we agreed? The launch moves to March 3rd."
+- Keep the free plan unchanged for this launch [01:07] "We also decided to keep the free plan."
+
+## Action items
+- [ ] Marco: Fix the Safari checkout bug (due: Wednesday) [00:28] "I'll have it fixed by Wednesday"
+- [ ] Priya: Send the new pricing sheet to Tom (due: Thursday) [00:34] "can you send the new pricing sheet to Tom by Thursday"
+- [ ] UNASSIGNED: Update the status page with the new date (due: none said) [01:00] "Someone should update the status page"
+- [ ] Lena: Write the first draft of the release notes (due: Friday) [01:14] "can you write the release notes? First draft by Friday is fine"
+
+## Open questions
+- Redo the onboarding emails before launch? Decide next week [00:44] "Maybe we should also redo the onboarding emails before launch."
+- Does legal need to review the new terms, or only for paid plans? [01:24] "do we need legal to review the new terms"
+```
+
+Look at what is not there. No goat farm. No task for Tom, who only receives the pricing sheet. The onboarding emails sit under Open questions, because "maybe" is not a yes. The status page is UNASSIGNED, because "someone should" is not a person. That last one is the most useful line in the list: it is the task that would have quietly not happened.
+
+## Step 5: Check it
+
+```
+python3 bin/check_tasks.py practice/standup-2027-02-22.json meeting-notes.md --practice
+
+  PASS  has the three sections: Decisions, Action items, Open questions
+  PASS  every bullet has the right shape
+  PASS  every quote appears word for word near its timestamp
+  PASS  every owner is a name said in the meeting (or UNASSIGNED)
+  PASS  every due date was actually said near that moment (or "none said")
+  PASS  found 4 action item(s)
+  PASS  practice: 4 action items (checkout bug, pricing sheet, status page, release notes), found 4
+  PASS  practice: Marco owns the Safari checkout bug, due Wednesday
+  PASS  practice: Priya sends the pricing sheet to Tom, due Thursday
+  PASS  practice: Lena drafts the release notes, due Friday
+  PASS  practice: the status page update is UNASSIGNED (someone should... is not a person)
+  PASS  practice: two decisions (launch moves to March 3rd, keep the free plan)
+  PASS  practice: onboarding emails is an open question, not a task ("maybe... let's think about it")
+  PASS  practice: legal review of the terms is an open question nobody owns
+  PASS  practice: the goat farm joke is not a task
+  PASS  practice: Tom receives the sheet, he does not own a task
+
+RESULT: all 16 checks passed.
+```
+
+And here is the same file after two small edits, the kind a model makes: one quote paraphrased, and the status page given to a person who was never in the meeting:
+
+```
+  PASS  has the three sections: Decisions, Action items, Open questions
+  PASS  every bullet has the right shape
+  FAIL  every quote appears word for word near its timestamp: ['[00:28] "I will fix it by Wednesday"']
+        Fix: Copy the words exactly from transcript.md and use the timestamp of that line.
+  FAIL  every owner is a name said in the meeting (or UNASSIGNED): ['Jordan (01:00)']
+        Fix: Never guess an owner. Write UNASSIGNED if nobody took it.
+  PASS  every due date was actually said near that moment (or "none said")
+  PASS  found 4 action item(s)
+
+RESULT: 2 of 6 checks failed. Paste this report back to Claude and say: "Fix every FAIL, then run the check again."
+```
+
+How the checks work, in plain words:
+
+- Quote: the exact words, ignoring capitals and punctuation, must appear in the transcript within 20 seconds of the timestamp. A paraphrase fails. A right quote with a wrong timestamp fails.
+- Owner: must be a name that appears somewhere in the transcript, or UNASSIGNED.
+- Due date: the words must appear within a minute of the timestamp, or the line must say none said.
+- Shape: every bullet needs the timestamp and quote, so nothing sneaks in without evidence.
+- Practice mode adds ten checks for the traps in the sample meeting, so you can see the prompt handle them before you trust it with a real one.
+
+One thing it cannot catch on your real meetings: a person who was named in the meeting but did not take the task. Tom is a name in the transcript, so giving him the status page passes the owner check outside practice mode. That is why the prompt says owner means the person who agreed, and why you read the Action items once. It takes thirty seconds.
+
+Know someone whose AI notetaker keeps assigning them things they never agreed to? Forward them this. The checker is twenty lines of rules and it settles arguments.
+
+## Step 6: Export to your task tool
+
+```
+python3 bin/export_tasks.py meeting-notes.md --meeting-date 2027-02-22
+# Wrote 4 task(s) to tasks.csv
+```
+
+```
+Task Name,Assignee,Due Date,Description
+Fix the Safari checkout bug,Marco,2027-02-24,"Said at [00:28] in the 2027-02-22 meeting: ""I'll have it fixed by Wednesday"". Due as said: Wednesday."
+Send the new pricing sheet to Tom,Priya,2027-02-25,"Said at [00:34] in the 2027-02-22 meeting: ""can you send the new pricing sheet to Tom by Thursday"". Due as said: Thursday."
+Update the status page with the new date,,,"Said at [01:00] in the 2027-02-22 meeting: ""Someone should update the status page"". Due as said: none said."
+Write the first draft of the release notes,Lena,2027-02-26,"Said at [01:14] in the 2027-02-22 meeting: ""can you write the release notes? First draft by Friday is fine"". Due as said: Friday."
+```
+
+Weekday names become the next such date after the meeting, so Wednesday after a Monday standup is 2027-02-24. Anything vague, like "soon" or "next sprint", stays blank on purpose and is kept in the description, with the quote and timestamp. ClickUp, Asana, Trello and Notion can all import a CSV like this and map the columns.
+
+## A week of meetings in one list
+
+Once each meeting's notes have passed the check, this prompt merges them without rewording anything:
+
+```
+In <folder> there are several *-transcript/meeting-notes.md files, each already checked. Merge only their Action items into one list grouped by owner, oldest first. Keep each item's timestamp, quote and the meeting date. Do not reword the tasks. Put UNASSIGNED items at the top under "Nobody owns these yet". Write <folder>/WEEK.md.
+```
+
+The UNASSIGNED section at the top is the point. Those are the tasks everyone heard and nobody took.
+
+## Privacy, honestly
+
+- The recording, the WAV and the transcription stay on your machine. With --offline after the first model download, transcription makes no network calls.
+- The transcript text goes to whichever model writes the notes. With Claude, that is the same as pasting it into a chat. If a meeting is sensitive, remove names or numbers from transcript.md first, or run step 4 with a local model.
+- Delete the audio when you are done with it. The notes keep the quotes that matter.
+
+## What I tested, and what I did not
+
+The kit has 14 automated tests and all pass. They cover the checker on a correct result and on paraphrased quotes, wrong timestamps, an owner never named, a due date never said, a "maybe" turned into a task, a joke turned into a task, a missing section and a bullet without a quote. They also cover the CSV export and its dates, the transcript writer, and the audio prep, which converts a real generated MP4 to a 16 kHz mono WAV with ffmpeg.
+
+What I could not run in my test environment is a real Whisper transcription, because there was no model available there. The transcribe script's output format is tested with recorded segments; the engines themselves are faster-whisper and whisper.cpp exactly as their projects document them. Your first real run is the test: record sixty seconds, transcribe, open transcript.md.
+
+## The short version
+
+- Transcribe locally with faster-whisper or whisper.cpp. Read the transcript once.
+- Make every decision and task cite a timestamp and an exact quote.
+- Run the checker. It fails anything nobody said.
+- Export to CSV. Look at the UNASSIGNED line first.
+
+Run the practice standup first and tell me in the comments: did your notes pass the check on the first try, and which trap did the model fall for?
+
+Next week: a customer support bot that says "I don't know" instead of making things up. Built on your own help docs, with a test set of trick questions it has to refuse, and a score you can rerun every time the docs change.
+
+Get the next complete build in your inbox. Free, every week, with the files and the checks. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. If your team argues every Friday about who said they would do what, restack this. A timestamp and a quote end the argument.

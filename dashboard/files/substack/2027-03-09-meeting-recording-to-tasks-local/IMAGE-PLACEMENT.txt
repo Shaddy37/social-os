@@ -1,0 +1,10 @@
+﻿images/cover.jpg
+Placement: Very top of the body. Also upload it as the post cover / social preview image in Substack settings.
+Caption: none
+Alt text: Risograph illustration: four colleagues talk around a small table while a phone records them; violet sound waves rise from it and flow into a laptop inside a little house with a padlocked door, and on the right a corkboard of sticky-note tasks is tied by orange strings to exact points on the sound wave. A toy goat sits in a wastebasket in the corner.
+
+images/diagram.png
+Placement: Directly under the Subscribe line, before "Why meeting notes go wrong".
+Caption: Steps 2, 3, 5 and 6 run on your machine. Step 4 sends the transcript text, not the audio, to the model you use.
+Alt text: Six steps: record the meeting, make clean audio, transcribe with Whisper on your machine, extract with one strict prompt, check every line against the transcript, export to your task tool.
+

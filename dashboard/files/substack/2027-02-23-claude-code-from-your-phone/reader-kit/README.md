@@ -15,5 +15,5 @@ Quick start:
     bin/phone-start /path/to/project
     (press space for the QR code, or open the Claude app > Code and pick the session)
 
-Tests: `npm test` (14 checks, with a fake claude on PATH so nothing real starts).
+Tests: `npm test` (16 checks, with a fake claude and a fake systemd-inhibit on PATH so nothing real starts).
 What was not tested here: a live phone connection. That needs your account and your phone. The first prompt in prompts/01-before-you-leave.md is the 30-second live test.
