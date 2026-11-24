@@ -1,5 +1,12 @@
-MISSION sb04 RUN, 2026-11-24 10:47 UTC
+MISSION sb04 RUN, 2026-11-24 10:52 UTC
 zip 2107125 bytes
 sha256 OK
-FILE COUNT 81 != 138
-NOT COMMITTED
+files in zip: 81
+unzipped
+diet kit: # pass 40 # fail 0 
+bench kit: 5 scripts parse
+FINAL ADDED substack-2027-02-16-delete-half-your-claude-md | due 2027-02-16 | words 4198 | copy blocks 4 | empty none | missing none 
+FINAL ADDED substack-2027-02-09-four-claude-code-setups-bench | due 2027-02-09 | words 0 | copy blocks 4 | empty none | missing none 
+FINAL substack pieces on board 27 | this mission 2 | problems 0
+board.json is valid JSON
+COMMITTED
