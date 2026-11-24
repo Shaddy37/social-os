@@ -1,0 +1,17 @@
+{
+  "layoutId": "3-stack-setup",
+  "canvas": { "width": 1200, "height": 1500, "safeMarginPx": 64 },
+  "zones": {
+    "header": { "maxHeightPx": 230, "align": "left" },
+    "stack": { "cards": 3, "gapPx": 26, "direction": "column" },
+    "footer": { "heightPx": 76, "align": "space-between" }
+  },
+  "slots": {
+    "eyebrow": { "maxChars": 24, "fontPx": 18, "weight": 800 },
+    "headline": { "maxChars": 46, "maxLines": 2, "fontPx": 58, "weight": 900 },
+    "subhead": { "maxChars": 88, "maxLines": 2, "fontPx": 24, "weight": 500 },
+    "cardTitle": { "maxChars": 34, "maxLines": 1, "fontPx": 28, "weight": 800 },
+    "cardBody": { "maxChars": 105, "maxLines": 2, "fontPx": 21, "weight": 500 },
+    "cardBadge": { "maxChars": 16, "fontPx": 15, "weight": 800 }
+  }
+}

@@ -1,0 +1,9 @@
+images/cover.jpg
+Placement: very top of the body (also upload as the post cover / social preview image in Substack Settings)
+Caption: none
+Alt text: Risograph editorial illustration in violet, magenta and orange showing an architectural drafting table with compasses, calipers, and translucent layered blueprint sheets lifting off a geometric poster to reveal modular grid blocks underneath.
+
+images/diagram.png
+Placement: directly under the 'Pick your lane before you start' section
+Caption: Steal the math, never the paint: extract layout geometry into JSON, apply your own tokens.css, and let Chromium verify every pixel.
+Alt text: Six-step design engineering pipeline showing reference measurement into layout-spec.json, CSS brand token binding, standalone HTML compilation, 2x Retina Chrome rendering, automated DOM bounding-box QA, and template promotion.
