@@ -45880,6 +45880,480 @@
      }
     ]
    }
+  },
+  {
+   "id": "ig-2026-11-25-mp4-local-ai-tools",
+   "type": "carousel",
+   "title": "MP4 carousel: 13 open-source tools to run AI on your laptop",
+   "made": "2026-11-22",
+   "due": "2026-11-25",
+   "note": "MP4 carousel, 7 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 7 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 7 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 7 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-11-25/mp4c-local-ai-tools/s01.png",
+    "slides": "files/2026-11-25/mp4c-local-ai-tools/",
+    "linkedin_pdf": "files/2026-11-25/mp4c-local-ai-tools/local-ai-tools-linkedin.pdf",
+    "mp4": "files/2026-11-25/mp4c-local-ai-tools/mp4/"
+   },
+   "slides": [
+    "files/2026-11-25/mp4c-local-ai-tools/s01.png",
+    "files/2026-11-25/mp4c-local-ai-tools/s02.png",
+    "files/2026-11-25/mp4c-local-ai-tools/s03.png",
+    "files/2026-11-25/mp4c-local-ai-tools/s04.png",
+    "files/2026-11-25/mp4c-local-ai-tools/s05.png",
+    "files/2026-11-25/mp4c-local-ai-tools/s06.png",
+    "files/2026-11-25/mp4c-local-ai-tools/s07.png"
+   ],
+   "mp4": [
+    "files/2026-11-25/mp4c-local-ai-tools/mp4/s01.mp4",
+    "files/2026-11-25/mp4c-local-ai-tools/mp4/s02.mp4",
+    "files/2026-11-25/mp4c-local-ai-tools/mp4/s03.mp4",
+    "files/2026-11-25/mp4c-local-ai-tools/mp4/s04.mp4",
+    "files/2026-11-25/mp4c-local-ai-tools/mp4/s05.mp4",
+    "files/2026-11-25/mp4c-local-ai-tools/mp4/s06.mp4",
+    "files/2026-11-25/mp4c-local-ai-tools/mp4/s07.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-25-mp4-local-ai-tools.jpg",
+   "alt": "MP4 carousel: 13 open-source tools to run AI on your laptop. White slides, real GitHub logos, live star counts, ends with Comment LOCAL.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "13 open-source tools to run AI on your own laptop. No subscription, no internet needed.\n⠀\nChat: Ollama, Open WebUI, llama.cpp, Jan. Images: ComfyUI, Fooocus, InvokeAI. Voice: Whisper, whisper.cpp, Coqui TTS. Code: OpenCode, Aider, Continue.\n⠀\nStart with 3: Ollama, Open WebUI, Whisper.\n⠀\nComment LOCAL and I’ll DM you all 13 links with the install command for each.\n⠀\n#localai #opensource #ollama #aitools"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "13 open-source tools to run AI on your own laptop. No subscription, no internet needed. Comment LOCAL for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "13 open-source tools to run AI on your laptop"
+     },
+     {
+      "label": "Pin description",
+      "text": "13 open-source tools to run AI on your laptop. local AI tools, Ollama, ComfyUI, Whisper, OpenCode, open source, run AI offline. Free list: comment LOCAL."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-26-mp4-free-ai-courses",
+   "type": "carousel",
+   "title": "MP4 carousel: 11 free GitHub courses to learn AI from zero",
+   "made": "2026-11-22",
+   "due": "2026-11-26",
+   "note": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 6 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-11-26/mp4c-free-ai-courses/s01.png",
+    "slides": "files/2026-11-26/mp4c-free-ai-courses/",
+    "linkedin_pdf": "files/2026-11-26/mp4c-free-ai-courses/free-ai-courses-linkedin.pdf",
+    "mp4": "files/2026-11-26/mp4c-free-ai-courses/mp4/"
+   },
+   "slides": [
+    "files/2026-11-26/mp4c-free-ai-courses/s01.png",
+    "files/2026-11-26/mp4c-free-ai-courses/s02.png",
+    "files/2026-11-26/mp4c-free-ai-courses/s03.png",
+    "files/2026-11-26/mp4c-free-ai-courses/s04.png",
+    "files/2026-11-26/mp4c-free-ai-courses/s05.png",
+    "files/2026-11-26/mp4c-free-ai-courses/s06.png"
+   ],
+   "mp4": [
+    "files/2026-11-26/mp4c-free-ai-courses/mp4/s01.mp4",
+    "files/2026-11-26/mp4c-free-ai-courses/mp4/s02.mp4",
+    "files/2026-11-26/mp4c-free-ai-courses/mp4/s03.mp4",
+    "files/2026-11-26/mp4c-free-ai-courses/mp4/s04.mp4",
+    "files/2026-11-26/mp4c-free-ai-courses/mp4/s05.mp4",
+    "files/2026-11-26/mp4c-free-ai-courses/mp4/s06.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-26-mp4-free-ai-courses.jpg",
+   "alt": "MP4 carousel: 11 free GitHub courses to learn AI from zero. White slides, real GitHub logos, live star counts, ends with Comment LEARN.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "11 free GitHub courses to learn AI from zero. All open, all free.\n⠀\nStart: Generative AI for Beginners (21 lessons), ML for Beginners, AI for Beginners. Then build an LLM with LLMs from Scratch, nanoGPT and Zero to Hero. Then agents.\n⠀\nPick one path and finish it: 3 courses, 12 weeks.\n⠀\nComment LEARN and I’ll DM you all 11 links plus a 12-week plan.\n⠀\n#learnai #machinelearning #github #freecourses"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "11 free GitHub courses to learn AI from zero. All open, all free. Comment LEARN for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "11 free GitHub courses to learn AI from zero"
+     },
+     {
+      "label": "Pin description",
+      "text": "11 free GitHub courses to learn AI from zero. free AI courses on GitHub, Microsoft generative AI for beginners, LLMs from scratch, nanoGPT, learn AI. Free list: comment LEARN."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-27-mp4-ai-agent-frameworks",
+   "type": "carousel",
+   "title": "MP4 carousel: 9 open-source tools to build AI agents",
+   "made": "2026-11-22",
+   "due": "2026-11-27",
+   "note": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 6 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-11-27/mp4c-ai-agent-frameworks/s01.png",
+    "slides": "files/2026-11-27/mp4c-ai-agent-frameworks/",
+    "linkedin_pdf": "files/2026-11-27/mp4c-ai-agent-frameworks/ai-agent-frameworks-linkedin.pdf",
+    "mp4": "files/2026-11-27/mp4c-ai-agent-frameworks/mp4/"
+   },
+   "slides": [
+    "files/2026-11-27/mp4c-ai-agent-frameworks/s01.png",
+    "files/2026-11-27/mp4c-ai-agent-frameworks/s02.png",
+    "files/2026-11-27/mp4c-ai-agent-frameworks/s03.png",
+    "files/2026-11-27/mp4c-ai-agent-frameworks/s04.png",
+    "files/2026-11-27/mp4c-ai-agent-frameworks/s05.png",
+    "files/2026-11-27/mp4c-ai-agent-frameworks/s06.png"
+   ],
+   "mp4": [
+    "files/2026-11-27/mp4c-ai-agent-frameworks/mp4/s01.mp4",
+    "files/2026-11-27/mp4c-ai-agent-frameworks/mp4/s02.mp4",
+    "files/2026-11-27/mp4c-ai-agent-frameworks/mp4/s03.mp4",
+    "files/2026-11-27/mp4c-ai-agent-frameworks/mp4/s04.mp4",
+    "files/2026-11-27/mp4c-ai-agent-frameworks/mp4/s05.mp4",
+    "files/2026-11-27/mp4c-ai-agent-frameworks/mp4/s06.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-27-mp4-ai-agent-frameworks.jpg",
+   "alt": "MP4 carousel: 9 open-source tools to build AI agents. White slides, real GitHub logos, live star counts, ends with Comment AGENTS.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "9 open-source tools to build AI agents, sorted by how you like to build.\n⠀\nNo-code: AutoGPT, Dify, Browser Use. Agent teams: MetaGPT, CrewAI, CAMEL. Code: LangGraph, Agno, smolagents.\n⠀\nPick one that matches you. Build one small agent first.\n⠀\nComment AGENTS and I’ll DM you all 9 links.\n⠀\n#aiagents #opensource #crewai #langgraph"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "9 open-source tools to build AI agents, sorted by how you like to build. Comment AGENTS for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "9 open-source tools to build AI agents"
+     },
+     {
+      "label": "Pin description",
+      "text": "9 open-source tools to build AI agents. AI agent frameworks open source, Dify, CrewAI, LangGraph, AutoGPT, build AI agents. Free list: comment AGENTS."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-28-mp4-build-ai-app-stack",
+   "type": "carousel",
+   "title": "MP4 carousel: build your own AI app with 10 free blocks",
+   "made": "2026-11-22",
+   "due": "2026-11-28",
+   "note": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 6 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-11-28/mp4c-build-ai-app-stack/s01.png",
+    "slides": "files/2026-11-28/mp4c-build-ai-app-stack/",
+    "linkedin_pdf": "files/2026-11-28/mp4c-build-ai-app-stack/build-ai-app-stack-linkedin.pdf",
+    "mp4": "files/2026-11-28/mp4c-build-ai-app-stack/mp4/"
+   },
+   "slides": [
+    "files/2026-11-28/mp4c-build-ai-app-stack/s01.png",
+    "files/2026-11-28/mp4c-build-ai-app-stack/s02.png",
+    "files/2026-11-28/mp4c-build-ai-app-stack/s03.png",
+    "files/2026-11-28/mp4c-build-ai-app-stack/s04.png",
+    "files/2026-11-28/mp4c-build-ai-app-stack/s05.png",
+    "files/2026-11-28/mp4c-build-ai-app-stack/s06.png"
+   ],
+   "mp4": [
+    "files/2026-11-28/mp4c-build-ai-app-stack/mp4/s01.mp4",
+    "files/2026-11-28/mp4c-build-ai-app-stack/mp4/s02.mp4",
+    "files/2026-11-28/mp4c-build-ai-app-stack/mp4/s03.mp4",
+    "files/2026-11-28/mp4c-build-ai-app-stack/mp4/s04.mp4",
+    "files/2026-11-28/mp4c-build-ai-app-stack/mp4/s05.mp4",
+    "files/2026-11-28/mp4c-build-ai-app-stack/mp4/s06.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-28-mp4-build-ai-app-stack.jpg",
+   "alt": "MP4 carousel: build your own AI app with 10 free blocks. White slides, real GitHub logos, live star counts, ends with Comment STACK.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Build your own AI app with 10 free, open-source blocks.\n⠀\nBrain: LangChain, LlamaIndex, AI SDK, Pydantic AI. Memory: Supabase, Mem0, Qdrant, Chroma. Face: Streamlit, Gradio.\n⠀\nFirst stack: AI SDK + Supabase + Streamlit. One weekend.\n⠀\nComment STACK and I’ll DM you all 10 links and a weekend build plan.\n⠀\n#buildwithai #opensource #supabase #langchain"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Build your own AI app with 10 free, open-source blocks. Comment STACK for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "build your own AI app with 10 free blocks"
+     },
+     {
+      "label": "Pin description",
+      "text": "build your own AI app with 10 free blocks. build an AI app stack, LangChain, Supabase, Vercel AI SDK, Streamlit, Gradio, open source. Free list: comment STACK."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-29-mp4-replace-paid-apps",
+   "type": "carousel",
+   "title": "MP4 carousel: replace paid apps with free open source",
+   "made": "2026-11-22",
+   "due": "2026-11-29",
+   "note": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 6 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-11-29/mp4c-replace-paid-apps/s01.png",
+    "slides": "files/2026-11-29/mp4c-replace-paid-apps/",
+    "linkedin_pdf": "files/2026-11-29/mp4c-replace-paid-apps/replace-paid-apps-linkedin.pdf",
+    "mp4": "files/2026-11-29/mp4c-replace-paid-apps/mp4/"
+   },
+   "slides": [
+    "files/2026-11-29/mp4c-replace-paid-apps/s01.png",
+    "files/2026-11-29/mp4c-replace-paid-apps/s02.png",
+    "files/2026-11-29/mp4c-replace-paid-apps/s03.png",
+    "files/2026-11-29/mp4c-replace-paid-apps/s04.png",
+    "files/2026-11-29/mp4c-replace-paid-apps/s05.png",
+    "files/2026-11-29/mp4c-replace-paid-apps/s06.png"
+   ],
+   "mp4": [
+    "files/2026-11-29/mp4c-replace-paid-apps/mp4/s01.mp4",
+    "files/2026-11-29/mp4c-replace-paid-apps/mp4/s02.mp4",
+    "files/2026-11-29/mp4c-replace-paid-apps/mp4/s03.mp4",
+    "files/2026-11-29/mp4c-replace-paid-apps/mp4/s04.mp4",
+    "files/2026-11-29/mp4c-replace-paid-apps/mp4/s05.mp4",
+    "files/2026-11-29/mp4c-replace-paid-apps/mp4/s06.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-29-mp4-replace-paid-apps.jpg",
+   "alt": "MP4 carousel: replace paid apps with free open source. White slides, real GitHub logos, live star counts, ends with Comment FREE.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Replace paid apps with free open source. 11 swaps.\n⠀\nGoogle Photos → Immich. Notion → AppFlowy. Figma → Penpot. Salesforce → Twenty. Slack → Mattermost. Zoom → Jitsi Meet. Google Analytics → Plausible. DocuSign → Documenso. Plus Nextcloud, Vaultwarden, Excalidraw.\n⠀\nHonest note: self-hosting means you run updates and backups. Start with the easy ones.\n⠀\nComment FREE and I’ll DM you all 11 links.\n⠀\n#opensource #selfhosted #saas #productivity"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Replace paid apps with free open source. 11 swaps. Comment FREE for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "replace paid apps with free open source"
+     },
+     {
+      "label": "Pin description",
+      "text": "replace paid apps with free open source. open source alternatives to paid apps, Immich, AppFlowy, Penpot, Mattermost, self-hosted. Free list: comment FREE."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-30-mp4-top-new-repos-2026",
+   "type": "carousel",
+   "title": "MP4 carousel: 2026’s 10 biggest new GitHub repos",
+   "made": "2026-11-22",
+   "due": "2026-11-30",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-11-30/mp4c-top-new-repos-2026/s01.png",
+    "slides": "files/2026-11-30/mp4c-top-new-repos-2026/",
+    "linkedin_pdf": "files/2026-11-30/mp4c-top-new-repos-2026/top-new-repos-2026-linkedin.pdf",
+    "mp4": "files/2026-11-30/mp4c-top-new-repos-2026/mp4/"
+   },
+   "slides": [
+    "files/2026-11-30/mp4c-top-new-repos-2026/s01.png",
+    "files/2026-11-30/mp4c-top-new-repos-2026/s02.png",
+    "files/2026-11-30/mp4c-top-new-repos-2026/s03.png",
+    "files/2026-11-30/mp4c-top-new-repos-2026/s04.png",
+    "files/2026-11-30/mp4c-top-new-repos-2026/s05.png"
+   ],
+   "mp4": [
+    "files/2026-11-30/mp4c-top-new-repos-2026/mp4/s01.mp4",
+    "files/2026-11-30/mp4c-top-new-repos-2026/mp4/s02.mp4",
+    "files/2026-11-30/mp4c-top-new-repos-2026/mp4/s03.mp4",
+    "files/2026-11-30/mp4c-top-new-repos-2026/mp4/s04.mp4",
+    "files/2026-11-30/mp4c-top-new-repos-2026/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-11-30-mp4-top-new-repos-2026.jpg",
+   "alt": "MP4 carousel: 2026’s 10 biggest new GitHub repos. White slides, real GitHub logos, live star counts, ends with Comment REPOS.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "2026’s 10 biggest new GitHub repos, by stars (Nov 24, 2026).\n⠀\nREA, Matt Pocock Skills, ECC, DeepSeek Harness, Karpathy Skills, Ponytail, Claw Code, Graphify, gstack, Orca.\n⠀\nTry 3 this week: Karpathy Skills, Ponytail, Graphify.\n⠀\nComment REPOS and I’ll DM you all 10 links.\n⠀\n#github #opensource #claudecode #aiagents"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "2026’s 10 biggest new GitHub repos, by stars (Nov 24, 2026). Comment REPOS for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "2026’s 10 biggest new GitHub repos"
+     },
+     {
+      "label": "Pin description",
+      "text": "2026’s 10 biggest new GitHub repos. most starred new GitHub repos 2026, Claude Code skills, agent harness, open source AI. Free list: comment REPOS."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-01-mp4-web-to-ai-text",
+   "type": "carousel",
+   "title": "MP4 carousel: turn any website into AI-ready text",
+   "made": "2026-11-22",
+   "due": "2026-12-01",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-01/mp4c-web-to-ai-text/s01.png",
+    "slides": "files/2026-12-01/mp4c-web-to-ai-text/",
+    "linkedin_pdf": "files/2026-12-01/mp4c-web-to-ai-text/web-to-ai-text-linkedin.pdf",
+    "mp4": "files/2026-12-01/mp4c-web-to-ai-text/mp4/"
+   },
+   "slides": [
+    "files/2026-12-01/mp4c-web-to-ai-text/s01.png",
+    "files/2026-12-01/mp4c-web-to-ai-text/s02.png",
+    "files/2026-12-01/mp4c-web-to-ai-text/s03.png",
+    "files/2026-12-01/mp4c-web-to-ai-text/s04.png",
+    "files/2026-12-01/mp4c-web-to-ai-text/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-01/mp4c-web-to-ai-text/mp4/s01.mp4",
+    "files/2026-12-01/mp4c-web-to-ai-text/mp4/s02.mp4",
+    "files/2026-12-01/mp4c-web-to-ai-text/mp4/s03.mp4",
+    "files/2026-12-01/mp4c-web-to-ai-text/mp4/s04.mp4",
+    "files/2026-12-01/mp4c-web-to-ai-text/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-01-mp4-web-to-ai-text.jpg",
+   "alt": "MP4 carousel: turn any website into AI-ready text. White slides, real GitHub logos, live star counts, ends with Comment DATA.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Turn any website or file into AI-ready text with 8 free tools.\n⠀\nWebsites: Crawl4AI, Scrapy, ScrapeGraphAI, Crawlee. Files and pages: MarkItDown, Playwright, Docling, Jina Reader.\n⠀\nFastest start: put r.jina.ai/ in front of any link.\n⠀\nComment DATA and I’ll DM you all 8 links and my commands.\n⠀\n#webscraping #opensource #llm #markdown"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Turn any website or file into AI-ready text with 8 free tools. Comment DATA for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "turn any website into AI-ready text"
+     },
+     {
+      "label": "Pin description",
+      "text": "turn any website into AI-ready text. web scraping for AI, Crawl4AI, MarkItDown, Docling, Jina Reader, open source. Free list: comment DATA."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
   }
  ],
  "labels": {
