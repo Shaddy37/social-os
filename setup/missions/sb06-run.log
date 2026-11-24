@@ -1,0 +1,15 @@
+MISSION sb06 RUN, 2026-11-24 13:14 UTC
+zip 15096946 bytes
+sha256 OK
+files in zip: 250
+unzipped
+mapquiz kit: # pass 20 # fail 0 
+PHONE KIT TESTS (not blocking the board, files still go up): # pass 12 # fail 2 
+FINAL ADDED substack-2027-03-02-give-claude-a-map-graphify | due 2027-03-02 | words 2953 | copy blocks 4 | empty none | missing none 
+FINAL ADDED substack-2027-02-23-claude-code-from-your-phone | due 2027-02-23 | words 3546 | copy blocks 4 | empty none | missing none 
+FINAL UPDATED substack-flagship-02-skills-folder-security-check | due 2027-01-26 | words 6392 | copy blocks 4 | empty none | missing none 
+FINAL UPDATED substack-2027-02-02-ten-laptop-jobs-no-code | due 2027-02-02 | words 5558 | copy blocks 4 | empty none | missing none 
+FINAL UPDATED substack-2027-02-16-delete-half-your-claude-md | due 2027-02-16 | words 4198 | copy blocks 4 | empty none | missing none 
+FINAL substack pieces on board 29 | this mission 5 | problems 0
+board.json is valid JSON
+COMMITTED
