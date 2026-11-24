@@ -1,0 +1,31 @@
+date,id,layout,title,slot_x,slot_fb
+2027-01-24,m3-01-google-login,steps,Add Google login in 20 minutes.,21:00,20:00
+2027-01-25,m3-02-agent-myths,myths,5 myths about AI agents.,21:00,20:00
+2027-01-26,m3-03-client-handover,checklist,Before you hand over a client build.,21:00,20:00
+2027-01-27,m3-04-prompt-habits,versus,Prompt habits to drop in 2027.,21:00,20:00
+2027-01-28,m3-05-local-runners,matrix,Ollama vs LM Studio vs llama.cpp.,21:00,20:00
+2027-01-29,m3-06-review-process,timeline,How I test a tool before reviewing it.,21:00,20:00
+2027-01-30,m3-07-ai-citation-funnel,funnel,How a page gets quoted by AI search.,21:00,20:00
+2027-01-31,m3-08-agent-task-quadrant,quadrant,What to give your coding agent.,21:00,20:00
+2027-02-01,m3-09-cold-email,anatomy,Anatomy of a cold email that gets replies.,21:00,20:00
+2027-02-02,m3-10-builder-brand,pyramid,The builder's personal brand pyramid.,21:00,20:00
+2027-02-03,m3-11-ai-landing-mistakes,mistakes,6 tells of an AI-generated landing page.,21:00,20:00
+2027-02-04,m3-12-research-levels,ladder,5 levels of research with AI.,21:00,20:00
+2027-02-05,m3-13-seo-week,week,SEO setup for a new site in 7 days.,21:00,20:00
+2027-02-06,m3-14-brief-to-spec,beforeafter,Turn a vague client brief into a spec.,21:00,20:00
+2027-02-07,m3-15-markdown-sheet,sheet,"Markdown for prompts, docs, and AI output.",21:00,20:00
+2027-02-08,m3-16-first-100-users,bignum,Your first 100 users without ads.,21:00,20:00
+2027-02-09,m3-17-nightly-backups,steps,Free nightly backups for your database.,21:00,20:00
+2027-02-10,m3-18-build-public-myths,myths,5 myths about building in public.,21:00,20:00
+2027-02-11,m3-19-monthly-security,checklist,The monthly security check for small apps.,21:00,20:00
+2027-02-12,m3-20-automate-vs-human,versus,"What to automate in content, and what not to.",21:00,20:00
+2027-02-13,m3-21-email-api-matrix,matrix,Resend vs Postmark vs Amazon SES.,21:00,20:00
+2027-02-14,m3-22-build-day,timeline,My build day with coding agents.,21:00,20:00
+2027-02-15,m3-23-review-anatomy,anatomy,Anatomy of a tool review people trust.,21:00,20:00
+2027-02-16,m3-24-build-vs-buy,quadrant,Build vs buy for solo founders.,21:00,20:00
+2027-02-17,m3-25-docs-levels,ladder,5 levels of docs for an AI-built app.,21:00,20:00
+2027-02-18,m3-26-pricing-client-mistakes,mistakes,7 mistakes when quoting AI projects.,21:00,20:00
+2027-02-19,m3-27-http-status,sheet,HTTP status codes your app should use.,21:00,20:00
+2027-02-20,m3-28-stalled-project,week,Restart a stalled side project in 7 days.,21:00,20:00
+2027-02-21,m3-29-welcome-email,beforeafter,Rewrite your newsletter welcome email.,21:00,20:00
+2027-02-22,m3-30-before-code,bignum,6 things I do before writing any code.,21:00,20:00

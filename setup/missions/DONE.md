@@ -186,3 +186,4 @@ rv87 · 2026-11-23 · reels 83-98 finished on the board
 143 · 2026-11-24 · Ramon Frost style: 16 singles + 4 carousels as extra IG posts, Nov 25 to Dec 14
 144 · 2026-11-24 · 20 Substack issues on the board (Nov 29 to Feb 14), full kits in dashboard/files/substack/
 144 · 2026-11-24 · content studio committed (276 files): engine, 74 object cutouts, logos, fonts, IG + Ramon sources, tools, style guides; Vitamin C single fixed
+xv1 · 2026-11-24 · 90 Ruben-style X + FB profile visual posts on the board, Nov 25 to Feb 22 (extra lane, FB groups untouched)
