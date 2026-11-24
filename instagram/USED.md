@@ -603,3 +603,12 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2026-12-23 | mp4-images-to-3d | MP4 carousel 5 slides (Shadab style) | knowledge | image to 3D free open source, Hunyuan3D, TRELLIS, TripoSR, AI 3D model generator | CTA: Comment 3D |
 | 2026-12-24 | mp4-learn-to-code-repos | MP4 carousel 5 slides (Shadab style) | knowledge | learn to code free GitHub, freeCodeCamp, build your own x, system design primer, coding interview university | CTA: Comment START |
 | 2026-12-25 | mp4-test-your-ai-app | MP4 carousel 5 slides (Shadab style) | knowledge | LLM evaluation tools open source, Langfuse, promptfoo, DeepEval, Opik, test AI app | CTA: Comment TEST |
+| 2026-12-26 | mp4-firebase-alternatives | MP4 carousel 5 slides (Shadab style) | knowledge | Firebase alternative open source, Appwrite, Parse Server, Nhost, InsForge, backend as a service | CTA: Comment BACKEND |
+| 2026-12-27 | mp4-analytics-without-google | MP4 carousel 5 slides (Shadab style) | knowledge | Google Analytics alternative open source, Umami, PostHog, Matomo, Rybbit, privacy analytics | CTA: Comment STATS |
+| 2026-12-28 | mp4-free-cms-tools | MP4 carousel 5 slides (Shadab style) | knowledge | headless CMS open source, Strapi, Payload CMS, Ghost, Directus, free CMS | CTA: Comment CMS |
+| 2026-12-29 | mp4-screenshot-to-code | MP4 carousel 5 slides (Shadab style) | knowledge | screenshot to code open source, Open Lovable, LlamaCoder, AI website builder, design to code | CTA: Comment CLONE |
+| 2026-12-30 | mp4-computer-use-agents | MP4 carousel 5 slides (Shadab style) | knowledge | computer use agent open source, Cua, OmniParser, Agent S, AI that controls your computer | CTA: Comment DESKTOP |
+| 2026-12-31 | mp4-free-creator-tools | MP4 carousel 5 slides (Shadab style) | knowledge | free video editor no watermark, OBS Studio, Shotcut, HandBrake, Audacity, Cap Loom alternative | CTA: Comment CREATE |
+| 2027-01-01 | mp4-ai-lists-2027 | MP4 carousel 5 slides (Shadab style) | knowledge | learn AI 2027 GitHub, awesome llm apps, awesome mcp servers, prompt engineering guide, AI agents list | CTA: Comment LISTS |
+| 2027-01-02 | mp4-terminal-tools | MP4 carousel 5 slides (Shadab style) | knowledge | best terminal tools, fzf, ripgrep, lazygit, zoxide, starship, developer productivity CLI | CTA: Comment TERMINAL |
+| 2027-01-03 | mp4-translate-any-video | MP4 carousel 5 slides (Shadab style) | knowledge | AI video translation free, VideoLingo, pyVideoTrans, AI dubbing open source, translate video subtitles | CTA: Comment DUB |

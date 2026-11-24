@@ -48193,6 +48193,600 @@
      }
     ]
    }
+  },
+  {
+   "id": "ig-2026-12-26-mp4-firebase-alternatives",
+   "type": "carousel",
+   "title": "MP4 carousel: 4 free backends instead of Firebase",
+   "made": "2026-11-22",
+   "due": "2026-12-26",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-26/mp4c-firebase-alternatives/s01.png",
+    "slides": "files/2026-12-26/mp4c-firebase-alternatives/",
+    "linkedin_pdf": "files/2026-12-26/mp4c-firebase-alternatives/firebase-alternatives-linkedin.pdf",
+    "mp4": "files/2026-12-26/mp4c-firebase-alternatives/mp4/"
+   },
+   "slides": [
+    "files/2026-12-26/mp4c-firebase-alternatives/s01.png",
+    "files/2026-12-26/mp4c-firebase-alternatives/s02.png",
+    "files/2026-12-26/mp4c-firebase-alternatives/s03.png",
+    "files/2026-12-26/mp4c-firebase-alternatives/s04.png",
+    "files/2026-12-26/mp4c-firebase-alternatives/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-26/mp4c-firebase-alternatives/mp4/s01.mp4",
+    "files/2026-12-26/mp4c-firebase-alternatives/mp4/s02.mp4",
+    "files/2026-12-26/mp4c-firebase-alternatives/mp4/s03.mp4",
+    "files/2026-12-26/mp4c-firebase-alternatives/mp4/s04.mp4",
+    "files/2026-12-26/mp4c-firebase-alternatives/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-26-mp4-firebase-alternatives.jpg",
+   "alt": "MP4 carousel: 4 free backends instead of Firebase. White slides, real GitHub logos, live star counts, ends with Comment BACKEND.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "4 free, open-source backends instead of Firebase. Auth, database, storage.\n⠀\nAppwrite, Parse Server, InsForge, Nhost.\n⠀\nEverything in one? Appwrite. Building with a coding agent? InsForge. Turn on access rules before launch.\n⠀\nComment BACKEND and I’ll DM you all 4 links and my launch security checklist.\n⠀\n#firebase #backend #opensource #vibecoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "4 free, open-source backends instead of Firebase. Auth, database, storage. Comment BACKEND for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "4 free backends instead of Firebase"
+     },
+     {
+      "label": "Pin description",
+      "text": "4 free backends instead of Firebase. Firebase alternative open source, Appwrite, Parse Server, Nhost, InsForge, backend as a service. Free list: comment BACKEND."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-27-mp4-analytics-without-google",
+   "type": "carousel",
+   "title": "MP4 carousel: 6 free analytics tools without Google",
+   "made": "2026-11-22",
+   "due": "2026-12-27",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-27/mp4c-analytics-without-google/s01.png",
+    "slides": "files/2026-12-27/mp4c-analytics-without-google/",
+    "linkedin_pdf": "files/2026-12-27/mp4c-analytics-without-google/analytics-without-google-linkedin.pdf",
+    "mp4": "files/2026-12-27/mp4c-analytics-without-google/mp4/"
+   },
+   "slides": [
+    "files/2026-12-27/mp4c-analytics-without-google/s01.png",
+    "files/2026-12-27/mp4c-analytics-without-google/s02.png",
+    "files/2026-12-27/mp4c-analytics-without-google/s03.png",
+    "files/2026-12-27/mp4c-analytics-without-google/s04.png",
+    "files/2026-12-27/mp4c-analytics-without-google/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-27/mp4c-analytics-without-google/mp4/s01.mp4",
+    "files/2026-12-27/mp4c-analytics-without-google/mp4/s02.mp4",
+    "files/2026-12-27/mp4c-analytics-without-google/mp4/s03.mp4",
+    "files/2026-12-27/mp4c-analytics-without-google/mp4/s04.mp4",
+    "files/2026-12-27/mp4c-analytics-without-google/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-27-mp4-analytics-without-google.jpg",
+   "alt": "MP4 carousel: 6 free analytics tools without Google. White slides, real GitHub logos, live star counts, ends with Comment STATS.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "6 free, privacy-first analytics tools. No Google, many need no cookie banner.\n⠀\nWeb: Umami, Matomo, Rybbit, OpenPanel. Product: PostHog, OpenReplay.\n⠀\nBlog or site? Umami. App with funnels and replays? PostHog. Track 3 numbers, not 30.\n⠀\nComment STATS and I’ll DM you all 6 links.\n⠀\n#analytics #privacy #opensource #googleanalytics"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "6 free, privacy-first analytics tools. No Google, many need no cookie banner. Comment STATS for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "6 free analytics tools without Google"
+     },
+     {
+      "label": "Pin description",
+      "text": "6 free analytics tools without Google. Google Analytics alternative open source, Umami, PostHog, Matomo, Rybbit, privacy analytics. Free list: comment STATS."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-28-mp4-free-cms-tools",
+   "type": "carousel",
+   "title": "MP4 carousel: 6 free CMS tools to run your website",
+   "made": "2026-11-22",
+   "due": "2026-12-28",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-28/mp4c-free-cms-tools/s01.png",
+    "slides": "files/2026-12-28/mp4c-free-cms-tools/",
+    "linkedin_pdf": "files/2026-12-28/mp4c-free-cms-tools/free-cms-tools-linkedin.pdf",
+    "mp4": "files/2026-12-28/mp4c-free-cms-tools/mp4/"
+   },
+   "slides": [
+    "files/2026-12-28/mp4c-free-cms-tools/s01.png",
+    "files/2026-12-28/mp4c-free-cms-tools/s02.png",
+    "files/2026-12-28/mp4c-free-cms-tools/s03.png",
+    "files/2026-12-28/mp4c-free-cms-tools/s04.png",
+    "files/2026-12-28/mp4c-free-cms-tools/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-28/mp4c-free-cms-tools/mp4/s01.mp4",
+    "files/2026-12-28/mp4c-free-cms-tools/mp4/s02.mp4",
+    "files/2026-12-28/mp4c-free-cms-tools/mp4/s03.mp4",
+    "files/2026-12-28/mp4c-free-cms-tools/mp4/s04.mp4",
+    "files/2026-12-28/mp4c-free-cms-tools/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-28-mp4-free-cms-tools.jpg",
+   "alt": "MP4 carousel: 6 free CMS tools to run your website. White slides, real GitHub logos, live star counts, ends with Comment CMS.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "6 free, open-source CMS tools to run your website.\n⠀\nHeadless: Strapi, Payload, Directus, Decap, Keystone. For writers: Ghost.\n⠀\nBlog? Ghost. Next.js app? Payload. Own your content, not a page builder you cannot leave.\n⠀\nComment CMS and I’ll DM you all 6 links and my SEO checklist.\n⠀\n#cms #headlesscms #opensource #webdev"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "6 free, open-source CMS tools to run your website. Comment CMS for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "6 free CMS tools to run your website"
+     },
+     {
+      "label": "Pin description",
+      "text": "6 free CMS tools to run your website. headless CMS open source, Strapi, Payload CMS, Ghost, Directus, free CMS. Free list: comment CMS."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-29-mp4-screenshot-to-code",
+   "type": "carousel",
+   "title": "MP4 carousel: 3 free tools that turn screenshots into code",
+   "made": "2026-11-22",
+   "due": "2026-12-29",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-29/mp4c-screenshot-to-code/s01.png",
+    "slides": "files/2026-12-29/mp4c-screenshot-to-code/",
+    "linkedin_pdf": "files/2026-12-29/mp4c-screenshot-to-code/screenshot-to-code-linkedin.pdf",
+    "mp4": "files/2026-12-29/mp4c-screenshot-to-code/mp4/"
+   },
+   "slides": [
+    "files/2026-12-29/mp4c-screenshot-to-code/s01.png",
+    "files/2026-12-29/mp4c-screenshot-to-code/s02.png",
+    "files/2026-12-29/mp4c-screenshot-to-code/s03.png",
+    "files/2026-12-29/mp4c-screenshot-to-code/s04.png",
+    "files/2026-12-29/mp4c-screenshot-to-code/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-29/mp4c-screenshot-to-code/mp4/s01.mp4",
+    "files/2026-12-29/mp4c-screenshot-to-code/mp4/s02.mp4",
+    "files/2026-12-29/mp4c-screenshot-to-code/mp4/s03.mp4",
+    "files/2026-12-29/mp4c-screenshot-to-code/mp4/s04.mp4",
+    "files/2026-12-29/mp4c-screenshot-to-code/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-29-mp4-screenshot-to-code.jpg",
+   "alt": "MP4 carousel: 3 free tools that turn screenshots into code. White slides, real GitHub logos, live star counts, ends with Comment CLONE.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "3 free, open-source tools that turn a screenshot, URL or idea into code.\n⠀\nscreenshot-to-code, Open Lovable, LlamaCoder.\n⠀\nHave a design? screenshot-to-code. Have a URL? Open Lovable. Use it on your own designs, not someone else’s brand.\n⠀\nComment CLONE and I’ll DM you all 3 links and my cleanup prompt.\n⠀\n#vibecoding #webdev #opensource #ai"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "3 free, open-source tools that turn a screenshot, URL or idea into code. Comment CLONE for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "3 free tools that turn screenshots into code"
+     },
+     {
+      "label": "Pin description",
+      "text": "3 free tools that turn screenshots into code. screenshot to code open source, Open Lovable, LlamaCoder, AI website builder, design to code. Free list: comment CLONE."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-30-mp4-computer-use-agents",
+   "type": "carousel",
+   "title": "MP4 carousel: 4 free AI agents that use your computer",
+   "made": "2026-11-22",
+   "due": "2026-12-30",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-30/mp4c-computer-use-agents/s01.png",
+    "slides": "files/2026-12-30/mp4c-computer-use-agents/",
+    "linkedin_pdf": "files/2026-12-30/mp4c-computer-use-agents/computer-use-agents-linkedin.pdf",
+    "mp4": "files/2026-12-30/mp4c-computer-use-agents/mp4/"
+   },
+   "slides": [
+    "files/2026-12-30/mp4c-computer-use-agents/s01.png",
+    "files/2026-12-30/mp4c-computer-use-agents/s02.png",
+    "files/2026-12-30/mp4c-computer-use-agents/s03.png",
+    "files/2026-12-30/mp4c-computer-use-agents/s04.png",
+    "files/2026-12-30/mp4c-computer-use-agents/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-30/mp4c-computer-use-agents/mp4/s01.mp4",
+    "files/2026-12-30/mp4c-computer-use-agents/mp4/s02.mp4",
+    "files/2026-12-30/mp4c-computer-use-agents/mp4/s03.mp4",
+    "files/2026-12-30/mp4c-computer-use-agents/mp4/s04.mp4",
+    "files/2026-12-30/mp4c-computer-use-agents/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-30-mp4-computer-use-agents.jpg",
+   "alt": "MP4 carousel: 4 free AI agents that use your computer. White slides, real GitHub logos, live star counts, ends with Comment DESKTOP.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "4 free, open-source AI agents that see your screen and use your computer.\n⠀\nCua, OmniParser, Agent S, Self-Operating Computer.\n⠀\nEyes: OmniParser. Brain: Agent S. Hands and safety: Cua sandboxes. Never give one your bank tabs.\n⠀\nComment DESKTOP and I’ll DM you all 4 links and the sandbox setup.\n⠀\n#aiagents #computeruse #opensource #automation"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "4 free, open-source AI agents that see your screen and use your computer. Comment DESKTOP for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "4 free AI agents that use your computer"
+     },
+     {
+      "label": "Pin description",
+      "text": "4 free AI agents that use your computer. computer use agent open source, Cua, OmniParser, Agent S, AI that controls your computer. Free list: comment DESKTOP."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-31-mp4-free-creator-tools",
+   "type": "carousel",
+   "title": "MP4 carousel: 7 free creator tools with no watermark",
+   "made": "2026-11-22",
+   "due": "2026-12-31",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-31/mp4c-free-creator-tools/s01.png",
+    "slides": "files/2026-12-31/mp4c-free-creator-tools/",
+    "linkedin_pdf": "files/2026-12-31/mp4c-free-creator-tools/free-creator-tools-linkedin.pdf",
+    "mp4": "files/2026-12-31/mp4c-free-creator-tools/mp4/"
+   },
+   "slides": [
+    "files/2026-12-31/mp4c-free-creator-tools/s01.png",
+    "files/2026-12-31/mp4c-free-creator-tools/s02.png",
+    "files/2026-12-31/mp4c-free-creator-tools/s03.png",
+    "files/2026-12-31/mp4c-free-creator-tools/s04.png",
+    "files/2026-12-31/mp4c-free-creator-tools/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-31/mp4c-free-creator-tools/mp4/s01.mp4",
+    "files/2026-12-31/mp4c-free-creator-tools/mp4/s02.mp4",
+    "files/2026-12-31/mp4c-free-creator-tools/mp4/s03.mp4",
+    "files/2026-12-31/mp4c-free-creator-tools/mp4/s04.mp4",
+    "files/2026-12-31/mp4c-free-creator-tools/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-31-mp4-free-creator-tools.jpg",
+   "alt": "MP4 carousel: 7 free creator tools with no watermark. White slides, real GitHub logos, live star counts, ends with Comment CREATE.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "7 free, open-source creator tools. No watermark, no subscription.\n⠀\nRecord: OBS Studio, ShareX, Cap. Edit and export: HandBrake, Audacity, Shotcut, Kdenlive.\n⠀\nStarter kit: OBS to record, Shotcut to edit, HandBrake to shrink. Fix audio first.\n⠀\nComment CREATE and I’ll DM you all 7 links and my settings.\n⠀\n#contentcreator #obs #videoediting #opensource"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "7 free, open-source creator tools. No watermark, no subscription. Comment CREATE for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "7 free creator tools with no watermark"
+     },
+     {
+      "label": "Pin description",
+      "text": "7 free creator tools with no watermark. free video editor no watermark, OBS Studio, Shotcut, HandBrake, Audacity, Cap Loom alternative. Free list: comment CREATE."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-01-mp4-ai-lists-2027",
+   "type": "carousel",
+   "title": "MP4 carousel: 5 GitHub lists to learn AI in 2027",
+   "made": "2026-11-22",
+   "due": "2027-01-01",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2027-01-01/mp4c-ai-lists-2027/s01.png",
+    "slides": "files/2027-01-01/mp4c-ai-lists-2027/",
+    "linkedin_pdf": "files/2027-01-01/mp4c-ai-lists-2027/ai-lists-2027-linkedin.pdf",
+    "mp4": "files/2027-01-01/mp4c-ai-lists-2027/mp4/"
+   },
+   "slides": [
+    "files/2027-01-01/mp4c-ai-lists-2027/s01.png",
+    "files/2027-01-01/mp4c-ai-lists-2027/s02.png",
+    "files/2027-01-01/mp4c-ai-lists-2027/s03.png",
+    "files/2027-01-01/mp4c-ai-lists-2027/s04.png",
+    "files/2027-01-01/mp4c-ai-lists-2027/s05.png"
+   ],
+   "mp4": [
+    "files/2027-01-01/mp4c-ai-lists-2027/mp4/s01.mp4",
+    "files/2027-01-01/mp4c-ai-lists-2027/mp4/s02.mp4",
+    "files/2027-01-01/mp4c-ai-lists-2027/mp4/s03.mp4",
+    "files/2027-01-01/mp4c-ai-lists-2027/mp4/s04.mp4",
+    "files/2027-01-01/mp4c-ai-lists-2027/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2027-01-01-mp4-ai-lists-2027.jpg",
+   "alt": "MP4 carousel: 5 GitHub lists to learn AI in 2027. White slides, real GitHub logos, live star counts, ends with Comment LISTS.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "5 GitHub lists to learn AI in 2027. Bookmark them, read one a week.\n⠀\nawesome-llm-apps, awesome-mcp-servers, Prompt Engineering Guide, awesome-ai-agents, awesome-generative-ai.\n⠀\nWeek 1 the guide, week 2 copy an app, week 3 connect tools with MCP. Build one thing from each.\n⠀\nComment LISTS and I’ll DM you all 5 links and my 3-week plan.\n⠀\n#learnai #github #newyear #aiagents"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "5 GitHub lists to learn AI in 2027. Bookmark them, read one a week. Comment LISTS for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "5 GitHub lists to learn AI in 2027"
+     },
+     {
+      "label": "Pin description",
+      "text": "5 GitHub lists to learn AI in 2027. learn AI 2027 GitHub, awesome llm apps, awesome mcp servers, prompt engineering guide, AI agents list. Free list: comment LISTS."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-02-mp4-terminal-tools",
+   "type": "carousel",
+   "title": "MP4 carousel: 8 terminal tools that make you faster",
+   "made": "2026-11-22",
+   "due": "2027-01-02",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2027-01-02/mp4c-terminal-tools/s01.png",
+    "slides": "files/2027-01-02/mp4c-terminal-tools/",
+    "linkedin_pdf": "files/2027-01-02/mp4c-terminal-tools/terminal-tools-linkedin.pdf",
+    "mp4": "files/2027-01-02/mp4c-terminal-tools/mp4/"
+   },
+   "slides": [
+    "files/2027-01-02/mp4c-terminal-tools/s01.png",
+    "files/2027-01-02/mp4c-terminal-tools/s02.png",
+    "files/2027-01-02/mp4c-terminal-tools/s03.png",
+    "files/2027-01-02/mp4c-terminal-tools/s04.png",
+    "files/2027-01-02/mp4c-terminal-tools/s05.png"
+   ],
+   "mp4": [
+    "files/2027-01-02/mp4c-terminal-tools/mp4/s01.mp4",
+    "files/2027-01-02/mp4c-terminal-tools/mp4/s02.mp4",
+    "files/2027-01-02/mp4c-terminal-tools/mp4/s03.mp4",
+    "files/2027-01-02/mp4c-terminal-tools/mp4/s04.mp4",
+    "files/2027-01-02/mp4c-terminal-tools/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2027-01-02-mp4-terminal-tools.jpg",
+   "alt": "MP4 carousel: 8 terminal tools that make you faster. White slides, real GitHub logos, live star counts, ends with Comment TERMINAL.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "8 free terminal tools that make you faster. Your coding agent likes them too.\n⠀\nFind and move: fzf, ripgrep, zoxide, atuin. See and commit: lazygit, bat, starship, eza.\n⠀\nInstall 3 tonight: fzf, zoxide, lazygit.\n⠀\nComment TERMINAL and I’ll DM you all 8 links and my install script.\n⠀\n#terminal #developer #cli #productivity"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "8 free terminal tools that make you faster. Your coding agent likes them too. Comment TERMINAL for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "8 terminal tools that make you faster"
+     },
+     {
+      "label": "Pin description",
+      "text": "8 terminal tools that make you faster. best terminal tools, fzf, ripgrep, lazygit, zoxide, starship, developer productivity CLI. Free list: comment TERMINAL."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-03-mp4-translate-any-video",
+   "type": "carousel",
+   "title": "MP4 carousel: 4 free tools to translate any video",
+   "made": "2026-11-22",
+   "due": "2027-01-03",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2027-01-03/mp4c-translate-any-video/s01.png",
+    "slides": "files/2027-01-03/mp4c-translate-any-video/",
+    "linkedin_pdf": "files/2027-01-03/mp4c-translate-any-video/translate-any-video-linkedin.pdf",
+    "mp4": "files/2027-01-03/mp4c-translate-any-video/mp4/"
+   },
+   "slides": [
+    "files/2027-01-03/mp4c-translate-any-video/s01.png",
+    "files/2027-01-03/mp4c-translate-any-video/s02.png",
+    "files/2027-01-03/mp4c-translate-any-video/s03.png",
+    "files/2027-01-03/mp4c-translate-any-video/s04.png",
+    "files/2027-01-03/mp4c-translate-any-video/s05.png"
+   ],
+   "mp4": [
+    "files/2027-01-03/mp4c-translate-any-video/mp4/s01.mp4",
+    "files/2027-01-03/mp4c-translate-any-video/mp4/s02.mp4",
+    "files/2027-01-03/mp4c-translate-any-video/mp4/s03.mp4",
+    "files/2027-01-03/mp4c-translate-any-video/mp4/s04.mp4",
+    "files/2027-01-03/mp4c-translate-any-video/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2027-01-03-mp4-translate-any-video.jpg",
+   "alt": "MP4 carousel: 4 free tools to translate any video. White slides, real GitHub logos, live star counts, ends with Comment DUB.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "4 free, open-source tools to translate and dub your videos.\n⠀\npyVideoTrans, VideoLingo, Linly-Dubbing, plus yt-dlp to grab your own uploads.\n⠀\nStart with Spanish subtitles in VideoLingo, then try a dubbed version. Only videos you have rights to, and label AI dubbing.\n⠀\nComment DUB and I’ll DM you all 4 links.\n⠀\n#videotranslation #dubbing #opensource #contentcreator"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "4 free, open-source tools to translate and dub your videos. Comment DUB for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "4 free tools to translate any video"
+     },
+     {
+      "label": "Pin description",
+      "text": "4 free tools to translate any video. AI video translation free, VideoLingo, pyVideoTrans, AI dubbing open source, translate video subtitles. Free list: comment DUB."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
   }
  ],
  "labels": {
