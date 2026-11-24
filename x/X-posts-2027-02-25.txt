@@ -1,0 +1,23 @@
+﻿===== X POST 1 · 19:00 PKT · Architecture =====
+MAIN POST
+for transactional queues in a small solo app, you rarely need Kafka or RabbitMQ.
+⠀
+a plain Postgres jobs table with SELECT ... FOR UPDATE SKIP LOCKED handles thousands of reliable background jobs with zero extra services to babysit.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+developer horror story in 5 words:
+⠀
+"works fine on my localhost"
+
+
+===== X POST 3 · 23:00 PKT · Takes =====
+MAIN POST
+the funniest shift in 2026: code got almost free to generate, which made deleting unnecessary code 10x more valuable.
+⠀
+every extra feature you keep is extra surface area for agents to misunderstand.
+
+REPLY 1
+Weekly solo engineering notes: https://shadabdoai.substack.com
+

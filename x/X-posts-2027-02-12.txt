@@ -1,0 +1,26 @@
+﻿===== X POST 1 · 19:00 PKT · Harness =====
+MAIN POST
+why grep + targeted file reads beat dumping your whole repo into an agent:
+⠀
+small precise slices keep reasoning sharp. giant context dumps dilute attention and make models miss the exact 8 lines that actually broke.
+
+REPLY 1
+give the agent a fast search tool (ripgrep/fd) and tell it to inspect line ranges instead of catting 1,500-line files.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+me explaining my architecture to a friend: "it's a clean distributed event-driven edge stack"
+⠀
+the actual architecture: 1 Postgres table, 1 cron job, and a prayer
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+stale-while-revalidate headers on Cloudflare Workers are free speed magic for content sites:
+⠀
+serve the cached HTML in 25ms globally while refreshing quietly in the background. users never wait on a cold render.
+
+REPLY 1
+Weekly edge + AI engineering notes: https://shadabdoai.substack.com
+

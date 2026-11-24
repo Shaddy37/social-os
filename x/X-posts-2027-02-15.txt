@@ -1,0 +1,21 @@
+﻿===== X POST 1 · 19:00 PKT · Architecture =====
+MAIN POST
+soft-deletes (deleted_at) sound smart until every single query and unique email constraint has to remember 'AND deleted_at IS NULL'.
+⠀
+for most tables, a partial unique index WHERE deleted_at IS NULL saves hours of weird signup bugs.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+testing your own SaaS on an iPhone for the first time after 2 weeks on a 27-inch monitor is an instant horror movie.
+
+
+===== X POST 3 · 23:00 PKT · Economics =====
+MAIN POST
+one pattern that quietly saves 50%+ on batch AI jobs:
+⠀
+deduplicate and normalize inputs before calling the model. half of messy real-world queues repeat near-identical text that can hit a simple hash cache for $0.
+
+REPLY 1
+Real AI cost engineering weekly: https://shadabdoai.substack.com
+

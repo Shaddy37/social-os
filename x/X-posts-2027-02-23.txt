@@ -1,0 +1,21 @@
+﻿===== X POST 1 · 19:00 PKT · Architecture =====
+MAIN POST
+never expose internal database auto-increment IDs (1, 2, 3) in public SaaS URLs.
+⠀
+competitors immediately see your exact user count and anyone can guess /invoice/43. use UUIDv7 (time-sortable + index-friendly) or nanoid.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+the confidence of an AI model explaining a completely nonexistent CLI flag with full syntax examples should honestly be studied in psychology classes.
+
+
+===== X POST 3 · 23:00 PKT · Economics =====
+MAIN POST
+the cheapest way to speed up a slow multi-agent workflow isn't buying faster GPUs.
+⠀
+it's drawing the dependency graph and running independent steps in parallel instead of chaining 6 sequential calls.
+
+REPLY 1
+Real AI systems architecture weekly: https://shadabdoai.substack.com
+

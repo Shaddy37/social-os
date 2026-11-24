@@ -1,0 +1,28 @@
+﻿===== X POST 1 · 19:00 PKT · Economics =====
+MAIN POST
+before building a custom semantic search pipeline, check Postgres full-text search + trigram indexes first.
+⠀
+for 90% of small SaaS apps under 500k rows, plain Postgres search is faster, exact on product names, and $0 extra infra.
+
+REPLY 1
+add vector search only when real users search vague concepts that lexical queries actually fail on.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+biggest lie in tech:
+⠀
+"this quick hack is temporary, I will clean it up after launch"
+⠀
+(posted from a codebase still running a temporary hack from 2024)
+
+
+===== X POST 3 · 23:00 PKT · Takes =====
+MAIN POST
+most 'AI automation agencies' sell giant fragile Zapier/n8n spiders that collapse when 1 column gets renamed.
+⠀
+shipping a small typed repo with unit tests and git history takes the same week and actually survives real clients.
+
+REPLY 1
+More real builder takes weekly: https://shadabdoai.substack.com
+

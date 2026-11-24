@@ -1,0 +1,25 @@
+﻿===== X POST 1 · 19:00 PKT · Harness =====
+MAIN POST
+always verify an agent actually RAN the test suite instead of just saying 'all tests should now pass'.
+⠀
+'should pass' in agent-speak translates directly to 'I did not run it and line 14 does not compile.'
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+me: "why is prod down?"
+⠀
+logs: SyntaxError: Unexpected character in JSON at position 1
+⠀
+the 'JSON' returned by the upstream API: <html>502 Bad Gateway</html>
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+when calling third-party APIs from server code, check response.ok AND content-type before calling response.json().
+⠀
+half of ugly production crashes happen when an upstream outage returns an HTML error page instead of JSON.
+
+REPLY 1
+Weekly defensive coding notes: https://shadabdoai.substack.com
+

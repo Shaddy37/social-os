@@ -1,0 +1,28 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+why separating 'data fetching' from 'UI rendering' makes coding agents twice as reliable:
+⠀
+pure presentational components take typed props and have zero hidden side effects, so agents can redesign the UI without breaking your database calls.
+
+REPLY 1
+keep business logic and queries in src/lib/, keep components dumb and under 120 lines.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+client: "can we make it pop more?"
+⠀
+me: adds 1px darker border and +4px padding
+⠀
+client: "YES THIS IS PERFECT"
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+never trust Date comparisons built on client browser clocks for expiring trials, rate limits, or auth checks.
+⠀
+compute every expiry and quota window strictly on the server or in Postgres NOW().
+
+REPLY 1
+Real backend craft every week: https://shadabdoai.substack.com
+

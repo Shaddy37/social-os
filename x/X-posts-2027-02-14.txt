@@ -1,0 +1,26 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+why coding agents love introducing subtle N+1 database queries:
+⠀
+they write a clean map() loop over 50 items and put an await db.query() right inside it. looks totally fine with 3 local test rows, melts prod at 200 rows.
+
+REPLY 1
+habit: during review, scan every loop for await calls and replace them with 1 batched IN (...) query or a clean SQL join.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+me: "keep the fix minimal"
+⠀
+coding agent: *writes a 4-paragraph apology, invents 2 new TypeScript generics, and renames half the utils folder*
+
+
+===== X POST 3 · 23:00 PKT · Harness =====
+MAIN POST
+give your coding agent read access to your real build and test logs, not summaries.
+⠀
+copy-pasting 'the build failed' forces guessing. piping the exact stderr stack trace cuts fix cycles from 5 turns down to 1.
+
+REPLY 1
+Weekly notes on directing coding agents: https://shadabdoai.substack.com
+
