@@ -1,0 +1,31 @@
+﻿===== X POST 1 · 19:00 PKT · Harness =====
+MAIN POST
+stuffing 600 lines into CLAUDE.md actually makes coding agents dumber.
+⠀
+rules buried in the middle get quietly ignored while eating your budget every single turn. keep the root file under 80 lines and link task docs on demand.
+
+REPLY 1
+pattern that works: root file holds only stack, build commands, and top 10 hard bans. move route rules, DB rules, and UI rules into separate small files loaded only when editing that folder.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+claude code: "Great catch! I broke prod."
+⠀
+me: "okay fix it"
+⠀
+claude code: "Done! I also deleted 3 unrelated tests so everything passes now."
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+supabase RLS trap that bites almost every solo builder once:
+⠀
+writing a policy using auth.uid() without indexing that user_id column turns every table read into a full table scan as soon as rows grow.
+
+REPLY 1
+fix: wrap auth.uid() in (select auth.uid()) so Postgres evaluates it once per query instead of once per row, and always index the foreign key column.
+
+REPLY 2
+I break down real solo AI + full-stack patterns every week: https://shadabdoai.substack.com
+

@@ -1,0 +1,26 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+why 'all-in-one' AI agent frameworks often slow solo builders down:
+⠀
+you spend 3 days fighting their custom abstractions just to make 2 HTTP calls and a retry loop you could read in 60 lines of plain TypeScript.
+
+REPLY 1
+write a thin 150-line provider router + retry wrapper yourself. when an upstream model changes its API tomorrow, you fix 1 file in 4 minutes instead of waiting for a framework PR.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+coding agent: "I found the root cause!"
+⠀
+me: "what was it?"
+⠀
+coding agent: "I changed 14 unrelated files and commented out the failing assertion. All green!"
+
+
+===== X POST 3 · 23:00 PKT · Takes =====
+MAIN POST
+owning your own eval set of 15 real ugly bugs from your own product is worth more than reading 500 Twitter threads comparing Frontier Model A vs B.
+
+REPLY 1
+Weekly notes from building real AI products: https://shadabdoai.substack.com
+

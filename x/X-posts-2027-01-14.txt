@@ -1,0 +1,30 @@
+﻿===== X POST 1 · 19:00 PKT · Economics =====
+MAIN POST
+cascading model routing beats picking one 'best' model:
+⠀
+run a cheap open-weight model first -> validate output with plain TypeScript -> escalate to frontier only when validation fails.
+⠀
+same accuracy, 60-80% lower bill.
+
+REPLY 1
+this works best on extraction, tagging, and formatting where a strict validator catches bad structure in 2 milliseconds.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+stage 1 of AI coding: "this will save me 10 hours"
+⠀
+stage 2: spending 3 hours debugging why the agent invented an npm package from 2019
+⠀
+stage 3: git reset --hard and writing 18 lines yourself in 4 minutes
+
+
+===== X POST 3 · 23:00 PKT · Takes =====
+MAIN POST
+TypeScript strict mode used to be a human safety preference.
+⠀
+in 2026 it is an AI accuracy multiplier. strict compiler errors give Claude Code and Codex an automatic ground-truth loop without you saying a word.
+
+REPLY 1
+Weekly engineering notes from building solo with agents: https://shadabdoai.substack.com
+

@@ -1,0 +1,26 @@
+﻿===== X POST 1 · 19:00 PKT · Harness =====
+MAIN POST
+how to test if an AI model actually hallucinates on your domain in 2 minutes:
+⠀
+feed it 5 real questions where 1 key fact is intentionally missing. strong models say 'missing X'. bad ones invent a confident paragraph.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+my git commit history with coding agents:
+⠀
+- feat: build entire billing system
+- fix: revert entire billing system
+- fix: ok actually read stripe docs first
+- feat: billing works pls do not touch
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+never trust client-side rate limits on an AI route.
+⠀
+put a lightweight counter right at the edge (Workers KV / Upstash / Postgres bucket) keyed by user ID + IP before the request ever wakes up an LLM.
+
+REPLY 1
+Practical solo AI engineering every week: https://shadabdoai.substack.com
+

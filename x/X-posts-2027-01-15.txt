@@ -1,0 +1,31 @@
+﻿===== X POST 1 · 19:00 PKT · Harness =====
+MAIN POST
+giving 1 agent 40 MCP tools tanks its tool-selection accuracy.
+⠀
+every extra tool definition adds noise before the agent even reads your question. keep active tools under 10 or split into narrow agents per domain.
+
+REPLY 1
+when building ApePublish with 12+ specialised agents, narrowing each agent's toolset cut wrong tool calls way more than upgrading the base model did.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+just watched a $49/mo 'autonomous AI startup' wrap a 6-line prompt around a frontier model and charge 500 credits per click.
+⠀
+honestly respect the confidence.
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+why GoPickStack (224+ tools) runs with zero CMS database:
+⠀
+typed TypeScript arrays in src/lib/ + TanStack Start + Cloudflare Workers.
+⠀
+git is the CMS, TypeScript validates every field at build time, and pages load from the edge.
+
+REPLY 1
+catch: this shines for editorial, review, and docs sites where 1 builder or agents push commits. if non-tech writers need a GUI every hour, use a real DB.
+
+REPLY 2
+More real architecture notes every week: https://shadabdoai.substack.com
+

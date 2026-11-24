@@ -1,0 +1,30 @@
+﻿===== X POST 1 · 19:00 PKT · Takes =====
+MAIN POST
+everyone obsesses over prompt tricks when 80% of agent reliability comes from repo hygiene:
+⠀
+consistent naming, dead files deleted, fast unit tests, and one source of truth for types.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+the 5 stages of grief when an agent says 'I simplified your helper function':
+⠀
+1. oh nice
+2. wait why is the diff -340 lines
+3. where did billing go
+4. git checkout .
+5. coffee
+
+
+===== X POST 3 · 23:00 PKT · Micro-Thread =====
+MAIN POST
+structured outputs (JSON mode) don't guarantee logical truth. they only guarantee valid syntax.
+⠀
+an LLM will happily return valid JSON with an invented price or wrong date unless you validate values against source records.
+
+REPLY 1
+rule: validate syntax with Zod/Pydantic, then validate facts against real fetched inputs before writing anything to your DB.
+
+REPLY 2
+Weekly notes on reliable AI systems: https://shadabdoai.substack.com
+

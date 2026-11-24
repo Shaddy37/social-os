@@ -1,0 +1,24 @@
+﻿===== X POST 1 · 19:00 PKT · Architecture =====
+MAIN POST
+programmatic SEO dies fast when every /best/[slug] page shares the same thin template.
+⠀
+what actually survives: a dedicated rich content layer (guide-content.ts) with hand-verified comparisons, pricing caveats, and real tradeoffs per page.
+
+REPLY 1
+if a slug has no rich entry yet, do not index a hollow shell. noindex thin routes until real data is written.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+nothing humbles a developer faster than spending 90 minutes debugging a Supabase query only to realize RLS silently returned [] because you forgot 1 policy.
+
+
+===== X POST 3 · 23:00 PKT · Harness =====
+MAIN POST
+stop begging coding agents in English to follow code style.
+⠀
+wire a fast post-edit hook that runs eslint + tsc --noEmit automatically. agents obey red compiler errors 10x better than polite markdown paragraphs.
+
+REPLY 1
+Free weekly notes on directing coding agents: https://shadabdoai.substack.com
+
