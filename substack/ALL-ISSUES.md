@@ -1,6 +1,6 @@
 # Every Substack issue (Shadab Do AI)
 
-26 complete issues + 1 bench kit waiting for your runs, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
+27 complete issues + 1 bench kit waiting for your runs, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
 Each folder has: 02-ARTICLE-TO-PASTE.html (open in Chrome, copy all, paste into Substack), 01 reading copy, 03 plain text,
 04 title + subtitle + SEO, IMAGE-PLACEMENT, START-HERE, images/, and reader-kit/ (the free download).
 
@@ -106,3 +106,6 @@ Models default to polite flattery and the same safe '7/10' answers. Run one loca
 
 ## 2027-03-09 · Turn a Meeting Recording Into Tasks Without Uploading the Audio: Local Whisper, One Strict Prompt, and a Checker That Catches Invented Tasks
 - Files: dashboard/files/substack/2027-03-09-meeting-recording-to-tasks-local/ · 2,845 words · reader kit 14 tests
+
+## 2027-03-16 · Build a Support Bot That Says "I Don't Know": Answers Only From Your Docs, Cites the Section, and a 40-Question Test It Has to Pass Before Customers See It
+- Files: dashboard/files/substack/2027-03-16-support-bot-that-says-i-dont-know/ · 2,528 words · reader kit 12 tests

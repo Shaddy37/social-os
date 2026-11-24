@@ -1,0 +1,19 @@
+﻿TITLE:
+Build a Support Bot That Says "I Don't Know": Answers Only From Your Docs, Cites the Section, and a 40-Question Test It Has to Pass Before Customers See It
+
+SUBTITLE:
+An airline paid for a refund policy its chatbot invented. A coding tool lost subscribers over a rule its support bot made up. Here is the free kit that grades your bot on the questions it should refuse, not just the ones it should answer.
+
+ALTERNATE TITLES:
+- Half of a good support bot test is questions it should refuse. Here are 40, and a grader.
+- Your support bot will invent a policy one day. Here is the 40-question test that catches it first.
+- The no-AI baseline scored 32/40 and still made up 2 answers. Here is how to beat it honestly.
+
+SEO TITLE:
+How to Build a Support Chatbot That Says I Don't Know: Docs-Only Answers, Citations and a 40-Question Eval (Free Kit)
+
+SEO DESCRIPTION:
+Build a help-center bot that answers only from your docs, cites the section, refuses unknown questions and prompt injections, and is graded on a 40-question eval with Claude Code or the Anthropic API.
+
+TAGS:
+AI Customer Support, RAG, Claude, Evals, Prompt Injection
