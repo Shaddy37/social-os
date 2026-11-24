@@ -14035,9 +14035,11 @@
     "main": "files/2026-12-07/fbg-meme-agi-strawberry.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-24T00:52"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -14056,7 +14058,8 @@
    },
    "alt": "Two-panel pencil meme. Top: AI CEOs saying AGI is almost here, on a big stage with a giant robot on screen. Bottom: The AI, a small robot counting on its fingers at a single strawberry with smoke from its head.",
    "thumb": "assets/thumbs/fbg-2026-12-07-meme-agi-strawberry.png",
-   "due": "2026-12-10"
+   "due": "2026-12-10",
+   "skipped": {}
   },
   {
    "id": "fbg-2026-12-07-meme-skip-permissions",
