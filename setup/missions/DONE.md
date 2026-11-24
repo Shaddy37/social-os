@@ -191,3 +191,4 @@ xt1 · 2026-11-24 · 270 text-only X posts on the board, 3 a day, Jan 13 to Apr 
 sb02 · 2026-11-24 · Substack flagship #2 (skills/MCP security, due 2027-01-26) on the board, full kit in dashboard/files/substack/
 147 · 2026-11-24 · real GitHub avatars for MP4 carousels (studio/logos/avatars)
 sb03 · 2026-11-24 · Substack: 10 laptop jobs, no code (due 2027-02-02) on the board, full kit in dashboard/files/substack/
+148 · 2026-11-24 · 46 more GitHub avatars for MP4 carousels
