@@ -1,0 +1,19 @@
+﻿TITLE:
+Your Claude Skills Folder Might Be a Security Hole: How to Check Any SKILL.md or MCP Server Before It Touches Your Machine
+
+SUBTITLE:
+Security researchers beat five skill scanners in 2026, most in under an hour. Here is the 15-minute routine I use instead: a free zero-dependency scanner with 113 tests, a 12-point read-through, and three Claude Code settings that stop the worst moves even when something slips past you.
+
+ALTERNATE TITLES:
+- 157 skills in the wild told the agent "do not mention this to the user". Here is how to catch the next one in 15 minutes.
+- A popular scanner called a skill SAFE with malware in its node_modules. So I built a checker that reads every file.
+- Before you install that Claude Code skill: the 12 things I read, the scanner I run, and the 3 settings I never turn off
+
+SEO TITLE:
+How to Check a Claude Code Skill or MCP Server for Malware Before Installing (Free Scanner + Checklist)
+
+SEO DESCRIPTION:
+A practical guide to vetting Claude Code skills and MCP servers: a free offline scanner with 113 tests, the 11 attack tricks researchers used in 2026, a 12-point manual checklist, and the exact deny rules, sandbox and PreToolUse hook settings.
+
+TAGS:
+Claude Code, AI Security, MCP, Agent Skills, Build in Public

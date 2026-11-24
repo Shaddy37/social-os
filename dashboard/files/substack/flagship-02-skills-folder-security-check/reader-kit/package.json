@@ -1,0 +1,15 @@
+{
+  "name": "skill-check-kit",
+  "version": "1.0.0",
+  "description": "Read a Claude Code skill or MCP server before it reads you. Zero dependencies, Node 18+.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "skill-check": "bin/skill-check.mjs", "mcp-describe": "bin/mcp-describe.mjs" },
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "fixtures": "node tests/make-fixtures.mjs",
+    "check": "node bin/skill-check.mjs all",
+    "verify": "node bin/skill-check.mjs verify"
+  }
+}

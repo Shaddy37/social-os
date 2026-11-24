@@ -1,0 +1,4 @@
+tests/.fixtures/
+skills.lock.json
+*.report.md
+node_modules/

@@ -188,3 +188,4 @@ rv87 · 2026-11-23 · reels 83-98 finished on the board
 144 · 2026-11-24 · content studio committed (276 files): engine, 74 object cutouts, logos, fonts, IG + Ramon sources, tools, style guides; Vitamin C single fixed
 xv1 · 2026-11-24 · 90 Ruben-style X + FB profile visual posts on the board, Nov 25 to Feb 22 (extra lane, FB groups untouched)
 xt1 · 2026-11-24 · 270 text-only X posts on the board, 3 a day, Jan 13 to Apr 12 (humor 22:00 through Feb 22)
+sb02 · 2026-11-24 · Substack flagship #2 (skills/MCP security, due 2027-01-26) on the board, full kit in dashboard/files/substack/

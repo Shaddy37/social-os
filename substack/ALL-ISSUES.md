@@ -1,6 +1,6 @@
 # Every Substack issue (Shadab Do AI)
 
-20 complete issues, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
+21 complete issues, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
 Each folder has: 02-ARTICLE-TO-PASTE.html (open in Chrome, copy all, paste into Substack), 01 reading copy, 03 plain text,
 04 title + subtitle + SEO, IMAGE-PLACEMENT, START-HERE, images/, and reader-kit/ (the free download).
 
@@ -71,6 +71,10 @@ I built Page to Prompt, an extension that copies any web page as clean Markdown 
 ## 2027-01-24 · Stop Renting $200/Month Tools: Find Hidden Subscriptions Offline, Then Clone the Simple Ones in 30 Minutes
 Never connect your bank to a cloud AI. Run this 100% offline CSV script to catch hidden subscriptions, then clone simple rental tools locally in 30 minutes.
 1,516 words · reader kit 5 files · `dashboard/files/substack/2027-01-24-no-500-saas-offline-audit/` · board card `substack-2027-01-24-no-500-saas-offline-audit`
+
+## 2027-01-26 · Your Claude Skills Folder Might Be a Security Hole: How to Check Any SKILL.md or MCP Server Before It Touches Your Machine
+Security researchers beat five skill scanners in 2026, most in under an hour. Here is the 15-minute routine I use instead: a free zero-dependency scanner with 113 tests, a 12-point read-through, and three Claude Code settings that stop the worst moves even when something slips past you.
+6,392 words · reader kit 20 files · `dashboard/files/substack/flagship-02-skills-folder-security-check/` · board card `substack-flagship-02-skills-folder-security-check`
 
 ## 2027-01-31 · I Stopped Paying for After Effects: How to Render 60fps Product Launch Videos From One HTML File
 Skip $5K motion agencies and blurry AI video morphing. Use a deterministic window.seek(t) HTML stage, Playwright, and FFmpeg to export razor-sharp 16:9 and 9:16 launch videos in 15 minutes.

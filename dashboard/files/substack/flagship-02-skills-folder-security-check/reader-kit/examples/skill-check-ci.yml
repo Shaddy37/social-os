@@ -1,0 +1,24 @@
+# Copy to .github/workflows/skill-check.yml in a repo that ships .claude/skills.
+# Fails the pull request if a skill gets a STOP finding, or if pinned skills changed without a new lock.
+name: skill-check
+on:
+  pull_request:
+    paths: ['.claude/**', '.mcp.json', 'skills.lock.json']
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Get skill-check (pin a commit you reviewed)
+        run: git clone --depth 1 https://github.com/YOUR-NAME/skill-check-kit /tmp/skill-check
+      - name: Scan every project skill
+        run: |
+          code=0; node /tmp/skill-check/bin/skill-check.mjs all .claude/skills || code=$?
+          if [ $code -ge 2 ]; then echo "A skill has STOP findings. Read the report above."; exit 1; fi
+      - name: Pinned skills unchanged
+        if: hashFiles('skills.lock.json') != ''
+        run: node /tmp/skill-check/bin/skill-check.mjs verify --lockfile skills.lock.json

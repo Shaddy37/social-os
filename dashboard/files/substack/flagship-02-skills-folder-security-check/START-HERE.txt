@@ -1,0 +1,7 @@
+﻿1. Open 02-ARTICLE-TO-PASTE.html in Chrome (double-click it, not a text editor).
+2. Press Ctrl+A, Ctrl+C (Cmd+A, Cmd+C on Mac), then paste into the Substack post body.
+3. Paste the title and subtitle from 04-TITLE-AND-SUBTITLE.txt into their own fields.
+4. If an image did not come across, upload it from images/ at the spot listed in IMAGE-PLACEMENT.txt.
+5. Swap the Subscribe and Share lines for Substack's native buttons.
+6. Publish reader-kit/ as a public GitHub repo (or attach the zip) and link it in the 'Grab the free kit first' line.
+7. Before publishing: open a terminal in reader-kit/ (Node 18+), run npm test. It must end with 113 passed, 0 failed. No npm install needed.
