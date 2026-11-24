@@ -1,28 +1,22 @@
 #!/usr/bin/env bash
-# Mission 144: every finished Substack issue (20, Nov 29 to Feb 14) onto the board, full files in dashboard/files/substack/. Nothing removed.
-# The bundle comes from a short-lived link in setup/missions/144/bundle.json (Brain can only push text). sha256 + file count are checked before anything is written.
+# Commit the content studio: engine, object library, logos, fonts, IG week sources, Ramon kit, tools, style guides. Also fixes the Vitamin C single (Coffee label was hidden).
 set -u
-M=144; LOG=setup/missions/$M-run.log; D=setup/missions/$M
+M=144; W=studio; LOG=setup/missions/$M-run.log
 : > "$LOG"; say() { echo "$*" | tee -a "$LOG"; }
 git config user.name brain-bot; git config user.email brain-bot@users.noreply.github.com
 push() { for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && return 0; sleep 6; done; say "push failed"; }
-say "MISSION $M RUN, $(date -u +'%Y-%m-%d %H:%M') UTC"
-OK=1
-URL=$(node -p 'require("./setup/missions/144/bundle.json").url')
-SHA=$(node -p 'require("./setup/missions/144/bundle.json").sha256')
-N=$(node -p 'require("./setup/missions/144/bundle.json").expected_files')
-if curl -fsSL --retry 3 -o /tmp/b.zip "$URL"; then say "zip $(stat -c %s /tmp/b.zip) bytes"; else say "DOWNLOAD FAILED (the link may have expired, ask Brain for a fresh one)"; OK=0; fi
-if [ "$OK" = 1 ]; then if echo "$SHA  /tmp/b.zip" | sha256sum -c - >/dev/null; then say "sha256 OK"; else say "SHA256 MISMATCH"; OK=0; fi; fi
-if [ "$OK" = 1 ]; then C=$(python3 -c "import zipfile;print(len([i for i in zipfile.ZipFile('/tmp/b.zip').infolist() if not i.is_dir()]))"); if [ "$C" = "$N" ]; then say "files in zip: $C"; else say "FILE COUNT $C != $N"; OK=0; fi; fi
-if [ "$OK" = 1 ]; then if unzip -oq /tmp/b.zip -d .; then say "unzipped"; else say "UNZIP FAILED"; OK=0; fi; fi
+say "MISSION $M RUN ($W), $(date -u +'%Y-%m-%d %H:%M') UTC"
+OK=1; T=z8ygbxweyb
+curl -fsSL -H "Authorization: $CLICKUP_TOKEN" "https://api.clickup.com/api/v2/task/$T" -o /tmp/task.json || say "TASK FETCH FAILED"
+URL=$(node -e 'const t=require("/tmp/task.json");const a=(t.attachments||[]).filter(x=>(x.title||"").includes("month-'$W'.zip")).sort((x,y)=>(+y.date)-(+x.date))[0];console.log(a?a.url:"")')
+say "bundle url found: ${URL:+yes}"
+if [ -n "$URL" ] && { curl -fsSL -o /tmp/b.zip "$URL" || curl -fsSL -H "Authorization: $CLICKUP_TOKEN" -o /tmp/b.zip "$URL"; }; then say "zip $(stat -c %s /tmp/b.zip) bytes"; unzip -oq /tmp/b.zip -d . && say "unzipped" || { say "UNZIP FAILED"; OK=0; }; else say "DOWNLOAD FAILED"; OK=0; fi
+N=$(find studio -type f 2>/dev/null | wc -l); say "studio files: $N"
+[ "$N" -ge 200 ] || { say "TOO FEW FILES"; OK=0; }
+[ -s dashboard/files/2026-11-25/ig-px-rf-vitamin-c.png ] && say "vitamin C fix: present" || { say "vitamin C fix missing"; OK=0; }
+for f in studio/README.md studio/STYLE-PASCIO.md studio/STYLE-RAMON.md studio/MEMES.md studio/engine/px.py studio/tools/apply.cjs; do [ -s "$f" ] && say "ok $f" || { say "MISSING $f"; OK=0; }; done
 if [ "$OK" = 1 ]; then
-  cp dashboard/board.json /tmp/board.before.json
-  node $D/apply.cjs $D/pieces.json 2>&1 | tee -a "$LOG"; R2=${PIPESTATUS[0]}
-  if node -e 'JSON.parse(require("fs").readFileSync("dashboard/board.json","utf8"))'; then say "board.json is valid JSON"; else R2=9; say "board.json BROKEN"; fi
-  if [ "$R2" = 0 ]; then
-    echo "$M · $(date -u +%Y-%m-%d) · 20 Substack issues on the board (Nov 29 to Feb 14), full kits in dashboard/files/substack/" >> setup/missions/DONE.md
-    git add -A dashboard/board.json dashboard/files/substack substack/issues substack/ALL-ISSUES.md $D setup/missions/DONE.md
-    git commit -qm "mission $M: 20 Substack issues on the board with full files"; say "COMMITTED"
-  else cp /tmp/board.before.json dashboard/board.json; say "NOT COMMITTED (problems above)"; fi
+  echo "$M · $(date -u +%Y-%m-%d) · content studio committed ($N files): engine, 74 object cutouts, logos, fonts, IG + Ramon sources, tools, style guides; Vitamin C single fixed" >> setup/missions/DONE.md
+  git add -A studio dashboard/files/2026-11-25/ig-px-rf-vitamin-c.png dashboard/assets/thumbs/ig-2026-11-25-px-rf-vitamin-c.jpg setup/missions/DONE.md; git commit -qm "mission $M: content studio + Vitamin C fix"; say "COMMITTED"
 else say "NOT COMMITTED"; fi
 git add "$LOG"; git commit -qm "mission $M: run log"; push
