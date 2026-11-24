@@ -528,3 +528,27 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2027-01-02 | carousel-5-meals-week | object step carousel (Pascio style) | knowledge | omelette, one-pot pasta, rice bowls, salad, sunday soup | CTA: Reply MEALS |
 | 2027-01-03 | carousel-50-30-20 | object + UI step carousel (Pascio style) | knowledge | take-home, 50 needs, 30 wants, 20 savings, automate, monthly check | CTA: Reply BUDGET |
 | 2027-01-04 | carousel-better-meetings | object + UI step carousel (Pascio style) | knowledge | message test, agenda, 25 min speedy, owner, decisions, end early | CTA: Reply MEET |
+| 2027-01-05 | free-feels-expensive | labeled grid 3x3 (Pascio style) | insight | sleep walk library water friend notebook run quiet early | CTA: which one today |
+| 2027-01-05 | workout-need-buy | then vs now (Pascio style) | humor | sneakers vs watch shaker airpods dumbbells bottle | CTA: most useless gym buy |
+| 2027-01-06 | one-shortcut-a-week | hero object (Pascio style) | insight | keyboard, one shortcut a week, 52 by december | CTA: favorite shortcut |
+| 2027-01-06 | book-vs-phone-reading | split book vs phone (Pascio style) | relatable | books candle latte page 40 vs phone notifications page 2 | CTA: paper or screen |
+| 2027-01-07 | morning-by-apps | we ring apps (Pascio style) | humor | alarm snoozed, whatsapp 13, gmail 47, instagram reel, spotify same song, youtube 2h | CTA: which app first |
+| 2027-01-07 | bag-18-24-30 | age rows objects (Pascio style) | humor | 18 phone airpods energy, 24 laptop powerbank latte notebook, 30 bottle glasses bandage calculator | CTA: which age bag |
+| 2027-01-08 | clean-desk | object collage (Pascio style) | humor | laptop 4 cups tangled hub energy can notebook, 0 regrets | CTA: how many cups |
+| 2027-01-08 | fine-print | hero object (Pascio style) | insight | magnifier, fine print before agree, free trials | CTA: caught by a trial |
+| 2027-01-09 | desk-small-upgrades | labeled grid 2x3 (Pascio style) | knowledge | lamp plant monitor eye level keyboard water headphones | CTA: best thing on desk |
+| 2027-01-09 | payday-week-later | then vs now (Pascio style) | humor | cash card wallet vs empty wallet receipt noodles | CTA: how many days |
+| 2027-01-10 | sunday-scaries-plan | split scaries vs plan (Pascio style) | relatable | phone 4h scrolling blanket vs planner salad shoes sleep | CTA: which one tonight |
+| 2027-01-10 | bed-on-time | hero object (Pascio style) | insight | sleep mask, bed on time, monday thanks | CTA: what time bed |
+| 2027-01-11 | beat-monday-slump | ring of 6 (Pascio style) | knowledge | water, walk, one task, notifications off, album deep work, real lunch | CTA: save for monday |
+| 2027-01-11 | remote-workers-understand | labeled grid 3x3 (Pascio style) | relatable | camera off, 5 coffees, mute reflex, 8s commute, hoodie, slack dinner, plant, cafe, nap | CTA: tag a remote worker |
+| 2027-01-12 | days-left-2027 | hero object (Pascio style) | insight | hourglass, 353 days left, thing you postpone | CTA: what is the thing |
+| 2027-01-12 | posting-one-photo | split see vs took (Pascio style) | relatable | latte laptop post live vs 47 drafts 9 edits cold coffee 2 hours | CTA: how long last post |
+| 2027-01-05 | carousel-nutrition-label | object + UI step carousel (Pascio style) | knowledge | serving size, calories, added sugars, fiber protein, ingredients order, 5/20 DV | CTA: Reply LABEL |
+| 2027-01-06 | carousel-passwords-20-min | object + UI step carousel (Pascio style) | knowledge | password manager, email 2fa first, 2fa everywhere, haveibeenpwned, passkeys, backup codes | CTA: Reply SAFE |
+| 2027-01-07 | carousel-ai-learn-faster | chat + object step carousel (Pascio style) | knowledge | teacher explain, quiz me, find gaps, 2-week plan, explain mistake | CTA: Reply LEARN |
+| 2027-01-08 | carousel-desk-breaks | object + UI step carousel (Pascio style) | wellbeing | 20-20-20, shoulder rolls, wrist stretch, stand hourly, reminder | CTA: Reply MOVE |
+| 2027-01-09 | carousel-free-newsletter | object + UI step carousel (Pascio style) | knowledge | one topic, substack free, name, 300 words, 10 people, weekly day | CTA: Reply LETTER |
+| 2027-01-10 | carousel-clean-laptop | object step carousel (Pascio style) | knowledge | power off, dry cloth screen, never spray, 70% isopropyl, compressed air, dry | CTA: Reply CLEAN |
+| 2027-01-11 | carousel-faster-wifi | object + UI step carousel (Pascio style) | knowledge | router placement, interference, restart, 5ghz, firmware, ethernet | CTA: Reply WIFI |
+| 2027-01-12 | carousel-touch-typing | object + UI step carousel (Pascio style) | knowledge | home row, no looking, accuracy first, keybr monkeytype, 10 min daily | CTA: Reply TYPE |
