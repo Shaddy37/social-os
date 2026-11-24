@@ -1,7 +1,7 @@
 {
   "url": "https://search.clickup-sg.com/workspaces/9018822343/files/ogWeqEefOMTdX042WBwjEtdsP2V7YteOqV9DLVHeB8k",
   "sha256": "8ad70df0bd58275ca83db679be9d9c7377530253e8440c81aef8738112244959",
-  "expected_files": 138,
+  "expected_files": 81,
   "expires_at": "2026-11-24T11:01:15Z",
-  "note": "Approved by Shadab Nov 24, 15:46 PKT: Substack #14 CLAUDE.md diet (due 2027-02-16, full issue) + #1 five-setups bench kit (due 2027-02-09, NEEDS YOUR RUNS card). ALL-ISSUES.md updated."
+  "note": "Approved by Shadab Nov 24, 15:46 PKT: Substack #14 CLAUDE.md diet (due 2027-02-16, full issue) + #1 five-setups bench kit (due 2027-02-09, NEEDS YOUR RUNS card). Retry: first run counted folders as files."
 }
