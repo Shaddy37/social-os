@@ -1,0 +1,18 @@
+TITLE:
+I Stopped Paying for After Effects: How to Render 60fps Product Launch Videos From One HTML File
+
+SUBTITLE:
+Skip $5K motion agencies and blurry AI video morphing. Use a deterministic window.seek(t) HTML stage, Playwright, and FFmpeg to export razor-sharp 16:9 and 9:16 launch videos in 15 minutes.
+
+ALTERNATE TITLES:
+- Why AI video generators ruin SaaS demos (and the 1-file HTML + Playwright pipeline that renders crisp 60fps launch films)
+- One HTML file, zero After Effects: the open-source workflow solo devs use for 60fps launch videos.
+
+SEO TITLE:
+How to Render 60fps Product Launch Videos From HTML Using Claude Code, Playwright & FFmpeg
+
+SEO DESCRIPTION:
+Build razor-sharp 60fps SaaS launch videos and vertical shorts directly from one HTML file using a deterministic window.seek(t) clock, Playwright frame capture, and FFmpeg.
+
+TAGS:
+Product Launch, Claude Code, Playwright, FFmpeg, Motion Design
