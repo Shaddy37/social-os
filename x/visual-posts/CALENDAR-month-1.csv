@@ -1,0 +1,31 @@
+date,id,layout,title,slot_x,slot_fb
+2026-11-25,m1-01-weekend-mvp,bignum,Ship a SaaS MVP in one weekend.,21:00,20:00
+2026-11-26,m1-02-security-mistakes,mistakes,7 security mistakes vibe coders ship.,21:00,20:00
+2026-11-27,m1-03-ai-search-seo,pyramid,SEO in the AI search era.,21:00,20:00
+2026-11-28,m1-04-ai-writing-tells,versus,Your AI writing has tells.,21:00,20:00
+2026-11-29,m1-05-local-llm,steps,Run a local AI model in 10 minutes.,21:00,20:00
+2026-11-30,m1-06-automate-first,quadrant,What to automate first.,21:00,20:00
+2026-12-01,m1-07-git-cheatsheet,sheet,Git for vibe coders.,21:00,20:00
+2026-12-02,m1-08-validate-week,week,Validate a SaaS idea in 7 days.,21:00,20:00
+2026-12-03,m1-09-vibe-myths,myths,5 vibe coding myths.,21:00,20:00
+2026-12-04,m1-10-bookmark-post,anatomy,Anatomy of a post people bookmark.,21:00,20:00
+2026-12-05,m1-11-backend-matrix,matrix,Supabase vs Firebase vs Convex.,21:00,20:00
+2026-12-06,m1-12-one-idea-8-platforms,timeline,1 idea. 8 platforms. 60 minutes.,21:00,20:00
+2026-12-07,m1-13-ai-coding-levels,ladder,The 5 levels of AI coding.,21:00,20:00
+2026-12-08,m1-14-prelaunch-checklist,checklist,Pre-launch checklist for an AI-built app.,21:00,20:00
+2026-12-09,m1-15-bug-report,beforeafter,The bug report an agent can fix.,21:00,20:00
+2026-12-10,m1-16-content-to-clients,funnel,How free content turns into clients.,21:00,20:00
+2026-12-11,m1-17-seo-files,sheet,Every SEO file and tag on one page.,21:00,20:00
+2026-12-12,m1-18-expensive-ai-app,mistakes,Why your AI app costs so much.,21:00,20:00
+2026-12-13,m1-19-youtube-week,bignum,1 YouTube video into a week of content.,21:00,20:00
+2026-12-14,m1-20-ai-seo-myths,myths,5 AI SEO myths to drop.,21:00,20:00
+2026-12-15,m1-21-pgvector-search,steps,Add AI search to your app with Supabase.,21:00,20:00
+2026-12-16,m1-22-landing-page,versus,Delete this from your landing page.,21:00,20:00
+2026-12-17,m1-23-what-to-repurpose,quadrant,Which posts to repurpose.,21:00,20:00
+2026-12-18,m1-24-automation-levels,ladder,5 levels of automation for a solo founder.,21:00,20:00
+2026-12-19,m1-25-answer-first-intro,beforeafter,Rewrite your intro for AI search.,21:00,20:00
+2026-12-20,m1-26-hosting-matrix,matrix,Where to host your AI-built app.,21:00,20:00
+2026-12-21,m1-27-x-from-zero,week,Start on X from zero in 7 days.,21:00,20:00
+2026-12-22,m1-28-oss-swaps,sheet,Free open-source swaps for paid AI tools.,21:00,20:00
+2026-12-23,m1-29-landing-90min,timeline,Idea to live landing page in 90 minutes.,21:00,20:00
+2026-12-24,m1-30-before-you-pay,checklist,Before you pay for any AI tool.,21:00,20:00
