@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["Bash(npm test)", "Bash(node --test*)", "Bash(node src/cli.js *)", "Bash(git status)", "Bash(git diff*)", "Bash(git log*)"],
+    "deny": ["Read(./.env)", "Edit(./data/bookmarks.json)", "Write(./data/bookmarks.json)"]
+  }
+}

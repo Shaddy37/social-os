@@ -1,0 +1,10 @@
+﻿images/cover.jpg
+Placement: Very top of the body. Also upload it as the post cover / social preview image in Substack settings.
+Caption: none
+Alt text: Risograph illustration of a long CLAUDE.md scroll being cut in half by orange scissors. The bottom half falls apart into drawers labeled rules/, skills/ and settings and a wastebasket labeled delete, with strips reading follow best practices, directory tree and think step by step. Headline: Delete half your CLAUDE.md. Keep what the code cannot tell.
+
+images/diagram.png
+Placement: Directly under the Subscribe line, before "Why shorter wins: four sources that agree".
+Caption: The whole diet in six steps. The probe test at the end is how you know you cut fat, not muscle.
+Alt text: Six-step diet loop: run the diet on your repo, read the report, fix stale lines first, move hard rules into settings and hooks, move folder rules and procedures into rules and skills, then run the ten-question probe test in a fresh session.
+

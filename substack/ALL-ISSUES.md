@@ -1,6 +1,6 @@
 # Every Substack issue (Shadab Do AI)
 
-22 complete issues, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
+23 complete issues + 1 bench kit waiting for your runs, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
 Each folder has: 02-ARTICLE-TO-PASTE.html (open in Chrome, copy all, paste into Substack), 01 reading copy, 03 plain text,
 04 title + subtitle + SEO, IMAGE-PLACEMENT, START-HERE, images/, and reader-kit/ (the free download).
 
@@ -88,6 +88,13 @@ Rename 400 photos by the date they were taken. Merge three banks' statements int
 Stop burning $250/month on cloud bills before user #1 pays you. Every verified free tier (Cloudflare Workers, Supabase, Resend, PostHog, OpenCode), the hidden caps that bite founders, and a local stack-check CLI.
 1,356 words · reader kit 6 files · `dashboard/files/substack/2027-02-07-zero-budget-ai-builder-stack/` · board card `substack-2027-02-07-zero-budget-ai-builder-stack`
 
+## 2027-02-09 · [NEEDS YOUR RUNS] Five Claude Code setups, one task, one scorecard
+- Kit: dashboard/files/substack/2027-02-09-four-claude-code-setups-bench/ · run sheet inside
+
 ## 2027-02-14 · Never Ask AI 'Is This Good?': The 3-Hat Hostile Review System That Catches Broken Code, UI Slop, and Weak Copy Before Launch
 Models default to polite flattery and the same safe '7/10' answers. Run one local static scanner plus three isolated hostile critics (AppSec, Design QA, Skeptical Buyer) before user #100 finds your bugs.
 1,449 words · reader kit 7 files · `dashboard/files/substack/2027-02-14-never-ask-ai-is-this-good/` · board card `substack-2027-02-14-never-ask-ai-is-this-good`
+
+## 2027-02-16 · Delete Half Your CLAUDE.md: What an ETH Zurich Study, Anthropic's Own Docs and the Creator of Claude Code Say Belongs in It (Free Diet Tool)
+- Files: dashboard/files/substack/2027-02-16-delete-half-your-claude-md/ · 4,198 words · reader kit 40 tests
+

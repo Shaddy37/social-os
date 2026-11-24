@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": 1,
+      "url": "https://www.calnewport.com/books/deep-work/",
+      "title": "Deep Work by Cal Newport",
+      "tags": [
+        "reading",
+        "focus"
+      ],
+      "addedAt": "2025-11-02T09:12:00.000Z"
+    },
+    {
+      "id": 2,
+      "url": "https://en.wikipedia.org/wiki/Pomodoro_Technique",
+      "title": "Pomodoro Technique",
+      "tags": [
+        "focus",
+        "productivity"
+      ],
+      "addedAt": "2025-11-05T18:40:00.000Z"
+    },
+    {
+      "id": 3,
+      "url": "https://nodejs.org/api/test.html",
+      "title": "Node.js test runner docs",
+      "tags": [
+        "dev",
+        "node"
+      ],
+      "addedAt": "2025-12-01T10:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "title": "MDN JavaScript guide",
+      "tags": [
+        "dev"
+      ],
+      "addedAt": "2025-12-03T08:30:00.000Z"
+    },
+    {
+      "id": 5,
+      "url": "https://www.seriouseats.com/dal-recipe-example",
+      "title": "",
+      "tags": [
+        "food"
+      ],
+      "addedAt": "2025-12-10T19:05:00.000Z"
+    },
+    {
+      "id": 6,
+      "url": "https://example.com/legacy-import-1",
+      "title": null,
+      "tags": [
+        "reading"
+      ],
+      "addedAt": "2025-06-01T00:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "url": "https://paulgraham.com/makersschedule.html",
+      "title": "Maker's Schedule, Manager's Schedule",
+      "tags": [
+        "focus",
+        "reading"
+      ],
+      "addedAt": "2026-01-04T07:15:00.000Z"
+    },
+    {
+      "id": 8,
+      "url": "https://github.com/nodejs/node",
+      "title": "nodejs/node on GitHub",
+      "tags": [
+        "dev",
+        "node",
+        "oss"
+      ],
+      "addedAt": "2026-01-09T12:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "url": "https://example.com/legacy-import-2",
+      "title": null,
+      "tags": [],
+      "addedAt": "2025-06-01T00:00:01.000Z"
+    },
+    {
+      "id": 10,
+      "url": "https://www.bbcgoodfood.com/recipes/collection/curry",
+      "title": "Curry recipes",
+      "tags": [
+        "food",
+        "cooking"
+      ],
+      "addedAt": "2026-02-14T20:20:00.000Z"
+    },
+    {
+      "id": 11,
+      "url": "https://jamesclear.com/atomic-habits",
+      "title": "Atomic Habits summary",
+      "tags": [
+        "reading",
+        "productivity"
+      ],
+      "addedAt": "2026-03-01T06:45:00.000Z"
+    },
+    {
+      "id": 12,
+      "url": "https://web.dev/articles/vitals",
+      "title": "Web Vitals",
+      "tags": [
+        "dev",
+        "performance"
+      ],
+      "addedAt": "2026-03-08T11:11:00.000Z"
+    }
+  ]
+}
