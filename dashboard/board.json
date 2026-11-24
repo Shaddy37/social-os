@@ -46430,6 +46430,468 @@
    "style": "Charlie logo roster",
    "due": "2026-11-24",
    "moved_from": "2026-11-26"
+  },
+  {
+   "id": "ig-2026-12-02-mp4-free-coding-agents",
+   "type": "carousel",
+   "title": "MP4 carousel: 7 free coding agents beyond Claude Code",
+   "made": "2026-11-22",
+   "due": "2026-12-02",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-02/mp4c-free-coding-agents/s01.png",
+    "slides": "files/2026-12-02/mp4c-free-coding-agents/",
+    "linkedin_pdf": "files/2026-12-02/mp4c-free-coding-agents/free-coding-agents-linkedin.pdf",
+    "mp4": "files/2026-12-02/mp4c-free-coding-agents/mp4/"
+   },
+   "slides": [
+    "files/2026-12-02/mp4c-free-coding-agents/s01.png",
+    "files/2026-12-02/mp4c-free-coding-agents/s02.png",
+    "files/2026-12-02/mp4c-free-coding-agents/s03.png",
+    "files/2026-12-02/mp4c-free-coding-agents/s04.png",
+    "files/2026-12-02/mp4c-free-coding-agents/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-02/mp4c-free-coding-agents/mp4/s01.mp4",
+    "files/2026-12-02/mp4c-free-coding-agents/mp4/s02.mp4",
+    "files/2026-12-02/mp4c-free-coding-agents/mp4/s03.mp4",
+    "files/2026-12-02/mp4c-free-coding-agents/mp4/s04.mp4",
+    "files/2026-12-02/mp4c-free-coding-agents/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-02-mp4-free-coding-agents.jpg",
+   "alt": "MP4 carousel: 7 free coding agents beyond Claude Code. White slides, real GitHub logos, live star counts, ends with Comment CODE.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "7 free coding agents beyond Claude Code. All open source.\n⠀\nIn your terminal: Codex, Gemini CLI, Qwen Code, Crush. In your editor: OpenHands, Cline, Kilo Code.\n⠀\nTry 2 this week: Gemini CLI in the terminal, Cline in VS Code. Same small task, keep the one whose diff you understand faster.\n⠀\nComment CODE and I’ll DM you all 7 links with the install line for each.\n⠀\n#codingagents #opensource #geminicli #vibecoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "7 free coding agents beyond Claude Code. All open source. Comment CODE for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "7 free coding agents beyond Claude Code"
+     },
+     {
+      "label": "Pin description",
+      "text": "7 free coding agents beyond Claude Code. free AI coding agents, Codex CLI, Gemini CLI, OpenHands, Cline, Kilo Code, open source Claude Code alternatives. Free list: comment CODE."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-03-mp4-free-ai-video-tools",
+   "type": "carousel",
+   "title": "MP4 carousel: 8 free tools to make AI videos",
+   "made": "2026-11-22",
+   "due": "2026-12-03",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-03/mp4c-free-ai-video-tools/s01.png",
+    "slides": "files/2026-12-03/mp4c-free-ai-video-tools/",
+    "linkedin_pdf": "files/2026-12-03/mp4c-free-ai-video-tools/free-ai-video-tools-linkedin.pdf",
+    "mp4": "files/2026-12-03/mp4c-free-ai-video-tools/mp4/"
+   },
+   "slides": [
+    "files/2026-12-03/mp4c-free-ai-video-tools/s01.png",
+    "files/2026-12-03/mp4c-free-ai-video-tools/s02.png",
+    "files/2026-12-03/mp4c-free-ai-video-tools/s03.png",
+    "files/2026-12-03/mp4c-free-ai-video-tools/s04.png",
+    "files/2026-12-03/mp4c-free-ai-video-tools/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-03/mp4c-free-ai-video-tools/mp4/s01.mp4",
+    "files/2026-12-03/mp4c-free-ai-video-tools/mp4/s02.mp4",
+    "files/2026-12-03/mp4c-free-ai-video-tools/mp4/s03.mp4",
+    "files/2026-12-03/mp4c-free-ai-video-tools/mp4/s04.mp4",
+    "files/2026-12-03/mp4c-free-ai-video-tools/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-03-mp4-free-ai-video-tools.jpg",
+   "alt": "MP4 carousel: 8 free tools to make AI videos. White slides, real GitHub logos, live star counts, ends with Comment VIDEO.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "8 free, open-source tools to make AI videos.\n⠀\nMake videos: MoneyPrinterTurbo, Remotion, FramePack. Video models: Open-Sora, Wan 2.1, CogVideoX, HunyuanVideo, LTX-Video.\n⠀\nNo GPU? Start with Remotion or MoneyPrinterTurbo. Have a gaming GPU? Try FramePack.\n⠀\nComment VIDEO and I’ll DM you all 8 links and my first-video recipe.\n⠀\n#aivideo #opensource #remotion #texttovideo"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "8 free, open-source tools to make AI videos. Comment VIDEO for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "8 free tools to make AI videos"
+     },
+     {
+      "label": "Pin description",
+      "text": "8 free tools to make AI videos. free AI video generator open source, Remotion, MoneyPrinterTurbo, Wan 2.1, FramePack, LTX-Video. Free list: comment VIDEO."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-04-mp4-free-ai-voice-tools",
+   "type": "carousel",
+   "title": "MP4 carousel: 7 free AI voice tools that run offline",
+   "made": "2026-11-22",
+   "due": "2026-12-04",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-04/mp4c-free-ai-voice-tools/s01.png",
+    "slides": "files/2026-12-04/mp4c-free-ai-voice-tools/",
+    "linkedin_pdf": "files/2026-12-04/mp4c-free-ai-voice-tools/free-ai-voice-tools-linkedin.pdf",
+    "mp4": "files/2026-12-04/mp4c-free-ai-voice-tools/mp4/"
+   },
+   "slides": [
+    "files/2026-12-04/mp4c-free-ai-voice-tools/s01.png",
+    "files/2026-12-04/mp4c-free-ai-voice-tools/s02.png",
+    "files/2026-12-04/mp4c-free-ai-voice-tools/s03.png",
+    "files/2026-12-04/mp4c-free-ai-voice-tools/s04.png",
+    "files/2026-12-04/mp4c-free-ai-voice-tools/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-04/mp4c-free-ai-voice-tools/mp4/s01.mp4",
+    "files/2026-12-04/mp4c-free-ai-voice-tools/mp4/s02.mp4",
+    "files/2026-12-04/mp4c-free-ai-voice-tools/mp4/s03.mp4",
+    "files/2026-12-04/mp4c-free-ai-voice-tools/mp4/s04.mp4",
+    "files/2026-12-04/mp4c-free-ai-voice-tools/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-04-mp4-free-ai-voice-tools.jpg",
+   "alt": "MP4 carousel: 7 free AI voice tools that run offline. White slides, real GitHub logos, live star counts, ends with Comment VOICE.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "7 free AI voice tools that run offline on your own machine.\n⠀\nStudios: VoiceStudio, OpenVoice, Fish Speech. Models: Chatterbox, Dia, F5-TTS, Kokoro.\n⠀\nSmall laptop? Kokoro. Natural voiceovers? Chatterbox. Full studio app? VoiceStudio. Only clone voices you own or have permission to use.\n⠀\nComment VOICE and I’ll DM you all 7 links and my voiceover settings.\n⠀\n#texttospeech #aivoice #opensource #voiceover"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "7 free AI voice tools that run offline on your own machine. Comment VOICE for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "7 free AI voice tools that run offline"
+     },
+     {
+      "label": "Pin description",
+      "text": "7 free AI voice tools that run offline. free text to speech open source, ElevenLabs alternative, Kokoro TTS, Chatterbox, Fish Speech, F5-TTS, offline AI voice. Free list: comment VOICE."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-05-mp4-your-own-chatgpt",
+   "type": "carousel",
+   "title": "MP4 carousel: run your own ChatGPT with 6 free apps",
+   "made": "2026-11-22",
+   "due": "2026-12-05",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-05/mp4c-your-own-chatgpt/s01.png",
+    "slides": "files/2026-12-05/mp4c-your-own-chatgpt/",
+    "linkedin_pdf": "files/2026-12-05/mp4c-your-own-chatgpt/your-own-chatgpt-linkedin.pdf",
+    "mp4": "files/2026-12-05/mp4c-your-own-chatgpt/mp4/"
+   },
+   "slides": [
+    "files/2026-12-05/mp4c-your-own-chatgpt/s01.png",
+    "files/2026-12-05/mp4c-your-own-chatgpt/s02.png",
+    "files/2026-12-05/mp4c-your-own-chatgpt/s03.png",
+    "files/2026-12-05/mp4c-your-own-chatgpt/s04.png",
+    "files/2026-12-05/mp4c-your-own-chatgpt/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-05/mp4c-your-own-chatgpt/mp4/s01.mp4",
+    "files/2026-12-05/mp4c-your-own-chatgpt/mp4/s02.mp4",
+    "files/2026-12-05/mp4c-your-own-chatgpt/mp4/s03.mp4",
+    "files/2026-12-05/mp4c-your-own-chatgpt/mp4/s04.mp4",
+    "files/2026-12-05/mp4c-your-own-chatgpt/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-05-mp4-your-own-chatgpt.jpg",
+   "alt": "MP4 carousel: run your own ChatGPT with 6 free apps. White slides, real GitHub logos, live star counts, ends with Comment CHAT.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Your own ChatGPT with 6 free, open-source apps. Your models, your data.\n⠀\nOpen WebUI, NextChat, AnythingLLM, Cherry Studio, Chatbox, Khoj.\n⠀\nEasiest setup: Ollama for the model, Open WebUI for the chat window. Ten minutes, chats never leave your computer.\n⠀\nComment CHAT and I’ll DM you all 6 links and the 10-minute setup.\n⠀\n#selfhosted #ollama #openwebui #localai"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Your own ChatGPT with 6 free, open-source apps. Your models, your data. Comment CHAT for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "run your own ChatGPT with 6 free apps"
+     },
+     {
+      "label": "Pin description",
+      "text": "run your own ChatGPT with 6 free apps. self-hosted ChatGPT alternative, Open WebUI, Ollama, AnythingLLM, NextChat, Chatbox, private local AI chat. Free list: comment CHAT."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-06-mp4-second-brain-apps",
+   "type": "carousel",
+   "title": "MP4 carousel: 7 free apps for your second brain",
+   "made": "2026-11-22",
+   "due": "2026-12-06",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-06/mp4c-second-brain-apps/s01.png",
+    "slides": "files/2026-12-06/mp4c-second-brain-apps/",
+    "linkedin_pdf": "files/2026-12-06/mp4c-second-brain-apps/second-brain-apps-linkedin.pdf",
+    "mp4": "files/2026-12-06/mp4c-second-brain-apps/mp4/"
+   },
+   "slides": [
+    "files/2026-12-06/mp4c-second-brain-apps/s01.png",
+    "files/2026-12-06/mp4c-second-brain-apps/s02.png",
+    "files/2026-12-06/mp4c-second-brain-apps/s03.png",
+    "files/2026-12-06/mp4c-second-brain-apps/s04.png",
+    "files/2026-12-06/mp4c-second-brain-apps/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-06/mp4c-second-brain-apps/mp4/s01.mp4",
+    "files/2026-12-06/mp4c-second-brain-apps/mp4/s02.mp4",
+    "files/2026-12-06/mp4c-second-brain-apps/mp4/s03.mp4",
+    "files/2026-12-06/mp4c-second-brain-apps/mp4/s04.mp4",
+    "files/2026-12-06/mp4c-second-brain-apps/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-06-mp4-second-brain-apps.jpg",
+   "alt": "MP4 carousel: 7 free apps for your second brain. White slides, real GitHub logos, live star counts, ends with Comment BRAIN.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "7 free, open-source apps to build your second brain.\n⠀\nNotes: AFFiNE, Joplin, Logseq. Knowledge bases: Memos, SiYuan, Outline, Trilium.\n⠀\nPick by how you think: pages and boards (AFFiNE), links and daily notes (Logseq), quick capture (Memos). Use one for 30 days.\n⠀\nComment BRAIN and I’ll DM you all 7 links and my daily note template.\n⠀\n#secondbrain #notetaking #opensource #productivity"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "7 free, open-source apps to build your second brain. Comment BRAIN for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "7 free apps for your second brain"
+     },
+     {
+      "label": "Pin description",
+      "text": "7 free apps for your second brain. second brain apps open source, Notion alternative, AFFiNE, Logseq, Joplin, Memos, Obsidian alternative. Free list: comment BRAIN."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-07-mp4-free-ai-image-tools",
+   "type": "carousel",
+   "title": "MP4 carousel: 6 free AI image tools that run on your PC",
+   "made": "2026-11-22",
+   "due": "2026-12-07",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-07/mp4c-free-ai-image-tools/s01.png",
+    "slides": "files/2026-12-07/mp4c-free-ai-image-tools/",
+    "linkedin_pdf": "files/2026-12-07/mp4c-free-ai-image-tools/free-ai-image-tools-linkedin.pdf",
+    "mp4": "files/2026-12-07/mp4c-free-ai-image-tools/mp4/"
+   },
+   "slides": [
+    "files/2026-12-07/mp4c-free-ai-image-tools/s01.png",
+    "files/2026-12-07/mp4c-free-ai-image-tools/s02.png",
+    "files/2026-12-07/mp4c-free-ai-image-tools/s03.png",
+    "files/2026-12-07/mp4c-free-ai-image-tools/s04.png",
+    "files/2026-12-07/mp4c-free-ai-image-tools/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-07/mp4c-free-ai-image-tools/mp4/s01.mp4",
+    "files/2026-12-07/mp4c-free-ai-image-tools/mp4/s02.mp4",
+    "files/2026-12-07/mp4c-free-ai-image-tools/mp4/s03.mp4",
+    "files/2026-12-07/mp4c-free-ai-image-tools/mp4/s04.mp4",
+    "files/2026-12-07/mp4c-free-ai-image-tools/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-07-mp4-free-ai-image-tools.jpg",
+   "alt": "MP4 carousel: 6 free AI image tools that run on your PC. White slides, real GitHub logos, live star counts, ends with Comment IMAGE.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "6 free AI image tools that run on your own PC.\n⠀\nCreate: Stable Diffusion WebUI, Forge, Krita AI Diffusion. Fix: Upscayl, Real-ESRGAN, rembg.\n⠀\nStart with one click: Upscayl for upscaling, rembg for cutouts. Generation runs best on a GPU, the fixers work on most laptops.\n⠀\nComment IMAGE and I’ll DM you all 6 links and my upscaling settings.\n⠀\n#aiimages #stablediffusion #opensource #upscaling"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "6 free AI image tools that run on your own PC. Comment IMAGE for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "6 free AI image tools that run on your PC"
+     },
+     {
+      "label": "Pin description",
+      "text": "6 free AI image tools that run on your PC. free AI image tools open source, Stable Diffusion WebUI, Upscayl, Real-ESRGAN, rembg background remover, Krita AI. Free list: comment IMAGE."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-08-mp4-vibe-coder-repos",
+   "type": "carousel",
+   "title": "MP4 carousel: 7 GitHub repos to star if you vibe code",
+   "made": "2026-11-22",
+   "due": "2026-12-08",
+   "note": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 5 (MP4 + still + LinkedIn PDF)",
+   "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "style": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+   "files": {
+    "main": "files/2026-12-08/mp4c-vibe-coder-repos/s01.png",
+    "slides": "files/2026-12-08/mp4c-vibe-coder-repos/",
+    "linkedin_pdf": "files/2026-12-08/mp4c-vibe-coder-repos/vibe-coder-repos-linkedin.pdf",
+    "mp4": "files/2026-12-08/mp4c-vibe-coder-repos/mp4/"
+   },
+   "slides": [
+    "files/2026-12-08/mp4c-vibe-coder-repos/s01.png",
+    "files/2026-12-08/mp4c-vibe-coder-repos/s02.png",
+    "files/2026-12-08/mp4c-vibe-coder-repos/s03.png",
+    "files/2026-12-08/mp4c-vibe-coder-repos/s04.png",
+    "files/2026-12-08/mp4c-vibe-coder-repos/s05.png"
+   ],
+   "mp4": [
+    "files/2026-12-08/mp4c-vibe-coder-repos/mp4/s01.mp4",
+    "files/2026-12-08/mp4c-vibe-coder-repos/mp4/s02.mp4",
+    "files/2026-12-08/mp4c-vibe-coder-repos/mp4/s03.mp4",
+    "files/2026-12-08/mp4c-vibe-coder-repos/mp4/s04.mp4",
+    "files/2026-12-08/mp4c-vibe-coder-repos/mp4/s05.mp4"
+   ],
+   "thumb": "assets/thumbs/ig-2026-12-08-mp4-vibe-coder-repos.jpg",
+   "alt": "MP4 carousel: 7 GitHub repos to star if you vibe code. White slides, real GitHub logos, live star counts, ends with Comment VIBE.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "7 GitHub repos to star if you vibe code. Live star counts on every slide.\n⠀\nFor your agent: awesome-design-md, Caveman, Taste Skill, Agent Skills. For your app: shadcn/ui, Dyad, bolt.new.\n⠀\nAdd 2 today: Taste Skill so your UI looks less AI, shadcn/ui for real components.\n⠀\nComment VIBE and I’ll DM you all 7 links.\n⠀\n#vibecoding #github #shadcn #claudecode"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "7 GitHub repos to star if you vibe code. Live star counts on every slide. Comment VIBE for the list."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "7 GitHub repos to star if you vibe code"
+     },
+     {
+      "label": "Pin description",
+      "text": "7 GitHub repos to star if you vibe code. vibe coding GitHub repos, shadcn/ui, agent skills, Claude Code skills, Dyad, bolt.new, AI coding. Free list: comment VIBE."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
   }
  ],
  "labels": {

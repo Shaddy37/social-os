@@ -196,3 +196,4 @@ sb03 · 2026-11-24 · Substack: 10 laptop jobs, no code (due 2027-02-02) on the 
 145 · 2026-11-24 · Claude plugin store LinkedIn post (36-plugin roster GIF) on the board for Thu Nov 26, gate passed
 150 · 2026-11-24 · more GitHub avatars for MP4 carousels batch 2
 145b · 2026-11-24 · plugin store LinkedIn post moved to today
+151 · 2026-11-24 · 7 daily MP4 carousels (hero v2 covers: launch, film, wave, chat, graph, polaroid, star), Dec 2 to Dec 8, extra
