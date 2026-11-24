@@ -465,3 +465,24 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2026-12-12 | carousel-first-1000 | object + UI step carousel (Pascio style) | knowledge | 1000/6 = 167 a month 5.50 a day, separate account, automate, cancel 2 subs, sell 3 things, track weekly | CTA: Reply SAVE |
 | 2026-12-13 | carousel-year-review | object + UI step carousel (Pascio style) | knowledge | best moment, finished, drained, stop doing, one word | CTA: Reply REVIEW |
 | 2026-12-14 | carousel-stop-overthinking | object + UI step carousel (Pascio style) | knowledge | 10-10-10 suzy welch, one-way two-way doors, deadline, worst case, dont re-decide | CTA: Reply DECIDE |
+| 2026-12-15 | holiday-break-plan | object collage (Pascio style) | relatable | passport blanket, slack check one thing, laptop, out of office on, controller mug | CTA: logging off yes or no |
+| 2026-12-15 | desk-worker-gifts | labeled grid 3x3 (Pascio style) | knowledge | lamp mug planner headphones snake plant blanket bottle keyboard walking shoes | CTA: tag the desk worker |
+| 2026-12-16 | christmas-10-26 | then vs now (Pascio style) | relatable | gift box controller vs empty wallet receipt slack quick one | CTA: best gift as a kid |
+| 2026-12-16 | gift-of-time | hero object (Pascio style) | wellbeing | hourglass, full attention phone in pocket | CTA: send to someone |
+| 2026-12-17 | ai-signups-vs-use | split two piles (Pascio style) | relatable | 12 ai tools signed up vs 2 used, monthly bill ouch | CTA: how many paying for |
+| 2026-12-17 | rest-holidays | labeled ring (Pascio style) | wellbeing | laptop drawer, log out work apps, walk daily, fun book, coffee friend, goals january | CTA: save for the week |
+| 2026-12-18 | christmas-list-ages | age rows with objects (Pascio style) | relatable | 8 controller gift, 16 airpods phone sneakers, 26 sleep cash grass | CTA: one thing on your list |
+| 2026-12-18 | family-thinks-i-do | we ring apps (Pascio style) | humor | youtube videos, instagram post, chatgpt robot, gmail emails, slack chat, spotify music, something with computers | CTA: how family describes your job |
+| 2026-12-19 | always-at-1 | labeled grid 2x3 (Pascio style) | humor | phone airport, power bank, airpods mid call, laptop demo, watch morning, controller boss | CTA: which one this week |
+| 2026-12-19 | finish-one-thing | hero object (Pascio style) | insight | treasure map red flag, finish one thing before the next | CTA: what will you finish |
+| 2026-12-20 | shopping-2pm-1am | then vs now (Pascio style) | relatable | card planner vs card monitor keyboard lamp | CTA: worst thing after midnight |
+| 2026-12-20 | december-one-photo | object collage (Pascio style) | relatable | blanket mug netflix laptop controller noodles party 7pm | CTA: rate december 1 to 10 |
+| 2026-12-21 | christmas-shopping-split | split them vs me (Pascio style) | relatable | planner gifts done dec 1 vs phone card delivery dec 27 ordered 11:48pm | CTA: early or last minute |
+| 2026-12-21 | shortest-day | hero object (Pascio style) | wellbeing | sneakers, winter solstice go outside 10 minutes | CTA: did you get outside |
+| 2026-12-15 | carousel-real-break | object + UI step carousel (Pascio style) | knowledge | ooo, handoff 3 things, log out apps, one emergency contact, plan day one back, plan fun | CTA: Reply BREAK |
+| 2026-12-16 | carousel-desk-gifts | object gift carousel (Pascio style) | knowledge | desk lamp, hot mug, planner, headphones, snake plant, water bottle, blanket, walking shoes | CTA: Reply GIFTS |
+| 2026-12-17 | carousel-ai-plan-2027 | chat UI step carousel (Pascio style) | knowledge | review year, 3 goals, monthly milestones, first step, bad weeks plan | CTA: Reply PLAN2027 |
+| 2026-12-18 | carousel-fake-reviews | review UI step carousel (Pascio style) | knowledge | review burst, vague words, 1 review account, brand name repeated, stars mismatch, read 3 star | CTA: Reply REVIEWS |
+| 2026-12-19 | carousel-travel-tech | object + UI step carousel (Pascio style) | knowledge | power bank carry-on, offline maps, downloads, photo backup, esim, charger pocket | CTA: Reply TRAVEL |
+| 2026-12-20 | carousel-say-no | chat UI step carousel (Pascio style) | knowledge | honest no, pause, kind no, trade, calendar no | CTA: Reply NO |
+| 2026-12-21 | carousel-darkest-weeks | object + UI step carousel (Pascio style) | wellbeing | morning light, lunch walk, warm lights, sleep times, call a friend | CTA: Reply WINTER |

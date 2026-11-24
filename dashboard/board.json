@@ -10020,1199 +10020,6 @@
    }
   },
   {
-   "id": "ig-2026-12-15-stages-of-shipping",
-   "type": "single",
-   "title": "Single: the stages of shipping a feature (object cutout chart)",
-   "made": "2026-11-22",
-   "due": "2026-12-15",
-   "note": "chart joke single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "chart joke",
-   "style": "chart joke",
-   "files": {
-    "main": "files/2026-12-15/ig-stages-of-shipping.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-15-stages-of-shipping.jpg",
-   "alt": "White chart titled The stages of shipping a feature. A black zigzag line on confidence and time axes, with cut-out objects and app cards at each point: a light bulb, a terminal with git init, an open laptop, a red Build failed card, the Claude Code logo, an email card saying the button does nothing, and a blue message bubble saying this saved me hours.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "The stages of shipping a feature, as a confidence chart. Software development humor for developers and vibe coders.\n⠀\nIdea in the shower. First commit. Works on my machine. Deploy: build failed. Ask an agent for help. First user finds a bug. Then one user says thanks and the chart goes to the moon.\n⠀\nWhich stage are you in right now?\n⠀\n#developerhumor #programming #vibecoding #softwaredevelopment"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "The stages of shipping a feature 📈\n\nidea in the shower → first commit → works on my machine → build failed → ask an agent → first user finds a bug → one user says thanks\n\nWhich stage are you in?"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "The stages of shipping a feature (funny confidence chart)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny confidence chart for developers: idea in the shower, first commit, works on my machine, build failed, asking an AI agent, the first bug report, and the one user who says thanks. Save it for your next launch."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-stages-of-shipping.png"
-     },
-     {
-      "label": "Main post",
-      "text": "The stages of shipping a feature 📈\n⠀\nidea in the shower → first commit → works on my machine → build failed → ask an agent → first user finds a bug → one user says thanks\n⠀\nWhich stage are you in?"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-16-what-do-you-do-all-day",
-   "type": "single",
-   "title": "Single: \"so what do you actually do all day?\" (object cutout collage)",
-   "made": "2026-11-22",
-   "due": "2026-12-16",
-   "note": "object collage single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "object collage",
-   "style": "object collage",
-   "files": {
-    "main": "files/2026-12-16/ig-what-do-you-do-all-day.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-16-what-do-you-do-all-day.jpg",
-   "alt": "White collage. In the middle, a big serif quote: so what do you actually do all day? Around it, cut-out objects: a black hoodie, an espresso, a closed laptop, a Do Not Disturb pill, a green GitHub graph, a yellow rubber duck, a sticky note that says fix the login bug, black headphones, a green tumbler and a Deployment ready card.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "\"So what do you actually do all day?\" A builder's day in objects: hoodie, espresso, laptop, Do Not Disturb, a GitHub graph, a rubber duck, a sticky note, headphones and one deploy.\n⠀\nSolo developer and indie hacker life, object cutout style.\n⠀\nWhat would be in yours?\n⠀\n#indiehacker #solofounder #developerlife #buildinpublic"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "\"so what do you actually do all day?\"\n\nme: hoodie, espresso, laptop, Do Not Disturb, rubber duck, one sticky note, one deploy.\n\nWhat would be in yours?"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "So what do you actually do all day? (a builder's day in objects)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A builder's day as an object collage: black hoodie, espresso, laptop, Do Not Disturb, GitHub graph, rubber duck debugging, sticky note to-do, headphones and a deploy. Funny and relatable for indie hackers and solo developers."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-what-do-you-do-all-day.png"
-     },
-     {
-      "label": "Main post",
-      "text": "\"so what do you actually do all day?\"\n⠀\nme: hoodie, espresso, laptop, Do Not Disturb, rubber duck, one sticky note, one deploy.\n⠀\nWhat would be in yours?"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-17-builder-math",
-   "type": "single",
-   "title": "Single: builder math (object cutout picture sum)",
-   "made": "2026-11-22",
-   "due": "2026-12-17",
-   "note": "picture sum single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "picture sum",
-   "style": "picture sum",
-   "files": {
-    "main": "files/2026-12-17/ig-builder-math.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-17-builder-math.jpg",
-   "alt": "White graphic titled Builder math with math in a black box. Three rows of cut-out objects joined by plus and equals signs: laptop plus espresso equals a green Deployed card; a red TypeError card plus a rubber duck equals a green Fixed card that says no idea how; a light bulb plus a Domain registered card equals a wilted rose labelled still no product.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Builder math, in objects. Laptop plus espresso equals a deploy. A TypeError plus a rubber duck equals fixed (no idea how). A light bulb plus a new domain equals still no product.\n⠀\nRubber duck debugging is real, by the way: explain the bug out loud and you often spot it.\n⠀\nWhich line is you?\n⠀\n#developerhumor #rubberduckdebugging #indiehacker #coding"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "Builder math:\n\n💻 + ☕ = deployed\n🐛 + 🦆 = fixed (no idea how)\n💡 + new domain = still no product"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Builder math: laptop + espresso = deployed (funny developer equations)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Funny developer equations in objects: laptop plus espresso equals deployed, a bug plus a rubber duck equals fixed, an idea plus a new domain equals still no product. Rubber duck debugging works. Save this for your team chat."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-builder-math.png"
-     },
-     {
-      "label": "Main post",
-      "text": "Builder math:\n⠀\n💻 + ☕ = deployed\n🐛 + 🦆 = fixed (no idea how)\n💡 + new domain = still no product"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-18-gifts-devs-want",
-   "type": "single",
-   "title": "Single: gifts devs want vs gifts devs get (object cutout)",
-   "made": "2026-11-22",
-   "due": "2026-12-18",
-   "note": "this vs that single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "this vs that",
-   "style": "this vs that",
-   "files": {
-    "main": "files/2026-12-18/ig-gifts-devs-want.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-18-gifts-devs-want.jpg",
-   "alt": "White graphic titled Gifts devs want vs gifts devs get. Two columns of cut-out objects. Left, what we want: black headphones, a black mesh office chair, a keyboard. Right, what we get: red Christmas socks, an old blue coding book, a plain white mug.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Gifts developers want vs gifts developers get 🎁 Holiday gift ideas for programmers, with honesty.\n⠀\nWant: noise cancelling headphones. Get: socks. Again.\n⠀\nWant: a real desk chair. Get: a coding book from 2009.\n⠀\nWant: a mechanical keyboard. Get: a mug (it is always a mug).\n⠀\nSend this to whoever is buying your gift.\n⠀\n#giftsforprogrammers #developerhumor #christmasgifts #programmer"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "Gifts devs want vs gifts devs get 🎁\n\nheadphones → socks. again.\na real desk chair → a coding book from 2009\na mechanical keyboard → a mug\n\nSend this to whoever is buying your gift."
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Gifts developers want vs gifts developers get (funny gift guide)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny holiday gift guide for programmers: noise cancelling headphones vs socks, an ergonomic desk chair vs an old coding book, a mechanical keyboard vs a mug. Gift ideas for developers, made honest. Save it and share it before Christmas."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-gifts-devs-want.png"
-     },
-     {
-      "label": "Main post",
-      "text": "Gifts devs want vs gifts devs get 🎁\n⠀\nheadphones → socks. again.\na real desk chair → a coding book from 2009\na mechanical keyboard → a mug\n⠀\nSend this to whoever is buying your gift."
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-19-builder-fuel-pyramid",
-   "type": "single",
-   "title": "Single: the builder fuel pyramid (object cutout)",
-   "made": "2026-11-22",
-   "due": "2026-12-19",
-   "note": "pyramid ranking single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "pyramid ranking",
-   "style": "pyramid ranking",
-   "files": {
-    "main": "files/2026-12-19/ig-builder-fuel-pyramid.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-19-builder-fuel-pyramid.jpg",
-   "alt": "White graphic titled The builder fuel pyramid, with fuel in a black box. A five-tier pyramid from dark to light with cut-out food and drinks: a glass of water at the top labelled water (rare), iced matcha, an espresso, an energy drink can with pizza, and instant noodles with a pink donut at the base labelled whatever is in the kitchen.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "The builder fuel pyramid. What actually keeps solo developers and indie hackers running, from the base up.\n⠀\nBase: whatever is in the kitchen. Then energy drinks and pizza. Then espresso. Then matcha (on good days). At the very top: water. Rare.\n⠀\nDrink some water today. Seriously.\n⠀\n#developerlife #indiehacker #programmerhumor #productivity"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "The builder fuel pyramid:\n\ntop: water (rare)\nmatcha (good days)\nespresso\nenergy drink + pizza\nbase: whatever is in the kitchen\n\nDrink some water today."
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "The builder fuel pyramid (funny food pyramid for developers)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny food pyramid for developers and indie hackers: whatever is in the kitchen at the base, energy drinks and pizza, espresso, matcha, and water at the rare top. Relatable programmer humor. Save it and drink some water."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-builder-fuel-pyramid.png"
-     },
-     {
-      "label": "Main post",
-      "text": "The builder fuel pyramid:\n⠀\ntop: water (rare)\nmatcha (good days)\nespresso\nenergy drink + pizza\nbase: whatever is in the kitchen\n⠀\nDrink some water today."
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-20-nothing-much-weekend",
-   "type": "single",
-   "title": "Single: \"what did you do this weekend?\" \"nothing much\" (object cutout)",
-   "made": "2026-11-22",
-   "due": "2026-12-20",
-   "note": "chat reply reality single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "chat reply reality",
-   "style": "chat reply reality",
-   "files": {
-    "main": "files/2026-12-20/ig-nothing-much-weekend.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-20-nothing-much-weekend.jpg",
-   "alt": "White graphic. A chat at the top: grey bubble, what did you do this weekend? Blue bubble, nothing much. Below, a serif line: what I actually did. A grid of six cut-out objects and cards with labels: a green commit graph, an espresso, a v2 is live card, a pad of sticky notes, an open laptop, and a grey sofa labelled sat down once.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "\"What did you do this weekend?\" \"Nothing much.\" What I actually did: way too many commits, 5 espressos, shipped v2 at 23:58 on Sunday, rewrote the plan 3 times, redesigned the landing page, sat down on the sofa once.\n⠀\nWeekend builder life, object cutout style.\n⠀\nWhat did you build this weekend?\n⠀\n#buildinpublic #weekendproject #indiehacker #solodeveloper"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "\"what did you do this weekend?\"\n\"nothing much\"\n\nwhat I actually did: too many commits, 5 espressos, shipped v2 at 23:58, rewrote the plan 3 times, sat on the sofa once."
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "What did you do this weekend? Nothing much (builder weekend reality)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny builder weekend: told my friend nothing much, then the reality: commits, espressos, shipping v2 late on Sunday, rewriting the plan, redesigning the landing page. Weekend project humor for indie hackers. Save it."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-nothing-much-weekend.png"
-     },
-     {
-      "label": "Main post",
-      "text": "\"what did you do this weekend?\"\n\"nothing much\"\n⠀\nwhat I actually did: too many commits, 5 espressos, shipped v2 at 23:58, rewrote the plan 3 times, sat on the sofa once."
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-15-builder-job-post",
-   "type": "single",
-   "title": "Single: if being a solo builder was a job post (job card)",
-   "made": "2026-11-22",
-   "due": "2026-12-15",
-   "note": "job card single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "job card",
-   "style": "job card",
-   "files": {
-    "main": "files/2026-12-15/ig-builder-job-post.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-15-builder-job-post.jpg",
-   "alt": "White graphic titled If being a solo builder was a job post, with job post in a gradient. A job listing card for Solo Builder at Your Own Startup with pills for Remote, Full-time and No salary, a list of requirements and an offer section.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "If being a solo builder was a job post. Solo founder and indie hacker humor.\n⠀\nCEO, developer, designer, support team and marketing, all one person. Fix production from your phone. Explain your app at family dinners. Equity: 100% of nothing (yet). Unlimited vacation (you will not take it).\n⠀\nWould you apply?\n⠀\n#solofounder #indiehacker #startuplife #buildinpublic"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "If being a solo builder was a job post:\n\n- CEO, dev, designer and support. You.\n- fix production from your phone\n- equity: 100% of nothing (yet)\n- unlimited vacation (you will not take it)\n\nWould you apply?"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "If being a solo builder was a job post (funny job listing)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny job listing for solo founders: be the CEO, developer, designer and support team, fix production from your phone, equity 100% of nothing yet, unlimited vacation you will not take. Indie hacker humor. Save it."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-builder-job-post.png"
-     },
-     {
-      "label": "Main post",
-      "text": "If being a solo builder was a job post:\n⠀\n- CEO, dev, designer and support. You.\n- fix production from your phone\n- equity: 100% of nothing (yet)\n- unlimited vacation (you will not take it)\n⠀\nWould you apply?"
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-16-motivation-forecast",
-   "type": "single",
-   "title": "Single: my motivation forecast this week (weather app)",
-   "made": "2026-11-22",
-   "due": "2026-12-16",
-   "note": "weather app single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "weather app",
-   "style": "weather app",
-   "files": {
-    "main": "files/2026-12-16/ig-motivation-forecast.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-16-motivation-forecast.jpg",
-   "alt": "White graphic titled This week's motivation forecast. A weather app card: 12 percent chance of motivation, place: my desk, with a five-day forecast from sunny Monday to a rainbow Friday.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "My motivation forecast this week ☀️ Productivity humor for developers, founders and anyone working on a side project.\n⠀\nMonday: sunny, new week energy. Tuesday: partly cloudy, one meeting too many. Wednesday: heavy fog, what was I building again. Thursday: storm, a bug from 2 weeks ago is back. Friday: rainbow, it works and nobody knows why.\n⠀\nWhat is the forecast for your Wednesday?\n⠀\n#productivity #developerhumor #motivation #indiehacker"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "My motivation forecast this week:\n\nMon ☀️ new week energy\nTue ⛅ one meeting too many\nWed 🌫️ what was I building again?\nThu ⛈️ an old bug is back\nFri 🌈 it works, nobody knows why"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "My motivation forecast this week (funny weather app)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny weather forecast for motivation: sunny Monday energy, foggy Wednesday, a stormy Thursday bug and a Friday rainbow when it works and nobody knows why. Developer and founder productivity humor. Save it."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-motivation-forecast.png"
-     },
-     {
-      "label": "Main post",
-      "text": "My motivation forecast this week:\n⠀\nMon ☀️ new week energy\nTue ⛅ one meeting too many\nWed 🌫️ what was I building again?\nThu ⛈️ an old bug is back\nFri 🌈 it works, nobody knows why"
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-17-code-freeze-playlist",
-   "type": "single",
-   "title": "Single: songs for the holiday code freeze (playlist)",
-   "made": "2026-11-22",
-   "due": "2026-12-17",
-   "note": "playlist single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "playlist",
-   "style": "playlist",
-   "files": {
-    "main": "files/2026-12-17/ig-code-freeze-playlist.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-17-code-freeze-playlist.jpg",
-   "alt": "White graphic titled What plays during the code freeze. A music playlist card called Songs for the holiday code freeze with six joke song titles, artists and play times.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Songs for the holiday code freeze 🎄 A developer Christmas playlist, with jokes instead of music.\n⠀\nAll I Want for Christmas Is Green Tests. Last Commit Before the Break. Silent Night (No Alerts, Please). Deck the Halls with Merge Conflicts. Let It Snow (The Servers Are Fine). I'll Be Home for Christmas (After This Deploy).\n⠀\nAdd one more song in the comments.\n⠀\n#developerhumor #christmas #programmerhumor #codefreeze"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "Songs for the holiday code freeze 🎄\n\n1. All I Want for Christmas Is Green Tests\n2. Last Commit Before the Break\n3. Silent Night (No Alerts, Please)\n4. Deck the Halls with Merge Conflicts\n5. I'll Be Home for Christmas (After This Deploy)\n\nAdd one more song 👇"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Songs for the holiday code freeze (funny developer Christmas playlist)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny Christmas playlist for developers: All I Want for Christmas Is Green Tests, Silent Night (No Alerts, Please), Deck the Halls with Merge Conflicts and more. Code freeze humor for programmers. Save it and add your own song."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-code-freeze-playlist.png"
-     },
-     {
-      "label": "Main post",
-      "text": "Songs for the holiday code freeze 🎄\n⠀\n1. All I Want for Christmas Is Green Tests\n2. Last Commit Before the Break\n3. Silent Night (No Alerts, Please)\n4. Deck the Halls with Merge Conflicts\n5. I'll Be Home for Christmas (After This Deploy)\n⠀\nAdd one more song 👇"
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-18-free-side-project-receipt",
-   "type": "single",
-   "title": "Single: the real cost of my free side project (receipt)",
-   "made": "2026-11-22",
-   "due": "2026-12-18",
-   "note": "receipt single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "receipt",
-   "style": "receipt",
-   "files": {
-    "main": "files/2026-12-18/ig-free-side-project-receipt.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-18-free-side-project-receipt.jpg",
-   "alt": "White graphic titled The real cost of my free side project. A paper receipt from The Free Tier Store listing domain, hosting, email, database, analytics and my weekends, with the total: all my weekends.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "The real cost of my \"free\" side project. Indie hacker humor about free tiers, domains and weekends.\n⠀\nDomain: about $12 a year. Hosting: free (until it isn't). Email service: free for 100 emails. Database: hobby plan. Analytics: free. My weekends: all of them.\n⠀\nFree tiers are great for starting. Just know which one bills you first.\n⠀\n#indiehacker #sideproject #webdevelopment #solodeveloper"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "The real cost of my \"free\" side project 🧾\n\nDomain: ~$12/year\nHosting: free (until it isn't)\nDatabase: hobby plan\nMy weekends: all of them"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "The real cost of a free side project (funny receipt)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny receipt for a free side project: a domain at about $12 a year, free hosting until it isn't, an email free tier, a hobby database plan and every weekend. Indie hacker humor with a real tip: know which free tier bills you first."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-free-side-project-receipt.png"
-     },
-     {
-      "label": "Main post",
-      "text": "The real cost of my \"free\" side project 🧾\n⠀\nDomain: ~$12/year\nHosting: free (until it isn't)\nDatabase: hobby plan\nMy weekends: all of them"
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-19-holiday-rest-matrix",
-   "type": "single",
-   "title": "Single: how builders spend the holidays (2x2 matrix)",
-   "made": "2026-11-22",
-   "due": "2026-12-19",
-   "note": "2x2 matrix single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "2x2 matrix",
-   "style": "2x2 matrix",
-   "files": {
-    "main": "files/2026-12-19/ig-holiday-rest-matrix.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-19-holiday-rest-matrix.jpg",
-   "alt": "White graphic titled How builders spend the holidays. A 2x2 matrix with the squares fake rest, real rest, burnout and secret work, and icons for sleeping 9 hours, a walk, checking analytics, opening the laptop, a coding course, family dinner and a new side project.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "How builders spend the holidays, on a 2x2 matrix. Rest vs fake rest, for developers and founders.\n⠀\nReal rest: sleeping 9 hours, a walk with no podcast. Fake rest: checking analytics \"just once\", opening the laptop \"for 5 minutes\". Secret work: watching a coding course on the couch. And the classic: starting a brand new side project on Dec 26.\n⠀\nWhich square is your holiday?\n⠀\n#developerlife #burnout #indiehacker #holidays"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "How builders spend the holidays:\n\nreal rest: sleep 9 hours, a walk with no podcast\nfake rest: checking analytics \"just once\"\nsecret work: a coding course on the couch\n\nWhich square is yours?"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "How builders spend the holidays (rest vs fake rest matrix)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny 2x2 matrix for developers and founders on holiday: real rest like sleeping 9 hours, fake rest like checking analytics just once, secret work like a coding course on the couch. Save it and pick one square: real rest."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-holiday-rest-matrix.png"
-     },
-     {
-      "label": "Main post",
-      "text": "How builders spend the holidays:\n⠀\nreal rest: sleep 9 hours, a walk with no podcast\nfake rest: checking analytics \"just once\"\nsecret work: a coding course on the couch\n⠀\nWhich square is yours?"
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-20-holiday-mode-settings",
-   "type": "single",
-   "title": "Single: holiday mode settings for builders (toggles)",
-   "made": "2026-11-22",
-   "due": "2026-12-20",
-   "note": "settings toggles single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "settings toggles",
-   "style": "settings toggles",
-   "files": {
-    "main": "files/2026-12-20/ig-holiday-mode-settings.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-20-holiday-mode-settings.jpg",
-   "alt": "White graphic titled Holiday mode settings, with holiday mode in a gradient. A settings panel with toggles: check analytics every hour off, reply to work chats off, open laptop for 5 minutes locked, sleep past 8 AM on, talk about your app at dinner on, start a new side project off.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Holiday mode settings for builders and developers. Turn these on before the break.\n⠀\nCheck analytics every hour: off. Reply to work chats: off. Open laptop \"just for 5 minutes\": locked. Sleep past 8 AM: on. Talk about your app at dinner: on, max once per meal. Start a new side project: ask again on Jan 2.\n⠀\nWhich one is hardest for you to turn off?\n⠀\n#developerlife #worklifebalance #indiehacker #holidays"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "Holiday mode settings:\n\nCheck analytics every hour: OFF\nReply to work chats: OFF\nOpen laptop \"for 5 minutes\": LOCKED\nSleep past 8 AM: ON\n\nWhich one is hardest to turn off?"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Holiday mode settings for builders (funny toggles)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Funny holiday mode settings for developers and founders: analytics off, work chats off, the laptop locked, sleeping in on, and no new side project until January 2. A reminder to actually rest. Save it and turn them on."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-holiday-mode-settings.png"
-     },
-     {
-      "label": "Main post",
-      "text": "Holiday mode settings:\n⠀\nCheck analytics every hour: OFF\nReply to work chats: OFF\nOpen laptop \"for 5 minutes\": LOCKED\nSleep past 8 AM: ON\n⠀\nWhich one is hardest to turn off?"
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-15-carousel-holiday-break",
-   "type": "carousel",
-   "title": "Carousel (MP4 + still): 20 things to do before your holiday break",
-   "made": "2026-11-22",
-   "due": "2026-12-15",
-   "note": "MP4 carousel (tick). Month batch. Slides 7 (MP4 + still + LinkedIn PDF)",
-   "format": "MP4 carousel (tick)",
-   "style": "MP4 carousel (tick)",
-   "files": {
-    "main": "files/2026-12-15/carousel-holiday-break/s01.png",
-    "slides": "files/2026-12-15/carousel-holiday-break/",
-    "linkedin_pdf": "files/2026-12-15/carousel-holiday-break/holiday-break-linkedin.pdf",
-    "mp4": "files/2026-12-15/carousel-holiday-break/mp4/"
-   },
-   "slides": [
-    "files/2026-12-15/carousel-holiday-break/s01.png",
-    "files/2026-12-15/carousel-holiday-break/s02.png",
-    "files/2026-12-15/carousel-holiday-break/s03.png",
-    "files/2026-12-15/carousel-holiday-break/s04.png",
-    "files/2026-12-15/carousel-holiday-break/s05.png",
-    "files/2026-12-15/carousel-holiday-break/s06.png",
-    "files/2026-12-15/carousel-holiday-break/s07.png"
-   ],
-   "mp4": [
-    "files/2026-12-15/carousel-holiday-break/mp4/s01.mp4",
-    "files/2026-12-15/carousel-holiday-break/mp4/s02.mp4",
-    "files/2026-12-15/carousel-holiday-break/mp4/s03.mp4",
-    "files/2026-12-15/carousel-holiday-break/mp4/s04.mp4",
-    "files/2026-12-15/carousel-holiday-break/mp4/s05.mp4",
-    "files/2026-12-15/carousel-holiday-break/mp4/s06.mp4",
-    "files/2026-12-15/carousel-holiday-break/mp4/s07.mp4"
-   ],
-   "thumb": "assets/thumbs/ig-2026-12-15-carousel-holiday-break.jpg",
-   "alt": "7-slide white MP4 carousel titled 20 things to do before your holiday break. Four parts with icons and ticks: your code, your app, your people, yourself. Then the 3 to do first, and a last slide asking you to comment BREAK.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "20 things to do before you log off for the holidays. A holiday break checklist for developers, indie hackers and solo founders.\n⠀\nYour code: push everything, write a next step note, tag a stable release. Your app: renew domains, check card expiry on paid tools, turn on uptime alerts, freeze deploys. Your people: away message, thank the people who helped. Yourself: move work apps off your phone, pick one goal for January, close the laptop.\n⠀\nComment BREAK and I will send you the full checklist plus a copy-paste away message (follow first so it reaches you).\n⠀\n#developer #indiehacker #holidays #worklifebalance #solofounder"
-     },
-     {
-      "label": "DM pack (BREAK)",
-      "text": "BREAK\n\nVERSION 1\nHere you go! 20 things to do before your holiday break:\n\nYOUR CODE\n[ ] Push everything\n[ ] Write a \"next step\" note\n[ ] Close or label open PRs\n[ ] Pin your dependency versions\n[ ] Tag a stable release\n\nYOUR APP\n[ ] Renew domains (turn on auto renew)\n[ ] Check card expiry on paid tools\n[ ] Turn on uptime alerts\n[ ] Test one backup restore\n[ ] Freeze deploys\n\nYOUR PEOPLE\n[ ] Away message\n[ ] Tell users support is slower\n[ ] Hand off on-call (or turn alerts off)\n[ ] Schedule posts (only if written)\n[ ] Thank the people who helped\n\nYOURSELF\n[ ] Work apps off your phone\n[ ] Clean the home screen\n[ ] Write 3 wins from this year\n[ ] Pick ONE goal for January\n[ ] Close the laptop\n\nCOPY-PASTE AWAY MESSAGE\nHi! I am offline until [date] for the holidays. Replies will be slower until then. If it is urgent, [what to do]. Happy holidays!\n\nVERSION 2\nSent! If you only do 3: renew your domains, freeze deploys, and write a one-line note for January you. Full list and an away message below."
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "20 things to do before your holiday break. Comment BREAK for the checklist. #developer #indiehacker #holidays #worklifebalance #solofounder"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "20 things to do before your holiday break (developer checklist)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A holiday break checklist for developers and solo founders: push your code, write a next step note, renew domains, freeze deploys, set an away message, move work apps off your phone and close the laptop. 20 checks in 4 parts. Save it before the break."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   },
-   "trigger": {
-    "word": "BREAK",
-    "gives": "All 20 checks, ready to tick, The 3 to do first, A copy-paste away message",
-    "file": "instagram/carousels/2026-12-15-holiday-break/BREAK.txt"
-   }
-  },
-  {
-   "id": "ig-2026-12-16-carousel-wfh-imagined-reality",
-   "type": "carousel",
-   "title": "Carousel: Working from home",
-   "made": "2026-11-22",
-   "due": "2026-12-16",
-   "note": "object cutout imagined vs reality carousel. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
-   "format": "object cutout imagined vs reality carousel",
-   "style": "object cutout imagined vs reality carousel",
-   "files": {
-    "main": "files/2026-12-16/carousel-wfh-imagined-reality/s01.png",
-    "slides": "files/2026-12-16/carousel-wfh-imagined-reality/",
-    "linkedin_pdf": "files/2026-12-16/carousel-wfh-imagined-reality/wfh-imagined-reality-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-16/carousel-wfh-imagined-reality/s01.png",
-    "files/2026-12-16/carousel-wfh-imagined-reality/s02.png",
-    "files/2026-12-16/carousel-wfh-imagined-reality/s03.png",
-    "files/2026-12-16/carousel-wfh-imagined-reality/s04.png",
-    "files/2026-12-16/carousel-wfh-imagined-reality/s05.png",
-    "files/2026-12-16/carousel-wfh-imagined-reality/s06.png",
-    "files/2026-12-16/carousel-wfh-imagined-reality/s07.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-16-carousel-wfh-imagined-reality.jpg",
-   "alt": "7-slide white carousel titled Working from home: imagined vs reality. Each slide shows two cut-out objects, one labelled imagined and one labelled reality: standing desk vs grey sofa, green smoothie vs instant noodles, office chair vs pillow, running shoes vs pink donut, desk lamp vs phone. Last slide: Shadab's photo and Substack note.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Working from home: imagined vs reality. Remote work humor for developers, freelancers and founders.\n⠀\nImagined: a standing desk. Reality: the sofa. Imagined: a green smoothie. Reality: instant noodles at 4 PM. Imagined: a real office chair. Reality: a pillow on the bed. Imagined: a lunch run. Reality: a donut. Imagined: deep focus. Reality: phone face up.\n⠀\nWhich one is you today?\n⠀\n#workfromhome #remotework #developerlife #freelancer"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "Working from home: imagined vs reality. Which one is you? #workfromhome #remotework #developerlife #freelancer"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Working from home: imagined vs reality (funny remote work carousel)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Funny remote work truths for developers and freelancers: a standing desk vs the sofa, a green smoothie vs instant noodles, an office chair vs the bed, a lunch run vs a donut, deep focus vs the phone. Save it and send it to your remote team."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-17-carousel-last-deploy-holidays",
-   "type": "carousel",
-   "title": "Carousel: The last deploy before the holidays",
-   "made": "2026-11-22",
-   "due": "2026-12-17",
-   "note": "ink comic carousel. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
-   "format": "ink comic carousel",
-   "style": "ink comic carousel",
-   "files": {
-    "main": "files/2026-12-17/carousel-last-deploy-holidays/s01.png",
-    "slides": "files/2026-12-17/carousel-last-deploy-holidays/",
-    "linkedin_pdf": "files/2026-12-17/carousel-last-deploy-holidays/last-deploy-holidays-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-17/carousel-last-deploy-holidays/s01.png",
-    "files/2026-12-17/carousel-last-deploy-holidays/s02.png",
-    "files/2026-12-17/carousel-last-deploy-holidays/s03.png",
-    "files/2026-12-17/carousel-last-deploy-holidays/s04.png",
-    "files/2026-12-17/carousel-last-deploy-holidays/s05.png",
-    "files/2026-12-17/carousel-last-deploy-holidays/s06.png",
-    "files/2026-12-17/carousel-last-deploy-holidays/s07.png",
-    "files/2026-12-17/carousel-last-deploy-holidays/s08.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-17-carousel-last-deploy-holidays.jpg",
-   "alt": "8-slide white carousel with a colour ink comic of a young developer in a grey hoodie and glasses. Panels: about to press Enter next to a small Christmas tree, closing the laptop in a scarf, a festive dinner with friends, the phone buzzing on the table, typing on a laptop in the kitchen wearing a party hat, sticking a sticky note on the laptop. Last slide: Shadab's photo and Substack note.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "The last deploy before the holidays, a developer comic in 6 panels 🎄\n⠀\nOne tiny deploy. Laptop closed. Dinner with friends. The phone buzzes. Fixing production in the kitchen in a party hat. And the lesson, on a sticky note: no deploys after Dec 20.\n⠀\nHas this happened to you?\n⠀\n#developerhumor #codefreeze #programmerhumor #devlife"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "The last deploy before the holidays 🎄 a developer comic. Has this happened to you? #developerhumor #codefreeze #programmerhumor #devlife"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "The last deploy before the holidays (funny developer comic)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny developer comic about the last deploy before the holidays: one tiny deploy, a festive dinner, the phone buzzes, fixing production in the kitchen in a party hat, and the lesson: freeze deploys before the break. Save it and share with your team."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-18-carousel-builder-kit-2027",
-   "type": "carousel",
-   "title": "Carousel: Build your 2027 builder {{kit}}",
-   "made": "2026-11-22",
-   "due": "2026-12-18",
-   "note": "object cutout pick-your-kit carousel. Month batch. Slides 9 (still PNG + LinkedIn PDF)",
-   "format": "object cutout pick-your-kit carousel",
-   "style": "object cutout pick-your-kit carousel",
-   "files": {
-    "main": "files/2026-12-18/carousel-builder-kit-2027/s01.png",
-    "slides": "files/2026-12-18/carousel-builder-kit-2027/",
-    "linkedin_pdf": "files/2026-12-18/carousel-builder-kit-2027/builder-kit-2027-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-18/carousel-builder-kit-2027/s01.png",
-    "files/2026-12-18/carousel-builder-kit-2027/s02.png",
-    "files/2026-12-18/carousel-builder-kit-2027/s03.png",
-    "files/2026-12-18/carousel-builder-kit-2027/s04.png",
-    "files/2026-12-18/carousel-builder-kit-2027/s05.png",
-    "files/2026-12-18/carousel-builder-kit-2027/s06.png",
-    "files/2026-12-18/carousel-builder-kit-2027/s07.png",
-    "files/2026-12-18/carousel-builder-kit-2027/s08.png",
-    "files/2026-12-18/carousel-builder-kit-2027/s09.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-18-carousel-builder-kit-2027.jpg",
-   "alt": "9-slide white carousel titled Build your 2027 builder kit. Six pick slides, each with three options A, B and C shown as cut-out objects or app logos: fuel, desk, soundtrack, editor with VS Code, Cursor and Neovim, coding agent with Claude Code, Codex and OpenCode, and break. Then a slide asking you to comment your combo, and Shadab's photo slide.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Build your 2027 builder kit. Pick A, B or C on each slide and comment your combo.\n⠀\nFuel: espresso, matcha or an energy drink. Desk: standing desk, sofa or a real chair. Soundtrack: headphones, earbuds or silence. Editor: VS Code, Cursor or Neovim. Coding agent: Claude Code, Codex or OpenCode. Break: a run, dumbbells or the sofa.\n⠀\nMine: A-C-A-B-A-A. Yours?\n⠀\n#buildinpublic #developer #claudecode #vscode #indiehacker"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "Build your 2027 builder kit. Comment your combo. #buildinpublic #developer #claudecode #vscode #indiehacker"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Build your 2027 builder kit (pick A, B or C)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Build your 2027 builder kit: pick your fuel, desk, soundtrack, editor (VS Code, Cursor or Neovim), coding agent (Claude Code, Codex or OpenCode) and break. A fun pick-one carousel for developers and indie hackers. Save it and comment your combo."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-19-carousel-app-kitchen",
-   "type": "carousel",
-   "title": "Carousel: How an app gets built, in 6 kitchen objects",
-   "made": "2026-11-22",
-   "due": "2026-12-19",
-   "note": "object cut-out story carousel. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
-   "format": "object cut-out story carousel",
-   "style": "object cut-out story carousel",
-   "files": {
-    "main": "files/2026-12-19/carousel-app-kitchen/s01.png",
-    "slides": "files/2026-12-19/carousel-app-kitchen/",
-    "linkedin_pdf": "files/2026-12-19/carousel-app-kitchen/app-kitchen-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-19/carousel-app-kitchen/s01.png",
-    "files/2026-12-19/carousel-app-kitchen/s02.png",
-    "files/2026-12-19/carousel-app-kitchen/s03.png",
-    "files/2026-12-19/carousel-app-kitchen/s04.png",
-    "files/2026-12-19/carousel-app-kitchen/s05.png",
-    "files/2026-12-19/carousel-app-kitchen/s06.png",
-    "files/2026-12-19/carousel-app-kitchen/s07.png",
-    "files/2026-12-19/carousel-app-kitchen/s08.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-19-carousel-app-kitchen.jpg",
-   "alt": "8-slide white carousel titled How an app gets built, in 6 kitchen objects. One cut-out object per slide: a recipe card (the spec), a chef's knife (cutting scope), a steel pot (building), a wooden spoon (testing), an hourglass (the deadline), a white plate (shipping). Last slide: Shadab's photo and a note about his free weekly Substack.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "How an app gets built, explained with 6 kitchen objects. Software development for beginners, product people and new founders.\n⠀\nA recipe card: the spec. A chef's knife: cutting scope. A cooking pot: building it. A wooden spoon: testing (taste as you go). An hourglass: the deadline. A clean plate: shipping it to users.\n⠀\nMost apps fail at the knife: nobody cuts the scope.\n⠀\n#softwaredevelopment #productmanagement #startup #learntocode"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "How an app gets built, in 6 kitchen objects. Save this. #softwaredevelopment #productmanagement #startup #learntocode"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "How an app gets built, explained with 6 kitchen objects"
-     },
-     {
-      "label": "Pin description",
-      "text": "How software gets built, explained with kitchen objects: a recipe card is the spec, a knife is cutting scope, a pot is building, a spoon is testing, an hourglass is the deadline, a plate is shipping. A simple guide for beginners and founders. Save it."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-20-carousel-calmer-2027-apps",
-   "type": "carousel",
-   "title": "Carousel: a calmer 2027",
-   "made": "2026-11-22",
-   "due": "2026-12-20",
-   "note": "object cutout tool list carousel (iPad). Month batch. Slides 8 (still PNG + LinkedIn PDF)",
-   "format": "object cutout tool list carousel (iPad)",
-   "style": "object cutout tool list carousel (iPad)",
-   "files": {
-    "main": "files/2026-12-20/carousel-calmer-2027-apps/s01.png",
-    "slides": "files/2026-12-20/carousel-calmer-2027-apps/",
-    "linkedin_pdf": "files/2026-12-20/carousel-calmer-2027-apps/calmer-2027-apps-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-20/carousel-calmer-2027-apps/s01.png",
-    "files/2026-12-20/carousel-calmer-2027-apps/s02.png",
-    "files/2026-12-20/carousel-calmer-2027-apps/s03.png",
-    "files/2026-12-20/carousel-calmer-2027-apps/s04.png",
-    "files/2026-12-20/carousel-calmer-2027-apps/s05.png",
-    "files/2026-12-20/carousel-calmer-2027-apps/s06.png",
-    "files/2026-12-20/carousel-calmer-2027-apps/s07.png",
-    "files/2026-12-20/carousel-calmer-2027-apps/s08.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-20-carousel-calmer-2027-apps.jpg",
-   "alt": "8-slide white carousel titled 6 free apps for a calmer 2027. The cover shows six app icons. Each slide has the app name in a big serif font, one grey line on what it does, and an iPad-style frame with the app logo and three short feature tags: Bitwarden, Obsidian, Excalidraw, Raycast, Todoist, Google Calendar. Last slide: Shadab's photo and Substack note.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "6 free apps for a calmer 2027. Simple, free productivity apps for developers, founders and anyone with too many tabs.\n⠀\nBitwarden: a free, open source password manager. Obsidian: notes saved as plain Markdown files on your own device. Excalidraw: a free whiteboard for quick sketches and diagrams. Raycast: a fast launcher for your Mac. Todoist: a simple to-do list with a free plan. Google Calendar: put your focus time on the calendar.\n⠀\nWhich one do you already use?\n⠀\n#productivity #productivityapps #obsidian #bitwarden #freeapps"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "6 free apps for a calmer 2027. Which one do you use? #productivity #productivityapps #obsidian #bitwarden #freeapps"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "6 free apps for a calmer 2027 (Bitwarden, Obsidian, Excalidraw, Raycast)"
-     },
-     {
-      "label": "Pin description",
-      "text": "6 free productivity apps for a calmer 2027: Bitwarden password manager, Obsidian Markdown notes, Excalidraw whiteboard, Raycast Mac launcher, Todoist to-do list and Google Calendar focus blocks. Simple tools for developers and founders. Save it for January."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-21-signs-you-need-a-break",
-   "type": "single",
-   "title": "Single: signs you need a break (object cutout checklist)",
-   "made": "2026-11-22",
-   "due": "2026-12-21",
-   "note": "checklist grid single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "checklist grid",
-   "style": "checklist grid",
-   "files": {
-    "main": "files/2026-12-21/ig-signs-you-need-a-break.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-21-signs-you-need-a-break.jpg",
-   "alt": "White graphic titled Signs you need a break, with break in a black box. Six ticked checkboxes with cut-out objects and app cards: a white mug, a search bar typing how to relax without a laptop, a screen time card, a red alarm clock, a Weekends toggle switched off, and a pillow.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Signs you need a break, builder edition. Burnout signs for developers, founders and anyone deep in a side project.\n⠀\nYour coffee went cold 3 times today. You googled \"how to relax without a laptop\". Your screen time has its own screen time. You snoozed the alarm you set to take a break. Weekends are switched off. You dream in error messages.\n⠀\nTick 3 or more? Close the laptop this week.\n⠀\n#burnout #developerlife #indiehacker #mentalhealth"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "Signs you need a break:\n\n☑ your coffee went cold 3 times today\n☑ you googled \"how to relax without a laptop\"\n☑ you snoozed your break alarm\n☑ weekends: off\n\n3 or more? Close the laptop this week."
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Signs you need a break (builder burnout checklist)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny but honest burnout checklist for developers and founders: cold coffee, googling how to relax, huge screen time, snoozing your break alarm, weekends switched off. Tick 3 or more and take a real break. Save it and send it to a friend."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-signs-you-need-a-break.png"
-     },
-     {
-      "label": "Main post",
-      "text": "Signs you need a break:\n⠀\n☑ your coffee went cold 3 times today\n☑ you googled \"how to relax without a laptop\"\n☑ you snoozed your break alarm\n☑ weekends: off\n⠀\n3 or more? Close the laptop this week."
-     }
-    ]
-   }
-  },
-  {
    "id": "ig-2026-12-22-what-do-you-want-christmas",
    "type": "single",
    "title": "Single: \"what do you want for Christmas?\" (object cutout collage)",
@@ -11568,70 +10375,6 @@
      {
       "label": "Main post",
       "text": "What to do when you are stuck:\n⠀\nbug you can't find → rubber duck\nfeature too big → cut the scope\nno motivation → 10-minute walk\nidea won't leave → write it down, sleep\n9 tools open → pick one"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-21-explain-my-job-search",
-   "type": "single",
-   "title": "Single: how to explain my job to my family (search autocomplete)",
-   "made": "2026-11-22",
-   "due": "2026-12-21",
-   "note": "search autocomplete single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "search autocomplete",
-   "style": "search autocomplete",
-   "files": {
-    "main": "files/2026-12-21/ig-explain-my-job-search.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-21-explain-my-job-search.jpg",
-   "alt": "White graphic titled Every builder's search before the holidays. A search bar typing how to explain my job to my family, with suggestions: at Christmas dinner, without saying AI, in one sentence, so they stop asking if I am a hacker, so they stop asking when I get a real job.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "How to explain my job to my family... every builder's search history before the holidays.\n⠀\nAt Christmas dinner. Without saying \"AI\". In one sentence. So they stop asking if I am a hacker. So they stop asking when I get a real job.\n⠀\nHow do you explain what you do?\n⠀\n#developerhumor #indiehacker #christmas #founderlife"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "how to explain my job to my family...\n\n🔍 at Christmas dinner\n🔍 without saying \"AI\"\n🔍 so they stop asking if I am a hacker\n🔍 so they stop asking when I get a real job"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "How to explain my job to my family (funny search autocomplete)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny search autocomplete for developers and founders before the holidays: how to explain my job to my family at Christmas dinner, without saying AI, in one sentence. Save it and tell us how you explain your job."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-explain-my-job-search.png"
-     },
-     {
-      "label": "Main post",
-      "text": "how to explain my job to my family...\n⠀\n🔍 at Christmas dinner\n🔍 without saying \"AI\"\n🔍 so they stop asking if I am a hacker\n🔍 so they stop asking when I get a real job"
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
      }
     ]
    }
@@ -12016,67 +10759,6 @@
      {
       "label": "Reply 1",
       "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-21-carousel-holiday-promises",
-   "type": "carousel",
-   "title": "Carousel: 5 promises every builder makes before the holidays.",
-   "made": "2026-11-22",
-   "due": "2026-12-21",
-   "note": "quote vs reality carousel. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
-   "format": "quote vs reality carousel",
-   "style": "quote vs reality carousel",
-   "files": {
-    "main": "files/2026-12-21/carousel-holiday-promises/s01.png",
-    "slides": "files/2026-12-21/carousel-holiday-promises/",
-    "linkedin_pdf": "files/2026-12-21/carousel-holiday-promises/holiday-promises-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-21/carousel-holiday-promises/s01.png",
-    "files/2026-12-21/carousel-holiday-promises/s02.png",
-    "files/2026-12-21/carousel-holiday-promises/s03.png",
-    "files/2026-12-21/carousel-holiday-promises/s04.png",
-    "files/2026-12-21/carousel-holiday-promises/s05.png",
-    "files/2026-12-21/carousel-holiday-promises/s06.png",
-    "files/2026-12-21/carousel-holiday-promises/s07.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-21-carousel-holiday-promises.jpg",
-   "alt": "7-slide white carousel titled 5 promises every builder makes before the holidays. Each slide has a big quote and a timeline card of what really happened. Last slide: Shadab's photo and Substack note.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "5 promises every builder makes before the holidays, and what really happens.\n⠀\n\"I won't open my laptop.\" \"I'll finally rest.\" \"No new projects.\" \"I'll reply in January.\" \"I'll plan 2027 properly.\" Swipe for the reality of each one.\n⠀\nWhich promise do you break first?\n⠀\n#holidays #developerhumor #indiehacker #solofounder"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "5 promises builders make before the holidays. Which do you break first? #holidays #developerhumor #indiehacker #solofounder"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "5 holiday promises every builder breaks (funny carousel)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Funny holiday promises builders make: I won't open my laptop, I'll finally rest, no new projects, I'll reply in January, I'll plan 2027 properly, and what really happens. Save it and keep one promise this year."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
      }
     ]
    }
@@ -32034,6 +30716,1335 @@
      {
       "label": "Pin description",
       "text": "Decision tools: the 10-10-10 rule, one-way vs two-way doors, a deadline, writing the worst case and not re-deciding."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-15-px-holiday-break-plan",
+   "type": "single",
+   "title": "Single: my holiday break plan",
+   "made": "2026-11-22",
+   "due": "2026-12-15",
+   "note": "object collage. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "object collage · Pascio real-object style",
+   "style": "object collage · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-15/ig-px-holiday-break-plan.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-15-px-holiday-break-plan.jpg",
+   "alt": "White graphic titled my holiday break, laptop is coming with me. A passport, a knit blanket, a Slack notification can you just check one thing, a laptop, an out of office toggle turned on, a game controller and a mug of coffee.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "My holiday “break”: passport, blanket, out-of-office on, and the laptop is still coming with me because someone will ask me to “just check one thing”.\n⠀\nAre you actually logging off this year? Yes or no 👇\n⠀\n#holidays #worklifebalance #outofoffice #remotework #christmasbreak"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "My holiday “break”:\n\nPassport. Blanket. Out of office: on.\nSlack: “Can you just check one thing?”\n\nThe laptop is coming with me."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "My holiday break plan (the laptop is coming)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Holiday break meme: passport, blanket, out-of-office toggle, a Slack check-one-thing message, laptop, controller and mug."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "My holiday “break”:\n\nPassport. Blanket. Out of office: on.\nSlack: “Can you just check one thing?”\n\nThe laptop is coming with me."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-15-px-desk-worker-gifts",
+   "type": "single",
+   "title": "Single: gifts for people who sit at a desk all day",
+   "made": "2026-11-22",
+   "due": "2026-12-15",
+   "note": "labeled grid 3x3. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "labeled grid 3x3 · Pascio real-object style",
+   "style": "labeled grid 3x3 · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-15/ig-px-desk-worker-gifts.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-15-px-desk-worker-gifts.jpg",
+   "alt": "White graphic titled Gifts for people who sit at a desk all day, a 3 by 3 grid of real objects: desk lamp, white mug, green planner, black headphones, snake plant, knit blanket, green water bottle, pastel keyboard and white sneakers labeled walking shoes, a hint.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Gifts for people who sit at a desk all day: a warm desk lamp, a mug that keeps coffee hot, a paper planner, noise-canceling headphones, a plant that’s hard to kill, a desk blanket, a big water bottle, a nice keyboard and walking shoes (a hint).\n⠀\nSave this for your shopping list. Tag the desk worker in your life 👇\n⠀\n#giftideas #christmasgifts #desksetup #workfromhome #giftguide"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Gifts for people who sit at a desk all day:\n\nDesk lamp. Good mug. Paper planner. Headphones. A plant that’s hard to kill. Desk blanket. Water bottle. Nice keyboard. Walking shoes (a hint)."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Gifts for people who sit at a desk all day (gift guide)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Desk worker gift ideas: desk lamp, mug, planner, headphones, snake plant, blanket, water bottle, keyboard and walking shoes."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "Gifts for people who sit at a desk all day:\n\nDesk lamp. Good mug. Paper planner. Headphones. A plant that’s hard to kill. Desk blanket. Water bottle. Nice keyboard. Walking shoes (a hint)."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-16-px-christmas-10-26",
+   "type": "single",
+   "title": "Single: Christmas at 10 vs Christmas at 26",
+   "made": "2026-11-22",
+   "due": "2026-12-16",
+   "note": "then vs now. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "then vs now · Pascio real-object style",
+   "style": "then vs now · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-16/ig-px-christmas-10-26.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-16-px-christmas-10-26.jpg",
+   "alt": "White graphic in two parts. Top, Christmas at 10: a white gift box with a red bow and a game controller. Bottom, Christmas at 26: an empty brown wallet, a long receipt and a Slack notification happy holidays, quick one before you go.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Christmas at 10: a gift box and a new controller. Christmas at 26: an empty wallet, a long receipt and a Slack message that says “quick one before you go”.\n⠀\nWhat was your best Christmas gift as a kid? 👇\n⠀\n#christmas #adulting #holidayseason #nostalgia #relatable"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Christmas at 10:\nA gift box and a new controller.\n\nChristmas at 26:\nEmpty wallet. Long receipt. “Quick one before you go…”"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Christmas at 10 vs Christmas at 26"
+     },
+     {
+      "label": "Pin description",
+      "text": "Relatable Christmas meme: a gift box and controller at 10 vs an empty wallet, long receipt and a work Slack message at 26."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "Christmas at 10:\nA gift box and a new controller.\n\nChristmas at 26:\nEmpty wallet. Long receipt. “Quick one before you go…”"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-16-px-gift-of-time",
+   "type": "single",
+   "title": "Single: the best gift this year",
+   "made": "2026-11-22",
+   "due": "2026-12-16",
+   "note": "hero object. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "hero object · Pascio real-object style",
+   "style": "hero object · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-16/ig-px-gift-of-time.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-16-px-gift-of-time.jpg",
+   "alt": "White graphic titled The best gift this year, showing a wooden hourglass with white sand and the line your full attention, phone in your pocket, not your hand.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "The best gift this year costs nothing: your full attention. Phone in your pocket, not your hand, when you are with the people you love.\n⠀\nSend this to someone you’ll see this Christmas.\n⠀\n#christmas #presence #phonefree #family #mindfulness"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "The best gift this year:\n\nYour full attention.\nPhone in your pocket, not your hand."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "The best gift this year: your full attention"
+     },
+     {
+      "label": "Pin description",
+      "text": "An hourglass with the line your full attention, phone in your pocket not your hand."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "The best gift this year:\n\nYour full attention.\nPhone in your pocket, not your hand."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-17-px-ai-signups-vs-use",
+   "type": "single",
+   "title": "Single: AI tools I signed up for vs AI tools I use",
+   "made": "2026-11-22",
+   "due": "2026-12-17",
+   "note": "split, two piles. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "split, two piles · Pascio real-object style",
+   "style": "split, two piles · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-17/ig-px-ai-signups-vs-use.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-17-px-ai-signups-vs-use.jpg",
+   "alt": "White graphic titled AI tools in 2026, split in two. Left, I signed up for: twelve app icons including Gemini, Perplexity, v0, Lovable, Windsurf, Replit, Cursor, Qwen, NotebookLM, Mistral, Grok and DeepSeek. Right, I actually use: two large icons, ChatGPT and Notion, and a note monthly bill for all 14, ouch.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "AI tools in 2026: the ones I signed up for (Gemini, Perplexity, v0, Lovable, Windsurf, Replit, Cursor, Qwen, NotebookLM, Mistral, Grok, DeepSeek) vs the ones I actually use every day: two.\n⠀\nHow many AI tools are you paying for right now? 👇\n⠀\n#aitools #artificialintelligence #productivity #techhumor #subscriptions"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "AI tools in 2026:\n\nSigned up for: 12+\nActually use: 2\n\nHow many are you paying for?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "AI tools I signed up for vs AI tools I actually use"
+     },
+     {
+      "label": "Pin description",
+      "text": "AI tool overload meme: twelve AI app icons signed up for vs two actually used."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "AI tools in 2026:\n\nSigned up for: 12+\nActually use: 2\n\nHow many are you paying for?"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-17-px-rest-holidays",
+   "type": "single",
+   "title": "Single: how to actually rest over the holidays",
+   "made": "2026-11-22",
+   "due": "2026-12-17",
+   "note": "labeled ring. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "labeled ring · Pascio real-object style",
+   "style": "labeled ring · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-17/ig-px-rest-holidays.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-17-px-rest-holidays.jpg",
+   "alt": "White graphic titled How to actually rest over the holidays. A sleep mask on a pillow in the center with dotted lines to six objects and labels: laptop, laptop in a drawer; phone, log out of work apps; sneakers, walk every day; books, one book just for fun; mug, coffee with a friend; planner, goals can wait until January.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "How to actually rest over the holidays: laptop in a drawer, log out of work apps, walk every day, read one book just for fun, have coffee with a friend and let the goals wait until January.\n⠀\nSave this for the week before your break.\n⠀\n#rest #holidays #burnout #selfcare #mentalhealth"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "How to actually rest over the holidays:\n\n1. Laptop in a drawer\n2. Log out of work apps\n3. Walk every day\n4. One book just for fun\n5. Coffee with a friend\n6. Goals can wait until January"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "How to actually rest over the holidays (6 rules)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Six ways to rest over the holidays: laptop away, logged out of work apps, daily walks, a fun book, coffee with a friend and goals in January."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "How to actually rest over the holidays:\n\n1. Laptop in a drawer\n2. Log out of work apps\n3. Walk every day\n4. One book just for fun\n5. Coffee with a friend\n6. Goals can wait until January"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-18-px-christmas-list-ages",
+   "type": "single",
+   "title": "Single: my Christmas list at 8, 16 and 26",
+   "made": "2026-11-22",
+   "due": "2026-12-18",
+   "note": "age rows with objects. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "age rows with objects · Pascio real-object style",
+   "style": "age rows with objects · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-18/ig-px-christmas-list-ages.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-18-px-christmas-list-ages.jpg",
+   "alt": "White graphic titled My Christmas list at, with three rows of real objects. 8: a game controller and a gift box. 16: AirPods, a phone and white sneakers. 26: a sleep mask, a stack of cash and a patch of grass.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "My Christmas list at 8: a controller and the biggest gift box. At 16: AirPods, a new phone and sneakers. At 26: sleep, money and some peace and quiet.\n⠀\nWhat’s on your list this year? One thing 👇\n⠀\n#christmaslist #christmas #adulting #nostalgia #relatable"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "My Christmas list at:\n\n8: controller, the biggest box\n16: AirPods, phone, sneakers\n26: sleep, money, peace and quiet"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "My Christmas list at 8, 16 and 26"
+     },
+     {
+      "label": "Pin description",
+      "text": "Christmas list evolution: controller and gift box at 8, AirPods, phone and sneakers at 16, sleep, cash and grass at 26."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "My Christmas list at:\n\n8: controller, the biggest box\n16: AirPods, phone, sneakers\n26: sleep, money, peace and quiet"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-18-px-family-thinks-i-do",
+   "type": "single",
+   "title": "Single: what my family thinks I do",
+   "made": "2026-11-22",
+   "due": "2026-12-18",
+   "note": "we ring (apps). Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "we ring (apps) · Pascio real-object style",
+   "style": "we ring (apps) · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-18/ig-px-family-thinks-i-do.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-18-px-family-thinks-i-do.jpg",
+   "alt": "White graphic titled What my family thinks I do all day. A laptop in the middle labeled something with computers, surrounded by app icons: YouTube watch videos, Instagram post online, ChatGPT ask the robot, Gmail send emails, Slack chat all day, Spotify listen to music.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "What my family thinks I do all day: watch YouTube, post on Instagram, ask ChatGPT, send emails, chat on Slack and listen to Spotify. Officially: “something with computers”.\n⠀\nHow does your family describe your job? 👇\n⠀\n#family #christmas #techlife #remotework #relatable"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "What my family thinks I do all day:\n\nWatch videos. Post online. Ask the robot. Send emails. Chat all day. Listen to music.\n\nOfficially: “something with computers”."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "What my family thinks I do all day (tech job meme)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Tech job meme: YouTube, Instagram, ChatGPT, Gmail, Slack and Spotify around a laptop labeled something with computers."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "What my family thinks I do all day:\n\nWatch videos. Post online. Ask the robot. Send emails. Chat all day. Listen to music.\n\nOfficially: “something with computers”."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-19-px-always-at-1",
+   "type": "single",
+   "title": "Single: things that are always at 1%",
+   "made": "2026-11-22",
+   "due": "2026-12-19",
+   "note": "labeled grid 2x3. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "labeled grid 2x3 · Pascio real-object style",
+   "style": "labeled grid 2x3 · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-19/ig-px-always-at-1.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-19-px-always-at-1.jpg",
+   "alt": "White graphic titled Things that are always at 1%, a grid of six real objects with labels: phone at the airport, power bank I forgot to charge, AirPods case mid-call, laptop before the demo, watch every morning, controller final boss fight.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Things that are always at 1%: my phone at the airport, the power bank I forgot to charge, the AirPods case mid-call, my laptop before the demo, my watch every morning and the controller during the final boss fight.\n⠀\nWhich one got you this week? 👇\n⠀\n#battery #relatable #techhumor #travel #gaming"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Things that are always at 1%:\n\nPhone at the airport. Power bank I forgot. AirPods mid-call. Laptop before the demo. Watch every morning. Controller at the final boss."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Things that are always at 1% (battery meme)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Battery meme: phone, power bank, AirPods case, laptop, smartwatch and game controller, always at 1 percent at the worst time."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "Things that are always at 1%:\n\nPhone at the airport. Power bank I forgot. AirPods mid-call. Laptop before the demo. Watch every morning. Controller at the final boss."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-19-px-finish-one-thing",
+   "type": "single",
+   "title": "Single: a rule for December",
+   "made": "2026-11-22",
+   "due": "2026-12-19",
+   "note": "hero object. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "hero object · Pascio real-object style",
+   "style": "hero object · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-19/ig-px-finish-one-thing.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-19-px-finish-one-thing.jpg",
+   "alt": "White graphic titled A rule for December, showing an old folded treasure map with a red flag pin and the line finish one thing before you start the next.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "A rule for December: finish one thing before you start the next. The new side project, the new course, the new app can all wait until the first one is done.\n⠀\nWhat will you finish this month? 👇\n⠀\n#focus #productivity #sideproject #goals #discipline"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "A rule for December:\n\nFinish one thing before you start the next."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "A rule for December: finish one thing first"
+     },
+     {
+      "label": "Pin description",
+      "text": "A treasure map with a red flag and the line finish one thing before you start the next."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "A rule for December:\n\nFinish one thing before you start the next."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-20-px-shopping-2pm-1am",
+   "type": "single",
+   "title": "Single: online shopping at 2 PM vs 1 AM",
+   "made": "2026-11-22",
+   "due": "2026-12-20",
+   "note": "then vs now. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "then vs now · Pascio real-object style",
+   "style": "then vs now · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-20/ig-px-shopping-2pm-1am.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-20-px-shopping-2pm-1am.jpg",
+   "alt": "White graphic in two parts. Top, Online shopping at 2 PM: a black credit card and a green planner. Bottom, Online shopping at 1 AM: the card, a computer monitor, a pastel mechanical keyboard and a black desk lamp.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Online shopping at 2 PM: one card and a list. Online shopping at 1 AM: the card, a new monitor, a mechanical keyboard and a desk lamp I didn’t need.\n⠀\nWhat’s the worst thing you bought after midnight? 👇\n⠀\n#onlineshopping #impulsebuying #desksetup #relatable #latenight"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Online shopping at 2 PM:\nOne card. A list.\n\nOnline shopping at 1 AM:\nA new monitor, a keyboard and a lamp I didn’t need."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Online shopping at 2 PM vs 1 AM"
+     },
+     {
+      "label": "Pin description",
+      "text": "Impulse buying meme: a card and a planner at 2 PM vs a card, monitor, keyboard and desk lamp at 1 AM."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "Online shopping at 2 PM:\nOne card. A list.\n\nOnline shopping at 1 AM:\nA new monitor, a keyboard and a lamp I didn’t need."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-20-px-december-one-photo",
+   "type": "single",
+   "title": "Single: December in one photo",
+   "made": "2026-11-22",
+   "due": "2026-12-20",
+   "note": "object collage. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "object collage · Pascio real-object style",
+   "style": "object collage · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-20/ig-px-december-one-photo.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-20-px-december-one-photo.jpg",
+   "alt": "White graphic titled December in one photo, productivity has left the chat. A knit blanket, a mug of coffee, a Netflix new episode notification, a laptop, a game controller, cup noodles and a calendar notification holiday party 7 PM.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "December in one photo: blanket, hot coffee, a new Netflix episode, a closed laptop, a controller, cup noodles and a holiday party at 7 PM. Productivity has left the chat.\n⠀\nRate your December energy 1 to 10 👇\n⠀\n#december #holidayseason #cozy #relatable #winter"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "December in one photo:\n\nBlanket. Coffee. New Netflix episode. Controller. Cup noodles. Holiday party at 7.\n\nProductivity has left the chat."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "December in one photo (cozy holiday meme)"
+     },
+     {
+      "label": "Pin description",
+      "text": "December meme: blanket, coffee mug, Netflix notification, laptop, controller, cup noodles and a holiday party calendar alert."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "December in one photo:\n\nBlanket. Coffee. New Netflix episode. Controller. Cup noodles. Holiday party at 7.\n\nProductivity has left the chat."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-21-px-christmas-shopping-split",
+   "type": "single",
+   "title": "Single: Christmas shopping, everyone vs me",
+   "made": "2026-11-22",
+   "due": "2026-12-21",
+   "note": "split, them vs me. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "split, them vs me · Pascio real-object style",
+   "style": "split, them vs me · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-21/ig-px-christmas-shopping-split.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-21-px-christmas-shopping-split.jpg",
+   "alt": "White graphic titled Christmas shopping, split in two. Left, Everyone else: a planner, two wrapped gift boxes and a note done by December 1st. Right, Me: a phone, a black card, a delivery notification arrives December 27 and a card reading Dec 24, 11:48 PM.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Christmas shopping: everyone else has a planner, wrapped gifts and was done by December 1st. Me: phone, card and a delivery that arrives December 27, ordered on December 24 at 11:48 PM.\n⠀\nEarly or last minute? Be honest 👇\n⠀\n#christmasshopping #lastminute #christmas #holidayseason #relatable"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Christmas shopping:\n\nEveryone else: done by December 1st.\nMe: Dec 24, 11:48 PM. Arrives December 27."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Christmas shopping: everyone else vs me (last minute)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Last-minute Christmas shopping meme: planner and wrapped gifts vs phone, card and a delivery arriving December 27."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "Christmas shopping:\n\nEveryone else: done by December 1st.\nMe: Dec 24, 11:48 PM. Arrives December 27."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-21-px-shortest-day",
+   "type": "single",
+   "title": "Single: the shortest day of the year",
+   "made": "2026-11-22",
+   "due": "2026-12-21",
+   "note": "hero object. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "hero object · Pascio real-object style",
+   "style": "hero object · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-21/ig-px-shortest-day.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-21-px-shortest-day.jpg",
+   "alt": "White graphic titled Today is the shortest day of the year, showing a pair of white sneakers and the line go outside while the sun is up, even for 10 minutes.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Today, December 21, is the shortest day of the year in the northern hemisphere. Go outside while the sun is up, even for 10 minutes. From tomorrow, the days get longer.\n⠀\nDid you get outside today? 👇\n⠀\n#wintersolstice #shortestday #winter #mentalhealth #selfcare"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Today is the shortest day of the year:\n\nGo outside while the sun is up.\nEven for 10 minutes."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Today is the shortest day of the year (winter solstice)"
+     },
+     {
+      "label": "Pin description",
+      "text": "White sneakers with a reminder to go outside on the winter solstice, the shortest day of the year."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "Today is the shortest day of the year:\n\nGo outside while the sun is up.\nEven for 10 minutes."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-15-px-carousel-real-break",
+   "type": "carousel",
+   "title": "Carousel: how to take a real break from work",
+   "made": "2026-11-22",
+   "due": "2026-12-15",
+   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
+   "format": "object + UI step carousel · Pascio real-object style",
+   "style": "object + UI step carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-15/px-carousel-real-break/s01.png",
+    "slides": "files/2026-12-15/px-carousel-real-break/",
+    "linkedin_pdf": "files/2026-12-15/px-carousel-real-break/carousel-real-break-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-15/px-carousel-real-break/s01.png",
+    "files/2026-12-15/px-carousel-real-break/s02.png",
+    "files/2026-12-15/px-carousel-real-break/s03.png",
+    "files/2026-12-15/px-carousel-real-break/s04.png",
+    "files/2026-12-15/px-carousel-real-break/s05.png",
+    "files/2026-12-15/px-carousel-real-break/s06.png",
+    "files/2026-12-15/px-carousel-real-break/s07.png",
+    "files/2026-12-15/px-carousel-real-break/s08.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-15-px-carousel-real-break.jpg",
+   "alt": "Carousel, 8 slides with a real laptop, phone, planner, passport and app cards. Steps: set the out-of-office; hand off the 3 open things; log out of work apps; pick one emergency contact; plan day one back; plan something fun. End: reply BREAK.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "How to take a real break from work: set the out-of-office, hand off the 3 open things, log out of work apps, pick one emergency contact, plan day one back and plan something fun.\n⠀\nReply BREAK and I’ll send the out-of-office template I use.\n⠀\n#worklifebalance #holidays #burnout #outofoffice #remotework"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "How to take a real break from work: 6 steps. Reply BREAK. #worklifebalance #holidays #burnout #outofoffice #remotework"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "How to take a real break from work (6 steps)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Holiday break checklist: out-of-office, handoff, log out of work apps, one emergency contact, plan day one back, plan something fun."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-16-px-carousel-desk-gifts",
+   "type": "carousel",
+   "title": "Carousel: 8 useful gifts for people who work at a desk",
+   "made": "2026-11-22",
+   "due": "2026-12-16",
+   "note": "object gift carousel · Pascio real-object style. Month batch. Slides 10 (still PNG + LinkedIn PDF)",
+   "format": "object gift carousel · Pascio real-object style",
+   "style": "object gift carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-16/px-carousel-desk-gifts/s01.png",
+    "slides": "files/2026-12-16/px-carousel-desk-gifts/",
+    "linkedin_pdf": "files/2026-12-16/px-carousel-desk-gifts/carousel-desk-gifts-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-16/px-carousel-desk-gifts/s01.png",
+    "files/2026-12-16/px-carousel-desk-gifts/s02.png",
+    "files/2026-12-16/px-carousel-desk-gifts/s03.png",
+    "files/2026-12-16/px-carousel-desk-gifts/s04.png",
+    "files/2026-12-16/px-carousel-desk-gifts/s05.png",
+    "files/2026-12-16/px-carousel-desk-gifts/s06.png",
+    "files/2026-12-16/px-carousel-desk-gifts/s07.png",
+    "files/2026-12-16/px-carousel-desk-gifts/s08.png",
+    "files/2026-12-16/px-carousel-desk-gifts/s09.png",
+    "files/2026-12-16/px-carousel-desk-gifts/s10.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-16-px-carousel-desk-gifts.jpg",
+   "alt": "Carousel, 10 slides, each with one large real object: desk lamp, mug, planner, headphones, snake plant, water bottle, blanket and sneakers, with a short reason for each. End: reply GIFTS.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "8 useful gifts for people who work at a desk: a warm desk lamp, a mug that keeps coffee hot, a paper planner, noise-canceling headphones, a plant that’s hard to kill, a big water bottle, a cozy desk blanket and walking shoes.\n⠀\nSave this for your shopping list. Reply GIFTS and I’ll send the full list with links.\n⠀\n#giftideas #christmasgifts #giftguide #workfromhome #desksetup"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "8 useful gifts for people who work at a desk. Reply GIFTS for links. #giftideas #christmasgifts #giftguide #workfromhome #desksetup"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "8 useful gifts for people who work at a desk"
+     },
+     {
+      "label": "Pin description",
+      "text": "Desk worker gift guide: desk lamp, insulated mug, paper planner, headphones, snake plant, water bottle, desk blanket and walking shoes."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-17-px-carousel-ai-plan-2027",
+   "type": "carousel",
+   "title": "Carousel: use AI to plan your 2027 (5 prompts)",
+   "made": "2026-11-22",
+   "due": "2026-12-17",
+   "note": "chat UI step carousel · Pascio real-object style. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "chat UI step carousel · Pascio real-object style",
+   "style": "chat UI step carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-17/px-carousel-ai-plan-2027/s01.png",
+    "slides": "files/2026-12-17/px-carousel-ai-plan-2027/",
+    "linkedin_pdf": "files/2026-12-17/px-carousel-ai-plan-2027/carousel-ai-plan-2027-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-17/px-carousel-ai-plan-2027/s01.png",
+    "files/2026-12-17/px-carousel-ai-plan-2027/s02.png",
+    "files/2026-12-17/px-carousel-ai-plan-2027/s03.png",
+    "files/2026-12-17/px-carousel-ai-plan-2027/s04.png",
+    "files/2026-12-17/px-carousel-ai-plan-2027/s05.png",
+    "files/2026-12-17/px-carousel-ai-plan-2027/s06.png",
+    "files/2026-12-17/px-carousel-ai-plan-2027/s07.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-17-px-carousel-ai-plan-2027.jpg",
+   "alt": "Carousel, 7 slides with chat bubbles and real objects. Prompts: review the year; pick 3 goals, not 12; break each into months; find the first step; plan for bad weeks. End: reply PLAN2027.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Use AI to plan your 2027 with 5 prompts: review the year, pick 3 goals not 12, break each into monthly milestones, find the first step this week and plan for bad weeks. Works in ChatGPT, Claude or Gemini.\n⠀\nReply PLAN2027 and I’ll send all 5 prompts to copy.\n⠀\n#goals2027 #newyear #aitools #planning #chatgpt"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Use AI to plan your 2027: 5 prompts. Reply PLAN2027. #goals2027 #newyear #aitools #planning #chatgpt"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Use AI to plan your 2027 (5 prompts for ChatGPT, Claude, Gemini)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Five AI planning prompts: review the year, choose 3 goals, monthly milestones, a first step and a plan for bad weeks."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-18-px-carousel-fake-reviews",
+   "type": "carousel",
+   "title": "Carousel: spot fake reviews before you buy (6 signs)",
+   "made": "2026-11-22",
+   "due": "2026-12-18",
+   "note": "review UI step carousel · Pascio real-object style. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
+   "format": "review UI step carousel · Pascio real-object style",
+   "style": "review UI step carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-18/px-carousel-fake-reviews/s01.png",
+    "slides": "files/2026-12-18/px-carousel-fake-reviews/",
+    "linkedin_pdf": "files/2026-12-18/px-carousel-fake-reviews/carousel-fake-reviews-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-18/px-carousel-fake-reviews/s01.png",
+    "files/2026-12-18/px-carousel-fake-reviews/s02.png",
+    "files/2026-12-18/px-carousel-fake-reviews/s03.png",
+    "files/2026-12-18/px-carousel-fake-reviews/s04.png",
+    "files/2026-12-18/px-carousel-fake-reviews/s05.png",
+    "files/2026-12-18/px-carousel-fake-reviews/s06.png",
+    "files/2026-12-18/px-carousel-fake-reviews/s07.png",
+    "files/2026-12-18/px-carousel-fake-reviews/s08.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-18-px-carousel-fake-reviews.jpg",
+   "alt": "Carousel, 8 slides with star review cards and real objects. Signs: lots of 5 stars in one week; vague words, no details; the reviewer has 1 review; the brand name again and again; stars don’t match the words; read the 3-star reviews. End: reply REVIEWS.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Spot fake reviews before you buy: lots of 5 stars in one week, vague words with no details, a reviewer with just 1 review, the brand name repeated again and again, stars that don’t match the words. And read the 3-star reviews first.\n⠀\nReply REVIEWS and I’ll send the 30-second checklist.\n⠀\n#shoppingtips #onlineshopping #fakereviews #consumertips #christmasshopping"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Spot fake reviews before you buy: 6 signs. Reply REVIEWS. #shoppingtips #onlineshopping #fakereviews #consumertips #christmasshopping"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "How to spot fake reviews before you buy (6 signs)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Fake review warning signs: review bursts, vague praise, one-review accounts, repeated brand names, mismatched stars and why 3-star reviews are best."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-19-px-carousel-travel-tech",
+   "type": "carousel",
+   "title": "Carousel: holiday travel tech checklist",
+   "made": "2026-11-22",
+   "due": "2026-12-19",
+   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
+   "format": "object + UI step carousel · Pascio real-object style",
+   "style": "object + UI step carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-19/px-carousel-travel-tech/s01.png",
+    "slides": "files/2026-12-19/px-carousel-travel-tech/",
+    "linkedin_pdf": "files/2026-12-19/px-carousel-travel-tech/carousel-travel-tech-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-19/px-carousel-travel-tech/s01.png",
+    "files/2026-12-19/px-carousel-travel-tech/s02.png",
+    "files/2026-12-19/px-carousel-travel-tech/s03.png",
+    "files/2026-12-19/px-carousel-travel-tech/s04.png",
+    "files/2026-12-19/px-carousel-travel-tech/s05.png",
+    "files/2026-12-19/px-carousel-travel-tech/s06.png",
+    "files/2026-12-19/px-carousel-travel-tech/s07.png",
+    "files/2026-12-19/px-carousel-travel-tech/s08.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-19-px-carousel-travel-tech.jpg",
+   "alt": "Carousel, 8 slides with a real passport, power bank, phone, AirPods and USB-C hub. Steps: power bank in your carry-on; download maps offline; download shows and music; back up your photos first; get a travel eSIM; charger cable in your pocket. End: reply TRAVEL.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Holiday travel tech checklist: power bank in your carry-on (spare lithium batteries aren’t allowed in checked bags), download maps offline, download shows and music on home Wi-Fi, back up your photos first, get a travel eSIM and keep a charger cable in your pocket.\n⠀\nReply TRAVEL and I’ll send the printable checklist.\n⠀\n#traveltips #travelhacks #holidaytravel #techtips #packingtips"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Holiday travel tech checklist: 6 things before the airport. Reply TRAVEL. #traveltips #travelhacks #holidaytravel #techtips #packingtips"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Holiday travel tech checklist (6 things before you fly)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Travel tech checklist: power bank in carry-on, offline maps, downloaded shows, photo backup, travel eSIM and a charger cable in your pocket."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-20-px-carousel-say-no",
+   "type": "carousel",
+   "title": "Carousel: how to say no without feeling bad (5 scripts)",
+   "made": "2026-11-22",
+   "due": "2026-12-20",
+   "note": "chat UI step carousel · Pascio real-object style. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "chat UI step carousel · Pascio real-object style",
+   "style": "chat UI step carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-20/px-carousel-say-no/s01.png",
+    "slides": "files/2026-12-20/px-carousel-say-no/",
+    "linkedin_pdf": "files/2026-12-20/px-carousel-say-no/carousel-say-no-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-20/px-carousel-say-no/s01.png",
+    "files/2026-12-20/px-carousel-say-no/s02.png",
+    "files/2026-12-20/px-carousel-say-no/s03.png",
+    "files/2026-12-20/px-carousel-say-no/s04.png",
+    "files/2026-12-20/px-carousel-say-no/s05.png",
+    "files/2026-12-20/px-carousel-say-no/s06.png",
+    "files/2026-12-20/px-carousel-say-no/s07.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-20-px-carousel-say-no.jpg",
+   "alt": "Carousel, 7 slides with chat bubbles and real objects. Scripts: the honest no; the pause; the kind no; the trade; the calendar no. End: No is a full sentence, reply NO.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "How to say no without feeling bad, 5 scripts: the honest no, the pause, the kind no, the trade and the calendar no. Copy them before the holiday requests start.\n⠀\nReply NO and I’ll send 10 more scripts.\n⠀\n#boundaries #sayno #communication #mentalhealth #worklife"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "How to say no without feeling bad: 5 scripts. Reply NO. #boundaries #sayno #communication #mentalhealth #worklife"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "How to say no without feeling bad (5 scripts)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Five copy-ready scripts to say no: the honest no, the pause, the kind no, the trade and the calendar no."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-21-px-carousel-darkest-weeks",
+   "type": "carousel",
+   "title": "Carousel: 5 ways to get through the darkest weeks",
+   "made": "2026-11-22",
+   "due": "2026-12-21",
+   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "object + UI step carousel · Pascio real-object style",
+   "style": "object + UI step carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-21/px-carousel-darkest-weeks/s01.png",
+    "slides": "files/2026-12-21/px-carousel-darkest-weeks/",
+    "linkedin_pdf": "files/2026-12-21/px-carousel-darkest-weeks/carousel-darkest-weeks-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-21/px-carousel-darkest-weeks/s01.png",
+    "files/2026-12-21/px-carousel-darkest-weeks/s02.png",
+    "files/2026-12-21/px-carousel-darkest-weeks/s03.png",
+    "files/2026-12-21/px-carousel-darkest-weeks/s04.png",
+    "files/2026-12-21/px-carousel-darkest-weeks/s05.png",
+    "files/2026-12-21/px-carousel-darkest-weeks/s06.png",
+    "files/2026-12-21/px-carousel-darkest-weeks/s07.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-21-px-carousel-darkest-weeks.jpg",
+   "alt": "Carousel, 7 slides with a real candle, desk lamp, sneakers, alarm clock and phone. Steps: morning light first; walk at lunch; warm lights at night; keep your sleep times; call one friend a week. End: reply WINTER.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "5 ways to get through the darkest weeks of winter: morning light first, a walk at lunch, warm lights at night, keep your sleep times and call one friend a week. Today is the shortest day, brighter days start tomorrow.\n⠀\nReply WINTER and I’ll send my winter routine.\n⠀\n#winter #wintersolstice #mentalhealth #selfcare #wellness"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "5 ways to get through the darkest weeks: light, walks, warm lamps, sleep times, friends. Reply WINTER. #winter #wintersolstice #mentalhealth #selfcare #wellness"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "5 ways to get through the darkest weeks of winter"
+     },
+     {
+      "label": "Pin description",
+      "text": "Winter wellbeing tips: morning light, lunch walks, warm evening light, steady sleep and a weekly call with a friend."
      },
      {
       "label": "Link",
