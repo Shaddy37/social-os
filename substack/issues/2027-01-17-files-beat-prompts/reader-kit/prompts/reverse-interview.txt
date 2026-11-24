@@ -1,0 +1,10 @@
+I want to create my 4-file Portable Brain for Claude Code, Codex, and OpenCode:
+1. brain/WHO-I-AM.md (<= 20 lines)
+2. brain/TASTE.md (<= 35 lines)
+3. brain/RULES.md (<= 40 lines)
+4. brain/ANTI-PATTERNS.md (<= 45 lines)
+
+Do NOT write the files yet.
+Interview me first, asking ONLY 2 short questions at a time (12 questions total).
+Cover my real tech stack, 3 concrete examples of taste I admire, the 5 AI habits that annoy me most, and my exact Definition of Done.
+After question 12, output all 4 ultra-concise Markdown files ready to drop into brain/.
