@@ -5,7 +5,7 @@ set -u
 M=145; D=setup/missions/$M; LOG=setup/missions/$M-run.log
 : > "$LOG"; say() { echo "$*" | tee -a "$LOG"; }
 git config user.name brain-bot; git config user.email brain-bot@users.noreply.github.com
-push() { for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && return 0; sleep 6; done; say "push failed"; }
+push() { for i in 1 2 3 4 5; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && return 0; sleep 6; done; say "push failed"; }
 say "MISSION $M RUN, $(date -u +'%Y-%m-%d %H:%M') UTC"
 OK=1; F=$(node -e "console.log(require('./$D/bundle.json').folder)")
 URL=$(node -e "console.log(require('./$D/bundle.json').url)"); SHA=$(node -e "console.log(require('./$D/bundle.json').sha256)")
@@ -17,7 +17,7 @@ if [ "$OK" = 1 ]; then
   li_ship "$F" 2>&1 | tee -a "$LOG"; [ "${PIPESTATUS[0]}" = 0 ] || { say "GATE NOT PASSED"; OK=0; }
 fi
 if [ "$OK" = 1 ]; then
-  (cd "$D" && node apply.cjs) >/dev/null 2>&1; node "$D/apply.cjs" 2>&1 | tee -a "$LOG"; R=${PIPESTATUS[0]}
+  node "$D/apply.cjs" 2>&1 | tee -a "$LOG"; R=${PIPESTATUS[0]}
   if [ "$R" = 0 ]; then
     echo "$M · $(date -u +%Y-%m-%d) · Claude plugin store LinkedIn post (36-plugin roster GIF) on the board for Thu Nov 26, gate passed" >> setup/missions/DONE.md
     git add -A dashboard "$F" setup/missions/DONE.md "$D"; git commit -qm "mission $M: Claude plugin store post on the board"; say "COMMITTED"
