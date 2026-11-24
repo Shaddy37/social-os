@@ -1,0 +1,18 @@
+TITLE:
+Build a Zero-Slop Writing System in Claude Code: Voiceprint, Hook-Enforced Linter, and Blind Judge
+
+SUBTITLE:
+Asking an AI to 'write like a human' never works. Here is the six-gate repo setup that strips robotic tells, locks every number to a source, and scores three drafts blind before you read a single word.
+
+ALTERNATE TITLES:
+- Stop prompting AI to sound human. Build a deterministic slop linter and blind judge instead.
+- How I kill AI slop automatically with a 90-line Node linter, a Claude Code hook, and a blind subagent
+
+SEO TITLE:
+How to Build a Zero-Slop AI Writing System With Claude Code Hooks and a Blind Judge
+
+SEO DESCRIPTION:
+Stop editing robotic AI drafts by hand. Build a local writing system with voice.md, facts.json, a deterministic Node slop linter on a PostToolUse hook, and a blind scoring subagent.
+
+TAGS:
+Claude Code, AI Writing, Prompt Engineering, Developer Tools, Content Systems

@@ -1,0 +1,13 @@
+You are grading anonymous drafts (Draft A, Draft B, Draft C) built from the same facts.json.
+Do NOT look at _blind-key.json. Score strictly (above 36/40 means publish-ready).
+
+Score each draft across 4 categories (0-10 each, 40 max):
+1. Hook & First 3 Lines: concrete pain or claim, zero throat-clearing.
+2. Evidence & Specificity: grounded numbers, tools, and steps.
+3. Voice & Cadence: varied sentence lengths, zero AI tells, zero filler.
+4. Reader Utility: executable steps a reader can run in 15 minutes.
+
+Return:
+- Stacked scores for Draft A, B, and C.
+- Winner letter and 2 sentences why it beats #2.
+- Exact weakest paragraph of the winner + a tighter rewrite.

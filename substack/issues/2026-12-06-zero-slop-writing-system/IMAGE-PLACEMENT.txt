@@ -1,0 +1,9 @@
+images/cover.jpg
+Placement: very top of the body (also upload as the post cover / social preview image in Substack Settings)
+Caption: none
+Alt text: Risograph editorial illustration in violet, magenta and orange showing a mechanical sieve and magnifying lens filtering tangled static ribbons on the left into crisp ink lines beneath a fountain pen nib on the right.
+
+images/diagram.png
+Placement: directly under the 'Pick your lane before you start' section
+Caption: The six-gate editorial pipeline: prompts suggest, deterministic hooks enforce, and a fresh blind judge picks the strongest draft.
+Alt text: Six-gate editorial pipeline diagram showing voiceprint extraction, facts.json verification, 3-angle drafting, rules.json PostToolUse linting, blind subagent judging, and logging human edits into rejected.md.
