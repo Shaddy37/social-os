@@ -486,3 +486,24 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2026-12-19 | carousel-travel-tech | object + UI step carousel (Pascio style) | knowledge | power bank carry-on, offline maps, downloads, photo backup, esim, charger pocket | CTA: Reply TRAVEL |
 | 2026-12-20 | carousel-say-no | chat UI step carousel (Pascio style) | knowledge | honest no, pause, kind no, trade, calendar no | CTA: Reply NO |
 | 2026-12-21 | carousel-darkest-weeks | object + UI step carousel (Pascio style) | wellbeing | morning light, lunch walk, warm lights, sleep times, call a friend | CTA: Reply WINTER |
+| 2026-12-22 | expensive-cheap-habits | labeled grid 3x3 (Pascio style) | relatable | daily latte, free trials, delivery fees, subscriptions, in-game, supplements, unread books, 1am orders, hobby gear | CTA: which costs the most |
+| 2026-12-22 | gym-january-march | then vs now (Pascio style) | humor | dumbbells shaker sneakers bottle vs blanket pizza controller | CTA: what month you quit |
+| 2026-12-23 | underrated-skill | hero object (Pascio style) | insight | smartwatch, being on time respect | CTA: early on time or late |
+| 2026-12-23 | packing-3-days | split planned vs packed (Pascio style) | humor | passport phone airpods vs laptop blanket books dumbbells controller monitor | CTA: light or overpacker |
+| 2026-12-24 | phone-christmas-eve | we ring apps (Pascio style) | relatable | whatsapp 214, instagram trees, gmail sale, slack holidays, spotify 5 songs, youtube fireplace | CTA: messages in family group |
+| 2026-12-24 | christmas-eve-reminder | hero object (Pascio style) | wellbeing | gift box, it can wait until the 26th | CTA: send to the friend still working |
+| 2026-12-25 | founder-christmas | object collage (Pascio style) | relatable | gift mug notifications off candle laptop stripe payment blanket pizza | CTA: merry christmas |
+| 2026-12-25 | merry-christmas | hero object (Pascio style) | wellbeing | candle, close the laptop call someone you love | CTA: who are you calling |
+| 2026-12-26 | between-xmas-newyear | labeled grid 3x3 (Pascio style) | relatable | no idea what day, leftovers, 3 books, pajamas, plan 2027, one walk, chocolate, side project, couch | CTA: how many out of 9 |
+| 2026-12-26 | vision-board-2027 | labeled ring (Pascio style) | goals | passport travel, dumbbells lift, 24 books, save monthly, ship app, sleep 8h | CTA: one thing on yours |
+| 2026-12-27 | no-new-year-needed | hero object (Pascio style) | insight | alarm clock, start tomorrow not jan 1 | CTA: starting this week |
+| 2026-12-27 | resolutions-made-kept | split many vs one (Pascio style) | humor | gym books salad planner sneakers cash passport sleep vs water bottle | CTA: which one you kept |
+| 2026-12-28 | screen-time-holiday-work | then vs now (Pascio style) | relatable | screen time 6h04 work vs 9h12 holiday resting | CTA: higher or lower |
+| 2026-12-28 | habits-keep-2027 | labeled grid 2x3 (Pascio style) | wellbeing | water before coffee, walk, 10 pages, 3 tasks, same bedtime, phone off 10pm | CTA: which one keeping |
+| 2026-12-22 | carousel-1-3-12-goals | object + UI step carousel (Pascio style) | knowledge | 1 word, 3 goals, 12 monthly checkpoints, calendar 1st, bad month ok | CTA: Reply GOALS |
+| 2026-12-23 | carousel-ai-christmas-dinner | chat UI step carousel (Pascio style) | knowledge | menu for 8 dietary, timeline from 7pm, shopping list by section, scale recipe, leftovers | CTA: Reply DINNER |
+| 2026-12-24 | carousel-phone-family-photos | object + UI step carousel (Pascio style) | knowledge | clean lens, grid, ae af lock, window light, burst, portrait mode | CTA: Reply PHOTO |
+| 2026-12-25 | carousel-phone-free-christmas | object + UI step carousel (Pascio style) | wellbeing | phone basket, one camera, dnd 24h, one check 6pm, play together | CTA: Reply FAMILY |
+| 2026-12-26 | carousel-new-laptop-setup | object + UI step carousel (Pascio style) | knowledge | updates, password manager bitwarden, backups, find my, remove bloat, 5 apps, 3 shortcuts | CTA: Reply SETUP |
+| 2026-12-27 | carousel-camera-roll-cleanup | object + UI step carousel (Pascio style) | knowledge | screenshots, duplicates album, bursts, favorites, 3 albums, backup | CTA: Reply PHOTOS |
+| 2026-12-28 | carousel-not-to-do-2027 | object + UI step carousel (Pascio style) | knowledge | no email before 10, agenda, finish before start, no bed work, no morning phone, no multitasking | CTA: Reply STOP |
