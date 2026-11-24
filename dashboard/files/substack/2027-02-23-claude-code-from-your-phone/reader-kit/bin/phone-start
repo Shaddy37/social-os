@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Start a Claude Code Remote Control server you can drive from your phone, the safe way:
+# one git worktree per phone session, the phone-safe settings (sandbox + deny rules), edits auto-accepted but
+# shell commands still asking, a clear session name, and the machine kept awake while it runs.
+# Usage: bin/phone-start [project folder] [--name "Session name"] [--plan] [--no-settings] [--dry-run]
+set -euo pipefail
+KIT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+DIR="."; NAME=""; MODE="acceptEdits"; SETTINGS="$KIT/settings/phone-safe.json"; DRY=0
+while [ $# -gt 0 ]; do case "$1" in
+  --name) NAME="$2"; shift 2;; --plan) MODE="plan"; shift;; --no-settings) SETTINGS=""; shift;; --dry-run) DRY=1; shift;;
+  -h|--help) sed -n 2,5p "$0"; exit 0;; *) DIR="$1"; shift;; esac; done
+cd "$DIR"
+node "$KIT/bin/phone-check.mjs" . || { echo "Fix the FAIL lines, then run this again."; exit 1; }
+[ -n "$NAME" ] || NAME="$(basename "$PWD") $(date +%b-%d)"
+ARGS=(remote-control --name "$NAME" --permission-mode "$MODE")
+if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then ARGS+=(--spawn worktree); fi
+[ -n "$SETTINGS" ] && ARGS+=(--settings "$SETTINGS")
+WRAP=()
+if [ "$(uname)" = "Darwin" ] && command -v caffeinate >/dev/null; then WRAP=(caffeinate -i)
+elif command -v systemd-inhibit >/dev/null 2>&1 && timeout 3 systemd-inhibit --no-ask-password --what=idle --why=test true </dev/null >/dev/null 2>&1; then WRAP=(systemd-inhibit --no-ask-password --what=sleep:idle --why="Claude Code Remote Control")
+else echo "Note: could not keep this machine awake automatically. Turn off auto-suspend while you are away."
+fi
+echo; echo "Starting: ${WRAP[*]:-} claude ${ARGS[*]}"
+echo "On your phone: Claude app > Code > \"$NAME\" (green dot = online). Press space here for a QR code. Ctrl+C to stop."
+[ "$DRY" = 1 ] && { echo "(dry run, nothing started)"; exit 0; }
+exec ${WRAP[@]+"${WRAP[@]}"} claude "${ARGS[@]}"

@@ -1,6 +1,6 @@
 # Every Substack issue (Shadab Do AI)
 
-23 complete issues + 1 bench kit waiting for your runs, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
+25 complete issues + 1 bench kit waiting for your runs, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
 Each folder has: 02-ARTICLE-TO-PASTE.html (open in Chrome, copy all, paste into Substack), 01 reading copy, 03 plain text,
 04 title + subtitle + SEO, IMAGE-PLACEMENT, START-HERE, images/, and reader-kit/ (the free download).
 
@@ -97,4 +97,10 @@ Models default to polite flattery and the same safe '7/10' answers. Run one loca
 
 ## 2027-02-16 · Delete Half Your CLAUDE.md: What an ETH Zurich Study, Anthropic's Own Docs and the Creator of Claude Code Say Belongs in It (Free Diet Tool)
 - Files: dashboard/files/substack/2027-02-16-delete-half-your-claude-md/ · 4,198 words · reader kit 40 tests
+
+## 2027-02-23 · Run Claude Code From Your Phone Without Leaving Your Laptop Wide Open: The 4 Ways That Work, and a Safe Setup You Can Copy (Free Kit)
+- Files: dashboard/files/substack/2027-02-23-claude-code-from-your-phone/ · 3,546 words · reader kit 14 tests
+
+## 2027-03-02 · Give Claude a Map of Your Codebase: Graphify Installed Safely, Plus a 12-Question Quiz That Proves Whether It Helps Your Repo
+- Files: dashboard/files/substack/2027-03-02-give-claude-a-map-graphify/ · 2,953 words · reader kit 20 tests
 

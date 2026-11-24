@@ -1,0 +1,4 @@
+{
+  // path alias like most Next/Vite apps
+  "compilerOptions": { "baseUrl": ".", "paths": { "@/*": ["src/*"] } }
+}

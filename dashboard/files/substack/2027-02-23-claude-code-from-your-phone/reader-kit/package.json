@@ -1,0 +1,1 @@
+{ "name": "claude-phone-kit", "version": "1.0.0", "type": "module", "description": "Drive Claude Code from your phone safely: pre-flight check, safe Remote Control start, phone-mode skill.", "scripts": { "test": "node --test tests/run.test.mjs", "check": "node bin/phone-check.mjs ." }, "engines": { "node": ">=18" }, "license": "MIT" }

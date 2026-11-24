@@ -1,0 +1,253 @@
+﻿[IMAGE: images/cover.jpg]
+
+In January 2026 Boris Cherny, who created Claude Code, described his setup in a public thread. One line stuck with me: "I also start a few sessions from my phone (from the Claude iOS app) every morning and throughout the day, and check in on them later."
+
+That is the dream version. You think of a fix on the train, you send it, and by the time you sit down the tests are green and the change is waiting on a branch. The nightmare version is also real: a session running on your laptop with your keys, your SSH config and push access to main, steered from a five-inch screen with one thumb while you half watch a meeting.
+
+This issue gets you the first without the second. First the four ways that actually work in 2027 and the single question that picks between them. Then a free kit that does the boring safety work for you: a pre-flight check, a one-command safe start, a settings file with the sandbox and deny rules already written, and a skill that makes Claude talk like it knows you are on a phone.
+
+## What you get
+
+- The decision: cloud sessions, Remote Control, T3 Code or Happy, picked by three questions, with what each one actually needs.
+- phone-check: a pre-flight that checks every condition Anthropic's docs list as turning Remote Control off, including the ones hiding in a settings file, plus git, uncommitted work and sleep.
+- phone-start for macOS, Linux and WSL, and a PowerShell version for Windows: one command that starts Remote Control with a worktree per session, the safe settings, a readable name, and the machine kept awake.
+- phone-safe.json: sandbox on, secrets and SSH keys unreadable, no force pushes, no pushes to main, no rm -rf, every other push asks.
+- The phone-mode skill and a short list of messages that work well from a phone.
+- 14 tests, run against a fake claude so the kit can be checked without starting anything.
+
+Every week I publish one complete build you can hand to Claude: the files, the prompts and the checks. Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+[IMAGE: images/diagram.png] Caption: The whole loop. The last step happens at your desk, on purpose.
+
+## The one question that decides it
+
+Every option below has the same shape: your phone is a remote, and the work happens somewhere else. So the first question is not which app is nicest. It is where should the work happen while you are away?
+
+### Door 1: cloud sessions (your laptop can be off)
+
+In the Claude app, the Code tab can start a session that runs on cloud infrastructure, managed by Anthropic by default. You pick a GitHub repository and a branch, describe the task, and put the phone away. Anthropic's mobile docs say a cloud session "continues after you put your phone away", and a task you start on the phone is waiting on your laptop later. You can also tell it to watch a pull request and fix CI failures or review comments as they arrive.
+
+Use it when the repo is on GitHub and the task does not need anything that only exists on your machine. It is the only option here that keeps working with your laptop closed. The trade-off: no local files, no local databases, no MCP servers that live on your laptop.
+
+### Door 2: Remote Control (your laptop does the work)
+
+Remote Control connects the Claude app or claude.ai/code to a Claude Code session running on your own computer. In Anthropic's words, "Claude keeps running locally the entire time, so your code execution and filesystem access stay on your machine." Your MCP servers, tools and project settings all work, you can attach a photo of a bug from your phone, and when the laptop sleeps or the Wi-Fi drops it reconnects when the machine is back.
+
+Use it when the work needs your environment. The catch is in the same sentence: "your computer has to stay on and the claude process has to keep running." This is the door the kit is built for, because it is the one where your own machine is exposed to whatever the session decides to do.
+
+### Door 3: T3 Code (one app for every agent)
+
+T3 Code, from Theo's team, is an MIT-licensed interface that runs the agents you are already signed in to on your machine (Claude Code, Codex, Cursor, OpenCode and more) and has iOS and Android apps. Its own README: "Start a thread at your desk, then approve the next step from your phone." It does not resell tokens, each thread can work in its own git worktree, and you connect the phone over your local network, Tailscale or their T3 Connect service, which their FAQ says is free for up to three machines. It is still in the 0.1 version series, so expect things to move.
+
+Use it if you switch between Claude Code and Codex all day and want one remote for both.
+
+### Door 4: Happy (open source, end-to-end encrypted)
+
+Happy is an MIT-licensed mobile app for Claude Code, Codex and others. Its selling point is the relay: both your computer and your phone connect out to it, so you open no ports, and sessions are end-to-end encrypted, so the relay "passes on ciphertext it can't read." It is free except voice, which has 20 free minutes every 30 days. The original CLI is now in maintenance mode and new work goes into Happy Desktop.
+
+Use it if you want a fully open-source path and care about the relay not being able to read your sessions.
+
+### So which one?
+
+1. Will your computer be off or asleep while you are away? Yes: cloud session. No: keep going.
+2. Does the task need your local files, tools, databases or MCP servers? Yes: Remote Control. No: a cloud session is simpler and safer.
+3. Do you drive more than one agent, or want one open-source app for all of them? T3 Code or Happy, on top of the same idea.
+
+Doors 3 and 4 are third-party apps that get deep access to your machine. Before you pair one, read what it installs. The skill-check tool from the skills-security issue works on any folder, skill or not.
+
+There is also Dispatch, where you message a task to the Claude desktop app from your phone. Anthropic's docs currently say it is not available to new users and needs a Pro, Max or Ultra plan, so I have left it out of the kit.
+
+Know someone who keeps a laptop open on their desk all day "in case Claude needs something"? Forward them this.
+
+## What Remote Control needs (the list that trips people up)
+
+Most failed first attempts come from one of these, and every one is in Anthropic's Remote Control docs. The kit's pre-flight checks all of them:
+
+- A claude.ai login on Pro, Max, Ultra, Team or Enterprise. API keys are not supported. On Team and Enterprise, an Owner has to switch Remote Control on first.
+- No gateway or proxy. If ANTHROPIC_BASE_URL points anywhere other than api.anthropic.com, Remote Control is not available. Same for Amazon Bedrock, Google Cloud and Microsoft Foundry.
+- Feature flags on. CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC or CLAUDE_CODE_DISABLE_FEATURE_FLAGS make it unavailable, including when they are set in the env block of a settings.json file, which is where people forget them.
+- A trusted folder. The first time, it asks you to trust the directory. In your home folder that choice is never saved, so start from the project folder.
+- A machine that stays on. It survives sleep by reconnecting, but nothing runs while it sleeps.
+
+Here is the pre-flight catching a gateway variable, which is exactly the mistake that has you staring at a phone that cannot find your session:
+
+```
+Remote Control pre-flight for ~/code/shop
+
+  PASS  Claude Code 2.1.330
+  FAIL  ANTHROPIC_BASE_URL points at https://llm-gateway.example.com. Remote Control is not available through a gateway or proxy
+        Fix: unset ANTHROPIC_BASE_URL for this shell
+  PASS  git repository (worktree mode available)
+  PASS  phone-safe.json is valid, sandbox on, 14 deny rules
+  WARN  Linux: systemd-inhibit is missing or cannot reach systemd (common in WSL and containers), so the machine may sleep and pause your session
+        Tip: turn off automatic suspend while you are away
+
+NOT READY: 1 FAIL line(s) above. 1 warning(s).
+```
+
+That run was on Linux in a container, which is why the sleep line is a warning: there was no systemd to ask. On a Mac it says the start script will keep the machine awake with caffeinate.
+
+## Setup: five minutes, once
+
+1. Download the kit at the bottom of this post and unzip it somewhere permanent, like ~/claude-phone-kit.
+2. Install the Claude app on your phone and sign in with the same claude.ai account you use for Claude Code. Inside Claude Code, /mobile shows a QR code that opens the right app store.
+3. Check your version: claude --version. The safe start passes a settings file with --settings, which Anthropic's docs say needs v2.1.321 or later. On an older version, run claude update, or start with --no-settings until you can.
+4. Run the kit's tests if you like: npm test in the kit folder. It uses a fake claude, so nothing real starts. You should see 14 passing.
+5. In the project you want to drive: node ~/claude-phone-kit/bin/phone-check.mjs . until it says READY.
+
+## Every time you leave the desk: one command
+
+Commit or stash your own work first, so you can tell your changes from the session's. Then:
+
+```
+~/claude-phone-kit/bin/phone-start ~/code/shop --name "shop checkout fix"
+
+# Windows (PowerShell):
+powershell -ExecutionPolicy Bypass -File $HOME\claude-phone-kit\bin\phone-start.ps1 -Dir C:\code\shop -Name "shop checkout fix"
+```
+
+It runs the pre-flight again, refuses to start if anything fails, and then starts the server. This is the real output of a dry run (the --dry-run flag prints the command instead of starting it):
+
+```
+Remote Control pre-flight for ~/code/shop
+
+  PASS  Claude Code 2.1.330
+  PASS  no gateway or proxy in ANTHROPIC_BASE_URL
+  PASS  git repository (worktree mode available)
+  PASS  phone-safe.json is valid, sandbox on, 14 deny rules
+  WARN  Linux: systemd-inhibit is missing or cannot reach systemd (common in WSL and containers), so the machine may sleep and pause your session
+        Tip: turn off automatic suspend while you are away
+
+READY. 1 warning(s). Start with: bin/phone-start (or bin/phone-start.ps1 on Windows)
+Note: could not keep this machine awake automatically. Turn off auto-suspend while you are away.
+
+Starting: claude remote-control --name shop checkout fix --permission-mode acceptEdits --spawn worktree --settings ~/claude-phone-kit/settings/phone-safe.json
+On your phone: Claude app > Code > "shop checkout fix" (green dot = online). Press space here for a QR code. Ctrl+C to stop.
+(dry run, nothing started)
+```
+
+Press space for the QR code and scan it, or open the Claude app, tap Code, and pick the session with the green dot. Before you walk away, send one message from the phone and wait for the answer. If that works, everything works.
+
+## Why each flag is there
+
+Every flag below is documented on Anthropic's Remote Control page. The choices are mine, and here is the reasoning so you can change them.
+
+### --spawn worktree: one branch per phone session
+
+By default, every session the server creates shares your current folder, and Anthropic's docs warn they "can conflict if editing the same files." With worktree, each new session from your phone gets its own git worktree. Your own uncommitted work is not touched, two sessions cannot trample each other, and everything the phone session did is on a branch you review later. If the folder is not a git repository the script leaves this flag off, and the pre-flight tells you why.
+
+### --permission-mode acceptEdits: edits flow, commands ask
+
+On a phone you do not want to approve every file edit. You do want to see every shell command before it runs. Accept edits gives you exactly that split. You can still switch modes from the phone: Anthropic's mobile docs say Remote Control sessions offer Manual, Accept edits, Plan and Auto, and that you cannot select Bypass permissions from the app at all. Use --plan with the start script for sessions where you only want ideas, not changes.
+
+### --settings phone-safe.json: the guardrails
+
+Anthropic's docs say that to sandbox the sessions the server starts, you turn on sandboxing in a settings file, and that --settings applies a settings file to the server's sessions. Here is the one the kit passes:
+
+```
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)", "Read(./.env.local)", "Read(./.env.*.local)", "Read(./.env.production)",
+      "Read(~/.ssh/**)", "Read(~/.aws/**)", "Read(~/.config/gh/**)",
+      "Bash(git push --force*)", "Bash(git push -f*)", "Bash(git push origin main*)", "Bash(git push origin master*)",
+      "Bash(git reset --hard*)", "Bash(rm -rf *)", "Bash(sudo *)"
+    ],
+    "ask": ["Bash(git push*)", "Bash(npm publish*)", "Bash(curl *)", "Bash(wget *)"]
+  },
+  "sandbox": {
+    "enabled": true,
+    "allowUnsandboxedCommands": false,
+    "filesystem": { "denyRead": ["~/.ssh", "~/.aws", "~/.config/gh"] }
+  }
+}
+```
+
+What it does, in plain words: shell commands run in the sandbox and cannot escape it; Claude cannot read your .env files, your SSH keys, your AWS credentials or your GitHub CLI token; it cannot force-push, push to main or master, hard-reset, rm -rf or use sudo; and every other push, publish or download asks you first, on your phone. The sandbox covers shell commands on macOS, Linux and WSL2, not native Windows (the pre-flight warns you there), and the deny rules apply everywhere. If you want the full story of what deny rules and the sandbox do and do not cover, it is in the skills-security issue.
+
+### --name: find it in two seconds
+
+The session list on your phone shows names like myhost-graceful-unicorn unless you set one. The script uses the folder name and the date, or whatever you pass with --name.
+
+### Keep-awake: because sleep pauses everything
+
+Remote Control reconnects after sleep, but nothing runs while the machine sleeps. On macOS the script wraps the server in caffeinate -i, which keeps the Mac awake only while the server runs. On Linux it uses systemd-inhibit when systemd is reachable (it often is not in WSL or containers, and the script says so). On Windows the PowerShell version asks Windows not to sleep while its window is open.
+
+## Make Claude talk like you are on a phone
+
+A normal Claude Code reply is written for a wide terminal: long diffs, tables, three questions at once. On a phone that is a wall. The kit's phone-mode skill fixes the shape of every reply. Copy .claude/skills/phone-mode into your project (or into ~/.claude/skills for every project), and start messages with "phone:" to trigger it:
+
+```
+---
+name: phone-mode
+description: Short, phone-sized replies and safe checkpoints while the user steers this session from the Claude mobile app or a browser. Use when the user says they are on their phone, away from the desk, or starts a message with "phone:".
+---
+The user is reading on a phone. Small screen, one thumb, often outside.
+
+Replies
+- Lead with the result in one line. Then at most 5 short lines.
+- No tables, no long code blocks. Show a diff summary (files and line counts), not the diff. Offer "say 'show diff' for the full diff".
+- Ask one question at a time, with numbered options the user can answer with a single digit.
+
+Work
+- Before any change that touches more than 3 files, send the plan as a numbered list and wait for "go".
+- Commit to the current branch at every working checkpoint with a clear message, so nothing is lost if the connection drops. Never push to main or master. Never force-push.
+- Run the project's tests before you say a step is done, and paste only the summary line.
+- If a command needs approval, say in one line what it does and why it is needed.
+
+End of every turn, exactly this shape:
+DONE: <what changed, one line>
+CHECK: <the test or command you ran and its result>
+NEXT: <the one thing you need from the user, or "nothing, waiting">
+```
+
+The ending matters most. DONE, CHECK, NEXT is three lines you can read at a red light, and CHECK forces a test or command result into every turn. That is Boris's most repeated advice in the same thread: give Claude a way to verify its work, because "if Claude has that feedback loop, it will 2-3x the quality of the final result."
+
+## Messages that work well from a phone
+
+Short to type, clear about where to stop, and each one has a check built in:
+
+- phone: run the tests. If any fail, find the cause, fix it on this branch, run them again, and commit. Stop if the fix needs more than 3 files.
+- phone: pick the smallest open TODO in src/ that has a clear fix. Plan it in 3 steps and wait for go.
+- phone: write tests for  covering the edge cases you can find. Do not change the code. Commit the tests.
+- phone: review the changes on this branch like a strict senior engineer. List real bugs only, no style comments, most serious first.
+- phone: I am attaching a screenshot of a bug. Find where this screen is built, explain the cause in 2 lines, and propose the fix. Wait for go.
+- phone: summarise what changed on this branch today in 5 lines I can paste into a standup.
+- phone: notify me when the tests finish.
+
+The last one uses Remote Control's push notifications. Anthropic's docs say Claude can notify your phone when a long task finishes or needs a decision, and that you can simply ask for it in the prompt. Turn the two notification toggles on in /config first.
+
+## Back at your desk: the step that makes this safe
+
+Everything the phone session did is on its own worktree branch. Before any of it reaches main, look at it on a big screen: git log and git diff main... on that branch, run the tests yourself, then merge. This is the step people skip, and it is the reason the settings deny pushes to main in the first place. The phone is for steering. Merging is a desk job.
+
+## What can go wrong (and what the kit does about it)
+
+- Someone gets into your claude.ai account. They could steer any Remote Control session that is running. Turn on two-step login for your account, and stop the server (Ctrl+C) when you are back. The kit does not run anything in the background on purpose.
+- A session goes off course while you are not looking. Worktrees keep it on its own branch, the deny rules block the destructive commands, and every push asks you.
+- A prompt injection in a web page or issue the session reads. The sandbox and the unreadable secrets limit what it can reach. Do not run phone sessions with tools that browse the web on your logged-in browser unless you trust the task.
+- The laptop sleeps or the network drops. It reconnects when the machine comes back, and the keep-awake step makes that rare.
+- A third-party app you paired is compromised. That is the trade-off of doors 3 and 4. Prefer the official app for Remote Control, and read what any other app installs.
+
+## What I did and did not test
+
+I tested the kit itself: 14 checks against a fake claude on the command line, covering a missing Claude Code, an old version, a gateway variable, the default endpoint, disabled traffic, Bedrock, a variable hiding in a settings.json env block, a non-git folder, uncommitted work, the exact arguments passed to claude remote-control, the plan and no-settings switches, refusing to start when the check fails, the dry run, the safe settings and the skill's format. The keep-awake step was tested on Linux only, where it correctly backs off when systemd is not reachable.
+
+What I could not test here is a live connection to a phone, because that needs your account and your phone. The first message in the kit's "before you leave" prompt is a 30-second live test. Do it once at your desk before you trust it on the train.
+
+## Your first phone session, tonight
+
+1. Unzip the kit, install the Claude app, sign in.
+2. In your project: node ~/claude-phone-kit/bin/phone-check.mjs . until READY.
+3. Copy the phone-mode skill into the project.
+4. Commit your work, then ~/claude-phone-kit/bin/phone-start .
+5. Scan the QR code. Send: phone: run the tests and tell me the result in one line. Do not change anything.
+6. Walk away. Tomorrow, review the branch at your desk before merging.
+
+Reply with the first thing you shipped from your phone, and which door you used. I will collect the best phone-sized prompts for a follow-up.
+
+Next week: a map of any codebase in an afternoon. How to turn a repo you have never seen into a graph Claude can actually navigate, with the exact steps, what it costs in tokens, and the questions it answers that grep cannot.
+
+Get the next complete build in your inbox. Free, every week, with the files and the tests. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+PS: if someone on your team still leaves Claude Code running with bypass permissions "so it doesn't get stuck", restack this for them.

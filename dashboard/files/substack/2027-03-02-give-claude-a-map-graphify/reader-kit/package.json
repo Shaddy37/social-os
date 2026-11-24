@@ -1,0 +1,10 @@
+{
+  "name": "mapquiz",
+  "version": "1.0.0",
+  "description": "Prove whether your coding agent (with or without Graphify) really knows how your repo fits together.",
+  "type": "module",
+  "bin": { "mapquiz": "bin/mapquiz.mjs" },
+  "scripts": { "test": "node --test tests/run.test.mjs" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+﻿images/cover.jpg
+Placement: Very top of the body. Also upload it as the post cover / social preview image in Substack settings.
+Caption: none
+Alt text: Risograph illustration: on the left a small robot with a flashlight is lost in a maze of filing cabinets, sweating under question marks; on the right an identical robot stands calmly on a hill holding a huge map of a city of files joined by violet and orange lines, with a red dashed route between two hub buildings and a graded quiz on a clipboard beside it.
+
+images/diagram.png
+Placement: Directly under the Subscribe line, before "What Graphify actually does".
+Caption: The whole test takes about an hour on a mid-size repo. Most of that is the agent answering, twice.
+Alt text: Six steps: make the quiz, run A without a map, install Graphify safely on one repo, build the graph, run B with the map, then grade, compare and decide.
+

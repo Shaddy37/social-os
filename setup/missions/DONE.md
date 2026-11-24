@@ -203,3 +203,4 @@ sb04 · 2026-11-24 · Substack: #14 CLAUDE.md diet (due 2027-02-16) + #1 five-se
 154 · 2026-11-24 · GitHub avatars for MP4 carousels Dec 17 to Jan 12
 155 · 2026-11-24 · 9 daily MP4 carousels (hero v4 covers), Dec 17 to Dec 25, extra
 156 · 2026-11-24 · last missing GitHub avatars
+sb06 · 2026-11-24 · Substack: #7 Graphify + #5 phone on the board, scene covers on #2 #3 #14, full kits in dashboard/files/substack/
