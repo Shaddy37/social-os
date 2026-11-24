@@ -1,0 +1,46 @@
+{
+  "verifiedDate": "2026-11",
+  "note": "Always confirm current limits on official vendor pricing pages before production launches.",
+  "layers": [
+    {
+      "layer": "Edge Hosting & Functions",
+      "vendor": "Cloudflare Workers + Pages Free",
+      "allowance": "Unlimited static assets/bandwidth, 100,000 Worker req/day, 10ms CPU/req, 10 GB R2",
+      "trap": "10ms CPU cap per Worker invocation; offload heavy media jobs to local/CI.",
+      "billingRisk": "None (hard cap, Error 1027 until midnight UTC)",
+      "url": "https://developers.cloudflare.com/workers/platform/pricing/"
+    },
+    {
+      "layer": "Postgres + Auth + Storage",
+      "vendor": "Supabase Free",
+      "allowance": "500 MB Postgres, 50,000 MAUs, 1 GB storage, 5 GB egress, 2 active projects",
+      "trap": "Inactive projects auto-pause after 7 days of zero traffic.",
+      "billingRisk": "None (hard pause/cap)",
+      "url": "https://supabase.com/pricing"
+    },
+    {
+      "layer": "Transactional Email",
+      "vendor": "Resend Free",
+      "allowance": "3,000 emails/month, 100 emails/day, 1 custom domain",
+      "trap": "Launch-day spikes hit 100/day long before 3,000/month; log/queue overflow.",
+      "billingRisk": "None (returns rate limit error)",
+      "url": "https://resend.com/pricing"
+    },
+    {
+      "layer": "Product Analytics",
+      "vendor": "PostHog Free",
+      "allowance": "1,000,000 analytics events/month",
+      "trap": "Session replays and surveys have separate lower free meters.",
+      "billingRisk": "Low if billing caps are set",
+      "url": "https://posthog.com/pricing"
+    },
+    {
+      "layer": "Git & CI/CD",
+      "vendor": "GitHub Free",
+      "allowance": "Unlimited private repos, 2,000 Linux Actions minutes/month",
+      "trap": "macOS runners consume minutes at a 10x multiplier; stick to ubuntu-latest.",
+      "billingRisk": "None on default $0 spending limit",
+      "url": "https://github.com/pricing"
+    }
+  ]
+}
