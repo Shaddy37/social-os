@@ -1,0 +1,16 @@
+{
+  "slug": "flagship-12-chrome-extension-one-afternoon",
+  "word_count_total": 6345,
+  "word_count_prose": 5832,
+  "html_tables": 0,
+  "markdown_pipe_rows": 0,
+  "em_or_en_dashes_anywhere": 0,
+  "title_duplicated_in_paste_body": false,
+  "banned_words_in_prose": [],
+  "banned_phrases_in_prose": [],
+  "banned_patterns_in_prose": [],
+  "embedded_images_match": true,
+  "reader_kit_files": 37,
+  "extension_tests": {"manifest_check": "pass", "engine": "68/68", "end_to_end": "84/84", "end_to_end_on_store_zip": "84/84"},
+  "status": "PASS"
+}
