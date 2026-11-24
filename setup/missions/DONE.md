@@ -205,3 +205,4 @@ sb04 · 2026-11-24 · Substack: #14 CLAUDE.md diet (due 2027-02-16) + #1 five-se
 156 · 2026-11-24 · last missing GitHub avatars
 sb06 · 2026-11-24 · Substack: #7 Graphify + #5 phone on the board, scene covers on #2 #3 #14, full kits in dashboard/files/substack/
 157 · 2026-11-24 · 9 daily MP4 carousels (hero v5 covers), Dec 26 to Jan 3, extra; Dec 21 logo fix
+158 · 2026-11-24 · 9 daily MP4 carousels (hero v6 covers), Jan 4 to Jan 12, extra

@@ -612,3 +612,12 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2027-01-01 | mp4-ai-lists-2027 | MP4 carousel 5 slides (Shadab style) | knowledge | learn AI 2027 GitHub, awesome llm apps, awesome mcp servers, prompt engineering guide, AI agents list | CTA: Comment LISTS |
 | 2027-01-02 | mp4-terminal-tools | MP4 carousel 5 slides (Shadab style) | knowledge | best terminal tools, fzf, ripgrep, lazygit, zoxide, starship, developer productivity CLI | CTA: Comment TERMINAL |
 | 2027-01-03 | mp4-translate-any-video | MP4 carousel 5 slides (Shadab style) | knowledge | AI video translation free, VideoLingo, pyVideoTrans, AI dubbing open source, translate video subtitles | CTA: Comment DUB |
+| 2027-01-04 | mp4-money-apps-2027 | MP4 carousel 5 slides (Shadab style) | knowledge | free budget app open source, Actual Budget, Firefly III, Ghostfolio, personal finance app | CTA: Comment MONEY |
+| 2027-01-05 | mp4-run-your-newsletter | MP4 carousel 5 slides (Shadab style) | knowledge | self-hosted newsletter, listmonk, React Email, MJML, Mautic, Mailchimp alternative | CTA: Comment EMAIL |
+| 2027-01-06 | mp4-diagrams-as-code | MP4 carousel 5 slides (Shadab style) | knowledge | diagrams as code, Mermaid, draw.io, PlantUML, Python Diagrams, flowchart from text | CTA: Comment DIAGRAM |
+| 2027-01-07 | mp4-privacy-tools-2027 | MP4 carousel 5 slides (Shadab style) | knowledge | privacy tools 2027, uBlock Origin, Pi-hole, AdGuard Home, Bitwarden, KeePassXC, LocalSend | CTA: Comment PRIVACY |
+| 2027-01-08 | mp4-automate-boring-work | MP4 carousel 5 slides (Shadab style) | knowledge | workflow automation open source, Activepieces, Trigger.dev, Temporal, Windmill, Kestra, Huginn | CTA: Comment AUTOMATE |
+| 2027-01-09 | mp4-home-server-tools | MP4 carousel 5 slides (Shadab style) | knowledge | homelab software, CasaOS, Umbrel, Uptime Kuma, Portainer, Homepage dashboard, self-hosted | CTA: Comment HOMELAB |
+| 2027-01-10 | mp4-ai-on-your-phone | MP4 carousel 5 slides (Shadab style) | knowledge | run AI on phone offline, PocketPal AI, MLC LLM, Google AI Edge Gallery, on-device LLM | CTA: Comment PHONE |
+| 2027-01-11 | mp4-typescript-ai-agents | MP4 carousel 5 slides (Shadab style) | knowledge | TypeScript AI agent framework, Mastra, Vercel AI SDK, VoltAgent, OpenAI Agents SDK, LangGraph.js | CTA: Comment AGENT |
+| 2027-01-12 | mp4-postman-alternatives | MP4 carousel 5 slides (Shadab style) | knowledge | Postman alternative open source, Hoppscotch, Bruno, Insomnia, HTTPie, Yaak, API client | CTA: Comment API |
