@@ -1,0 +1,18 @@
+MISSION 142 RUN, 2026-11-24 07:38 UTC
+APIFY token present: yes
+plan  scrapegeist~instagram-profile-posts-scraper on 1 instagram-history target(s), 40 posts each (the 12 newest ride along with the profile). About $0.010
+dry   nothing ran. targets: rammonfrost
+plan  scrapegeist~instagram-profile-posts-scraper on 1 instagram-history target(s), 40 posts each (the 12 newest ride along with the profile). About $0.010
+FAIL  budget guard: could not read this month's Apify spend, so no run. Apify said 401 on /users/me/limits: {
+  "error": {
+    "type": "user-or-token-not-found",
+    "message": "User was not found or authentication token is not valid"
+  }
+}
+scrape exit 1
+FAIL  no instagram-history raw file in data/raw.
+      FIX  run the brain task history:<handle>:<posts> first (jobs/run.json)
+FAIL  @rammonfrost is not in data/study-instagram-history.json. In there: @iampascio
+raw: 
+new rammonfrost pngs: 0
+COMMITTED
