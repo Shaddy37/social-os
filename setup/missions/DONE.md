@@ -199,3 +199,4 @@ sb03 · 2026-11-24 · Substack: 10 laptop jobs, no code (due 2027-02-02) on the 
 151 · 2026-11-24 · 7 daily MP4 carousels (hero v2 covers: launch, film, wave, chat, graph, polaroid, star), Dec 2 to Dec 8, extra
 152 · 2026-11-24 · GitHub avatars for MP4 carousels batch 3
 sb04 · 2026-11-24 · Substack: #14 CLAUDE.md diet (due 2027-02-16) + #1 five-setups bench kit (due 2027-02-09, needs runs) on the board
+153 · 2026-11-24 · 8 daily MP4 carousels (hero v3 covers), Dec 9 to Dec 16, extra
