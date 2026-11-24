@@ -594,3 +594,12 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2026-12-14 | mp4-speech-to-text-tools | MP4 carousel 5 slides (Shadab style) | knowledge | free transcription software open source, Whisper, whisper.cpp, WhisperX, Buzz, speech to text offline | CTA: Comment TEXT |
 | 2026-12-15 | mp4-free-design-tools | MP4 carousel 5 slides (Shadab style) | knowledge | free Figma alternative open source, Penpot, Excalidraw, tldraw, Onlook, Miro alternative | CTA: Comment DRAW |
 | 2026-12-16 | mp4-talk-to-your-data | MP4 carousel 5 slides (Shadab style) | knowledge | text to SQL open source, PandasAI, WrenAI, Metabase, Superset, chat with your data, AI data analysis | CTA: Comment ASK |
+| 2026-12-17 | mp4-your-own-vercel | MP4 carousel 5 slides (Shadab style) | knowledge | Vercel alternative self-hosted, Coolify, Dokploy, Dokku, Kamal, deploy apps free | CTA: Comment DEPLOY |
+| 2026-12-18 | mp4-read-any-pdf | MP4 carousel 5 slides (Shadab style) | knowledge | free OCR open source, PDF to markdown, MinerU, Marker, PaddleOCR, Tesseract | CTA: Comment PDF |
+| 2026-12-19 | mp4-claude-code-addons | MP4 carousel 5 slides (Shadab style) | knowledge | Claude Code add-ons, claude code router, awesome claude code, subagents, Claude Code plugins | CTA: Comment CLAUDE |
+| 2026-12-20 | mp4-security-scanners | MP4 carousel 5 slides (Shadab style) | knowledge | free security scanner, Gitleaks, TruffleHog, Trivy, Semgrep, secret scanning, vibe coding security | CTA: Comment SAFE |
+| 2026-12-21 | mp4-make-music-with-ai | MP4 carousel 5 slides (Shadab style) | knowledge | AI music generator free open source, MusicGen, YuE, ACE-Step, Bark, make music with AI | CTA: Comment MUSIC |
+| 2026-12-22 | mp4-make-photos-talk | MP4 carousel 5 slides (Shadab style) | knowledge | talking head AI free, SadTalker, LatentSync, MuseTalk, Hallo, lip sync open source | CTA: Comment ANIMATE |
+| 2026-12-23 | mp4-images-to-3d | MP4 carousel 5 slides (Shadab style) | knowledge | image to 3D free open source, Hunyuan3D, TRELLIS, TripoSR, AI 3D model generator | CTA: Comment 3D |
+| 2026-12-24 | mp4-learn-to-code-repos | MP4 carousel 5 slides (Shadab style) | knowledge | learn to code free GitHub, freeCodeCamp, build your own x, system design primer, coding interview university | CTA: Comment START |
+| 2026-12-25 | mp4-test-your-ai-app | MP4 carousel 5 slides (Shadab style) | knowledge | LLM evaluation tools open source, Langfuse, promptfoo, DeepEval, Opik, test AI app | CTA: Comment TEST |

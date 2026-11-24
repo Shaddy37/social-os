@@ -1,0 +1,272 @@
+[
+ {
+  "id": "ig-2026-12-17-mp4-your-own-vercel",
+  "type": "carousel",
+  "title": "MP4 carousel: your own Vercel with 5 free tools",
+  "day": "2026-12-17",
+  "thumb": "assets/thumbs/ig-2026-12-17-mp4-your-own-vercel.jpg",
+  "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+  "alt": "MP4 carousel: your own Vercel with 5 free tools. White slides, real GitHub logos, live star counts, ends with Comment DEPLOY.",
+  "ig": "Your own Vercel with 5 free, open-source tools.\n⠀\nCoolify, Dokploy, Dokku, CapRover, Kamal.\n⠀\nLike dashboards? Coolify. Live in the terminal? Kamal. The tools are free, the server is not: a small VPS is enough.\n⠀\nComment DEPLOY and I’ll DM you all 5 links and my deploy checklist.\n⠀\n#selfhosted #devops #vercel #opensource",
+  "tt": "Your own Vercel with 5 free, open-source tools. Comment DEPLOY for the list.",
+  "pin_title": "your own Vercel with 5 free tools",
+  "pin_desc": "your own Vercel with 5 free tools. Vercel alternative self-hosted, Coolify, Dokploy, Dokku, Kamal, deploy apps free. Free list: comment DEPLOY.",
+  "used": "| 2026-12-17 | mp4-your-own-vercel | MP4 carousel 5 slides (Shadab style) | knowledge | Vercel alternative self-hosted, Coolify, Dokploy, Dokku, Kamal, deploy apps free | CTA: Comment DEPLOY |",
+  "slides": [
+   "files/2026-12-17/mp4c-your-own-vercel/s01.png",
+   "files/2026-12-17/mp4c-your-own-vercel/s02.png",
+   "files/2026-12-17/mp4c-your-own-vercel/s03.png",
+   "files/2026-12-17/mp4c-your-own-vercel/s04.png",
+   "files/2026-12-17/mp4c-your-own-vercel/s05.png"
+  ],
+  "mp4": [
+   "files/2026-12-17/mp4c-your-own-vercel/mp4/s01.mp4",
+   "files/2026-12-17/mp4c-your-own-vercel/mp4/s02.mp4",
+   "files/2026-12-17/mp4c-your-own-vercel/mp4/s03.mp4",
+   "files/2026-12-17/mp4c-your-own-vercel/mp4/s04.mp4",
+   "files/2026-12-17/mp4c-your-own-vercel/mp4/s05.mp4"
+  ],
+  "dir": "files/2026-12-17/mp4c-your-own-vercel/",
+  "pdf": "files/2026-12-17/mp4c-your-own-vercel/your-own-vercel-linkedin.pdf"
+ },
+ {
+  "id": "ig-2026-12-18-mp4-read-any-pdf",
+  "type": "carousel",
+  "title": "MP4 carousel: 6 free tools to read any PDF or scan",
+  "day": "2026-12-18",
+  "thumb": "assets/thumbs/ig-2026-12-18-mp4-read-any-pdf.jpg",
+  "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+  "alt": "MP4 carousel: 6 free tools to read any PDF or scan. White slides, real GitHub logos, live star counts, ends with Comment PDF.",
+  "ig": "6 free, open-source tools to turn PDFs and scans into clean text.\n⠀\nPDF to Markdown: MinerU, Marker, olmOCR. OCR engines: PaddleOCR, Tesseract, Surya.\n⠀\nNormal PDF? Marker. Photo or receipt? PaddleOCR. Always check tables by hand.\n⠀\nComment PDF and I’ll DM you all 6 links and my PDF to AI workflow.\n⠀\n#ocr #pdf #opensource #ai",
+  "tt": "6 free, open-source tools to turn PDFs and scans into clean text. Comment PDF for the list.",
+  "pin_title": "6 free tools to read any PDF or scan",
+  "pin_desc": "6 free tools to read any PDF or scan. free OCR open source, PDF to markdown, MinerU, Marker, PaddleOCR, Tesseract. Free list: comment PDF.",
+  "used": "| 2026-12-18 | mp4-read-any-pdf | MP4 carousel 5 slides (Shadab style) | knowledge | free OCR open source, PDF to markdown, MinerU, Marker, PaddleOCR, Tesseract | CTA: Comment PDF |",
+  "slides": [
+   "files/2026-12-18/mp4c-read-any-pdf/s01.png",
+   "files/2026-12-18/mp4c-read-any-pdf/s02.png",
+   "files/2026-12-18/mp4c-read-any-pdf/s03.png",
+   "files/2026-12-18/mp4c-read-any-pdf/s04.png",
+   "files/2026-12-18/mp4c-read-any-pdf/s05.png"
+  ],
+  "mp4": [
+   "files/2026-12-18/mp4c-read-any-pdf/mp4/s01.mp4",
+   "files/2026-12-18/mp4c-read-any-pdf/mp4/s02.mp4",
+   "files/2026-12-18/mp4c-read-any-pdf/mp4/s03.mp4",
+   "files/2026-12-18/mp4c-read-any-pdf/mp4/s04.mp4",
+   "files/2026-12-18/mp4c-read-any-pdf/mp4/s05.mp4"
+  ],
+  "dir": "files/2026-12-18/mp4c-read-any-pdf/",
+  "pdf": "files/2026-12-18/mp4c-read-any-pdf/read-any-pdf-linkedin.pdf"
+ },
+ {
+  "id": "ig-2026-12-19-mp4-claude-code-addons",
+  "type": "carousel",
+  "title": "MP4 carousel: 5 free add-ons for Claude Code",
+  "day": "2026-12-19",
+  "thumb": "assets/thumbs/ig-2026-12-19-mp4-claude-code-addons.jpg",
+  "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+  "alt": "MP4 carousel: 5 free add-ons for Claude Code. White slides, real GitHub logos, live star counts, ends with Comment CLAUDE.",
+  "ig": "5 free, open-source add-ons for Claude Code.\n⠀\nawesome-claude-code, agents, claude-code-router, SuperClaude, CloudCLI.\n⠀\nCheaper runs? The router. Away from your desk? CloudCLI. Add one at a time so you know what helped.\n⠀\nComment CLAUDE and I’ll DM you all 5 links and the hooks I actually use.\n⠀\n#claudecode #aicoding #opensource #vibecoding",
+  "tt": "5 free, open-source add-ons for Claude Code. Comment CLAUDE for the list.",
+  "pin_title": "5 free add-ons for Claude Code",
+  "pin_desc": "5 free add-ons for Claude Code. Claude Code add-ons, claude code router, awesome claude code, subagents, Claude Code plugins. Free list: comment CLAUDE.",
+  "used": "| 2026-12-19 | mp4-claude-code-addons | MP4 carousel 5 slides (Shadab style) | knowledge | Claude Code add-ons, claude code router, awesome claude code, subagents, Claude Code plugins | CTA: Comment CLAUDE |",
+  "slides": [
+   "files/2026-12-19/mp4c-claude-code-addons/s01.png",
+   "files/2026-12-19/mp4c-claude-code-addons/s02.png",
+   "files/2026-12-19/mp4c-claude-code-addons/s03.png",
+   "files/2026-12-19/mp4c-claude-code-addons/s04.png",
+   "files/2026-12-19/mp4c-claude-code-addons/s05.png"
+  ],
+  "mp4": [
+   "files/2026-12-19/mp4c-claude-code-addons/mp4/s01.mp4",
+   "files/2026-12-19/mp4c-claude-code-addons/mp4/s02.mp4",
+   "files/2026-12-19/mp4c-claude-code-addons/mp4/s03.mp4",
+   "files/2026-12-19/mp4c-claude-code-addons/mp4/s04.mp4",
+   "files/2026-12-19/mp4c-claude-code-addons/mp4/s05.mp4"
+  ],
+  "dir": "files/2026-12-19/mp4c-claude-code-addons/",
+  "pdf": "files/2026-12-19/mp4c-claude-code-addons/claude-code-addons-linkedin.pdf"
+ },
+ {
+  "id": "ig-2026-12-20-mp4-security-scanners",
+  "type": "carousel",
+  "title": "MP4 carousel: 6 free security scanners before you ship",
+  "day": "2026-12-20",
+  "thumb": "assets/thumbs/ig-2026-12-20-mp4-security-scanners.jpg",
+  "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+  "alt": "MP4 carousel: 6 free security scanners before you ship. White slides, real GitHub logos, live star counts, ends with Comment SAFE.",
+  "ig": "6 free security scanners to run before you ship. Especially if you vibe coded it.\n⠀\nLeaked keys: Gitleaks, TruffleHog. Holes: Trivy, Nuclei, Semgrep, ZAP.\n⠀\nRun 2 first: Gitleaks for secrets, Trivy for packages. Only scan what you own.\n⠀\nComment SAFE and I’ll DM you all 6 links and my pre-launch checklist.\n⠀\n#cybersecurity #vibecoding #devsecops #opensource",
+  "tt": "6 free security scanners to run before you ship. Especially if you vibe coded it. Comment SAFE for the list.",
+  "pin_title": "6 free security scanners before you ship",
+  "pin_desc": "6 free security scanners before you ship. free security scanner, Gitleaks, TruffleHog, Trivy, Semgrep, secret scanning, vibe coding security. Free list: comment SAFE.",
+  "used": "| 2026-12-20 | mp4-security-scanners | MP4 carousel 5 slides (Shadab style) | knowledge | free security scanner, Gitleaks, TruffleHog, Trivy, Semgrep, secret scanning, vibe coding security | CTA: Comment SAFE |",
+  "slides": [
+   "files/2026-12-20/mp4c-security-scanners/s01.png",
+   "files/2026-12-20/mp4c-security-scanners/s02.png",
+   "files/2026-12-20/mp4c-security-scanners/s03.png",
+   "files/2026-12-20/mp4c-security-scanners/s04.png",
+   "files/2026-12-20/mp4c-security-scanners/s05.png"
+  ],
+  "mp4": [
+   "files/2026-12-20/mp4c-security-scanners/mp4/s01.mp4",
+   "files/2026-12-20/mp4c-security-scanners/mp4/s02.mp4",
+   "files/2026-12-20/mp4c-security-scanners/mp4/s03.mp4",
+   "files/2026-12-20/mp4c-security-scanners/mp4/s04.mp4",
+   "files/2026-12-20/mp4c-security-scanners/mp4/s05.mp4"
+  ],
+  "dir": "files/2026-12-20/mp4c-security-scanners/",
+  "pdf": "files/2026-12-20/mp4c-security-scanners/security-scanners-linkedin.pdf"
+ },
+ {
+  "id": "ig-2026-12-21-mp4-make-music-with-ai",
+  "type": "carousel",
+  "title": "MP4 carousel: 6 free tools to make music with AI",
+  "day": "2026-12-21",
+  "thumb": "assets/thumbs/ig-2026-12-21-mp4-make-music-with-ai.jpg",
+  "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+  "alt": "MP4 carousel: 6 free tools to make music with AI. White slides, real GitHub logos, live star counts, ends with Comment MUSIC.",
+  "ig": "6 free, open-source tools to make music with AI.\n⠀\nSongs: AudioCraft (MusicGen), YuE, ACE-Step, DiffRhythm. Sounds and loops: Bark, Riffusion.\n⠀\nStart with AudioCraft for short clips. Check model licenses before you use a track commercially.\n⠀\nComment MUSIC and I’ll DM you all 6 links and my prompt formula.\n⠀\n#aimusic #musicgen #opensource #musicproduction",
+  "tt": "6 free, open-source tools to make music with AI. Comment MUSIC for the list.",
+  "pin_title": "6 free tools to make music with AI",
+  "pin_desc": "6 free tools to make music with AI. AI music generator free open source, MusicGen, YuE, ACE-Step, Bark, make music with AI. Free list: comment MUSIC.",
+  "used": "| 2026-12-21 | mp4-make-music-with-ai | MP4 carousel 5 slides (Shadab style) | knowledge | AI music generator free open source, MusicGen, YuE, ACE-Step, Bark, make music with AI | CTA: Comment MUSIC |",
+  "slides": [
+   "files/2026-12-21/mp4c-make-music-with-ai/s01.png",
+   "files/2026-12-21/mp4c-make-music-with-ai/s02.png",
+   "files/2026-12-21/mp4c-make-music-with-ai/s03.png",
+   "files/2026-12-21/mp4c-make-music-with-ai/s04.png",
+   "files/2026-12-21/mp4c-make-music-with-ai/s05.png"
+  ],
+  "mp4": [
+   "files/2026-12-21/mp4c-make-music-with-ai/mp4/s01.mp4",
+   "files/2026-12-21/mp4c-make-music-with-ai/mp4/s02.mp4",
+   "files/2026-12-21/mp4c-make-music-with-ai/mp4/s03.mp4",
+   "files/2026-12-21/mp4c-make-music-with-ai/mp4/s04.mp4",
+   "files/2026-12-21/mp4c-make-music-with-ai/mp4/s05.mp4"
+  ],
+  "dir": "files/2026-12-21/mp4c-make-music-with-ai/",
+  "pdf": "files/2026-12-21/mp4c-make-music-with-ai/make-music-with-ai-linkedin.pdf"
+ },
+ {
+  "id": "ig-2026-12-22-mp4-make-photos-talk",
+  "type": "carousel",
+  "title": "MP4 carousel: 4 free tools that make photos talk",
+  "day": "2026-12-22",
+  "thumb": "assets/thumbs/ig-2026-12-22-mp4-make-photos-talk.jpg",
+  "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+  "alt": "MP4 carousel: 4 free tools that make photos talk. White slides, real GitHub logos, live star counts, ends with Comment ANIMATE.",
+  "ig": "4 free, open-source tools that turn a photo plus audio into a talking video.\n⠀\nSadTalker, Hallo, MuseTalk, LatentSync.\n⠀\nFrom a photo: SadTalker. Re-sync a video: LatentSync. Only use your own face or clear permission, and label it as AI.\n⠀\nComment ANIMATE and I’ll DM you all 4 links.\n⠀\n#aivideo #lipsync #opensource #talkinghead",
+  "tt": "4 free, open-source tools that turn a photo plus audio into a talking video. Comment ANIMATE for the list.",
+  "pin_title": "4 free tools that make photos talk",
+  "pin_desc": "4 free tools that make photos talk. talking head AI free, SadTalker, LatentSync, MuseTalk, Hallo, lip sync open source. Free list: comment ANIMATE.",
+  "used": "| 2026-12-22 | mp4-make-photos-talk | MP4 carousel 5 slides (Shadab style) | knowledge | talking head AI free, SadTalker, LatentSync, MuseTalk, Hallo, lip sync open source | CTA: Comment ANIMATE |",
+  "slides": [
+   "files/2026-12-22/mp4c-make-photos-talk/s01.png",
+   "files/2026-12-22/mp4c-make-photos-talk/s02.png",
+   "files/2026-12-22/mp4c-make-photos-talk/s03.png",
+   "files/2026-12-22/mp4c-make-photos-talk/s04.png",
+   "files/2026-12-22/mp4c-make-photos-talk/s05.png"
+  ],
+  "mp4": [
+   "files/2026-12-22/mp4c-make-photos-talk/mp4/s01.mp4",
+   "files/2026-12-22/mp4c-make-photos-talk/mp4/s02.mp4",
+   "files/2026-12-22/mp4c-make-photos-talk/mp4/s03.mp4",
+   "files/2026-12-22/mp4c-make-photos-talk/mp4/s04.mp4",
+   "files/2026-12-22/mp4c-make-photos-talk/mp4/s05.mp4"
+  ],
+  "dir": "files/2026-12-22/mp4c-make-photos-talk/",
+  "pdf": "files/2026-12-22/mp4c-make-photos-talk/make-photos-talk-linkedin.pdf"
+ },
+ {
+  "id": "ig-2026-12-23-mp4-images-to-3d",
+  "type": "carousel",
+  "title": "MP4 carousel: 5 free tools to turn images into 3D",
+  "day": "2026-12-23",
+  "thumb": "assets/thumbs/ig-2026-12-23-mp4-images-to-3d.jpg",
+  "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+  "alt": "MP4 carousel: 5 free tools to turn images into 3D. White slides, real GitHub logos, live star counts, ends with Comment 3D.",
+  "ig": "5 free, open-source tools to turn one image into a 3D model.\n⠀\nHunyuan3D-2, TRELLIS, TRELLIS.2, TripoSR, Hunyuan3D-2.1.\n⠀\nFast draft? TripoSR. Final quality? Hunyuan3D-2. One object, plain background.\n⠀\nComment 3D and I’ll DM you all 5 links and my photo tips.\n⠀\n#3d #image3d #opensource #gamedev",
+  "tt": "5 free, open-source tools to turn one image into a 3D model. Comment 3D for the list.",
+  "pin_title": "5 free tools to turn images into 3D",
+  "pin_desc": "5 free tools to turn images into 3D. image to 3D free open source, Hunyuan3D, TRELLIS, TripoSR, AI 3D model generator. Free list: comment 3D.",
+  "used": "| 2026-12-23 | mp4-images-to-3d | MP4 carousel 5 slides (Shadab style) | knowledge | image to 3D free open source, Hunyuan3D, TRELLIS, TripoSR, AI 3D model generator | CTA: Comment 3D |",
+  "slides": [
+   "files/2026-12-23/mp4c-images-to-3d/s01.png",
+   "files/2026-12-23/mp4c-images-to-3d/s02.png",
+   "files/2026-12-23/mp4c-images-to-3d/s03.png",
+   "files/2026-12-23/mp4c-images-to-3d/s04.png",
+   "files/2026-12-23/mp4c-images-to-3d/s05.png"
+  ],
+  "mp4": [
+   "files/2026-12-23/mp4c-images-to-3d/mp4/s01.mp4",
+   "files/2026-12-23/mp4c-images-to-3d/mp4/s02.mp4",
+   "files/2026-12-23/mp4c-images-to-3d/mp4/s03.mp4",
+   "files/2026-12-23/mp4c-images-to-3d/mp4/s04.mp4",
+   "files/2026-12-23/mp4c-images-to-3d/mp4/s05.mp4"
+  ],
+  "dir": "files/2026-12-23/mp4c-images-to-3d/",
+  "pdf": "files/2026-12-23/mp4c-images-to-3d/images-to-3d-linkedin.pdf"
+ },
+ {
+  "id": "ig-2026-12-24-mp4-learn-to-code-repos",
+  "type": "carousel",
+  "title": "MP4 carousel: 6 GitHub repos that teach you to code",
+  "day": "2026-12-24",
+  "thumb": "assets/thumbs/ig-2026-12-24-mp4-learn-to-code-repos.jpg",
+  "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+  "alt": "MP4 carousel: 6 GitHub repos that teach you to code. White slides, real GitHub logos, live star counts, ends with Comment START.",
+  "ig": "6 GitHub repos that teach you to code for free. 2.5M stars between them.\n⠀\nbuild-your-own-x, public-apis, freeCodeCamp, system-design-primer, coding-interview-university, TheAlgorithms/Python.\n⠀\nOrder: freeCodeCamp, then TheAlgorithms, then build your own X. 30 minutes a day.\n⠀\nComment START and I’ll DM you all 6 links and a 30-day plan.\n⠀\n#learntocode #github #programming #freecodecamp",
+  "tt": "6 GitHub repos that teach you to code for free. 2.5M stars between them. Comment START for the list.",
+  "pin_title": "6 GitHub repos that teach you to code",
+  "pin_desc": "6 GitHub repos that teach you to code. learn to code free GitHub, freeCodeCamp, build your own x, system design primer, coding interview university. Free list: comment START.",
+  "used": "| 2026-12-24 | mp4-learn-to-code-repos | MP4 carousel 5 slides (Shadab style) | knowledge | learn to code free GitHub, freeCodeCamp, build your own x, system design primer, coding interview university | CTA: Comment START |",
+  "slides": [
+   "files/2026-12-24/mp4c-learn-to-code-repos/s01.png",
+   "files/2026-12-24/mp4c-learn-to-code-repos/s02.png",
+   "files/2026-12-24/mp4c-learn-to-code-repos/s03.png",
+   "files/2026-12-24/mp4c-learn-to-code-repos/s04.png",
+   "files/2026-12-24/mp4c-learn-to-code-repos/s05.png"
+  ],
+  "mp4": [
+   "files/2026-12-24/mp4c-learn-to-code-repos/mp4/s01.mp4",
+   "files/2026-12-24/mp4c-learn-to-code-repos/mp4/s02.mp4",
+   "files/2026-12-24/mp4c-learn-to-code-repos/mp4/s03.mp4",
+   "files/2026-12-24/mp4c-learn-to-code-repos/mp4/s04.mp4",
+   "files/2026-12-24/mp4c-learn-to-code-repos/mp4/s05.mp4"
+  ],
+  "dir": "files/2026-12-24/mp4c-learn-to-code-repos/",
+  "pdf": "files/2026-12-24/mp4c-learn-to-code-repos/learn-to-code-repos-linkedin.pdf"
+ },
+ {
+  "id": "ig-2026-12-25-mp4-test-your-ai-app",
+  "type": "carousel",
+  "title": "MP4 carousel: 5 free tools to test your AI app",
+  "day": "2026-12-25",
+  "thumb": "assets/thumbs/ig-2026-12-25-mp4-test-your-ai-app.jpg",
+  "format": "MP4 carousel, 5 slides x 8s · Shadab style (EXTRA daily MP4)",
+  "alt": "MP4 carousel: 5 free tools to test your AI app. White slides, real GitHub logos, live star counts, ends with Comment TEST.",
+  "ig": "5 free, open-source tools to test your AI app before users do.\n⠀\nLangfuse, promptfoo, Opik, DeepEval, Phoenix.\n⠀\nWrite 5 tests today with promptfoo, watch real traffic with Langfuse. Never change a prompt without rerunning tests.\n⠀\nComment TEST and I’ll DM you all 5 links and my first 5 test cases.\n⠀\n#llmops #aiengineering #opensource #evals",
+  "tt": "5 free, open-source tools to test your AI app before users do. Comment TEST for the list.",
+  "pin_title": "5 free tools to test your AI app",
+  "pin_desc": "5 free tools to test your AI app. LLM evaluation tools open source, Langfuse, promptfoo, DeepEval, Opik, test AI app. Free list: comment TEST.",
+  "used": "| 2026-12-25 | mp4-test-your-ai-app | MP4 carousel 5 slides (Shadab style) | knowledge | LLM evaluation tools open source, Langfuse, promptfoo, DeepEval, Opik, test AI app | CTA: Comment TEST |",
+  "slides": [
+   "files/2026-12-25/mp4c-test-your-ai-app/s01.png",
+   "files/2026-12-25/mp4c-test-your-ai-app/s02.png",
+   "files/2026-12-25/mp4c-test-your-ai-app/s03.png",
+   "files/2026-12-25/mp4c-test-your-ai-app/s04.png",
+   "files/2026-12-25/mp4c-test-your-ai-app/s05.png"
+  ],
+  "mp4": [
+   "files/2026-12-25/mp4c-test-your-ai-app/mp4/s01.mp4",
+   "files/2026-12-25/mp4c-test-your-ai-app/mp4/s02.mp4",
+   "files/2026-12-25/mp4c-test-your-ai-app/mp4/s03.mp4",
+   "files/2026-12-25/mp4c-test-your-ai-app/mp4/s04.mp4",
+   "files/2026-12-25/mp4c-test-your-ai-app/mp4/s05.mp4"
+  ],
+  "dir": "files/2026-12-25/mp4c-test-your-ai-app/",
+  "pdf": "files/2026-12-25/mp4c-test-your-ai-app/test-your-ai-app-linkedin.pdf"
+ }
+]
