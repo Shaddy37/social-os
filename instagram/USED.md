@@ -507,3 +507,24 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2026-12-26 | carousel-new-laptop-setup | object + UI step carousel (Pascio style) | knowledge | updates, password manager bitwarden, backups, find my, remove bloat, 5 apps, 3 shortcuts | CTA: Reply SETUP |
 | 2026-12-27 | carousel-camera-roll-cleanup | object + UI step carousel (Pascio style) | knowledge | screenshots, duplicates album, bursts, favorites, 3 albums, backup | CTA: Reply PHOTOS |
 | 2026-12-28 | carousel-not-to-do-2027 | object + UI step carousel (Pascio style) | knowledge | no email before 10, agenda, finish before start, no bed work, no morning phone, no multitasking | CTA: Reply STOP |
+| 2026-12-29 | stopped-buying-2026 | labeled grid 2x3 (Pascio style) | relatable | bottles hoodies gadgets books delivery subscriptions, what instead | CTA: what did you stop buying |
+| 2026-12-29 | luxury-2016-2026 | split 2016 vs 2026 (Pascio style) | insight | watch cash card passport vs sleep grass notifications off | CTA: what is luxury now |
+| 2026-12-30 | best-thing-this-year | hero object (Pascio style) | insight | running shoes, showing up on bad days | CTA: tag someone |
+| 2026-12-30 | got-me-through-2026 | we ring apps (Pascio style) | humor | coffee CEO spotify youtube chatgpt whatsapp gmail roles | CTA: who is on your team |
+| 2026-12-31 | nye-plans | object collage (Pascio style) | humor | blanket pizza candle controller DND, party at 10, asleep 12:01 | CTA: party or blanket |
+| 2026-12-31 | last-reminder-2026 | hero object (Pascio style) | insight | notebook, 3 things that went right, forget by March | CTA: share one |
+| 2027-01-01 | day-one-2027 | hero object (Pascio style) | insight | glass of water, tiny resolution | CTA: one tiny habit |
+| 2027-01-01 | resolutions-by-age | age rows objects (Pascio style) | humor | 15 controller pizza, 20 gym books cash passport, 28 sleep water grass | CTA: which age |
+| 2027-01-02 | jan1-jan2-me | split Jan 1 vs Jan 2 (Pascio style) | humor | shoes salad shaker planner vs pizza blanket controller phone | CTA: how long did it last |
+| 2027-01-02 | free-skills-2027 | labeled grid app icons (Pascio style) | knowledge | python figma github notion chatgpt canva free | CTA: which one |
+| 2027-01-03 | sunday-before-monday | hero object (Pascio style) | insight | planner, 3 things not 30 | CTA: what are your 3 |
+| 2027-01-03 | good-holiday-signs | labeled grid 2x3 (Pascio style) | relatable | forgot password, what day, same hoodie, finished book, leftovers, outside | CTA: how many |
+| 2027-01-04 | first-monday-back | object collage (Pascio style) | humor | inbox 1,284 slack 142, two coffees, alarm, normal by Thursday | CTA: how many emails |
+| 2027-01-04 | calm-first-week | ring of 6 (Pascio style) | knowledge | list, mute chats, one coffee, walk, no monday meetings, bed by 11 | CTA: save for monday |
+| 2026-12-29 | carousel-cv-30-min | object + UI step carousel (Pascio style) | knowledge | results not duties, one page, job post words, one link, file name, second reader | CTA: Reply CV |
+| 2026-12-30 | carousel-phone-focus-2027 | object + UI step carousel (Pascio style) | knowledge | work focus, allowed people, focus home screen, app limits, bedtime, scheduled summary | CTA: Reply FOCUS |
+| 2026-12-31 | carousel-5-minute-year-end | object + UI step carousel (Pascio style) | knowledge | phone backup, 3 wins, cancel sub, desktop folder, set up jan 1 | CTA: Reply 2027 |
+| 2027-01-01 | carousel-30-day-habit | object + UI step carousel (Pascio style) | knowledge | tiny, habit stack, X chain, never miss twice, easy start | CTA: Reply HABIT |
+| 2027-01-02 | carousel-5-meals-week | object step carousel (Pascio style) | knowledge | omelette, one-pot pasta, rice bowls, salad, sunday soup | CTA: Reply MEALS |
+| 2027-01-03 | carousel-50-30-20 | object + UI step carousel (Pascio style) | knowledge | take-home, 50 needs, 30 wants, 20 savings, automate, monthly check | CTA: Reply BUDGET |
+| 2027-01-04 | carousel-better-meetings | object + UI step carousel (Pascio style) | knowledge | message test, agenda, 25 min speedy, owner, decisions, end early | CTA: Reply MEET |

@@ -10020,1215 +10020,6 @@
    }
   },
   {
-   "id": "ig-2026-12-29-resolutions-jan-vs-feb",
-   "type": "single",
-   "title": "Single: New Year resolutions, January vs February (object cutout)",
-   "made": "2026-11-22",
-   "due": "2026-12-29",
-   "note": "this vs that single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "this vs that",
-   "style": "this vs that",
-   "files": {
-    "main": "files/2026-12-29/ig-resolutions-jan-vs-feb.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-29-resolutions-jan-vs-feb.jpg",
-   "alt": "White graphic titled New Year resolutions, January vs February. Two columns of cut-out objects: a lavender yoga mat vs a grey sofa, a salad bowl vs a pizza slice, an acoustic guitar vs a phone, a pink piggy bank vs a bank notification for another AI subscription.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "New Year's resolutions: January vs February. Every resolution, in objects.\n⠀\nJanuary: a yoga mat, a salad, a guitar, a piggy bank. February: the sofa, a pizza, guitar videos on the phone, another AI subscription.\n⠀\nPick ONE resolution and make it tiny. That is the only kind that survives February.\n⠀\n#newyearsresolution #developerhumor #productivity #indiehacker"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "New Year resolutions:\n\nJanuary: yoga mat, salad, guitar, saving money\nFebruary: sofa, pizza, guitar videos, another AI subscription\n\nWhich one are you keeping this year?"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "New Year resolutions: January vs February (funny)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny January vs February comparison of New Year resolutions in objects: yoga mat vs sofa, salad vs pizza, guitar vs watching guitar videos, saving money vs another AI subscription. Tip: pick one tiny resolution."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-resolutions-jan-vs-feb.png"
-     },
-     {
-      "label": "Main post",
-      "text": "New Year resolutions:\n⠀\nJanuary: yoga mat, salad, guitar, saving money\nFebruary: sofa, pizza, guitar videos, another AI subscription\n⠀\nWhich one are you keeping this year?"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-30-goals-for-2027-collage",
-   "type": "single",
-   "title": "Single: \"what are your goals for 2027?\" (object cutout collage)",
-   "made": "2026-11-22",
-   "due": "2026-12-30",
-   "note": "object collage single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "object collage",
-   "style": "object collage",
-   "files": {
-    "main": "files/2026-12-30/ig-goals-for-2027-collage.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-30-goals-for-2027-collage.jpg",
-   "alt": "White collage with a big serif quote: what are your goals for 2027? Around it: a dartboard with a dart in the bullseye, a gold trophy, a Users metric card at 100, a Ship v1 calendar block, a guitar, running shoes, a piggy bank, a seedling in a pot and a sleep mask.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "\"What are your goals for 2027?\" A builder's answer, in objects: ship one thing, hit one target, 100 real users, learn guitar (again), run more, sleep more, save a little, grow something slowly.\n⠀\nGoal-setting for developers, founders and creators. Keep the list short. Then keep it.\n⠀\n#goals2027 #newyear #indiehacker #buildinpublic"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "\"what are your goals for 2027?\"\n\nme: ship v1, 100 real users, run more, sleep more, learn guitar (again).\n\nYour top one?"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "What are your goals for 2027? (a builder's answer in objects)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A builder's 2027 goals as an object collage: a dartboard bullseye, a trophy, a seedling, a guitar, running shoes, a piggy bank, a users metric card and a Ship v1 calendar block. Save it and write your one goal."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-goals-for-2027-collage.png"
-     },
-     {
-      "label": "Main post",
-      "text": "\"what are your goals for 2027?\"\n⠀\nme: ship v1, 100 real users, run more, sleep more, learn guitar (again).\n⠀\nYour top one?"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-31-my-year-as-a-builder-chart",
-   "type": "single",
-   "title": "Single: my 2026 as a builder (object cutout chart)",
-   "made": "2026-11-22",
-   "due": "2026-12-31",
-   "note": "chart joke single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "chart joke",
-   "style": "chart joke",
-   "files": {
-    "main": "files/2026-12-31/ig-my-year-as-a-builder-chart.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-31-my-year-as-a-builder-chart.jpg",
-   "alt": "White chart titled My 2026 as a builder, with a gradient line. Points marked with objects: a dartboard for big plans, a rocket for the first launch, a wilted rose for nobody came, a Claude Code tile for learning agents, a chat bubble for the first real user, a sleep mask for tired, and sticky notes for a short list.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "My 2026 as a builder, as one chart. The real ups and downs of building in public.\n⠀\nJanuary: big plans. March: first launch. May: nobody came. July: learned to build with agents. September: the first real user. November: tired. December: back, with a short list.\n⠀\nIf your line looks like this too, you had a real year.\n⠀\n#yearinreview #buildinpublic #indiehacker #founderlife"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "My 2026 as a builder:\n\nJan big plans 📈\nMar first launch 🚀\nMay nobody came 📉\nJul learned agents 📈\nSep first real user 🎉\nNov tired 📉\nDec back, with a short list\n\nWhat did your line look like?"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "My 2026 as a builder (year in review chart)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A year-in-review chart for builders with objects at each point: big plans, first launch, nobody came, learning agents, the first real user, burnout and a short list for next year. Save it and draw your own line."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-my-year-as-a-builder-chart.png"
-     },
-     {
-      "label": "Main post",
-      "text": "My 2026 as a builder:\n⠀\nJan big plans 📈\nMar first launch 🚀\nMay nobody came 📉\nJul learned agents 📈\nSep first real user 🎉\nNov tired 📉\nDec back, with a short list\n⠀\nWhat did your line look like?"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2027-01-01-rules-for-2027",
-   "type": "single",
-   "title": "Single: 7 rules for my 2027 as a builder (object cutout list)",
-   "made": "2026-11-22",
-   "due": "2027-01-01",
-   "note": "teaching list single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "teaching list",
-   "style": "teaching list",
-   "files": {
-    "main": "files/2027-01-01/ig-rules-for-2027.png"
-   },
-   "thumb": "assets/thumbs/ig-2027-01-01-rules-for-2027.jpg",
-   "alt": "White list titled 7 rules for my 2027, with 2027 in a gradient box. Each rule has a cut-out object: a chef knife for ship small, an old phone for talk to users, a sleep mask, a brass key for one project at a time, sticky notes, a cardboard archive box for back it up, and a gold trophy for small wins.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "7 rules for my 2027 as a builder. Happy New Year.\n⠀\nShip small. Talk to users. Sleep. One project at a time. Write it down. Back it up. Celebrate small wins.\n⠀\nSimple rules for developers, indie hackers and solo founders. Steal them. Save this for the days you forget.\n⠀\n#newyear2027 #indiehacker #buildinpublic #founderlife"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "7 rules for my 2027:\n\n1. ship small\n2. talk to users\n3. sleep\n4. one project at a time\n5. write it down\n6. back it up\n7. celebrate small wins\n\nWhich rule would you add?"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "7 rules for 2027 as a builder (save this)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Seven simple rules for builders in 2027, each with an object: ship small, talk to users, sleep, one project at a time, write it down, back it up, celebrate small wins. For developers, indie hackers and solo founders."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-rules-for-2027.png"
-     },
-     {
-      "label": "Main post",
-      "text": "7 rules for my 2027:\n⠀\n1. ship small\n2. talk to users\n3. sleep\n4. one project at a time\n5. write it down\n6. back it up\n7. celebrate small wins\n⠀\nWhich rule would you add?"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2027-01-02-2027-math",
-   "type": "single",
-   "title": "Single: 2027 math for builders (object cutout picture sum)",
-   "made": "2026-11-22",
-   "due": "2027-01-02",
-   "note": "picture sum single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "picture sum",
-   "style": "picture sum",
-   "files": {
-    "main": "files/2027-01-02/ig-2027-math.png"
-   },
-   "thumb": "assets/thumbs/ig-2027-01-02-2027-math.jpg",
-   "alt": "White graphic titled 2027 math, with math in a gradient box. Three picture equations: a light bulb plus a calendar block for one weekend equals a Deployed card; a seedling plus a glass of water equals a snake plant; an hourglass plus a 365 days card equals an acoustic guitar.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "2027 math for builders. Three equations worth more than any resolution.\n⠀\nOne idea plus one weekend equals a tiny shipped project. A seedling plus water plus time equals a real plant (and a real product). Ten minutes a day plus a whole year equals a new skill.\n⠀\nSmall, boring and repeated wins every time.\n⠀\n#newyear2027 #buildinpublic #indiehacker #habits"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "2027 math:\n\n💡 + 1 weekend = a tiny shipped project\n🌱 + water + time = a real product\n⏳ 10 min a day + 1 year = a new skill\n\nSmall and boring wins."
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "2027 math for builders (small habits, big results)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Picture math for builders in 2027: an idea plus one weekend equals a tiny shipped project, a seedling plus time equals a real product, ten minutes a day plus a year equals a new skill. Save it for January motivation."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-2027-math.png"
-     },
-     {
-      "label": "Main post",
-      "text": "2027 math:\n⠀\n💡 + 1 weekend = a tiny shipped project\n🌱 + water + time = a real product\n⏳ 10 min a day + 1 year = a new skill\n⠀\nSmall and boring wins."
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2027-01-03-builder-priority-pyramid",
-   "type": "single",
-   "title": "Single: the 2027 builder priority pyramid (object cutout)",
-   "made": "2026-11-22",
-   "due": "2027-01-03",
-   "note": "ranking pyramid single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "ranking pyramid",
-   "style": "ranking pyramid",
-   "files": {
-    "main": "files/2027-01-03/ig-builder-priority-pyramid.png"
-   },
-   "thumb": "assets/thumbs/ig-2027-01-03-builder-priority-pyramid.jpg",
-   "alt": "White pyramid titled The 2027 builder priority pyramid, in purple to peach tiers. Bottom tier: a sleep mask, sleep. Next: running shoes and a salad, health. Next: an old phone, your people. Next: a rocket, shipping. Top: Codex and Cursor logos, new tools (last).",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "The 2027 builder priority pyramid. Build it from the bottom.\n⠀\nSleep first. Then your health. Then your people. Then shipping. New tools go at the very top, which means last.\n⠀\nMost builders flip this pyramid upside down. Then wonder why it falls over in March.\n⠀\n#productivity #indiehacker #founderlife #developer"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "The 2027 builder pyramid (bottom to top):\n\n1. sleep\n2. health\n3. your people\n4. shipping\n5. new tools (last)\n\nMost of us build it upside down."
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "The builder priority pyramid for 2027 (save this)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A priority pyramid for builders: sleep at the base, then health, people, shipping, and new tools at the top. A simple way to plan 2027 without burning out. For developers and founders."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-builder-priority-pyramid.png"
-     },
-     {
-      "label": "Main post",
-      "text": "The 2027 builder pyramid (bottom to top):\n⠀\n1. sleep\n2. health\n3. your people\n4. shipping\n5. new tools (last)\n⠀\nMost of us build it upside down."
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-29-flight-to-2027",
-   "type": "single",
-   "title": "Single: boarding pass from 2026 to 2027 (boarding pass)",
-   "made": "2026-11-22",
-   "due": "2026-12-29",
-   "note": "boarding pass single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "boarding pass",
-   "style": "boarding pass",
-   "files": {
-    "main": "files/2026-12-29/ig-flight-to-2027.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-29-flight-to-2027.jpg",
-   "alt": "White graphic titled Next stop: 2027, with a boarding pass from 2026 to 2027. Fields: passenger 1 builder, gate Jan 1, seat front row, boarding 00:00, bags 3 unfinished side projects, class bootstrapped. Status: boarding.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Boarding pass: 2026 to 2027. Passenger: one builder. Baggage: 3 unfinished side projects (checked).\n⠀\nA New Year joke for developers and founders. Gate: January 1. Seat: the front row, finally. Status: boarding, with a short list this time.\n⠀\nWhat are you leaving behind in 2026?\n⠀\n#newyear #developerhumor #indiehacker #founderlife"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "Boarding pass ✈️\n2026 → 2027\n\nPassenger: 1 builder\nBaggage: 3 unfinished side projects (checked)\nStatus: boarding\n\nWhat are you leaving behind in 2026?"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Boarding pass from 2026 to 2027 (builder New Year joke)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny boarding pass from 2026 to 2027 for builders: one passenger, three unfinished side projects in checked baggage, gate January 1. A New Year post for developers and founders."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-flight-to-2027.png"
-     },
-     {
-      "label": "Main post",
-      "text": "Boarding pass ✈️\n2026 → 2027\n⠀\nPassenger: 1 builder\nBaggage: 3 unfinished side projects (checked)\nStatus: boarding\n⠀\nWhat are you leaving behind in 2026?"
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-30-year-end-rings",
-   "type": "single",
-   "title": "Single: my year-end activity rings (activity rings)",
-   "made": "2026-11-22",
-   "due": "2026-12-30",
-   "note": "activity rings single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "activity rings",
-   "style": "activity rings",
-   "files": {
-    "main": "files/2026-12-30/ig-year-end-rings.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-30-year-end-rings.jpg",
-   "alt": "White graphic titled My year-end activity rings with three rings: Ship, months with something shipped, 11 of 12. Learn, new things tried, closed. Rest, weekends fully off, 2 of 52.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "My year-end activity rings. Ship: nearly closed. Learn: closed. Rest: barely started.\n⠀\nAn honest look at the year for developers and founders. Most of us close the shipping ring and forget the rest ring. 2027 goal: close all three.\n⠀\nWhich ring is open for you?\n⠀\n#yearinreview #developer #founderlife #burnout"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "My year-end rings:\n\n🔴 Ship: 11 of 12 months\n🟢 Learn: closed\n🔵 Rest: 2 of 52 weekends\n\nWhich ring is open for you?"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "My year-end activity rings (ship, learn, rest)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Year-end activity rings for builders: ship nearly closed, learn closed, rest barely started. A friendly reminder to close the rest ring in 2027. For developers and founders."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-year-end-rings.png"
-     },
-     {
-      "label": "Main post",
-      "text": "My year-end rings:\n⠀\n🔴 Ship: 11 of 12 months\n🟢 Learn: closed\n🔵 Rest: 2 of 52 weekends\n⠀\nWhich ring is open for you?"
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-31-new-year-new-me-tweet",
-   "type": "single",
-   "title": "Single: new year, same 4 side projects (tweet card)",
-   "made": "2026-11-22",
-   "due": "2026-12-31",
-   "note": "tweet card single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "tweet card",
-   "style": "tweet card",
-   "files": {
-    "main": "files/2026-12-31/ig-new-year-new-me-tweet.png"
-   },
-   "thumb": "assets/thumbs/ig-2026-12-31-new-year-new-me-tweet.jpg",
-   "alt": "White tweet card from Shadab: Dec 31: new year, new me. Jan 2: opens the same 4 side projects.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Me on Dec 31: new year, new me. Me on Jan 2: opens the same 4 side projects.\n⠀\nHappy New Year to every builder carrying projects into 2027. Pick one. Finish it. Then open the next.\n⠀\n#newyear #developerhumor #indiehacker #sideproject"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "Dec 31: new year, new me.\nJan 2: opens the same 4 side projects.\n\nHappy New Year, builders 🎆"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "New year new me vs the same 4 side projects (developer joke)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A New Year joke for developers and indie hackers: new year, new me on December 31, the same four side projects on January 2. Happy New Year to every builder."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-new-year-new-me-tweet.png"
-     },
-     {
-      "label": "Main post",
-      "text": "Dec 31: new year, new me.\nJan 2: opens the same 4 side projects.\n⠀\nHappy New Year, builders 🎆"
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2027-01-01-route-to-resolution",
-   "type": "single",
-   "title": "Single: directions to keeping a resolution (map route)",
-   "made": "2026-11-22",
-   "due": "2027-01-01",
-   "note": "map route single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "map route",
-   "style": "map route",
-   "files": {
-    "main": "files/2027-01-01/ig-route-to-resolution.png"
-   },
-   "thumb": "assets/thumbs/ig-2027-01-01-route-to-resolution.jpg",
-   "alt": "White graphic titled Directions to a kept resolution with a map route: this year is different, start Monday, missed 2 days, start over Monday, made it smaller, kept it. ETA February.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Directions to keeping your New Year resolution. ETA: February, if traffic is light.\n⠀\nFrom \"this year is different\" through \"start Monday\", \"missed 2 days\", \"start over Monday\" and \"made it smaller\". The last turn is the one that works: make it smaller.\n⠀\n#newyearsresolution #habits #productivity #indiehacker"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "Directions to keeping a resolution:\n\n📍 \"this year is different\"\n➡️ \"start Monday\"\n⚠️ missed 2 days\n➡️ \"start over Monday\"\n✅ made it smaller\n\nThe smaller one wins."
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Directions to keeping a New Year resolution (map joke)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A map route joke about New Year resolutions: this year is different, start Monday, missed two days, start over Monday, made it smaller, kept it. The trick is the last turn: make it smaller."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-route-to-resolution.png"
-     },
-     {
-      "label": "Main post",
-      "text": "Directions to keeping a resolution:\n⠀\n📍 \"this year is different\"\n➡️ \"start Monday\"\n⚠️ missed 2 days\n➡️ \"start over Monday\"\n✅ made it smaller\n⠀\nThe smaller one wins."
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2027-01-02-pick-one-project-chat",
-   "type": "single",
-   "title": "Single: asked AI to help me pick one project (chat)",
-   "made": "2026-11-22",
-   "due": "2027-01-02",
-   "note": "chat screenshot single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "chat screenshot",
-   "style": "chat screenshot",
-   "files": {
-    "main": "files/2027-01-02/ig-pick-one-project-chat.png"
-   },
-   "thumb": "assets/thumbs/ig-2027-01-02-pick-one-project-chat.jpg",
-   "alt": "White graphic titled I asked AI to pick my 2027 project, with a Gemini chat. Me: help me pick ONE project for 2027. AI: which one would you open on a bad day? Me: all 9. AI: so none of them yet. Me: rude. AI: try again tomorrow.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "I asked AI to help me pick one project for 2027. It asked one question and I had no answer.\n⠀\n\"Which one do you want to open on a bad day?\" That is the project. The rest can wait in a folder.\n⠀\n#indiehacker #sideproject #developerhumor #newyear2027"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "me: help me pick ONE project for 2027\nAI: which one would you open on a bad day?\nme: ...all 9\nAI: so none of them yet.\n\nThat question is the whole trick."
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Asked AI to help me pick one project for 2027 (funny chat)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny chat where a builder asks AI to pick one project for 2027. The AI asks which project you would open on a bad day. A simple test for choosing what to build."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-pick-one-project-chat.png"
-     },
-     {
-      "label": "Main post",
-      "text": "me: help me pick ONE project for 2027\nAI: which one would you open on a bad day?\nme: ...all 9\nAI: so none of them yet.\n⠀\nThat question is the whole trick."
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2027-01-03-pick-2027-builder-plan",
-   "type": "single",
-   "title": "Single: pick your 2027 builder plan (pick one)",
-   "made": "2026-11-22",
-   "due": "2027-01-03",
-   "note": "pick one single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "pick one",
-   "style": "pick one",
-   "files": {
-    "main": "files/2027-01-03/ig-pick-2027-builder-plan.png"
-   },
-   "thumb": "assets/thumbs/ig-2027-01-03-pick-2027-builder-plan.jpg",
-   "alt": "White graphic titled Pick your 2027 builder plan with four rows of options: A what you build, B what you learn, C how often you ship, D where you share it, with logos for X, LinkedIn, Reddit and Product Hunt.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Pick your 2027 builder plan. One from each row, then drop your combo in the comments.\n⠀\nBuild: a SaaS, a free tool, a Chrome extension, a content site. Learn: AI agents, design, marketing, a new language. Ship: weekly, monthly, once, \"when it is ready\". Share it on: X, LinkedIn, Reddit, Product Hunt.\n⠀\n#indiehacker #buildinpublic #newyear2027 #sideproject"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "Pick your 2027 plan:\n\nA: SaaS / free tool / extension / content site\nB: agents / design / marketing / a new language\nC: ship weekly / monthly / once / \"when ready\"\nD: X / LinkedIn / Reddit / Product Hunt\n\nDrop your combo 👇"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Pick your 2027 builder plan (comment your combo)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Pick one option per row to build your 2027 plan: what to build, what to learn, how often to ship and where to share. A fun planning game for developers and indie hackers. Comment your combo."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-pick-2027-builder-plan.png"
-     },
-     {
-      "label": "Main post",
-      "text": "Pick your 2027 plan:\n⠀\nA: SaaS / free tool / extension / content site\nB: agents / design / marketing / a new language\nC: ship weekly / monthly / once / \"when ready\"\nD: X / LinkedIn / Reddit / Product Hunt\n⠀\nDrop your combo 👇"
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-29-carousel-vscode-shortcuts",
-   "type": "carousel",
-   "title": "Carousel (MP4 + still): 20 VS Code shortcuts for a faster 2027",
-   "made": "2026-11-22",
-   "due": "2026-12-29",
-   "note": "MP4 carousel (keys). Month batch. Slides 7 (MP4 + still + LinkedIn PDF)",
-   "format": "MP4 carousel (keys)",
-   "style": "MP4 carousel (keys)",
-   "files": {
-    "main": "files/2026-12-29/carousel-vscode-shortcuts/s01.png",
-    "slides": "files/2026-12-29/carousel-vscode-shortcuts/",
-    "linkedin_pdf": "files/2026-12-29/carousel-vscode-shortcuts/vscode-shortcuts-linkedin.pdf",
-    "mp4": "files/2026-12-29/carousel-vscode-shortcuts/mp4/"
-   },
-   "slides": [
-    "files/2026-12-29/carousel-vscode-shortcuts/s01.png",
-    "files/2026-12-29/carousel-vscode-shortcuts/s02.png",
-    "files/2026-12-29/carousel-vscode-shortcuts/s03.png",
-    "files/2026-12-29/carousel-vscode-shortcuts/s04.png",
-    "files/2026-12-29/carousel-vscode-shortcuts/s05.png",
-    "files/2026-12-29/carousel-vscode-shortcuts/s06.png",
-    "files/2026-12-29/carousel-vscode-shortcuts/s07.png"
-   ],
-   "mp4": [
-    "files/2026-12-29/carousel-vscode-shortcuts/mp4/s01.mp4",
-    "files/2026-12-29/carousel-vscode-shortcuts/mp4/s02.mp4",
-    "files/2026-12-29/carousel-vscode-shortcuts/mp4/s03.mp4",
-    "files/2026-12-29/carousel-vscode-shortcuts/mp4/s04.mp4",
-    "files/2026-12-29/carousel-vscode-shortcuts/mp4/s05.mp4",
-    "files/2026-12-29/carousel-vscode-shortcuts/mp4/s06.mp4",
-    "files/2026-12-29/carousel-vscode-shortcuts/mp4/s07.mp4"
-   ],
-   "thumb": "assets/thumbs/ig-2026-12-29-carousel-vscode-shortcuts.jpg",
-   "alt": "MP4 carousel titled 20 VS Code shortcuts for a faster 2027, with keycap visuals for each shortcut in four parts: find things, edit faster, many at once, the window. A slide with the 3 to learn first and a comment VSCODE slide.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "20 VS Code shortcuts that make 2027 faster. Windows keys shown; on a Mac, Ctrl is Cmd and Alt is Option.\n⠀\nFind anything (quick open, command palette, search all files), edit faster (move and copy lines, toggle comments), edit many places at once (next match, all matches, multi-cursor, rename) and control the window (terminal, sidebar, split, zen mode).\n⠀\nComment VSCODE and I will DM you the cheat sheet.\n⠀\n#vscode #coding #developer #programming #shortcuts"
-     },
-     {
-      "label": "DM pack (VSCODE)",
-      "text": "Here is your VS Code cheat sheet.\n\nFIND THINGS\nCtrl+P  open any file\nCtrl+Shift+P  command palette\nCtrl+Shift+F  search all files\nCtrl+G  go to line\nCtrl+Shift+O  go to a function\n\nEDIT FASTER\nAlt+Up/Down  move line\nShift+Alt+Down  copy line\nCtrl+Shift+K  delete line\nCtrl+/  comment\nCtrl+Enter  new line below\n\nMANY AT ONCE\nCtrl+D  next match\nCtrl+Shift+L  all matches\nAlt+Click  extra cursor\nF2  rename everywhere\nShift+Alt+F  format file\n\nTHE WINDOW\nCtrl+`  terminal\nCtrl+B  sidebar\nCtrl+\\  split editor\nF12  go to definition\nCtrl+K then Z  zen mode\n\nOn a Mac: Ctrl is Cmd, Alt is Option (terminal stays Ctrl+`, go to line is Ctrl+G).\nStart with Ctrl+P, Ctrl+D and Ctrl+`."
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "20 VS Code shortcuts for 2027 ⌨️ Learn 3 this week: Ctrl+P, Ctrl+D, Ctrl+`. Comment VSCODE for the cheat sheet. #vscode #coding #developer #programming"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "20 VS Code shortcuts every developer should know"
-     },
-     {
-      "label": "Pin description",
-      "text": "Twenty VS Code keyboard shortcuts in four groups: find things, edit faster, edit many places at once, and control the window. Includes quick open, command palette, select next match, multi-cursor, rename symbol, toggle terminal and zen mode. Save the cheat sheet."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   },
-   "trigger": {
-    "word": "VSCODE",
-    "gives": "All 20 shortcuts on one page, Mac and Windows keys, The 3 to learn first",
-    "file": "instagram/carousels/2026-12-29-vscode-shortcuts/VSCODE.txt"
-   }
-  },
-  {
-   "id": "ig-2026-12-30-carousel-resolution-comic",
-   "type": "carousel",
-   "title": "Carousel: My New Year resolution",
-   "made": "2026-11-22",
-   "due": "2026-12-30",
-   "note": "ink comic carousel. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
-   "format": "ink comic carousel",
-   "style": "ink comic carousel",
-   "files": {
-    "main": "files/2026-12-30/carousel-resolution-comic/s01.png",
-    "slides": "files/2026-12-30/carousel-resolution-comic/",
-    "linkedin_pdf": "files/2026-12-30/carousel-resolution-comic/resolution-comic-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-30/carousel-resolution-comic/s01.png",
-    "files/2026-12-30/carousel-resolution-comic/s02.png",
-    "files/2026-12-30/carousel-resolution-comic/s03.png",
-    "files/2026-12-30/carousel-resolution-comic/s04.png",
-    "files/2026-12-30/carousel-resolution-comic/s05.png",
-    "files/2026-12-30/carousel-resolution-comic/s06.png",
-    "files/2026-12-30/carousel-resolution-comic/s07.png",
-    "files/2026-12-30/carousel-resolution-comic/s08.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-30-carousel-resolution-comic.jpg",
-   "alt": "Ink comic carousel titled My New Year resolution. Panels: the developer sticks a note on the monitor on New Year's Eve, opens the laptop full of energy, sees a new tool on the phone, starts a new project, drowns in four projects, and watches the sticky note fall off.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "My New Year resolution, as a 6-panel comic. One goal: finish ONE project. You can guess how it went.\n⠀\nDec 31: one sticky note. Jan 1: fully motivated. Jan 2: a new AI tool. Jan 3: a brand new project, just to try it. Jan 10: four projects, none finished. Jan 11: the sticky note falls off.\n⠀\nTag the friend who has 4 projects open right now.\n⠀\n#developerhumor #newyearsresolution #indiehacker #sideproject"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "My New Year resolution, a comic 🎆 Goal: finish ONE project. Day 10: four projects. #developerhumor #newyear #sideproject"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "New Year resolution comic: finish one project (developer humor)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A six-panel comic about a builder's New Year resolution to finish one project: motivated on Jan 1, distracted by a new AI tool on Jan 2, four projects by Jan 10. Funny and true for developers and indie hackers."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-31-carousel-2026-me-vs-2027-me",
-   "type": "carousel",
-   "title": "Carousel: 2026 me",
-   "made": "2026-11-22",
-   "due": "2026-12-31",
-   "note": "object cutout imagined vs reality carousel. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
-   "format": "object cutout imagined vs reality carousel",
-   "style": "object cutout imagined vs reality carousel",
-   "files": {
-    "main": "files/2026-12-31/carousel-2026-me-vs-2027-me/s01.png",
-    "slides": "files/2026-12-31/carousel-2026-me-vs-2027-me/",
-    "linkedin_pdf": "files/2026-12-31/carousel-2026-me-vs-2027-me/2026-me-vs-2027-me-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-31/carousel-2026-me-vs-2027-me/s01.png",
-    "files/2026-12-31/carousel-2026-me-vs-2027-me/s02.png",
-    "files/2026-12-31/carousel-2026-me-vs-2027-me/s03.png",
-    "files/2026-12-31/carousel-2026-me-vs-2027-me/s04.png",
-    "files/2026-12-31/carousel-2026-me-vs-2027-me/s05.png",
-    "files/2026-12-31/carousel-2026-me-vs-2027-me/s06.png",
-    "files/2026-12-31/carousel-2026-me-vs-2027-me/s07.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-31-carousel-2026-me-vs-2027-me.jpg",
-   "alt": "Object cutout carousel titled 2026 me vs 2027 me. Each slide compares two objects: sticky notes vs a brass key, an open laptop vs a sleep mask, cup noodles vs a salad, a phone vs a jump rope, a subscription notification vs a piggy bank.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "2026 me vs 2027 me, in objects. Five swaps for the new year.\n⠀\nNine side projects at 80% becomes one project, shipped. Shipping at midnight becomes asleep by 11. Noodles at 4 PM becomes a real lunch. Scrolling breaks become moving breaks. Forgotten subscriptions become a piggy bank.\n⠀\nWhich swap are you making? Happy New Year.\n⠀\n#newyear2027 #indiehacker #habits #developer"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "2026 me vs 2027 me 🎆 Five swaps: 1 project not 9, sleep by 11, real lunch, move on breaks, cancel the subscriptions. #newyear2027 #indiehacker #habits"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "2026 me vs 2027 me (5 builder swaps for the new year)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Five swaps from 2026 to 2027 for builders, shown with objects: one shipped project instead of nine, sleep instead of midnight shipping, a real lunch, moving breaks and cancelling forgotten subscriptions. A New Year post for developers."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2027-01-01-carousel-2027-in-6-objects",
-   "type": "carousel",
-   "title": "Carousel: Your 2027, in 6 objects",
-   "made": "2026-11-22",
-   "due": "2027-01-01",
-   "note": "object cut-out story carousel. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
-   "format": "object cut-out story carousel",
-   "style": "object cut-out story carousel",
-   "files": {
-    "main": "files/2027-01-01/carousel-2027-in-6-objects/s01.png",
-    "slides": "files/2027-01-01/carousel-2027-in-6-objects/",
-    "linkedin_pdf": "files/2027-01-01/carousel-2027-in-6-objects/2027-in-6-objects-linkedin.pdf"
-   },
-   "slides": [
-    "files/2027-01-01/carousel-2027-in-6-objects/s01.png",
-    "files/2027-01-01/carousel-2027-in-6-objects/s02.png",
-    "files/2027-01-01/carousel-2027-in-6-objects/s03.png",
-    "files/2027-01-01/carousel-2027-in-6-objects/s04.png",
-    "files/2027-01-01/carousel-2027-in-6-objects/s05.png",
-    "files/2027-01-01/carousel-2027-in-6-objects/s06.png",
-    "files/2027-01-01/carousel-2027-in-6-objects/s07.png",
-    "files/2027-01-01/carousel-2027-in-6-objects/s08.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2027-01-01-carousel-2027-in-6-objects.jpg",
-   "alt": "Carousel titled Your 2027, in 6 objects. Slides: a seedling, start small; a dartboard, one target; a brass key, the one thing; an hourglass, protect your time; a magnifying glass, review monthly; a gold trophy, celebrate small wins.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Your 2027, in 6 objects. Happy New Year.\n⠀\nA seedling: start small. A dartboard: one target. A key: the one thing that unlocks the rest. An hourglass: protect your time. A magnifying glass: review every month. A trophy: celebrate small wins.\n⠀\nA simple New Year plan for developers, founders and creators. Save it and look at it on Feb 1.\n⠀\n#newyear2027 #goals #indiehacker #buildinpublic"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "Your 2027 in 6 objects 🌱🎯🔑⏳🔍🏆 Start small, one target, one key, protect time, review monthly, celebrate wins. #newyear2027 #goals #indiehacker"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Your 2027 plan in 6 objects (start small, one target)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A New Year plan for builders explained with six objects: a seedling to start small, a dartboard for one target, a key for the one thing that unlocks the rest, an hourglass for time, a magnifying glass for monthly reviews, a trophy for small wins."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2027-01-02-carousel-2027-learning-plan-pick",
-   "type": "carousel",
-   "title": "Carousel: Your 2027 learning {{plan}}",
-   "made": "2026-11-22",
-   "due": "2027-01-02",
-   "note": "object cutout pick-your-kit carousel. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
-   "format": "object cutout pick-your-kit carousel",
-   "style": "object cutout pick-your-kit carousel",
-   "files": {
-    "main": "files/2027-01-02/carousel-2027-learning-plan-pick/s01.png",
-    "slides": "files/2027-01-02/carousel-2027-learning-plan-pick/",
-    "linkedin_pdf": "files/2027-01-02/carousel-2027-learning-plan-pick/2027-learning-plan-pick-linkedin.pdf"
-   },
-   "slides": [
-    "files/2027-01-02/carousel-2027-learning-plan-pick/s01.png",
-    "files/2027-01-02/carousel-2027-learning-plan-pick/s02.png",
-    "files/2027-01-02/carousel-2027-learning-plan-pick/s03.png",
-    "files/2027-01-02/carousel-2027-learning-plan-pick/s04.png",
-    "files/2027-01-02/carousel-2027-learning-plan-pick/s05.png",
-    "files/2027-01-02/carousel-2027-learning-plan-pick/s06.png",
-    "files/2027-01-02/carousel-2027-learning-plan-pick/s07.png",
-    "files/2027-01-02/carousel-2027-learning-plan-pick/s08.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2027-01-02-carousel-2027-learning-plan-pick.jpg",
-   "alt": "Object cutout carousel titled Build your 2027 learning plan. Each slide has three options with letters A, B, C: languages with Python, JavaScript and Go logos, skills, project types, hours with an hourglass and alarm clock, and ways to learn with a book, a laptop and a rubber duck.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Build your 2027 learning plan. Pick one on every slide, then comment your combo.\n⠀\nYour language: Python, JavaScript or Go. Your skill: AI agents, design or marketing. Your project: a SaaS, a free tool or a content site. Your hours: 2, 5 or 10 a week. Your way to learn: docs, courses, or building and breaking things.\n⠀\nA planning game for developers and new builders. Comment your combo like A B C A C.\n⠀\n#learntocode #developer #newyear2027 #indiehacker"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "Build your 2027 learning plan: pick one per slide, comment your combo 👇 #learntocode #developer #newyear2027"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Build your 2027 learning plan (pick one per slide)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A pick-one carousel to plan what to learn in 2027: a language (Python, JavaScript, Go), a skill (AI agents, design, marketing), a project type, hours per week and how you learn. Comment your combo."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2027-01-03-carousel-digital-cleanup",
-   "type": "carousel",
-   "title": "Carousel (MP4 + still): Clean up your digital life in 20 checks",
-   "made": "2026-11-22",
-   "due": "2027-01-03",
-   "note": "MP4 carousel (tick). Month batch. Slides 7 (MP4 + still + LinkedIn PDF)",
-   "format": "MP4 carousel (tick)",
-   "style": "MP4 carousel (tick)",
-   "files": {
-    "main": "files/2027-01-03/carousel-digital-cleanup/s01.png",
-    "slides": "files/2027-01-03/carousel-digital-cleanup/",
-    "linkedin_pdf": "files/2027-01-03/carousel-digital-cleanup/digital-cleanup-linkedin.pdf",
-    "mp4": "files/2027-01-03/carousel-digital-cleanup/mp4/"
-   },
-   "slides": [
-    "files/2027-01-03/carousel-digital-cleanup/s01.png",
-    "files/2027-01-03/carousel-digital-cleanup/s02.png",
-    "files/2027-01-03/carousel-digital-cleanup/s03.png",
-    "files/2027-01-03/carousel-digital-cleanup/s04.png",
-    "files/2027-01-03/carousel-digital-cleanup/s05.png",
-    "files/2027-01-03/carousel-digital-cleanup/s06.png",
-    "files/2027-01-03/carousel-digital-cleanup/s07.png"
-   ],
-   "mp4": [
-    "files/2027-01-03/carousel-digital-cleanup/mp4/s01.mp4",
-    "files/2027-01-03/carousel-digital-cleanup/mp4/s02.mp4",
-    "files/2027-01-03/carousel-digital-cleanup/mp4/s03.mp4",
-    "files/2027-01-03/carousel-digital-cleanup/mp4/s04.mp4",
-    "files/2027-01-03/carousel-digital-cleanup/mp4/s05.mp4",
-    "files/2027-01-03/carousel-digital-cleanup/mp4/s06.mp4",
-    "files/2027-01-03/carousel-digital-cleanup/mp4/s07.mp4"
-   ],
-   "thumb": "assets/thumbs/ig-2027-01-03-carousel-digital-cleanup.jpg",
-   "alt": "MP4 carousel titled Clean up your digital life in 20 checks, with a terminal cover and four parts: files, accounts, code, phone. Each check has an icon and a one-line why. A slide with the 3 checks to do first and a comment CLEAN slide.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Clean up your digital life in 20 checks. A New Year reset for developers, founders and anyone with too many tabs.\n⠀\nFiles: empty Downloads, sort screenshots, back up. Accounts: password manager, 2FA, delete old accounts, cancel unused subscriptions. Code: archive dead repos, delete stale branches, rotate old API keys. Phone: unsubscribe, turn off notifications, delete apps.\n⠀\nComment CLEAN and I will DM you the checklist.\n⠀\n#digitaldeclutter #productivity #developer #newyear2027 #cybersecurity"
-     },
-     {
-      "label": "DM pack (CLEAN)",
-      "text": "Here is your digital cleanup checklist.\n\nFILES\n[ ] Empty Downloads\n[ ] Sort screenshots into one folder\n[ ] One folder per project\n[ ] Back up to a second place\n[ ] Empty the trash\n\nACCOUNTS\n[ ] Password manager (Bitwarden has a free plan)\n[ ] 2FA on email, GitHub, bank, domain registrar\n[ ] Delete accounts you do not use\n[ ] Cancel unused subscriptions (check your card statement)\n[ ] Remove apps with access to your accounts\n\nCODE\n[ ] Archive dead repos\n[ ] Delete stale branches\n[ ] Update dependencies, one project at a time\n[ ] Rotate old API keys\n[ ] Write a README for your main project\n\nPHONE\n[ ] Unsubscribe from 10 emails\n[ ] Notifications from people only\n[ ] Delete apps unused for 3 months\n[ ] Clean the home screen\n[ ] Screen time limits on 2 apps\n\nStart with: 2FA, rotate API keys, cancel subscriptions."
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "Digital cleanup in 20 checks 🧹 Start with 3: 2FA, rotate old API keys, cancel unused subscriptions. Comment CLEAN for the checklist. #productivity #developer #newyear2027"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Digital cleanup checklist: 20 checks for the new year"
-     },
-     {
-      "label": "Pin description",
-      "text": "A 20-point digital cleanup checklist in four parts: files, accounts, code and phone. Empty Downloads, use a password manager, turn on 2FA, cancel unused subscriptions, archive dead repos, rotate old API keys, turn off notifications. Save the checklist."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   },
-   "trigger": {
-    "word": "CLEAN",
-    "gives": "All 20 checks, ready to tick, The 3 to do first, Where to find each setting",
-    "file": "instagram/carousels/2027-01-03-digital-cleanup/CLEAN.txt"
-   }
-  },
-  {
-   "id": "ig-2027-01-04-signs-youre-back-at-work",
-   "type": "single",
-   "title": "Single: signs you are back at work (object cutout checklist)",
-   "made": "2026-11-22",
-   "due": "2027-01-04",
-   "note": "checklist grid single. Month 2 batch, object cutout style (iampascio look).",
-   "format": "checklist grid",
-   "style": "checklist grid",
-   "files": {
-    "main": "files/2027-01-04/ig-signs-youre-back-at-work.png"
-   },
-   "thumb": "assets/thumbs/ig-2027-01-04-signs-youre-back-at-work.jpg",
-   "alt": "White graphic titled Signs you are back at work, with back in a gradient box. Six ticked checkboxes with a red alarm clock, a Mail notification with 128 unread, a white mug, a calendar block for a planning meeting, a search bar typing what was I working on, and sticky notes.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Signs you are back at work after the holidays. A first-Monday checklist for developers, founders and remote workers.\n⠀\nYour alarm is back, you are not. Your inbox missed you more than you missed it. Coffee number 3 before 10 AM. A meeting to plan the meetings. You searched \"what was I working on\". Your own \"next step\" note makes no sense.\n⠀\nHow many did you tick this morning?\n⠀\n#developerhumor #indiehacker #buildinpublic #founderlife"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "Signs you are back at work:\n\n☑ the alarm is back, you are not\n☑ 128 unread emails\n☑ coffee #3 before 10 AM\n☑ a meeting to plan the meetings\n☑ your own \"next step\" note makes no sense\n\nHow many?"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Signs you are back at work after the holidays (funny checklist)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny first-Monday checklist for developers and founders back after the holidays: the alarm, a full inbox, three coffees, a meeting about meetings, searching what was I working on. Save it and send it to a coworker."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "19:00 PKT · ig-signs-youre-back-at-work.png"
-     },
-     {
-      "label": "Main post",
-      "text": "Signs you are back at work:\n⠀\n☑ the alarm is back, you are not\n☑ 128 unread emails\n☑ coffee #3 before 10 AM\n☑ a meeting to plan the meetings\n☑ your own \"next step\" note makes no sense\n⠀\nHow many?"
-     }
-    ]
-   }
-  },
-  {
    "id": "ig-2027-01-05-january-motivation-chart",
    "type": "single",
    "title": "Single: my motivation in January (object cutout chart)",
@@ -11704,70 +10495,6 @@
      {
       "label": "Main post",
       "text": "Bad habit → better habit:\n⠀\n📱 phone by the laptop → another room\n🆕 new project → finish this one\n🌙 coding past midnight → stop at 10\n🤖 AI first → try 10 minutes first\n📈 analytics hourly → Fridays only"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2027-01-04-first-monday-notifications",
-   "type": "single",
-   "title": "Single: first Monday back, the notifications (notification stack)",
-   "made": "2026-11-22",
-   "due": "2027-01-04",
-   "note": "notification stack single. Month batch (mission 110+), white, Inter, one gradient phrase.",
-   "format": "notification stack",
-   "style": "notification stack",
-   "files": {
-    "main": "files/2027-01-04/ig-first-monday-notifications.png"
-   },
-   "thumb": "assets/thumbs/ig-2027-01-04-first-monday-notifications.jpg",
-   "alt": "White graphic titled First Monday back, with a stack of notifications: Sentry 23 new errors since Dec 23, Gmail quick question from Dec 24, GitHub 6 new issues, Google Calendar 4 meetings today, Slack 312 unread messages.",
-   "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready",
-    "x": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "The first Monday back after the holidays, in notifications. Every founder and developer gets this exact stack.\n⠀\nSentry: errors you missed. Gmail: \"quick question\" from Dec 24. GitHub: 6 new issues. Google Calendar: 4 meetings today. Slack: 312 messages.\n⠀\nOpen them one at a time. Coffee first.\n⠀\n#developerhumor #indiehacker #buildinpublic #founderlife"
-     }
-    ],
-    "facebook": [
-     {
-      "label": "Profile caption",
-      "text": "First Monday back, the notifications:\n\n🔴 Sentry: 23 new errors\n📧 Gmail: \"quick question\" (Dec 24)\n🐙 GitHub: 6 new issues\n📅 Calendar: 4 meetings today\n💬 Slack: 312 messages\n\nCoffee first."
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "First Monday back after the holidays: the notifications"
-     },
-     {
-      "label": "Pin description",
-      "text": "A funny notification stack for the first Monday back after the holidays: errors in Sentry, a quick question email from December, new GitHub issues, four meetings and hundreds of Slack messages. For developers and founders."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ],
-    "x": [
-     {
-      "label": "When + media",
-      "text": "23:00 PKT · ig-first-monday-notifications.png"
-     },
-     {
-      "label": "Main post",
-      "text": "First Monday back, the notifications:\n⠀\n🔴 Sentry: 23 new errors\n📧 Gmail: \"quick question\" (Dec 24)\n🐙 GitHub: 6 new issues\n📅 Calendar: 4 meetings today\n💬 Slack: 312 messages\n⠀\nCoffee first."
-     },
-     {
-      "label": "Reply 1",
-      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
      }
     ]
    }
@@ -12280,70 +11007,6 @@
      {
       "label": "Reply 1",
       "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2027-01-04-carousel-back-to-work-pack",
-   "type": "carousel",
-   "title": "Carousel: The back-to-work {{starter}} pack",
-   "made": "2026-11-22",
-   "due": "2027-01-04",
-   "note": "object cutout list carousel. Month batch. Slides 10 (still PNG + LinkedIn PDF)",
-   "format": "object cutout list carousel",
-   "style": "object cutout list carousel",
-   "files": {
-    "main": "files/2027-01-04/carousel-back-to-work-pack/s01.png",
-    "slides": "files/2027-01-04/carousel-back-to-work-pack/",
-    "linkedin_pdf": "files/2027-01-04/carousel-back-to-work-pack/back-to-work-pack-linkedin.pdf"
-   },
-   "slides": [
-    "files/2027-01-04/carousel-back-to-work-pack/s01.png",
-    "files/2027-01-04/carousel-back-to-work-pack/s02.png",
-    "files/2027-01-04/carousel-back-to-work-pack/s03.png",
-    "files/2027-01-04/carousel-back-to-work-pack/s04.png",
-    "files/2027-01-04/carousel-back-to-work-pack/s05.png",
-    "files/2027-01-04/carousel-back-to-work-pack/s06.png",
-    "files/2027-01-04/carousel-back-to-work-pack/s07.png",
-    "files/2027-01-04/carousel-back-to-work-pack/s08.png",
-    "files/2027-01-04/carousel-back-to-work-pack/s09.png",
-    "files/2027-01-04/carousel-back-to-work-pack/s10.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2027-01-04-carousel-back-to-work-pack.jpg",
-   "alt": "Object cutout carousel titled The back-to-work starter pack. One object per slide: a green tumbler, black headphones, a sticky note, a white desk lamp, a leather notebook, a snake plant, a red alarm clock and an espresso, each with a short line.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "The back-to-work starter pack for builders, in 8 objects. For your first Monday of 2027.\n⠀\nA full water bottle. Big headphones. One sticky note with one goal. A warm desk lamp. A notebook for the messy thinking. A plant you will keep alive. A gentler alarm. One espresso, not five.\n⠀\nSave it for Sunday night.\n⠀\n#backtowork #desksetup #productivity #developer"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "Back-to-work starter pack 🎒 8 objects for your first Monday of 2027. #backtowork #desksetup #productivity #developer"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Back-to-work starter pack for builders (8 objects)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A back-to-work starter pack for developers and founders in eight objects: a water bottle, headphones, one sticky note goal, a desk lamp, a notebook, a plant, a gentler alarm and one espresso. For the first Monday of the year."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
      }
     ]
    }
@@ -32036,6 +30699,1333 @@
      {
       "label": "Pin description",
       "text": "Not-to-do list: no email before 10, no agenda-less calls, finish before starting, no work in bed, no morning phone, no multitasking."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-29-px-stopped-buying-2026",
+   "type": "single",
+   "title": "Single: things I stopped buying in 2026",
+   "made": "2026-11-22",
+   "due": "2026-12-29",
+   "note": "labeled grid 2x3. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "labeled grid 2x3 · Pascio real-object style",
+   "style": "labeled grid 2x3 · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-29/ig-px-stopped-buying-2026.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-29-px-stopped-buying-2026.jpg",
+   "alt": "White graphic titled Things I stopped buying in 2026, a 2 by 3 grid of real objects with labels: green bottle, plastic water bottles, one bottle forever; black hoodie, cheap hoodies, one good one lasts years; smartwatch, a new gadget every year, the old one works; books, books I won’t read, library card instead; pizza, delivery 4 times a week, I cook twice now; black card, subscriptions on autopilot, checked monthly.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Things I stopped buying in 2026: plastic water bottles, cheap hoodies, a new gadget every year, books I won’t read, delivery 4 times a week and subscriptions on autopilot.\n⠀\nWhat did you stop buying this year? 👇\n⠀\n#moneytips #minimalism #savingmoney #2026 #personalfinance"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Things I stopped buying in 2026:\n\nPlastic bottles. Cheap hoodies. A gadget every year. Books I won’t read. Delivery 4 times a week. Subscriptions on autopilot."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Things I stopped buying in 2026 (money and minimalism)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Six things I stopped buying in 2026, with what I do instead: one bottle, one good hoodie, the old gadget, a library card, cooking, monthly subscription checks."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "Things I stopped buying in 2026:\n\nPlastic bottles. Cheap hoodies. A gadget every year. Books I won’t read. Delivery 4 times a week. Subscriptions on autopilot."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-29-px-luxury-2016-2026",
+   "type": "single",
+   "title": "Single: luxury in 2016 vs 2026",
+   "made": "2026-11-22",
+   "due": "2026-12-29",
+   "note": "split, 2016 vs 2026. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "split, 2016 vs 2026 · Pascio real-object style",
+   "style": "split, 2016 vs 2026 · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-29/ig-px-luxury-2016-2026.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-29-px-luxury-2016-2026.jpg",
+   "alt": "White graphic titled Luxury in, split in two. Left, 2016: a smartwatch, a stack of cash, a black card and a passport. Right, 2026: a sleep mask on a pillow, a patch of grass, a Notifications toggle switched off, and the label 8 hours of sleep.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Luxury in 2016: a nice watch, cash, a black card and a passport full of stamps. Luxury in 2026: 8 hours of sleep, time outside and notifications off.\n⠀\nWhat’s real luxury to you now? 👇\n⠀\n#luxury #mindset #slowliving #2026 #relatable"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Luxury in 2016:\nA nice watch. Cash. A black card.\n\nLuxury in 2026:\n8 hours of sleep. Grass. Notifications off."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Luxury in 2016 vs luxury in 2026"
+     },
+     {
+      "label": "Pin description",
+      "text": "Luxury changed: watch, cash and a black card in 2016 vs sleep, time outside and notifications off in 2026."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "Luxury in 2016:\nA nice watch. Cash. A black card.\n\nLuxury in 2026:\n8 hours of sleep. Grass. Notifications off."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-30-px-best-thing-this-year",
+   "type": "single",
+   "title": "Single: the best thing you did this year",
+   "made": "2026-11-22",
+   "due": "2026-12-30",
+   "note": "hero object. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "hero object · Pascio real-object style",
+   "style": "hero object · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-30/ig-px-best-thing-this-year.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-30-px-best-thing-this-year.jpg",
+   "alt": "White graphic titled The best thing you did this year, showing white running shoes and the line showing up on the days you didn’t feel like it.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "The best thing you did this year: showing up on the days you didn’t feel like it. That’s the part nobody sees, and it’s the part that counts.\n⠀\nTag someone who kept showing up this year 👇\n⠀\n#motivation #consistency #yearinreview #mindset #2026"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "The best thing you did this year:\n\nShowing up on the days you didn’t feel like it."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "The best thing you did this year: showing up"
+     },
+     {
+      "label": "Pin description",
+      "text": "A pair of running shoes with the line: showing up on the days you didn’t feel like it."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "The best thing you did this year:\n\nShowing up on the days you didn’t feel like it."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-30-px-got-me-through-2026",
+   "type": "single",
+   "title": "Single: who got me through 2026",
+   "made": "2026-11-22",
+   "due": "2026-12-30",
+   "note": "we ring (apps). Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "we ring (apps) · Pascio real-object style",
+   "style": "we ring (apps) · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-30/ig-px-got-me-through-2026.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-30-px-got-me-through-2026.jpg",
+   "alt": "White graphic titled Who got me through 2026, an iced latte in the center labeled coffee, the CEO, ringed by app icons with roles: Spotify the soundtrack, YouTube the teacher, ChatGPT the intern, WhatsApp the group chat, Gmail the stress.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Who got me through 2026: coffee (the CEO), Spotify (the soundtrack), YouTube (the teacher), ChatGPT (the intern), WhatsApp (the group chat) and Gmail (the stress).\n⠀\nWho’s on your team this year? 👇\n⠀\n#2026 #yearinreview #productivity #relatable #techhumor"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Who got me through 2026:\n\nCoffee (CEO). Spotify (soundtrack). YouTube (teacher). ChatGPT (intern). WhatsApp (group chat). Gmail (stress)."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Who got me through 2026 (apps as my team)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Apps as a team: coffee as CEO, Spotify, YouTube, ChatGPT, WhatsApp and Gmail with their roles."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "Who got me through 2026:\n\nCoffee (CEO). Spotify (soundtrack). YouTube (teacher). ChatGPT (intern). WhatsApp (group chat). Gmail (stress)."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-31-px-nye-plans",
+   "type": "single",
+   "title": "Single: New Year’s Eve plans",
+   "made": "2026-11-22",
+   "due": "2026-12-31",
+   "note": "object collage. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "object collage · Pascio real-object style",
+   "style": "object collage · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-31/ig-px-nye-plans.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-31-px-nye-plans.jpg",
+   "alt": "White graphic titled New Year’s Eve plans, asleep by 12:01, surrounded by a blanket, a pizza slice, a WhatsApp message party at 10, a candle, a Do Not Disturb toggle switched on and a game controller.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "New Year’s Eve plans: a blanket, pizza, a candle, the controller and Do Not Disturb on. The group chat says party at 10. I’ll be asleep by 12:01.\n⠀\nParty or blanket? Be honest 👇\n⠀\n#newyearseve #nye #relatable #introvert #2027"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "New Year’s Eve plans:\n\nBlanket. Pizza. Candle. Controller. Do Not Disturb on.\n\n(asleep by 12:01)"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "New Year’s Eve plans (introvert edition)"
+     },
+     {
+      "label": "Pin description",
+      "text": "NYE plans meme: blanket, pizza, candle, controller and Do Not Disturb, asleep by 12:01."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "New Year’s Eve plans:\n\nBlanket. Pizza. Candle. Controller. Do Not Disturb on.\n\n(asleep by 12:01)"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-31-px-last-reminder-2026",
+   "type": "single",
+   "title": "Single: the last reminder of 2026",
+   "made": "2026-11-22",
+   "due": "2026-12-31",
+   "note": "hero object. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "hero object · Pascio real-object style",
+   "style": "hero object · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-31/ig-px-last-reminder-2026.png"
+   },
+   "thumb": "assets/thumbs/ig-2026-12-31-px-last-reminder-2026.jpg",
+   "alt": "White graphic titled Last reminder of 2026, an open notebook with a pen and the line write down 3 things that went right, you’ll forget them by March.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Last reminder of 2026: write down 3 things that went right this year. You’ll forget them by March, and you’ll want them when things get hard.\n⠀\nShare one of yours below 👇\n⠀\n#gratitude #yearinreview #journaling #newyearseve #mindset"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Last reminder of 2026:\n\nWrite down 3 things that went right.\nYou’ll forget them by March."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Last reminder of 2026: write down 3 wins"
+     },
+     {
+      "label": "Pin description",
+      "text": "An open notebook with the reminder: write down 3 things that went right this year."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "Last reminder of 2026:\n\nWrite down 3 things that went right.\nYou’ll forget them by March."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-01-px-day-one-2027",
+   "type": "single",
+   "title": "Single: 2027, day 1",
+   "made": "2026-11-22",
+   "due": "2027-01-01",
+   "note": "hero object. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "hero object · Pascio real-object style",
+   "style": "hero object · Pascio real-object style",
+   "files": {
+    "main": "files/2027-01-01/ig-px-day-one-2027.png"
+   },
+   "thumb": "assets/thumbs/ig-2027-01-01-px-day-one-2027.jpg",
+   "alt": "White graphic titled 2027, day 1, showing a glass of water and the line drink a glass of water, that’s the whole resolution.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "2027, day 1: drink a glass of water. That’s the whole resolution. Start so small you can’t fail, then build.\n⠀\nHappy New Year. What’s your one tiny habit? 👇\n⠀\n#happynewyear #2027 #newyearsresolution #habits #selfcare"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "2027, day 1:\n\nDrink a glass of water.\nThat’s the whole resolution."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "2027 day 1: the smallest resolution"
+     },
+     {
+      "label": "Pin description",
+      "text": "A glass of water with the line: drink a glass of water, that’s the whole resolution."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "2027, day 1:\n\nDrink a glass of water.\nThat’s the whole resolution."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-01-px-resolutions-by-age",
+   "type": "single",
+   "title": "Single: New Year resolutions at 15, 20 and 28",
+   "made": "2026-11-22",
+   "due": "2027-01-01",
+   "note": "age rows (objects). Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "age rows (objects) · Pascio real-object style",
+   "style": "age rows (objects) · Pascio real-object style",
+   "files": {
+    "main": "files/2027-01-01/ig-px-resolutions-by-age.png"
+   },
+   "thumb": "assets/thumbs/ig-2027-01-01-px-resolutions-by-age.jpg",
+   "alt": "White graphic titled New Year resolutions at, with three rows. 15: a game controller and a pizza slice. 20: dumbbells, books, cash and a passport. 28: a sleep mask, a glass of water and a patch of grass.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "New Year resolutions at 15: beat the game, more pizza. At 20: get fit, read more, make money, travel. At 28: sleep, drink water, go outside.\n⠀\nWhich age are you? 👇\n⠀\n#newyearsresolution #2027 #relatable #growingup #habits"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "New Year resolutions at:\n\n15: the game, pizza.\n20: gym, books, money, travel.\n28: sleep, water, grass."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "New Year resolutions at 15, 20 and 28"
+     },
+     {
+      "label": "Pin description",
+      "text": "Resolutions get simpler with age: games and pizza, then gym, books, money and travel, then sleep, water and grass."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "New Year resolutions at:\n\n15: the game, pizza.\n20: gym, books, money, travel.\n28: sleep, water, grass."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-02-px-jan1-jan2-me",
+   "type": "single",
+   "title": "Single: January 1st me vs January 2nd me",
+   "made": "2026-11-22",
+   "due": "2027-01-02",
+   "note": "split, Jan 1 vs Jan 2. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "split, Jan 1 vs Jan 2 · Pascio real-object style",
+   "style": "split, Jan 1 vs Jan 2 · Pascio real-object style",
+   "files": {
+    "main": "files/2027-01-02/ig-px-jan1-jan2-me.png"
+   },
+   "thumb": "assets/thumbs/ig-2027-01-02-px-jan1-jan2-me.jpg",
+   "alt": "White graphic titled New year, new me, split in two. Left, January 1st: running shoes, a salad, a protein shaker and a planner. Right, January 2nd: a pizza slice, a blanket, a game controller and a phone.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "New year, new me. January 1st: running shoes, a salad, a shaker and a fresh planner. January 2nd: pizza, a blanket, the controller and my phone.\n⠀\nHow long did your January 1st last? 👇\n⠀\n#newyearnewme #2027 #resolutions #relatable #gymhumor"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "New year, new me:\n\nJanuary 1st: shoes, salad, shaker, planner.\nJanuary 2nd: pizza, blanket, controller, phone."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "New year, new me: January 1st vs January 2nd"
+     },
+     {
+      "label": "Pin description",
+      "text": "Resolution meme: running shoes, salad, shaker and planner on Jan 1 vs pizza, blanket, controller and phone on Jan 2."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "New year, new me:\n\nJanuary 1st: shoes, salad, shaker, planner.\nJanuary 2nd: pizza, blanket, controller, phone."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-02-px-free-skills-2027",
+   "type": "single",
+   "title": "Single: free skills to learn in 2027",
+   "made": "2026-11-22",
+   "due": "2027-01-02",
+   "note": "labeled grid 2x3 (app icons). Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "labeled grid 2x3 (app icons) · Pascio real-object style",
+   "style": "labeled grid 2x3 (app icons) · Pascio real-object style",
+   "files": {
+    "main": "files/2027-01-02/ig-px-free-skills-2027.png"
+   },
+   "thumb": "assets/thumbs/ig-2027-01-02-px-free-skills-2027.jpg",
+   "alt": "White graphic titled Skills to learn in 2027 with free tools, a 2 by 3 grid of real app icons with labels: Python, coding; Figma, design; GitHub, Git; Notion, organizing; ChatGPT, prompting; Canva, social graphics.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Skills to learn in 2027 with free tools: coding with Python, design with the Figma free plan, Git with GitHub’s free plan, organizing with Notion’s free plan, prompting with ChatGPT’s free tier and social graphics with Canva’s free plan.\n⠀\nWhich one are you picking? Save this 📌\n⠀\n#learnfree #skills2027 #python #figma #github"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Skills to learn in 2027 with free tools:\n\nPython. Figma. GitHub. Notion. ChatGPT. Canva."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Skills to learn in 2027 with free tools"
+     },
+     {
+      "label": "Pin description",
+      "text": "Six skills you can learn free in 2027: Python, Figma, GitHub, Notion, ChatGPT and Canva."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "Skills to learn in 2027 with free tools:\n\nPython. Figma. GitHub. Notion. ChatGPT. Canva."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-03-px-sunday-before-monday",
+   "type": "single",
+   "title": "Single: the Sunday before the first Monday",
+   "made": "2026-11-22",
+   "due": "2027-01-03",
+   "note": "hero object. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "hero object · Pascio real-object style",
+   "style": "hero object · Pascio real-object style",
+   "files": {
+    "main": "files/2027-01-03/ig-px-sunday-before-monday.png"
+   },
+   "thumb": "assets/thumbs/ig-2027-01-03-px-sunday-before-monday.jpg",
+   "alt": "White graphic titled The Sunday before the first Monday, showing a planner and the line plan 3 things for the week, not 30.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "The Sunday before the first Monday of the year: plan 3 things for the week. Not 30. Three done beats thirty planned.\n⠀\nWhat are your 3? 👇\n⠀\n#sundayreset #planning #productivity #newyear #focus"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "The Sunday before the first Monday:\n\nPlan 3 things for the week.\nNot 30."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "The Sunday before the first Monday: plan 3 things"
+     },
+     {
+      "label": "Pin description",
+      "text": "A planner with the line: plan 3 things for the week, not 30."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "The Sunday before the first Monday:\n\nPlan 3 things for the week.\nNot 30."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-03-px-good-holiday-signs",
+   "type": "single",
+   "title": "Single: signs you had a good holiday",
+   "made": "2026-11-22",
+   "due": "2027-01-03",
+   "note": "labeled grid 2x3. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "labeled grid 2x3 · Pascio real-object style",
+   "style": "labeled grid 2x3 · Pascio real-object style",
+   "files": {
+    "main": "files/2027-01-03/ig-px-good-holiday-signs.png"
+   },
+   "thumb": "assets/thumbs/ig-2027-01-03-px-good-holiday-signs.jpg",
+   "alt": "White graphic titled Signs you had a good holiday, a 2 by 3 grid of real objects with labels: laptop, you forgot your work password; alarm clock, you don’t know what day it is; hoodie, same hoodie for 4 days; books, you finished a book; pizza, leftovers became a lifestyle; grass, you actually went outside.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Signs you had a good holiday: you forgot your work password, you don’t know what day it is, same hoodie for 4 days, you finished a book, leftovers became a lifestyle and you actually went outside.\n⠀\nHow many do you have? 👇\n⠀\n#holidays #relatable #backtowork #mondaymood #2027"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Signs you had a good holiday:\n\nForgot your work password. Don’t know what day it is. Same hoodie 4 days. Finished a book. Leftovers lifestyle. Went outside."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Signs you had a good holiday (back to work meme)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Six signs of a good holiday: forgotten password, lost track of days, same hoodie, a finished book, leftovers and time outside."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "Signs you had a good holiday:\n\nForgot your work password. Don’t know what day it is. Same hoodie 4 days. Finished a book. Leftovers lifestyle. Went outside."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-04-px-first-monday-back",
+   "type": "single",
+   "title": "Single: first Monday back",
+   "made": "2026-11-22",
+   "due": "2027-01-04",
+   "note": "object collage. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "object collage · Pascio real-object style",
+   "style": "object collage · Pascio real-object style",
+   "files": {
+    "main": "files/2027-01-04/ig-px-first-monday-back.png"
+   },
+   "thumb": "assets/thumbs/ig-2027-01-04-px-first-monday-back.jpg",
+   "alt": "White graphic titled First Monday back, normal by Thursday, surrounded by a laptop, an Inbox card showing 1,284, an iced latte, a Slack notification 142 new messages in 9 channels, a red alarm clock and a second coffee.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "First Monday back: 1,284 emails, 142 Slack messages, two coffees and an alarm clock I already hate. I’ll be back to normal by Thursday.\n⠀\nHow many emails were waiting for you? 👇\n⠀\n#mondaymotivation #backtowork #relatable #officehumor #2027"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "First Monday back:\n\n1,284 emails. 142 Slack messages. Two coffees.\n\n(normal by Thursday)"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "First Monday back at work (relatable meme)"
+     },
+     {
+      "label": "Pin description",
+      "text": "First Monday back: a laptop with 1,284 emails, 142 Slack messages, two coffees and an alarm clock."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "19:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "First Monday back:\n\n1,284 emails. 142 Slack messages. Two coffees.\n\n(normal by Thursday)"
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-04-px-calm-first-week",
+   "type": "single",
+   "title": "Single: how to have a calm first week back",
+   "made": "2026-11-22",
+   "due": "2027-01-04",
+   "note": "ring of 6. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
+   "format": "ring of 6 · Pascio real-object style",
+   "style": "ring of 6 · Pascio real-object style",
+   "files": {
+    "main": "files/2027-01-04/ig-px-calm-first-week.png"
+   },
+   "thumb": "assets/thumbs/ig-2027-01-04-px-calm-first-week.jpg",
+   "alt": "White graphic titled How to have a calm first week back, a laptop in the center with six real objects around it: notebook, list what matters this week; phone, mute group chats until 10 AM; iced latte, one coffee not four; sneakers, walk at lunch; planner, no meetings on Monday; sleep mask, bed by 11 all week.",
+   "status": {
+    "instagram": "ready",
+    "facebook": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "How to have a calm first week back: list what matters this week, mute group chats until 10 AM, one coffee not four, walk at lunch, no meetings on Monday and bed by 11 all week.\n⠀\nSave this for Monday morning 📌\n⠀\n#backtowork #productivity #wellbeing #mondaymotivation #focus"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "How to have a calm first week back:\n\nList what matters. Mute chats until 10. One coffee. Walk at lunch. No Monday meetings. Bed by 11."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "How to have a calm first week back at work"
+     },
+     {
+      "label": "Pin description",
+      "text": "Six ways to a calm first week back: priorities list, muted chats, one coffee, lunch walks, no Monday meetings and early nights."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "When + media",
+      "text": "23:00 PKT · attach the single image"
+     },
+     {
+      "label": "Main post",
+      "text": "How to have a calm first week back:\n\nList what matters. Mute chats until 10. One coffee. Walk at lunch. No Monday meetings. Bed by 11."
+     },
+     {
+      "label": "Reply 1",
+      "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-29-px-carousel-cv-30-min",
+   "type": "carousel",
+   "title": "Carousel: update your CV in 30 minutes before January",
+   "made": "2026-11-22",
+   "due": "2026-12-29",
+   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
+   "format": "object + UI step carousel · Pascio real-object style",
+   "style": "object + UI step carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-29/px-carousel-cv-30-min/s01.png",
+    "slides": "files/2026-12-29/px-carousel-cv-30-min/",
+    "linkedin_pdf": "files/2026-12-29/px-carousel-cv-30-min/carousel-cv-30-min-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-29/px-carousel-cv-30-min/s01.png",
+    "files/2026-12-29/px-carousel-cv-30-min/s02.png",
+    "files/2026-12-29/px-carousel-cv-30-min/s03.png",
+    "files/2026-12-29/px-carousel-cv-30-min/s04.png",
+    "files/2026-12-29/px-carousel-cv-30-min/s05.png",
+    "files/2026-12-29/px-carousel-cv-30-min/s06.png",
+    "files/2026-12-29/px-carousel-cv-30-min/s07.png",
+    "files/2026-12-29/px-carousel-cv-30-min/s08.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-29-px-carousel-cv-30-min.jpg",
+   "alt": "Carousel, 8 slides with a real laptop, notebook, iced latte and phone plus note and app cards. Steps: lead with results not duties; cut it to one page; use the words from the job post; add one link that proves it; name the file properly; ask one person to read it. End: reply CV.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Update your CV in 30 minutes before January: lead with results not duties, cut it to one page, use the words from the job post, add one link that proves it, name the file properly and ask one person to read it.\n⠀\nReply CV and I’ll send my one-page template.\n⠀\n#cvtips #resume #jobsearch #careeradvice #newjob"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Update your CV in 30 minutes before January. Reply CV. #cvtips #resume #jobsearch #careeradvice #newjob"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Update your CV in 30 minutes: 6 fixes before January"
+     },
+     {
+      "label": "Pin description",
+      "text": "CV checklist: results not duties, one page, job post keywords, one proof link, a proper file name and a second reader."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-30-px-carousel-phone-focus-2027",
+   "type": "carousel",
+   "title": "Carousel: set up your phone for focus in 2027",
+   "made": "2026-11-22",
+   "due": "2026-12-30",
+   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
+   "format": "object + UI step carousel · Pascio real-object style",
+   "style": "object + UI step carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-30/px-carousel-phone-focus-2027/s01.png",
+    "slides": "files/2026-12-30/px-carousel-phone-focus-2027/",
+    "linkedin_pdf": "files/2026-12-30/px-carousel-phone-focus-2027/carousel-phone-focus-2027-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-30/px-carousel-phone-focus-2027/s01.png",
+    "files/2026-12-30/px-carousel-phone-focus-2027/s02.png",
+    "files/2026-12-30/px-carousel-phone-focus-2027/s03.png",
+    "files/2026-12-30/px-carousel-phone-focus-2027/s04.png",
+    "files/2026-12-30/px-carousel-phone-focus-2027/s05.png",
+    "files/2026-12-30/px-carousel-phone-focus-2027/s06.png",
+    "files/2026-12-30/px-carousel-phone-focus-2027/s07.png",
+    "files/2026-12-30/px-carousel-phone-focus-2027/s08.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-30-px-carousel-phone-focus-2027.jpg",
+   "alt": "Carousel, 8 slides with a real phone, AirPods, alarm clock and sleep mask plus settings cards. Steps: make a Work focus; allow people not apps; give it its own home screen; set app limits; turn on Bedtime; bundle notifications. End: reply FOCUS.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Set up your phone for focus in 2027 (free, built in): make a Work focus, allow people not apps, give it its own home screen, set app limits, turn on Bedtime and bundle notifications with Scheduled Summary.\n⠀\nReply FOCUS and I’ll send the exact settings for iPhone and Android.\n⠀\n#iphonetips #androidtips #focus #digitalwellbeing #productivity"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Set up your phone for focus in 2027. Reply FOCUS. #iphonetips #androidtips #focus #digitalwellbeing #productivity"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Set up your phone for focus in 2027 (iPhone and Android)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Phone focus setup: Work focus, allowed people, a focus home screen, app limits, Bedtime and Scheduled Summary."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-31-px-carousel-5-minute-year-end",
+   "type": "carousel",
+   "title": "Carousel: 5-minute tasks to finish 2026",
+   "made": "2026-11-22",
+   "due": "2026-12-31",
+   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "object + UI step carousel · Pascio real-object style",
+   "style": "object + UI step carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2026-12-31/px-carousel-5-minute-year-end/s01.png",
+    "slides": "files/2026-12-31/px-carousel-5-minute-year-end/",
+    "linkedin_pdf": "files/2026-12-31/px-carousel-5-minute-year-end/carousel-5-minute-year-end-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-31/px-carousel-5-minute-year-end/s01.png",
+    "files/2026-12-31/px-carousel-5-minute-year-end/s02.png",
+    "files/2026-12-31/px-carousel-5-minute-year-end/s03.png",
+    "files/2026-12-31/px-carousel-5-minute-year-end/s04.png",
+    "files/2026-12-31/px-carousel-5-minute-year-end/s05.png",
+    "files/2026-12-31/px-carousel-5-minute-year-end/s06.png",
+    "files/2026-12-31/px-carousel-5-minute-year-end/s07.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-31-px-carousel-5-minute-year-end.jpg",
+   "alt": "Carousel, 7 slides with a real hourglass, notebook, candle, phone, power bank, black card, laptop, glass of water and alarm clock plus cards. Tasks: back up your phone; write 3 wins; cancel one subscription; clear your desktop; set up January 1st. End: reply 2027.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "5-minute tasks to finish 2026: back up your phone, write 3 wins, cancel one subscription, clear your desktop into one 2026 folder and set up January 1st with water by the bed and a kind alarm.\n⠀\nReply 2027 and I’ll send the checklist. Happy New Year’s Eve.\n⠀\n#newyearseve #productivity #freshstart #2027 #lifehacks"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "5-minute tasks to finish 2026. Reply 2027. #newyearseve #productivity #2027 #lifehacks #reset"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "5-minute tasks to finish 2026 before midnight"
+     },
+     {
+      "label": "Pin description",
+      "text": "Five quick year-end tasks: phone backup, 3 wins, cancel a subscription, clear the desktop and set up January 1st."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-01-px-carousel-30-day-habit",
+   "type": "carousel",
+   "title": "Carousel: start a 30-day habit that actually sticks",
+   "made": "2026-11-22",
+   "due": "2027-01-01",
+   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "object + UI step carousel · Pascio real-object style",
+   "style": "object + UI step carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2027-01-01/px-carousel-30-day-habit/s01.png",
+    "slides": "files/2027-01-01/px-carousel-30-day-habit/",
+    "linkedin_pdf": "files/2027-01-01/px-carousel-30-day-habit/carousel-30-day-habit-linkedin.pdf"
+   },
+   "slides": [
+    "files/2027-01-01/px-carousel-30-day-habit/s01.png",
+    "files/2027-01-01/px-carousel-30-day-habit/s02.png",
+    "files/2027-01-01/px-carousel-30-day-habit/s03.png",
+    "files/2027-01-01/px-carousel-30-day-habit/s04.png",
+    "files/2027-01-01/px-carousel-30-day-habit/s05.png",
+    "files/2027-01-01/px-carousel-30-day-habit/s06.png",
+    "files/2027-01-01/px-carousel-30-day-habit/s07.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2027-01-01-px-carousel-30-day-habit.jpg",
+   "alt": "Carousel, 7 slides with a real planner, running shoes, glass of water, hourglass, mug and books plus note cards. Rules: make it tiny; stack it on something you already do; mark an X every day; never miss twice; make it easy to start. End: reply HABIT.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Start a 30-day habit that actually sticks: make it tiny (2 minutes), stack it on something you already do, mark an X every day, never miss twice and make it easy to start.\n⠀\nReply HABIT and I’ll send a printable 30-day tracker. Happy New Year.\n⠀\n#habits #newyear2027 #atomichabits #selfimprovement #consistency"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Start a 30-day habit that sticks. Reply HABIT. #habits #newyear2027 #atomichabits #selfimprovement #consistency"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Start a 30-day habit that actually sticks (5 rules)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Habit rules: make it tiny, stack it, mark an X daily, never miss twice and make it easy to start."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-02-px-carousel-5-meals-week",
+   "type": "carousel",
+   "title": "Carousel: 5 easy meals that cover a whole week",
+   "made": "2026-11-22",
+   "due": "2027-01-02",
+   "note": "object step carousel · Pascio real-object style. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "object step carousel · Pascio real-object style",
+   "style": "object step carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2027-01-02/px-carousel-5-meals-week/s01.png",
+    "slides": "files/2027-01-02/px-carousel-5-meals-week/",
+    "linkedin_pdf": "files/2027-01-02/px-carousel-5-meals-week/carousel-5-meals-week-linkedin.pdf"
+   },
+   "slides": [
+    "files/2027-01-02/px-carousel-5-meals-week/s01.png",
+    "files/2027-01-02/px-carousel-5-meals-week/s02.png",
+    "files/2027-01-02/px-carousel-5-meals-week/s03.png",
+    "files/2027-01-02/px-carousel-5-meals-week/s04.png",
+    "files/2027-01-02/px-carousel-5-meals-week/s05.png",
+    "files/2027-01-02/px-carousel-5-meals-week/s06.png",
+    "files/2027-01-02/px-carousel-5-meals-week/s07.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2027-01-02-px-carousel-5-meals-week.jpg",
+   "alt": "Carousel, 7 slides with real food and cookware cutouts: a cooking pot, a cutting board with vegetables, a rice bowl with a fried egg, an omelette in a pan and a salad. Meals: veggie omelette; one-pot pasta; rice bowls; big salad; soup on Sunday. End: reply MEALS.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "5 easy meals that cover a whole week: a veggie omelette, one-pot pasta, rice bowls, a big salad and a Sunday soup. Cook 3 times and eat well for 7 days.\n⠀\nReply MEALS and I’ll send the shopping list.\n⠀\n#mealprep #easyrecipes #cookingathome #savemoney #healthyeating"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "5 easy meals that cover a whole week. Reply MEALS. #mealprep #easyrecipes #cookingathome #savemoney #healthyeating"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "5 easy meals that cover a whole week (meal prep for beginners)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Beginner meal prep: veggie omelette, one-pot pasta, rice bowls, big salad and Sunday soup."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-03-px-carousel-50-30-20",
+   "type": "carousel",
+   "title": "Carousel: make a budget in 15 minutes (the 50/30/20 rule)",
+   "made": "2026-11-22",
+   "due": "2027-01-03",
+   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
+   "format": "object + UI step carousel · Pascio real-object style",
+   "style": "object + UI step carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2027-01-03/px-carousel-50-30-20/s01.png",
+    "slides": "files/2027-01-03/px-carousel-50-30-20/",
+    "linkedin_pdf": "files/2027-01-03/px-carousel-50-30-20/carousel-50-30-20-linkedin.pdf"
+   },
+   "slides": [
+    "files/2027-01-03/px-carousel-50-30-20/s01.png",
+    "files/2027-01-03/px-carousel-50-30-20/s02.png",
+    "files/2027-01-03/px-carousel-50-30-20/s03.png",
+    "files/2027-01-03/px-carousel-50-30-20/s04.png",
+    "files/2027-01-03/px-carousel-50-30-20/s05.png",
+    "files/2027-01-03/px-carousel-50-30-20/s06.png",
+    "files/2027-01-03/px-carousel-50-30-20/s07.png",
+    "files/2027-01-03/px-carousel-50-30-20/s08.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2027-01-03-px-carousel-50-30-20.jpg",
+   "alt": "Carousel, 8 slides with a real calculator, cash, wallet, phone, receipt, iced latte, controller and piggy bank plus percentage cards. Steps: start with take-home pay; 50% for needs; 30% for wants; 20% for savings and debt; automate it on payday; check it once a month. End: reply BUDGET.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Make a budget in 15 minutes with the 50/30/20 rule: start with take-home pay, 50% for needs, 30% for wants, 20% for savings and debt, automate it on payday and check it once a month.\n⠀\nReply BUDGET and I’ll send a simple template.\n⠀\n#budgeting #503020 #personalfinance #moneytips #savingmoney"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Make a budget in 15 minutes: 50/30/20. Reply BUDGET. #budgeting #503020 #personalfinance #moneytips #savingmoney"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "The 50/30/20 budget in 15 minutes (beginner guide)"
+     },
+     {
+      "label": "Pin description",
+      "text": "50/30/20 budget: take-home pay, 50% needs, 30% wants, 20% savings and debt, automate on payday, check monthly."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2027-01-04-px-carousel-better-meetings",
+   "type": "carousel",
+   "title": "Carousel: run a better meeting (or cancel it)",
+   "made": "2026-11-22",
+   "due": "2027-01-04",
+   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
+   "format": "object + UI step carousel · Pascio real-object style",
+   "style": "object + UI step carousel · Pascio real-object style",
+   "files": {
+    "main": "files/2027-01-04/px-carousel-better-meetings/s01.png",
+    "slides": "files/2027-01-04/px-carousel-better-meetings/",
+    "linkedin_pdf": "files/2027-01-04/px-carousel-better-meetings/carousel-better-meetings-linkedin.pdf"
+   },
+   "slides": [
+    "files/2027-01-04/px-carousel-better-meetings/s01.png",
+    "files/2027-01-04/px-carousel-better-meetings/s02.png",
+    "files/2027-01-04/px-carousel-better-meetings/s03.png",
+    "files/2027-01-04/px-carousel-better-meetings/s04.png",
+    "files/2027-01-04/px-carousel-better-meetings/s05.png",
+    "files/2027-01-04/px-carousel-better-meetings/s06.png",
+    "files/2027-01-04/px-carousel-better-meetings/s07.png",
+    "files/2027-01-04/px-carousel-better-meetings/s08.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2027-01-04-px-carousel-better-meetings.jpg",
+   "alt": "Carousel, 8 slides with a real laptop, iced latte, hourglass, smartwatch, notebook and alarm clock plus Slack and note cards. Rules: could this be a message; no agenda no meeting; 25 minutes not 30; one owner; write the decisions down; end early on purpose. End: reply MEET.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Run a better meeting or cancel it: ask if it could be a message, no agenda no meeting, 25 minutes not 30 (Google Calendar has speedy meetings), one owner, write the decisions down and end early on purpose.\n⠀\nReply MEET and I’ll send an agenda template.\n⠀\n#meetings #productivity #remotework #leadership #worksmarter"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Run a better meeting (or cancel it). Reply MEET. #meetings #productivity #remotework #leadership #worksmarter"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Run a better meeting or cancel it: 6 rules"
+     },
+     {
+      "label": "Pin description",
+      "text": "Better meetings: message test, agenda first, 25 minutes, one owner, written decisions and ending early."
      },
      {
       "label": "Link",
