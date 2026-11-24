@@ -1,0 +1,28 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+why internal linking architecture matters way more than publishing volume on a small site:
+⠀
+orphan pages buried 5 clicks deep barely get crawled or ranked. every new guide should link out to 5-8 relevant pages AND get linked FROM older top pages.
+
+REPLY 1
+treat internal links like a real graph, not an afterthought.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+the two hardest problems in computer science:
+⠀
+1. cache invalidation
+2. naming things
+3. convincing an AI not to open a paragraph with corporate press-release fluff
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+keep secrets out of build-time public bundles (VITE_ / NEXT_PUBLIC_).
+⠀
+coding agents occasionally prefix a private API key with VITE_ to 'fix' a missing env error in client code: check git diff on every .env touch.
+
+REPLY 1
+Weekly security & solo dev notes: https://shadabdoai.substack.com
+

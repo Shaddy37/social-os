@@ -1,0 +1,21 @@
+﻿===== X POST 1 · 19:00 PKT · Harness =====
+MAIN POST
+keep a tiny /fixtures folder with 5 ugly real-world inputs (long names, missing fields, weird Unicode, empty arrays).
+⠀
+pointing coding agents at real fixtures produces way sturdier code than happy-path 'John Doe' examples.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+2026 builder paradox: can scaffold a full SaaS in 40 minutes, still takes 3 business days to pick a good button label.
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+never run unbounded SELECT queries without a LIMIT on user-facing endpoints.
+⠀
+works great in dev with 14 rows; the first power user with 8,000 rows crashes your worker memory limit in production.
+
+REPLY 1
+Weekly production-ready coding notes: https://shadabdoai.substack.com
+

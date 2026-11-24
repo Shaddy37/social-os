@@ -1,0 +1,25 @@
+﻿===== X POST 1 · 19:00 PKT · Architecture =====
+MAIN POST
+subtle bug with JavaScript floating-point math in billing or usage tracking: 0.1 + 0.2 !== 0.3.
+⠀
+always store money in integer cents (or micro-dollars for AI usage) in Postgres and format decimals only in the UI.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+solo dev QA department:
+⠀
+- clicks 2 buttons
+- resizes browser window once
+- "yeah looks solid, pushing to master"
+
+
+===== X POST 3 · 23:00 PKT · Harness =====
+MAIN POST
+if you run autonomous scheduled agents, log every single run's start, status, cost, and diff summary to 1 clean dashboard or file.
+⠀
+a silent cron job that broke 11 days ago is worse than doing it by hand.
+
+REPLY 1
+Real agent operations notes weekly: https://shadabdoai.substack.com
+

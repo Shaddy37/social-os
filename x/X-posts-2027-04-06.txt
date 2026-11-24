@@ -1,0 +1,23 @@
+﻿===== X POST 1 · 19:00 PKT · Takes =====
+MAIN POST
+most builders don't need 50,000 followers to make real money from X.
+⠀
+they need 500 sharp founders and developers who genuinely trust their technical taste and see them ship real work every week.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+me: writes a 3-line helper function
+⠀
+coding agent: "Would you like me to also add enterprise telemetry, i18n support for 42 languages, and a Terraform module?"
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+use explicit, readable error codes (like QUOTA_EXCEEDED or INVALID_EXPORT) in your API responses alongside human messages.
+⠀
+your frontend, tests, and agents can handle specific failures cleanly without fragile string matching.
+
+REPLY 1
+Clean API & full-stack notes weekly: https://shadabdoai.substack.com
+

@@ -1,0 +1,30 @@
+﻿===== X POST 1 · 19:00 PKT · Economics =====
+MAIN POST
+smartest way to price a custom AI build for a client: fixed scope + clear acceptance tests + client owns the repo.
+⠀
+no retainer hostage games, no mysterious black boxes, and clients refer their friends fast.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+me: "Claude, explain why this regex fails"
+⠀
+Claude: *explains it clearly*
+⠀
+me: "okay fix it"
+⠀
+Claude: *writes a completely different regex that breaks 3 other cases*
+
+
+===== X POST 3 · 23:00 PKT · Micro-Thread =====
+MAIN POST
+how to keep multi-agent repos from rotting when 3+ agents touch different parts of a workflow:
+⠀
+define one shared typed contract (JSON or TypeScript interface) between every stage so breaking changes fail at build time, never silently at runtime.
+
+REPLY 1
+that contract layer is what keeps 12+ specialised agents in ApePublish stepping cleanly without stepping on each other.
+
+REPLY 2
+Weekly multi-agent build notes: https://shadabdoai.substack.com
+

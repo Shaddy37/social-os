@@ -1,0 +1,26 @@
+﻿===== X POST 1 · 19:00 PKT · Architecture =====
+MAIN POST
+rate-limiting only by IP address breaks fast for offices, universities, and mobile carrier NATs.
+⠀
+key authenticated routes by user_id, keep a looser IP bucket for anonymous routes, and return Retry-After headers cleanly.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+"I asked AI to clean up my repo"
+⠀
+git status:
+412 files modified
+19 files deleted
+1 new file named QuantumOrchestrator.ts
+
+
+===== X POST 3 · 23:00 PKT · Economics =====
+MAIN POST
+the cheapest growth engine for a solo developer is shipping 1 tiny genuinely useful free web tool tied to your niche.
+⠀
+no login wall, instant output, clean shareable result, 1 quiet link to your main product.
+
+REPLY 1
+Weekly solo product & distribution notes: https://shadabdoai.substack.com
+

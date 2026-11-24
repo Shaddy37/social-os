@@ -1,0 +1,24 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+why 'copy-pasting the whole error stack' still fails when debugging frontend state bugs:
+⠀
+React state bugs rarely throw a clean exception. capture the exact sequence of actions + network responses + current state JSON instead.
+
+REPLY 1
+handing an agent the exact state before and after click 3 fixes stubborn UI bugs in 1 pass.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+checking git blame to see which idiot wrote this terrible hack, and watching your own name and timestamp appear slowly on screen.
+
+
+===== X POST 3 · 23:00 PKT · Architecture =====
+MAIN POST
+if your SaaS lets users upload images or PDFs, never proxy giant files through your serverless app worker.
+⠀
+issue a short-lived presigned upload URL straight to object storage (R2/S3) and save only the metadata in Postgres.
+
+REPLY 1
+Clean edge architecture notes weekly: https://shadabdoai.substack.com
+

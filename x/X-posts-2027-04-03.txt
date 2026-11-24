@@ -1,0 +1,28 @@
+﻿===== X POST 1 · 19:00 PKT · Micro-Thread =====
+MAIN POST
+why I prefer small explicit SQL migrations over 'auto-sync ORM magic' in production:
+⠀
+auto-sync tools occasionally drop and recreate columns when types change. explicit SQL files in git let you read the exact ALTER TABLE before touching live data.
+
+REPLY 1
+boring, reviewable SQL beats clever schema magic every time real user data is on the line.
+
+
+===== X POST 2 · 21:00 PKT · Humor =====
+MAIN POST
+client: "we need this built by Friday"
+⠀
+me: "cool, let's cut 6 nice-to-have screens"
+⠀
+client: "actually those 6 are all mandatory too"
+⠀
+me: *opens calendar to next month*
+
+
+===== X POST 3 · 23:00 PKT · Takes =====
+MAIN POST
+a lot of 'AI productivity' advice is just elaborate ways to feel busy while avoiding the scary part: putting a real product in front of strangers and hearing what's broken.
+
+REPLY 1
+Weekly honest builder notes: https://shadabdoai.substack.com
+
