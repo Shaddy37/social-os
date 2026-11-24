@@ -19958,10 +19958,13 @@
     "main": "files/2027-01-10/fbg-meme-evolution-dev.png"
    },
    "status": {
-    "facebook_group": "ready",
-    "x": "ready"
+    "facebook_group": "posted",
+    "x": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-24T15:38",
+    "x": "2026-11-24T15:50"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -19994,7 +19997,8 @@
    },
    "alt": "Evolution of man illustration. Ape, caveman, upright human, hunched person at a laptop, then a person lying flat on the floor talking to a laptop.",
    "thumb": "assets/thumbs/fbg-2027-01-10-meme-evolution-dev.png",
-   "due": "2026-12-29"
+   "due": "2026-12-29",
+   "skipped": {}
   },
   {
    "id": "fbg-2027-01-10-meme-claude-binder",
