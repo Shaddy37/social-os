@@ -1,0 +1,72 @@
+[
+  {
+    "id": "2026-12-20-li-seo-gate",
+    "date": "2026-12-20",
+    "platform": "LinkedIn",
+    "title": "Why 90% of AI blog posts sit stuck in Crawled - Not Indexed",
+    "pillar": "System Reveal",
+    "hookPattern": "Mistake Fix",
+    "visualType": "6-Step Diagram",
+    "ctaWord": "SCHEMA",
+    "status": "Published",
+    "url": "https://linkedin.com/posts/sample-1",
+    "metrics": { "impressions": 18400, "saves": 412, "comments": 96, "subscribers": 47 },
+    "lesson": "Opening with the exact GSC status string doubled save rate vs generic SEO hooks."
+  },
+  {
+    "id": "2026-12-18-ig-carousel-kit",
+    "date": "2026-12-18",
+    "platform": "Instagram",
+    "title": "7 Claude Code files that cut half my build time",
+    "pillar": "Build Teardown",
+    "hookPattern": "Number Proof",
+    "visualType": "Animated Carousel",
+    "ctaWord": "STACK",
+    "status": "Published",
+    "url": "https://instagram.com/p/sample-2",
+    "metrics": { "impressions": 14200, "saves": 390, "comments": 64, "subscribers": 31 },
+    "lesson": "Slide 6 Honest Catch drove 3x more comments asking for the starter kit."
+  },
+  {
+    "id": "2026-12-15-sub-visual-qa",
+    "date": "2026-12-15",
+    "platform": "Substack",
+    "title": "Reverse-Engineer Any Winning Visual Design With Claude + Playwright",
+    "pillar": "Build Teardown",
+    "hookPattern": "Build Teardown",
+    "visualType": "6-Step Diagram",
+    "ctaWord": "NONE",
+    "status": "Published",
+    "url": "https://shadabdoai.substack.com",
+    "metrics": { "impressions": 6800, "saves": 215, "comments": 38, "subscribers": 62 },
+    "lesson": "Including a runnable Playwright DOM QA script drove the highest restack ratio."
+  },
+  {
+    "id": "2026-12-12-x-slop-hook",
+    "date": "2026-12-12",
+    "platform": "X",
+    "title": "Stop prompting AI to sound human. Put your banned words in a PostToolUse hook.",
+    "pillar": "Honest Take",
+    "hookPattern": "Mistake Fix",
+    "visualType": "Code Screenshot",
+    "ctaWord": "LINTER",
+    "status": "Published",
+    "url": "https://x.com/sample-4",
+    "metrics": { "impressions": 22100, "saves": 528, "comments": 71, "subscribers": 39 },
+    "lesson": "Showing the exact 12-line settings.json hook in image 1 spiked bookmarks."
+  },
+  {
+    "id": "2026-12-10-li-plain-text",
+    "date": "2026-12-10",
+    "platform": "LinkedIn",
+    "title": "Unpopular opinion: most multi-agent setups are slower than 1 clean skill",
+    "pillar": "Honest Take",
+    "hookPattern": "Contrarian Take",
+    "visualType": "Plain Text",
+    "ctaWord": "NONE",
+    "status": "Published",
+    "url": "https://linkedin.com/posts/sample-5",
+    "metrics": { "impressions": 9400, "saves": 88, "comments": 45, "subscribers": 11 },
+    "lesson": "Good debate in comments, weak saves and subs without a concrete takeaway asset."
+  }
+]

@@ -1,0 +1,118 @@
+﻿[IMAGE: images/cover.jpg]
+
+Open your last credit card statement and search for the words RENEWAL or PRO PLAN.
+
+Almost every solo founder and developer I talk to is quietly bleeding $150 to $500 a month on software they opened twice in April. A $99 CRM holding 40 leads. A $49 form builder. A $39 screenshot annotator. A $29 PDF merger. Plus two annual renewals that silently bumped their price 20% while you were busy shipping.
+
+Here is the catch: do NOT fix that problem by handing your live bank credentials or Plaid tokens to a cloud AI agent. Giving any autonomous agent live access to financial accounts is reckless, and you do not even need to upload raw bank files to an LLM just to find recurring subscriptions.
+
+Instead, treat this like an engineer. Export 12 months of bank and card transactions as plain .csv files into a local gitignored folder, run a 100% offline Node script that never touches the internet, get an instant HTML + redacted Markdown leak report in half a second, and then replace the simple $30 to $200/month glue-ware with tiny local apps built by Claude Code in 30 minutes.
+
+## What you get in this kit
+
+- A 100% offline Subscription & Leak Auditor (scripts/audit-csv.mjs) with zero npm installs and zero network calls. Reads standard bank/card CSV exports, normalizes messy merchant strings, detects recurring charges, flags price hikes, and ranks your top yearly cash drains.
+- Two instant outputs: a clean visual audit-report.html for your browser AND a PII-free summary-redacted.md (merchant + annual total only, zero account numbers or personal transfers).
+- The Engineer's Clone-vs-Keep Rulebook: exactly which rental SaaS tools you should rebuild locally in 30 minutes vs the 4 critical categories you should NEVER vibe-code.
+- The 20-line Claude Code Local-Clone Spec Prompt that builds a fast, single-folder Node + JSON/SQLite replacement without dragging in 300 packages.
+- A realistic sample dataset (data/bank-sample.csv) so you can test the entire auditor in 10 seconds before dropping in your own CSVs.
+
+👉 Want one real, zero-fluff AI engineering build or runnable toolkit every Sunday? Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+## Rule #0: Never connect your live bank to AI
+
+Before touching any script, lock down your privacy boundary:
+
+1. Export CSVs manually: Log into your bank or card portal, set the range to the past 12 months (important so you catch stealth annual renewals), and click Export CSV.
+2. Keep the folder offline and gitignored: Drop the files into private/ (already listed in the kit's .gitignore so you never accidentally push statements to GitHub).
+3. Run deterministic code first, AI second: Our local Node script parses every row offline with zero external requests. If you later want Claude to help prioritize what to cancel or negotiate, hand it ONLY the tiny summary-redacted.md file containing vendor totals.
+
+[IMAGE: images/diagram.png] Caption: Zero cloud bank logins: audit 12 months of charges offline, then replace bloated rental CRUD tools one by one.
+
+## Step 1: Run the offline CSV leak auditor
+
+Drop any bank CSV (standard columns: Date, Description, Amount) into private/ and run one command:
+
+```
+$ node scripts/audit-csv.mjs data/bank-sample.csv
+
+=== OFFLINE SUBSCRIPTION & LEAK AUDIT ===
+Transactions scanned : 34
+Recurring vendors    : 6
+Estimated yearly burn: $4,776.00
+
+TOP YEARLY DRAINS:
+  1. ACME CRM PRO         $1,188.00/yr  (12x, avg $99.00)  [CLONE CANDIDATE]
+  2. CLOUD METRICS IO       $948.00/yr  (12x, avg $79.00)  [PRICE HIKE: $59 -> $79!]
+  3. FORMFLOW STUDIO        $588.00/yr  (12x, avg $49.00)  [CLONE CANDIDATE]
+  4. DOCS SIGN PRO          $348.00/yr  (12x, avg $29.00)
+  5. ANNUAL STOCK VAULT     $299.00/yr  (1x annual renewal!)
+
+Wrote:
+  - output/audit-report.html     (open locally in browser)
+  - output/summary-redacted.md   (safe vendor-only table, zero PII)
+```
+
+Look at vendor #2 and vendor #5 in that output. A real price hike from $59 to $79 that snuck onto your card in August, plus a $299 annual renewal you completely forgot existed. Finding just two of those pays back a full year of your AI coding subscription in ten seconds.
+
+> A 100-line local script scanning 12 months of CSVs offline beats every cloud finance tracker on privacy, speed, and zero monthly fees.
+
+## Step 2: Apply the Engineer's Clone-vs-Keep Filter
+
+Right now on X and Substack, everyone is excited about 'vibe-coding a $500 SaaS replacement in 5 minutes.' As a developer who ships production software, let me give you the honest filter that saves you from disaster.
+
+### YES: Clone these locally in 30 minutes
+
+- Personal CRMs & lead pipelines: If your 'CRM' is 150 contacts, 5 pipeline stages, and follow-up dates, paying $99 to $500/month is absurd. A local Node + SQLite/JSON app with instant search and CSV import takes 30 minutes.
+- Content calendars, habit logs & metrics dashboards: Pure CRUD tables plus 3 charts. Runs in 10ms on 127.0.0.1 for $0.
+- Single-purpose utilities: PDF mergers, image resizers, Markdown-to-HTML converters, invoice PDF generators, and receipt parsers. Never pay $19/month for a browser wrapper around FFmpeg or Pillow.
+- Internal research & bookmark vaults: Full-text searchable local folders your coding agent can read directly.
+
+### NO: Keep paying real pros for these 4 things
+
+- Payments & billing (Stripe, Paddle, Lemon Squeezy): PCI compliance, chargebacks, global VAT/sales tax, and fraud detection are not weekend side projects.
+- Production multi-tenant auth & encryption primitives: Use battle-tested providers or standard libraries; never invent custom crypto or homegrown OAuth flows.
+- Accounting, payroll & legal tax filings: One compliance penalty wipes out five years of SaaS savings.
+- High-volume transactional email deliverability (Postmark, Resend): Maintaining clean IP reputation, DKIM/DMARC, and bounce handling is worth $15/month all day long.
+
+👉 Know a founder quietly burning $300+/month on half-used tools? Forward them this offline CSV auditor and Clone-vs-Keep rulebook.
+
+## Step 3: The 20-line Claude Code spec that builds a clean local replacement
+
+When you decide to kill a $99/month personal CRM or invoice generator, do NOT tell Claude Code 'build me a clone of HubSpot.' You will get a broken 40-file Next.js monster with Docker configs you never asked for. Hand it this tight, local-first spec instead:
+
+```
+PROMPT: Build a clean, zero-bloat local replacement for [TOOL NAME]
+
+Goal: Replace my $[AMOUNT]/mo [TOOL NAME] subscription with a fast local app running on 127.0.0.1.
+
+Hard constraints:
+1. Stack: Node 20+ built-in `node:http` (or SQLite via better-sqlite3), ZERO frontend build step, ONE clean `public/index.html` file.
+2. Storage: Single Git-friendly `data/store.json` (atomic temp-file write + CSV import/export button so I can migrate my old SaaS export in 1 click).
+3. Features (ONLY these 4):
+   - [Feature 1: e.g., Add/edit/filter contacts by stage: Lead, Replied, Call, Won]
+   - [Feature 2: e.g., Next follow-up date badge turning orange when overdue]
+   - [Feature 3: e.g., 1-click CSV import from old tool + JSON backup download]
+   - [Feature 4: e.g., Keyboard shortcut `/` to instant-search across all notes]
+4. UI Taste: Crisp white background, 1px subtle borders, tabular numbers, zero decorative bloat.
+5. Security: Bind strictly to 127.0.0.1 (never 0.0.0.0).
+
+Before finishing: start the server, hit every API route with a quick curl/fetch smoke test, and confirm zero console errors.
+```
+
+Notice constraint #3: 1-click CSV import from the old tool. That is the detail that lets you actually hit 'Cancel Subscription' the same afternoon instead of letting your new local app sit empty while you keep paying the old vendor for another six months.
+
+## Honest limits (don't fool yourself)
+
+- Your time has a real hourly rate: Do not spend 6 hours building and maintaining a clone of a $9/month tool you genuinely love and use every hour. Target the $39 to $300/month tools where you only use 15% of the features.
+- Local-first means single-device unless you sync: If you work across a desktop and laptop, store the app folder inside a private Git repo (or synced folder) so one git pull keeps everything up to date.
+- Bank CSV formats vary slightly: Most banks export Date,Description,Amount (sometimes split into Debit and Credit). The included audit-csv.mjs auto-detects both layouts, and if your bank uses unusual column headers, Claude Code can add a 3-line header alias in ten seconds.
+
+## If you only do one thing this weekend
+
+Export one 12-month CSV from your main business or personal card, run node scripts/audit-csv.mjs private/your-statement.csv offline, open output/audit-report.html, and cancel just ONE forgotten recurring charge today. That single 10-minute habit usually puts $300 to $1,500 straight back into your pocket this year.
+
+👉 What is the most overpriced simple SaaS tool sitting on your credit card right now that you want to replace with a 30-minute local app? Name it in the comments and I might build the open starter kit in a future issue.
+
+👉 Next Sunday (Jan 31): Motion. How solo developers are shipping 60fps product launch films in one HTML file with Claude Opus + Playwright instead of paying $5K motion agencies. Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. Restack this for every indie founder paying $400/month for software they only use 10% of.

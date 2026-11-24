@@ -1,0 +1,65 @@
+{
+  "slug": "2026-11-29-claude-stack",
+  "igHandle": "@yourhandle",
+  "linkedinName": "Your Full Name",
+  "triggerWord": "STACK",
+  "resourceTitle": "The 7-File Claude Code Starter Kit",
+  "resourceUrl": "https://shadabdoai.substack.com",
+  "cover": {
+    "eyebrow": "BUILDER PLAYBOOK",
+    "headline": "7 Claude Code files that cut [[half my build time]]",
+    "subhead": "No bloated prompts. Just the exact repo files I drop into every new project."
+  },
+  "slides": [
+    {
+      "eyebrow": "CORE CONTEXT",
+      "color": "#6D28D9",
+      "title": "Start with 3 lean memory files",
+      "rows": [
+        { "name": "CLAUDE.md", "tag": "Required", "detail": "Under 40 lines: stack, commands, and hard bans." },
+        { "name": "PROOF.md", "tag": "Verified", "detail": "Real URLs and numbers so the agent stops guessing." },
+        { "name": "REJECTED.md", "tag": "Compounds", "detail": "Every mistake you fixed once, logged so it stays dead." }
+      ]
+    },
+    {
+      "eyebrow": "GUARDRAILS",
+      "color": "#C026D3",
+      "title": "Move hard rules into hooks",
+      "rows": [
+        { "name": "PreToolUse hook", "tag": "Enforced", "detail": "Blocks edits to .env and destructive git commands." },
+        { "name": "PostToolUse lint", "tag": "Zero drift", "detail": "Runs your style linter after every single file write." },
+        { "name": "SKILL.md modules", "tag": "Lean tokens", "detail": "Loads heavy procedures only when you invoke /skill." }
+      ]
+    },
+    {
+      "eyebrow": "QUALITY LOOP",
+      "color": "#EA580C",
+      "title": "Separate drafting from judging",
+      "rows": [
+        { "name": "3 fresh angles", "tag": "Variety", "detail": "Generate 3 distinct structures from the same facts." },
+        { "name": "Blind subagent", "tag": "Honest", "detail": "Fresh context window scores drafts on a 40-point rubric." },
+        { "name": "Visual QA sheet", "tag": "5-sec check", "detail": "Inspect every rendered slide on one grid before posting." }
+      ]
+    }
+  ],
+  "catchSlide": {
+    "eyebrow": "THE HONEST CATCH",
+    "title": "Do not install all 7 on day one",
+    "picks": [
+      "Start with CLAUDE.md (under 40 lines) and one PostToolUse linter.",
+      "Skip multi-agent chains until a single session hits a real bottleneck.",
+      "Delete any rule file the model already follows on its own."
+    ]
+  },
+  "ctaSlide": {
+    "eyebrow": "FREE STARTER KIT",
+    "headline": "Comment STACK",
+    "sub": "I will DM you the repo template with all 7 files.",
+    "bullets": [
+      "Copy-paste CLAUDE.md and SKILL.md",
+      "Working PreToolUse safety hook",
+      "Full 10-minute setup checklist"
+    ],
+    "followNote": "Follow first so the DM lands in your primary inbox, not message requests."
+  }
+}

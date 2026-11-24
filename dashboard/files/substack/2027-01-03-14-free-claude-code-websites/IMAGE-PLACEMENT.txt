@@ -1,0 +1,9 @@
+﻿images/cover.jpg
+Placement: very top of the body (also upload as the post cover / social preview image in Substack Settings)
+Caption: none
+Alt text: Risograph editorial illustration showing a glowing orange terminal prompt (>_) inside an open treasure chest connected by dotted lines to a kinetic motion filmstrip, layered UI component cards, coiled animation springs, a vector pen and geometric logo prism, a color swatch wheel, and a plugged-in documentation book.
+
+images/diagram.png
+Placement: directly under the 'Pick your lane before you start' section
+Caption: Six free layers that plug straight into Claude Code: zero guesswork, zero generic purple AI templates.
+Alt text: Six-layer free Claude Code resource map covering motion graphics (Prompt Motion, Kadr), UI registries (21st.dev, React Bits, Magic UI, Uiverse), micro-motion (Kinetics, Motion Primitives, MicroKit), design tokens (tweakcn, shadcn.io), real SVGs and animated icons (SVGL, Lucide Animated, Heroicons Animated), and live MCP docs plus anti-slop skills (Context7, declauding).

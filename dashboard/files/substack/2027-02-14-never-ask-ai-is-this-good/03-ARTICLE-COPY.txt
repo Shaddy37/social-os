@@ -1,0 +1,129 @@
+﻿[IMAGE: images/cover.jpg]
+
+Ask ten people to pick a random number between 1 and 10. A weird percentage pick 7. Ask an LLM the same question and it picks 7 almost every single time.
+
+That bias is cute with numbers. It is brutal when you build solo products with AI.
+
+You finish a landing page, a Stripe checkout route, or a big feature in Claude Code, and in that exact same thread you type: 'Looks pretty solid, right? Anything I should improve?'
+
+And Claude happily replies: 'This is a great foundation! Clean architecture and clear copy. Here are 3 minor optional polish ideas...' Meanwhile, your Supabase table has no Row-Level Security, your pricing card overflows 40 pixels off an iPhone screen, and your hero headline sounds like every other generic AI startup launched this week.
+
+One rule from real engineering teams applies 10x harder when you ship with agents: never let the model that built the thing grade its own homework inside the same chat. It has sunk-cost bias toward its own code AND a training bias toward being polite.
+
+So before anything I build reaches real users, I run a 4-minute 3-Hat Hostile Review: one deterministic local Node scanner (zero tokens, zero politeness) followed by three isolated adversarial critics in fresh sessions (Security, UI/UX, and Skeptical Buyer).
+
+## Two things before we start
+
+- Run the free local scanner first: Unzip reader-kit/ and run node scripts/pre-ship-audit.mjs . on any folder you are about to deploy. It catches leaked keys, leftover debug logs, unsafe bindings, and missing auth hints in 50 milliseconds before you spend a single token.
+- Send this to any solo founder shipping 'vibe-coded' apps: Catching one missing auth check or leaked secret key before launch day pays for this read a hundred times over.
+
+👉 Every Sunday I ship one concrete, zero-fluff AI builder playbook + runnable starter kit. Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+[IMAGE: images/diagram.png] Caption: Never let the thread that wrote your feature grade its own homework: run deterministic checks first, then 3 hostile critics in fresh context.
+
+## Step 0: Run deterministic checks before asking ANY AI
+
+Never waste expensive Opus reasoning tokens hunting for a leftover console.log(apiKey) or an uncommitted TODO: add auth. Mechanical bugs belong to a 60-line Node script that runs on every PR in 50 milliseconds:
+
+```
+$ node scripts/pre-ship-audit.mjs sample-app
+
+=== PRE-SHIP STATIC AUDIT (sample-app) ===
+Files scanned: 2
+
+[P0-RED]  sample-app/api.js:3   Possible hardcoded secret token detected
+[P0-RED]  sample-app/api.js:9   Server binds to 0.0.0.0 without explicit prod guard
+[P1-WARN] sample-app/api.js:12  Leftover TODO/FIXME security comment
+[P1-WARN] sample-app/copy.txt:2 Contains banned AI cliché word ("revolutionize")
+
+RESULT: FAIL (2 P0 blockers, 2 P1 warnings). Fix P0 items before running AI critics.
+```
+
+## Why one 'review my code' prompt fails (and 3 narrow hats win)
+
+If you ask one AI session to 'review my security, UX, performance, and copy', it dilutes attention across four domains and writes a polite 12-bullet checklist full of fluff. Split the job into three fresh, narrow, hostile sessions (or 3 parallel read-only subagents in Claude Code), where praise is explicitly banned.
+
+### Hat 1: The Hostile AppSec Reviewer (Code & Data)
+
+Run this on your git diff main in a brand-new context window before merging any backend, auth, webhook, or database change:
+
+```
+PROMPT: Hat 1 - Hostile AppSec Review (Fresh Session)
+
+You are a hostile application security engineer auditing this diff before launch.
+Hard rules:
+- NEVER open with praise, encouragement, or "overall this looks clean."
+- Report ONLY concrete, exploitable defects or data-loss bugs with exact file:line citations.
+- Check specifically for:
+  1. Missing authentication or authorization checks (IDOR, user A reading user B's records).
+  2. Public database tables missing Row-Level Security or overly permissive policies.
+  3. Unvalidated user input, SQL/command injection, SSRF, or webhook signature skips.
+  4. Rate-limit gaps on paid APIs (LLM routes, email triggers, SMS).
+  5. Race conditions, swallowed errors in catch blocks, or leaked secrets in client bundles.
+
+Format EVERY finding as:
+- [P0/P1] file:line | Exact exploit or failure path | Minimal 3-line fix.
+If zero P0/P1 bugs exist, output ONLY: "ZERO P0/P1 DEFECTS FOUND." 
+```
+
+### Hat 2: The Ruthless Design & Mobile QA Critic (UI)
+
+Drop a desktop screenshot and a 390px mobile screenshot of your page (plus your CSS/HTML) into a fresh session. Pair this with Impeccable (https://impeccable.style/) if you use Claude Code:
+
+```
+PROMPT: Hat 2 - Ruthless UI & Mobile QA Critic
+
+You are a senior product designer reviewing this page for a skeptical first-time visitor on an iPhone and a 13-inch laptop.
+Hard rules:
+- ZERO praise. ZERO "sleek", "clean", or "modern" compliments.
+- Call out every AI-slop tell: generic purple/neon dark-mode cards, bloated marketing badges, cramped padding, low-contrast grey text, fake testimonials, or decorative icon spam.
+- Flag every layout hazard: horizontal scroll on 390px mobile, hidden primary CTA below the fold, ambiguous button hierarchy (two competing primary CTAs), or dense walls of text over 3 lines.
+
+Output at most 7 numbered fixes ranked by conversion impact:
+[Issue] -> [Exact element] -> [Exact CSS or copy change].
+```
+
+👉 Know a developer who lets Claude say 'Looks great!' right before shipping to production? Forward them these 3 hostile prompts.
+
+### Hat 3: The Busy, Skeptical Buyer (Landing Page & Writing)
+
+Most indie founders write landing pages and newsletters for themselves, not for a stranger scrolling at 11 PM with 8 seconds of patience. Hat 3 tears apart every vague sentence:
+
+```
+PROMPT: Hat 3 - Skeptical Buyer & Editor
+
+Read this landing page / article as a busy, skeptical developer who has zero loyalty to me and closes tabs in 8 seconds.
+Hard rules:
+- Never compliment my writing or say "strong hook."
+- Highlight every sentence that makes a claim WITHOUT a real number, named tool, or concrete proof.
+- Flag every throat-clearing intro sentence that can be deleted outright.
+- Answer these 3 blunt questions at the end:
+  1. After 5 seconds, do I understand exactly what this does and who it is NOT for?
+  2. What is the #1 objection that stops me from clicking or subscribing right now?
+  3. Which exact 3 sentences should I delete or rewrite first?
+```
+
+> A polite AI makes you feel smart today and embarrassed on launch day. A hostile 3-hat critic stings for four minutes and saves your reputation.
+
+## Your 4-minute pre-ship ritual
+
+1. Minute 1: Run node scripts/pre-ship-audit.mjs . locally. Fix every Red P0 line immediately.
+2. Minute 2: Fire Hat 1 (AppSec) as a fresh read-only subagent on git diff main.
+3. Minute 3: Snap one desktop + one 390px mobile screenshot and run Hat 2 (UI Critic) + Hat 3 (Skeptical Buyer) in fresh threads.
+4. Minute 4: Fix every genuine P0 blocker (security, broken mobile layout, unclear value prop). Ignore pedantic nitpicks and hit Deploy.
+
+## Where this system falls short (don't fall into perfectionism)
+
+- Hostile critics will ALWAYS invent nitpicks if you ask them twice: Run each hat ONCE per launch or major PR. Fix the real P0/P1 blockers and ship. Running five rounds of hostile critique turns into infinite procrastination.
+- AI critics cannot replace 5 real users: Hat 3 catches obvious vagueness and weak proof, not whether people actually care enough to pay. Ship after fixing P0s and let real clicks and replies give you ground truth.
+- Static regex scanners have false positives: Our pre-ship-audit.mjs flags anything looking like an API key or 0.0.0.0 bind. Review each hit with human judgment rather than blindly suppressing warnings.
+
+## If you only do one thing before your next ship
+
+Open a brand-new chat tab, paste Hat 1 on your latest repo diff OR Hat 3 on your current landing page headline, and brace yourself. In ninety seconds you will spot at least two real blind spots your main AI chat was too polite to mention.
+
+👉 Run Hat 3 (Skeptical Buyer) on your own homepage or latest post right now. What was the most brutally accurate catch it gave you? Drop it in the comments.
+
+👉 New 12-week season starts next Sunday: reply to this email with the hardest bottleneck in your AI building workflow right now and I will build the starter kit for the top-voted request. Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. Restack this for every builder who needs an honest critic instead of an AI cheerleader.

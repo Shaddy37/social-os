@@ -1,0 +1,22 @@
+{
+  "name": "page-to-prompt",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chrome extension: copy any page as clean Markdown for Claude, ChatGPT or Gemini.",
+  "scripts": {
+    "check": "node scripts/check-manifest.mjs",
+    "test:engine": "node tests/engine.test.mjs",
+    "test:e2e": "node tests/e2e.test.mjs",
+    "test": "node tests/run-all.mjs",
+    "shots": "node tests/e2e.test.mjs --shots && node scripts/store-images.mjs",
+    "pack": "node scripts/check-manifest.mjs && node scripts/pack.mjs",
+    "test:zip": "node tests/e2e.test.mjs --from-zip"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

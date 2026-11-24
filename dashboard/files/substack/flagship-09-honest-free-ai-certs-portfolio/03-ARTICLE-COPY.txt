@@ -1,0 +1,63 @@
+﻿[IMAGE: images/cover.jpg]
+
+Let me say the quiet part out loud that viral 'GET 350 FREE AI CERTIFICATES IN 40 MINUTES!' posts will never tell you.
+
+If a hiring manager or technical founder opens your LinkedIn profile and sees 28 auto-clicked AI certificates added on the same Tuesday afternoon : and zero live code, zero real projects, and zero proof you ever shipped anything : those badges do NOT help you. They actively hurt you. They scream 'certificate farmer' in two seconds flat.
+
+Does that mean free AI courses and certificates are useless? No. The right 2 or 3 official vendor tracks genuinely teach production skills (tool use, MCP servers, agent evals, structured outputs) AND help you clear automated recruiter filters : as long as every single certificate on your profile links directly to a real project you built using it.
+
+So here is the honest builder's guide: the 7 verified 2026 free AI tracks worth your hours (with exact caveats : no hype), the 3 weekend portfolio projects that beat 50 PDF badges in every real interview, and a runnable cert-tracker.mjs 30-day planner.
+
+## Two things before we start
+
+- Pick MAXIMUM 2 free tracks + 2 weekend builds this month: Depth crushes volume. Two official vendor courses backed by two live GitHub repos put you ahead of 95% of applicants.
+- Send this to a student, career-switcher, or junior dev: Save them from wasting $2,000 on recycled prompt bootcamps OR cluttering their resume with spam badges.
+
+👉 Every week I drop one honest, builder-grade AI playbook with runnable kits and zero hype. Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+[IMAGE: images/diagram.png] Caption: Certificates open the HR filter; 3 clickable GitHub repos with tests and live demos close the technical interview.
+
+## Part 1: The 7 verified free AI courses actually worth taking in 2026
+
+Every link and catch below is checked against late-2026 official pages so you never hit a surprise $49 paywall on lesson 4:
+
+1. 1. Anthropic Academy (Claude API, MCP, Tool Use & Claude Code): Official Anthropic self-paced courses (~20 hours total across 20+ modules) with free completion certificates and zero credit card required. Honest catch: Anthropic explicitly separates free certificates of completion from its proctored Pearson VUE Claude Certifications ($99 to $175, currently Partner Network only). Still the highest-ROI free builder curriculum on the internet for Claude + MCP.
+2. 2. Hugging Face AI Agents Course (https://huggingface.co/learn/agents-course/en/unit0/introduction): 100% free tuition AND free certification. Earn a Fundamentals certificate after Unit 1 (80% quiz score), OR earn the full Certificate of Completion by actually building an agent that scores above 30% on 20 GAIA Level-1 benchmark questions. Honest catch: Tuition is $0, though if you use paid inference APIs for the final agent you pay normal pennies for tokens (or run local models via Ollama for $0).
+3. 3. DeepLearning.AI Short Courses (1 to 2 hours each): Tight, zero-fluff engineering labs co-built directly with Anthropic, OpenAI, CrewAI, and LangChain engineers on agentic workflows, RAG evaluation, and structured outputs. Best for fast, hands-on notebook practice.
+4. 4. Kaggle Learn (Python, Intro to ML, Intro to AI Ethics & Pandas): Fast, interactive coding exercises inside free hosted notebooks with instant free completion certificates. Great if you want to sharpen raw Python data fundamentals without wrestling local environments.
+5. 5. Google Cloud Skills Boost (Generative AI Learning Path): Free introductory badges directly from Google covering LLM architecture, responsible AI, and Vertex/Gemini fundamentals. Clean brand recognition for corporate HR screens.
+6. 6. Microsoft Learn (AI Fundamentals & Generative AI for Beginners): 100% free official interactive learning paths + Microsoft's open-source GitHub curriculum. (Note: the proctored AI-900 exam itself costs money unless you catch a free Microsoft Virtual Training Day voucher, while the full training modules are permanently free.)
+7. 7. University of Maryland Smith Free AI & Career Empowerment Certificate: A genuinely free university-backed business/strategy certificate from the Robert H. Smith School of Business : strong pick for PMs, operators, and consultants who want credible non-coding business framing.
+
+> A free certificate proves you watched the videos. A clean GitHub repository with a 45-second demo GIF and passing tests proves you can do the job on Monday morning.
+
+👉 Know someone about to drop $1,500 on a generic 'AI Prompt Masterclass'? Send them these 7 free official tracks instead.
+
+## Part 2: The 3 weekend portfolio projects that beat 40 PDF badges
+
+Every time you finish one of the courses above, DO NOT stop at clicking 'Add to LinkedIn.' Spend one weekend shipping ONE of these three concrete, recruiter-clickable artifacts (full specs + README templates live in reader-kit/portfolio-specs/):
+
+1. Weekend Build #1 : A Real, Narrow MCP Server or CLI Tool: Pair this directly with Anthropic Academy. Build a focused tool that solves one ugly workflow (for example: an offline bank CSV leak auditor, a Markdown-to-LinkedIn linter, or a GitHub PR security scanner). Include 5 automated tests, zero hardcoded keys, and a 30-second GIF right at the top of README.md.
+2. Weekend Build #2 : A Reproducible 20-Task LLM Eval Benchmark: Pair this with Hugging Face AI Agents. Take 20 realistic domain tasks (support ticket routing, JSON extraction, SQL generation), score 3 models on accuracy + latency + exact dollar cost per 1,000 runs, and publish the runnable eval script + honest findings chart. Engineering managers LOVE candidates who measure instead of guessing.
+3. Weekend Build #3 : One Live Deployed $0 Production Mini-App: Ship a tiny, genuinely useful web utility on Cloudflare Workers + Supabase Free (e.g., a resume-to-JD gap checker or client brief builder). Having a real public HTTPS link an interviewer can click on their phone during a 15-minute intro call closes deals faster than any resume bullet.
+
+## Step 3: Run your 30-day Speed-Run Planner locally
+
+Unzip reader-kit/ and run one zero-dependency command to generate your interactive 30-day cert + portfolio checklist (pairs each verified course directly with its companion weekend repo):
+
+```
+$ node scripts/cert-tracker.mjs
+Built 30-Day AI Cert & Portfolio Planner -> output/cert-portfolio-planner.html (7 verified tracks + 3 weekend builds)
+```
+
+## How to put this on LinkedIn & your resume without looking like spam
+
+- List ONLY your top 2 or 3 highest-signal courses under Licenses & Certifications : never 25.
+- Attach a live project URL to every single line: Instead of just 'Completed Anthropic Academy MCP Course', write 'Built an open-source MCP server + 12 passing integration tests (github.com/...)' right in your Featured section.
+- Be 100% honest about what you built: Never claim a completion badge is a proctored certification, and be ready to explain every single line of code in your 3 repos without an LLM open during live interviews.
+
+👉 Which track + weekend project are you committing to over the next 30 days? Drop your pick in the comments so we can hold each other accountable.
+
+👉 Reply to this email with the hardest bottleneck in your AI workflow or career right now : I build the next flagship starter kit straight from reader requests. Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. Restack this for every job-seeker or student getting told to farm 100 useless badges instead of shipping 3 real projects.

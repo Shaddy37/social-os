@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Escaping HTML in templates</title></head><body>
+<article>
+<h1>Escaping HTML in templates</h1>
+<p>Never insert user text with <code>innerHTML</code>. A comment like <code>&lt;img src=x onerror=alert(1)&gt;</code> becomes running code.</p>
+<p>Use <code>textContent</code>, or escape these five characters: <code>&amp;</code>, <code>&lt;</code>, <code>&gt;</code>, <code>"</code> and <code>'</code>. Variable names like snake_case_names and file_name.txt should stay readable.</p>
+<pre><code class="language-js">function escapeHtml(s) {
+  return s.replace(/[&amp;&lt;&gt;"']/g, (c) =&gt; ({ '&amp;': '&amp;amp;', '&lt;': '&amp;lt;', '&gt;': '&amp;gt;' }[c] || c));
+}
+const el = document.querySelector('#out');
+el.textContent = userInput; // safe</code></pre>
+<p>Markdown inside code must survive too:</p>
+<pre><code class="language-markdown">```js
+console.log("nested fence")
+```</code></pre>
+<p>Inline backticks look like <code>`npm test`</code> and should not break.</p>
+</article>
+</body></html>

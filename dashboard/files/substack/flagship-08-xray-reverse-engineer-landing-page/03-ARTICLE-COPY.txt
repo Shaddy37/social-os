@@ -1,0 +1,96 @@
+﻿[IMAGE: images/cover.jpg]
+
+When solo developers build a landing page or pricing page, they usually start with a blank screen and guess.
+
+How big should the hero H1 be? Should social proof sit above or below the product visual? How many words fit on a pricing card before mobile visitors bounce? How many CTAs should appear before the footer?
+
+Meanwhile, teams at Stripe, Linear, Vercel, and top indie SaaS products spent hundreds of hours and real A/B test budgets dialing in exact visual pacing, headline ratios, and objection order.
+
+Here is the line between cheap copying and sharp product engineering: never steal a company's words, brand palette, or illustrations. Instead, X-ray the structural math (section order, headline-to-body ratio, word budget per card, above-the-fold CTA density, and 390px mobile behavior) into a clean JSON spec, wipe out 100% of the source brand, and hand Claude Code a concrete blueprint filled exclusively with your own proof.
+
+## Two things before we start
+
+- Inspect the sample X-ray output first: Unzip reader-kit/ and open samples/sample-xray-spec.json to see the exact objective metrics xray-page.mjs pulls from any URL at both 1440px desktop and 390px mobile.
+- Pick 2 winning pages OUTSIDE your direct niche: If you are building a dev tool, X-ray a great fintech or design-tool pricing page so your final site feels original, never like a clone of your closest rival.
+
+👉 Every week I ship one concrete AI builder playbook with live-tested code and templates. Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+[IMAGE: images/diagram.png] Caption: Measure the exact geometry, typography scale, and section order that make top pages convert, then rebuild 100% in your own words and brand.
+
+## Step 1: Run xray-page.mjs on any public URL (30 seconds)
+
+Screenshots alone hide exact CSS spacing, line lengths, font ratios, and mobile overflow bugs. Our included scripts/xray-page.mjs opens any public URL in headless Playwright at 1440x900 AND 390x844, extracts clean structural telemetry (zero proprietary images or full copyrighted copy scraped), and saves output/xray-spec.json plus clean reference screenshots:
+
+```
+# 1. Install Playwright once if needed
+npm install playwright
+
+# 2. X-ray any public landing page or pricing page
+node scripts/xray-page.mjs https://example.com
+
+# Output:
+# === LANDING PAGE X-RAY COMPLETE ===
+# Desktop (1440px):
+#   H1 font size     : 56px | Body size: 17px (3.29x headline ratio)
+#   Hero height      : 640px (primary CTA visible above 900px fold: YES)
+#   Sections found   : 7 semantic sections
+#   Primary CTAs     : 4 across full page (1 above fold)
+# Mobile (390px):
+#   Horizontal scroll: 0px (CLEAN)
+#   H1 font size     : 36px
+# Wrote output/xray-spec.json + output/desktop-1440.png + output/mobile-390.png
+```
+
+Look at what those 8 lines immediately reveal that eye-balling a page misses: a 3.29x headline-to-body ratio (56px over 17px), primary CTA sitting cleanly inside the top 640px fold, exactly 7 disciplined sections, and zero horizontal overflow on a 390px phone.
+
+## Step 2: Run the 1-shot Teardown-to-Original-Spec prompt
+
+Now hand xray-spec.json to Claude Code using prompts/teardown-to-build-spec.txt so it translates the raw geometry into a 100% original build specification tailored to YOUR product, YOUR proof numbers, and YOUR brand palette:
+
+```
+PROMPT: Turn xray-spec.json into a 100% original build spec for MY product
+
+Read output/xray-spec.json (structural metrics ONLY).
+Now write build-spec.md for MY product:
+- My product: [NAME + 1-SENTENCE MECHANISM]
+- My real proof numbers: [e.g., 40ms runtime, 0 dependencies, 1,200 users]
+- My brand tokens: [canvas hex, ink hex, 1 primary accent, font family]
+- My target reader's #1 objection: [THE REAL DOUBT STOPPING SIGNUPS]
+
+Hard rules:
+1. Reuse ONLY structural pacing (section count, headline-to-body ratio, max words per card, CTA placement, mobile collapse rhythm).
+2. ZERO copied phrases, ZERO borrowed brand colors, ZERO fake testimonials.
+3. For every section, specify:
+   - Section job (Hook / Proof / Mechanism / Comparison / Pricing / FAQ / Final CTA)
+   - Strict word budget (e.g. Hero H1 <= 9 words, subhead <= 22 words, cards <= 18 words)
+   - Exact real visual element (live code block, interactive calculator, or real UI screenshot : never generic icon filler).
+4. Include a 4-question FAQ answering the exact buyer objections before the final CTA.
+```
+
+> Amateurs copy a landing page's paint job. Great builders copy the structural pacing and word budgets, then bring 100% original proof and brand identity.
+
+👉 Know a founder rewriting their homepage for the fourth time this month? Send them this 30-second Playwright X-ray kit.
+
+## Step 3: One-shot build, then X-ray YOUR OWN page
+
+This is the feedback loop that makes your conversion rate jump overnight:
+
+1. Build from build-spec.md: Tell Claude Code to implement the page following your exact word budgets and brand tokens.
+2. Run xray-page.mjs on your own local preview URL (http://127.0.0.1:3000): Compare your actual rendered numbers against your spec. Did your hero CTA slip below the 900px fold? Did your H1 shrink to 28px on desktop? Did a pricing card trigger 18px of sideways scroll on 390px mobile?
+3. Fix concrete numeric gaps before launching: Zero subjective arguing with Claude : just crisp numeric targets.
+
+## Where this approach falls short (honest limits)
+
+- Structure cannot rescue a confusing product offer: Putting a vague 'AI-powered synergy platform' inside Stripe's exact layout still converts at 0.2%. Nail the plain-English mechanism and real proof first.
+- Bot-protected sites may block headless Chromium: Some heavily firewalled enterprise sites serve a challenge page to headless Playwright. If a URL returns a challenge screen, simply open the page normally in Chrome, inspect computed H1/body sizes in DevTools (takes 60 seconds), and fill the same JSON schema by hand.
+- Respect copyright & trademarks strictly: Never reuse source SVG illustrations, proprietary photography, logos, or copy phrasing. Keep X-ray strictly at the geometry, word-count, and section-job layer.
+
+## If you only do one thing this week
+
+Run node scripts/xray-page.mjs on your OWN live homepage (or localhost preview) first. Nine times out of ten, you will spot a buried CTA, bloated 40-word feature cards, or subtle 390px mobile overflow inside thirty seconds : and fixing those three numbers beats spending another week debating button colors.
+
+👉 Which SaaS landing page or pricing page do you think has the cleanest layout on the internet right now? Drop the site name in the comments.
+
+👉 Next flagship drop: The Honest Free AI Certification & Portfolio Speed-Run Guide : Which 7 Free Certs Actually Impress Hiring Managers vs Which Are Pure Noise (+ 3 Weekend Portfolio Specs). Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. Restack this for every developer who stares at a blank HTML file wondering why their landing page feels 'off'.

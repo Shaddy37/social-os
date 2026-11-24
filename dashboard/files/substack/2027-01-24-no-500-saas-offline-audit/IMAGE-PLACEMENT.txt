@@ -1,0 +1,9 @@
+﻿images/cover.jpg
+Placement: very top of the body (also upload as the post cover / social preview image in Substack Settings)
+Caption: none
+Alt text: Risograph editorial illustration showing an offline vault laptop with a violet shield padlock reading a striped CSV sheet, a magnifying lens catching dripping $500, $99, and $49 coins over a cracked piggy bank, and a crossed-out cloud icon signaling 100% local privacy.
+
+images/diagram.png
+Placement: directly under the 'Pick your lane before you start' section
+Caption: Zero cloud bank logins: audit 12 months of charges offline, then replace bloated rental CRUD tools one by one.
+Alt text: Six-step offline SaaS audit and local clone workflow: download 12-month CSVs, run offline audit-csv.mjs, inspect redacted summary, apply the Clone-vs-Keep filter, ship a 30-minute local SQLite/JSON app, and cancel dead billing.

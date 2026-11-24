@@ -1,0 +1,9 @@
+﻿images/cover.jpg
+Placement: very top of the body (also upload as the post cover / social preview image in Substack Settings)
+Caption: none
+Alt text: Risograph editorial illustration showing messy scribbled sticky notes passing through a geometric prism into a crisp executive web dashboard with three KPI tiles, an upward chart, and a glowing violet-and-orange padlock.
+
+images/diagram.png
+Placement: directly under the 'Pick your lane before you start' section
+Caption: One job per page, 50% fewer words, real SHA-256 passcode gate, and free HTTPS hosting in under 3 minutes.
+Alt text: Six-step anti-slop executive reporting system: pick 1 of 7 page jobs, cut 50% of fluff into brief.json, compile single HTML via build-client-page.mjs, apply SHA-256 passcode gate, deploy free to Cloudflare Pages, and send link plus passcode.

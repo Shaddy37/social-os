@@ -1,0 +1,15 @@
+﻿images/cover.jpg
+Placement: Very top of the body. Also upload it as the post cover / social preview image in Substack settings.
+Caption: none
+Alt text: Risograph illustration of a browser window where a messy scribble turns into neat lines of text, an orange puzzle-piece extension icon in the toolbar, and a paper rocket flying to a small storefront.
+
+images/diagram.png
+Placement: Directly under the Subscribe line, before "Why a Chrome extension is the best first real product".
+Caption: The whole build in six steps. Every step has a file in the free kit.
+Alt text: Six-step build flow: write SPEC.md, hand it to Claude Code, run 152 checks, load it in Chrome, pack and pre-flight the zip, fill the Chrome Web Store form.
+
+images/screenshot.png
+Placement: At the end of "Part 3: What is inside the code", right after the popup features list.
+Caption: The real extension, captured by the test suite. This same image is the store screenshot.
+Alt text: The Page to Prompt popup open next to an API docs page, showing the clean Markdown preview, word and token count, Copy and Download buttons and recent clips.
+

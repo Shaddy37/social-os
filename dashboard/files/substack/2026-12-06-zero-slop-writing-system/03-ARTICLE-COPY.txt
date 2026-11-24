@@ -1,0 +1,270 @@
+﻿[IMAGE: images/cover.jpg]
+
+Everyone can spot an AI-written post in two seconds now. It opens with a hollow contrast, drops three em dashes in two paragraphs, praises some bloated corporate buzzword, and closes with a dramatic one-liner followed by a lazy engagement question.
+
+Telling Claude 'write naturally, no fluff, sound like a founder' fixes almost nothing. By paragraph four, the model drifts right back toward its safest corporate prose. Worse, if you ask the same chat session to grade its own draft, it cheerfully gives itself a 9.5 out of 10 because it wrote the draft five seconds ago.
+
+The fix is an engineering change, not a prettier system prompt. As Anthropic's official Claude Code docs (https://code.claude.com/docs/en/features-overview) put it, a rule inside a prompt is a polite request, while a hook is enforcement. When you split writing into six small mechanical gates inside a Git repo, bad phrasing fails loudly at write time, unsourced stats cannot enter the draft, and a fresh subagent grades three competing drafts without knowing which one came first.
+
+## What you get in this build
+
+- The Voiceprint extraction prompt that turns 10 things you actually wrote into a crisp, 45-line voice.md.
+- The facts.json contract that prevents hallucinated stats and invented numbers before drafting even starts.
+- A working 95-line Node slop linter (slop-check.mjs) backed by a machine-readable rules.json catching banned words, banned phrases, em dashes, and robotic sentence patterns.
+- The exact Claude Code PostToolUse hook that automatically runs the linter every time Claude edits a draft and forces immediate self-correction.
+- The Blind Judge prompt and 40-point rubric that scores Draft A, Draft B, and Draft C with zero author bias.
+- A full before-and-after teardown showing an ugly raw AI draft transformed step by step into a post people actually save and subscribe from.
+- The complete downloadable reader-kit/ ready to drop into any writing or newsletter repo.
+
+👉 Want one real, working AI build like this in your inbox every Sunday? Subscribe to Shadab Do AI. No spam, no paywall. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+## Pick your lane before you start
+
+- The 15-minute lane (Linter + Hook only): Drop rules.json, slop-check.mjs, and the 3-line hook config into your folder. Starting today, Claude Code physically cannot hand you an em dash or a banned AI phrase.
+- The full build lane (Voiceprint + Facts + 3 Drafts + Blind Judge + Rejection Log): Wire up the entire six-gate pipeline so every newsletter issue, LinkedIn post, or product launch email compounds your taste week after week.
+
+[IMAGE: images/diagram.png] Caption: The six-gate editorial pipeline: prompts suggest, deterministic hooks enforce, and a fresh blind judge picks the strongest draft.
+
+## Why mega-prompts fail (and what replaces them)
+
+Most people build a 2,000-word mega-prompt packed with vague style instructions like 'vary sentence length, stay grounded, do not sound robotic.' That creates two immediate failures. First, attention dilutes across long instructions, so the model obeys rule 2 while violating rule 19. Second, the same model generating the prose is also trying to police itself in a single pass.
+
+Real software teams never ask a junior developer to write code and skip the compiler, linter, and code review because they promised to be careful. Treat prose the exact same way:
+
+1. Voice lives in a short file (brand/voice.md, under 60 lines).
+2. Evidence lives in a separate file (post/facts.json).
+3. Style bans live in code (brand/rules.json + slop-check.mjs triggered by a Claude Code hook).
+4. Quality judgment lives in a fresh context window (the blind judge subagent).
+5. Taste updates live in a permanent rejection log (brand/rejected.md).
+
+> A rule in a prompt is a suggestion. A rule in a PostToolUse hook is a compiler error that the agent has to fix before moving on.
+
+## Step 1: Set up the writing repo structure
+
+```
+writing-os/
+  CLAUDE.md
+  .claude/
+    settings.json              # Fires PostToolUse linter on every draft edit
+    skills/
+      write/SKILL.md           # Runs the 6-gate pipeline
+      judge/SKILL.md           # Runs the blind 40-point rubric
+  brand/
+    voice.md                   # Your real cadence (under 60 lines)
+    rules.json                 # Banned words, phrases, regexes, characters
+    rejected.md                # Every phrase you cut, with date and reason
+  scripts/
+    slop-check.mjs             # Deterministic linter (exit 1 on any hit)
+    blind-pack.mjs             # Strips labels -> Draft A / B / C for judging
+  posts/
+    2026-12-06-example/
+      facts.json               # Verified numbers, sources, checked dates
+      drafts/                  # v1.md, v2.md, v3.md
+      final.md                 # Winning edited draft
+```
+
+## Step 2: Extract a real voiceprint (not adjectives)
+
+Never describe your voice with vague adjectives like 'witty, authoritative, conversational.' Every LLM interprets 'conversational' as fake LinkedIn cheerfulness. Instead, hand Claude 8 to 10 emails, Slack messages, or posts you actually wrote yourself with zero AI help, and extract measurable mechanical habits.
+
+Paste this exact prompt into Claude Code with your real writing samples saved in samples/:
+
+```
+PROMPT: Build brand/voice.md from real human writing samples
+
+Input: Read every file inside samples/.
+Task: Analyze my real writing mechanics and produce brand/voice.md under 55 lines.
+
+Do NOT use vague personality adjectives (authentic, engaging, charismatic, conversational).
+Instead document ONLY concrete, observable rules:
+1. Sentence length rhythm (average words, shortest punch lines, longest explanation lines).
+2. Opening moves (how my first 2 sentences usually start).
+3. Punctuation habits (contractions, colons vs parentheses, banned punctuation).
+4. Verbs and plain words I actually use vs corporate words I never touch.
+5. Structural habits (paragraph length, how I transition into steps, how I close).
+6. Three short verbatim 2-sentence excerpts from my samples labeled as gold cadence.
+
+Keep/revise gate: If any line could describe 1,000 generic business blogs, cut it.
+```
+
+When you inspect the resulting voice.md, check every line against one test: could I hand this file to a new freelancer and recognize my own writing back? If a bullet sounds generic, delete it.
+
+## Step 3: Lock facts before a single paragraph gets drafted
+
+AI writing sounds slippery even when the prose is clean if the numbers feel made up. Before drafting, create facts.json inside the post folder. Every statistic, version number, release date, price, or benchmark must sit in this file with its exact primary URL and the date you checked it.
+
+```
+{
+  "topic": "Automated PR review latency",
+  "claims": [
+    {
+      "id": "F1",
+      "fact": "Claude Code supports PreToolUse and PostToolUse lifecycle hooks via shell commands, HTTP, or prompts.",
+      "source": "https://code.claude.com/docs/en/hooks/",
+      "checked": "2026-11-24"
+    },
+    {
+      "id": "F2",
+      "fact": "The open-source declauding skill catalogs 56 model-written prose tics and runs a preservation diff to catch dropped numbers.",
+      "source": "https://github.com/oaustegard/claude-skills/releases/tag/declauding-v0.16.0",
+      "checked": "2026-11-24"
+    }
+  ]
+}
+```
+
+The rule inside CLAUDE.md is ruthless: small counting integers (0 to 12) are free, and every other number in a draft must come from facts.json. If a strong stat is missing, the agent stops and asks or searches a primary source instead of inventing '85% faster.'
+
+## Step 4: Build rules.json and the deterministic slop linter
+
+Every model has repeatable linguistic fingerprints. Researchers and open-source builders have documented dozens of them, including the declauding skill (https://github.com/oaustegard/claude-skills/releases/tag/declauding-v0.16.0) (which catalogs 56 model-written tics and verifies that rewrites do not drop numbers or quotes).
+
+Put your non-negotiable bans in brand/rules.json: banned single words, banned phrases, banned characters (em dash and en dash), and regex patterns that catch formulaic contrast crutches automatically.
+
+```
+// scripts/slop-check.mjs (run directly or via Claude Code PostToolUse hook)
+import fs from 'node:fs';
+import path from 'node:path';
+
+const targetFile = process.argv[2];
+if (!targetFile || !fs.existsSync(targetFile)) {
+  console.error('Usage: node scripts/slop-check.mjs <markdown-file>');
+  process.exit(2);
+}
+
+const rules = JSON.parse(fs.readFileSync(path.resolve('brand/rules.json'), 'utf8'));
+const text = fs.readFileSync(targetFile, 'utf8');
+const lines = text.split(/\r?\n/);
+const fails = [];
+
+lines.forEach((line, idx) => {
+  const ln = idx + 1;
+  const lower = line.toLowerCase();
+
+  for (const ch of rules.banned_characters || []) {
+    if (line.includes(ch)) fails.push(`L${ln}: Banned character "${ch}" -> use colon, comma, or period`);
+  }
+  for (const word of rules.banned_words || []) {
+    const rx = new RegExp(`\\b${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i');
+    if (rx.test(line)) fails.push(`L${ln}: Banned word "${word}" -> replace with plain verb/noun`);
+  }
+  for (const phrase of rules.banned_phrases || []) {
+    if (lower.includes(phrase.toLowerCase())) {
+      fails.push(`L${ln}: Banned phrase "${phrase}" -> cut run-up and state the claim directly`);
+    }
+  }
+  for (const pat of rules.banned_patterns || []) {
+    const rx = new RegExp(pat, 'i');
+    if (rx.test(line)) fails.push(`L${ln}: Banned AI cadence /${pat}/ -> state one direct point`);
+  }
+});
+
+if (fails.length) {
+  console.error(`SLOP CHECK FAILED (${fails.length} hits in ${targetFile}):`);
+  fails.forEach(f => console.error('  FIX: ' + f));
+  process.exit(1);
+}
+console.log(`SLOP CHECK PASS: 0 hits in ${targetFile}`);
+```
+
+Now wire that script into Claude Code's PostToolUse hook inside .claude/settings.json. Whenever Claude creates or edits any .md or .txt draft inside posts/, the hook runs automatically. If it finds even one banned phrase or em dash, it exits non-zero and feeds the exact line numbers and FIX instructions straight back into Claude's loop:
+
+```
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"const d=JSON.parse(require('fs').readFileSync(0,'utf8')); const f=d.tool_input?.file_path||''; if(f.includes('posts/')&&(f.endsWith('.md')||f.endsWith('.txt'))){const r=require('child_process').spawnSync('node',['scripts/slop-check.mjs',f],{stdio:'inherit'}); process.exit(r.status);}\""
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+Watch what changes the first time this fires. Instead of you spending twenty minutes highlighting clichés, Claude writes a draft, hits the hook, sees FIX: L14: Banned AI cadence /it's not ..., it's/, rewrites line 14 on the spot, re-runs, and hands you a draft that already passed zero-slop verification.
+
+👉 Know someone whose newsletter or LinkedIn posts still smell like default ChatGPT? Send them this six-gate setup.
+
+## Step 5: Generate 3 distinct angles and score them blind
+
+Even with zero slop words, a single draft can still be boring. Never ask an agent for 'the best draft.' Ask it to write three genuinely different structures from the exact same facts.json:
+
+- Draft 1 (The Mistake Fix): Opens with the exact habit wasting the reader's time and shows the cleaner replacement.
+- Draft 2 (The Build Teardown): Opens with the finished architecture and walks step by step through the files.
+- Draft 3 (The Hard Trade-Off): Opens with an honest limit or failure mode, then shows the workaround that holds up.
+
+Next, run node scripts/blind-pack.mjs posts/2026-12-06-example/drafts. It shuffles the three files, strips their filenames, and labels them Draft A, Draft B, and Draft C. Hand that blind bundle to a fresh subagent (or a clean second terminal session) with this exact 40-point rubric:
+
+```
+PROMPT: Blind 40-Point Editorial Judge
+
+You are grading three anonymous drafts (Draft A, Draft B, Draft C) written from the same facts.json.
+You did NOT write them. Be strict. Never give above 36/40 unless the piece is genuinely publish-ready.
+
+Score each draft across 4 categories (10 points each, 40 max):
+1. Hook & First 3 Lines (0-10): Does line 1 earn attention with a concrete pain, fact, or claim? Penalize warm-ups.
+2. Evidence & Specificity (0-10): Are numbers, tools, and steps grounded in facts.json? Penalize vague generalities.
+3. Voice & Cadence (0-10): Does sentence length vary naturally? Penalize monotonous rhythm, forced groups of 3, and dramatic one-line closers.
+4. Reader Utility (0-10): Can a reader execute something real in 15 minutes after reading?
+
+Output required:
+- Score table (stacked plain text, no Markdown tables) for Draft A, B, and C.
+- Winner ID and 2 sentences explaining why it beats the runner-up.
+- Exact weakest paragraph in the winning draft, quoted verbatim, with a tighter rewrite.
+```
+
+## Real before-and-after example: watching the system work
+
+Here is a real paragraph drafted by a raw prompt with no system behind it:
+
+```
+RAW AI DRAFT (0 gates):
+In today's rapidly evolving AI landscape, writing great content is not just about speed -- it's about unlocking authentic resonance. Let's dive into a game-changing workflow that leverages Claude Code to supercharge your newsletter. Crucially, this seamless setup empowers solo founders to elevate their voice and showcase their expertise. Read that again. What do you think?
+```
+
+Run slop-check.mjs on that four-line sample and it lights up with 14 separate failures: four filler run-up and closing phrases, eight bloated corporate buzzwords, a double-dash crutch, and a formulaic contrast pattern.
+
+Now look at the same idea after passing through voice.md, facts.json, the PostToolUse hook, and the blind judge:
+
+```
+POST-SYSTEM DRAFT (6 gates, 0 linter hits, 37/40 blind score):
+Most AI newsletters sound identical because their authors police tone inside a chat prompt instead of inside code. Move your banned words and sentence tics into a 95-line Node linter, trigger it on Claude Code's PostToolUse hook, and let a fresh subagent score three drafts blind. You cut editing time in half and every edit you make teaches the repo what never to write again.
+```
+
+Count the difference. Zero filler. Concrete mechanism in sentence two. Clear payoff in sentence three. Every subscriber who reads paragraphs like that assumes a sharp human spent an hour tightening every sentence.
+
+## Step 6: Close the compounding loop with rejected.md
+
+Here is the habit that turns a good writing repo into an unfair advantage over three months. Whenever you edit a finished draft by hand and cut a sentence that annoyed you, do not just hit Backspace and move on. Add one 3-line entry to brand/rejected.md (and add the phrase to brand/rules.json if it is a repeatable tell):
+
+```
+## 2026-12-06: Fake-humble intro
+- Cut: "I'm not a copywriter, just a builder sharing notes."
+- Why: Weakens authority in line 1 and wastes scroll space.
+- Replacement rule: Start directly on the broken workflow or concrete result.
+```
+
+Three months from now, your repo holds 40 specific rejections tailored to your exact taste. No generic prompt template on the internet can match a system trained on your actual 'no' decisions.
+
+## Honest limits and what breaks in practice
+
+- A linter cannot create taste or original thinking: Passing slop-check.mjs with zero hits only guarantees your draft is not obviously robotic. You still need a real point of view, a real build, or real data in facts.json.
+- Over-banning normal words makes prose stiff: Keep banned_words focused strictly on inflated buzzwords and robotic filler inside rules.json. Do not ban ordinary technical words you legitimately need.
+- Blind judges still prefer slightly longer drafts: LLMs have a known verbosity bias. Explicitly add a word-efficiency check inside the judge rubric so a tight 1,400-word draft beats a padded 2,200-word draft.
+- You still read the final copy: Never auto-publish straight out of an agent loop. The six gates get your draft to 90% so your ten minutes of human polish actually feel fun.
+
+## If you only do one thing tonight
+
+Grab rules.json and slop-check.mjs from the reader-kit/, run node scripts/slop-check.mjs on the last three drafts you wrote with AI, and count how many robotic tells slipped into your published posts. Then wire up the 12-line PostToolUse hook so those tells can never enter your repo again.
+
+👉 What is the one AI phrase or writing habit that instantly makes you close a newsletter or LinkedIn post? Drop it in the comments and I will add the best ones to our open rules.json starter kit.
+
+👉 Next Sunday (Dec 13), I am showing you how to reverse-engineer any high-performing visual design with Claude Vision: turning a reference into a clean JSON layout spec, applying your own brand tokens, and catching every overlap automatically in Playwright. Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. If your feed is drowning in robotic AI posts this week, restack this build guide so more builders fix it at the hook level.

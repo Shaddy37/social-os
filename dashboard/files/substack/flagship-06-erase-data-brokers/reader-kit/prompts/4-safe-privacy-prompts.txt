@@ -1,0 +1,16 @@
+# 4 Safe Privacy-Audit Prompts (NEVER Paste SSN, DOB, or Account Numbers)
+
+## Prompt 1: Public Footprint Discovery
+Search the public web for people-search and data-broker listings matching ONLY this public info:
+Name: "[YOUR FULL NAME]"
+City/State: "[CITY, STATE]"
+List each matching site, what snippet appears publicly, and its official opt-out URL. Never guess URLs.
+
+## Prompt 2: Umbrella Consolidation
+Group every data broker found above by parent umbrella company (e.g., PeopleConnect covers Intelius, TruthFinder, Instant Checkmate, US Search via suppression.peopleconnect.us) so I submit the minimum number of forms.
+
+## Prompt 3: Statutory Deletion Email (CCPA / GDPR)
+Write a concise 120-word data deletion and Do-Not-Sell request citing applicable state privacy laws / GDPR Article 17, with placeholders [BROKER NAME], [LISTING URL], [MY NAME], [MY ALIAS EMAIL], requesting written confirmation within 30 days.
+
+## Prompt 4: 90-Day Re-Check Plan
+Build a crisp 10-minute quarterly checklist for re-checking my top 10 people-search brokers so re-ingested public records get caught early.

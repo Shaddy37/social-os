@@ -1,0 +1,9 @@
+﻿images/cover.jpg
+Placement: very top of the body (also upload as the post cover / social preview image in Substack Settings)
+Caption: none
+Alt text: Risograph editorial illustration on warm off-white cotton paper showing a finished colorful browser landing page sliding through a glowing orange X-ray scanner roller and emerging as a crisp wireframe blueprint with proportional measurement arrows, pricing columns, and bold violet curly braces.
+
+images/diagram.png
+Placement: directly under the 'Pick your lane before you start' section
+Caption: Measure the exact geometry, typography scale, and section order that make top pages convert, then rebuild 100% in your own words and brand.
+Alt text: Six-step Landing Page X-Ray workflow: choose 2 proven references outside your niche, run Playwright xray-page.mjs on 1440px and 390px, decode section copy skeleton, swap 100% original brand and proof, one-shot build in Claude Code, and re-run X-ray on your own build.

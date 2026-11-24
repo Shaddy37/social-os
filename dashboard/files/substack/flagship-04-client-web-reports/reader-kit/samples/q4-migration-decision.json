@@ -1,0 +1,31 @@
+{
+  "job": "DECIDE",
+  "client": "Dana Park, VP Engineering",
+  "date": "2026-12-15",
+  "title": "Q4 Database Migration: Move Read Traffic to Edge Replicas",
+  "ask": "Approve Option B (2-week phased cutover) by Thursday 5 PM so we cut p95 API latency from 420ms to 85ms before holiday traffic.",
+  "kpis": [
+    { "label": "Current p95 Latency", "value": "420 ms", "delta": "Target: < 90 ms" },
+    { "label": "Estimated Migration Time", "value": "10 days", "delta": "Zero downtime" },
+    { "label": "Monthly Infra Delta", "value": "-$340/mo", "delta": "Saves $4,080/yr" }
+  ],
+  "sections": [
+    {
+      "heading": "Two Concrete Options",
+      "items": [
+        "Option A (Do nothing): Keep single-region Postgres; holiday traffic spikes push checkout latency above 700ms.",
+        "Option B (Recommended): Deploy 2 read replicas + connection pooling over 10 days with automatic rollback flag.",
+        "Zero schema rewrites required; all write transactions stay on primary instance."
+      ]
+    },
+    {
+      "heading": "Risks & Built-In Safeguards",
+      "items": [
+        "Replication lag > 150ms automatically falls back to primary reads via feature flag.",
+        "Shadow traffic runs for 72 hours on staging data before routing 10% of live reads.",
+        "Full load-test report delivered Tuesday before final 100% switch."
+      ]
+    }
+  ],
+  "nextStep": "Reply 'Approved Option B' on Slack by Thursday 5 PM and we kick off shadow traffic Monday morning."
+}

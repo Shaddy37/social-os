@@ -184,3 +184,4 @@ rv87 · 2026-11-23 · reels 83-98 finished on the board
 141 · 2026-11-24 · IG redo week 7 (2027-01-05 to 2027-01-12): 16 singles + 8 carousels, Pascio real-object style. IG redo complete Nov 24 to Jan 12
 142 · 2026-11-24 · Instagram pause lifted by Shadab; @rammonfrost pulled (Apify) + sheets to ClickUp
 143 · 2026-11-24 · Ramon Frost style: 16 singles + 4 carousels as extra IG posts, Nov 25 to Dec 14
+144 · 2026-11-24 · 20 Substack issues on the board (Nov 29 to Feb 14), full kits in dashboard/files/substack/

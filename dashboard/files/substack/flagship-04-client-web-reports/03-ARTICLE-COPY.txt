@@ -1,0 +1,97 @@
+﻿[IMAGE: images/cover.jpg]
+
+Tobi Lutke (Shopify's CEO) gave the ugliest workplace habit of 2026 a perfect name: slop grenades.
+
+You know what one looks like. Someone dumps 40 minutes of messy call notes into an AI chat, clicks copy without cutting a single sentence, exports a 6-page Google Doc or PDF full of poetic section titles and 12 bloated summary boxes, and drops it into Slack at 4:45 PM.
+
+The client or boss opens it, sees a wall of text with zero clue what decision they need to make, closes the tab, and ghosts the thread for four days.
+
+When I consult or ship for clients, I stopped emailing bloated docs and static PDFs altogether. Instead, I turn raw notes into a focused, password-protected single-file web page hosted free on Cloudflare Pages or Vercel. The client clicks one HTTPS link, enters a short 4-word passcode, sees the exact decision or KPI numbers in 10 seconds on their phone, and replies 'Approved' before lunch.
+
+## Two things before we start
+
+- Test the live passcode generator right now: Unzip reader-kit/ and run node scripts/build-client-page.mjs samples/q4-migration-decision.json --passcode=client2026. Open dist/index.html in Chrome, enter client2026, and see the finished executive page open live.
+- Send this to every consultant, agency owner, or PM on your team: Replacing messy weekly PDFs with crisp passcode-locked web pages immediately makes a solo builder feel like a boutique $20K/month studio.
+
+👉 Every week I drop one concrete AI builder playbook with live-tested code and templates. Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+[IMAGE: images/diagram.png] Caption: One job per page, 50% fewer words, real SHA-256 passcode gate, and free HTTPS hosting in under 3 minutes.
+
+## Rule #1: Every page gets ONE job (pick from these 7)
+
+Bad AI pages fail because they try to do five jobs on the same screen: recap history, brag about effort, pitch an idea, dump raw metrics, and bury the actual question at the bottom. Before touching any HTML, lock your report into exactly ONE of these 7 executive page jobs:
+
+1. 1. Decide (Memo / Brief): The exact yes/no ask sits in the top 200 pixels, followed by 3 trade-off rows and 1 recommended path.
+2. 2. Catch Up (Weekly / Monthly Update): Exactly 3 or 4 bold KPI tiles on top, 3 shipped wins, and 1 concrete blocker.
+3. 3. Keep Checking (Live Tracker / Dashboard): Status pills + milestone progress bars + next due dates.
+4. 4. Learn (Onboarding / Process Guide): One numbered action step per card with copyable commands.
+5. 5. Say Yes (Proposal / Pitch): Scope, exact timeline, real deliverables, and clean 2-option pricing.
+6. 6. Use It (Interactive Calculator / Planner): Fits cleanly inside one viewport with live sliders or inputs.
+7. 7. Keep It (One-Page Cheat Sheet): Grouped scannable reference cards designed to stay pinned in a bookmark bar.
+
+> Design for an executive is not making a page pretty. It is making the right decision obvious in ten seconds on a phone screen.
+
+## Rule #2: Cut 50% of the words before compiling
+
+Feed your messy call notes, Slack threads, or bullet points into Claude with this exact compression prompt so it outputs clean structured JSON ready for our page builder:
+
+```
+PROMPT: Compress raw notes into an anti-slop executive brief.json
+
+Read the raw notes below for [CLIENT / READER NAME & ROLE, e.g., Dana, CFO].
+Page job: [PICK ONE: decide | weekly | tracker | guide | pitch | tool | cheatsheet].
+
+Hard anti-slop rules:
+1. Delete 50% of the words. Zero poetic titles, zero "executive overview" throat-clearing, zero decorative emojis.
+2. Put the exact 1-sentence ASK or HEADLINE CONCLUSION at the top (`ask`).
+3. Include AT MOST 3 or 4 concrete KPI numbers (`kpis`: label, value, delta). Never invent numbers not present in my notes.
+4. Group remaining details into at most 3 tight sections (`sections`), max 3 crisp bullet items per section (<= 18 words per bullet).
+5. End with 1 unmistakable next action (`nextStep`).
+
+Output valid JSON matching samples/q4-migration-decision.json.
+```
+
+👉 Know a colleague who keeps sending 6-page AI 'slop grenades' in Slack? Forward them these 7 page jobs.
+
+## Rule #3: Compile + lock with a SHA-256 passcode gate in 1 command
+
+You do NOT want client roadmaps, pricing proposals, or internal weekly updates sitting wide open on a guessable URL. The included scripts/build-client-page.mjs compiles your JSON into one clean, mobile-responsive dist/index.html AND wraps the report body in a clean client-side passcode screen:
+
+```
+# 1. Compile your JSON brief into a passcode-gated single HTML page
+node scripts/build-client-page.mjs samples/q4-migration-decision.json --passcode=client2026
+
+# Output:
+# Built protected executive page -> dist/index.html (7.8 KB)
+# Page job  : DECIDE
+# Passcode  : hashed with SHA-256 (never stored as plaintext!) + XOR-obfuscated payload
+# Deploy    : npx wrangler pages deploy dist --project-name=client-briefs
+```
+
+Notice how clean the workflow is: zero React bundle, zero database, zero auth server to babysit. Drop dist/ straight onto Cloudflare Pages (https://pages.cloudflare.com/) (free unlimited static requests) or Vercel in 20 seconds, then send your client two crisp lines:
+
+```
+Subject: Decision needed by Thu: Q4 API migration (2-min brief)
+
+Hey Dana : put the full cost, timeline, and recommended option on one short page here:
+Link: https://client-briefs.pages.dev/q4-migration
+Passcode: client2026
+
+Let me know if Option B works and we start Monday.
+```
+
+## Honest security & engineering boundaries (read this before using on secrets)
+
+- Know what a static passcode gate protects (and what it does NOT): Our single-file SHA-256 + cipher gate keeps search crawlers, accidental link shares, and casual snooping completely out, and never puts your passcode string in plaintext JS. However, for regulated healthcare (HIPAA), raw banking records, or high-security legal contracts, use real server-side authentication (Cloudflare Access Zero Trust, which is free for up to 50 users) instead of a client-side gate.
+- One page = one link lifecycle: When a proposal closes or a sprint finishes, delete the temporary static deployment or rotate the passcode so old pricing does not linger forever.
+- Always preview on a 390px phone screen: Half of busy founders and executives read your link while walking between meetings. Our compiled template stacks all KPI tiles cleanly at 390px out of the box.
+
+## If you only do one thing before your next client update
+
+Take your next weekly update, client proposal, or internal memo, run it through the 50%-cut prompt into brief.json, compile it with build-client-page.mjs --passcode=..., and send a crisp private link instead of a sprawling Google Doc. Watch how fast the reply comes back.
+
+👉 Which of the 7 page jobs do you send most often (Decision memo, Weekly update, Proposal, or Tracker)? Drop it in the comments and I will share extra layout variants for the top pick.
+
+👉 Next flagship drop: The 2026 Claude + Excel Playbook for People Who Hate Spreadsheets (10 formula-driven business model prompts + live Python validator + a working SaaS Unit Economics .xlsx). Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. Restack this for every consultant, PM, and founder tired of sending (or reading) 6-page AI slop grenades.

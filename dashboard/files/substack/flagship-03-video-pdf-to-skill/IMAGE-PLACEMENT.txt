@@ -1,0 +1,9 @@
+﻿images/cover.jpg
+Placement: very top of the body (also upload as the post cover / social preview image in Substack Settings)
+Caption: none
+Alt text: Risograph editorial illustration showing a video player window, podcast microphone waveform, and towering 50-page paper stack feeding into an orange press that stamps out a gleaming SKILL.md chip card.
+
+images/diagram.png
+Placement: directly under the 'Pick your lane before you start' section
+Caption: Distill a 90-minute talk or 50-page technical manual once into a compact SKILL.md that loads automatically only when needed.
+Alt text: Six-step Knowledge-to-Skill pipeline: grab raw transcript or PDF text, run doc-to-skill.mjs cleaner, run XML skill compiler prompt, add 1-line YAML trigger frontmatter, stress-test on 1 real task, and commit once for every agent.

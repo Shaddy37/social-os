@@ -1,0 +1,131 @@
+﻿[IMAGE: images/cover.jpg]
+
+It is 11:40 AM.
+
+You are halfway through a real feature. Your tests are finally turning green. You hit Enter one more time, and the terminal prints the four words every Claude Code user dreads: you hit your 5-hour usage limit.
+
+Most people assume the fix is paying twice as much for the next tier. Or switching to a weaker model and spending two hours fixing bugs it introduced.
+
+Wrong diagnosis.
+
+When I actually audited my own Claude Code sessions across my repos, I realized I was not running out of intelligence. I was paying rent on dead context. Every time you press Enter in a bloated session, Claude re-reads your entire conversation history, your CLAUDE.md, every active MCP tool schema, and that 1,200-line log dump from forty minutes ago. As Anthropic's own cost guide (https://code.claude.com/docs/en/costs) puts it plainly: token costs scale directly with context size.
+
+I build full-stack products every day by directing coding agents (Claude Code, Codex, OpenCode). Once I plugged six quiet context leaks, my sessions stopped dying at lunch and my edits actually got sharper, because a focused context window hallucinates far less than a 180K-token landfill.
+
+## What you get in this guide
+
+- The 14 builder rules that cut wasted token burn without switching away from top models when they matter.
+- A runnable repo scanner (scripts/token-audit.mjs) that measures your exact startup tax across CLAUDE.md, AGENTS.md, .mcp.json, and .claude/skills/ in one second.
+- Copy-paste # Compact instructions you drop into CLAUDE.md so /compact preserves file paths, diffs, and test failures instead of vague prose.
+- A clean model + subagent routing cheat sheet showing when to burn Opus, when Sonnet wins, and when plain bash beats both.
+- The complete downloadable reader-kit/ ready to run on any codebase today.
+
+👉 Every Sunday I break down real AI engineering systems, scripts, and builder playbooks with zero fluff. Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+## Two minutes before we start
+
+- Run the audit first: Unzip reader-kit/ inside your main repo and run node scripts/token-audit.mjs .. Seeing your exact per-turn startup tax in black and white makes every rule below click instantly.
+- Check your live meter: Inside Claude Code, type /usage right now to see where your current session stands before changing a single file.
+
+[IMAGE: images/diagram.png] Caption: Six habits that double your Claude Code runway without lowering output quality.
+
+## Leak 1: Your always-on prefix is quietly taxing every turn
+
+Think about how prompt caching and context windows actually work. Everything loaded at session start (your root CLAUDE.md, nested rules, and every MCP tool schema) rides along on turn 1, turn 2, turn 15, and turn 60.
+
+Even with prompt caching reducing cached-read cost, two habits blow up your bill fast: stuffing 600 lines of old docs into CLAUDE.md, and mutating instructions mid-session (which invalidates the cache prefix (https://code.claude.com/docs/en/prompt-caching)).
+
+Here is the rule I enforce on every repo I touch:
+
+1. Rule 1: Cap root CLAUDE.md at 120 lines. Put stack, build/test commands, folder map, and hard bans there. Nothing else.
+2. Rule 2: Move specialty playbooks into on-demand skills. Deployment guides, SEO checklists, and design specs belong in .claude/skills/<name>/SKILL.md with a 1-sentence description so Claude loads them ONLY when that job runs.
+3. Rule 3: Shorten every skill description. Anthropic's plugin measurement docs (https://code.claude.com/docs/en/plugins/measure) confirm that every installed skill's name and description stay loaded up front. One crisp line beats a 12-line paragraph.
+
+## Leak 2: The silent MCP server tax
+
+MCP servers feel like magic on day one. So developers hook up GitHub, Linear, Slack, Postgres, Notion, Playwright, Figma, and three browser servers into one global config.
+
+Here is the ugly math nobody tells you: a single sprawling MCP server with 40 tools can inject 8,000 to 15,000 tokens of JSON schema into your system prompt before you type 'hello'. Connect five of them and you are burning 40,000+ tokens of schema overhead on a two-line CSS fix.
+
+1. Rule 4: Keep at most 2 active MCP servers per project. Put project-specific MCPs in the repo's local .mcp.json, never globally.
+2. Rule 5: Prefer CLI tools over MCPs whenever a clean CLI exists. Claude Code already knows gh, git, psql, wrangler, and curl. Calling gh pr view 42 costs ~15 tokens of prompt; loading a 46-tool GitHub MCP costs thousands.
+3. Rule 6: Run token-audit.mjs every time you add a plugin. If your startup footprint crosses 6,000 estimated tokens, prune before you ship.
+
+> Every extra MCP server you leave plugged in is a permanent tax on every single question you ask for the rest of the month.
+
+## Leak 3: Treating one terminal tab like an infinite chat
+
+This is the #1 way smart developers burn half their quota. You fix a login bug. Then in the same thread you refactor a billing webhook. Then you ask Claude to write a README. On turn 38, Claude is still dragging the login bug's stack traces and the billing webhook diffs along for a Markdown edit.
+
+Anthropic's Claude Code best practices (https://code.claude.com/docs/en/best-practices) hammer this exact point: a session that collects three unrelated tasks re-reads all three on every turn of the fourth.
+
+1. Rule 7: /rename then /clear between unrelated tasks. Switching from Bug A to Feature B? Name the thread in case you need /resume later, then wipe the slate with /clear. Zero cost, instant speed boost.
+2. Rule 8: Use /rewind when you hit a dead end. If Claude went three turns down a broken approach, do not argue with it for five more turns. Rewind back to the clean checkpoint and steer from there.
+3. Rule 9: Never run blind /compact. Always pass focus instructions: /compact Focus on modified files, failing test output, and next 2 steps. Better yet, hardcode your compact rules inside CLAUDE.md:
+
+```
+# Add this exact block to the bottom of your root CLAUDE.md:
+
+## Compact instructions
+When compacting this session, ALWAYS preserve:
+1. Exact file paths edited and why.
+2. Current failing test commands and exact error lines.
+3. Active architectural decisions and explicit user constraints.
+Drop raw command logs, exploration dead ends, and old file reads.
+```
+
+👉 Know a developer who hits Claude's 5-hour limit before 1 PM every day? Forward them these 14 rules.
+
+## Leak 4: Dumping massive files and logs into your main thread
+
+Paste a 1,500-line test failure log or ask Claude to read 25 files in your main session, and that giant payload stays glued to your conversation until you compact or clear.
+
+1. Rule 10: Isolate heavy reads in subagents. Tell Claude: 'Spawn a read-only subagent to scan src/auth/ and report back the 5 lines causing token refresh failure.' The subagent absorbs the 35K-token search in its own throwaway context and hands your main thread a clean 12-line answer.
+2. Rule 11: Filter command output before Claude sees it. Teach Claude in CLAUDE.md to pipe verbose commands through | tail -n 60 or run targeted single-file tests (vitest run auth.test.ts) instead of dumping a 2,000-line full suite log every edit.
+3. Rule 12: Turn on Code Mode or batch scripts for repetitive edits. Renaming a symbol across 40 files via 40 individual file-edit turns burns massive round-trip context. One short Node/Python script or batch tool call finishes the job in a single turn.
+
+## Leak 5: Using a Ferrari engine to drive to the mailbox
+
+I love Opus for gnarly architecture, subtle concurrency bugs, and hard visual/editorial judgment. Using Opus to rename variables, write boilerplate migration SQL, or reformat a JSON file is just setting usage quota on fire.
+
+1. Rule 13: Switch models deliberately with /model. Plan the architecture and edge cases in Opus (or Plan Mode). Switch to Sonnet for routine implementation, test writing, and refactors. Remember that subagents inherit your session model unless configured otherwise.
+2. Rule 14: Never ask an LLM to do a deterministic script's job. Counting words, checking JSON schema, resizing images, validating links, or formatting CSVs should ALWAYS be a 20-line Node or Python script that costs zero tokens forever.
+
+## Run this 50-line repo token auditor right now
+
+Inside the downloadable reader-kit/ is scripts/token-audit.mjs. It scans any repository offline in under 100 milliseconds, estimates the startup tokens injected by your Markdown rules, skills, and MCP configs, and flags the exact files bloating your sessions:
+
+```
+$ node scripts/token-audit.mjs /path/to/your-repo
+
+=== CLAUDE CODE STARTUP TAX AUDIT ===
+Root instruction files:
+  CLAUDE.md            :  94 lines (~820 tokens)   [OK]
+  AGENTS.md            : 410 lines (~3,950 tokens) [WARN: trim under 150 lines]
+
+MCP servers (.mcp.json):
+  Found 5 servers -> estimated schema tax: ~12,500 tokens [HIGH]
+  TIP: Keep <= 2 active MCPs per repo; use CLI tools (gh, git, psql) instead.
+
+Skills (.claude/skills/):
+  4 skills found -> frontmatter overhead: ~240 tokens [OK]
+
+TOTAL ESTIMATED PER-TURN FIXED TAX: ~17,510 tokens
+QUICK WIN: Trimming AGENTS.md + disabling 3 idle MCPs cuts startup drag by ~65%.
+```
+
+## Honest limits (where NOT to pinch tokens)
+
+- Do not starve the model of real specs: Cutting 300 lines of fluff saves tokens; cutting the actual acceptance criteria or failing test output makes Claude guess wrong and burn 4x more tokens fixing its own mistake.
+- Do not use a weak model on a tricky bug: One clean Opus turn that nails a race condition on try #1 costs way less than eight frustrated Sonnet loops.
+- Token estimates are directional, not billing receipts: Our local script uses a ~4 chars/token heuristic plus standard MCP schema averages; use Claude Code's built-in /usage command for exact Anthropic meter numbers.
+
+## If you only do one thing in the next 5 minutes
+
+Run node scripts/token-audit.mjs . on your busiest repo, cut every unused server out of .mcp.json, paste the ## Compact instructions block at the bottom of CLAUDE.md, and make /clear muscle memory the second you finish a ticket. You will feel the difference by tomorrow afternoon.
+
+👉 What is the worst token-burning habit you caught yourself doing in Claude Code or Codex? Drop it in the comments so everyone else can avoid it.
+
+👉 Next Sunday (Jan 17): Files > Prompts. Why your 500-word prompt library is dead, and the 4 tiny Markdown files that make Claude Code, Codex, and OpenCode actually know how you build. Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. If someone on your team complains every day about hitting their 5-hour Claude limit before lunch, restack or forward them this issue.

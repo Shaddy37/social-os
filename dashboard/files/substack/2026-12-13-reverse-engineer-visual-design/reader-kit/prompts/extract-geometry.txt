@@ -1,0 +1,11 @@
+Inspect the attached reference graphic and output a pure spatial geometry spec to specs/<layout-name>.json.
+
+Extract ONLY structural math:
+1. Canvas aspect ratio and target px dimensions.
+2. Outer safe margins and vertical gaps.
+3. Zone breakdown (header, main modules, footer) with height budgets.
+4. Module count, columns, alignment, and strict character limits per slot.
+
+STRICT EXCLUSIONS:
+- Extract ZERO colors, ZERO fonts, ZERO copy, ZERO brand names, ZERO background textures.
+- Replace all text areas with abstract slot names and max character limits.

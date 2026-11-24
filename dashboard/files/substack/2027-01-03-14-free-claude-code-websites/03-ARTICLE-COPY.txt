@@ -1,0 +1,151 @@
+﻿[IMAGE: images/cover.jpg]
+
+You can tell in half a second when someone opened Claude Code in an empty folder and typed 'make me a modern SaaS landing page.' Out comes the exact same purple gradient hero, generic Inter card grid, blurry placeholder icons, stiff CSS fade-ins, and a couple of hallucinated API methods from 2024.
+
+The gap between an average vibe-coded app and a studio-grade product built by one person with Claude Code is rarely the model. Most top builders are running the exact same models you are. The difference is what they feed into the terminal: real motion-graphics prompt libraries, copy-own component registries with MCP servers, visual CSS theme editors, real SVG brand vaults, and live documentation servers.
+
+I skipped every tired beginner bookmark ('use Unsplash!', 'use Google Fonts!') and tested the modern sites serious builders are quietly plugging into Claude Code right now. Every single pick below is free to start, works cleanly with Claude Code, and comes with the exact prompt, CLI command, or MCP snippet to use it in sixty seconds.
+
+## What you get in this vault
+
+- 14 real, modern 2026 websites, registries, and open skills split across 6 capability layers (Motion Video, Production UI, Micro-Interactions, Brand Themes, Real Logos/Icons, and Live Docs/Skills).
+- The exact Claude Code move for every single resource (copy-paste install command, MCP JSON block, or prompt pattern).
+- The deterministic window.seek(t) render contract that turns Claude Opus into a frame-accurate 60fps motion graphics engine.
+- A 3-hour weekend combo playbook showing how to chain 4 of these free sites to ship a custom-themed web app AND a 60fps product launch video.
+- The downloadable reader-kit/ containing a ready-to-drop .mcp.json, the machine-readable 14-site bookmark JSON, the motion render contract, and a reusable /upgrade-ui Claude Code skill.
+
+👉 Want deep, zero-fluff AI builder vaults and runnable systems like this every Sunday? Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+## How to use this vault (do not open all 14 tabs at once)
+
+- If your apps look generic: Start with Layer 3 (tweakcn.com + shadcn.io DESIGN.md) and Layer 2 (21st.dev + reactbits.dev). Your UI stops looking AI-generated in fifteen minutes.
+- If you need product launch videos without After Effects: Jump straight to Layer 1 (prompt-motion.com + ibsleman/kadr) and grab the render contract inside the kit.
+- If Claude keeps writing outdated code: Drop @upstash/context7-mcp into your .mcp.json tonight and never debug a hallucinated 2024 prop again.
+
+[IMAGE: images/diagram.png] Caption: Six free layers that plug straight into Claude Code: zero guesswork, zero generic purple AI templates.
+
+## Layer 1: Motion graphics and 60fps launch videos in pure code
+
+The biggest quiet shift of late 2026 is that developers stopped paying $3,000 for product launch motion videos or fighting brittle video-generation models. With Claude Opus writing deterministic HTML/Canvas or Remotion code frame by frame, every cut lands on the exact beat, every word stays razor-sharp, and edits cost one line of code instead of a full re-render.
+
+### 1. Prompt Motion (prompt-motion.com)
+
+Prompt Motion (https://prompt-motion.com/) is the benchmark for what a real builder resource looks like in 2026. Launched in October 2026, it curates 240+ real motion-graphics videos built with Claude Opus (using plain HTML, Remotion, or HyperFrames), and puts the exact creator prompt or installable Claude Skill right next to every finished clip. Even better, its free Customize flow turns any entry into a guided form tuned to your product, colors, and aspect ratio.
+
+Your Claude Code move: Pick one video from Prompt Motion's code tag (https://prompt-motion.com/tags/code) that matches your pacing, click Customize with your real product copy, and append this deterministic render contract so Playwright + FFmpeg can render clean 60fps MP4 frames with zero stutter:
+
+```
+# Append under any Prompt Motion brief:
+Output one self-contained HTML file (1920x1080 or 1080x1920).
+Every pixel must be a pure function of time t (seconds) via window.seek(t).
+No real-time CSS animations, no setInterval timers, no unseeded Math.random().
+Render 4 keyframe stills first so I can inspect typography and spacing before encoding the full 60fps MP4.
+```
+
+### 2. Kadr (github.com/ibsleman/kadr)
+
+Created by Ibrahim Sleman, Kadr (https://github.com/ibsleman/kadr) is an open-source Claude Code skill backed by a catalog of 236 motion-graphics recipes. You ask for a 15-second launch film or animated data breakdown, Claude selects a recipe, binds your real assets, checks key frames per beat, and renders a 1920x1080 60fps MP4 with a generated soundtrack.
+
+```
+# Install Kadr straight into Claude Code:
+npx skills add https://github.com/ibsleman/kadr --skill "kadr"
+# Then prompt: "Turn our landing page hero and 3 real metrics into a 15-second 60fps product launch film." 
+```
+
+## Layer 2: Production UI registries your agent installs as source code
+
+Stop letting Claude hand-code complex pricing tables, command palettes, bento grids, and hero sections from scratch. Point it at open copy-and-own registries built specifically for React, Tailwind, and coding agents.
+
+### 3. 21st.dev (21st.dev)
+
+21st.dev (https://21st.dev) is a community marketplace of 12,000+ modern UI components, blocks, and themes that ships with both a CLI and an MCP server built for AI coding agents. Instead of begging Claude to 'make the hero look like Linear,' your agent searches 21st.dev, pulls the exact component source into your repo, and wires your real data into it.
+
+### 4. React Bits (reactbits.dev / github.com/DavidHdev/react-bits)
+
+React Bits (https://github.com/DavidHdev/react-bits) gives you 215+ free animated React and Next.js components (33 text animations, 38 cursor/hover animations, 48 interactive cards/navs, 34 micro controls, and 63 shader/grid backgrounds), each available in JS or TS, CSS or Tailwind, with an official MCP integration for agents.
+
+### 5. Magic UI (magicui.design) & 6. Uiverse (uiverse.io)
+
+Magic UI (https://magicui.design) offers 150+ free animated landing-page components (marquees, animated beams, bento layouts, terminal mocks) built on Tailwind and Motion, while Uiverse (https://uiverse.io) is an enormous community gallery of pure CSS/Tailwind buttons, switches, loaders, and tactile cards you can drop straight into Claude Code as visual references without adding heavy JS packages.
+
+Your Claude Code move: Never install 20 animated widgets on one page (that screams amateur). Pick ONE focal interaction per viewport: a single React Bits text reveal in the hero, one Magic UI animated beam diagram for your workflow section, and keep every form and table dead simple.
+
+👉 Know a developer still hand-prompting ugly Tailwind cards from scratch? Send them this 14-site vault.
+
+## Layer 3: Spring physics and micro-interactions with built-in AI prompts
+
+Static AI apps feel dead when you hover a button or toggle a filter. Real product polish lives in 150-millisecond spring curves, magnetic hovers, and crisp state transitions.
+
+### 7. Kinetics by Colorion (kinetics.colorion.co)
+
+Kinetics (https://kinetics.colorion.co) is one of the smartest hidden gems on the web right now: 153 spring-physics interaction effects where every single effect gives you three tabs: plain CSS, React code, AND a ready-to-copy AI prompt designed specifically to paste into Claude Code or Cursor.
+
+### 8. Motion Primitives (motion-primitives.com) & 9. MicroKit UI (microkit.co)
+
+Motion Primitives (https://motion-primitives.com) packages reusable, restrained Motion patterns (morphing dialogs, animated tabs, smooth number counters, disclosure panels) that copy straight into your components folder, while MicroKit UI (https://microkit.co) focuses strictly on 49 crisp hover and click micro-effects so interactive buttons feel physical without bloating your bundle.
+
+## Layer 4: Visual theme systems and free DESIGN.md files
+
+Even great components clash if your colors, border radii, shadows, and typography scale are improvised mid-chat. Lock your visual system in two files before writing page two.
+
+### 10. tweakcn (tweakcn.com) & 11. shadcn.io (shadcn.io)
+
+tweakcn (https://tweakcn.com) lets you visually tune a full shadcn/ui + Tailwind v4 theme (light mode, dark mode, surface contrast, radius, typography, and chart palette) in real time and copy the exact CSS variables straight into globals.css. Pair it with shadcn.io (https://www.shadcn.io/), which provides free production shadcn blocks, hooks, 294,000 icons, and ready-to-drop DESIGN.md files written specifically to keep AI coding agents visually consistent across multi-file builds.
+
+Your Claude Code move: Export your CSS tokens from tweakcn into src/styles/tokens.css, save a 40-line DESIGN.md at repo root, and add one line to CLAUDE.md: Never hardcode hex colors; read DESIGN.md and use only variables defined in tokens.css.
+
+## Layer 5: Real brand SVGs and Motion-animated icons (zero slop)
+
+Nothing exposes a rushed AI build faster than a warped, hallucinated brand logo or a mismatched mix of chunky and thin icons.
+
+### 12. SVGL (svgl.app) & 13. Lucide Animated / Logoforge (shadcn.io/awesome/tags/icons)
+
+SVGL (https://svgl.app/) is a clean, searchable directory of 680+ real developer and SaaS SVG logos (Stripe, ClickUp, TanStack, OpenAI, Supabase, Tailwind, and more) with light/dark variants ready to copy as raw SVG or React components. For UI chrome and SaaS integrations, browse the open registries curated on shadcn.io's icon registry (https://www.shadcn.io/awesome/tags/icons): lucide-animated (350+ Motion-animated Lucide icons), heroicons-animated (316 MIT-licensed animated Heroicons), and Logoforge (1,000+ developer brand logos as React components with a built-in logo cloud builder). Every icon installs via the shadcn CLI as source code you own.
+
+## Layer 6: Live library docs and anti-slop skills inside the terminal
+
+### 14. Upstash Context7 MCP (@upstash/context7-mcp) + Open Skills (oaustegard/claude-skills)
+
+Claude's training cutoff is why it still writes deprecated Next.js, Tailwind v3, or Supabase snippets on new projects. Adding the free Upstash Context7 MCP server (https://github.com/agalitsyn/vibecoder-heaven-landing-page) into your project's .mcp.json injects live, version-accurate documentation straight into Claude Code's context window on demand:
+
+```
+// Drop this into .mcp.json at the root of any project:
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"]
+    }
+  }
+}
+```
+
+And whenever Claude writes landing-page copy, release notes, or README docs, pair it with an open-source editorial skill like declauding (https://github.com/oaustegard/claude-skills/releases/tag/declauding-v0.16.0) (which flags 56 model-written prose tics and runs a preservation diff so rewrites never drop real numbers or quotes).
+
+## The 3-hour weekend combo: shipping a site AND a 60fps launch film
+
+Here is how these free tools multiply each other when you chain just four of them in one Claude Code session:
+
+1. Minutes 0 to 15 (Identity): Dial in your palette and font radii on tweakcn.com, copy the CSS variables into tokens.css, and drop @upstash/context7-mcp into .mcp.json.
+2. Minutes 15 to 90 (Core UI): Pull your hero shell and pricing section from 21st.dev, add one crisp text reveal from reactbits.dev, swap every integration badge for real vector logos from svgl.app, and add 3 subtle hover springs from kinetics.colorion.co.
+3. Minutes 90 to 150 (Launch Film): Pick one pacing reference on prompt-motion.com (or install ibsleman/kadr), pass your real logo SVG and 3 real screenshots with the window.seek(t) render contract, verify 4 keyframe stills, and encode a razor-sharp 15-second 60fps MP4.
+4. Minutes 150 to 180 (Copy Scrub): Run your hero headline, feature bullets, and launch post through your anti-slop skill so zero robotic phrases survive into production.
+
+Total software cost for a custom-themed product site, real vector icon system, spring micro-interactions, and a 60fps launch video: $0 outside your coding agent.
+
+## Honest limits and what to watch out for
+
+- Animation overload ruins conversion: Having 215 React Bits effects and 153 Kinetics springs does not mean using twelve on one page. Cap yourself to 2 or 3 deliberate motion moments per page so scrolling stays fast on mid-range phones.
+- Always check licenses before commercial launches: Most registries above are MIT or MIT + Commons Clause (free for personal and commercial apps, just do not repackage and resell their component library itself). Check each repo's LICENSE file once.
+- MCP servers cost context tokens: Keep your .mcp.json lean. Connect context7 plus one active UI registry per project, and remove servers you are not using that week so Claude stays sharp.
+- Custom motion films still need taste: Grabbing a prompt from Prompt Motion gives you 80% of the visual craft; tightening on-screen text to 2 to 4 punchy words per beat is what makes the finished video look like a $5,000 agency spot.
+
+## If you only do one thing tonight
+
+Open prompt-motion.com (https://prompt-motion.com/), pick one 10-second code or UI animation you love, grab the render contract and .mcp.json from this issue's reader-kit/, and generate one real motion clip for your current project inside Claude Code. Once you watch your terminal output a crisp 60fps MP4 from pure HTML, you will rethink what one solo builder can ship.
+
+👉 What is one underrated, genuinely free website or tool in your 2026 Claude Code workflow that almost nobody talks about? Drop the link in the comments and I will test the best ones for a future teardown.
+
+👉 Next Sunday (Jan 10), I am breaking down how solo builders are wiring autonomous Claude Code and Codex agent loops (cron, heartbeat, hook, and goal loops) without burning $100 in runaway tokens. Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. Bookmark this vault and restack it for any builder still shipping default grey AI templates and paying agencies for simple launch motion clips.

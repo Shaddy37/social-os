@@ -1,0 +1,15 @@
+Build the Chrome extension described in SPEC.md, inside the extension/ folder.
+
+Before writing code:
+1. Read SPEC.md, CLAUDE.md, tests/expectations.json and the 5 pages in tests/fixtures/.
+2. Tell me your plan in 10 lines or less: files, how you find the main content, and how lists, tables and code blocks are converted.
+
+Then build it:
+- Manifest V3, permissions exactly: activeTab, scripting, storage.
+- lib/markdown.js and lib/extract.js attach to globalThis.P2P as SPEC.md describes.
+- popup.html / popup.css / popup.js with the exact element IDs in SPEC.md.
+- Icons: 16, 32, 48 and 128 px PNGs in extension/icons/ (simple and clean, no text).
+
+Then prove it:
+- Run `npm test`. If anything fails, fix the extension code (never the tests) and run it again.
+- Stop only when the last line says ALL CHECKS PASSED. Paste the pass counts.

@@ -1,0 +1,238 @@
+﻿[IMAGE: images/cover.jpg]
+
+Most founders using AI for SEO make the exact same mistake. They spin up 200 programmatic pages overnight from a CSV of tool names, generate 600 words of generic filler per URL, submit a sitemap, and check Google Search Console three weeks later to find 194 pages stuck in 'Crawled, currently not indexed.'
+
+Worse, AI answer engines like ChatGPT Search, Perplexity, and Google AI Overviews ignore thin pages completely. Large language models retrieve passages that carry direct answers, concrete numbers, clear comparison criteria, explicit update dates, and clean machine-readable structured data. Vague filler paragraphs give neither Google nor an LLM any reason to cite you.
+
+The fix is to stop treating programmatic SEO like a text-spinning trick and start treating it like a typed software pipeline. When every guide page passes through four hard engineering gates (a verified facts.json ledger, a rich structured content layer, a linked JSON-LD @graph, and an automated pre-deploy validator plus instant IndexNow (https://www.indexnow.org/documentation) ping), you ship pages that humans bookmark and search crawlers pick up the same afternoon.
+
+## What you get in this guide
+
+- The Thin-vs-Rich route architecture that keeps programmatic pages from looking like doorway spam.
+- A working JSON-LD @graph generator (seo-schema.mjs) linking WebSite, Organization, Article, BreadcrumbList, and FAQPage via shared @id references with safe script-tag escaping.
+- A ready-to-run IndexNow batch pinger (indexnow-ping.mjs) that notifies Bing, Yandex, and IndexNow-connected crawlers seconds after deploy.
+- An automated pre-deploy CI gate (seo-gate.mjs) that blocks thin drafts, missing direct answers, orphan pages with under 5 internal links, or unverified stats before code merges.
+- A Claude Code /seo-guide skill that writes research-backed guides directly against your typed schema.
+- The complete downloadable reader-kit/ with every script tested live in Node.
+
+👉 Want one real, runnable AI engineering system like this every Sunday? Subscribe to Shadab Do AI. Free, zero spam. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+## Pick your lane before you touch a line of code
+
+- The 15-minute lane (JSON-LD @graph + IndexNow ping): Drop seo-schema.mjs and indexnow-ping.mjs into your existing blog or Next.js/Astro/TanStack site. Your very next publish emits valid linked structured data and pings crawlers immediately.
+- The full engine lane (Facts Ledger + Rich Content Layer + CI Gate + Skill): Wire up the full four-gate system so Claude Code can ship deep comparison and how-to guides every week without ever slipping a hallucinated price or broken link into production.
+
+[IMAGE: images/diagram.png] Caption: The six-step search and AI citation loop: verified facts in, rich structured pages out, instant IndexNow ping on deploy.
+
+## Why Google and AI search ignore 90% of programmatic pages
+
+Open ten random AI-built 'best tools' pages right now and you will spot the exact same dead giveaways. Every page repeats the same intro template with one keyword swapped. Prices are two years out of date because the model guessed them from memory. The first 300 words dodge the actual answer. There are zero specific failure modes or trade-offs. And the HTML head carries either broken schema or none at all.
+
+To win both classic Google clicks and AI search citations, every page needs four concrete properties:
+
+1. Answer-first structure (AEO/GEO): A direct, 45-to-65-word plain-English answer sitting right under the H1 so answer engines can extract a clean, self-contained citation block.
+2. Grounded primary numbers: Real prices, limits, benchmarks, and a visible lastVerified date pulled from a checked facts.json file rather than LLM memory.
+3. Connected entity graph: One unified JSON-LD (https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) @graph tying the article, author, organization, breadcrumbs, and visible FAQs together so crawlers understand exactly who wrote what and why it is authoritative.
+4. Tight internal link clusters: Five to ten contextual links pointing to related guides, comparisons, and glossary entries so crawlers see topic depth instead of isolated island URLs.
+
+> Search engines do not punish you for using AI to build pages. They punish you for publishing pages with zero verified data, zero real trade-offs, and zero editorial quality control.
+
+## Gate 1: Separate your route from a typed rich content layer
+
+Most broken programmatic sites dump raw generated prose into a single database blob and hope the template looks decent. A much cleaner pattern is splitting your site into two layers: a thin route shell (/guides/[slug]) and a strictly typed rich-content registry (content/guides/*.json or src/lib/guide-content.ts). If a slug does not have a verified rich entry passing minimum depth and evidence rules, the build refuses to emit a thin fallback page.
+
+```
+seo-engine/
+  .claude/
+    skills/
+      seo-guide/SKILL.md       # Slash command to research & compile a guide
+  content/
+    guides/
+      local-vector-dbs.json    # Typed guide payload (directAnswer, picks, faqs)
+      local-vector-dbs.facts.json  # Primary URLs + checked dates for every stat
+  public/
+    a404652930e5403c9e.txt     # Your root IndexNow verification key file
+  scripts/
+    seo-schema.mjs             # Builds safe JSON-LD @graph (Article+FAQ+Breadcrumbs)
+    seo-gate.mjs               # Pre-deploy CI validator (exit 1 on any thin/broken page)
+    indexnow-ping.mjs          # POSTs changed URLs to api.indexnow.org/indexnow
+```
+
+Notice the deliberate guardrail: every guide file has a twin .facts.json file. Before Claude Code writes a single sentence of the guide, it records every verified claim, pricing tier, and official documentation URL inside .facts.json with today's date. No source entry means the claim gets cut.
+
+## Gate 2: Emit one linked JSON-LD @graph (not five disconnected snippets)
+
+Google explicitly recommends JSON-LD (https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) as the cleanest structured data format. Instead of scattering disconnected <script type="application/ld+json"> tags across components, build one unified @graph array where every node references the others via stable @id URIs, following Schema.org Article (https://schema.org/Article) and FAQPage specs.
+
+One security detail most tutorials forget: always escape </script inside your JSON-LD serializer (replacing < with \u003c) so a stray code example inside an FAQ answer can never break out of the script tag and cause XSS or malformed HTML.
+
+```
+// scripts/seo-schema.mjs : Unified JSON-LD @graph generator
+export function buildJsonLdGraph({ site, author, guide }) {
+  const pageUrl = `${site.url.replace(/\/$/, '')}/guides/${guide.slug}`;
+  const graph = [
+    {
+      '@type': 'Organization',
+      '@id': `${site.url}#org`,
+      name: site.name,
+      url: site.url,
+      logo: { '@type': 'ImageObject', url: site.logoUrl }
+    },
+    {
+      '@type': 'Person',
+      '@id': `${site.url}#author`,
+      name: author.name,
+      url: author.url,
+      sameAs: author.sameAs || []
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${pageUrl}#breadcrumbs`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: site.url },
+        { '@type': 'ListItem', position: 2, name: 'Guides', item: `${site.url}/guides` },
+        { '@type': 'ListItem', position: 3, name: guide.title, item: pageUrl }
+      ]
+    },
+    {
+      '@type': 'Article',
+      '@id': `${pageUrl}#article`,
+      headline: guide.title,
+      description: guide.metaDescription,
+      image: guide.coverImageUrl,
+      datePublished: guide.datePublished,
+      dateModified: guide.dateModified,
+      mainEntityOfPage: pageUrl,
+      author: { '@id': `${site.url}#author` },
+      publisher: { '@id': `${site.url}#org` }
+    }
+  ];
+
+  // Only emit FAQPage when real visible FAQs exist on the page
+  if (Array.isArray(guide.faqs) && guide.faqs.length >= 3) {
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': `${pageUrl}#faq`,
+      mainEntity: guide.faqs.map((item) => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: { '@type': 'Answer', text: item.answer }
+      }))
+    });
+  }
+
+  // Safe JSON serialization preventing </script> breakouts
+  const safeJson = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })
+    .replace(/</g, '\\u003c');
+  return `<script type="application/ld+json">${safeJson}</script>`;
+}
+```
+
+Only emit FAQPage when those exact questions and answers are visibly rendered on the page, and never fabricate AggregateRating or review scores without verified first-party review data.
+
+👉 Know a founder or indie hacker pumping out AI blog posts that sit stuck at zero impressions? Forward this 4-gate engine to them.
+
+## Gate 3: Enforce quality with a pre-deploy CI gate
+
+Never trust memory or eyeballing when shipping programmatic content. Wire scripts/seo-gate.mjs into your npm run build or GitHub Actions workflow so every single guide JSON is checked deterministically before production deploys:
+
+1. Direct answer check: Confirms directAnswer exists and sits between 35 and 80 words (tight enough for an AI citation card, rich enough to answer the query).
+2. Depth & FAQ floor: Checks total word count against your threshold and confirms 6 to 12 substantive FAQ pairs with zero duplicate questions.
+3. Internal link floor: Verifies at least 5 valid internal links pointing to real slugs in your repository (zero 404 internal links).
+4. Fact-ledger coverage: Confirms the matching .facts.json exists, contains primary source URLs, and has a checked date within the last 90 days.
+5. Slop & meta hygiene: Rejects meta titles over 62 characters, meta descriptions over 158 characters, em dashes, and banned hype phrases.
+
+```
+// Core checks inside scripts/seo-gate.mjs (full runnable script in reader-kit/)
+const words = countWords(guide);
+if (words < 1200) fails.push(`Thin page: ${words} words (minimum 1200 for deep guides)`);
+if (!guide.directAnswer || guide.directAnswer.split(/\s+/).length < 30) {
+  fails.push('Missing concise 35-80 word directAnswer block right below H1');
+}
+if ((guide.internalLinks || []).length < 5) {
+  fails.push(`Only ${(guide.internalLinks || []).length} internal links (need 5 to 10)`);
+}
+if ((guide.faqs || []).length < 6) {
+  fails.push(`Only ${(guide.faqs || []).length} FAQs (need 6 to 12 real user questions)`);
+}
+if (!fs.existsSync(factsPath)) {
+  fails.push(`Missing fact ledger: ${factsPath}`);
+}
+```
+
+## Gate 4: Trigger instant crawling with IndexNow right after deploy
+
+Waiting weeks for search bots to rediscover updated pages wastes momentum. The open IndexNow protocol (https://www.indexnow.org/documentation) lets you push a batch of newly published or updated URLs straight to participating search engines (including Bing, which powers a huge share of AI search grounding) in one POST request.
+
+Setup takes two minutes: generate a 32-character hex key, drop a UTF-8 text file named <your-key>.txt containing only that exact key at your site's root directory (https://yourdomain.com/<key>.txt), and run indexnow-ping.mjs automatically after every production deployment:
+
+```
+// scripts/indexnow-ping.mjs : Official IndexNow batch submission
+const host = process.env.SITE_HOST;           // e.g. yoursite.com
+const key = process.env.INDEXNOW_KEY;         // 32-char hex key
+const urls = process.argv.slice(2);           // pass 1 or more full URLs
+
+if (!host || !key || urls.length === 0) {
+  console.error('Usage: SITE_HOST=yoursite.com INDEXNOW_KEY=<key> node scripts/indexnow-ping.mjs <url1> [url2...]');
+  process.exit(2);
+}
+
+const payload = {
+  host,
+  key,
+  keyLocation: `https://${host}/${key}.txt`,
+  urlList: urls
+};
+
+const res = await fetch('https://api.indexnow.org/indexnow', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json; charset=utf-8' },
+  body: JSON.stringify(payload)
+});
+
+if (!res.ok) {
+  console.error(`IndexNow rejected (${res.status}):`, await res.text());
+  process.exit(1);
+}
+console.log(`IndexNow accepted ${urls.length} URL(s) -> HTTP ${res.status}`);
+```
+
+## The exact Claude Code prompt to ship one verified guide
+
+Drop the /seo-guide skill from the starter kit into .claude/skills/seo-guide/SKILL.md. Whenever you want to publish a new high-intent guide page, feed Claude Code your primary query and verified notes:
+
+```
+PROMPT: Compile one verified, AI-citable guide page
+
+Target query: [e.g. "best local vector databases for solo developers 2026"]
+Slug: [e.g. "best-local-vector-databases"]
+Existing site slugs for internal links: [paste 8-12 live paths]
+
+Step 1 (Facts first): Write content/guides/<slug>.facts.json with every tool price, license, GitHub repo, and performance limit verified against official docs today. Include exact URLs and today's ISO date.
+Step 2 (Rich guide): Write content/guides/<slug>.json with:
+- metaTitle (<= 60 chars) and metaDescription (<= 155 chars)
+- directAnswer (45-65 words answering the query plainly right under H1)
+- One concrete comparison matrix (5-7 rows, zero made-up scores)
+- Honest trade-offs section ("Who should skip each option")
+- 8 specific FAQs matching real developer search queries
+- 6 contextual internal links using ONLY the verified site slugs above
+Step 3 (Gate): Run node scripts/seo-gate.mjs content/guides/<slug>.json. Fix every error until exit code is 0.
+Step 4 (Schema preview): Run node scripts/seo-schema.mjs content/guides/<slug>.json and verify valid JSON-LD.
+```
+
+## Honest limits and what breaks in practice
+
+- IndexNow does not ping Google directly: Google still relies on XML sitemaps, clean internal linking, and crawl budget rather than IndexNow. Keep your automated sitemap.xml with accurate lastmod timestamps running alongside IndexNow.
+- Schema never fixes weak content: Valid JSON-LD makes great content machine-readable; it will never make a boring 500-word summary outrank a real practitioner who tested the tools and shared screenshots.
+- Stale facts erode AI citations fast: Set a 30-day calendar reminder to re-run seo-gate.mjs --max-age-days 60 so outdated pricing tables get flagged and refreshed before readers bounce.
+- Do not publish 50 guides on day one: Ship 5 genuinely deep, fact-checked pillar guides first, watch Search Console impressions and crawl frequency for two weeks, then scale the templates that actually earn clicks.
+
+## If you only do one thing tonight
+
+Download the reader-kit/, run node scripts/seo-gate.mjs content/guides/sample-guide.json to see how the pre-deploy gate works, and wire seo-schema.mjs plus indexnow-ping.mjs onto your next published guide. Five deep, verified, schema-backed pages will outperform fifty generic AI posts every single quarter.
+
+👉 What is the #1 search query or niche guide you want ranking on Google and ChatGPT this quarter? Drop it in the comments and I will reply with a sharp direct-answer block and FAQ angle for it.
+
+👉 Next Sunday (Dec 27), I am giving you the exact $0 local file that replaced $180/month of my content calendars, hook trackers, and analytics SaaS tools. Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. If you know a builder still publishing thin AI blog posts and wondering why Google ignores them, restack this guide so they switch to a real fact-gated engine.

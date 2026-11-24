@@ -1,0 +1,214 @@
+﻿[IMAGE: images/cover.jpg]
+
+Add up what a solo builder casually spends just to track their own content. Forty-nine dollars a month for a social scheduler. Fifty-nine dollars for a cross-platform analytics dashboard. Thirty-nine dollars for a Notion or Airtable database packed with half-empty columns. Another thirty dollars for a link tracker. That is $177 every single month, over $2,100 a year, and you still cannot answer one simple question in ten seconds: which hook pattern actually brought me real subscribers this month?
+
+Worse than the bill is the friction. Every cloud SaaS tool locks your history behind someone else's proprietary table schema, forces four clicks just to log a quick experiment, and makes it painful for your coding agent to read your own performance data.
+
+When your content calendar and metrics live inside a single Git-tracked data/posts.json file paired with a 70-line, zero-dependency Node server and one clean HTML tab, three things happen immediately. Your recurring bill drops to $0. Every hook test, visual format, and 48-hour metric loads locally in 12 milliseconds. And Claude Code can read your exact winning and losing posts directly from disk before writing next week's hooks.
+
+## What you get in this kit
+
+- A single Git-tracked ledger schema (data/posts.json) designed to track posts, hook formulas, visual formats, CTA words, and real conversion numbers across LinkedIn, X, Instagram, YouTube, and Substack.
+- A zero-dependency 75-line local server (server.mjs) using built-in Node http and fs modules. No Docker, no database setup, no node_modules folder.
+- A clean single-tab browser dashboard (public/index.html) with live platform filters, KPI totals, a visual hook-pattern win-rate chart, inline 48-hour metric editing, and a quick-add modal.
+- A Sunday retro CLI script (scripts/weekly-report.mjs) that ranks your top 3 hook formulas, flags dead formats, and spots pillar repeats in one second.
+- A Claude Code /log-post skill so you never type JSON by hand.
+- The complete runnable reader-kit/ ready to launch on http://localhost:4310 in 30 seconds.
+
+👉 Every Sunday I share one real builder system or curated tool vault you can run yourself. Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+## Pick your lane before you start
+
+- The 2-minute lane (Run the finished dashboard right now): Unzip reader-kit/, run node server.mjs, and open http://localhost:4310. Replace the 8 sample rows in data/posts.json with your last two weeks of posts.
+- The full ops lane (Dashboard + Claude Code Skill + Sunday Retro): Drop the repo alongside your writing workspace so Claude Code logs every shipped post via /log-post and reads reports/weekly-retro.md before planning next Monday's calendar.
+
+[IMAGE: images/diagram.png] Caption: Zero SaaS, zero npm bloat: one Git-tracked JSON file drives your live dashboard, your hook scorecards, and your Sunday review.
+
+## Why local JSON beats cloud analytics dashboards for solo creators
+
+Cloud creator tools obsess over vanity graphs: daily follower ripples, best-time-to-post heatmaps, and glossy PDF exports nobody reads. None of those tell you what to write next Tuesday.
+
+What actually compounds growth is an experiment log. Every post you publish is a tiny hypothesis with four variables:
+
+1. The hook pattern: number-first proof, mistake correction, build teardown, contrarian take, or real story.
+2. The visual format: static diagram, 3-frame comparison, kinetic reel, animated carousel, or plain text.
+3. The CTA trigger: direct link, comment keyword, reply question, or zero CTA.
+4. The real outcome at 48 hours: impressions, saves/bookmarks, replies, and actual newsletter signups or profile clicks.
+
+When those four fields sit in plain JSON on your own laptop, your AI coding agent can query them directly. Instead of asking Claude 'give me 5 viral LinkedIn ideas,' you say: 'Read data/posts.json, find which hook pattern had the highest saves-per-1,000-impressions over the last 30 days, and draft 3 new posts using only our top two formats.' That single feedback loop is worth more than every $99/month social SaaS combined.
+
+> Do not pay $180 a month to store 300 rows of your own publishing data on someone else's server. Put it in one Git-backed JSON file your coding agent can read in 2 milliseconds.
+
+## Step 1: Inspect the zero-bloat folder layout
+
+No frameworks, no bundlers, no build steps, and zero external npm packages. If you have Node 18 or newer installed, the entire app boots in under half a second:
+
+```
+content-dashboard/
+  server.mjs                   # 75-line pure Node HTTP API + static file server
+  data/
+    posts.json                 # Single source of truth (Git-tracked)
+  public/
+    index.html                 # Complete local dashboard UI (filters, charts, editor)
+  scripts/
+    weekly-report.mjs          # Generates Markdown Sunday retro from posts.json
+  .claude/
+    skills/
+      log-post/SKILL.md        # Slash command to append or update posts via chat
+```
+
+## Step 2: Design the experiment-first JSON schema
+
+Notice what makes this schema useful immediately: it stays short enough that you will actually maintain it, while capturing the exact experiment dimensions that drive decisions:
+
+```
+{
+  "id": "2026-12-22-li-jsonld-gate",
+  "date": "2026-12-22",
+  "platform": "LinkedIn",
+  "title": "Why 90% of AI blog posts sit stuck in Crawled - Not Indexed",
+  "pillar": "System Reveal",
+  "hookPattern": "Mistake Fix",
+  "visualType": "6-Step Diagram",
+  "ctaWord": "SCHEMA",
+  "status": "Published",
+  "url": "https://linkedin.com/posts/example",
+  "metrics": {
+    "impressions": 18400,
+    "saves": 412,
+    "comments": 96,
+    "subscribers": 47
+  },
+  "lesson": "Opening with the exact GSC status string doubled save rate vs generic SEO hooks."
+}
+```
+
+Look at that last field: lesson. One plain sentence written 48 hours after publishing. After twenty posts, scanning your lesson column gives you a private growth playbook tuned specifically to your audience.
+
+## Step 3: The 75-line zero-dependency Node server
+
+Why skip Express, Postgres, and React for a personal dashboard? Because six months from now you want to type node server.mjs and have it open instantly without debugging 400 broken npm dependencies. Node's built-in node:http and node:fs modules serve both the HTML page and a clean JSON read/write API in 75 lines:
+
+```
+// server.mjs : Zero-dependency local dashboard server (Node 18+)
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const PORT = Number(process.env.PORT || 4310);
+const DATA_FILE = path.resolve('data/posts.json');
+const HTML_FILE = path.resolve('public/index.html');
+
+function readPosts() {
+  if (!fs.existsSync(DATA_FILE)) return [];
+  return JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'));
+}
+
+function savePosts(posts) {
+  fs.mkdirSync(path.dirname(DATA_FILE), { recursive: true });
+  // Atomic-style temp write so a crash never corrupts your ledger
+  const tmp = DATA_FILE + '.tmp';
+  fs.writeFileSync(tmp, JSON.stringify(posts, null, 2) + '\n', 'utf8');
+  fs.renameSync(tmp, DATA_FILE);
+}
+
+const server = http.createServer((req, res) => {
+  if (req.method === 'GET' && req.url === '/') {
+    res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
+    return res.end(fs.readFileSync(HTML_FILE));
+  }
+  if (req.method === 'GET' && req.url === '/api/posts') {
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    return res.end(JSON.stringify(readPosts()));
+  }
+  if (req.method === 'POST' && req.url === '/api/posts') {
+    let body = '';
+    req.on('data', (chunk) => { body += chunk; });
+    req.on('end', () => {
+      try {
+        const incoming = JSON.parse(body);
+        const posts = readPosts();
+        const idx = posts.findIndex((p) => p.id === incoming.id);
+        if (idx >= 0) posts[idx] = { ...posts[idx], ...incoming };
+        else posts.unshift(incoming);
+        savePosts(posts);
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ ok: true, count: posts.length }));
+      } catch (err) {
+        res.writeHead(400, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ ok: false, error: err.message }));
+      }
+    });
+    return;
+  }
+  res.writeHead(404);
+  res.end('Not found');
+});
+
+server.listen(PORT, '127.0.0.1', () => {
+  console.log(`Content Dashboard live -> http://127.0.0.1:${PORT}`);
+});
+```
+
+Notice two subtle engineering touches: it binds strictly to 127.0.0.1 (never exposing your personal metrics to public Wi-Fi), and it writes via a .tmp file + fs.renameSync so your ledger cannot corrupt even if your laptop sleeps mid-save.
+
+👉 Know a solo creator or indie founder bleeding $150+ a month on three separate analytics and calendar apps? Forward them this $0 local dashboard.
+
+## Step 4: The Sunday 10-second retro script
+
+Charts look nice on Monday morning, but plain numbers decide what you ship next. Run node scripts/weekly-report.mjs every Sunday afternoon. It groups all published rows by hookPattern and visualType, calculates average saves per 1,000 impressions plus total subscribers driven, and prints a tight Markdown brief you can hand straight to Claude Code:
+
+```
+// Example terminal output from: node scripts/weekly-report.mjs
+=== CONTENT RETRO (8 published posts) ===
+Total Impressions: 94,650 | Total Saves: 2,218 | New Subscribers: 214
+
+TOP HOOK PATTERNS (by Saves per 1K impressions):
+  1. Mistake Fix        -> 26.8 saves/1K | 98 subs (3 posts)
+  2. Build Teardown     -> 24.1 saves/1K | 79 subs (3 posts)
+  3. Tool Vault         -> 19.4 saves/1K | 37 subs (2 posts)
+
+TOP VISUAL FORMATS (by Subscribers per post):
+  1. 6-Step Diagram     -> 39.0 subs/post
+  2. Animated Carousel  -> 31.5 subs/post
+  3. Plain Text Only    -> 11.0 subs/post
+
+ACTION FOR NEXT WEEK:
+  Double down on "Mistake Fix" + "6-Step Diagram". Cut low-save plain text threads.
+```
+
+Look how obvious your next move becomes when real ratios replace guesswork. You stop chasing random viral trends and double down on the exact combination bringing subscribers.
+
+## Step 5: Let Claude Code update and query the dashboard for you
+
+The number-one reason manual tracking sheets die in week four is data-entry boredom. Drop the included .claude/skills/log-post/SKILL.md into your repo and you never edit JSON by hand again. Whenever you publish or check 48-hour numbers, just tell Claude Code in plain English:
+
+```
+PROMPT: Update ledger + plan next week from real data
+
+1. Log today's LinkedIn post into data/posts.json:
+   - Title: "Why 90% of AI blog posts never rank"
+   - Platform: LinkedIn, Pillar: System Reveal, Hook: Mistake Fix, Visual: 6-Step Diagram, CTA: SCHEMA
+   - Status: Published, URL: [paste URL]
+2. Update last Tuesday's Instagram carousel ("2026-12-15-ig-carousel") metrics:
+   - impressions: 14200, saves: 390, comments: 64, subscribers: 31
+   - lesson: "Adding Slide 6 Honest Catch drove 3x more comments asking for the kit."
+3. Run node scripts/weekly-report.mjs, read the output, and propose 3 post ideas for next week that do NOT repeat our last 2 pillars.
+```
+
+## Honest limits and what breaks in practice
+
+- No automatic platform API scraping: LinkedIn, Instagram, and X lock analytics APIs behind expensive apps or fragile cookies. Typing four numbers once every two days takes 15 seconds in the local UI and avoids getting your account rate-limited or flagged.
+- Single-player by design: Plain JSON + local Node is unbeatable for a solo founder or 2-person Git team. If you have 8 social media managers editing simultaneously every hour, move the backend file to SQLite or Supabase while keeping the exact same lightweight UI.
+- Vanity metrics still tempt you: Impressions feel good, but subscribers and real replies pay the bills. Sort the dashboard by Subscribers and Saves/1K first, impressions last.
+- Commit your ledger to Git once a week: A private GitHub repo gives you free version history, cloud backup, and full diffs of your content experiments forever.
+
+## If you only do one thing tonight
+
+Unzip reader-kit/, run node server.mjs, and open http://localhost:4310. Log just your last five posts across whatever platforms you use, run node scripts/weekly-report.mjs, and cancel at least one monthly SaaS subscription you stopped opening two months ago.
+
+👉 How much are you currently paying per month across your content, scheduling, and analytics stack? Drop the number (and the tool you wish you could replace) in the comments.
+
+👉 Next Sunday (Jan 3), I am dropping my 2026 hidden-gem vault: 14 free websites (starting with Prompt Motion's 240 Claude video prompts) that make Claude Code feel like a full design and engineering studio. Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. If you know a creator paying $150+/month for dashboards they barely open, restack this issue so they can steal the $0 local version.

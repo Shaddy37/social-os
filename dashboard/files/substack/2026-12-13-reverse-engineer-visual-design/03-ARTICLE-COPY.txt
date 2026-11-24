@@ -1,0 +1,289 @@
+﻿[IMAGE: images/cover.jpg]
+
+Most AI-generated infographics fail the moment someone zooms in on a phone. The text blurs, the logos warp into weird sci-fi approximations, the spacing shifts between cards, and every single post looks like a different brand made it.
+
+Meanwhile, the top technical creators on LinkedIn and Substack ship clean, sharp diagrams every week that look like a senior product designer spent four hours in Figma. They are not doing it from scratch, and they are definitely not rolling dice with an image model for text-heavy visuals. They build from proven structural shapes: a 3-stack comparison, a numbered process grid, a split versus card, or a clean funnel.
+
+Here is the workflow that separates borrowing structural math from lazily copying another creator. You hand one winning reference to Claude Vision and ask it to extract only the geometry into a clean JSON spec: canvas ratio, margins, column counts, typography scale, and slot character budgets. Zero words, zero colors, zero stolen icons. Then you bind that geometry to your own tokens.css, compile clean HTML, render at 2x Retina in headless Chromium with Playwright (https://playwright.dev/docs/screenshots), and run an automated DOM auditor that fails any graphic with text overflow, overlapping boxes, or clipped margins before you ever look at it.
+
+## What you get in this build
+
+- The Reference-to-JSON extraction prompt that strips away another creator's colors and copy while keeping the exact spatial ratios that made the layout scannable.
+- A real layout-spec.json example for a high-performing 3-frame stacked comparison layout.
+- Your brand token stylesheet (design/tokens.css) so every graphic you ship shares one unmistakable visual identity.
+- The Playwright 2x Retina renderer + automated DOM QA script (render-and-qa.mjs) that checks overflow, bounding-box collisions, edge safe zones, and contrast automatically.
+- A concrete before-and-after QA run showing the exact broken pixels Playwright catches that human eyes miss when rushing.
+- The complete downloadable reader-kit/ with the spec schema, token file, sample HTML template, and working Playwright QA script.
+
+👉 Every Sunday I publish one complete, runnable AI engineering workflow like this. Subscribe to Shadab Do AI. No spam, no paywall. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+## Pick your lane before you start
+
+- The 15-minute lane (Playwright DOM QA on your existing graphics): Grab scripts/render-and-qa.mjs from the kit and point it at any HTML visual you already make. You immediately get 2x Retina PNG exports and automatic overflow/overlap failure reports.
+- The full design-system lane (Spec Extraction + Brand Tokens + Template Library + Repeat Guard): Build a reusable library of 6 to 10 proven layout skeletons in your own brand so next week's visual takes 90 seconds of JSON editing.
+
+[IMAGE: images/diagram.png] Caption: Steal the math, never the paint: extract layout geometry into JSON, apply your own tokens.css, and let Chromium verify every pixel.
+
+## Why HTML + Playwright crushes image models for teaching visuals
+
+Image models are amazing for editorial covers, textures, and mood illustrations (the Risograph cover at the top of this article was generated as editorial art with zero text). They are the wrong tool for structured educational diagrams.
+
+When a visual carries real code flags, real tool logos, exact numbers, or multi-step flows, HTML rendered in real Chrome wins on every axis:
+
+1. Pixel-perfect typography: Zero warped letters, zero hallucinated spelling errors, razor-sharp 2x Retina kerning.
+2. Real vector logos: Drop crisp SVGs straight from SVGL (https://svgl.app/) or Simple Icons (https://simpleicons.org/) instead of blurry generated knockoffs.
+3. Exact brand consistency: Change one variable in tokens.css and every template in your library updates cleanly.
+4. Machine-verifiable QA: You cannot query bounding boxes inside a generated JPEG, but Chromium's DOM tells you to the exact pixel if a headline spilled outside its card.
+
+> Use image models for mood and illustration. Use HTML, CSS tokens, and Playwright for every visual that carries words, numbers, or real logos.
+
+## Step 1: Set up the design-engineering repo
+
+```
+visual-os/
+  CLAUDE.md                    # Design system rules + hard bans
+  design/
+    tokens.css                 # Your colors, fonts, radii, spacing scale
+    logos/                     # Verified SVG logos (brand colored)
+  specs/
+    3-stack-setup.json         # Extracted layout geometry (zero stolen copy)
+  templates/
+    3-stack-setup/
+      skeleton.html            # Reusable HTML/CSS wired to tokens.css
+  scripts/
+    render-and-qa.mjs          # Renders 2x PNG + runs DOM collision & overflow QA
+    repeat-guard.mjs           # Blocks reusing the same layout twice in a row
+  graphics/
+    2026-12-13-code-mode/
+      data.json                # Only the copy & logo paths for this post
+      out/graphic.png          # Final verified 2400x3000 Retina PNG
+      out/qa-report.json       # Automated pass/fail breakdown
+```
+
+Install Playwright once in the project folder:
+
+```
+mkdir visual-os && cd visual-os
+npm init -y
+npm install playwright
+npx playwright install chromium
+```
+
+## Step 2: Extract pure geometry from a winning reference
+
+Never drop a screenshot of another creator's post into Claude and say 'make one like this about my topic.' When you do that, the model copies their blue highlighter bars, their grid paper background, their font pairings, and sometimes even their exact phrasing. Your audience notices immediately.
+
+Instead, run a strict two-stage separation. Stage 1 extracts ONLY spatial geometry into a clean JSON spec. Paste this prompt into Claude Code along with one saved reference image:
+
+```
+PROMPT: Reference-to-JSON Geometry Extractor (Zero Style Theft)
+
+Input: Inspect the attached reference graphic.
+Task: Output a pure spatial geometry spec saved to specs/<layout-name>.json.
+
+Extract ONLY structural math:
+1. Canvas aspect ratio and target px dimensions (e.g. 1200x1500 for 4:5 LinkedIn/IG).
+2. Outer padding (top, right, bottom, left) and vertical rhythm gaps.
+3. Zone breakdown from top to bottom (header zone, main grid/stack, footer zone) with % height budgets.
+4. Card/module count, column structure, and internal alignment (left-aligned vs centered).
+5. Typography scale ratios (headline px, subhead px, card title px, body px) and strict character limits per slot so nothing wraps past 2 lines.
+6. Visual hierarchy mechanism (e.g. numbered step chip + divider + bottom tag).
+
+STRICT EXCLUSIONS:
+- Extract ZERO colors, ZERO fonts, ZERO copy, ZERO brand names, ZERO background textures from the reference.
+- Replace every content area with abstract slot names and max character counts.
+```
+
+Here is what a clean extracted specs/3-stack-setup.json looks like. Notice how you can reuse this exact structural shape for a hundred completely original posts in your own brand:
+
+```
+{
+  "layoutId": "3-stack-setup",
+  "canvas": { "width": 1200, "height": 1500, "safeMarginPx": 64 },
+  "zones": {
+    "header": { "maxHeightPx": 230, "align": "left" },
+    "stack": { "cards": 3, "gapPx": 26, "direction": "column" },
+    "footer": { "heightPx": 76, "align": "space-between" }
+  },
+  "slots": {
+    "eyebrow": { "maxChars": 24, "fontPx": 18, "weight": 800 },
+    "headline": { "maxChars": 46, "maxLines": 2, "fontPx": 58, "weight": 900 },
+    "subhead": { "maxChars": 88, "maxLines": 2, "fontPx": 24, "weight": 500 },
+    "cardTitle": { "maxChars": 34, "maxLines": 1, "fontPx": 28, "weight": 800 },
+    "cardBody": { "maxChars": 105, "maxLines": 2, "fontPx": 21, "weight": 500 },
+    "cardBadge": { "maxChars": 16, "fontPx": 15, "weight": 800 }
+  }
+}
+```
+
+## Step 3: Bind your visual identity once in tokens.css
+
+Now apply your own paint through one CSS custom-properties file. Every single template in templates/ imports ../../design/tokens.css. That means whether you build a 3-stack comparison, a 6-card workflow grid, or a split before/after card, the output looks unmistakably yours:
+
+```
+/* design/tokens.css : Your Single Brand Identity Layer */
+:root {
+  --bg-canvas: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F7F7FA;
+  --border-thin: #E4E4EC;
+
+  --ink-primary: #0B0B0F;
+  --ink-secondary: #4C4C5A;
+  --ink-muted: #70707E;
+
+  --accent-1: #6D28D9;
+  --accent-2: #C026D3;
+  --accent-3: #EA580C;
+  --brand-grad: linear-gradient(90deg, #6D28D9 0%, #C026D3 52%, #EA580C 100%);
+
+  --font-display: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Liberation Mono", monospace;
+
+  --radius-card: 20px;
+  --radius-pill: 999px;
+  --shadow-soft: 0 10px 28px rgba(11, 11, 15, 0.05);
+}
+```
+
+Keep two hard taste rules inside your tokens: never mix more than two font families, and never turn on italics in bold display headings. Clean contrast beats decorative gradients every time.
+
+👉 Know a solo founder or developer-marketer still burning hours fighting alignment in design tools? Send them this reverse-engineering workflow.
+
+## Step 4: Render at 2x Retina and run automated DOM QA in Playwright
+
+This is the step almost nobody builds, and it is the exact reason automated graphics usually break after week two. Instead of trusting that a longer title fit inside its box, Playwright opens your compiled HTML inside real Chromium, renders a razor-sharp 2x Retina PNG, and runs four deterministic geometry assertions directly against the live DOM:
+
+1. Canvas overflow check: Fails if document.documentElement.scrollHeight > canvasHeight or scrollWidth > canvasWidth.
+2. Card text-clipping check: Inspects every [data-slot] element and fails if el.scrollHeight > el.clientHeight + 2 or el.scrollWidth > el.clientWidth + 2.
+3. Safe-margin check: Measures every visible [data-check-box] via getBoundingClientRect() and fails if any element encroaches inside the 48px outer border.
+4. Pairwise collision check: Tests every sibling card/module rectangle against every other one and fails if any two boxes overlap by more than 1px.
+
+```
+// scripts/render-and-qa.mjs : Real Chrome 2x Render + Deterministic DOM QA
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const htmlFile = process.argv[2];
+const outPng = process.argv[3] || htmlFile.replace(/\.html$/, '.png');
+if (!htmlFile) {
+  console.error('Usage: node scripts/render-and-qa.mjs <input.html> [out.png]');
+  process.exit(2);
+}
+
+const browser = await chromium.launch();
+const page = await browser.newPage({
+  viewport: { width: 1200, height: 1500 },
+  deviceScaleFactor: 2
+});
+
+await page.goto('file://' + path.resolve(htmlFile), { waitUntil: 'load' });
+await page.evaluate(() => document.fonts.ready);
+
+const report = await page.evaluate(() => {
+  const W = 1200, H = 1500, MARGIN = 48;
+  const fails = [];
+
+  // 1. Canvas overflow
+  if (document.documentElement.scrollWidth > W + 1) {
+    fails.push(`Canvas horizontal overflow: ${document.documentElement.scrollWidth}px > ${W}px`);
+  }
+  if (document.documentElement.scrollHeight > H + 1) {
+    fails.push(`Canvas vertical overflow: ${document.documentElement.scrollHeight}px > ${H}px`);
+  }
+
+  // 2. Slot clipping
+  document.querySelectorAll('[data-slot]').forEach((el) => {
+    if (el.scrollHeight > el.clientHeight + 2) {
+      fails.push(`Slot "${el.dataset.slot}" clips vertically (${el.scrollHeight}px > ${el.clientHeight}px)`);
+    }
+    if (el.scrollWidth > el.clientWidth + 2) {
+      fails.push(`Slot "${el.dataset.slot}" overflows horizontally (${el.scrollWidth}px > ${el.clientWidth}px)`);
+    }
+  });
+
+  // 3. Safe margin + 4. Pairwise box collisions
+  const boxes = [...document.querySelectorAll('[data-check-box]')].map((el, i) => {
+    const r = el.getBoundingClientRect();
+    return { name: el.dataset.checkBox || `box-${i}`, left: r.left, top: r.top, right: r.right, bottom: r.bottom };
+  });
+
+  for (const b of boxes) {
+    if (b.left < MARGIN || b.top < MARGIN || b.right > W - MARGIN || b.bottom > H - MARGIN) {
+      fails.push(`Box "${b.name}" touches outer safe margin (${Math.round(b.left)},${Math.round(b.top)},${Math.round(b.right)},${Math.round(b.bottom)})`);
+    }
+  }
+
+  for (let i = 0; i < boxes.length; i++) {
+    for (let j = i + 1; j < boxes.length; j++) {
+      const a = boxes[i], b = boxes[j];
+      const overlapX = Math.min(a.right, b.right) - Math.max(a.left, b.left);
+      const overlapY = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
+      if (overlapX > 1 && overlapY > 1) {
+        fails.push(`Overlap detected between "${a.name}" and "${b.name}" (${Math.round(overlapX)}x${Math.round(overlapY)}px)`);
+      }
+    }
+  }
+
+  return { pass: fails.length === 0, failCount: fails.length, fails };
+});
+
+await page.screenshot({ path: outPng, clip: { x: 0, y: 0, width: 1200, height: 1500 } });
+await browser.close();
+
+const reportPath = outPng.replace(/\.png$/, '-qa.json');
+fs.writeFileSync(reportPath, JSON.stringify(report, null, 2));
+
+if (!report.pass) {
+  console.error(`VISUAL QA FAILED (${report.failCount} issues):`);
+  report.fails.forEach(f => console.error('  FIX: ' + f));
+  process.exit(1);
+}
+console.log(`VISUAL QA PASS (0 issues) -> ${outPng}`);
+```
+
+If you want regression protection across template edits too, Playwright's built-in visual snapshot testing (https://playwright.dev/docs/test-snapshots) (toHaveScreenshot()) can diff pixel changes automatically whenever you tweak tokens.css.
+
+## Real before-and-after catch: what the QA script saves you from
+
+Here is a real failure pattern that happens constantly when an agent fills a 3-stack comparison card without DOM checks:
+
+```
+BEFORE QA (Silent broken render):
+- Headline wrote 61 characters -> wrapped to 3 lines -> pushed Card 3 down by 54px.
+- Card 3 bottom edge landed at y=1472px, colliding directly with the footer divider at y=1412px.
+- Human glancing at a tiny thumbnail missed the 12px footer squeeze until after posting.
+
+AFTER RUNNING render-and-qa.mjs:
+VISUAL QA FAILED (2 issues):
+  FIX: Slot "headline" clips vertically (214px > 142px)
+  FIX: Overlap detected between "card-3" and "footer" (1072x60px)
+
+CLAUDE CODE SELF-FIX LOOP (12 seconds):
+- Shortened headline from 61 chars to 41 chars (fits 2 lines cleanly).
+- Re-ran render-and-qa.mjs -> VISUAL QA PASS (0 issues) -> out/graphic.png (2400x3000).
+```
+
+Because the script exits with code 1 and prints exact FIX: lines naming the offending slot, Claude Code repairs the exact slot on its own without you manually opening Photoshop or Figma.
+
+## Step 5: Add a 20-line repeat guard so your feed never goes stale
+
+Even a killer layout dies if your audience sees the exact same 3-stack card five days in a row. Log every shipped post's layoutId in calendar/history.json and let a tiny repeat-guard.mjs script block any layout used in your last three posts. After four weeks, you naturally accumulate 6 to 8 proven skeletons in templates/, and your feed looks fresh, cohesive, and engineered.
+
+## Honest limits and what breaks in practice
+
+- DOM checks cannot judge visual taste: Passing zero overlaps and clean margins proves your layout is structurally sound, not that your color hierarchy feels exciting. Always eyeball the rendered PNG at mobile size (360px wide) before posting.
+- Missing local fonts silently fall back: If tokens.css asks for Inter or Space Grotesk and your machine does not have it installed, Chromium falls back to Arial or DejaVu Sans, changing line wrap widths. Bundle the WOFF2 files locally in design/fonts/.
+- Not every visual belongs in HTML: Editorial storytelling art, cartoons, and organic illustrations belong to image generation or a real illustrator. Keep HTML + Playwright focused on structured frameworks, comparison cards, workflows, and scorecards.
+- Never ship another creator's signature gimmicks: Respect the boundary. Borrow the column math, whitespace rhythm, and card density; never copy someone else's signature palette, mascot, catchphrases, or exact wording.
+
+## If you only do one thing tonight
+
+Save one teaching graphic from your LinkedIn or X bookmarks that made you stop scrolling this week. Run the Reference-to-JSON prompt from this issue to extract its geometry, drop the sample template and render-and-qa.mjs from the reader-kit/ into a folder, and export your first QA-verified 2x Retina PNG in under ten minutes.
+
+👉 Which visual format performs best in your niche right now (comparison cards, workflow diagrams, checklists, or timelines)? Reply in the comments and I will share the JSON layout spec for the top two requests.
+
+👉 Next Sunday (Dec 20), I am walking through the 90-Minute SaaS Waitlist Launch System: Claude Code + Supabase + Cloudflare Workers + the exact first-100-users launch checklist I use for real products. Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. If you know a builder still fighting blurry AI-generated text on infographics, restack this guide so they switch to real Chrome + Playwright QA.

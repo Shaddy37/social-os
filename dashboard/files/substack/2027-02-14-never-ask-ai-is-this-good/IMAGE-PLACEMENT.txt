@@ -1,0 +1,9 @@
+﻿images/cover.jpg
+Placement: very top of the body (also upload as the post cover / social preview image in Substack Settings)
+Caption: none
+Alt text: Risograph editorial illustration showing three magnifying lenses (security shield, layout grid ruler, and editor check/X stamp) inspecting a web blueprint on a pedestal and spotlighting three hidden orange bugs, while a crossed-out smiling yes-man cloud floats in the corner.
+
+images/diagram.png
+Placement: directly under the 'Pick your lane before you start' section
+Caption: Never let the thread that wrote your feature grade its own homework: run deterministic checks first, then 3 hostile critics in fresh context.
+Alt text: Six-step 3-Hat Hostile Review System: ban praise in fresh context, run Hat 1 Security audit, Hat 2 Playwright + Design critic, Hat 3 Skeptical Reader pass, pre-ship-audit.mjs static gate, and ship verdict fixing P0 blockers only.

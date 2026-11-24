@@ -1,0 +1,9 @@
+﻿images/cover.jpg
+Placement: very top of the body (also upload as the post cover / social preview image in Substack Settings)
+Caption: none
+Alt text: Risograph editorial illustration showing a torn broken spreadsheet transforming into a clean formula-driven grid with flow arrows, rising profit bars, a glowing orange fx keycap, and a broom sweeping away an error bug.
+
+images/diagram.png
+Placement: directly under the 'Pick your lane before you start' section
+Caption: Never trust hardcoded numbers from an LLM: enforce live formulas, Wall Street color rules, LibreOffice recalculation, and automated Python auditing.
+Alt text: Six-step Claude + Excel workflow: install Claude for Excel or xlsx skill, isolate blue editable inputs, run 1 of 10 live-formula model prompts, recalculate via LibreOffice, validate with validate_workbook.py, and stress-test scenarios.

@@ -1,0 +1,30 @@
+{
+  "banned_characters": ["\u2014", "\u2013"],
+  "banned_words": [
+    "leverage", "utilize", "game-changer", "game changer", "delve",
+    "seamless", "robust", "crucial", "pivotal", "tapestry",
+    "revolutionize", "moreover", "holistic", "unlock", "supercharge",
+    "elevate", "additionally", "bolster", "interplay", "intricate",
+    "meticulous", "meticulously", "showcase", "showcases", "showcasing",
+    "testament", "underscore", "underscores", "vibrant", "fostering",
+    "groundbreaking", "cutting-edge", "transformative", "empower",
+    "empowering", "boasts", "unleash"
+  ],
+  "banned_phrases": [
+    "let's dive in", "what do you think?", "in today's world",
+    "in today's", "the future of", "in conclusion", "buckle up",
+    "read that again", "let that sink in", "that's the real win",
+    "at its core", "the real question is", "what really matters",
+    "let's explore", "let's break this down", "let's unpack",
+    "without further ado", "here's the thing", "let's be honest",
+    "real talk", "don't get me wrong", "i'm not saying",
+    "serves as", "stands as", "plays a key role", "evolving landscape",
+    "exciting times ahead", "experts say", "studies show",
+    "changes everything", "mind-blowing", "deep dive"
+  ],
+  "banned_patterns": [
+    "\\bit'?s not [^.]{1,45}, it'?s\\b",
+    "\\bnot just [^.]{1,45}, (but|it'?s)\\b",
+    "\\bnot only [^.]{1,45}, but\\b"
+  ]
+}

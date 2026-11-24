@@ -1,0 +1,9 @@
+﻿images/cover.jpg
+Placement: very top of the body (also upload as the post cover / social preview image in Substack Settings)
+Caption: none
+Alt text: Risograph editorial illustration showing an orange squeegee brush wiping a cluttered grey-purple AI website wireframe on the left into a crisp Swiss-grid editorial webpage with clean cards and vibrant accents on the right.
+
+images/diagram.png
+Placement: directly under the 'Pick your lane before you start' section
+Caption: Six deterministic steps to turn a generic AI draft into a clean, trustworthy interface without hiring a $10K design agency.
+Alt text: Six-step 1-Line AI Design Polish pipeline: run unslop-check.mjs, point Claude at unslop-ui RULES.md, install emilkowalski/skills, run impeccable audit, add 1-2 Magic UI accents, and verify 390px mobile.

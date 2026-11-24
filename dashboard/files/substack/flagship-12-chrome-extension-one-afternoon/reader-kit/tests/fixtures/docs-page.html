@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Rate limits - Acme API Docs</title><style>
+body{margin:0;font:16px/1.6 Inter,system-ui,Arial,sans-serif;color:#1f2330;background:#fff}
+.layout{display:grid;grid-template-columns:220px 1fr 200px;gap:40px;max-width:1240px;margin:0 auto;padding:32px 24px}
+.sidebar ul{list-style:none;padding:0;margin:0}.sidebar li{margin:6px 0}.sidebar a,.toc a{color:#4b5263;text-decoration:none;display:block;font-size:14px}
+h1{font-size:34px;margin:0 0 12px}h2{font-size:22px;margin:28px 0 10px}
+code{background:#f1f2f6;padding:2px 6px;border-radius:5px;font-size:14px}
+pre{background:#0f1220;color:#e7e9f2;padding:14px 16px;border-radius:10px;overflow:auto}pre code{background:none;padding:0}
+table{border-collapse:collapse}th,td{border:1px solid #e3e5ec;padding:6px 12px;text-align:left}
+.note{background:#f5f0ff;border-left:4px solid #6D28D9;padding:8px 14px;border-radius:6px}
+.toc{font-size:14px;color:#6b7080}footer{text-align:center;color:#8a8fa0;padding:20px;font-size:13px}
+</style></head><body>
+<div class="layout">
+<nav class="sidebar"><ul><li><a href="/docs">Introduction</a></li><li><a href="/docs/auth">Authentication</a></li><li><a href="/docs/limits">Rate limits</a></li><li><a href="/docs/errors">Error codes</a></li></ul></nav>
+<main class="markdown-body">
+<h1>Rate limits</h1>
+<p>Every API key has two limits: requests per minute and tokens per day. When you go over either one, the API answers with status <code>429</code> and a <code>Retry-After</code> header.</p>
+<aside class="note"><p><strong>Note:</strong> Limits apply per key, not per account. Two keys on one account get two separate limits.</p></aside>
+<h2>Limits by plan</h2>
+<table>
+<thead><tr><th>Plan</th><th>Requests per minute</th><th>Tokens per day</th></tr></thead>
+<tbody><tr><td>Free</td><td>20</td><td>50,000</td></tr><tr><td>Pro</td><td>600</td><td>5,000,000</td></tr></tbody>
+</table>
+<h2>Handle a 429 safely</h2>
+<ol>
+<li>Read the <code>Retry-After</code> header.
+<ul><li>It is in seconds.</li><li>It can be zero.</li></ul>
+</li>
+<li>Wait, then retry with exponential backoff.</li>
+<li>Log the request ID so support can trace it.</li>
+</ol>
+<pre><code class="language-bash">curl -i https://api.acme.dev/v1/items \
+  -H "Authorization: Bearer $ACME_KEY"</code></pre>
+<pre><code class="language-python">import time, requests
+
+def get_with_retry(url, key, tries=5):
+    for attempt in range(tries):
+        r = requests.get(url, headers={"Authorization": f"Bearer {key}"})
+        if r.status_code != 429:
+            return r
+        time.sleep(int(r.headers.get("Retry-After", 2 ** attempt)))
+    raise RuntimeError("still rate limited")</code></pre>
+<h2>Checklist before launch</h2>
+<ul class="task-list">
+<li><input type="checkbox" checked disabled> Store keys in environment variables</li>
+<li><input type="checkbox" disabled> Add backoff to every client</li>
+</ul>
+<details><summary>Do failed requests count toward the limit?</summary><p>Yes. Every request that reaches the API counts, including ones that return an error.</p></details>
+</main>
+<aside class="toc"><p>On this page</p><a href="#a">Limits by plan</a><a href="#b">Handle a 429</a></aside>
+</div>
+<footer>Acme Inc. Docs version 4.2</footer>
+</body></html>

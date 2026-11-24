@@ -1,0 +1,16 @@
+Build a clean, zero-bloat local replacement for [TOOL NAME].
+
+Goal: Replace my $[AMOUNT]/mo [TOOL NAME] subscription with a fast local app on 127.0.0.1.
+
+Hard constraints:
+1. Stack: Node 20+ built-in node:http, ZERO frontend build step, ONE clean public/index.html file.
+2. Storage: Single Git-friendly data/store.json with atomic temp-file writes + 1-click CSV import/export.
+3. Features (ONLY these 4):
+   - [Feature 1]
+   - [Feature 2]
+   - [Feature 3]
+   - [Feature 4]
+4. UI: High-contrast white background, crisp 1px borders, tabular numbers, zero clutter.
+5. Security: Bind strictly to 127.0.0.1 (never 0.0.0.0).
+
+Before finishing: start the server, smoke-test every API endpoint, and verify zero console errors.

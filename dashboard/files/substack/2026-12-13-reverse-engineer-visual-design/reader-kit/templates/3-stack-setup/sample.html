@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../design/tokens.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1200px; height: 1500px; overflow: hidden;
+    background: var(--bg-canvas); color: var(--ink-primary);
+    font-family: var(--font-display);
+    padding: 64px 72px; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .header { display: flex; flex-direction: column; gap: 16px; }
+  .eyebrow { font-size: 18px; font-weight: 800; letter-spacing: 2.2px; color: var(--accent-1); }
+  h1 { font-size: 58px; line-height: 1.08; font-weight: 900; letter-spacing: -1.5px; max-height: 142px; overflow: hidden; }
+  .grad { background: var(--brand-grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .sub { font-size: 24px; line-height: 1.38; color: var(--ink-secondary); font-weight: 500; }
+  .stack { display: flex; flex-direction: column; gap: 26px; margin: 28px 0; }
+  .card {
+    border: 2px solid var(--border-thin); border-radius: var(--radius-card);
+    padding: 32px 36px; background: var(--bg-card); box-shadow: var(--shadow-soft);
+    border-left: 8px solid var(--accent-1);
+  }
+  .card.c2 { border-left-color: var(--accent-2); }
+  .card.c3 { border-left-color: var(--accent-3); }
+  .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .card-title { font-size: 28px; font-weight: 800; }
+  .pill { font-size: 15px; font-weight: 800; padding: 6px 14px; border-radius: var(--radius-pill); background: var(--bg-subtle); color: var(--accent-1); }
+  .card-body { font-size: 21px; line-height: 1.45; color: var(--ink-secondary); }
+  .footer {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 24px; border-top: 2px solid var(--border-thin);
+    font-size: 20px; font-weight: 800; color: var(--ink-primary);
+  }
+  .footer-right { color: var(--ink-muted); font-weight: 600; font-size: 18px; }
+</style>
+</head>
+<body>
+  <header class="header" data-check-box="header">
+    <div class="eyebrow" data-slot="eyebrow">VISUAL ENGINEERING</div>
+    <h1 data-slot="headline">3 stages to ship <span class="grad">sharp graphics</span> with code</h1>
+    <p class="sub" data-slot="subhead">Extract proven spacing into JSON, apply your brand tokens, and verify every pixel in real Chrome.</p>
+  </header>
+
+  <section class="stack">
+    <article class="card c1" data-check-box="card-1">
+      <div class="card-top">
+        <div class="card-title" data-slot="card-1-title">01. Extract layout math</div>
+        <span class="pill">specs/*.json</span>
+      </div>
+      <p class="card-body" data-slot="card-1-body">Capture canvas ratio, safe margins, column rhythm, and strict character caps. Never copy colors or wording.</p>
+    </article>
+
+    <article class="card c2" data-check-box="card-2">
+      <div class="card-top">
+        <div class="card-title" data-slot="card-2-title">02. Bind your CSS tokens</div>
+        <span class="pill">tokens.css</span>
+      </div>
+      <p class="card-body" data-slot="card-2-body">Lock one font stack, crisp light ink contrast, your accent gradient, and verified SVG tool logos.</p>
+    </article>
+
+    <article class="card c3" data-check-box="card-3">
+      <div class="card-top">
+        <div class="card-title" data-slot="card-3-title">03. Enforce Playwright QA</div>
+        <span class="pill">0 FAIL gate</span>
+      </div>
+      <p class="card-body" data-slot="card-3-body">Render 2x Retina PNGs and fail automatically on text clipping, margin breaches, or overlapping cards.</p>
+    </article>
+  </section>
+
+  <footer class="footer" data-check-box="footer">
+    <span>Your Full Name</span>
+    <span class="footer-right">Save this for your next build</span>
+  </footer>
+</body>
+</html>

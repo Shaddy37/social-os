@@ -1,0 +1,106 @@
+﻿[IMAGE: images/cover.jpg]
+
+Watch any indie SaaS launch video on X or LinkedIn this week.
+
+Half of them look like a shaky 90-second Loom screen recording where the founder clears their throat for twelve seconds before clicking a button. The other half used an AI video generator, so the product UI melts into alien gibberish by second four.
+
+Meanwhile, hiring a real motion studio for a crisp 20-second kinetic launch film costs $3,000 to $8,000 and takes two weeks of revisions every time you rename a button.
+
+Here is the shortcut almost nobody outside a handful of hardcore Claude Code builders is using yet: code the video as a single deterministic HTML file, scrub it frame-by-frame with Playwright, and stitch it into a lossless 60fps MP4 with FFmpeg.
+
+Because the browser renders real DOM typography, real SVG brand logos, real spring physics, and real UI cards at 1920x1080, every single pixel is razor sharp. Change one headline in a JSON file, re-run one command, and ten seconds later you have both a 16:9 launch film for X/LinkedIn and a 9:16 vertical clip for Reels and Shorts.
+
+## Two things before we start
+
+- Open the starter stage first: Unzip reader-kit/ and double-click launch-film.html in Chrome right now. Drag the scrubber slider at the bottom to preview every beat live at 60fps before installing anything.
+- Send this to a founder launching next month: If they are about to drop $4K on a launch teaser or post another rambling Loom video, this saves them a week and a few thousand dollars.
+
+👉 Want one concrete AI builder workflow + runnable starter kit every Sunday (zero theory, zero fluff)? Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+[IMAGE: images/diagram.png] Caption: One HTML file, one deterministic seek(t) clock, zero blurry AI text: export both 16:9 LinkedIn and 9:16 Reels from the same source.
+
+## Why screen-recording CSS animations fails (and the 1 trick that fixes it)
+
+If you ask Claude Code to 'make an animated HTML page and record the screen', it will write CSS @keyframes or requestAnimationFrame. When headless Chromium records that in real time on a normal laptop, frames drop randomly, easing stutters, and audio drifts out of sync by second seven.
+
+Professional code-driven video engines (like Remotion (https://www.remotion.dev/) and open-source single-file pipelines like Kadr (https://github.com/ibsleman/kadr)) eliminate frame drops with one dead-simple engineering rule:
+
+> Never let the wall clock drive your video. Expose one global function, window.seek(t), that renders the exact visual state for any timestamp t in seconds.
+
+When your HTML file exposes window.seek(t), Playwright does not care if a heavy blur frame takes 8 milliseconds or 180 milliseconds to paint. It sets t = frame / 60, waits one paint tick, snaps PNG frame 0042.png, and steps to frame 0043. The resulting MP4 plays back at buttery, locked 60.000fps on every phone on earth.
+
+## Your first 20 minutes: build and export your first launch film
+
+### Minutes 0 to 5: Lock a tight 15-second beat map
+
+Long launch videos die at second four. Keep your first film to exactly 15 seconds across 4 beats inside beats.json:
+
+1. 0.0s to 3.2s (The Hook): One punchy problem statement (max 6 words). Example: 'Stop shipping blind on Friday.'
+2. 3.2s to 7.0s (The Proof Stat): One bold animated counter card showing the before/after metric (e.g., '47 manual checks -> 1 command').
+3. 7.0s to 12.2s (The Product Card): Clean stylized UI frame sliding in with spring easing and an active glowing highlight cursor clicking the core action.
+4. 12.2s to 15.0s (The End Card): Product name, crisp 5-word promise, and short URL.
+
+### Minutes 5 to 12: Customize launch-film.html with Claude Code
+
+Open the included reader-kit/launch-film.html in Claude Code and paste this exact prompt (notice how it enforces deterministic window.seek(t) math and forbids wall-clock CSS animations):
+
+```
+PROMPT: Customize launch-film.html for my product
+
+Read launch-film.html and beats.json first.
+Update the 4 scenes for my product:
+- Product name: [YOUR PRODUCT]
+- 1-line problem hook (<= 6 words): [YOUR HOOK]
+- Concrete metric proof: [BEFORE -> AFTER]
+- Core UI card: [DESCRIBE THE 1 SCREENSHOT OR INTERACTIVE CARD TO SHOW]
+- End-card URL: [YOUR DOMAIN]
+
+Hard rendering rules:
+1. EVERY animation MUST be computed purely from `t` inside `window.seek(t)` using cubic ease-out or spring math. ZERO CSS keyframes, ZERO setInterval, ZERO wall-clock Date.now().
+2. Support both 16:9 (1920x1080) and 9:16 (1080x1920) cleanly via `?ratio=9:16` query param.
+3. Keep high contrast on a crisp off-white or deep obsidian stage; minimum body font 42px so it reads effortlessly on mobile feeds.
+4. Keep the interactive bottom preview slider visible ONLY when `?capture=1` is NOT in the URL.
+```
+
+👉 Know an indie hacker launching on Product Hunt or X next week? Send them this 1-file 60fps video kit.
+
+### Minutes 12 to 20: Capture 900 crisp frames and encode H.264 MP4
+
+Once the live browser preview feels snappy, run two commands from the kit. Playwright renders every frame cleanly at ?capture=1, and FFmpeg (https://ffmpeg.org/ffmpeg.html) stitches them into a social-ready MP4:
+
+```
+# 1. Install Playwright once (if not already installed)
+npm install playwright
+
+# 2. Render 16:9 landscape frames (15s @ 60fps = 900 frames)
+node scripts/capture-frames.mjs --fps=60 --duration=15 --ratio=16:9
+
+# 3. Encode crisp social-compatible H.264 MP4 (with optional CC0 music bed)
+ffmpeg -y -framerate 60 -i frames/frame_%05d.png \
+  -c:v libx264 -pix_fmt yuv420p -crf 16 -movflags +faststart \
+  output/launch-16x9.mp4
+
+# Bonus: Export vertical 9:16 Reels/Shorts from the exact same HTML file
+node scripts/capture-frames.mjs --fps=60 --duration=15 --ratio=9:16 --out=frames-vertical
+ffmpeg -y -framerate 60 -i frames-vertical/frame_%05d.png \
+  -c:v libx264 -pix_fmt yuv420p -crf 16 -movflags +faststart \
+  output/launch-9x16.mp4
+```
+
+Pro tip for pairing audio: grab a clean Openverse (https://openverse.org/) CC0 beat or record a tight 14-second voiceover, then add -i track.mp3 -shortest -c:a aac -b:a 192k right into that FFmpeg line. If you want camera/motion vocabulary ideas before prompting Claude, pair this with Prompt Motion (https://prompt-motion.com/) so you describe exact dolly, whip-pan, and spring timings instead of saying 'make it smooth'.
+
+## Where this falls short (honest engineering trade-offs)
+
+- Not for photoreal human scenes: HTML/SVG video dominates for UI reveals, typography, charts, code demos, and SaaS product explainers. If you need realistic actors or cinematic outdoor B-roll, use a video model or shoot real footage on a phone.
+- 60fps x 15 seconds = 900 PNGs (~20 to 45 seconds to capture): While iterating on copy and timing, run --fps=24 or scrub live in Chrome first. Flip to --fps=60 only for the final export.
+- Custom fonts must load before frame 0: The included capture-frames.mjs explicitly waits for document.fonts.ready before snapping frame 1 so you never get a mid-video fallback font flash.
+
+## If you only do one thing today
+
+Unzip reader-kit/, open launch-film.html in Chrome, and drag the scrubber across all 15 seconds. Once you see how fast you can edit a real 60fps kinetic video in plain text and re-export both 16:9 and 9:16 without touching a timeline editor, you will never go back to sloppy screen recordings.
+
+👉 What product or feature are you launching next? Drop a 1-line description in the comments and I will reply with a sharp 4-beat 15-second script you can drop straight into beats.json.
+
+👉 Next Sunday (Feb 7): If I Lost Every Paid Subscription Tomorrow, This Verified $0 AI Builder Stack Would Still Let Me Ship Production Apps (exact Nov 2026 free-tier limits, traps to avoid, and a runnable stack-check kit). Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. Restack this for every developer who ships great software and then hides it behind a blurry 2-minute Loom video.

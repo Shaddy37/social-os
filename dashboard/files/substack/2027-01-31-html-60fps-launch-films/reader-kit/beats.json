@@ -1,0 +1,11 @@
+{
+  "fps": 60,
+  "durationSeconds": 15,
+  "brandAccent": "#6D28D9",
+  "beats": [
+    { "id": 1, "start": 0.0, "end": 3.2, "kicker": "THE OLD WAY", "headline": "Stop shipping blind on Friday." },
+    { "id": 2, "start": 3.2, "end": 7.0, "kicker": "ONE COMMAND", "metricFrom": 47, "metricTo": 1, "label": "Manual pre-launch checks cut to 1 automated gate." },
+    { "id": 3, "start": 7.0, "end": 12.2, "kicker": "LIVE IN 12 SECONDS", "cardTitle": "Pre-Ship Audit: 100% PASS", "items": ["Auth & RLS verified", "Zero leaked secrets", "Mobile layout clean"] },
+    { "id": 4, "start": 12.2, "end": 15.0, "product": "ShipGate CLI", "cta": "Try it free at shipgate.dev" }
+  ]
+}

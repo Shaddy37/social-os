@@ -1,0 +1,487 @@
+﻿[IMAGE: images/cover.jpg]
+
+Every day I paste web pages into Claude. Docs, articles, GitHub issues, pricing pages, long threads I do not have time to read.
+
+And for a long time, every day I also pasted the cookie banner. The site menu. The "Subscribe to our newsletter" box. Twelve related links. A footer with the copyright line. Claude would read all of it, burn tokens on it, and sometimes quote the footer back to me as if it were part of the article.
+
+So I built a fix: a Chrome extension called Page to Prompt. One click on the toolbar icon, and the page you are reading turns into clean Markdown. Headings stay headings. Tables stay tables. Code blocks keep their language. Links become real links. The clutter is gone. You see the word count and a rough token count, pick a ready prompt like "summarize this" or "pull out the action items", and hit Copy.
+
+This issue is the full build, so you can make the same thing this afternoon, change it into your own idea, and publish it on the Chrome Web Store. No half steps. I am giving you the exact spec I used, the prompts, the finished code, and the part most tutorials skip: 152 automated checks that load the real extension into a real browser and click through it like a user. Your agent is not allowed to say "done" until all of them pass.
+
+If you have never shipped a product before, this is the one I would start with. It is small enough to finish in a day and real enough that strangers can install it.
+
+## What you will have by tonight
+
+- A working Chrome extension you use every day, loaded in your own browser.
+- The full source: 10 files, no frameworks, no build step, no dependencies inside the extension.
+- A test suite that runs the extension in Chromium on 5 deliberately messy pages and checks 152 things.
+- A pre-flight script that catches the boring Chrome Web Store rejections before a reviewer does.
+- A store-ready zip, a real 1280x800 screenshot, a 440x280 promo tile, a listing, permission justifications and a privacy policy.
+- Five prompts to rebuild it from scratch, fix bugs, add features, and write your listing from the code.
+
+## Two things before we start
+
+- Grab the free kit first. Everything in this issue is in it: the extension folder, SPEC.md, CLAUDE.md, the tests, the store files and the prompts. You can load the finished extension in two minutes and follow along with the real thing running.
+- Send this to the friend who keeps saying they want to build something. A Chrome extension is the smallest real product there is. One afternoon, five dollars, and it is live in a store with their name on it.
+
+Every week I publish one complete build: the files, the prompts and the tests, so it works when you hand it to your agent. Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+[IMAGE: images/diagram.png] Caption: The whole build in six steps. Every step has a file in the free kit.
+
+## Why a Chrome extension is the best first real product
+
+Most people who start building with Claude Code pick a first project that is too big. A SaaS with logins, payments, a database and a dashboard. Three weeks later it is half done and nobody has used it.
+
+A Chrome extension is the opposite. Here is why I push everyone toward it first:
+
+- No server. Everything runs inside the browser. No hosting bill, no database, no uptime to worry about.
+- No login. The user installs it and it works. You do not need accounts, passwords or email flows.
+- Real distribution. The Chrome Web Store is a real storefront with search. People find extensions there without you running ads.
+- You are the first user. You build something that fixes your own daily annoyance, so you know right away if it is good.
+- It costs $5, once. That is the Chrome Web Store developer registration fee. One payment, then you can publish as many extensions as you want.
+- It teaches the full loop. Spec, build, test, package, review, publish, update. Every bigger product uses the same loop.
+
+And it pairs well with an AI coding agent, because an extension is a small, closed box. The agent can hold all of it in its head at once. The rules are strict and well documented. And, as you will see, the whole thing can be tested automatically, which is what makes an agent reliable.
+
+## How a Chrome extension works, in plain English
+
+Before you hand anything to an agent, you should understand the four moving parts. It takes five minutes and it will save you hours of confused debugging later.
+
+### Part 1: manifest.json (the ID card)
+
+Every extension has one file called manifest.json. It tells Chrome the name, the version, the icons, which permissions the extension needs, and what happens when you click the toolbar icon. Chrome reads this file first. If it is broken, nothing else loads.
+
+Today every new extension uses Manifest V3, the current version of these rules. Two of its rules matter most for us: all code must ship inside the extension (no loading scripts from the internet), and code in your extension pages cannot be written inline in the HTML.
+
+### Part 2: the popup (the little window)
+
+When you click an extension icon and a small panel opens, that panel is just an HTML page: popup.html, with its own CSS and JavaScript. It lives inside the extension, not inside the website you are looking at. That is an important detail: the popup cannot see the page directly.
+
+### Part 3: the injected script (the hands)
+
+To read the page, the extension has to put a script into it. Chrome has an API for that called chrome.scripting.executeScript. The popup says "run these two files inside the current tab", Chrome runs them, and whatever the script returns comes back to the popup. Our two files are the content finder and the Markdown converter.
+
+That script runs in what Chrome calls an isolated world. It can read the page, but it does not share variables with the website's own JavaScript. So the website cannot mess with our code, and our code does not break the website.
+
+### Part 4: storage (the memory)
+
+Popups forget everything the moment they close. To remember the last 20 clips and your chosen prompt template, the extension uses chrome.storage.local, a small key-value store that lives on the user's own device.
+
+That is the whole architecture. Manifest, popup, injected script, storage. No background service worker, no server, no content script running on every page you visit. Which brings us to the decision that matters most.
+
+## The permission decision that decides your review
+
+When someone installs an extension, Chrome shows a warning based on the permissions it asks for. Ask for access to every website, and the install dialog says the extension can "read and change all your data on all websites". That scares users, and Google's own review FAQ says items that request powerful permissions can need an in-depth review, which takes longer.
+
+Most beginner extensions ask for <all_urls> because a tutorial did. Page to Prompt asks for exactly three permissions:
+
+- activeTab: temporary access to the tab you are on, granted only when you click the icon or press the shortcut. Chrome's docs say this one does not trigger a permission warning.
+- scripting: lets the popup run our two bundled files in that tab. Also no warning.
+- storage: lets us save your last 20 clips and settings on your device.
+
+The key idea is activeTab. The extension has zero access to any website until you ask it to do something on that specific tab. That is better for privacy, it means no scary install warning, and it gives the reviewer nothing to question. Google's troubleshooting page even calls out "requesting a permission that is not required" as the main cause of the Purple Potassium rejection. We avoid it by design.
+
+> Ask for the smallest permission that does the job. If the user always clicks first, activeTab is almost always enough.
+
+One more thing a lot of people get wrong: you do not need the tabs permission to find the current tab. Google's own docs list "basic use of tabs.query, such as querying the user's current tab" as a case where you do not need it. With activeTab granted, the popup can see the URL of the tab you clicked on.
+
+## Part 1: Set up in 10 minutes
+
+You need four things. If you already use Claude Code daily, you have three of them.
+
+1. Google Chrome (or any Chromium browser for daily use).
+2. Node.js 20 or newer. Check with node --version in a terminal. Get it from nodejs.org if you do not have it. The extension itself does not need Node; the tests and the store scripts do.
+3. Claude Code (Codex or OpenCode work the same way with these files).
+4. The free kit, unzipped anywhere you like. Open a terminal inside the reader-kit folder.
+
+Then install the test browser. This is a one-time step and downloads Playwright plus a copy of Chromium just for testing:
+
+```
+npm install
+npx playwright install chromium
+npm test
+```
+
+After a minute you should see this at the bottom:
+
+```
+=== Manifest check ===
+Checked extension: 10 files, permissions [activeTab, scripting, storage], host access [none]
+Manifest check passed.
+
+=== Engine tests ===
+Engine tests: 68 passed, 0 failed
+
+=== End-to-end tests ===
+End-to-end tests: 84 passed, 0 failed
+
+ALL CHECKS PASSED. Safe to load in Chrome.
+```
+
+That is the finished extension, tested before you even open it. Now you have a known-good starting point, which is the single most useful thing you can give an agent.
+
+## Part 2: Two ways to build it
+
+You have two paths here, and both end in the same place.
+
+### Path A: use my build, then change it
+
+Load the extension folder as it is (the steps are in Part 4), use it for a day, then ask Claude Code to change it into your own version: a new name, new templates, a new feature. Every change goes through the same tests. This is the fastest path and the one I recommend if this is your first extension.
+
+### Path B: let Claude Code build it from the spec
+
+If you want to see an agent build a real product from nothing, delete the extension folder, keep everything else, open the folder in Claude Code and paste this prompt (it is prompts/01-build-from-spec.txt in the kit):
+
+```
+Build the Chrome extension described in SPEC.md, inside the extension/ folder.
+
+Before writing code:
+1. Read SPEC.md, CLAUDE.md, tests/expectations.json and the 5 pages in tests/fixtures/.
+2. Tell me your plan in 10 lines or less: files, how you find the main content,
+   and how lists, tables and code blocks are converted.
+
+Then build it:
+- Manifest V3, permissions exactly: activeTab, scripting, storage.
+- lib/markdown.js and lib/extract.js attach to globalThis.P2P as SPEC.md describes.
+- popup.html / popup.css / popup.js with the exact element IDs in SPEC.md.
+- Icons: 16, 32, 48 and 128 px PNGs in extension/icons/ (simple and clean, no text).
+
+Then prove it:
+- Run `npm test`. If anything fails, fix the extension code (never the tests) and run it again.
+- Stop only when the last line says ALL CHECKS PASSED. Paste the pass counts.
+```
+
+Notice what this prompt does not say. It does not describe the extension in vague words like "a nice clean popup". It points at three files that leave no room for guessing:
+
+- SPEC.md is the contract. Every behaviour is a MUST line: which permissions, what the Markdown looks like for lists and tables and code, which element IDs the popup uses, what the error says on a chrome:// page.
+- CLAUDE.md is the rulebook the agent reads automatically in that folder. The most important line: never edit the tests to make a failing test pass.
+- tests/ is the referee. 5 messy pages and 152 checks. The agent cannot argue with them.
+
+This is the whole trick to getting real results from an agent, and it works far beyond extensions. If you tell an agent "build me X", it decides when X is done, and it will decide too early. If you give it a spec plus tests and say "done means the tests pass", you decide when it is done. The agent stops guessing and starts iterating.
+
+> An agent with a vague prompt tells you it is done. An agent with a spec and tests shows you it is done.
+
+One honest note on Path B: an agent's first attempt usually fails some checks. Nested lists and tables are the usual suspects. That is the point. It reads the FAIL lines, fixes the code and runs the tests again. If it gets stuck in a loop, paste prompts/02-fix-a-failing-test.txt with the failing lines and it will slow down, dump the actual output, quote the broken line, and fix that one thing.
+
+## Part 3: What is inside the code (so you can change it)
+
+You do not need to write any of this yourself. But read it once. When something goes wrong later, knowing where each job happens is the difference between a two-minute fix and an afternoon of random prompting.
+
+### The manifest
+
+```
+{
+  "manifest_version": 3,
+  "name": "Page to Prompt: Copy Any Page as Clean Markdown",
+  "short_name": "Page to Prompt",
+  "version": "1.0.0",
+  "description": "Turn any web page or selection into clean Markdown for your AI chats. One click. Nothing leaves your browser.",
+  "minimum_chrome_version": "116",
+  "icons": { "16": "icons/icon-16.png", "32": "icons/icon-32.png",
+             "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
+  "action": {
+    "default_title": "Page to Prompt (Alt+Shift+M)",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/icon-16.png", "32": "icons/icon-32.png" }
+  },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+M" },
+      "description": "Clip the current page"
+    }
+  }
+}
+```
+
+Three details worth stealing for your own extensions. The name is 47 characters and the description is 109; Chrome's limits are 75 and 132, and the store uses the description as your summary line. The special command _execute_action opens the popup from a keyboard shortcut without any background script. And there is no background key at all, because nothing needs to run until you click.
+
+### How the popup reads the page
+
+This is the core of the whole extension, and it is only a few lines in popup.js:
+
+```
+await chrome.scripting.executeScript({
+  target: { tabId: tab.id },
+  files: ['lib/markdown.js', 'lib/extract.js']
+});
+const [res] = await chrome.scripting.executeScript({
+  target: { tabId: tab.id },
+  func: (opts) => globalThis.P2P.extract(opts),
+  args: [{ ignoreSelection, includeMeta: true, images: true }]
+});
+const clip = res.result; // { ok, mode, title, url, markdown, words, chars, tokensEstimate }
+```
+
+First call: drop our two files into the tab. They attach their functions to a P2P object. Second call: run P2P.extract() and send the result back. The page is read once, on demand, and our code is never left running on it.
+
+### How it finds the real content
+
+This is the hard part of any "clip this page" tool, and the place where most quick builds fall apart. lib/extract.js works in three steps:
+
+1. Check for selected text. If you highlighted something, only that gets clipped. A "Whole page" button appears in case you want everything after all.
+2. Look for the obvious containers. In order: [itemprop=articleBody], common content classes like .entry-content, .post-content, .markdown-body and .prose, then article, main and [role=main]. The biggest one with at least 250 characters of text wins.
+3. Score paragraphs when the page has no clear container. Plenty of news sites are just nested divs. Every paragraph over 40 characters gives points to its parent and half points to its grandparent, longer paragraphs score more, and areas that are mostly links get pushed down. The highest score is the article.
+
+Then it walks that content and skips the clutter: nav, aside, footer, forms, dialogs, anything hidden, and anything with class or id words like share, newsletter, related, comments, cookie, sponsor, promo, toc or sr-only. It matches those as whole words, so a class like shareholders is safe.
+
+Two small rules make a big difference on real sites. A short aside inside the article is kept, because on docs sites that is usually a "Note:" callout. And closed details sections are kept, because FAQ answers live inside them. Without these two rules, docs pages lose their most useful lines.
+
+One rule I would never drop: the extraction is read-only. The engine test attaches a MutationObserver to the page and fails if extraction changes even one node. The extension reads pages; it never edits them.
+
+### How the Markdown converter works
+
+lib/markdown.js is about 210 lines with zero dependencies. It walks the HTML and turns each tag into its Markdown form. The rules that took the most testing:
+
+- Links and images become absolute URLs. A link to /pricing becomes the full address, so it still works after you paste it somewhere else.
+- Nested lists keep their indentation, and task lists become - [x] and - [ ].
+- Tables become GitHub-style tables with a separator row. A one-column layout table becomes plain paragraphs instead of a broken table.
+- Code blocks keep their language from classes like language-python. If the code itself contains a triple backtick fence (common in Markdown tutorials), the outer fence switches to ~~~~ so nothing breaks.
+- HTML entities are decoded. &lt;div&gt; in the page becomes a readable <div> in your clip.
+- Names with an _ in the middle stay readable, so snake_case_names and file_name.txt stay readable instead of turning into a mess of backslashes.
+
+And the output starts with a short header so the AI knows what it is reading: the title, the source URL, the author and publish date when the page has them, and the date you clipped it. You can switch the header off in the popup.
+
+### The popup features
+
+- Live stats: word count plus a rough token estimate (characters divided by 4), so you know before pasting whether a page will eat half your context.
+- Prompt templates: plain Markdown, summarize, pull out action items, explain it like I am new, list every claim to fact-check, or your own template using {{content}}, {{title}} and {{url}}. The choice is remembered.
+- Editable preview: delete the parts you do not need before copying.
+- Copy and Download: Copy writes exactly what you see; Download saves a dated .md file.
+- Recent clips: your last 20, kept on your device, one click to load again.
+- Clear errors: on pages Chrome protects, it tells you why in plain English instead of failing silently.
+
+[IMAGE: images/screenshot.png] Caption: The real extension, captured by the test suite. This same image is the store screenshot.
+
+## Part 4: Load it in Chrome (2 minutes)
+
+1. Type chrome://extensions in the address bar.
+2. Turn on Developer mode with the switch in the top right corner.
+3. Click Load unpacked and choose the extension folder (the one with manifest.json directly inside it, not the kit folder above it).
+4. Click the puzzle-piece icon in the toolbar and pin Page to Prompt so it stays visible.
+5. Open any article, click the icon (or press Alt+Shift+M), and watch the preview fill in.
+
+If Alt+Shift+M does nothing, another extension or app already uses it. Open chrome://extensions/shortcuts and pick a different one. Chrome lets the user decide shortcuts, which is why the manifest only suggests one.
+
+Two habits that save time while you build. After any change to the extension files, click the circular reload icon on the extension's card in chrome://extensions; Chrome does not pick up changes on its own. And to debug the popup, right-click the toolbar icon and choose Inspect popup. That opens DevTools for the popup itself, where you will see the real error messages.
+
+## Part 5: Test it like a reviewer would
+
+A Chrome Web Store reviewer installs your extension, reads your description, and tries to make each promised feature work. If one does not, you get a Yellow Magnesium rejection ("functionality not working"). So the test suite does what a reviewer does, automatically, every time you change something.
+
+### What the 152 checks cover
+
+The engine tests (68 checks) open 5 fixture pages in Chromium, inject the same two files the extension uses, and check the Markdown line by line. The pages are built to be annoying on purpose:
+
+- A blog post with a cookie banner, site menu, share bar, newsletter box, related posts, a comments section, a footer and a tracking script. The clip must keep every paragraph, the bold and italic text, the absolute image URL, the caption, the list and the quote, and drop all 8 kinds of clutter. The title must appear exactly once.
+- A docs page with a sidebar and a table of contents. The clip must keep the table, the nested list inside a numbered list, two code blocks with their languages, a task list with one ticked box, a Note callout and a closed FAQ answer.
+- A news page with no article tag at all, an ad, a hidden div and screen-reader text. Scoring must find the story and nothing else.
+- A code tutorial with escaped HTML, a code block that contains its own triple backticks, inline code that contains a backtick, and snake_case names.
+- A selection test: only the highlighted sentence gets clipped, and "Whole page" brings back the rest.
+
+The end-to-end tests (84 checks) load the actual extension into Chromium and drive the popup: every fixture through the real UI, Copy compared byte for byte against the clipboard, the summary template and a custom template with {{title}} and {{url}}, the template choice surviving a reopen, the downloaded file name and its contents, history saving and loading and clearing, selection mode, and the exact error message on a chrome:// page.
+
+A practical detail you will hit if you write extension tests yourself: Google removed the --load-extension command-line flag from branded Google Chrome in version 137. It still works in Chromium and Chrome for Testing, which is why the kit's tests use Playwright's Chromium. Your daily Chrome is untouched.
+
+### The 10-minute real-site check
+
+Fixtures catch regressions. Real sites catch surprises. Before publishing, clip these six kinds of pages and read each result for 30 seconds:
+
+1. A Wikipedia article: headings, references and tables should come through; the left menu and edit links should not.
+2. A documentation page (MDN or your favourite framework's docs): code blocks need their language, callouts should survive.
+3. A GitHub README: it uses .markdown-body, so it should come out close to the original Markdown.
+4. A Substack or Medium post: article text and images, no subscribe boxes.
+5. A busy news site: the story, without the "most read" list.
+6. Your own selection of two paragraphs on any page.
+
+When a site comes out wrong, do not just tell your agent "fix it". Use prompts/05-real-site-check.txt. It makes the agent save a trimmed copy of that page as a new fixture, write the expected result as test lines, confirm the test fails, and only then fix the code. Every bug you find becomes a permanent check, so it can never come back.
+
+### What it honestly cannot do
+
+Put these in your listing so nobody feels misled. Pages that draw text on a canvas (Google Docs is the famous one) have no text in the page to read. PDFs open in Chrome's own viewer, which extensions cannot script. Content inside iframes is skipped, because the script runs in the top frame. Paywalled text that was never sent to your browser cannot be clipped. And infinite-scroll feeds only include what has loaded so far. In these cases the popup tells you it found no readable text instead of showing a blank box, and selecting the text first often works.
+
+## Part 6: The 9 errors you will hit (and the exact fix)
+
+These are the real messages, word for word, so you can search this issue when you see one.
+
+### 1. "Cannot access a chrome:// URL"
+
+You tried the extension on a Chrome page: settings, the new tab page, chrome://extensions. No extension can script those. Nothing to fix; just show a friendly message. Page to Prompt catches this and says "Browser pages are off limits".
+
+### 2. "The extensions gallery cannot be scripted."
+
+Same idea for Chrome Web Store pages. Google blocks every extension there, including yours. Handle it with a clear message and move on.
+
+### 3. "Refused to execute inline script because it violates the following Content Security Policy directive"
+
+You (or your agent) put a <script> block or an onclick="..." attribute inside popup.html. Manifest V3 extension pages only run JavaScript from files inside the package. Move the code into popup.js and attach events with addEventListener. The kit's npm run check flags both patterns before you ever load the extension.
+
+### 4. "Cannot access contents of the page. Extension manifest must request permission to access the respective host."
+
+You may also see a variant that names the exact URL. Either way, activeTab was not granted for that tab. It only counts when the user clicks your icon, presses your shortcut, or uses your context menu on that tab. If you call executeScript from a timer or from another tab, it fails. For local files there is an extra switch: on the extension's Details page, turn on "Allow access to file URLs".
+
+### 5. "Could not establish connection. Receiving end does not exist."
+
+The classic one. You used chrome.tabs.sendMessage to talk to a content script that is not there, usually because the tab was open before you installed or reloaded the extension. Page to Prompt avoids this whole class of bug: it injects its files on demand and reads the return value directly, so there is no listener to be missing.
+
+### 6. "Document is not focused."
+
+The clipboard API refuses to write when the page does not have focus. In a popup this happens if focus jumped somewhere else, or when you test the popup in a way that never focuses it. The kit's copy function catches it and falls back to selecting the preview text and using the older copy command.
+
+### 7. "Could not load icon 'icons/icon-128.png' specified in 'icons'."
+
+A file named in the manifest is missing, or its letter case is different. Icon-128.png and icon-128.png are the same file on Windows and Mac, and two different files on Google's servers. Google lists this exact case as a top cause of Yellow Magnesium rejections. npm run check compares every path with exact case.
+
+### 8. "Extension context invalidated."
+
+You reloaded the extension while one of its scripts was still alive in an open tab. The old copy lost its connection. Refresh the tab. In production this mostly happens right after users update your extension, which is another reason on-demand injection is simpler than a script that runs on every page.
+
+### 9. Your change does nothing
+
+No error at all, just old behaviour. Almost always you forgot the reload icon on chrome://extensions, or you edited a different copy of the folder than the one Chrome loaded. Check the path on the extension's card. It happens to everyone.
+
+If this saved you an evening of searching error messages, forward it to one friend who is building their first extension.
+
+## Part 7: Publish to the Chrome Web Store, field by field
+
+This is where most first extensions die. Not because the code is bad, but because the form is long and the rejection emails use code names. Here is the whole thing in order.
+
+### Step 1: Register (once)
+
+Go to the Chrome Web Store Developer Dashboard (chrome.google.com/webstore/devconsole), sign in, accept the developer agreement and pay the one-time US$5 registration fee. Use a Google account you plan to keep for years; the extension lives under it. The fee does not speed up reviews. There is no paid fast lane.
+
+### Step 2: Build and test the exact zip
+
+```
+npm run shots      # real screenshots of the popup -> store images
+npm run pack       # manifest check, then dist/page-to-prompt-1.0.0.zip
+npm run test:zip   # the full end-to-end test, run on that zip
+```
+
+That last command is the one people skip. Google's own troubleshooting page says to test "the exact files that you submit to the web store, not just a local development version", because missing files and wrong paths are the most common packaging error. test:zip unpacks the zip into a temporary folder and runs all 84 end-to-end checks on it. The zip has manifest.json at its root, which is what the store expects, and it never includes hidden files like .DS_Store.
+
+### Step 3: Upload and fill the Store listing tab
+
+- Description: copy it from store/listing.md. It lists only features that exist in the code, plus what the extension does not do. If you add features later, use prompts/04-store-listing.txt so your agent writes the listing from the code instead of from hope.
+- Category and language: Tools (or Productivity), English.
+- Store icon: the 128x128 PNG from the icons folder.
+- Screenshots: at least one, 1280x800 or 640x400, up to five. The kit's npm run shots captures the real popup on a real page and lays it out at exactly 1280x800.
+- Small promo tile: 440x280. It is optional, but Google's docs say extensions without one are shown after extensions that have one. Make it.
+
+### Step 4: The Privacy tab (where people get rejected)
+
+Four fields. Be specific and boring; that is what reviewers want.
+
+- Single purpose: one sentence. Ours: "Copy the current web page or the selected text as clean Markdown so the user can paste it into an AI chat or notes."
+- Permission justification: one line per permission, tied to a feature. activeTab: temporary access to the clicked tab only. scripting: runs the bundled extraction script in that tab, read-only. storage: saves the last 20 clips and settings on the device.
+- Remote code: "No, I am not using remote code." True by design, and npm run check scans for it.
+- Data usage: the extension reads website content on the tab you click. Tick that honestly and explain it stays on the device and is never transmitted. Then tick the three certifications.
+
+Add a privacy policy link even though the extension collects nothing. The kit includes a short, honest template in store/privacy-policy.md; publish it as a GitHub Pages page or a public gist and paste the link. Open the link in a private window before you submit. A dead or missing privacy policy link is the classic Purple Lithium rejection.
+
+### Step 5: Distribution, then Submit
+
+Choose Public, or Unlisted if you want a few friends to try it first through a direct link. Then submit. Google says most reviews finish within a few days but can take up to a few weeks, and to contact developer support if a review is pending for more than three weeks. Broad permissions mean a longer, deeper review, which is one more reason we stayed on activeTab.
+
+### The rejection codes, decoded
+
+Rejection emails name a color plus an element. These are the ones that matter for a first extension, straight from Google's troubleshooting page:
+
+- Blue Argon: remote code in a Manifest V3 extension. A script tag pointing outside the package, eval of fetched strings, or an interpreter for remote commands.
+- Yellow Magnesium: functionality not working. Missing files, wrong paths, a feature that fails during review.
+- Purple Potassium: excessive permissions. Asking for something you do not use or do not need.
+- Yellow Zinc: missing or weak metadata. No icon, no screenshot, an empty or vague description.
+- Red Nickel (and Red Potassium, Red Silicon): deceptive behaviour. The extension does something the listing does not mention, or promises something it does not do.
+- Purple Lithium: privacy policy problems. Missing, broken link, or placed in the description instead of its own field.
+
+One more from the real world: a developer wrote this month about a rejection for keyword spam, caused by a single description line that listed browser names. That is why our manifest description says "your AI chats" instead of stacking brand names, and why the listing mentions each tool at most once, in a normal sentence.
+
+## Part 8: Six upgrades to hand your agent next
+
+Every upgrade below goes through prompts/03-add-a-feature.txt, which forces the agent to name the permission cost and the exact install warning before writing code, add tests, update SPEC.md and bump the version. Here is the honest cost of each one.
+
+### 1. Right-click "Copy selection as Markdown"
+
+Needs the contextMenus permission and a background service worker. The catch: a service worker cannot touch the clipboard, so the copy has to go through an offscreen document (the offscreen permission). Ask the agent to confirm the install warnings for your Chrome version before it starts.
+
+### 2. Clip every open tab into one document
+
+activeTab only covers the tab you clicked, so this needs host access to other tabs. Do not add it to host_permissions, or every new user sees the scary warning. Put it in optional_host_permissions and call chrome.permissions.request() the first time someone uses the feature. People who never use it never see the warning.
+
+### 3. Send straight to your notes app
+
+Obsidian supports obsidian://new links that create a note, with no extra permission on your side. Long pages can be too big for a URL, so have the agent check Obsidian's URI docs for the current options and fall back to the clipboard for long clips.
+
+### 4. Per-site rules
+
+Let users save a CSS selector per domain: "on this site, the content is .story-text" or "always remove .promo-rail". Stored in chrome.storage, no new permission, and it fixes the few sites the heuristics get wrong. Add one fixture per rule type.
+
+### 5. Better token counts
+
+Characters divided by 4 is a rough rule. If you want exact counts for one model family, ask the agent to bundle a small tokenizer file inside the extension (never loaded from a CDN, that would be Blue Argon) and to keep the popup fast on 50,000-word pages.
+
+### 6. Ship it to Microsoft Edge too
+
+Edge runs Chrome extensions, so the same zip usually works with no code changes. Edge has its own add-ons store with its own listing form. Run the same test:zip first, then reuse your listing text and images.
+
+## Ten more extension ideas that fit inside activeTab
+
+If you would rather ship something different, these all work with the same three-permission setup and the same kit structure. Swap the engine, keep the spec, tests, pack and store scripts.
+
+1. Table to CSV: click any table on a page, get a clean CSV or a Google Sheets paste.
+2. Job post to cover-letter prompt: pulls the role, requirements and company name into a ready prompt with your own CV text from storage.
+3. Clean link copier: copies the current URL with tracking parameters removed (no page access needed at all).
+4. Claim highlighter: highlights every number, date and percentage on the page so you can fact-check faster.
+5. Code block explainer: on any docs page or GitHub file, wraps the selected code in an "explain this line by line" prompt.
+6. Accessibility quick check: counts images without alt text, empty links and headings that skip levels on the current page.
+7. Meeting page to agenda: turns a calendar event page into an agenda template with attendees and links.
+8. Recipe cleaner: ingredients and steps only, without the life story.
+9. Product page compare: clip the specs and price from two shop tabs, one at a time, into one comparison prompt.
+10. Reading list exporter: saves title, URL and your highlight to storage and exports the week as one Markdown file.
+
+## The rules I give every agent building an extension
+
+This is the CLAUDE.md in the kit, and it is the part I would keep even if you throw away everything else:
+
+```
+# Rules for any agent working in this folder
+
+## Definition of done
+- `npm test` passes (manifest check, engine tests, end-to-end tests). Paste the summary lines.
+- Never mark a task done, or say "should work", without running the tests.
+
+## Never
+- Add permissions beyond activeTab, scripting, storage without asking me first,
+  and say which store warning it triggers.
+- Add host_permissions or <all_urls>.
+- Load remote code, use eval / new Function, or put inline scripts or onclick="" in HTML.
+- Add any network request, analytics or tracking.
+- Edit files in tests/ to make a failing test pass. If a test looks wrong, stop and tell me why.
+- Rename the element IDs listed in SPEC.md.
+
+## How to work
+- Make the smallest change that passes. No new dependencies in extension/.
+- When a test fails, reproduce it with `npm run test:engine -- --dump`, then fix the code.
+- After changing extension/, remind me to click reload on chrome://extensions.
+- Bump the version in manifest.json for every store upload.
+```
+
+Read the Never list again and notice that each rule matches a real rejection code or a real failure mode from this issue. That is how you write rules for an agent: not as general advice, but as the specific mistakes that cost you a day.
+
+## What you just learned (that works far beyond extensions)
+
+- Spec before prompt. A list of MUST lines beats any clever description.
+- Tests are the referee. Done means the checks pass, decided by you, not by the agent.
+- Smallest permissions win. Fewer warnings, easier reviews, more installs.
+- Every bug becomes a fixture. The suite grows with each real site you fix.
+- Test what you ship. Run the checks on the exact zip, not your working folder.
+
+Load the extension, clip three pages you read today, and you will feel the difference in your next Claude chat. Then change the name, change one feature, and ship your own version. When it is live, reply with the store link. I read every one.
+
+Tell me in the comments what your first extension will do. If it fits inside activeTab, I will tell you which of the six upgrades to build first.
+
+Next week: your skills folder might be a security hole. How to check any SKILL.md or MCP server before it touches your machine, with a 12-point checklist and a local scan script.
+
+Get the next complete build in your inbox. Free, every week, with the files and the tests. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. If you know someone who has been "about to build something" for six months, restack this. One afternoon is all it takes.

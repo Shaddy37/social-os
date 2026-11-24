@@ -1,0 +1,9 @@
+﻿images/cover.jpg
+Placement: very top of the body (also upload as the post cover / social preview image in Substack Settings)
+Caption: none
+Alt text: Risograph illustration showing an HTML code card marked </> projecting a violet-magenta-orange cinema beam through a film clapperboard and 35mm filmstrip into a bold play-button video frame stamped 60fps.
+
+images/diagram.png
+Placement: directly under the 'Pick your lane before you start' section
+Caption: One HTML file, one deterministic seek(t) clock, zero blurry AI text: export both 16:9 LinkedIn and 9:16 Reels from the same source.
+Alt text: Six-step HTML-to-60fps launch film pipeline: 15-second beat map, deterministic window.seek(t) stage, crisp HTML/SVG UI cards, Playwright frame capture, FFmpeg H.264 encode, and multi-ratio 16:9 plus 9:16 export.

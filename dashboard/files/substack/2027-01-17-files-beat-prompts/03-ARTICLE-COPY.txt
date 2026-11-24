@@ -1,0 +1,162 @@
+﻿[IMAGE: images/cover.jpg]
+
+Open your Notion or browser bookmarks right now.
+
+How many 'ultimate mega-prompts' did you save this year? How many of those 600-word 'Act as a world-class staff engineer with 20 years of experience' templates have you actually pasted twice?
+
+Almost none.
+
+Prompt libraries were a 2023 survival trick. Back when context windows held 4,000 tokens and models had zero access to your filesystem, you had to cram your entire identity, coding style, formatting rules, and examples into one giant paragraph every single morning.
+
+That world is gone. Today I bounce daily between Claude Code, Codex, OpenCode, and Hermes Agent. I do not paste mega-prompts anymore. My actual prompts are usually one or two plain sentences, because all the real intelligence lives in a tiny 4-file Markdown folder sitting on my machine.
+
+When your taste, stack, proof, and hard bans live in plain `.md` files instead of chat history, you never re-explain yourself to a fresh session, you never get locked into one AI vendor, and every time an agent makes a mistake you hate, you add one line to a file so it never repeats that mistake again.
+
+## What you get in this kit
+
+- The 4-file Portable Brain layout (WHO-I-AM.md, TASTE.md, RULES.md, ANTI-PATTERNS.md), capped under 150 lines total so it never bloats your context window.
+- The 10-minute Reverse Interview prompt that tells Claude to interrogate YOU one question at a time and draft all four files from your raw answers.
+- A working cross-agent compiler (scripts/sync-agents.mjs) that bundles your 4 clean source files into CLAUDE.md, AGENTS.md, and GEMINI.md in one command so every coding agent stays 100% in sync.
+- Real filled-in examples (not vague placeholder text) showing how specific constraints beat generic adjectives every time.
+- The complete downloadable reader-kit/ ready to run in any repo today.
+
+👉 Want one real, zero-fluff AI builder playbook + runnable starter kit every Sunday? Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+## Pick your speed
+
+- The 10-minute sprint: Copy the Reverse Interview prompt below into Claude Code or Claude desktop, answer 12 quick questions out loud or in bullets, and save the 4 generated files.
+- The multi-agent engineering setup: Unzip reader-kit/ into your project, customize the 4 files in brain/, and run node scripts/sync-agents.mjs whenever you add a new rule so Claude Code, Codex, and OpenCode all inherit the exact same brain.
+
+[IMAGE: images/diagram.png] Caption: One 4-file brain on disk, synced automatically into every coding agent you run.
+
+## Why prompts fail and plain files compound
+
+Think about what happens when you fix a bad output in a regular chat. You type: 'No, stop using purple gradients, stop using em dashes, use Zod validation, and run vitest before telling me you are done.' Claude apologizes and fixes it. Then tomorrow you open a new tab, and it makes the exact same four mistakes all over again.
+
+Files flip that equation into compound interest:
+
+1. One edit fixes every future session: Instead of correcting Claude in chat, you add 1 bullet to brain/ANTI-PATTERNS.md and run sync-agents.mjs. The bug dies permanently.
+2. Zero vendor lock-in: Switch from Claude Code to Codex or OpenCode next Tuesday and your entire operating system moves with you in one Git commit.
+3. Short prompts work way better: When the model already knows your stack, voice, taste, and hard bans from disk, typing 'ship the CSV parser with 3 edge-case tests' produces senior-level output on try #1.
+
+> Do not spend ten minutes writing a clever prompt you will lose tomorrow. Spend two minutes adding one sharp rule to a plain Markdown file that works for the next twelve months.
+
+## The 4 files (and why you should NEVER add a fifth)
+
+Most people ruin context files the same way they ruin Notion wikis: they create 19 folders, dump 3,000 lines of prose nobody reads, and choke their agent's context window. Keep your Portable Brain strictly to four focused files totaling under 140 lines:
+
+```
+my-portable-brain/
+  brain/
+    WHO-I-AM.md         # <= 20 lines: role, stack, real shipped proof, audience
+    TASTE.md            # <= 35 lines: 3 concrete examples you love (code, UI, prose)
+    RULES.md            # <= 40 lines: commands, Definition of Done, file conventions
+    ANTI-PATTERNS.md    # <= 45 lines: every annoying AI habit permanently banned
+  scripts/
+    sync-agents.mjs     # Compiles brain/*.md -> CLAUDE.md + AGENTS.md + GEMINI.md
+```
+
+### File 1: WHO-I-AM.md (Real facts only, zero hype)
+
+Give the agent concrete ground truth so it never invents fake credentials, wrong tech stacks, or irrelevant enterprise patterns:
+
+```
+# WHO-I-AM.md (Keep under 20 lines)
+- Full-stack developer shipping solo products by directing coding agents (Claude Code, Codex, OpenCode).
+- Core stack: TypeScript, Node 20+, React 19, Tailwind v4, SQLite / Supabase, Cloudflare Workers.
+- Audience: Global builders, indie founders, and developers who want runnable code, not theory.
+- Non-negotiable: Never invent metrics, testimonials, or features that do not exist in the repo.
+```
+
+### File 2: TASTE.md (Show 3 real anchors, never vague adjectives)
+
+Telling an AI 'write clean code' or 'design a sleek modern UI' does nothing. Every model thinks its generic output is sleek and clean. Instead, anchor taste with concrete comparisons:
+
+```
+# TASTE.md (Concrete anchors beat adjectives)
+- UI Taste: High-contrast white backgrounds, crisp 1px borders, generous whitespace, 1 accent system. Think Linear + Stripe docs, never neon dark-mode slop.
+- Code Taste: Prefer a 40-line zero-dependency Node script over pulling in 6 heavy npm packages. Flat functions, early returns, explicit error messages.
+- Writing Taste: Short sentences. Punchy openers. Show the real command, real number, or real failure mode in the first 30 seconds.
+```
+
+### File 3: RULES.md (Your Definition of Done)
+
+This eliminates 80% of back-and-forth review comments:
+
+```
+# RULES.md (How work gets finished)
+1. Inspect existing files before proposing a new helper or dependency.
+2. Never claim a fix works without running the relevant test or syntax check command.
+3. Keep diffs tight: never reformat or refactor unrelated files in the same commit.
+4. When uncertain between two architectures, stop and ask 1 crisp question with your recommended default.
+```
+
+### File 4: ANTI-PATTERNS.md (Your living rejection log)
+
+This file is pure gold. Keep it open beside your editor. Every time an agent writes something that makes you wince, drop one crisp ban line here:
+
+```
+# ANTI-PATTERNS.md (Permanent bans)
+- ZERO em dashes or en dashes in prose or UI copy; use colons, commas, or parentheses.
+- ZERO generic AI opener paragraphs ("In today's fast-paced digital landscape...").
+- ZERO silent try/catch blocks that swallow errors without logging context.
+- ZERO hardcoded secret keys, mock stats presented as real, or unverified external URLs.
+- ZERO decorative emojis inside professional static graphics or UI buttons.
+```
+
+👉 Know a builder still copy-pasting the same 400-word prompt into every new chat? Send them this 4-file setup.
+
+## Stop staring at a blank editor: let AI interview you for 10 minutes
+
+The hardest part of building a Portable Brain is trying to remember your own habits from scratch. Do not write the 4 files cold. Paste this Reverse Interview prompt into Claude Code (which supports interactive questioning) or any chat, and let the model pull your real rules out of your head one question at a time:
+
+```
+PROMPT: Interview me to build my 4-file Portable Brain
+
+I want to build 4 lean Markdown files for my coding and writing agents:
+1. brain/WHO-I-AM.md (<= 20 lines)
+2. brain/TASTE.md (<= 35 lines)
+3. brain/RULES.md (<= 40 lines)
+4. brain/ANTI-PATTERNS.md (<= 45 lines)
+
+Do NOT draft the files yet.
+Interview me first, asking ONLY 2 short questions at a time (12 questions total).
+Cover:
+- My real stack, daily tools, and what I am shipping right now
+- 3 specific products, writers, or repos whose taste I genuinely admire (and why)
+- The 5 mistakes AI tools keep making that annoy me most
+- My exact Definition of Done before code or copy is considered shipped
+
+After question 12, compile all 4 ultra-concise Markdown files with zero filler words, zero vague adjectives, and hard bullet constraints.
+```
+
+## One command to sync Claude Code, Codex, and OpenCode
+
+Different agents look for different root filenames: Claude Code reads CLAUDE.md, Codex and OpenCode read AGENTS.md, and Gemini tools read GEMINI.md. Maintaining three copies by hand always drifts by week two.
+
+Run the included node scripts/sync-agents.mjs from the starter kit instead. It merges your four files in brain/, verifies total line count stays lean (warning you if you cross 160 lines), and stamps all three target files automatically with a 'DO NOT EDIT DIRECTLY' header:
+
+```
+$ node scripts/sync-agents.mjs
+Synced brain/ (4 files, 82 total lines, ~690 tokens) ->
+  - CLAUDE.md
+  - AGENTS.md
+  - GEMINI.md
+STATUS: LEAN & SYNCED across all coding agents.
+```
+
+## Honest limits (how people break this setup)
+
+- Letting the files turn into a 500-line novel: If your combined brain crosses 160 lines, agents start ignoring rules in the middle AND your token bill rises on every turn. Prune stale lines once a month.
+- Putting project-specific secrets inside a shared brain: Keep API keys, tokens, and private client names out of brain/ forever. Put personal style in brain/ and repo-specific commands in a short local append block.
+- Contradicting yourself across files: If TASTE.md says 'detailed thorough explanations' while RULES.md says '3 lines max', the model will flip-flop randomly. Read all four files top to bottom once after syncing.
+
+## If you only do one thing tonight
+
+Copy the 12-question Reverse Interview prompt above, spend ten honest minutes answering it, save the four output files into brain/, and run node scripts/sync-agents.mjs. Starting tomorrow morning, every coding agent you open will feel like a senior teammate who has already worked beside you for a year.
+
+👉 What is the #1 rule sitting in your personal ANTI-PATTERNS.md (the one AI habit that drives you crazy)? Drop it in the comments and I will share the sharpest ones in a follow-up.
+
+👉 Next Sunday (Jan 24): No $500 SaaS. Never connect your bank account to a cloud AI. Run my 100% offline CSV Leak Auditor to expose silent subscriptions, then clone simple $200/month tools locally in 30 minutes. Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. Forward or restack this to the friend still paying for '1,000 Mega-Prompts' PDFs in 2026.

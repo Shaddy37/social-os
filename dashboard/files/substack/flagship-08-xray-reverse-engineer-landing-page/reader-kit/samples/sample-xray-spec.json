@@ -1,0 +1,33 @@
+{
+  "inspectedUrl": "https://reference-example.dev",
+  "inspectedAt": "2027-01-05T09:00:00.000Z",
+  "desktop": {
+    "viewport": { "width": 1440, "height": 900 },
+    "horizontalOverflowPx": 0,
+    "canvasBg": "rgb(250, 249, 246)",
+    "bodyFont": "Inter, system-ui, sans-serif",
+    "bodyFontSizePx": 17,
+    "h1FontSizePx": 56,
+    "h1ToBodyRatio": 3.29,
+    "h1WordCount": 8,
+    "aboveFoldCtas": 1,
+    "totalButtonsOrCtas": 5,
+    "sectionCount": 6,
+    "sections": [
+      { "index": 1, "tag": "section", "headingSample": "Hero hook + primary CTA + real UI visual", "wordCount": 52, "heightPx": 640 },
+      { "index": 2, "tag": "section", "headingSample": "3 concrete proof metrics", "wordCount": 38, "heightPx": 240 },
+      { "index": 3, "tag": "section", "headingSample": "How it works in 3 steps", "wordCount": 95, "heightPx": 520 },
+      { "index": 4, "tag": "section", "headingSample": "Pricing (2 simple tiers)", "wordCount": 110, "heightPx": 560 },
+      { "index": 5, "tag": "section", "headingSample": "4-question buyer objection FAQ", "wordCount": 145, "heightPx": 460 },
+      { "index": 6, "tag": "footer",  "headingSample": "Final single CTA + links", "wordCount": 34, "heightPx": 220 }
+    ]
+  },
+  "mobile": {
+    "viewport": { "width": 390, "height": 844 },
+    "horizontalOverflowPx": 0,
+    "bodyFontSizePx": 16,
+    "h1FontSizePx": 36,
+    "h1ToBodyRatio": 2.25,
+    "aboveFoldCtas": 1
+  }
+}

@@ -1,0 +1,108 @@
+﻿[IMAGE: images/cover.jpg]
+
+You can spot an AI-built website in 0.4 seconds.
+
+Dark navy background. Glowing purple-to-cyan gradient headline. Three identical glassmorphic feature cards with a rocket emoji, a lightning bolt emoji, and a sparkles emoji. Giant rounded pill badges screaming 'AI-POWERED'. Tiny grey body text nobody can read on a phone.
+
+Every visitor sees that layout and immediately assumes two things: nobody real maintains this product, and it will probably break the second I enter my email.
+
+Telling Claude 'make it look clean, modern, and sleek' never fixes it. Every model already believes its glowing purple dark-mode template IS clean, modern, and sleek. If you want your website to look like Linear, Stripe, or an editorial studio built it, you have to replace vague adjectives with hard visual bans and real interaction craft.
+
+In this issue, I am giving you the exact 4-part system I use on real shipped web products: a ready-to-publish unslop-ui rules repository you reference with one line, a runnable scripts/unslop-check.mjs linter that flags AI design clichés in 40 milliseconds, and the exact 3-CLI polish chain top Claude Code builders run right after their first deploy.
+
+## Two things before we start
+
+- Scan your current site first: Unzip reader-kit/ and run node scripts/unslop-check.mjs /path/to/your-site. Watching a 60-line script call out every AI-slop tell in your own codebase is an instant wake-up call.
+- Send this to a builder whose product is great but whose landing page looks vibe-coded: Fixing the first 600 pixels of a page often doubles signup conversion faster than building three new features.
+
+👉 Every week I drop a real builder guide + runnable GitHub-ready kit (zero fluff, zero theory). Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+[IMAGE: images/diagram.png] Caption: Six deterministic steps to turn a generic AI draft into a clean, trustworthy interface without hiring a $10K design agency.
+
+## Part 1: The 1-line rules repo (steal the whole unslop-ui folder)
+
+Inside reader-kit/unslop-ui/ is a clean, standalone folder containing RULES.md and SKILL.md. You can drop it straight into your project OR push it to your own public GitHub repo (for example github.com/yourname/unslop-ui) so you can trigger it from ANY Claude chat, Claude Cowork, or Claude Code session with a single sentence:
+
+```
+# Add this ONE line to the end of any website or UI prompt:
+
+Rebuild this page for [YOUR AUDIENCE]. Follow RULES.md in unslop-ui (or github.com/YOUR-HANDLE/unslop-ui). Keep every real number and feature; delete every decorative AI cliché.
+```
+
+Why does a 75-line rules file crush a 500-word creative prompt? Because it bans specific code patterns that trigger the 'AI look':
+
+1. Strict 60-30-10 light-first canvas: Crisp white or warm paper canvas (#FFFFFF / #FAF9F6), deep charcoal ink (#111118), 1px hairline borders (#E6E5EF), and ONE disciplined accent color reserved for primary CTAs and active states.
+2. Zero decorative icon spam: Ban emojis inside headings, buttons, and SaaS feature cards. Use crisp monochrome SVG icons (Lucide / Tabler) or real product screenshots instead.
+3. Real typographic scale: Headline at clamp(36px, 5vw, 60px) with tight tracking (-0.03em), body copy strictly 16px to 18px with 1.6 line-height, and max line length 65ch so nothing spans wall-to-wall across a 27-inch monitor.
+4. Kill fake social proof & filler cards: Never ship 3 generic 'Fast / Secure / Scalable' icon boxes. Show ONE real product screenshot, ONE live interactive demo, or ONE concrete before/after metric above the fold.
+5. Hard mobile-first check: Every grid collapses cleanly at 390px with zero horizontal scroll and 44px minimum tap targets.
+
+> Good design is not adding more glow, more gradients, and more badges. Good design is removing every element that does not help a stranger decide in five seconds.
+
+## Part 2: Run the 40-millisecond static AI-slop scanner
+
+Before asking Claude to polish anything, run deterministic checks so you do not waste tokens debating taste. The included scripts/unslop-check.mjs scans your HTML, CSS, JSX, and TSX files for 8 dead-giveaway AI design patterns:
+
+```
+$ node scripts/unslop-check.mjs sample-slop
+
+=== UNSLOP-UI STATIC DESIGN AUDIT (sample-slop) ===
+Files scanned: 1
+
+[SLOP-HIGH] sample-slop/index.html:14  Decorative emoji inside heading/button/card (🚀 / ✨)
+[SLOP-HIGH] sample-slop/index.html:19  Generic AI marketing buzzword ("Revolutionize" / "Next-Gen")
+[SLOP-MED ] sample-slop/index.html:8   Heavy neon glow box-shadow detected
+[SLOP-MED ] sample-slop/index.html:11  Tiny unreadable font-size (< 13px) in body/UI copy
+[SLOP-MED ] sample-slop/index.html:24  Multiple gradient backgrounds competing on one page
+
+SCORE: 5 AI-SLOP TELLS FOUND. Fix HIGH items before shipping.
+```
+
+Pair that with a real before/after comparison inside reader-kit/sample-slop/ vs reader-kit/sample-clean/. Open both HTML files side by side in Chrome and you will see the gap in two seconds flat.
+
+👉 Send this section to the developer friend whose side project still has glowing purple cards and rocket emojis in the hero.
+
+## Part 3: The exact 3-CLI polish chain once your layout is clean
+
+Once your layout passes unslop-check.mjs, most websites still feel slightly 'stiff' compared to top indie studios. Here is the exact 3-command stack inside Claude Code (zero paid subscriptions, all open-source) that adds tactile polish without turning your site into a carnival:
+
+```
+# Run inside your project folder with Claude Code:
+
+1. Install tactile motion & interaction craft (Emil Kowalski's 16 UI motion skills):
+   npx skills add emilkowalski/skills
+
+2. Install the automated AI-design slop auditor (Impeccable):
+   npx impeccable install
+
+3. Pull ONLY 1 or 2 high-leverage Magic UI components (never install 15):
+   npx shadcn@latest add @magicui/number-ticker @magicui/blur-fade
+
+# Then hand Claude Code this exact follow-up prompt:
+"Read RULES.md and the installed skills above. Apply subtle press-state feedback to buttons, smooth entrance fades to the hero ONLY, and animate our 3 real proof metrics with number-ticker. Run Impeccable to audit every visual change, keep every real number intact, and verify zero horizontal scroll at 390px." 
+```
+
+Look closely at what each piece does so you never overdo it:
+
+- Emil Kowalski's skills: Teaches Claude subtle physical details humans notice subconsciously: crisp 150ms spring press feedback on buttons, clean easing curves, and zero janky layout shifts.
+- Impeccable (https://impeccable.style/): Acts as a persistent visual critic inside your repo, catching thick decorative border stripes, awkward card crowding, and weak visual hierarchy after every edit.
+- Magic UI (https://magicui.design/) (used with strict restraint): Use number-ticker on real metrics and blur-fade on the opening fold. Skip animated meteor showers, orbiting rainbow rings, and 3D spinning globes unless you want your site to scream 'demo template'.
+
+## Your first 15 minutes (exact step-by-step)
+
+1. Minutes 0 to 3: Unzip reader-kit/ and run node scripts/unslop-check.mjs /path/to/your-app/src to see your current slop count.
+2. Minutes 3 to 7: Copy unslop-ui/RULES.md into your repo (or push it to your own public GitHub repo) and tell Claude Code to fix every flagged violation on your homepage.
+3. Minutes 7 to 12: Run the 3-CLI polish prompt above on your hero and pricing/CTA section.
+4. Minutes 12 to 15: Open Chrome DevTools -> Toggle Device Toolbar -> set width to 390px. Scroll top to bottom. If there is zero sideways wobble and the first screen clearly states what you built + one primary CTA, ship it.
+
+## Where this falls short (be honest about design)
+
+- Rules kill ugly; they do not invent a famous brand: Following unslop-ui immediately puts your site in the top 10% of indie developer products (clean, credible, fast). If you want an iconic bespoke art direction like Stripe Press or Teenage Engineering, you still need original photography, custom illustrations, or a human brand designer.
+- Do NOT chain 6 design skills at once: Installing Anthropic's generic frontend skill alongside Impeccable alongside three conflicting UI kits makes Claude fight itself. Pick ONE base ruleset (unslop-ui/RULES.md) plus Impeccable + Emil's motion skills, and delete the rest.
+- Never sacrifice load speed for animations: If a Magic UI component adds heavy JS to a simple marketing page, delete it. A 40KB instant-loading page out-converts a 2MB animated demo every day of the week.
+
+👉 Drop the URL of a landing page or side project you built with AI in the comments. I will run unslop-check on the first 5 replies and give you the exact 3 visual fixes that will upgrade it most.
+
+👉 Next flagship drop: Turn Any YouTube Video, Podcast Transcript, or 50-Page PDF Into an AI-Ready SKILL.md File in 60 Seconds (with a runnable Node transcript cleaner and XML skill compiler). Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. Forward or restack this to every indie hacker whose great product is trapped behind a purple glowing dark-mode template.

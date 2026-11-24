@@ -1,0 +1,95 @@
+﻿[IMAGE: images/cover.jpg]
+
+Open an incognito browser tab right now and search your full name plus your city in quotes.
+
+Within three seconds, you will probably see at least four people-search sites publicly listing your home address, old phone numbers, relatives' names, and estimated age : and selling that profile to spammers, scammers, and cold callers.
+
+Most people either ignore it or pay $120 to $200 every year for an automated removal service that only sends emails to a subset of brokers anyway. Worse, some people paste their real home address, date of birth, and private IDs straight into a cloud AI chat hoping the AI will 'delete them from the internet.'
+
+Do NOT do either of those. You can wipe 80% of your public exposure yourself in one focused 45-minute session for $0, keep your sensitive details off cloud servers, and track every removal locally on your laptop.
+
+## Two things before we start
+
+- Forward this to your family group chat right now: This is the rare tech guide your parents, partner, and non-technical friends will actually use this weekend.
+- Never type private IDs into any AI prompt: Our 4 discovery prompts below use ONLY public search details (your name + city/state). Keep SSNs, passport numbers, and driver's licenses strictly out of chatbots.
+
+👉 Every week I ship one high-utility AI builder playbook with runnable scripts and verified resources (zero fluff). Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+[IMAGE: images/diagram.png] Caption: Erase 80% of public exposure in one 45-minute sitting for $0, then keep it clean with a 15-minute quarterly re-sweep.
+
+## Step 0: Create 1 dedicated alias email first (2 minutes)
+
+Here is the silent trap almost every blog forgets to warn you about: most people-search opt-out forms send a confirmation link to your email address. If you type your real primary email into 25 data brokers, you just handed 25 brokers a fresh, verified email address to link to your profile.
+
+Before clicking a single opt-out link, spin up one free alias email (Apple Hide My Email, Proton Pass / SimpleLogin, or a dedicated throwaway Gmail strictly for opt-outs). Use ONLY that alias for every removal request below.
+
+## Step 1: Two massive 5-minute fast wins (Google + DROP)
+
+1. Turn on Google's free Results about you (https://myactivity.google.com/results-about-you) tool: Over 10 million people already use it. Add your name, home address, phone number, and email (and since February 2026, Google also lets US users monitor driver's license, passport, and last-4 SSN exposure). Google alerts you when a match hits Search and lets you request delisting in two taps. Note: this removes the Google Search link fast, NOT the underlying broker page : so still do Step 3.
+2. California residents only (huge shortcut): Use California's free official DROP (Delete Request and Opt-out Platform) portal to broadcast one single verified deletion request to 600+ registered data brokers at once.
+
+## Step 2: Run 4 privacy-safe AI prompts to map your exposure
+
+Use web-search-enabled AI strictly as a fast public research assistant : NEVER paste private account numbers or birth dates. All 4 prompts live in reader-kit/prompts/4-safe-privacy-prompts.txt:
+
+```
+PROMPT 1 (Public Footprint Audit - Safe Fields Only):
+Search the public web for people-search and data-broker listings matching ONLY this public info:
+Name: "[YOUR FULL NAME]"
+City/State: "[CITY, STATE]"
+Find every people-search site showing a listing (e.g., Whitepages, Spokeo, BeenVerified, Intelius, TruePeopleSearch, FastPeopleSearch, PeopleFinders, Radaris, MyLife, Nuwber, ClustrMaps, USPhoneBook).
+Return a clean numbered list with: Site Name, what public snippet appears, and the official opt-out page URL. Never guess URLs.
+
+PROMPT 2 (Sister-Site Umbrella Check):
+For each broker found above, identify its parent umbrella company (for example, PeopleConnect covers Intelius, TruthFinder, Instant Checkmate, and US Search through one single suppression portal at suppression.peopleconnect.us). Group my hit list by parent portal so I submit the fewest forms possible.
+
+PROMPT 3 (Formal Statutory Deletion Email Draft):
+Write a crisp, firm 120-word data deletion and Do-Not-Sell request email under applicable consumer privacy rights (CCPA/CPRA, state privacy statutes, or GDPR Article 17). Leave clear brackets for [BROKER NAME], [LISTING URL], [MY NAME], and [MY ALIAS EMAIL]. Tone: calm, legal, zero emotional filler, requesting written confirmation within 30 days.
+
+PROMPT 4 (90-Day Re-Check Checklist):
+Create a tight 10-minute quarterly maintenance checklist reminding me which 10 highest-risk brokers tend to re-ingest public property, voter, or phone records so I can re-verify removals in 90 days.
+```
+
+👉 Know someone getting slammed with spam calls after buying a house or switching jobs? Send them this $0 opt-out kit.
+
+## Step 3: Knock out the Big 10 umbrella portals first (30 minutes)
+
+Most people quit because they stare at a list of 500 obscure brokers. Do not start at #500. About 80% of real-world people-search exposure comes from a tiny cluster of high-traffic portals : and several cover 3 to 5 sister sites in one shot. Inside reader-kit/brokers-registry.json are 32 major brokers plus pointers to live community-checked catalogs (cvs0/Data-Brokers-List (https://github.com/cvs0/Data-Brokers-List/) with 851 entries and OptOutWatch (https://optoutwatch.org/) with 499 monitored links). Start with these verified heavy hitters:
+
+1. PeopleConnect Umbrella (4+ sites in 1 shot: Intelius, TruthFinder, Instant Checkmate, US Search): suppression.peopleconnect.us (https://suppression.peopleconnect.us/) (email confirmation).
+2. Whitepages: whitepages.com/suppression-requests (https://www.whitepages.com/suppression-requests) (paste your listing URL; uses an automated 4-digit phone verification call).
+3. Spokeo: spokeo.com/optout (https://www.spokeo.com/optout) (paste listing URL + alias email confirmation; usually processes in 24 to 48 hours).
+4. BeenVerified: beenverified.com/app/optout/search (https://www.beenverified.com/app/optout/search) (search listing + click alias email link).
+5. TruePeopleSearch: truepeoplesearch.com/removal (https://www.truepeoplesearch.com/removal) (fast online removal form, ~3 minutes).
+6. FastPeopleSearch: fastpeoplesearch.com/optout (https://www.fastpeoplesearch.com/optout) (online removal form + email verify).
+7. PeopleFinders (Confi-Chek): peoplefinders.com/opt-out (https://www.peoplefinders.com/opt-out) (listing URL + alias email).
+8. Radaris: radaris.com/control/privacy (https://radaris.com/control/privacy) (slower; keep confirmation screenshot).
+9. MyLife: mylife.com/privacyrequest (https://www.mylife.com/privacyrequest) (or formal CCPA/privacy email if the web form stalls).
+
+## Step 4: Track every opt-out offline on your own machine
+
+Never track your opt-outs in a random sticky note : some brokers take 7 to 45 days and re-list you six months later when a new county or phone record drops. Run the zero-dependency script in reader-kit/ to generate your personal interactive offline HTML tracker (saves your checkboxes right in your browser's localStorage : zero server, zero account):
+
+```
+$ node scripts/privacy-tracker.mjs
+Built offline Data-Broker Opt-Out Tracker -> output/privacy-tracker.html (32 brokers loaded)
+Open output/privacy-tracker.html in Chrome to check off each portal and copy formal deletion emails.
+```
+
+> Privacy is not a one-time checkbox. One 45-minute sweep today clears 80% of the noise, and one 15-minute calendar reminder every 90 days keeps it gone.
+
+## Honest limits (what opt-outs CANNOT erase)
+
+- Opting out does NOT delete underlying government public records: County property deeds, court dockets, business LLC filings, and voter rolls stay with the government. Opting out stops commercial data brokers from scraping, bundling, and selling them on page 1 of Google.
+- Listings can come back after major life events: Moving homes, registering a new LLC, or changing phone numbers often triggers fresh broker records. Set one recurring 90-day reminder to re-check your top 10 links.
+- Never upload a driver's license photo unless legally required: If a minor broker demands a full ID photo, redact everything except name and city first, or stick to brokers that verify via alias email.
+
+## If you only do one thing this Sunday
+
+Open Google Results about you (https://myactivity.google.com/results-about-you) (3 minutes), create one alias email (2 minutes), and clear PeopleConnect, Whitepages, Spokeo, TruePeopleSearch, and FastPeopleSearch using output/privacy-tracker.html. You will wipe out the exact five sites that show up first when anyone Googles your name.
+
+👉 Did you search your name in incognito just now? How many people-search sites popped up on page 1? Drop the count (NOT your personal details!) in the comments.
+
+👉 Next flagship drop: How to Reverse-Engineer Any Viral Landing Page, Pricing Page, or Onboarding Flow Into a Clean Build Spec in One Prompt (with Playwright xray-page.mjs). Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. Restack or forward this to anyone who thinks you have to pay $150/year just to get your home address off Google.

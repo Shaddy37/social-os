@@ -1,0 +1,8 @@
+`npm test` fails. Here is the output:
+
+[PASTE THE FAIL LINES]
+
+1. Run `npm run test:engine -- --dump` and show me the Markdown for the failing fixture.
+2. Explain in 3 lines what the code does wrong. Quote the exact line.
+3. Fix extension/ only. Do not edit tests/ or SPEC.md.
+4. Run `npm test` again and paste the summary.

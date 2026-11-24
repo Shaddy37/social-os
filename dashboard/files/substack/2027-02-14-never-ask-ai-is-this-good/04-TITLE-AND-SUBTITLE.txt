@@ -1,0 +1,18 @@
+﻿TITLE:
+Never Ask AI 'Is This Good?': The 3-Hat Hostile Review System That Catches Broken Code, UI Slop, and Weak Copy Before Launch
+
+SUBTITLE:
+Models default to polite flattery and the same safe '7/10' answers. Run one local static scanner plus three isolated hostile critics (AppSec, Design QA, Skeptical Buyer) before user #100 finds your bugs.
+
+ALTERNATE TITLES:
+- Why vibe-coded apps break at user #100 (and the 3-hat hostile audit I run before every merge)
+- Stop letting Claude grade its own homework: the 4-minute adversarial review system for solo builders.
+
+SEO TITLE:
+Never Ask AI 'Is This Good?': 3-Hat Adversarial Code, UI & Copy Review System for Claude Code
+
+SEO DESCRIPTION:
+How to stop AI sycophancy when shipping solo with Claude Code or Codex: run a deterministic pre-ship static audit script plus three isolated hostile review prompts for security, UI, and copy.
+
+TAGS:
+Code Review, Claude Code, Software Quality, AI Agents, Solo Founders

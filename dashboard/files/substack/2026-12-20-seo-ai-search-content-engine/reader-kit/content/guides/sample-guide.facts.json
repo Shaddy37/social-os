@@ -1,0 +1,8 @@
+{
+  "slug": "sample-guide",
+  "claims": [
+    { "id": "F1", "fact": "SQLite source code is dedicated to the public domain.", "source": "https://www.sqlite.org/copyright.html", "checked": "2026-12-20" },
+    { "id": "F2", "fact": "Google recommends JSON-LD for structured data markup.", "source": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data", "checked": "2026-12-20" },
+    { "id": "F3", "fact": "IndexNow accepts JSON POST batches of URLs verified by a root key file.", "source": "https://www.indexnow.org/documentation", "checked": "2026-12-20" }
+  ]
+}

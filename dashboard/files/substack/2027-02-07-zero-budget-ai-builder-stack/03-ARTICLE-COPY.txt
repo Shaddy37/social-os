@@ -1,0 +1,97 @@
+﻿[IMAGE: images/cover.jpg]
+
+Every week I see solo builders stall for three months because they think shipping a real product requires a $200 AI coding plan, a $50 managed database, a $25 hosting bill, a $49 email tool, and a $99 analytics seat.
+
+That is backwards.
+
+You should spend $0/month on infrastructure until real strangers pull out a credit card for what you built. Not with toy localhost prototypes either: with real global edge hosting, real Postgres + authentication, real DKIM-signed transactional emails, real product analytics, and real CLI coding agents.
+
+Every limit in this guide was checked straight from official vendor pricing docs in late 2026 (no affiliate links, no 2022 stale numbers). More importantly, I listed the exact free-tier traps that catch builders off guard on launch day, plus a tiny scripts/stack-check.mjs script in the starter kit that audits your project's env vars and free-tier safety before you deploy.
+
+## Two things before we start
+
+- Bookmark the verified limits JSON: Inside reader-kit/free-tier-limits.json sits every hard quota, pause window, and billing-risk flag so your coding agent can read real constraints instead of guessing.
+- Send this to a student or bootstrapped founder: Nobody needs venture funding or $300/month in subscriptions to put a real product on the internet anymore.
+
+👉 Want one real, zero-fluff AI builder playbook + runnable starter kit every Sunday? Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+[IMAGE: images/diagram.png] Caption: Every single production layer below has a verified free tier that carries you comfortably to your first paying customers.
+
+## Layer 1: AI coding agents ($0/month)
+
+Yes, paid Claude Code or Codex plans feel amazing when you have revenue. If your budget is literally $0 tomorrow, you are NOT stuck copy-pasting code out of a browser chat window.
+
+- OpenCode (https://opencode.ai/) (open-source terminal coding agent): Full repo navigation, diffs, and bash execution in your terminal. Plug in free-tier API models (like Google AI Studio's free Gemini tier or open-weight models via free inference providers) or run local models through Ollama (https://ollama.com/) when offline.
+- Gemini CLI (https://github.com/google-gemini/gemini-cli): Google's official open-source terminal agent includes a generous free personal quota via a normal Google login.
+- The $0 rule of thumb: Keep prompts tight with a 40-line AGENTS.md and run local scripts for formatting, linting, and testing so you save free model calls for real architecture and bug fixes.
+
+## Layer 2: Hosting & Edge Compute (Cloudflare Workers + Pages)
+
+Why I pick Cloudflare Workers & Pages (https://developers.cloudflare.com/workers/platform/pricing/) over almost every competitor on a $0 budget comes down to two words: hard cap.
+
+- Verified Free Allowance: Unlimited static asset requests and unlimited bandwidth on Cloudflare Pages (500 builds/month), plus 100,000 dynamic Worker requests/day (10 ms CPU time per request, 128 MB memory) and 10 GB free R2 object storage.
+- Zero surprise billing risk: No credit card required on the Free plan. If a viral post spikes past 100,000 dynamic requests in a day, Cloudflare returns Error 1027 until midnight UTC instead of charging your card $4,000 overnight.
+- The trap to watch: 10 ms CPU time per invocation means heavy image/PDF processing should NOT run inside a free Worker. Do heavy media work locally or inside GitHub Actions.
+
+## Layer 3: Postgres Database + Auth (Supabase Free)
+
+Building auth from scratch on a weekend MVP is a huge waste of time. Supabase Free (https://supabase.com/pricing) hands you production Postgres, Auth, and Storage in sixty seconds:
+
+- Verified Free Allowance: 500 MB Postgres database per project, 50,000 monthly active users (Auth), 1 GB file storage, 5 GB egress, and 2 active projects.
+- The #1 trap that bites builders: Inactive Supabase Free projects pause automatically after 7 days of zero traffic. Do not let a quiet beta site go dark before an investor or subscriber checks it. Either run a lightweight weekly health-check query or keep pure single-user tools in local SQLite.
+- Rule before launch: Turn on Row-Level Security (RLS) on every public table before shipping a single URL.
+
+## Layer 4: Transactional Email (Resend Free)
+
+Password resets, magic links, and waitlist welcome emails need real deliverability (DKIM/SPF) from day one. Resend Free (https://resend.com/pricing) covers early launches cleanly:
+
+- Verified Free Allowance: 3,000 emails/month, capped at 100 emails/day, with 1 custom domain.
+- The launch-day trap: Notice that 100/day ceiling! If your Product Hunt or LinkedIn post brings 250 waitlist signups in four hours, email #101 fails unless you queue or upgrade ($20/month). Add a clean fallback log in your signup handler so zero emails get lost if you hit the daily burst cap.
+
+## Layer 5: Product Analytics (PostHog Free) + Source & CI (GitHub Free)
+
+- PostHog Free (https://posthog.com/pricing): 1,000,000 product analytics events/month free. Turn off automatic session replay on day one if you want to stay way under separate replay quotas.
+- GitHub Free (https://github.com/pricing): Unlimited private repositories plus 2,000 GitHub Actions CI minutes/month on Linux runners. Use Actions to run your lint, typecheck, and SEO/QA scripts on every push automatically.
+
+> Your only real fixed cost on day one is a $10/year domain name. Everything else scales to thousands of early users at $0/month if you respect the free-tier boundaries.
+
+👉 Know a builder sitting on an idea because they think cloud bills are too expensive? Forward them this verified $0 stack.
+
+## Your first 20 minutes: verify your $0 scaffold before writing features
+
+Unzip reader-kit/ and run node scripts/stack-check.mjs against your repo. It checks for a clean .env.example, confirms zero leaked secret keys in tracked files, flags missing RLS reminders in SQL files, and prints your verified free-tier safety ceilings side by side:
+
+```
+$ node scripts/stack-check.mjs .
+
+=== $0 BUILDER STACK PRE-FLIGHT CHECK ===
+[OK] .env is gitignored (zero accidental secret commits)
+[OK] .env.example documents required keys (SUPABASE_URL, RESEND_API_KEY)
+[OK] Found wrangler.toml for Cloudflare edge deploy
+[WARN] supabase/schema.sql creates 1 table without 'ENABLE ROW LEVEL SECURITY'
+
+VERIFIED FREE-TIER GUARDRAILS:
+  - Cloudflare Workers : 100,000 req/day (10ms CPU, hard cap, $0 billing risk)
+  - Supabase Free      : 500 MB DB, 50K MAUs (pauses after 7d idle!)
+  - Resend Free        : 3,000/mo, 100/day (queue burst signups!)
+  - PostHog Free       : 1,000,000 events/mo
+  - GitHub Actions     : 2,000 Linux CI min/mo
+
+UPGRADE TRIGGER: Stay on $0 until you cross $100 MRR or hit 70% of any daily cap.
+```
+
+## Where this $0 stack falls short (when to upgrade without guilt)
+
+- The instant real customers pay you $100+ MRR, upgrade your database and email first: Paying $25/mo for Supabase Pro (no 7-day auto-pause, daily backups) and $5/mo for Cloudflare Workers Paid (10M requests) buys total peace of mind for less than one client lunch.
+- Free AI coding quotas throttle fast on huge refactors: When you start earning from consulting or SaaS, a paid Claude Code or Codex seat is the highest-ROI tool bill you will ever pay.
+- Free tiers change: Always click the linked official vendor pricing pages above before committing a production business to any cap.
+
+## If you only do one thing this week
+
+Stop waiting until you can afford five SaaS subscriptions to launch your first real web tool. Pick one narrow pain point, wire up Cloudflare Workers + Supabase Free + Resend Free using the checklist in reader-kit/, and put a real live URL in front of 20 users by Sunday night for $0.
+
+👉 What is the #1 free developer tool or tier that saved you the most money this year? Drop it in the comments so we can build a reader-tested master list.
+
+👉 Next Sunday (Feb 14): Never Ask AI 'Is This Good?' Why every model defaults to flattery, and the 3-Hat Hostile Review System (+ pre-ship-audit.mjs) that catches security holes, UI slop, and weak copy before launch. Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. Restack this for every indie builder who thinks you need $500/month in subscriptions just to launch version 1.

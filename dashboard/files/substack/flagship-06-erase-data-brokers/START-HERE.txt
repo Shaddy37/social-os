@@ -1,0 +1,6 @@
+﻿1. Open 02-ARTICLE-TO-PASTE.html in Chrome (double-click it, not a text editor).
+2. Press Ctrl+A, Ctrl+C (Cmd+A, Cmd+C on Mac), then paste normally into the Substack post body.
+3. Paste the Title and Subtitle from 04-TITLE-AND-SUBTITLE.txt into Substack's separate title and subtitle fields.
+4. If either image did not transfer via clipboard, upload images/cover.jpg and images/diagram.png at the exact spots listed in IMAGE-PLACEMENT.txt.
+5. Swap the 2 Subscribe CTA lines and the 1 Share CTA line for Substack's native Subscribe/Share buttons (takes 30 seconds).
+6. Attach or link the public reader-kit/ folder (zip it or push it to a public starter repo) and preview on desktop + phone before publishing.

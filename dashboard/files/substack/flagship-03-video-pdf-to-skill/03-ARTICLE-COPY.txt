@@ -1,0 +1,110 @@
+﻿[IMAGE: images/cover.jpg]
+
+Think about the last time you watched a brilliant 60-minute technical talk on YouTube, read a dense 40-page engineering PDF, or finished a great podcast interview.
+
+You took six messy bullet notes in Apple Notes, felt inspired for twenty minutes, and forgot 90% of the tactics by Thursday.
+
+Or you tried the 'AI hack': you uploaded the entire 50-page PDF directly into Claude. It ate 45,000 tokens in a single turn, hit your usage meter twice as fast, and still gave you bland advice because raw human prose (jokes, sponsor reads, rambling stories, table-of-contents filler) is terrible input for an LLM.
+
+Here is the workflow that turns everything you learn into permanent compound power: compile every great talk, podcast, or PDF ONCE into a crisp, machine-first SKILL.md file.
+
+A finished skill file is usually under 180 lines (~1,400 tokens). It strips out 95% of human fluff and keeps ONLY the rules, if/then decision trees, concrete numbers, templates, and anti-patterns. Drop it inside .claude/skills/<slug>/SKILL.md (or your Cowork folder) and Claude loads that domain mastery automatically whenever you need it, forever.
+
+## Two things before we start
+
+- Test the offline cleaner right now: Unzip reader-kit/ and run node scripts/doc-to-skill.mjs samples/sample-youtube.vtt pricing-audit. Watch it strip timestamps, duplicate subtitle lines, and filler noise by over 50% and scaffold a ready-to-compile skill folder in 20 milliseconds.
+- Forward this to the teammate who keeps sending 45-page PDFs to your Slack channel: Now you can turn any manual into an executable agent skill before your coffee cools.
+
+👉 Every week I ship one deep, builder-grade AI playbook with working scripts and templates. Subscribe to Shadab Do AI for free. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+[IMAGE: images/diagram.png] Caption: Distill a 90-minute talk or 50-page technical manual once into a compact SKILL.md that loads automatically only when needed.
+
+## Why raw PDFs and transcripts ruin AI answers (and burn your quota)
+
+Every PDF page uploaded to Claude costs roughly 1,500 to 3,000 tokens PLUS image tokens when rendered visually. A 50-page playbook burns 75,000+ tokens every time you start a new chat. Even worse, a 1-hour YouTube .vtt subtitle file is packed with timestamps (00:14:22.400 --> 00:14:25.100), repeated rolling lines, sponsor reads, and 'uh / you know / like' filler.
+
+Separating deterministic cleanup (free, local Node) from skill compilation (one clean Claude turn) solves both problems at once:
+
+1. Step 1 (Local CLI, $0 tokens): doc-to-skill.mjs parses .vtt, .srt, .txt, .md (or PDF text via pdftotext), removes timestamps, deduplicates rolling YouTube caption lines, strips verbal filler, and writes a crisp clean-source.txt plus a pre-filled SKILL.md scaffold.
+2. Step 2 (One Claude Opus turn): You feed clean-source.txt into our XML Skill Compiler meta-prompt so Claude extracts ONLY executable rules, decision matrices, templates, and failure modes written specifically for future AI agents (not human essays).
+3. Step 3 (Permanent reuse): Commit .claude/skills/<slug>/SKILL.md. When idle, its 1-line YAML description costs ~35 tokens. The second a matching task comes up, Claude pulls the entire distilled playbook instantly.
+
+## Step 1: Grab any source cleanly in 15 seconds
+
+- YouTube videos: Run yt-dlp --write-auto-sub --skip-download --sub-lang en <YOUTUBE_URL> (via open-source yt-dlp (https://github.com/yt-dlp/yt-dlp)) to grab the exact .vtt caption file in 2 seconds.
+- Podcasts / voice memos: Drop the transcript .txt or .srt straight into your folder.
+- 50-page PDFs & whitepapers: Run pdftotext manual.pdf manual.txt (part of Poppler) so you pass clean UTF-8 text instead of bloated binary PDF pages.
+
+## Step 2: Run doc-to-skill.mjs offline
+
+Run one zero-dependency command from reader-kit/:
+
+```
+$ node scripts/doc-to-skill.mjs samples/sample-youtube.vtt pricing-audit
+
+=== DOC-TO-SKILL CLEANER & SCAFFOLD ===
+Input file    : samples/sample-youtube.vtt (2,341 chars)
+Cleaned text  : 1,192 chars (49.1% noise stripped!)
+Est. tokens   : ~298 tokens (fits easily in 1 turn)
+
+Created skill workspace:
+  - .claude/skills/pricing-audit/clean-source.txt
+  - .claude/skills/pricing-audit/SKILL.md          (ready for compiler)
+  - .claude/skills/pricing-audit/COMPILE-PROMPT.txt (paste into Claude)
+```
+
+👉 Know someone hoarding 40 'Watch Later' YouTube talks they will never revisit? Send them this 60-second skill compiler.
+
+## Step 3: Compile for AI execution (NOT human reading)
+
+This is the detail almost everyone gets wrong. If you tell Claude 'summarize this transcript into a skill', it writes a cozy blog post full of storytelling that agents ignore. Use the exact XML-structured compiler prompt generated inside COMPILE-PROMPT.txt instead:
+
+```
+PROMPT: Compile clean-source.txt into a machine-first SKILL.md
+
+Read clean-source.txt completely.
+Compile it into a crisp, reusable SKILL.md written FOR AI AGENTS TO EXECUTE, not for humans to read casually.
+
+Required YAML frontmatter (keep description strictly <= 22 words so startup overhead stays tiny):
+---
+name: <slug>
+description: <Exact trigger condition naming when an agent MUST load this skill.>
+---
+
+Structure the body using clean XML sections:
+1. <hard_rules> : Numbered, falsifiable rules with concrete thresholds, numbers, or commands from the source. Zero fluff or storytelling.
+2. <decision_tree> : Explicit IF/THEN branches covering the main scenarios and trade-offs from the source.
+3. <templates> : Copy-paste reusable prompts, checklists, code snippets, or formulas with [PLACEHOLDERS].
+4. <anti_patterns> : Common mistakes explicitly warned against, paired with the concrete fix.
+5. <good_vs_bad> : Two short, concrete before/after examples proving how the rules change real output.
+
+Hard constraints:
+- Target 90 to 160 lines total. Cut every anecdote, sponsor plug, and generic filler sentence.
+- Keep ONLY facts, numbers, and methods grounded in clean-source.txt. Never invent metrics.
+- Save the final result directly to .claude/skills/<slug>/SKILL.md.
+```
+
+> Humans learn from stories. Coding agents execute crisp IF/THEN rules, templates, and bans. Always translate human media into machine-first files before saving it.
+
+## Step 4: Stress-test your new skill on 1 real task
+
+Never trust an untested skill file. Open a fresh Claude Code session (/clear), give it a concrete task that should trigger your new skill, and watch two things:
+
+1. Did it auto-trigger? If Claude ignored the skill, sharpen the 1-line YAML description: with exact keywords you actually type (e.g., 'pricing page audit', 'SaaS tiers', 'Stripe checkout').
+2. Did the output visibly beat raw Claude? If any rule produced generic output, add one concrete <good_vs_bad> example and delete the vague sentence.
+
+## Honest limits (what NOT to turn into skills)
+
+- Skip pure news and hype videos: A 12-minute 'BREAKING AI NEWS!' video has zero durable IF/THEN rules. Compile deep tutorials, post-mortems, pricing teardowns, architectural guides, and official engineering docs instead.
+- Watch out for stale framework versions: Always stamp a verified: YYYY-MM line in your skill header so you know six months later if an API changed.
+- Respect copyright & private work: Keep skills compiled from paid courses or proprietary books strictly in your private local folder (never publish someone else's copyrighted book verbatim on GitHub).
+
+## If you only do one thing tonight
+
+Pick ONE bookmarked 45-minute YouTube tutorial or dense PDF sitting in your Downloads folder right now. Run node scripts/doc-to-skill.mjs, compile it into .claude/skills/ in sixty seconds, and use it on a real task tomorrow morning. Doing that once a week gives you 52 specialized superpowers by next year.
+
+👉 What is the #1 YouTube talk, podcast episode, or PDF playbook you want to turn into a reusable Claude skill first? Drop the topic in the comments.
+
+👉 Next flagship drop: Stop Sending AI Slop Reports : Turn Messy Notes Into a Password-Protected Client Web Page in 3 Minutes (covering all 7 page jobs + a live SHA-256 passcode page generator). Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. Restack this for every builder with 80 unread PDFs and 120 'Watch Later' videos collecting dust.

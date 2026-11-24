@@ -1,0 +1,9 @@
+﻿images/cover.jpg
+Placement: very top of the body (also upload as the post cover / social preview image in Substack Settings)
+Caption: none
+Alt text: Risograph editorial illustration in violet, magenta and orange showing an idea spark feeding a printing press conveyor that outputs a fanned deck of vertical carousel cards with subtle motion orbits.
+
+images/diagram.png
+Placement: directly under the 'Pick your lane before you start' section
+Caption: The full six-step build: one JSON outline feeds every visual output and the DM conversion flow.
+Alt text: Six-step architecture diagram showing how one deck.json file compiles into HTML slides, Playwright PNG stills, FFmpeg MP4 video slides, a LinkedIn PDF, a visual QA contact sheet, and a comment-trigger DM kit.

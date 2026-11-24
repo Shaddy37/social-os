@@ -1,0 +1,11 @@
+Write the Chrome Web Store listing for this extension from the code, not from guesses.
+
+Read manifest.json, popup.js, lib/extract.js and SPEC.md, then fill store/listing.md:
+1. Detailed description: what it does, 5 to 8 features that really exist in the code, what it does NOT do
+   (no data collection, no network requests). Plain words. No claims like "best" or "number one".
+2. Single purpose statement: one sentence.
+3. A justification for each permission in manifest.json, tied to the exact feature that uses it.
+4. Data usage answers: list what user data the code touches and whether any of it leaves the device.
+5. Check the description field in manifest.json is 132 characters or less.
+
+If any feature in the listing is not in the code, delete it from the listing.

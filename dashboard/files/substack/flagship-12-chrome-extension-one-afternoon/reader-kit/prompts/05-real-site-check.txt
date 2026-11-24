@@ -1,0 +1,11 @@
+I loaded the extension and tested it on real sites. Here is what came out:
+
+Site: [URL]
+What I expected: [e.g. the article text with its 3 code blocks]
+What I got: [PASTE THE CLIP OR DESCRIBE WHAT WAS MISSING / EXTRA]
+
+1. Save a copy of the page as a new fixture in tests/fixtures/ (keep only the parts that matter, remove personal data).
+2. Add an entry for it in tests/expectations.json with mustInclude / mustNotInclude lines that describe the right result.
+3. Run `npm run test:engine` and confirm the new check fails for the reason I described.
+4. Fix extension/lib/ so it passes without breaking the other fixtures.
+5. Run `npm test` and paste the summary.

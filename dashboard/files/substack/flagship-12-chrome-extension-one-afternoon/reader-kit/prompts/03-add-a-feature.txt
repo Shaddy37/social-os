@@ -1,0 +1,9 @@
+Add this feature to Page to Prompt: [DESCRIBE THE FEATURE]
+
+Rules:
+- Before coding, tell me which permissions it needs. If it needs anything beyond activeTab, scripting and storage,
+  stop and show me the exact install warning Chrome will display, then wait for my OK.
+- Add at least 2 new checks for it in tests/ (a new fixture page if it reads pages), and keep every existing test passing.
+- Update SPEC.md with the new behaviour in the same style (MUST lines).
+- Bump the version in manifest.json.
+- Run `npm test` and paste the summary. Done means ALL CHECKS PASSED.

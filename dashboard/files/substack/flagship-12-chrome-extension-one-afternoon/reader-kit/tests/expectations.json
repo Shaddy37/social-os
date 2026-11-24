@@ -1,0 +1,87 @@
+[
+  {
+    "file": "blog-post.html",
+    "mustInclude": [
+      "# How I Cut My Grocery Bill by Planning Meals on Sunday",
+      "Author: Maya Lin | Published: 2026-10-14",
+      "**forty dollars**",
+      "[free meal plan template](http://HOST/templates/meal-plan.pdf)",
+      "## Step 1: Check what you already have",
+      "_five days_",
+      "![Handwritten fridge inventory list](http://HOST/img/fridge-list.jpg)",
+      "_My Sunday fridge inventory, before planning._",
+      "- Monday: use the vegetables that spoil first",
+      "> The cheapest meal is the one made from food you already paid for.",
+      "from $142 to $96"
+    ],
+    "mustNotInclude": [
+      "Accept cookies",
+      "Share on X",
+      "Subscribe to our newsletter",
+      "Related posts",
+      "12 comments",
+      "All rights reserved",
+      "tracking pixel",
+      "About us"
+    ],
+    "titleOnce": true,
+    "minWords": 200
+  },
+  {
+    "file": "docs-page.html",
+    "mustInclude": [
+      "# Rate limits",
+      "status `429` and a `Retry-After` header",
+      "**Note:** Limits apply per key",
+      "| Plan | Requests per minute | Tokens per day |",
+      "| --- | --- | --- |",
+      "| Pro | 600 | 5,000,000 |",
+      "1. Read the `Retry-After` header.\n   - It is in seconds.\n   - It can be zero.\n2. Wait, then retry with exponential backoff.",
+      "```bash\ncurl -i https://api.acme.dev/v1/items \\\n  -H \"Authorization: Bearer $ACME_KEY\"\n```",
+      "```python\nimport time, requests\n\ndef get_with_retry(url, key, tries=5):\n    for attempt in range(tries):",
+      "- [x] Store keys in environment variables",
+      "- [ ] Add backoff to every client",
+      "**Do failed requests count toward the limit?**",
+      "Yes. Every request that reaches the API counts"
+    ],
+    "mustNotInclude": [
+      "Introduction",
+      "Authentication",
+      "On this page",
+      "Docs version 4.2"
+    ],
+    "minWords": 120
+  },
+  {
+    "file": "news-no-article.html",
+    "mustInclude": [
+      "voted 7 to 2 on Tuesday night",
+      "Construction is scheduled to begin in March",
+      "a state grant of $3.1 million"
+    ],
+    "mustNotInclude": [
+      "ADVERTISEMENT",
+      "HIDDEN TEXT",
+      "Opens in a new window",
+      "Storm warning",
+      "Contact",
+      "Weather"
+    ],
+    "minWords": 100
+  },
+  {
+    "file": "code-heavy.html",
+    "mustInclude": [
+      "`<img src=x onerror=alert(1)>`",
+      "snake_case_names and file_name.txt",
+      "```js\nfunction escapeHtml(s) {\n  return s.replace(/[&<>\"']/g",
+      "el.textContent = userInput; // safe\n```",
+      "~~~~markdown\n```js\nconsole.log(\"nested fence\")\n```\n~~~~",
+      "`` `npm test` ``"
+    ],
+    "mustNotInclude": [
+      "&lt;img"
+    ],
+    "minWords": 40
+  }
+]

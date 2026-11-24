@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Page to Prompt</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><img src="icons/icon-32.png" alt="" width="20" height="20"><span>Page to Prompt</span></div>
+    <span id="mode" class="pill" hidden></span>
+  </header>
+
+  <section id="error" class="error" hidden>
+    <strong id="error-title">Can't clip this page</strong>
+    <p id="error-text"></p>
+  </section>
+
+  <section id="main">
+    <h1 id="title" class="title">Reading page...</h1>
+    <p id="stats" class="stats"></p>
+
+    <label class="row">
+      <span>Format</span>
+      <select id="template">
+        <option value="plain">Plain Markdown</option>
+        <option value="summary">Summarize this for me</option>
+        <option value="actions">Pull out action items</option>
+        <option value="explain">Explain it like I'm new to this</option>
+        <option value="factcheck">List every claim to fact-check</option>
+        <option value="custom">My custom prompt</option>
+      </select>
+    </label>
+
+    <textarea id="custom" class="custom" rows="3" placeholder="Write your prompt. Use {{content}}, {{title}} and {{url}}." hidden></textarea>
+
+    <textarea id="preview" class="preview" spellcheck="false" aria-label="Markdown preview (you can edit before copying)"></textarea>
+
+    <div class="actions">
+      <button id="copy" class="primary" disabled>Copy</button>
+      <button id="download" disabled>Download .md</button>
+      <button id="whole" title="Ignore your selection and clip the whole page" hidden>Whole page</button>
+    </div>
+
+    <label class="check"><input type="checkbox" id="opt-meta" checked> Add title, source and date</label>
+    <label class="check"><input type="checkbox" id="opt-images" checked> Keep images as links</label>
+  </section>
+
+  <section class="history">
+    <div class="history-head"><span>Recent clips</span><button id="clear" class="link">Clear</button></div>
+    <ol id="history"></ol>
+  </section>
+
+  <p id="toast" class="toast" role="status" aria-live="polite"></p>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,317 @@
+﻿[IMAGE: images/cover.jpg]
+
+Most founders quit carousels after week three. They spend ninety minutes nudging text boxes in Canva, exporting seven PNGs, manually resizing for LinkedIn, rebuilding a second PDF without their Instagram handle, and then wondering why the post died at forty likes with zero new subscribers.
+
+Design tools are great for bespoke art direction. They are terrible for a repeatable weekly distribution system. Every manual resize invites drift, slows you down, and turns a twenty-minute idea into a half-day chore.
+
+You can replace that whole manual chain with a small local repository driven by Claude Code, Playwright, pdf-lib, and FFmpeg. You edit one structured JSON file, run one command, and get four platform-native deliverables from the exact same source of truth: animated 1080x1350 MP4 slides for Instagram and TikTok, crisp high-resolution PNG stills for Pinterest and backups, a swipable LinkedIn PDF with your name in the footer instead of an Instagram handle, and a ready-to-paste comment-trigger DM pack that turns readers into newsletter subscribers.
+
+## What you get in this build
+
+- The exact repository layout you can drop into any local folder and hand straight to Claude Code.
+- A working 7-slide deck.json schema with strict word limits, cover-only gradient accent rules, and a built-in honest-catch slide.
+- The HTML + CSS slide compiler that turns JSON into 1080x1350 animated slides using a deterministic frame(t) function.
+- The Playwright + FFmpeg + pdf-lib export scripts that capture 30fps MP4 clips, finished stills, a LinkedIn PDF, and a single visual QA contact sheet.
+- A real worked example from hook to DM: the exact 7 slides, the LinkedIn and Instagram captions, and the two-step comment-trigger DM script that actually converts attention into subscribers.
+- The downloadable starter kit (reader-kit/ inside this issue's package) with every script, schema, and Claude Code skill ready to run.
+
+👉 Every Sunday I publish one complete AI build like this, with working scripts, prompts, and zero fluff. No spam, no paywall. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+## Pick your lane before you start
+
+You do not have to build all six pieces tonight. Pick the lane that matches your week:
+
+- The 15-minute lane (Stills + LinkedIn PDF only): Skip FFmpeg and video recording. Run the JSON-to-HTML compiler and the Playwright screenshot + PDF script. You immediately cut your LinkedIn carousel time from ninety minutes to ten.
+- The full weekend lane (MP4 + PDF + Visual QA + DM Kit): Wire up the frame(t) motion recorder, FFmpeg H.264 encoding, the contact-sheet auditor, and the Claude Code SKILL.md so one slash command builds the whole package.
+
+[IMAGE: images/diagram.png] Caption: The full six-step build: one JSON outline feeds every visual output and the DM conversion flow.
+
+## Why code beats Canva for weekly distribution
+
+A carousel that pulls saves and subscribers obeys five boring mechanical rules. First, the cover has a concrete, number-first hook in plain English. Second, every inner slide has one clear visual rhythm so the reader's eye never hunts for where to look next. Third, real brand logos sit beside real tool names instead of cheesy letter circles or stock emojis. Fourth, the second-to-last slide gives an honest catch (what to skip, or which three items to start with) so you sound like a builder instead of a hype account. Fifth, the final slide asks for one specific comment trigger word, and the promised resource already exists before you hit publish.
+
+When you encode those five rules into JSON limits and an HTML renderer, Claude Code cannot accidentally give you an italic font, a cramped wall of text, or a missing CTA slide. The code enforces your visual taste every single time.
+
+> Do not ask an AI to be tasteful from scratch every week. Encode your layout geometry once in HTML and CSS, then let the agent fill the slots inside strict boundaries.
+
+## Step 1: Set up the folder structure and dependencies
+
+Create a fresh project folder and install three battle-tested open-source tools: Playwright (https://playwright.dev/docs/screenshots) for real Chromium rendering, pdf-lib (https://pdf-lib.js.org/) for lossless PDF assembly, and FFmpeg (https://ffmpeg.org/) for H.264 MP4 encoding. You will also pull real vector logos from SVGL (https://svgl.app/) or Simple Icons (https://simpleicons.org/) instead of asking an image model to fake them.
+
+```
+carousel-engine/
+  CLAUDE.md                  # 30-line project rules for Claude Code
+  .claude/
+    skills/
+      carousel/SKILL.md      # Reusable /carousel workflow
+  assets/
+    logos/                   # Verified SVG logos (brand colored)
+  templates/
+    slide-base.html          # Deterministic 1080x1350 frame(t) renderer
+  scripts/
+    build-slides.mjs         # Compiles deck.json -> s01.html .. s07.html
+    render-stills.mjs        # Playwright captures IG stills + LinkedIn stills
+    record-mp4.mjs           # Captures 30fps frames + runs FFmpeg H.264
+    build-pdf.mjs            # Merges LinkedIn stills into one swipable PDF
+    make-qa-sheet.py         # Stitches all 7 stills onto 1 visual audit image
+  decks/
+    2026-11-29-claude-stack/
+      deck.json              # Single source of truth for copy + items
+      DM-KIT.txt             # Comment-trigger DM scripts + live link
+      CAPTIONS.txt           # IG, LinkedIn, X, and Pinterest copy
+```
+
+Initialize Node and install Playwright plus pdf-lib in two commands:
+
+```
+mkdir carousel-engine && cd carousel-engine
+npm init -y
+npm install playwright pdf-lib
+npx playwright install chromium
+```
+
+Install FFmpeg with brew install ffmpeg on macOS, winget install Gyan.FFmpeg on Windows, or sudo apt install ffmpeg on Ubuntu. Verify it works by running ffmpeg -version.
+
+## Step 2: Lock the data contract in deck.json
+
+Every bad AI carousel fails at the outlining stage. If you ask Claude to 'write a 7-slide carousel about Claude Code workflows,' it writes bloated 80-word slides that nobody reads on a phone screen.
+
+Fix that at the schema level. Every deck lives in a single deck.json file with strict slot budgets: cover headline max 8 words, one highlighted accent phrase wrapped in double brackets [[like this]], 4 content slides with max 5 rows each, 1 honest-catch slide, and 1 comment-trigger slide.
+
+```
+{
+  "slug": "2026-11-29-claude-stack",
+  "igHandle": "@yourhandle",
+  "linkedinName": "Your Full Name",
+  "triggerWord": "STACK",
+  "resourceTitle": "The 12-File Claude Code Starter Kit",
+  "resourceUrl": "https://shadabdoai.substack.com",
+  "cover": {
+    "eyebrow": "BUILDER PLAYBOOK",
+    "headline": "7 Claude Code files that cut [[half my build time]]",
+    "subhead": "No bloated prompts. Just the exact repo files I drop into every new project."
+  },
+  "slides": [
+    {
+      "eyebrow": "CORE CONTEXT",
+      "color": "#6D28D9",
+      "title": "Start with 2 lean memory files",
+      "rows": [
+        { "name": "CLAUDE.md", "logo": "anthropic.svg", "detail": "Under 40 lines: stack, commands, and hard bans.", "tag": "Required" },
+        { "name": "PROOF.md", "logo": "markdown.svg", "detail": "Verified facts and URLs so the agent stops guessing.", "tag": "Anti-hallucination" },
+        { "name": "REJECTED.md", "logo": "git.svg", "detail": "Every mistake you fixed once, logged so it stays dead.", "tag": "Compounds" }
+      ]
+    },
+    {
+      "eyebrow": "GUARDRAILS",
+      "color": "#C026D3",
+      "title": "Move hard rules into hooks",
+      "rows": [
+        { "name": "PreToolUse hook", "logo": "terminal.svg", "detail": "Blocks edits to .env and destructive git commands.", "tag": "Enforced" },
+        { "name": "PostToolUse lint", "logo": "nodejs.svg", "detail": "Runs your slop or style checker after every write.", "tag": "Zero drift" },
+        { "name": "SKILL.md modules", "logo": "anthropic.svg", "detail": "Loads heavy procedures only when you invoke /skill.", "tag": "Lean tokens" }
+      ]
+    }
+  ],
+  "catchSlide": {
+    "eyebrow": "THE HONEST CATCH",
+    "title": "Do not install all 7 on day one",
+    "picks": [
+      "Start with CLAUDE.md (under 40 lines) and one PostToolUse linter.",
+      "Skip multi-agent chains until a single session hits a real bottleneck.",
+      "Delete any rule file the model already follows on its own."
+    ]
+  },
+  "ctaSlide": {
+    "eyebrow": "FREE STARTER KIT",
+    "headline": "Comment STACK",
+    "sub": "I will DM you the repo template with all 7 files.",
+    "bullets": [
+      "Copy-paste CLAUDE.md and SKILL.md",
+      "Working PreToolUse safety hook",
+      "Full 10-minute setup checklist"
+    ],
+    "followNote": "Follow first so the DM lands in your primary inbox, not message requests."
+  }
+}
+```
+
+Notice what this schema forces. You can read every word of the entire carousel in thirty seconds before rendering a single pixel. If a row detail runs past twelve words, trim it right in the JSON.
+
+## Step 3: Build the deterministic HTML + frame(t) slide renderer
+
+Here is the engineering trick that makes video carousels painless. Never use real-time CSS animations with screen recorders. Screen recording drops frames, stutters on heavy laptops, and produces inconsistent timings.
+
+Instead, every generated HTML slide exposes one pure JavaScript function: window.renderAt(t), where t is time in seconds from 0 to 6. When you open the slide with ?t=99, it renders the finished static frame immediately for PNGs and LinkedIn PDFs. When you add &li=1, the footer automatically swaps your Instagram handle for your full LinkedIn name.
+
+Below is the core animation logic inside build-slides.mjs (the complete file is inside your downloadable reader-kit/):
+
+```
+// Inside every compiled slide HTML: deterministic time-driven motion
+function easeOutCubic(x) {
+  return 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3);
+}
+
+window.renderAt = function(t) {
+  const rows = document.querySelectorAll('.row-card');
+  rows.forEach((el, idx) => {
+    // Stagger each row smoothly every 0.85s starting from frame 0
+    const start = idx * 0.85;
+    const p = easeOutCubic((t - start) / 0.55);
+    el.style.opacity = p;
+    el.style.transform = `translateY(${(1 - p) * 28}px)`;
+
+    // Highlight active row as the eye steps down the card
+    const active = t >= start && t < start + 1.1;
+    el.classList.toggle('is-active', active && t < 50);
+  });
+};
+
+// URL flags let one HTML file serve IG MP4, IG PNG, and LinkedIn PDF
+const params = new URLSearchParams(location.search);
+if (params.get('li') === '1') {
+  document.body.classList.add('linkedin-mode');
+}
+window.renderAt(parseFloat(params.get('t') ?? '99'));
+```
+
+Look at what one URL flag solves. Your Instagram slide carries @yourhandle and swipe dots at the bottom. Your LinkedIn PDF renders from the exact same HTML with ?t=99&li=1, hiding the Instagram glyph and printing your full name cleanly in the footer. Zero duplicate design files.
+
+👉 Know a builder or creator still losing Sunday afternoons resizing slides in Canva? Forward this guide to them.
+
+## Step 4: Render stills, MP4 video slides, and LinkedIn PDF in one script
+
+Playwright drives headless Chromium at an exact 1080x1350 viewport (4:5 vertical, which maximizes mobile feed real estate on both Instagram and LinkedIn). For static PNGs and LinkedIn PDFs, Playwright loads each HTML file at ?t=99, waits for document.fonts.ready, and captures the screenshot. For animated Instagram MP4 slides, Playwright steps window.renderAt(frame / 30) across 180 frames (6 seconds at 30fps) and pipes the JPEG sequence straight into FFmpeg.
+
+```
+// scripts/record-mp4.mjs (core Playwright + FFmpeg frame stepper)
+import { chromium } from 'playwright';
+import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+
+export async function recordSlideMp4(htmlPath, outMp4, fps = 30, seconds = 6) {
+  const framesDir = outMp4.replace(/\.mp4$/, '_frames');
+  fs.mkdirSync(framesDir, { recursive: true });
+
+  const browser = await chromium.launch();
+  const page = await browser.newPage({ viewport: { width: 1080, height: 1350 } });
+  await page.goto('file://' + path.resolve(htmlPath) + '?t=0', { waitUntil: 'load' });
+  await page.evaluate(() => document.fonts.ready);
+
+  const totalFrames = fps * seconds;
+  for (let i = 0; i < totalFrames; i++) {
+    const t = i / fps;
+    await page.evaluate((sec) => window.renderAt(sec), t);
+    const fname = String(i).padStart(4, '0') + '.jpg';
+    await page.screenshot({ path: path.join(framesDir, fname), type: 'jpeg', quality: 92 });
+  }
+  await browser.close();
+
+  execFileSync('ffmpeg', [
+    '-y', '-framerate', String(fps),
+    '-i', path.join(framesDir, '%04d.jpg'),
+    '-c:v', 'libx264', '-pix_fmt', 'yuv420p',
+    '-crf', '18', '-movflags', '+faststart',
+    outMp4
+  ], { stdio: 'inherit' });
+
+  fs.rmSync(framesDir, { recursive: true, force: true });
+}
+```
+
+Then build-pdf.mjs reads all the ?t=99&li=1 PNGs and embeds them into a crisp, zero-margin LinkedIn PDF using pdf-lib:
+
+```
+// scripts/build-pdf.mjs
+import { PDFDocument } from 'pdf-lib';
+import fs from 'node:fs';
+
+export async function buildLinkedInPdf(pngPaths, outPdf) {
+  const pdf = await PDFDocument.create();
+  for (const imgPath of pngPaths) {
+    const bytes = fs.readFileSync(imgPath);
+    const png = await pdf.embedPng(bytes);
+    const page = pdf.addPage([png.width, png.height]);
+    page.drawImage(png, { x: 0, y: 0, width: png.width, height: png.height });
+  }
+  fs.writeFileSync(outPdf, await pdf.save());
+}
+```
+
+## Step 5: Never post blind (the 5-second QA contact sheet)
+
+Even clean HTML templates break when an unexpected headline wraps to three lines or a brand logo arrives as an uncolored black SVG on a dark badge. Before anything goes near LinkedIn or Instagram, run make-qa-sheet.py to tile all 7 finished slides onto one contact sheet image and inspect it in five seconds.
+
+Check four things on the contact sheet before you export captions:
+
+1. Edge margins: Nothing touches within 48px of any canvas border.
+2. Logo integrity: Every tool shows its real brand-colored SVG (from SVGL or Simple Icons), zero broken icons or ugly letter monograms.
+3. Accent restraint: Only one headline phrase carries the brand gradient on the cover; inner slides stay crisp white with dark ink.
+4. Footer swap: Open page 1 of carousel-linkedin.pdf and confirm your Instagram handle is gone.
+
+## Step 6: Wire it into a reusable Claude Code Skill
+
+Drop a concise SKILL.md file into .claude/skills/carousel/SKILL.md (following the official Claude Code Skills format (https://code.claude.com/docs/en/skills/)). Now you never re-explain your layout rules in chat. You just type /carousel "how I run automated PR reviews with 3 Claude subagents" and Claude Code creates the folder, writes deck.json, verifies every logo file exists, compiles the HTML, renders the stills, records the MP4s, builds the LinkedIn PDF, generates the QA sheet, and drafts the DM kit.
+
+Here is the exact prompt block you can paste into Claude Code right now to generate your first deck from scratch:
+
+```
+PROMPT: Build a 7-slide carousel deck from a real workflow
+
+Inputs I am giving you:
+- Topic: [paste your workflow, tool setup, or build teardown]
+- Proof / verified files: [paste real filenames, metrics, or links]
+- Trigger word: [e.g. STACK]
+- Live resource URL: [e.g. your Substack post or public GitHub repo]
+
+Rules you must follow:
+1. Write decks/<YYYY-MM-DD>-<slug>/deck.json matching our schema.
+2. Cover headline: 5 to 8 plain words, number-first, one [[accent phrase]]. No clever riddles.
+3. Slides 2 to 5: max 4 rows per slide, max 11 words per row description.
+4. Slide 6 MUST be "The Honest Catch" (what to skip, or the 2 items to start with).
+5. Slide 7 MUST be the Comment Trigger slide naming the exact trigger word and asking readers to follow first.
+6. Keep/revise gate: before rendering, check zero em dashes, zero banned hype words, and confirm every logo path exists in assets/logos/.
+7. Run npm run carousel -- decks/<YYYY-MM-DD>-<slug> and open out/qa-contact-sheet.png for my review.
+```
+
+## Real growth example: how one carousel actually brings subscribers
+
+A pretty carousel with no conversion path is just free entertainment. Here is the exact distribution loop that turns a single build deck into email subscribers across four platforms without sounding pushy.
+
+On Instagram: Upload the 7 MP4 slides (Instagram lets you mix MP4 video clips and PNGs inside one carousel). Keep the caption under 6 lines: keyword-rich first line, a short summary of what sits on slides 2 to 5, one line pointing to Slide 6 ('Slide 6 has the 2 files I would start with'), and the trigger CTA ('Comment STACK and I will DM you the repo template. Follow first so it hits your inbox.'). Add 3 to 5 specific tags.
+
+On LinkedIn: Upload carousel-linkedin.pdf directly as a document post. Write a 1,300 to 1,700 character post with a plain-English, number-first hook on line 1, a short takeaway from the build, and end with the single ask: 'Comment STACK and I will send the starter kit.' Drop the link or follow-first reminder in Comment 1.
+
+The DM script (keep 2 human variants in DM-KIT.txt so you never sound automated):
+
+```
+DM Variant A (for new followers who commented STACK):
+Hey [First Name], thanks for grabbing the carousel. Here is the starter kit with all 7 files and the setup guide: [YOUR_SUBSTACK_OR_REPO_URL]
+If you hit a snag wiring up the Playwright export, reply here and tell me which OS you are on.
+
+DM Variant B (short, warm, zero pitch):
+Here is the starter kit you asked for, [First Name]: [YOUR_SUBSTACK_OR_REPO_URL]
+Start with CLAUDE.md and the linter first. Let me know what you build with it.
+```
+
+Notice what is missing from both DMs: zero sales pitch, zero calendar link, zero fake urgency. You deliver the exact kit you promised, hosted inside your free Substack post or public GitHub repo. People subscribe because your free build actually ran on their machine.
+
+## Honest limits and what breaks in practice
+
+I want you to know the rough edges before you spend a Saturday setting this up:
+
+- Video rendering takes CPU time: Recording seven 6-second slides at 30fps means Playwright captures 1,260 screenshots. On an average laptop, expect 45 to 90 seconds per deck. Keep your slide duration at 5 to 6 seconds unless a slide genuinely needs longer reading time.
+- System fonts vs bundled fonts: Headless Chromium renders whatever fonts are installed locally or bundled via @font-face. Put Inter or Space Grotesk WOFF2 files inside assets/fonts/ so your renders look identical on macOS, Windows, and GitHub Actions.
+- Instagram DM limits: Do not blast 100 identical DMs in five minutes by hand or script. Rotate between 2 or 3 natural variations, keep your daily volume steady, and only message people who explicitly commented your trigger word.
+- No magic topics: A clean engine will not rescue a boring topic. Spend 80% of your effort making the underlying resource genuinely useful; spend 20% running the script.
+
+## If you only do one thing tonight
+
+Do not wire up FFmpeg tonight. Download the reader-kit/ from this guide, run npm install playwright pdf-lib, edit the 7 slots in deck.json with one workflow you built this month, and export your first carousel-linkedin.pdf. Once you see a finished 7-page PDF pop out of your terminal in four seconds, you will never drag another Canva text box again.
+
+👉 What is the first workflow or teardown you are going to turn into a carousel with this engine? Drop the topic in the comments and I will reply with a sharp 7-slide hook and outline for it.
+
+👉 Next Sunday (Dec 6), I am sharing the full Zero-Slop Writing System: the voiceprint file, the deterministic rules.json linter wired into a Claude Code hook, and the blind A/B judge that kills robotic drafts before you ever read them. Subscribe free so it lands in your inbox. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+P.S. If you know a builder who keeps putting off LinkedIn and Instagram because design takes too long, restack this issue so they can steal the starter kit.
