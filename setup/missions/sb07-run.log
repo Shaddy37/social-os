@@ -1,0 +1,12 @@
+MISSION sb07 RUN, 2026-11-24 13:57 UTC
+zip 5467379 bytes
+sha256 OK
+files in zip: 43
+unzipped
+meeting kit: Ran 14 tests in 0.449s  OK (skipped=1) 
+phone kit: # pass 16 # fail 0 
+FINAL ADDED substack-2027-03-09-meeting-recording-to-tasks-local | due 2027-03-09 | words 2845 | copy blocks 4 | empty none | missing none 
+FINAL UPDATED substack-2027-02-23-claude-code-from-your-phone | due 2027-02-23 | words 3546 | copy blocks 4 | empty none | missing none 
+FINAL substack pieces on board 30 | this mission 2 | problems 0
+board.json is valid JSON
+COMMITTED
