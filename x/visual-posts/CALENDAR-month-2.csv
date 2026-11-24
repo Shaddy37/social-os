@@ -1,0 +1,31 @@
+date,id,layout,title,slot_x,slot_fb
+2026-12-25,m2-01-voice-prompt,anatomy,Make AI write like you.,21:00,20:00
+2026-12-26,m2-02-terminal-cheatsheet,sheet,Terminal commands for vibe coders.,21:00,20:00
+2026-12-27,m2-03-substack-mistakes,mistakes,6 mistakes that kill a newsletter early.,21:00,20:00
+2026-12-28,m2-04-reliability-pyramid,pyramid,The AI app reliability pyramid.,21:00,20:00
+2026-12-29,m2-05-startup-advice,versus,Startup advice to ignore when solo.,21:00,20:00
+2026-12-30,m2-06-deploy-workers,steps,Deploy to Cloudflare in 6 commands.,21:00,20:00
+2026-12-31,m2-07-feedback-quadrant,quadrant,Which user feedback to act on.,21:00,20:00
+2027-01-01,m2-08-launch-week,week,A 7-day content plan for launch week.,21:00,20:00
+2027-01-02,m2-09-oss-ai-myths,myths,5 myths about open-source AI.,21:00,20:00
+2027-01-03,m2-10-payments-matrix,matrix,Stripe vs Lemon Squeezy vs Paddle.,21:00,20:00
+2027-01-04,m2-11-launch-day,timeline,"Launch day, hour by hour.",21:00,20:00
+2027-01-05,m2-12-seo-content-levels,ladder,5 levels of SEO content.,21:00,20:00
+2027-01-06,m2-13-weekly-review,checklist,The weekly review for a solo SaaS.,21:00,20:00
+2027-01-07,m2-14-x-bio,beforeafter,Rewrite your bio in 5 minutes.,21:00,20:00
+2027-01-08,m2-15-onboarding-funnel,funnel,Where SaaS users drop off.,21:00,20:00
+2027-01-09,m2-16-feel-fast,bignum,Make your AI app feel fast.,21:00,20:00
+2027-01-10,m2-17-sql-cheatsheet,sheet,SQL your coding agent will ask you about.,21:00,20:00
+2027-01-11,m2-18-first-agent-mistakes,mistakes,7 mistakes on your first AI agent.,21:00,20:00
+2027-01-12,m2-19-readme-anatomy,anatomy,Anatomy of a README people star.,21:00,20:00
+2027-01-13,m2-20-old-seo-habits,versus,Old SEO habits to delete.,21:00,20:00
+2027-01-14,m2-21-domain-email,steps,Stop your SaaS emails going to spam.,21:00,20:00
+2027-01-15,m2-22-platform-quadrant,quadrant,Which platform for which goal.,21:00,20:00
+2027-01-16,m2-23-learn-ai-tool,week,Learn any new AI tool in 7 days.,21:00,20:00
+2027-01-17,m2-24-pricing-myths,myths,5 pricing myths for solo SaaS.,21:00,20:00
+2027-01-18,m2-25-coding-cli-matrix,matrix,Claude Code vs Codex vs OpenCode.,21:00,20:00
+2027-01-19,m2-26-what-happens-url,timeline,What happens when someone opens your site.,21:00,20:00
+2027-01-20,m2-27-support-levels,ladder,5 levels of AI customer support.,21:00,20:00
+2027-01-21,m2-28-before-you-post,checklist,Check this before you post.,21:00,20:00
+2027-01-22,m2-29-features-to-outcomes,beforeafter,Turn features into outcomes.,21:00,20:00
+2027-01-23,m2-30-free-tools,bignum,Free tools I use to build solo.,21:00,20:00
