@@ -1,0 +1,16 @@
+[
+  { "id": 1, "layer": "Motion & Video", "name": "Prompt Motion", "url": "https://prompt-motion.com/", "bestFor": "240+ Claude Opus motion videos with copy-paste prompts, skills, and free Customize form" },
+  { "id": 2, "layer": "Motion & Video", "name": "Kadr", "url": "https://github.com/ibsleman/kadr", "bestFor": "Open-source Claude Code skill with 236 motion-graphics recipes rendered at 1080p 60fps" },
+  { "id": 3, "layer": "UI Registries", "name": "21st.dev", "url": "https://21st.dev", "bestFor": "12,000+ modern React/Tailwind UI blocks with CLI and MCP agent integration" },
+  { "id": 4, "layer": "UI Registries", "name": "React Bits", "url": "https://github.com/DavidHdev/react-bits", "bestFor": "215+ free animated React/Next.js components, text reveals, and shader backgrounds + MCP" },
+  { "id": 5, "layer": "UI Registries", "name": "Magic UI", "url": "https://magicui.design", "bestFor": "150+ free animated landing page components (beams, marquees, bento grids)" },
+  { "id": 6, "layer": "UI Registries", "name": "Uiverse", "url": "https://uiverse.io", "bestFor": "Community-built pure CSS/Tailwind buttons, loaders, toggles, and tactile cards" },
+  { "id": 7, "layer": "Micro-Motion", "name": "Kinetics by Colorion", "url": "https://kinetics.colorion.co", "bestFor": "153 spring-physics effects shipping with CSS, React, AND copy-paste AI prompts" },
+  { "id": 8, "layer": "Micro-Motion", "name": "Motion Primitives", "url": "https://motion-primitives.com", "bestFor": "Copy-own restrained Motion UI patterns (dialogs, tabs, counters, disclosures)" },
+  { "id": 9, "layer": "Micro-Motion", "name": "MicroKit UI", "url": "https://microkit.co", "bestFor": "49 crisp hover and click micro-interactions" },
+  { "id": 10, "layer": "Design Systems", "name": "tweakcn", "url": "https://tweakcn.com", "bestFor": "Visual Tailwind v4 + shadcn/ui theme editor exporting clean CSS variables" },
+  { "id": 11, "layer": "Design Systems", "name": "shadcn.io", "url": "https://www.shadcn.io/", "bestFor": "Free shadcn blocks, hooks, 294k icons, and agent-ready DESIGN.md files" },
+  { "id": 12, "layer": "Logos & Icons", "name": "SVGL", "url": "https://svgl.app/", "bestFor": "680+ real brand SVG logos with light/dark variants" },
+  { "id": 13, "layer": "Logos & Icons", "name": "Lucide Animated / Logoforge", "url": "https://www.shadcn.io/awesome/tags/icons", "bestFor": "350+ animated Lucide icons, 316 animated Heroicons, and 1,000+ React developer brand logos via shadcn CLI" },
+  { "id": 14, "layer": "Docs & Skills", "name": "Context7 MCP + declauding", "url": "https://github.com/oaustegard/claude-skills/releases/tag/declauding-v0.16.0", "bestFor": "Live version-accurate library docs via @upstash/context7-mcp + 56-tic anti-slop prose checker" }
+]

@@ -1,0 +1,8 @@
+# Deterministic Motion Render Contract (Append to any Prompt Motion brief)
+
+Output one self-contained HTML file at exact canvas resolution (1920x1080 or 1080x1920).
+1. Every pixel MUST be a pure function of time `t` (in seconds) exposed via `window.seek(t)`.
+2. Zero real-time CSS animations, zero `setInterval`/`requestAnimationFrame` drift, zero unseeded `Math.random()`.
+3. On-screen copy stays crisp: 2 to 4 words per visual beat, real product text only, zero invented stats.
+4. No noisy gradients on UI chrome, no cheesy 3D card flips, no stock icons.
+5. Before encoding the full 60fps MP4 via Playwright + FFmpeg, render 4 keyframe PNG stills (0%, 30%, 65%, 95%) onto a single contact sheet so I can inspect spacing and typography first.
