@@ -1,18 +1,25 @@
-import json, math, re
-D = json.load(open('data.json'))
-CLAUDE = re.search(r'<path fill="#D97757"[^>]*/>', open('../s/a.html').read()).group(0)
+import json, math, os, re
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
+D = json.load(open(os.path.join(HERE, 'data.json'), encoding='utf-8'))
+CLAUDE_SVG = open(os.path.join(ROOT, 'brand/assets/logos/claude.svg'), encoding='utf-8').read()
+CLAUDE = re.search(r'<path fill="#D97757"[^>]*/>', CLAUDE_SVG).group(0)
 IG = '<span class="igl"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B0B0F" stroke-width="2.1"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="#0B0B0F"/></svg></span>'
-FONTS = '''@font-face{font-family:Inter;src:url("file:///opt/sd-google-fonts/inter/Inter%5Bopsz,wght%5D.ttf");font-weight:100 900}
-@font-face{font-family:JBM;src:url("file:///opt/sd-google-fonts/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf");font-weight:100 800}'''
+FONTS_DIR = os.environ.get('FONTS_DIR', '/opt/sd-google-fonts')
+if os.path.isdir(FONTS_DIR):
+    FONTS = f'''@font-face{{font-family:Inter;src:url("file://{FONTS_DIR}/inter/Inter%5Bopsz,wght%5D.ttf");font-weight:100 900}}
+@font-face{{font-family:JBM;src:url("file://{FONTS_DIR}/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf");font-weight:100 800}}'''
+else:
+    FONTS = ''
 V, M, O = '#6D28D9', '#C026D3', '#EA580C'
 CSS = FONTS + '''
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:1080px;height:1350px;overflow:hidden;background:#fff;color:#0B0B0F;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;position:relative}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#fff;color:#0B0B0F;font-family:Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;position:relative}
 .g{background:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:4px}
 .av{object-fit:cover;display:block}
-.pg{position:absolute;top:56px;right:64px;font:700 22px JBM;color:#B0B0B8;letter-spacing:1px}
-.eb{position:absolute;top:56px;left:64px;font:800 21px Inter;letter-spacing:2.6px;color:#6D28D9}
-.foot{position:absolute;left:64px;right:64px;bottom:44px;display:flex;align-items:center;gap:10px;font:700 24px Inter}
+.pg{position:absolute;top:56px;right:64px;font:700 22px JBM,monospace;color:#B0B0B8;letter-spacing:1px}
+.eb{position:absolute;top:56px;left:64px;font:800 21px Inter,sans-serif;letter-spacing:2.6px;color:#6D28D9}
+.foot{position:absolute;left:64px;right:64px;bottom:44px;display:flex;align-items:center;gap:10px;font:700 24px Inter,sans-serif}
 .foot .r{margin-left:auto;display:flex;align-items:center;gap:14px}
 .dots{display:flex;gap:8px}.dots i{width:12px;height:12px;border-radius:50%;background:#E6E6EB;display:block}
 .dots i.on{background:linear-gradient(90deg,#6D28D9,#EA580C);width:30px;border-radius:6px}
@@ -32,16 +39,16 @@ frame(parseFloat(q.get('t')||'99'));</script></body></html>'''
 k = lambda n: f'{n/1000:.0f}k'
 out = {}
 ROWCSS = '''
-.h{position:absolute;left:64px;right:64px;top:112px;font:900 84px/1.0 Inter;letter-spacing:-3.4px}
-.s{position:absolute;left:64px;top:206px;font:700 36px Inter;letter-spacing:-.8px;color:#55555F}
-.hd{position:absolute;left:64px;right:64px;top:290px;display:flex;justify-content:space-between;font:700 16px JBM;letter-spacing:2px;color:#9A9AA6}
+.h{position:absolute;left:64px;right:64px;top:112px;font:900 84px/1.0 Inter,sans-serif;letter-spacing:-3.4px}
+.s{position:absolute;left:64px;top:206px;font:700 36px Inter,sans-serif;letter-spacing:-.8px;color:#55555F}
+.hd{position:absolute;left:64px;right:64px;top:290px;display:flex;justify-content:space-between;font:700 16px JBM,monospace;letter-spacing:2px;color:#9A9AA6}
 .rows{position:absolute;left:64px;right:64px;top:322px;display:flex;flex-direction:column;gap:14px}
 .row{height:132px;border-radius:24px;border:2px solid #ECECF1;background:#fff;display:flex;align-items:center;gap:24px;padding:0 28px;box-shadow:0 8px 22px rgba(17,17,40,.05)}
 .row img{width:78px;height:78px;border-radius:18px;flex:none;border:1px solid #EEE}
-.tx{flex:1;min-width:0}.tx .a{display:flex;align-items:center;gap:12px}.tx b{font:800 33px Inter;letter-spacing:-.8px;white-space:nowrap}
-.role{font:800 14px Inter;letter-spacing:1.4px;text-transform:uppercase;border-radius:8px;padding:5px 10px;color:#6D28D9;background:#F3EEFF}
-.tx p{font:500 23px Inter;color:#5B5B66;margin-top:7px;white-space:nowrap}
-.st{text-align:right;min-width:110px}.st b{display:block;font:800 32px Inter;letter-spacing:-1px}.st small{font:600 15px Inter;color:#9A9AA6;letter-spacing:.4px}
+.tx{flex:1;min-width:0}.tx .a{display:flex;align-items:center;gap:12px}.tx b{font:800 33px Inter,sans-serif;letter-spacing:-.8px;white-space:nowrap}
+.role{font:800 14px Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;border-radius:8px;padding:5px 10px;color:#6D28D9;background:#F3EEFF}
+.tx p{font:500 23px Inter,sans-serif;color:#5B5B66;margin-top:7px;white-space:nowrap}
+.st{text-align:right;min-width:110px}.st b{display:block;font:800 32px Inter,sans-serif;letter-spacing:-1px}.st small{font:600 15px Inter,sans-serif;color:#9A9AA6;letter-spacing:.4px}
 '''
 ROWJS = '''const still=t>50;const act=still?-1:Math.min(NR-1,Math.floor((t-0.9)/1.15));
 for(let j=0;j<NR;j++){const r=document.getElementById('r'+j);const a=still?1:ease((t-j*0.08)/0.45);const on=act===j;
@@ -55,7 +62,6 @@ for i, T in enumerate(D['teams']):
     body = (f'<div class="eb">TEAM {i+1} OF 5</div><div class="pg">{i+2:02d} / {N:02d}</div><div class="h">{T["name"]}</div><div class="s">{T["sub"]}.</div>'
             f'<div class="hd"><span>ADD-ON AND ITS JOB</span><span>STARS</span></div><div class="rows">{rows}</div>' + foot(i + 1))
     out[f's{i+2:02d}'] = wrap(body, ROWCSS, 'const NR=6;' + ROWJS)
-# ---------- cover: Orbit Dial
 cx, cy, R, RA = 540, 800, 238, 372
 SEG = 72
 def col(f):
@@ -63,7 +69,7 @@ def col(f):
     for (a, c1), (b, c2) in zip(st, st[1:]):
         if a <= f <= b:
             u = (f - a) / (b - a); return 'rgb(%d,%d,%d)' % tuple(int(c1[m] + (c2[m] - c1[m]) * u) for m in range(3))
-def pt(r, ang):  # ang degrees clockwise from 12 o'clock
+def pt(r, ang):
     a = math.radians(ang - 90); return cx + r * math.cos(a), cy + r * math.sin(a)
 segs = ''
 for j in range(SEG):
@@ -77,12 +83,12 @@ for j, r in enumerate(allr):
     x, y = pt(RA, 360 * (j + 0.5) / 30); s = 66
     avs += f'<img class="av oa" id="a{j}" src="av/{r[0]}.png" style="left:{x - s/2:.0f}px;top:{y - s/2:.0f}px;width:{s}px;height:{s}px">'
 CCSS = '''
-.h1{position:absolute;left:0;right:0;top:118px;text-align:center;font:900 96px/1.02 Inter;letter-spacing:-4px}
+.h1{position:absolute;left:0;right:0;top:118px;text-align:center;font:900 96px/1.02 Inter,sans-serif;letter-spacing:-4px}
 svg.d{position:absolute;left:0;top:0}
 .oa{position:absolute;border-radius:18px;border:3px solid #fff;box-shadow:0 6px 14px rgba(17,17,40,.14)}
 .core{position:absolute;left:0;right:0;top:''' + str(cy - 92) + '''px;text-align:center}
 .core .lg{width:104px;height:104px;margin:0 auto;border-radius:28px;background:#FFF4EE;display:grid;place-items:center;border:2px solid #F6DCCB}
-.core b{display:block;font:900 64px Inter;letter-spacing:-2px;margin-top:10px}.core span{font:600 22px Inter;color:#6B6B76}
+.core b{display:block;font:900 64px Inter,sans-serif;letter-spacing:-2px;margin-top:10px}.core span{font:600 22px Inter,sans-serif;color:#6B6B76}
 '''
 body = (f'<div class="pg">01 / {N:02d}</div><div class="h1">30 things to install<br><span class="g">in Claude Code</span></div>'
         f'<svg class="d" width="1080" height="1350"><circle cx="{cx}" cy="{cy}" r="{R}" stroke="#F0EEF6" stroke-width="30" fill="none"/>{segs}{ticks}'
@@ -94,7 +100,6 @@ document.getElementById('hand').setAttribute('transform','rotate('+(360*p)+' {cx
 let n=0;for(let j=0;j<30;j++){{const e=document.getElementById('a'+j);const on=p>=(j+0.5)/30;if(on)n++;e.style.filter=on?'none':'grayscale(1)';e.style.opacity=on?1:.3;e.style.transform='scale('+(on?1:.82)+')';}}
 document.getElementById('cn').textContent=n;'''
 out['s01'] = wrap(body, CCSS, js)
-# ---------- slide 7: starter five
 picks = [(0, 1, 'build'), (1, 2, 'design'), (2, 1, 'research'), (3, 0, 'content'), (4, 2, 'office')]
 rows = ''
 for m, (ti, ri, lab) in enumerate(picks):
@@ -108,20 +113,19 @@ body = (f'<div class="eb">THE STARTER FIVE</div><div class="pg">07 / {N:02d}</di
 js = 'const NR=5;' + ROWJS.replace("Math.floor((t-0.9)/1.15)", "Math.floor((t-1.2)/1.2)") + '''
 for(let m=0;m<5;m++){const tk=document.getElementById('t'+m);const b=still?1:ease((t-1.5-m*1.2)/0.3);tk.style.transform='scale('+b+')';}'''
 out['s07'] = wrap(body, SCSS, js)
-# ---------- slide 8: comment trigger
 TCSS = '''
-.h{position:absolute;left:64px;right:64px;top:112px;font:900 84px/1.0 Inter;letter-spacing:-3.4px}
-.s{position:absolute;left:64px;top:206px;font:700 36px Inter;letter-spacing:-.8px;color:#55555F}
-.big{position:absolute;left:64px;right:64px;top:330px;font:900 132px/0.95 Inter;letter-spacing:-6px}
+.h{position:absolute;left:64px;right:64px;top:112px;font:900 84px/1.0 Inter,sans-serif;letter-spacing:-3.4px}
+.s{position:absolute;left:64px;top:206px;font:700 36px Inter,sans-serif;letter-spacing:-.8px;color:#55555F}
+.big{position:absolute;left:64px;right:64px;top:330px;font:900 132px/0.95 Inter,sans-serif;letter-spacing:-6px}
 .cbox{position:absolute;left:64px;right:64px;top:640px;height:112px;border-radius:56px;border:2px solid #E4E4EA;background:#fff;box-shadow:0 12px 30px rgba(17,17,40,.08);display:flex;align-items:center;gap:20px;padding:0 34px 0 22px}
 .cbox .me{width:68px;height:68px;border-radius:50%;background:#EDEDF2;flex:none}
-.cbox .txt{font:800 40px Inter;letter-spacing:.5px;flex:1}.cbox .car{display:inline-block;width:3px;height:42px;background:#0B0B0F;vertical-align:-6px;margin-left:3px}
-.cbox .post{font:800 30px Inter;color:#B9C7FF}
+.cbox .txt{font:800 40px Inter,sans-serif;letter-spacing:.5px;flex:1}.cbox .car{display:inline-block;width:3px;height:42px;background:#0B0B0F;vertical-align:-6px;margin-left:3px}
+.cbox .post{font:800 30px Inter,sans-serif;color:#B9C7FF}
 .dm{position:absolute;left:64px;right:64px;top:796px;border-radius:28px;border:2px solid #ECECF1;background:#FAF8FF;padding:28px 34px}
-.dm .t{font:800 17px Inter;letter-spacing:2.2px;color:#6D28D9;margin-bottom:10px}
-.it{display:flex;align-items:center;gap:18px;padding:14px 0;font:700 32px Inter;letter-spacing:-.6px}
+.dm .t{font:800 17px Inter,sans-serif;letter-spacing:2.2px;color:#6D28D9;margin-bottom:10px}
+.it{display:flex;align-items:center;gap:18px;padding:14px 0;font:700 32px Inter,sans-serif;letter-spacing:-.6px}
 .it i{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#6D28D9,#C026D3);display:grid;place-items:center;flex:none}
-.fl{position:absolute;left:64px;right:64px;top:1170px;font:600 28px Inter;color:#55555F}.fl b{color:#0B0B0F}
+.fl{position:absolute;left:64px;right:64px;top:1170px;font:600 28px Inter,sans-serif;color:#55555F}.fl b{color:#0B0B0F}
 '''
 TICK = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
 items = ['All 30 add-ons in one list', 'The link to every repo', "The 5 I'd install first"]
@@ -139,5 +143,5 @@ const f=document.getElementById('fl');f.style.opacity=still?1:ease((t-4.8)/0.5);
 const b=document.querySelector('.big');const ba=still?1:ease(t/0.5);b.style.opacity=ba;'''
 out['s08'] = wrap(body, TCSS, js)
 for nm, html in out.items():
-    open(nm + '.html', 'w').write(html)
+    open(os.path.join(HERE, nm + '.html'), 'w', encoding='utf-8').write(html)
 print(sorted(out))

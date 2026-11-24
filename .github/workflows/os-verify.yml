@@ -1,0 +1,56 @@
+# End-to-end verification of every non-LinkedIn Social OS lane.
+# Runs Reels, Facebook, X, Substack, IG/MP4 Carousel, Dashboard, and syntax checks on every PR and push.
+name: Social OS Verify (non-LinkedIn)
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: write
+concurrency:
+  group: os-verify-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Python verification deps (Pillow, pypdf) and check ffmpeg
+        env:
+          DEBIAN_FRONTEND: noninteractive
+        run: |
+          python3 -m pip install --quiet pillow pypdf
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | head -n 1
+          ffprobe -version | head -n 1
+      - name: Verify all non-LinkedIn Social OS lanes
+        id: verify
+        run: |
+          set +e
+          npm run os:verify 2>&1 | tee /tmp/os-verify.log
+          rc=${PIPESTATUS[0]}
+          echo "exit_code=$rc" >> "$GITHUB_OUTPUT"
+          exit $rc
+      - name: Post verification report on PR
+        if: always() && github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          {
+            echo "### Social OS Verify Report (exit ${{ steps.verify.outputs.exit_code }})"
+            echo '```'
+            tail -n 120 /tmp/os-verify.log
+            echo '```'
+          } > /tmp/pr-comment.md
+          gh pr comment "${{ github.event.pull_request.number }}" --body-file /tmp/pr-comment.md

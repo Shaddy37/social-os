@@ -34,6 +34,16 @@ jobs:
           node-version: 20
       - name: run the mission
         run: |
-          M=$(node -p 'require("./jobs/mission.json").mission')
+          set -euo pipefail
+          M=$(node -p 'String(require("./jobs/mission.json").mission || "")')
+          if [[ ! "$M" =~ ^[A-Za-z0-9_-]+$ ]]; then
+            echo "FAIL: invalid mission id: $M" >&2
+            exit 1
+          fi
+          SCRIPT="setup/missions/${M}-run.sh"
+          if [ ! -f "$SCRIPT" ]; then
+            echo "FAIL: mission script not found: $SCRIPT" >&2
+            exit 1
+          fi
           echo "mission $M"
-          bash "setup/missions/$M-run.sh"
+          bash "$SCRIPT"

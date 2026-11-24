@@ -21,6 +21,9 @@ music/inbox/
 # X Radar local state (what it has seen, your reactions)
 dashboard/radar/data/
 dashboard/files/vault/*.mp4
+dashboard/*.bak
+dashboard/*.bak.*
+dashboard/*.tmp.*
 # LinkedIn preview boards (npm run preview): big, rebuilt any time
 linkedin/posts/*/_preview.html
 # Charlie's design engine: synced from charlie--os by npm run charlie:sync, never committed (his code stays in his repo)
