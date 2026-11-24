@@ -1,0 +1,66 @@
+MISSION 145 RUN, 2026-11-24 10:30 UTC
+zip 2687065 bytes, sha b5f533f96c25
+unzipped 47 files
+
+GATE linkedin/posts/2026-11-26-claude-plugin-store
+
+files
+  PASS  c1.txt
+  PASS  visual: claude-plugins-36.gif
+
+picture check (empty bands, blank first frame, size, edges)
+  PASS  claude-plugins-36.gif: picture check (1080x1350, 0 warnings)
+  PASS  claude-plugins-36.png: picture check (2160x2700, 0 warnings)
+
+reader brief (brief.txt)
+  PASS  reader brief filled
+  PASS  layout: grid
+
+idea check (idea.md)
+  PASS  idea check: GREENLIGHT (9/10)
+
+hook (rule 3)
+  PASS  line 1: 9 words, 53 chars
+  PASS  lines 1 + 2 above the fold
+
+hook menu (hooks.txt)
+  PASS  5 hook options, all inside rule 3
+
+body (rules 4, 7, 8, 9)
+  PASS  1368 characters
+  PASS  no links in the body
+  PASS  no closing question
+
+slop scan (rule 16)
+  PASS  slop scan: 0 red, 0 amber
+  PASS  brand words, claims and dashes clean in post, C1, C2
+
+numbers need a source (facts.txt)
+  PASS  7 numbers, all sourced
+
+copy fidelity (C1 matches the post)
+
+review vs past winners (review.md)
+  PASS  review done: 0 open defects, matches this version of the post
+
+voice (brand/voiceprint.json)
+  WARN  voice: line 1 is 53 chars, your winners run 56 to 98
+  WARN  voice: median 8 words a line, your winners run 9 to 14
+
+links are alive (C1, C2)
+  WARN  https://claude.ai/plugins answered 403 (site blocks checkers, open it once by hand)
+  PASS  5 links alive
+
+18 passed, 0 failed
+READY. Stamped .gate.json. Any edit from here voids it: run the gate again, then npm run dashboard:add.
+SKIP  not a Charlie-look post
+li_ship: READY linkedin/posts/2026-11-26-claude-plugin-store
+routing types: reel, carousel, single, linkedin, facebook, x, substack, note
+type: linkedin -> linkedin, facebook, substack_note, pinterest
+file path style: files/2026-11-12/linkedin-route-map.gif
+gate OK  passed 2026-11-24T10:30:53.570Z
+ADDED 2026-11-24-claude-plugin-store-36-plugins-in-6-fold (linkedin, facebook, substack_note, pinterest) with captions for facebook, linkedin, x, substack_note, pinterest
+date field due = 2026-11-26
+tabs: linkedin, facebook, substack_note, pinterest | every tab has a caption
+APPLIED 2026-11-24-claude-plugin-store-36-plugins-in-6-fold
+COMMITTED
