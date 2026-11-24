@@ -208,3 +208,4 @@ sb06 · 2026-11-24 · Substack: #7 Graphify + #5 phone on the board, scene cover
 158 · 2026-11-24 · 9 daily MP4 carousels (hero v6 covers), Jan 4 to Jan 12, extra
 sb07 · 2026-11-24 · Substack: #10 meeting to tasks on the board; #5 phone kit Linux fix
 sb08 · 2026-11-24 · Substack: #11 support bot that says I don't know on the board
+159 · 2026-11-24 · MP4 carousel engine + 42 hero motions pushed to studio/mp4-carousels
