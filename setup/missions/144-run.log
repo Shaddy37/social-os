@@ -1,28 +1,13 @@
-MISSION 144 RUN, 2026-11-24 08:44 UTC
-zip 44303840 bytes
-sha256 OK
-files in zip: 345
+MISSION 144 RUN (studio), 2026-11-24 08:47 UTC
+bundle url found: yes
+zip 19883335 bytes
 unzipped
-FINAL ADDED substack-2026-11-29-claude-carousel-system | due 2026-11-29 | words 3052 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-2026-12-06-zero-slop-writing-system | due 2026-12-06 | words 2562 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-2026-12-13-reverse-engineer-visual-design | due 2026-12-13 | words 2422 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-2026-12-20-seo-ai-search-content-engine | due 2026-12-20 | words 2134 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-2026-12-27-local-content-metrics-dashboard | due 2026-12-27 | words 1922 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-2027-01-03-14-free-claude-code-websites | due 2027-01-03 | words 2157 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-2027-01-10-claude-code-limits | due 2027-01-10 | words 1759 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-2027-01-17-files-beat-prompts | due 2027-01-17 | words 1747 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-2027-01-24-no-500-saas-offline-audit | due 2027-01-24 | words 1516 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-2027-01-31-html-60fps-launch-films | due 2027-01-31 | words 1313 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-2027-02-07-zero-budget-ai-builder-stack | due 2027-02-07 | words 1356 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-2027-02-14-never-ask-ai-is-this-good | due 2027-02-14 | words 1449 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-flagship-12-chrome-extension-one-afternoon | due 2027-01-19 | words 6345 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-flagship-01-unslop-ui-repo | due 2026-12-01 | words 1447 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-flagship-03-video-pdf-to-skill | due 2026-12-08 | words 1285 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-flagship-04-client-web-reports | due 2026-12-15 | words 1227 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-flagship-05-claude-excel-playbook | due 2026-12-22 | words 1443 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-flagship-06-erase-data-brokers | due 2026-12-29 | words 1376 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-flagship-08-xray-reverse-engineer-landing-page | due 2027-01-05 | words 1152 | copy blocks 4 | empty none | missing none 
-FINAL ADDED substack-flagship-09-honest-free-ai-certs-portfolio | due 2027-01-12 | words 1248 | copy blocks 4 | empty none | missing none 
-FINAL substack pieces on board 23 | this mission 20 | problems 0
-board.json is valid JSON
+studio files: 276
+vitamin C fix: present
+ok studio/README.md
+ok studio/STYLE-PASCIO.md
+ok studio/STYLE-RAMON.md
+ok studio/MEMES.md
+ok studio/engine/px.py
+ok studio/tools/apply.cjs
 COMMITTED
