@@ -1,0 +1,42 @@
+I sorted Claude's 10,000+ new plugins into 6 folders.
+⠀
+Here are the 36 I'd look at first, plus 3 rules:
+⠀
+Plugins went live this week on Free, Pro and Max.
+No extra cost. 28 categories.
+One plugin packs skills, connectors and agents.
+⠀
+Before this, setup lived in 3 places.
+Skills in one tab. Connectors in another.
+Claude Code configs on my disk.
+Now it's one Plugins page.
+⠀
+The 6 folders, top to bottom:
+⠀
+1. Build and review: Code Review, Claude Security
+2. Run the business: Small Business, Marketing, Sales
+3. Code and cloud: GitHub, Cloudflare, Stripe
+4. Models and apps: Hugging Face, NVIDIA, Lovable
+5. Design and publish: Figma, Canva, WordPress
+6. Chat and work: Slack, Discord, Telegram
+⠀
+Small Business alone packs 44 skills and 35 connectors.
+⠀
+The part I care about is the sync.
+Install it in the Claude app.
+Then run /reload-plugins inside Claude Code.
+CLI installs stay local and never sync back.
+⠀
+Before you add one, 3 rules from the docs:
+⠀
+1. Uninstall doesn't disconnect. Revoke the connector.
+2. Plugins auto-update and can run local commands.
+3. Team plans switch on Nov 30. Check Skills is on.
+⠀
+Builders on paid plans can publish from GitHub.
+Each listing gets a safety scan and a human review.
+That's why I start with the Verified badge.
+⠀
+One Verified plugin for a weekly job beats 36 installs.
+⠀
+The directory and all 3 docs are in the first comment.

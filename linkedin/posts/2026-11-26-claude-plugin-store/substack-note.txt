@@ -1,0 +1,9 @@
+Claude's new plugin store went live this week with 10,000+ plugins in 28 categories.
+
+I sorted the 36 I'd look at first into 6 folders: build and review, run the business, code and cloud, models and apps, design and publish, chat and work.
+
+Two rules from the docs before you install anything:
+1. Uninstalling a plugin does not disconnect its connector.
+2. Plugins auto-update and can run local commands, so start with the Verified badge.
+
+One Verified plugin for a job you repeat every week beats 36 installs.

@@ -1,0 +1,7 @@
+Official Anthropic sources for every detail in this post:
+1. Claude Plugins directory: https://claude.ai/plugins
+2. Manage plugins, skills, and connectors (Nov 30 rollout + uninstall rule): https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page
+3. Plugins docs (sync, /reload-plugins, local execution): https://claude.com/docs/plugins/overview
+4. Developer submission portal + MCP 2.0 announcement: https://claude.com/blog/build-plugins-for-claude
+
+I send plain-English breakdowns of real AI agent setups every week: https://shadabdoai.substack.com

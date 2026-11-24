@@ -1,0 +1,7 @@
+Reader: developer or technical founder using Claude and Claude Code who wires up skills and MCP connectors across projects
+Pain: "There are 10,000+ plugins now and I can't tell which 5 matter, or what stays connected when I remove one"
+After reading: pick one Verified plugin for one weekly job, sync it with /reload-plugins, and avoid the 3 catches (uninstall keeps the connector, auto-updates run local commands, Nov 30 Team cutoff)
+Proof: official Anthropic Help Center, Plugins docs and developer blog in facts.txt, plus the 36 real plugins from the official manifests sorted on the graphic
+Idea: I sorted Claude's 10,000+ new plugins into 6 folders of 36 worth a look first, with the sync step and 3 rules from the docs before you install one
+Layout: grid
+Design: mine (Charlie's logo-roster Finder window restyled in my brand: white grid, #6D28D9 > #C026D3 > #EA580C gradient on one phrase, Inter, real logos, my new headshot, no website)

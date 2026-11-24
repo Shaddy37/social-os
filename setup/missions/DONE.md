@@ -193,3 +193,4 @@ sb02 · 2026-11-24 · Substack flagship #2 (skills/MCP security, due 2027-01-26)
 sb03 · 2026-11-24 · Substack: 10 laptop jobs, no code (due 2027-02-02) on the board, full kit in dashboard/files/substack/
 148 · 2026-11-24 · 46 more GitHub avatars for MP4 carousels
 149 · 2026-11-24 · 7 daily MP4 carousels (Shadab style, real GitHub logos and stars), Nov 25 to Dec 1, extra
+145 · 2026-11-24 · Claude plugin store LinkedIn post (36-plugin roster GIF) on the board for Thu Nov 26, gate passed

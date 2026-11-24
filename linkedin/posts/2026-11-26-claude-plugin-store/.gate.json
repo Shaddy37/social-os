@@ -1,0 +1,20 @@
+{
+ "passed_at": "2026-11-24T10:30:53.570Z",
+ "files": {
+  "alt_text.txt": "9505cc345e5c7bd43d86cc262ff33aee136a1f0c2edbbcf61c7c02b30cd56ba3",
+  "brief.txt": "87a80fb44730d56b3df78678e50fb53a82239ec354bc814e2946bf591bccb077",
+  "c1.txt": "9ab96982710013ab1c266056897f5e028e32c2c28c8afa2b5c44ef7f5cfcce59",
+  "c2.txt": "025ca58cbf160ad7650bd5517f0225666adfac6957b8f088f9e59a0149f051da",
+  "claude-plugins-36.gif": "a4c901f4da26d03444565988ce72c5b08e3a47fe17397849bb480aee3471adce",
+  "claude-plugins-36.png": "e000f57adb97695af97283370cc23612b02180125368641ce921ffdc48d84b0e",
+  "facebook.txt": "dda482ae02ea64f0f2cd8078594d7bef54accb7d6e41d5bde34c3f6b47803be2",
+  "facts.txt": "11c7bde45c3f6dae39a5e3bb6b037f7b90a0636ac8ca3b797e9409da6e0ff0c4",
+  "hooks.txt": "aa68d3daf3f06098490b4323d6369bebf80f09cebc21c3872c97b3261b47a03f",
+  "idea.md": "7d9cf9fd9480164d862702d4e857f3d37c6446070aa3be7429b0402ec57dca37",
+  "linkedin.txt": "857b21fb95209a2c421df1e95e2cc512af4c505d99bc589e7eca9cd5517ee9eb",
+  "pinterest.txt": "17c49498d03eb6d8881426a7cebbc664a5a4e5b36aac2dc0c9b7e0d1b2d4e193",
+  "review.md": "2d16bec251a3d4e1600cd3f306f26ffed04deb907a1c141071b43361b28cf23a",
+  "substack-note.txt": "32dc6e64291e79cf89cced26b1d104863dea0cedbcf981ea88261d4c6acad91d",
+  "x.txt": "9c27866e030ed09b7f9be506708ae36773e202cb6df9e1f9a93d786e8d864c37"
+ }
+}

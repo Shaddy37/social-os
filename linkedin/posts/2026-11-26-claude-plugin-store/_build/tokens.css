@@ -1,0 +1,8 @@
+@font-face{font-family:Inter;src:url("file:///opt/sd-google-fonts/inter/Inter[opsz,wght].ttf") format("truetype");font-weight:100 900;font-style:normal}
+@font-face{font-family:'JetBrains Mono';src:url("file:///opt/sd-google-fonts/jetbrainsmono/JetBrainsMono[wght].ttf") format("truetype");font-weight:100 900;font-style:normal}
+:root{--brand-bg:#FFFFFF;--brand-surface:#F5F5F7;--brand-text:#1D1D1F;--brand-muted:#6E6E73;--brand-accent:#0071E3;--brand-on-accent:#fff;
+--brand-s1:#0071E3;--brand-s2:#BF5AF2;--brand-s3:#34C759;--brand-s4:#FF9F0A;--brand-s5:#FF453A;--brand-s6:#30B0C7;
+--brand-font-heading:Inter,sans-serif;--brand-font-body:Inter,sans-serif;--brand-font-label:'JetBrains Mono',monospace;--brand-radius:22px;
+--fx-card-solid:#FFFFFF;--fx-edge:rgba(0,0,0,.08);--fx-hair:rgba(0,0,0,.06);--fx-shadow:0 1px 2px rgba(0,0,0,.04),0 16px 36px rgba(0,0,0,.07);--fx-label:#8e8e93}
+*{font-style:normal!important}
+.fx-page{background-color:#fff;background-image:linear-gradient(#EEF0F3 1px,transparent 1px),linear-gradient(90deg,#EEF0F3 1px,transparent 1px);background-size:40px 40px}

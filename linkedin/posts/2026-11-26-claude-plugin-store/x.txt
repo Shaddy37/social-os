@@ -1,0 +1,5 @@
+Claude now has 10,000+ plugins. I sorted 36 worth a look into 6 folders.
+
+The rule I'd keep: uninstalling a plugin does not disconnect its connector. Revoke it by hand.
+
+Install in the app, then /reload-plugins in Claude Code.

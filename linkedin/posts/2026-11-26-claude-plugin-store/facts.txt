@@ -1,0 +1,13 @@
+# number | what it is | source
+10,000+ | unified Claude Plugins directory lists more than 10,000 plugins | https://alphasignal.ai/news/anthropic-merges-claude-s-skills-and-connectors-into-10-000-plugin-store
+28 | the directory is split into 28 categories | https://alphasignal.ai/news/anthropic-merges-claude-s-skills-and-connectors-into-10-000-plugin-store
+44 | Small Business official plugin includes 44 skills | https://alphasignal.ai/news/anthropic-merges-claude-s-skills-and-connectors-into-10-000-plugin-store
+35 | Small Business official plugin includes 35 connectors | https://alphasignal.ai/news/anthropic-merges-claude-s-skills-and-connectors-into-10-000-plugin-store
+30 | Team plans roll out Nov 30, 2026; orgs with Skills off lose plugins in Desktop and Code that day | https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page
+36 | plugins on my graphic, each a real listing in the official manifests (claude-plugins-official + Anthropic's own plugins) | https://github.com/anthropics/claude-plugins-official
+# Non-number verified facts:
+# - Live on Free, Pro and Max at no extra cost; one plugin bundles skills, commands, connectors and agents.
+# - Install in claude.ai, then /reload-plugins in Claude Code; CLI-installed plugins stay local and do not sync back.
+# - Removing a plugin does NOT disconnect its connector. Directory plugins auto-update; hooks and agents run local commands.
+# - Paid-plan builders can publish from a GitHub repo (plugin.json); listings get a safety scan, human review, Verified or Community label.
+# Honest framing: Shadab sorted the 36 himself from the official lists; he has not run every plugin. No invented first-person results.

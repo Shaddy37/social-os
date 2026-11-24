@@ -46354,6 +46354,81 @@
      }
     ]
    }
+  },
+  {
+   "id": "2026-11-24-claude-plugin-store-36-plugins-in-6-fold",
+   "type": "linkedin",
+   "title": "Claude plugin store: 36 plugins in 6 folders",
+   "made": "2026-11-24",
+   "note": "LinkedIn Thu Nov 26, 12-13 PKT. GIF on LinkedIn, PNG for FB profile and Pinterest. Charlie logo-roster template in my style.",
+   "files": {
+    "main": "files/2026-11-26/li-claude-plugins-36.gif",
+    "cover": "files/2026-11-26/li-claude-plugins-36.png",
+    "pin": "files/2026-11-26/li-claude-plugins-36.png"
+   },
+   "status": {
+    "linkedin": "ready",
+    "facebook": "ready",
+    "substack_note": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Claude just opened a plugin store with 10,000+ plugins, and it is free on the Free, Pro and Max plans.\n\nThat is too many to scroll, so I sorted the 36 I would look at first into 6 folders. GitHub, Cloudflare and Stripe for code. Figma, Canva and WordPress for design. Slack, Discord and Telegram for chat. Plus Anthropic's own: Code Review, Claude Security and a Small Business pack with 44 skills.\n\nThree things I would know before installing one:\n\n1. Uninstalling a plugin does not disconnect its connector. You have to revoke it yourself.\n2. Plugins update on their own and some run commands on your computer. Start with the ones that carry the Verified badge.\n3. If you use Claude Code, install in the app and then run /reload-plugins so it shows up.\n\nMy rule: pick one job you repeat every week and add one plugin for it. Not 36.\n\nWhich job would you hand to a plugin first?"
+     }
+    ],
+    "linkedin": [
+     {
+      "label": "Post",
+      "text": "I sorted Claude's 10,000+ new plugins into 6 folders.\n⠀\nHere are the 36 I'd look at first, plus 3 rules:\n⠀\nPlugins went live this week on Free, Pro and Max.\nNo extra cost. 28 categories.\nOne plugin packs skills, connectors and agents.\n⠀\nBefore this, setup lived in 3 places.\nSkills in one tab. Connectors in another.\nClaude Code configs on my disk.\nNow it's one Plugins page.\n⠀\nThe 6 folders, top to bottom:\n⠀\n1. Build and review: Code Review, Claude Security\n2. Run the business: Small Business, Marketing, Sales\n3. Code and cloud: GitHub, Cloudflare, Stripe\n4. Models and apps: Hugging Face, NVIDIA, Lovable\n5. Design and publish: Figma, Canva, WordPress\n6. Chat and work: Slack, Discord, Telegram\n⠀\nSmall Business alone packs 44 skills and 35 connectors.\n⠀\nThe part I care about is the sync.\nInstall it in the Claude app.\nThen run /reload-plugins inside Claude Code.\nCLI installs stay local and never sync back.\n⠀\nBefore you add one, 3 rules from the docs:\n⠀\n1. Uninstall doesn't disconnect. Revoke the connector.\n2. Plugins auto-update and can run local commands.\n3. Team plans switch on Nov 30. Check Skills is on.\n⠀\nBuilders on paid plans can publish from GitHub.\nEach listing gets a safety scan and a human review.\nThat's why I start with the Verified badge.\n⠀\nOne Verified plugin for a weekly job beats 36 installs.\n⠀\nThe directory and all 3 docs are in the first comment."
+     },
+     {
+      "label": "C1 (first comment, post right after)",
+      "text": "Official Anthropic sources for every detail in this post:\n1. Claude Plugins directory: https://claude.ai/plugins\n2. Manage plugins, skills, and connectors (Nov 30 rollout + uninstall rule): https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page\n3. Plugins docs (sync, /reload-plugins, local execution): https://claude.com/docs/plugins/overview\n4. Developer submission portal + MCP 2.0 announcement: https://claude.com/blog/build-plugins-for-claude\n\nI send plain-English breakdowns of real AI agent setups every week: https://shadabdoai.substack.com"
+     },
+     {
+      "label": "C2 (second comment)",
+      "text": "If your team uses Claude Desktop or Claude Code, a repost saves someone from the Nov 30 Skills cutoff."
+     },
+     {
+      "label": "5 hook options",
+      "text": "5 HOOK OPTIONS (line 1, blank line, line 2). Swap the first 3 lines of the post.\n⠀\n1) I sorted Claude's 10,000+ new plugins into 6 folders.\n⠀\nHere are the 36 I'd look at first, plus 3 rules:\n⠀\n2) I'd skip 9,964 of Claude's 10,000+ new plugins.\n⠀\nThese are the 36 I'd open first, in 6 folders:\n⠀\n3) My Claude setup used to live in 3 different places.\n⠀\nNow it's 1 Plugins page with 10,000+ options. My first 36:\n⠀\n4) Removing a Claude plugin doesn't disconnect it. 10,000+ are live now.\n⠀\nHere are 36 worth a look first, plus 3 rules to keep:\n⠀\n5) I mapped Claude's new plugin store before Nov 30.\n⠀\n36 plugins worth a look, 6 folders, 3 rules to keep:"
+     }
+    ],
+    "x": [
+     {
+      "label": "Main post",
+      "text": "Claude now has 10,000+ plugins. I sorted 36 worth a look into 6 folders.\n\nThe rule I'd keep: uninstalling a plugin does not disconnect its connector. Revoke it by hand.\n\nInstall in the app, then /reload-plugins in Claude Code."
+     }
+    ],
+    "substack_note": [
+     {
+      "label": "Note",
+      "text": "Claude's new plugin store went live this week with 10,000+ plugins in 28 categories.\n\nI sorted the 36 I'd look at first into 6 folders: build and review, run the business, code and cloud, models and apps, design and publish, chat and work.\n\nTwo rules from the docs before you install anything:\n1. Uninstalling a plugin does not disconnect its connector.\n2. Plugins auto-update and can run local commands, so start with the Verified badge.\n\nOne Verified plugin for a job you repeat every week beats 36 installs."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "36 Claude Plugins Worth Installing First (10,000+ Directory Sorted)"
+     },
+     {
+      "label": "Description",
+      "text": "Claude's plugin store has 10,000+ plugins. Here are 36 real ones sorted into 6 folders: Code Review, Claude Security, GitHub, Cloudflare, Stripe, Hugging Face, Figma, Canva, WordPress, Slack, Discord and more, plus the 5 steps for your first hour."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "A white Finder-style window titled \"36 Claude Plugins worth installing first\" with 36 real logo tiles in 3 bands and 6 folders: Anthropic's own (Code Review, Claude Security, Frontend Design, Engineering, Data, Manufacturing, Small Business, Marketing, Brand Voice, Sales, Finance, Legal), Build with (GitHub, Cloudflare, Xcode, Chrome DevTools, Azure, Stripe, Hugging Face, NVIDIA, Lovable, Linear, Atlassian, Hostinger) and Create and talk (Figma, Canva, Adobe, WordPress, Airtable, Asana, Slack, Discord, Telegram, Spotify, Productivity, Enterprise Search), above a 5-step first-hour strip, by Muhammad Shadab Shams.",
+   "thumb": "assets/thumbs/2026-11-24-claude-plugin-store-36-plugins-in-6-fold.png",
+   "style": "Charlie logo roster",
+   "due": "2026-11-26"
   }
  ],
  "labels": {
