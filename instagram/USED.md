@@ -552,3 +552,23 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2027-01-10 | carousel-clean-laptop | object step carousel (Pascio style) | knowledge | power off, dry cloth screen, never spray, 70% isopropyl, compressed air, dry | CTA: Reply CLEAN |
 | 2027-01-11 | carousel-faster-wifi | object + UI step carousel (Pascio style) | knowledge | router placement, interference, restart, 5ghz, firmware, ethernet | CTA: Reply WIFI |
 | 2027-01-12 | carousel-touch-typing | object + UI step carousel (Pascio style) | knowledge | home row, no looking, accuracy first, keybr monkeytype, 10 min daily | CTA: Reply TYPE |
+| 2026-11-26 | rf-ex-vs-claude | comparison carousel (Pascio style) | humor | your ex vs Claude, left on read vs replies in 2 seconds, needs space vs up at 1 AM, blocks you vs never annoyed, surprise bills vs one flat plan, usage limit nobody is perfect | CTA: Comment EX |
+| 2026-11-29 | rf-builder-ig-vs-real | comparison carousel (Pascio style) | humor | builder developer indie hacker on Instagram 0 posts vs real life shipping, deploy ready, GitHub streak, first Stripe payment, post what you build | CTA: Reply BUILD |
+| 2026-11-25 | rf-vitamin-c | wordplay 2x2 grid (Pascio style) | humor | vitamin C wordplay: Claude, customers (MRR card), coffee, credits (usage card) | CTA: which C are you low on |
+| 2026-11-27 | rf-social-circle | 3-step progression (Pascio style) | humor | 2019 48-member group, 2023 3 close friends, now Claude mascot | CTA: tag the friend still in the group chat |
+| 2026-11-28 | rf-ask-my-team | mascot photo + app team (Pascio style) | humor | monkey CEO on the phone, my team = Claude Cursor ChatGPT Perplexity | CTA: who is on your team |
+| 2026-11-30 | rf-pain-relief | kid vs adult objects (Pascio style) | humor | kid bandage vs adult laptop gym Claude coffee MRR energy drink | CTA: what is your adult bandage |
+| 2026-12-01 | rf-people-my-age | two-row contrast (Pascio style) | humor | people my age dating match vs me deployment ready GitHub streak | CTA: green deploy dopamine |
+| 2026-12-02 | rf-three-choices | 3x3 choice rows (Pascio style) | humor | pick one per row: Claude ChatGPT Gemini, Cursor VS Code Windsurf, Lovable Replit Supabase | CTA: comment your 3 picks |
+| 2026-12-03 | rf-vitamin-d | wordplay 2x2 grid (Pascio style) | humor | vitamin D wordplay: deploys, domains, dark mode, dopamine | CTA: which D runs your life |
+| 2026-12-04 | rf-searches-over-years | 3-step progression (Pascio style) | humor | 2016 center a div, 2021 best laptop for coding, now ask Claude do it for me | CTA: your most searched dev question |
+| 2026-12-06 | rf-make-me-millionaire | doodle + mascot (Pascio style) | humor | stick figure walks Claude on a leash, make me a millionaire | CTA: tag someone waiting on their AI |
+| 2026-12-07 | rf-me-at-10-18-26 | B&W age rows + app icons (Pascio style) | humor | B&W ages 10 18 26 with app rows: Roblox YouTube Netflix, Instagram TikTok Spotify Discord, Claude VS Code GitHub Notion | CTA: your apps at 18 |
+| 2026-12-08 | rf-pretend-i-understand | mascot photo (Pascio style) | humor | golden retriever in hoodie confused at laptop, pretending to understand AI code | CTA: when did you last read the whole diff |
+| 2026-12-10 | rf-no-thanks-docs | mascot photo + UI collage (Pascio style) | humor | chimp refuses the docs books, no thanks I use AI, just implement the plan | CTA: docs first or AI first |
+| 2026-12-11 | rf-ceo-cat | mascot photo + org chart (Pascio style) | humor | cat CEO one-person company, org chart Claude CTO ChatGPT CMO Canva design Copilot intern | CTA: who is on your org chart |
+| 2026-12-12 | rf-five-more-minutes | mascot photo + screen time (Pascio style) | humor | pug in blanket doomscrolling, just 5 more minutes, screen time 3h 12m | CTA: phone curfew, comment CURFEW |
+| 2026-12-13 | rf-pick-your-setup | 3-column pick one (Pascio style) | humor | pick a setup: minimalist, maximalist, café nomad | CTA: comment 1 2 or 3 |
+| 2026-12-14 | rf-founder-linkedin-vs-real | two-row contrast (Pascio style) | humor | founder on LinkedIn thrilled to announce vs real life hoodie noodles 47 tabs | CTA: tag a humbled and grateful founder |
+| 2026-12-05 | rf-coworker-vs-agent | comparison carousel (Pascio style) | humor | coworker vs AI agent: out of office vs works Sunday, circle back vs ships PR, per my last email vs takes feedback, agent can’t bring coffee | CTA: Tag the coworker |
+| 2026-12-09 | rf-asked-vs-built | asked vs built carousel (Pascio style) | humor + teach | asked simple landing page got dashboard, fix typo 47 files changed, make it pop neon, be specific say what not to change ask for a plan | CTA: Reply PROMPT |
