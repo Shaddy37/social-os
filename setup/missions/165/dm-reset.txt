@@ -1,0 +1,8 @@
+2026 reset checklist:
+
+1. gh repo list --limit 100 then gh repo archive <name> for anything untouched this year.
+2. Search your inbox for receipt, renewal, subscription. Cancel what you didn't use in 3 months.
+3. Backups: 3 copies, 2 devices, 1 off-site. Check photos, not just code.
+4. brew update && brew upgrade, npm outdated -g, claude update.
+5. Make ~/Archive/2026 and drag your desktop into it.
+6. Write 3 lines: 1 thing to ship, 1 skill to learn, 1 habit to drop.

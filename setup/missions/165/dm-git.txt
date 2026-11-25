@@ -1,0 +1,11 @@
+8 git rescue commands:
+
+1. git reflog: see everywhere HEAD has been. Your undo history.
+2. git reset --hard <hash>: jump back to a commit from the reflog.
+3. git switch -c rescue: save work made in detached HEAD.
+4. git restore <file>: throw away changes to one file.
+5. git revert <hash>: undo a pushed commit safely with a new commit.
+6. git stash / git stash pop: park changes, bring them back.
+7. git commit --amend: fix the last commit message or add a missed file (before pushing).
+8. git rm --cached .env: stop tracking a file. Then rotate any secret it held.
+And turn on branch protection for main.

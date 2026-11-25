@@ -649,3 +649,10 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2026-12-20 | red-pen-ai-cold-email | red-pen review (unique-slide still carousel) | pro | Carousel: I red-penned an AI cold email (5 notes) | CTA: SAVE |
 | 2026-12-21 | learn-python-with-ai-map | subway map (unique-slide still carousel) | beginner | Carousel: learn Python with AI, the map (12 stops) | CTA: QUESTION |
 | 2026-12-22 | new-laptop-ai-setup | long desk panorama (unique-slide still carousel) | beginner to pro | Carousel: new laptop, AI dev setup in 1 hour (desk panorama) | CTA: SETUP |
+| 2026-12-23 | dev-wrapped-2026 | Wrapped-style story slides (unique-slide still carousel) | humor | Carousel: your 2026 Dev Wrapped | CTA: SEND |
+| 2026-12-24 | what-is-rag-open-book | whiteboard panorama (unique-slide still carousel) | beginner | Carousel: what's RAG? The open-book exam version (whiteboard) | CTA: SAVE |
+| 2026-12-25 | holiday-build-deck | collectible card deck (unique-slide still carousel) | beginner to pro | Carousel: the holiday build deck (6 tiny projects) | CTA: QUESTION |
+| 2026-12-26 | git-disasters-rescues | bestiary dark cards (unique-slide still carousel) | pro | Carousel: 5 git disasters, 5 rescues | CTA: GIT |
+| 2026-12-27 | red-pen-ai-readme | red-pen review (unique-slide still carousel) | pro | Carousel: I red-penned an AI README (5 notes) | CTA: SAVE |
+| 2026-12-28 | 2027-ai-year-subway-map | subway map (unique-slide still carousel) | beginner to pro | Carousel: your 2027 with AI, one stop a month (subway map) | CTA: QUESTION |
+| 2026-12-29 | 2026-reset-afternoon | long desk panorama (unique-slide still carousel) | beginner to pro | Carousel: the 2026 reset in one afternoon (desk panorama) | CTA: RESET |
