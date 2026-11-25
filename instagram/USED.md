@@ -663,3 +663,10 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2027-01-03 | how-websites-load | whiteboard panorama (unique-slide still carousel) | beginner | Carousel: what happens when you open a website (whiteboard) | CTA: SAVE |
 | 2027-01-04 | tiny-saas-one-weekend | long desk panorama (unique-slide still carousel) | pro | Carousel: a tiny SaaS in one weekend (desk panorama) | CTA: WEEKEND |
 | 2027-01-05 | first-ai-agent-subway-map | subway map (unique-slide still carousel) | pro | Carousel: your first AI agent, the subway map (12 stops) | CTA: QUESTION |
+| 2027-01-06 | debugging-deck | card deck (unique-slide still carousel) | beginner | The debugging deck: 6 moves when the AI is stuck | CTA: SAVE |
+| 2027-01-07 | cookies-coat-check | whiteboard (unique-slide still carousel) | beginner | How websites remember you: the coat check | CTA: SEND |
+| 2027-01-08 | developer-calendar-honestly | app screen (unique-slide still carousel) | humor | A developer's calendar, honestly | CTA: PUNCHLINE |
+| 2027-01-09 | red-pen-system-prompt | red pen review (unique-slide still carousel) | pro | I red-penned a chatbot's system prompt | CTA: COMMENT |
+| 2027-01-10 | ai-feature-failures | bestiary (unique-slide still carousel) | pro | 5 ways AI features fail users | CTA: SAVE |
+| 2027-01-11 | learn-to-code-tier-list | tier list (unique-slide still carousel) | beginner | I ranked 12 ways to learn to code in 2027 | CTA: QUESTION |
+| 2027-01-12 | research-workflow-desk | desk panorama (unique-slide still carousel) | pro | Any question, answered in 30 minutes | CTA: COMMENT |
