@@ -1,4 +1,4 @@
-# IG still carousels: rules (Nov 25, 2026)
+# IG carousels: rules (Nov 25, 2026)
 
 ## Banned
 - The old template: 3 objects on top, one big headline, grey subline, repeated on every slide. Retired for good.
@@ -11,7 +11,16 @@
 - Topics feel fresh: no repeats (check instagram/USED.md), nothing odd or off-niche. AI, agents, builders, tools.
 - Real logos, real star counts, real commands. No invented results.
 - White or one clean tint, Inter, never italic, no emojis, gradient as a small accent only.
-- Ends with "Comment WORD" + what they get. @shadabdoai footer.
+- @shadabdoai footer.
+
+## Endings (Shadab, Nov 25: "not all carousels will be comment trigger")
+Comment WORD only when there is a real thing to DM (template, config, checklist). Max 1 in 3 carousels, never two in a row. Rotate the rest:
+- SAVE: bookmark icon + why to save (cheat sheets, maps, explainers).
+- SEND: "Send this to the friend who..." (humor, relatable).
+- PUNCHLINE: last slide is just the payoff or joke. No ask.
+- QUESTION: a specific prompt with a sample answer ("I'm at stop 07. You?"). Never "What do you think?".
+- FOLLOW FOR PART 2: only for real series.
+Same rule for the MP4 carousels from Jan 13 on.
 
 ## Approved formats
 | Format | File | Level it suits | Status |
