@@ -49386,9 +49386,9 @@
    "title": "I red-penned a chatbot's system prompt",
    "made": "2026-11-22",
    "due": "2027-01-09",
-   "note": "red pen review · pro · ending COMMENT. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
-   "format": "red pen review · pro · ending COMMENT",
-   "style": "red pen review · pro · ending COMMENT",
+   "note": "red pen review · pro · ending SYSTEM. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "red pen review · pro · ending SYSTEM",
+   "style": "red pen review · pro · ending SYSTEM",
    "files": {
     "main": "files/2027-01-09/sc-red-pen-system-prompt/s01.png",
     "slides": "files/2027-01-09/sc-red-pen-system-prompt/",
@@ -49419,8 +49419,8 @@
       "text": "This system prompt is in production somewhere.\n⠀\n5 notes: give it a job, scope it, never put keys in the prompt, add 2 real examples, tell it what to say when the answer is not in the docs.\n⠀\nComment SYSTEM and I will DM you my support bot template.\n⠀\n#promptengineering #aiapps #chatbot #llm"
      },
      {
-      "label": "DM pack (COMMENT)",
-      "text": "4 research prompts\n\n1) Frame: \"Rewrite my question so it is specific. Add my context: [stack, scale, constraint]. Ask me 3 clarifying questions first.\"\n\n2) Search (Perplexity): \"Answer with sources from the last 12 months only. List the 5 best sources and why each is credible.\"\n\n3) Notebook (NotebookLM): \"Using only these sources, what do they agree on, where do they disagree, and what is missing?\"\n\n4) Other side (Claude): \"Here is my conclusion: [X]. Argue against it like a senior engineer who disagrees. Then tell me which points actually change the answer.\"\n\nThen write the answer in 5 lines: decision, why, when to switch, sources, what you checked."
+      "label": "DM pack (SYSTEM)",
+      "text": "Support bot system prompt template\n\n# Role\nYou answer billing support questions for [PRODUCT], [ONE LINE ABOUT IT].\n\n# Scope\nOnly [PRODUCT]. Off topic: politely say you only help with [PRODUCT] and offer a human.\n\n# Unknowns\nIf the answer is not in the docs, say \"I don't know\" and offer a human. Never guess prices, refunds or dates.\n\n# Tone\nShort, plain English, reply in the user's language.\n\n# Examples\nUser: [REAL QUESTION 1]\nBot: [REAL ANSWER 1]\nUser: [REAL QUESTION 2]\nBot: [REAL ANSWER 2]\n\nKeys and secrets live on the server, never in this prompt."
      }
     ],
     "tiktok": [
@@ -49445,8 +49445,8 @@
     ]
    },
    "trigger": {
-    "word": "COMMENT",
-    "file": "setup/missions/167/dm-comment.txt"
+    "word": "SYSTEM",
+    "file": "setup/missions/168/dm-system.txt"
    }
   },
   {
@@ -49577,9 +49577,9 @@
    "title": "Any question, answered in 30 minutes",
    "made": "2026-11-22",
    "due": "2027-01-12",
-   "note": "desk panorama · pro · ending COMMENT. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
-   "format": "desk panorama · pro · ending COMMENT",
-   "style": "desk panorama · pro · ending COMMENT",
+   "note": "desk panorama · pro · ending RESEARCH. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "desk panorama · pro · ending RESEARCH",
+   "style": "desk panorama · pro · ending RESEARCH",
    "files": {
     "main": "files/2027-01-12/sc-research-workflow-desk/s01.png",
     "slides": "files/2027-01-12/sc-research-workflow-desk/",
@@ -49610,7 +49610,7 @@
       "text": "My research workflow, one desk, 30 minutes.\n⠀\nWrite the question properly. Search with sources in Perplexity. Feed the best ones to NotebookLM. Ask Claude for the other side. Write the answer in 5 lines.\n⠀\nComment RESEARCH and I will DM you the 4 prompts.\n⠀\n#research #perplexity #notebooklm #claudeai"
      },
      {
-      "label": "DM pack (COMMENT)",
+      "label": "DM pack (RESEARCH)",
       "text": "4 research prompts\n\n1) Frame: \"Rewrite my question so it is specific. Add my context: [stack, scale, constraint]. Ask me 3 clarifying questions first.\"\n\n2) Search (Perplexity): \"Answer with sources from the last 12 months only. List the 5 best sources and why each is credible.\"\n\n3) Notebook (NotebookLM): \"Using only these sources, what do they agree on, where do they disagree, and what is missing?\"\n\n4) Other side (Claude): \"Here is my conclusion: [X]. Argue against it like a senior engineer who disagrees. Then tell me which points actually change the answer.\"\n\nThen write the answer in 5 lines: decision, why, when to switch, sources, what you checked."
      }
     ],
@@ -49636,8 +49636,8 @@
     ]
    },
    "trigger": {
-    "word": "COMMENT",
-    "file": "setup/missions/167/dm-comment.txt"
+    "word": "RESEARCH",
+    "file": "setup/missions/168/dm-research.txt"
    }
   }
  ],

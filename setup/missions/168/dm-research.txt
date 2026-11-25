@@ -1,0 +1,11 @@
+4 research prompts
+
+1) Frame: "Rewrite my question so it is specific. Add my context: [stack, scale, constraint]. Ask me 3 clarifying questions first."
+
+2) Search (Perplexity): "Answer with sources from the last 12 months only. List the 5 best sources and why each is credible."
+
+3) Notebook (NotebookLM): "Using only these sources, what do they agree on, where do they disagree, and what is missing?"
+
+4) Other side (Claude): "Here is my conclusion: [X]. Argue against it like a senior engineer who disagrees. Then tell me which points actually change the answer."
+
+Then write the answer in 5 lines: decision, why, when to switch, sources, what you checked.
