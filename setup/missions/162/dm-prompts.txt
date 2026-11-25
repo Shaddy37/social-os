@@ -1,0 +1,8 @@
+The prompting deck, copy-paste:
+
+1. Few-shot: Here are 2 examples of what I want: [A] [B]. Now do the same for: [C].
+2. Ask me first: Before you start, ask me 5 questions you need answered to do this well.
+3. Think first: Plan your answer in steps first, check each step, then give the final answer.
+4. Constraints: Max 80 words. No jargon. 3 bullet points.
+5. Critic pass: Now critique your answer like a harsh editor. List the 3 biggest problems, then rewrite it.
+6. Give it a file: Here is the brief / data / past email: [paste]. Use only this as your source.

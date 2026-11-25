@@ -628,3 +628,10 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2026-11-29 | agent-bug-bestiary | bug bestiary dark cards (unique-slide still carousel) | expert | Carousel: the agent bug bestiary (6 monsters) | CTA: BUGS |
 | 2026-11-30 | ai-builder-subway-map | subway map (unique-slide still carousel) | beginner to pro | Carousel: the AI builder subway map (12 stops) | CTA: QUESTION |
 | 2026-12-01 | red-pen-ai-pr | red-pen code review (unique-slide still carousel) | pro | Carousel: I red-penned an AI's pull request (5 notes) | CTA: SAVE |
+| 2026-12-02 | red-pen-claude-md | red-pen code review (unique-slide still carousel) | pro | Carousel: I red-penned a bad CLAUDE.md (5 notes) | CTA: SAVE |
+| 2026-12-03 | prompting-deck | collectible card deck (unique-slide still carousel) | beginner | Carousel: the prompting deck (6 technique cards) | CTA: PROMPTS |
+| 2026-12-04 | what-is-an-ai-agent | whiteboard panorama (unique-slide still carousel) | beginner | Carousel: what's an AI agent, really? (whiteboard panorama) | CTA: QUESTION |
+| 2026-12-05 | apple-health-developers | iPhone app screens (Health) (unique-slide still carousel) | humor | Carousel: Apple Health, but for developers | CTA: PUNCHLINE |
+| 2026-12-06 | prompt-injection-bestiary | bestiary dark cards (unique-slide still carousel) | expert | Carousel: prompt injection bestiary (5 attacks) | CTA: SHIELD |
+| 2026-12-07 | claude-code-subway-map | subway map (unique-slide still carousel) | pro | Carousel: Claude Code, the subway map (12 stops) | CTA: QUESTION |
+| 2026-12-08 | vibe-coder-2am-desk | long desk panorama (night) (unique-slide still carousel) | humor | Carousel: a vibe coder's desk, 11 PM to 4 AM (night panorama) | CTA: SEND |

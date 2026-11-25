@@ -24398,374 +24398,6 @@
    }
   },
   {
-   "id": "ig-2026-12-02-px-carousel-prompt-5-parts",
-   "type": "carousel",
-   "title": "Carousel: how to write a prompt that works (5 parts)",
-   "made": "2026-11-22",
-   "due": "2026-12-02",
-   "note": "chat UI step carousel · Pascio real-object style. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
-   "format": "chat UI step carousel · Pascio real-object style",
-   "style": "chat UI step carousel · Pascio real-object style",
-   "files": {
-    "main": "files/2026-12-02/px-carousel-prompt-5-parts/s01.png",
-    "slides": "files/2026-12-02/px-carousel-prompt-5-parts/",
-    "linkedin_pdf": "files/2026-12-02/px-carousel-prompt-5-parts/carousel-prompt-5-parts-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-02/px-carousel-prompt-5-parts/s01.png",
-    "files/2026-12-02/px-carousel-prompt-5-parts/s02.png",
-    "files/2026-12-02/px-carousel-prompt-5-parts/s03.png",
-    "files/2026-12-02/px-carousel-prompt-5-parts/s04.png",
-    "files/2026-12-02/px-carousel-prompt-5-parts/s05.png",
-    "files/2026-12-02/px-carousel-prompt-5-parts/s06.png",
-    "files/2026-12-02/px-carousel-prompt-5-parts/s07.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-02-px-carousel-prompt-5-parts.jpg",
-   "alt": "Carousel, 7 slides with chat bubbles and real objects. Steps: give it a role; say the task in one line; add context; show an example; pick the format. End: Role, Task, Context, Example, Format, reply PROMPT.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "How to write a prompt that actually works in ChatGPT, Claude or Gemini: give it a role, say the task in one line, add context, show an example and pick the format.\n⠀\nRole, task, context, example, format. Save this and use it on your next prompt.\n⠀\nReply PROMPT and I’ll send my fill-in-the-blank template.\n⠀\n#promptengineering #chatgpt #aitools #productivity #ai"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "How to write a prompt that works: role, task, context, example, format. Reply PROMPT. #promptengineering #chatgpt #aitools #productivity #ai"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "How to write a prompt that actually works (5 parts)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Prompt writing framework for ChatGPT, Claude and Gemini: role, task, context, example and format, shown with a fitness plan example."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-03-px-carousel-website-weekend",
-   "type": "carousel",
-   "title": "Carousel: build a personal website in one weekend (free)",
-   "made": "2026-11-22",
-   "due": "2026-12-03",
-   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
-   "format": "object + UI step carousel · Pascio real-object style",
-   "style": "object + UI step carousel · Pascio real-object style",
-   "files": {
-    "main": "files/2026-12-03/px-carousel-website-weekend/s01.png",
-    "slides": "files/2026-12-03/px-carousel-website-weekend/",
-    "linkedin_pdf": "files/2026-12-03/px-carousel-website-weekend/carousel-website-weekend-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-03/px-carousel-website-weekend/s01.png",
-    "files/2026-12-03/px-carousel-website-weekend/s02.png",
-    "files/2026-12-03/px-carousel-website-weekend/s03.png",
-    "files/2026-12-03/px-carousel-website-weekend/s04.png",
-    "files/2026-12-03/px-carousel-website-weekend/s05.png",
-    "files/2026-12-03/px-carousel-website-weekend/s06.png",
-    "files/2026-12-03/px-carousel-website-weekend/s07.png",
-    "files/2026-12-03/px-carousel-website-weekend/s08.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-03-px-carousel-website-weekend.jpg",
-   "alt": "Carousel, 8 slides with real objects and screens. Steps: write 3 sections on paper; start from a free Astro template; put the code on GitHub; host it on Cloudflare Pages; add your 3 best things; share the link 5 times. End: 2 days, reply SITE.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Build a personal website in one weekend for free: write 3 sections on paper, start from a free Astro template, push it to GitHub, host it on Cloudflare Pages, add your 3 best things and share the link 5 times.\n⠀\nA pages.dev address is free. A custom domain is the only optional cost.\n⠀\nReply SITE and I’ll send the step-by-step checklist.\n⠀\n#webdevelopment #portfolio #personalbrand #coding #learntocode"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "Build a personal website this weekend for free: Astro, GitHub, Cloudflare Pages. Reply SITE. #webdevelopment #portfolio #personalbrand #coding #learntocode"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Build a personal website in one weekend (free, 6 steps)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Free personal website plan: 3 sections, an Astro template, GitHub, Cloudflare Pages hosting, 3 best projects and sharing the link."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-04-px-carousel-learn-20-hours",
-   "type": "carousel",
-   "title": "Carousel: learn any skill in 20 hours",
-   "made": "2026-11-22",
-   "due": "2026-12-04",
-   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
-   "format": "object + UI step carousel · Pascio real-object style",
-   "style": "object + UI step carousel · Pascio real-object style",
-   "files": {
-    "main": "files/2026-12-04/px-carousel-learn-20-hours/s01.png",
-    "slides": "files/2026-12-04/px-carousel-learn-20-hours/",
-    "linkedin_pdf": "files/2026-12-04/px-carousel-learn-20-hours/carousel-learn-20-hours-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-04/px-carousel-learn-20-hours/s01.png",
-    "files/2026-12-04/px-carousel-learn-20-hours/s02.png",
-    "files/2026-12-04/px-carousel-learn-20-hours/s03.png",
-    "files/2026-12-04/px-carousel-learn-20-hours/s04.png",
-    "files/2026-12-04/px-carousel-learn-20-hours/s05.png",
-    "files/2026-12-04/px-carousel-learn-20-hours/s06.png",
-    "files/2026-12-04/px-carousel-learn-20-hours/s07.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-04-px-carousel-learn-20-hours.jpg",
-   "alt": "Carousel, 7 slides with a real guitar, hourglass, notebook and timer. Steps: pick one skill and one goal; break it into small parts; learn just enough to self-correct; remove what stops you practicing; practice 45 minutes a day. End: 20 hours, reply SKILL.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Learn any skill in 20 hours, the method from Josh Kaufman’s book The First 20 Hours: pick one skill and one goal, break it into parts, learn just enough to self-correct, remove what stops you practicing and practice 45 minutes a day for about 27 days.\n⠀\nReply SKILL and tell me what you would learn first.\n⠀\n#learning #skills #selfimprovement #habits #productivity"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "Learn any skill in 20 hours: goal, parts, self-correct, remove barriers, 45 min a day. Reply SKILL. #learning #skills #selfimprovement #habits #productivity"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Learn any skill in 20 hours (The First 20 Hours method)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Josh Kaufman’s 20-hour method: one goal, break it into parts, learn enough to self-correct, remove practice barriers and practice 45 minutes a day."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-05-px-carousel-backup-321",
-   "type": "carousel",
-   "title": "Carousel: back up your life with the 3-2-1 rule",
-   "made": "2026-11-22",
-   "due": "2026-12-05",
-   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
-   "format": "object + UI step carousel · Pascio real-object style",
-   "style": "object + UI step carousel · Pascio real-object style",
-   "files": {
-    "main": "files/2026-12-05/px-carousel-backup-321/s01.png",
-    "slides": "files/2026-12-05/px-carousel-backup-321/",
-    "linkedin_pdf": "files/2026-12-05/px-carousel-backup-321/carousel-backup-321-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-05/px-carousel-backup-321/s01.png",
-    "files/2026-12-05/px-carousel-backup-321/s02.png",
-    "files/2026-12-05/px-carousel-backup-321/s03.png",
-    "files/2026-12-05/px-carousel-backup-321/s04.png",
-    "files/2026-12-05/px-carousel-backup-321/s05.png",
-    "files/2026-12-05/px-carousel-backup-321/s06.png",
-    "files/2026-12-05/px-carousel-backup-321/s07.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-05-px-carousel-backup-321.jpg",
-   "alt": "Carousel, 7 slides with a real Mac mini, USB stick, phone and power bank. Steps: 3 copies of everything; 2 different kinds of storage; 1 copy somewhere else; turn on phone backup tonight; test one restore a month. End: 3 2 1, reply BACKUP.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Back up your life with the 3-2-1 rule: 3 copies of everything, on 2 different kinds of storage, with 1 copy somewhere else. Turn on iCloud Backup or Google One backup on your phone tonight, and test one restore a month.\n⠀\nReply BACKUP and I’ll send the 10-minute setup checklist.\n⠀\n#backup #techtips #datasafety #cybersecurity #productivity"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "Back up your life with the 3-2-1 rule: 3 copies, 2 kinds of storage, 1 offsite. Reply BACKUP. #backup #techtips #datasafety #cybersecurity #productivity"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "The 3-2-1 backup rule explained (protect your files and photos)"
-     },
-     {
-      "label": "Pin description",
-      "text": "The 3-2-1 backup rule: three copies, two storage types, one offsite copy, plus phone backup and monthly restore tests."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-06-px-carousel-focus-session",
-   "type": "carousel",
-   "title": "Carousel: how to run a 1-hour focus session",
-   "made": "2026-11-22",
-   "due": "2026-12-06",
-   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
-   "format": "object + UI step carousel · Pascio real-object style",
-   "style": "object + UI step carousel · Pascio real-object style",
-   "files": {
-    "main": "files/2026-12-06/px-carousel-focus-session/s01.png",
-    "slides": "files/2026-12-06/px-carousel-focus-session/",
-    "linkedin_pdf": "files/2026-12-06/px-carousel-focus-session/carousel-focus-session-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-06/px-carousel-focus-session/s01.png",
-    "files/2026-12-06/px-carousel-focus-session/s02.png",
-    "files/2026-12-06/px-carousel-focus-session/s03.png",
-    "files/2026-12-06/px-carousel-focus-session/s04.png",
-    "files/2026-12-06/px-carousel-focus-session/s05.png",
-    "files/2026-12-06/px-carousel-focus-session/s06.png",
-    "files/2026-12-06/px-carousel-focus-session/s07.png",
-    "files/2026-12-06/px-carousel-focus-session/s08.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-06-px-carousel-focus-session.jpg",
-   "alt": "Carousel, 8 slides with a real timer cube, headphones, notebook and phone. Steps: write one task on paper; phone in another room; close every tab you don’t need; music without lyrics; 50 minutes on, 10 off; write what you finished. End: reply FOCUS.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "How to run a 1-hour focus session: write one task on paper, put your phone in another room, close every tab you don’t need, play music without lyrics, work 50 minutes and rest 10, then write what you finished.\n⠀\nReply FOCUS and I’ll send the printable focus sheet.\n⠀\n#focus #deepwork #productivity #studytips #pomodoro"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "How to run a 1-hour focus session: one task, phone away, one tab, no lyrics, 50 on 10 off. Reply FOCUS. #focus #deepwork #productivity #studytips #pomodoro"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "How to run a 1-hour focus session (deep work routine)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A one-hour deep work routine: one task on paper, phone in another room, one tab, music without lyrics, 50/10 timer and a done log."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-07-px-carousel-sunday-plan",
-   "type": "carousel",
-   "title": "Carousel: plan your week in 15 minutes every Sunday",
-   "made": "2026-11-22",
-   "due": "2026-12-07",
-   "note": "object + UI step carousel · Pascio real-object style. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
-   "format": "object + UI step carousel · Pascio real-object style",
-   "style": "object + UI step carousel · Pascio real-object style",
-   "files": {
-    "main": "files/2026-12-07/px-carousel-sunday-plan/s01.png",
-    "slides": "files/2026-12-07/px-carousel-sunday-plan/",
-    "linkedin_pdf": "files/2026-12-07/px-carousel-sunday-plan/carousel-sunday-plan-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-07/px-carousel-sunday-plan/s01.png",
-    "files/2026-12-07/px-carousel-sunday-plan/s02.png",
-    "files/2026-12-07/px-carousel-sunday-plan/s03.png",
-    "files/2026-12-07/px-carousel-sunday-plan/s04.png",
-    "files/2026-12-07/px-carousel-sunday-plan/s05.png",
-    "files/2026-12-07/px-carousel-sunday-plan/s06.png",
-    "files/2026-12-07/px-carousel-sunday-plan/s07.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-07-px-carousel-sunday-plan.jpg",
-   "alt": "Carousel, 7 slides with a real planner, notebook, latte and calendar cards. Steps: look back for 2 minutes; check the calendar; pick 3 big tasks; block time for them; set Monday’s first task. End: 15 minutes, reply PLAN.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "Plan your week in 15 minutes every Sunday: look back for 2 minutes, check the calendar, pick 3 big tasks, block time for them and set Monday’s first task.\n⠀\nReply PLAN and I’ll send the weekly planning template.\n⠀\n#weeklyplanning #sundayreset #productivity #planner #timemanagement"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "Plan your week in 15 minutes: look back, calendar, 3 big tasks, time blocks, Monday’s first task. Reply PLAN. #weeklyplanning #sundayreset #productivity #planner #timemanagement"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "Plan your week in 15 minutes every Sunday (5 steps)"
-     },
-     {
-      "label": "Pin description",
-      "text": "A 15-minute Sunday planning routine: review, calendar check, three big tasks, time blocks and Monday’s first task."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
    "id": "ig-2026-12-08-px-quick-break",
    "type": "single",
    "title": "Single: my quick 5-minute break",
@@ -25657,67 +25289,6 @@
      {
       "label": "Reply 1",
       "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
-     }
-    ]
-   }
-  },
-  {
-   "id": "ig-2026-12-08-px-carousel-tell-me-about-yourself",
-   "type": "carousel",
-   "title": "Carousel: answer “tell me about yourself” in 60 seconds",
-   "made": "2026-11-22",
-   "due": "2026-12-08",
-   "note": "chat UI step carousel · Pascio real-object style. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
-   "format": "chat UI step carousel · Pascio real-object style",
-   "style": "chat UI step carousel · Pascio real-object style",
-   "files": {
-    "main": "files/2026-12-08/px-carousel-tell-me-about-yourself/s01.png",
-    "slides": "files/2026-12-08/px-carousel-tell-me-about-yourself/",
-    "linkedin_pdf": "files/2026-12-08/px-carousel-tell-me-about-yourself/carousel-tell-me-about-yourself-linkedin.pdf"
-   },
-   "slides": [
-    "files/2026-12-08/px-carousel-tell-me-about-yourself/s01.png",
-    "files/2026-12-08/px-carousel-tell-me-about-yourself/s02.png",
-    "files/2026-12-08/px-carousel-tell-me-about-yourself/s03.png",
-    "files/2026-12-08/px-carousel-tell-me-about-yourself/s04.png",
-    "files/2026-12-08/px-carousel-tell-me-about-yourself/s05.png",
-    "files/2026-12-08/px-carousel-tell-me-about-yourself/s06.png",
-    "files/2026-12-08/px-carousel-tell-me-about-yourself/s07.png"
-   ],
-   "mp4": [],
-   "thumb": "assets/thumbs/ig-2026-12-08-px-carousel-tell-me-about-yourself.jpg",
-   "alt": "Carousel, 7 slides with chat bubbles and real objects. Steps: start with the present; then one line of past; end with the future; keep it under 60 seconds; finish with a question. End: Present, Past, Future, reply INTRO.",
-   "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
-   },
-   "posted": {},
-   "copy": {
-    "instagram": [
-     {
-      "label": "Caption",
-      "text": "How to answer “tell me about yourself” in 60 seconds: start with the present, add one line of past with proof, end with the future and why this role, keep it around 150 words and finish with a question.\n⠀\nReply INTRO and I’ll send a fill-in-the-blank version.\n⠀\n#interviewtips #jobsearch #career #jobinterview #careeradvice"
-     }
-    ],
-    "tiktok": [
-     {
-      "label": "Caption",
-      "text": "Answer “tell me about yourself” in 60 seconds: present, past, future. Reply INTRO. #interviewtips #jobsearch #career #jobinterview #careeradvice"
-     }
-    ],
-    "pinterest": [
-     {
-      "label": "Pin title",
-      "text": "How to answer tell me about yourself (60-second formula)"
-     },
-     {
-      "label": "Pin description",
-      "text": "Interview answer formula: present, past and future, about 150 words, finish with a question."
-     },
-     {
-      "label": "Link",
-      "text": "https://shadabdoai.substack.com"
      }
     ]
    }
@@ -49455,6 +49026,564 @@
      {
       "label": "Pin description",
       "text": "Hardcoded secrets, SQL injection, N+1 requests, empty catch blocks and missing tests, with the fix for each and a 5-line review checklist."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-26-px-rf-ex-vs-claude",
+   "type": "carousel",
+   "title": "Carousel: your ex vs Claude (Ramon style) · EXTRA",
+   "made": "2026-11-22",
+   "due": "2026-11-26",
+   "note": "comparison carousel, 5 slides · Ramon Frost style (extra). Month batch. Slides 5 (still PNG + LinkedIn PDF)",
+   "format": "comparison carousel, 5 slides · Ramon Frost style (extra)",
+   "style": "comparison carousel, 5 slides · Ramon Frost style (extra)",
+   "files": {
+    "main": "files/2026-11-26/px-rf-ex-vs-claude/s01.png",
+    "slides": "files/2026-11-26/px-rf-ex-vs-claude/",
+    "linkedin_pdf": "files/2026-11-26/px-rf-ex-vs-claude/rf-ex-vs-claude-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-11-26/px-rf-ex-vs-claude/s01.png",
+    "files/2026-11-26/px-rf-ex-vs-claude/s02.png",
+    "files/2026-11-26/px-rf-ex-vs-claude/s03.png",
+    "files/2026-11-26/px-rf-ex-vs-claude/s04.png",
+    "files/2026-11-26/px-rf-ex-vs-claude/s05.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-11-26-px-rf-ex-vs-claude.jpg",
+   "alt": "White carousel comparing Your ex (a dying plant) with Claude. Slide 1: a blue message left on read vs Claude replying with a startup plan. Slide 2: needs space vs up at 1 AM. Slide 3: a blocked contact vs Claude explaining again. Slide 4: a pile of receipts vs one flat plan. Slide 5: a usage limit card, nobody is perfect.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Your ex vs Claude 😂 (swipe to the end)\n⠀\nOne leaves you on read. One replies in 2 seconds with a 3-step startup plan. One needs space. One is up at 1 AM asking what we’re building. Okay, Claude has a usage limit too. Nobody’s perfect.\n⠀\nComment “EX” if Claude knows you better than your last relationship.\n⠀\n#claudeai #aihumor #vibecoding #techhumor"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Your ex vs Claude 😂 Claude has limits too. Comment EX."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Your ex vs Claude: funny AI comparison carousel"
+     },
+     {
+      "label": "Pin description",
+      "text": "A funny comparison carousel: your ex vs Claude AI. Leaves you on read vs replies in 2 seconds, needs space vs up at 1 AM, blocks you vs never gets annoyed, surprise bills vs one flat plan. AI humor for builders and vibe coders."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-11-29-px-rf-builder-ig-vs-real",
+   "type": "carousel",
+   "title": "Carousel: builder on Instagram vs in real life (Ramon style) · EXTRA",
+   "made": "2026-11-22",
+   "due": "2026-11-29",
+   "note": "comparison carousel, 3 slides · Ramon Frost style (extra). Month batch. Slides 3 (still PNG + LinkedIn PDF)",
+   "format": "comparison carousel, 3 slides · Ramon Frost style (extra)",
+   "style": "comparison carousel, 3 slides · Ramon Frost style (extra)",
+   "files": {
+    "main": "files/2026-11-29/px-rf-builder-ig-vs-real/s01.png",
+    "slides": "files/2026-11-29/px-rf-builder-ig-vs-real/",
+    "linkedin_pdf": "files/2026-11-29/px-rf-builder-ig-vs-real/rf-builder-ig-vs-real-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-11-29/px-rf-builder-ig-vs-real/s01.png",
+    "files/2026-11-29/px-rf-builder-ig-vs-real/s02.png",
+    "files/2026-11-29/px-rf-builder-ig-vs-real/s03.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-11-29-px-rf-builder-ig-vs-real.jpg",
+   "alt": "Three slides. Top: an empty Instagram profile with 0 posts. Bottom: real life. Builder: laptop, Mac mini, monitor, GitHub streak, deploy ready. Developer: hoodie, energy drink, headphones, tangled hub, terminal build passed. Indie hacker: Stripe first payment, noodles, notebook, laptop. Ends with Reply BUILD.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Builders on Instagram: 0 posts. Builders in real life: 3 monitors, a deploy that just went green and a first customer 👀\n⠀\nIf you build things, post them. Nobody can find work you never show.\n⠀\nReply BUILD and I’ll send you my simple posting checklist.\n⠀\n#buildinpublic #indiehacker #developerlife #vibecoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Builders on Instagram: 0 posts. In real life: shipping every day. Post what you build. Reply BUILD."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Builder on Instagram vs builder in real life"
+     },
+     {
+      "label": "Pin description",
+      "text": "Funny carousel: builders, developers and indie hackers have empty Instagram profiles but busy real lives full of deploys, laptops, GitHub streaks and first customers. Build in public."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-02-sc-red-pen-claude-md",
+   "type": "carousel",
+   "title": "Carousel: I red-penned a bad CLAUDE.md (5 notes)",
+   "made": "2026-11-22",
+   "due": "2026-12-02",
+   "note": "red-pen code review · pro · ending SAVE. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "red-pen code review · pro · ending SAVE",
+   "style": "red-pen code review · pro · ending SAVE",
+   "files": {
+    "main": "files/2026-12-02/sc-red-pen-claude-md/s01.png",
+    "slides": "files/2026-12-02/sc-red-pen-claude-md/",
+    "linkedin_pdf": "files/2026-12-02/sc-red-pen-claude-md/red-pen-claude-md-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-02/sc-red-pen-claude-md/s01.png",
+    "files/2026-12-02/sc-red-pen-claude-md/s02.png",
+    "files/2026-12-02/sc-red-pen-claude-md/s03.png",
+    "files/2026-12-02/sc-red-pen-claude-md/s04.png",
+    "files/2026-12-02/sc-red-pen-claude-md/s05.png",
+    "files/2026-12-02/sc-red-pen-claude-md/s06.png",
+    "files/2026-12-02/sc-red-pen-claude-md/s07.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-02-sc-red-pen-claude-md.jpg",
+   "alt": "Printed CLAUDE.md pages on a beige desk marked in red ink: struck-through marketing copy, circled vague rules, crossed-out old commands, a circled database password, a stack of 412 lines, and a short one-sheet CLAUDE.md with stack, commands and rules.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "CLAUDE.md mistakes I see in most repos: README copy, rules nobody can check, stale commands, a password in the file and 412 lines loaded into every Claude Code session.\n⠀\nLast slide: a CLAUDE.md that fits on one sheet. Save it and fix yours tonight.\n⠀\n#claudecode #claudemd #aicoding #developertips #softwareengineering"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "I red-penned a bad CLAUDE.md. 5 mistakes most repos make. #claudecode #aicoding #devtips #coding"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "CLAUDE.md mistakes: 5 fixes for Claude Code"
+     },
+     {
+      "label": "Pin description",
+      "text": "How to write a CLAUDE.md for Claude Code: cut README copy, write rules you can test, keep commands current, never store secrets and keep it short. Includes a one-sheet example."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-03-sc-prompting-deck",
+   "type": "carousel",
+   "title": "Carousel: the prompting deck (6 technique cards)",
+   "made": "2026-11-22",
+   "due": "2026-12-03",
+   "note": "collectible card deck · beginner · ending PROMPTS. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
+   "format": "collectible card deck · beginner · ending PROMPTS",
+   "style": "collectible card deck · beginner · ending PROMPTS",
+   "files": {
+    "main": "files/2026-12-03/sc-prompting-deck/s01.png",
+    "slides": "files/2026-12-03/sc-prompting-deck/",
+    "linkedin_pdf": "files/2026-12-03/sc-prompting-deck/prompting-deck-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-03/sc-prompting-deck/s01.png",
+    "files/2026-12-03/sc-prompting-deck/s02.png",
+    "files/2026-12-03/sc-prompting-deck/s03.png",
+    "files/2026-12-03/sc-prompting-deck/s04.png",
+    "files/2026-12-03/sc-prompting-deck/s05.png",
+    "files/2026-12-03/sc-prompting-deck/s06.png",
+    "files/2026-12-03/sc-prompting-deck/s07.png",
+    "files/2026-12-03/sc-prompting-deck/s08.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-03-sc-prompting-deck.jpg",
+   "alt": "Holographic trading cards on pastel backgrounds, one per slide, for six prompt techniques: Few-shot, Ask me first, Think first, Constraints, Critic pass and Give it a file, each with an ability, a weakness and a rarity. The cover fans all six cards.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "6 prompting techniques as cards: few-shot examples, ask me questions first, think before answering, constraints, a critic pass and giving it a file. Each with what it does best and its weak spot. Works in ChatGPT, Claude and Gemini.\n⠀\nComment PROMPTS and I'll send all 6 as copy-paste prompts.\n⠀\n#promptengineering #chatgpt #claudeai #aitips #learnai"
+     },
+     {
+      "label": "DM pack (PROMPTS)",
+      "text": "The prompting deck, copy-paste:\n\n1. Few-shot: Here are 2 examples of what I want: [A] [B]. Now do the same for: [C].\n2. Ask me first: Before you start, ask me 5 questions you need answered to do this well.\n3. Think first: Plan your answer in steps first, check each step, then give the final answer.\n4. Constraints: Max 80 words. No jargon. 3 bullet points.\n5. Critic pass: Now critique your answer like a harsh editor. List the 3 biggest problems, then rewrite it.\n6. Give it a file: Here is the brief / data / past email: [paste]. Use only this as your source."
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "6 prompting techniques as trading cards. Comment PROMPTS for the copy-paste set. #promptengineering #chatgpt #aitips #learnai"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "6 prompting techniques for ChatGPT, Claude and Gemini"
+     },
+     {
+      "label": "Pin description",
+      "text": "Few-shot examples, clarifying questions, think first, constraints, critic pass and giving context files, with when each works and when it fails."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "trigger": {
+    "word": "PROMPTS",
+    "file": "setup/missions/162/dm-prompts.txt"
+   }
+  },
+  {
+   "id": "ig-2026-12-04-sc-what-is-an-ai-agent",
+   "type": "carousel",
+   "title": "Carousel: what's an AI agent, really? (whiteboard panorama)",
+   "made": "2026-11-22",
+   "due": "2026-12-04",
+   "note": "whiteboard panorama · beginner · ending QUESTION. Month batch. Slides 6 (still PNG + LinkedIn PDF)",
+   "format": "whiteboard panorama · beginner · ending QUESTION",
+   "style": "whiteboard panorama · beginner · ending QUESTION",
+   "files": {
+    "main": "files/2026-12-04/sc-what-is-an-ai-agent/s01.png",
+    "slides": "files/2026-12-04/sc-what-is-an-ai-agent/",
+    "linkedin_pdf": "files/2026-12-04/sc-what-is-an-ai-agent/what-is-an-ai-agent-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-04/sc-what-is-an-ai-agent/s01.png",
+    "files/2026-12-04/sc-what-is-an-ai-agent/s02.png",
+    "files/2026-12-04/sc-what-is-an-ai-agent/s03.png",
+    "files/2026-12-04/sc-what-is-an-ai-agent/s04.png",
+    "files/2026-12-04/sc-what-is-an-ai-agent/s05.png",
+    "files/2026-12-04/sc-what-is-an-ai-agent/s06.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-04-sc-what-is-an-ai-agent.jpg",
+   "alt": "Six slides that join into one long whiteboard: a title asking what an AI agent really is, chips for tools like search, browser and terminal, a think act look loop diagram, a backpack box for memory, a guardrails checklist, and the formula model plus tools plus loop plus rules.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "What is an AI agent, really? A model that can use tools, running a loop (think, act, look), carrying memory, inside guardrails you set. Claude Code, Codex and Browser Use all work this way.\n⠀\nOne long whiteboard. Swipe slowly.\n⠀\nWhat boring job would you hand an agent first?\n⠀\n#aiagents #aiforbeginners #learnai #artificialintelligence #automation"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "What's an AI agent, really? One whiteboard, 4 parts. #aiagents #learnai #aiforbeginners #tech"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "What is an AI agent? Explained on one whiteboard"
+     },
+     {
+      "label": "Pin description",
+      "text": "A beginner explainer: an AI agent is a model plus tools plus a loop (think, act, look) plus rules. How memory and guardrails work, with Claude Code, Codex and Browser Use as examples."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-05-sc-apple-health-developers",
+   "type": "carousel",
+   "title": "Carousel: Apple Health, but for developers",
+   "made": "2026-11-22",
+   "due": "2026-12-05",
+   "note": "iPhone app screens (Health) · humor · ending PUNCHLINE. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "iPhone app screens (Health) · humor · ending PUNCHLINE",
+   "style": "iPhone app screens (Health) · humor · ending PUNCHLINE",
+   "files": {
+    "main": "files/2026-12-05/sc-apple-health-developers/s01.png",
+    "slides": "files/2026-12-05/sc-apple-health-developers/",
+    "linkedin_pdf": "files/2026-12-05/sc-apple-health-developers/apple-health-developers-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-05/sc-apple-health-developers/s01.png",
+    "files/2026-12-05/sc-apple-health-developers/s02.png",
+    "files/2026-12-05/sc-apple-health-developers/s03.png",
+    "files/2026-12-05/sc-apple-health-developers/s04.png",
+    "files/2026-12-05/sc-apple-health-developers/s05.png",
+    "files/2026-12-05/sc-apple-health-developers/s06.png",
+    "files/2026-12-05/sc-apple-health-developers/s07.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-05-sc-apple-health-developers.jpg",
+   "alt": "iPhone Health app screens: activity rings almost empty, 312 steps and 3 hours of sleep, a heart rate chart spiking at git push force, 47 mindful minutes waiting for npm install, trends with just one more prompt up 340 percent, a diagnosis of acute vibe coding, and a final heart icon saying close the laptop.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Apple Health, but for developers. 312 steps. 3h 12m of sleep. Heart rate spikes at git push --force. 47 mindful minutes waiting for npm install. \"Just one more prompt\" up 340%.\n⠀\nClose the laptop. Your agent can wait.\n⠀\n#developerhumor #programmerhumor #vibecoding #codinglife #techhumor"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Apple Health but for developers. The heart rate slide is too real. #developerhumor #programmerhumor #codinglife"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Apple Health for developers (coding humor)"
+     },
+     {
+      "label": "Pin description",
+      "text": "iPhone Health screens for developers: steps, sleep, coffee, heart rate spikes on force push, mindful minutes waiting for npm install, trends and a diagnosis of acute vibe coding."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-06-sc-prompt-injection-bestiary",
+   "type": "carousel",
+   "title": "Carousel: prompt injection bestiary (5 attacks)",
+   "made": "2026-11-22",
+   "due": "2026-12-06",
+   "note": "bestiary dark cards · expert · ending SHIELD. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "bestiary dark cards · expert · ending SHIELD",
+   "style": "bestiary dark cards · expert · ending SHIELD",
+   "files": {
+    "main": "files/2026-12-06/sc-prompt-injection-bestiary/s01.png",
+    "slides": "files/2026-12-06/sc-prompt-injection-bestiary/",
+    "linkedin_pdf": "files/2026-12-06/sc-prompt-injection-bestiary/prompt-injection-bestiary-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-06/sc-prompt-injection-bestiary/s01.png",
+    "files/2026-12-06/sc-prompt-injection-bestiary/s02.png",
+    "files/2026-12-06/sc-prompt-injection-bestiary/s03.png",
+    "files/2026-12-06/sc-prompt-injection-bestiary/s04.png",
+    "files/2026-12-06/sc-prompt-injection-bestiary/s05.png",
+    "files/2026-12-06/sc-prompt-injection-bestiary/s06.png",
+    "files/2026-12-06/sc-prompt-injection-bestiary/s07.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-06-sc-prompt-injection-bestiary.jpg",
+   "alt": "Dark glitchy attack cards, one per slide: The Hidden Text, The Poisoned PDF, The Tool Echo, The Image Leak and The Polite Override, each with a code example, when it happens, what it does and a coloured counter box, ending with the one rule behind all five fixes.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Prompt injection, explained as 5 monsters: hidden text on web pages, poisoned PDFs, tool output pretending to be the system, markdown image leaks and the polite override. If you ship AI apps or agents, each one has a fix.\n⠀\nComment SHIELD for my prompt injection checklist.\n⠀\n#promptinjection #aisecurity #llm #aiagents #cybersecurity"
+     },
+     {
+      "label": "DM pack (SHIELD)",
+      "text": "Prompt injection checklist for AI apps:\n\n1. Treat every fetched page, file and tool result as untrusted data.\n2. Never let outside content trigger sends, payments or deletes without a human click.\n3. Label tool output clearly in the prompt. Tools never change roles or permissions.\n4. Block or proxy external images and links in model replies. Allowlist domains.\n5. No secrets in system prompts. Assume they leak.\n6. Log every tool call. Review the weird ones weekly."
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "5 ways your AI app gets hijacked. Prompt injection as monster cards. Comment SHIELD. #aisecurity #promptinjection #llm"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Prompt injection attacks: 5 types and how to stop them"
+     },
+     {
+      "label": "Pin description",
+      "text": "Hidden text, poisoned documents, tool output injection, markdown image exfiltration and instruction overrides in AI apps and agents, with a defense for each."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "trigger": {
+    "word": "SHIELD",
+    "file": "setup/missions/162/dm-shield.txt"
+   }
+  },
+  {
+   "id": "ig-2026-12-07-sc-claude-code-subway-map",
+   "type": "carousel",
+   "title": "Carousel: Claude Code, the subway map (12 stops)",
+   "made": "2026-11-22",
+   "due": "2026-12-07",
+   "note": "subway map · pro · ending QUESTION. Month batch. Slides 6 (still PNG + LinkedIn PDF)",
+   "format": "subway map · pro · ending QUESTION",
+   "style": "subway map · pro · ending QUESTION",
+   "files": {
+    "main": "files/2026-12-07/sc-claude-code-subway-map/s01.png",
+    "slides": "files/2026-12-07/sc-claude-code-subway-map/",
+    "linkedin_pdf": "files/2026-12-07/sc-claude-code-subway-map/claude-code-subway-map-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-07/sc-claude-code-subway-map/s01.png",
+    "files/2026-12-07/sc-claude-code-subway-map/s02.png",
+    "files/2026-12-07/sc-claude-code-subway-map/s03.png",
+    "files/2026-12-07/sc-claude-code-subway-map/s04.png",
+    "files/2026-12-07/sc-claude-code-subway-map/s05.png",
+    "files/2026-12-07/sc-claude-code-subway-map/s06.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-07-sc-claude-code-subway-map.jpg",
+   "alt": "A subway map in violet, magenta and orange with 12 stations for learning Claude Code, three line slides with a tip for each stop, a service alerts slide on where people get stuck, and a final map asking which stop you are at.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Code, the subway map: 12 stops from /init to your own agents. Basics line: /init, CLAUDE.md, plan mode, /clear. Power line: slash commands, hooks, subagents, MCP. Pro line: worktrees, headless mode, skills, the Agent SDK.\n⠀\nI'm at stop 11. Which stop are you at?\n⠀\n#claudecode #aicoding #anthropic #developertools #codingagents"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Claude Code mastery as a subway map. 12 stops. Which one are you at? #claudecode #aicoding #devtools"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Claude Code learning path: 12 stops from basics to pro"
+     },
+     {
+      "label": "Pin description",
+      "text": "A Claude Code roadmap: /init, CLAUDE.md, plan mode, context commands, slash commands, hooks, subagents, MCP servers, git worktrees, headless mode, skills and the Agent SDK."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ig-2026-12-08-sc-vibe-coder-2am-desk",
+   "type": "carousel",
+   "title": "Carousel: a vibe coder's desk, 11 PM to 4 AM (night panorama)",
+   "made": "2026-11-22",
+   "due": "2026-12-08",
+   "note": "long desk panorama (night) · humor · ending SEND. Month batch. Slides 7 (still PNG + LinkedIn PDF)",
+   "format": "long desk panorama (night) · humor · ending SEND",
+   "style": "long desk panorama (night) · humor · ending SEND",
+   "files": {
+    "main": "files/2026-12-08/sc-vibe-coder-2am-desk/s01.png",
+    "slides": "files/2026-12-08/sc-vibe-coder-2am-desk/",
+    "linkedin_pdf": "files/2026-12-08/sc-vibe-coder-2am-desk/vibe-coder-2am-desk-linkedin.pdf"
+   },
+   "slides": [
+    "files/2026-12-08/sc-vibe-coder-2am-desk/s01.png",
+    "files/2026-12-08/sc-vibe-coder-2am-desk/s02.png",
+    "files/2026-12-08/sc-vibe-coder-2am-desk/s03.png",
+    "files/2026-12-08/sc-vibe-coder-2am-desk/s04.png",
+    "files/2026-12-08/sc-vibe-coder-2am-desk/s05.png",
+    "files/2026-12-08/sc-vibe-coder-2am-desk/s06.png",
+    "files/2026-12-08/sc-vibe-coder-2am-desk/s07.png"
+   ],
+   "mp4": [],
+   "thumb": "assets/thumbs/ig-2026-12-08-sc-vibe-coder-2am-desk.jpg",
+   "alt": "Seven slides that join into one dark night desk with a dotted path: a laptop and desk lamp at 11 PM, an agent saying done with a failed build, stacked you're absolutely right messages, 47 browser tabs, a passing main branch with energy drinks, a blanket and alarm clock at 4 AM, and an open GitHub issue at 8 AM.",
+   "status": {
+    "instagram": "ready",
+    "tiktok": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "A vibe coder's desk, 11 PM to 4 AM. Just one small feature. \"Done!\" (it isn't). Four \"You're absolutely right!\" in a row. 47 tabs. A commit called \"final final v3 REAL\". The original feature: still open.\n⠀\nPlan first. Then sleep. Send this to whoever's still awake.\n⠀\n#vibecoding #developerhumor #programmerhumor #claudecode #codinglife"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "A vibe coder's desk from 11 PM to 4 AM. Swipe to the end. #vibecoding #developerhumor #programmerhumor"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Vibe coding at 2 AM: one long desk, 11 PM to 4 AM"
+     },
+     {
+      "label": "Pin description",
+      "text": "A night of vibe coding as one continuous desk: one small feature, a fake done, endless you're absolutely right, 47 tabs, final final v3 commits and the feature still not shipped."
      },
      {
       "label": "Link",

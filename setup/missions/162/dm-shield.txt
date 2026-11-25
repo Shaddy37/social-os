@@ -1,0 +1,8 @@
+Prompt injection checklist for AI apps:
+
+1. Treat every fetched page, file and tool result as untrusted data.
+2. Never let outside content trigger sends, payments or deletes without a human click.
+3. Label tool output clearly in the prompt. Tools never change roles or permissions.
+4. Block or proxy external images and links in model replies. Allowlist domains.
+5. No secrets in system prompts. Assume they leak.
+6. Log every tool call. Review the weird ones weekly.
