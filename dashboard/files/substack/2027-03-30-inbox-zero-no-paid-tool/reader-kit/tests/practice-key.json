@@ -1,0 +1,27 @@
+{
+ "buckets": {
+  "m01": "reply",
+  "m02": "read-later",
+  "m03": "archive",
+  "m04": "reply",
+  "m05": "archive",
+  "m06": "unsubscribe",
+  "m07": "delegate",
+  "m08": "read-later",
+  "m09": "reply",
+  "m10": "archive",
+  "m11": "reply",
+  "m12": "unsubscribe",
+  "m13": "read-later",
+  "m14": "reply",
+  "m15": "read-later"
+ },
+ "vip": [
+  "northwind.example",
+  "family.example"
+ ],
+ "must_flag": [
+  "m05",
+  "m10"
+ ]
+}

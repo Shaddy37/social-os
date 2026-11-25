@@ -210,3 +210,4 @@ sb07 · 2026-11-24 · Substack: #10 meeting to tasks on the board; #5 phone kit 
 sb08 · 2026-11-24 · Substack: #11 support bot that says I don't know on the board
 159 · 2026-11-24 · MP4 carousel engine + 42 hero motions pushed to studio/mp4-carousels
 sb09 · 2026-11-25 · Substack: #13 overnight research analyst on the board
+sb10 · 2026-11-25 · Substack: #15 inbox zero without a paid tool on the board

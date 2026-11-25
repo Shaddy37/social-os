@@ -1,0 +1,3 @@
+# Senders or domains that must never be archived or unsubscribed without asking you
+northwind.example
+family.example

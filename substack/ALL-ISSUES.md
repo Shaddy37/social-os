@@ -1,6 +1,6 @@
 # Every Substack issue (Shadab Do AI)
 
-28 complete issues + 1 bench kit waiting for your runs, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
+29 complete issues + 1 bench kit waiting for your runs, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
 Each folder has: 02-ARTICLE-TO-PASTE.html (open in Chrome, copy all, paste into Substack), 01 reading copy, 03 plain text,
 04 title + subtitle + SEO, IMAGE-PLACEMENT, START-HERE, images/, and reader-kit/ (the free download).
 
@@ -112,3 +112,6 @@ Models default to polite flattery and the same safe '7/10' answers. Run one loca
 
 ## 2027-03-23 · Build an Overnight Research Analyst: Ask a Question at Night, Get a Brief at Breakfast Where Every Claim Is Quoted From the Page It Came From (Claude + Firecrawl, Free Kit)
 - Files: dashboard/files/substack/2027-03-23-overnight-research-analyst/ · 2,254 words · reader kit 12 tests
+
+## 2027-03-30 · Inbox Zero Without a Paid Tool: Claude Sorts a Week of Email, Drafts the Replies in Your Voice, and Never Sends Anything (Plus a Checker That Catches Phishing and AI-Aimed Emails)
+- Files: dashboard/files/substack/2027-03-30-inbox-zero-no-paid-tool/ · 1,862 words · reader kit 12 tests
