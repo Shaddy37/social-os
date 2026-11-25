@@ -635,3 +635,10 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2026-12-06 | prompt-injection-bestiary | bestiary dark cards (unique-slide still carousel) | expert | Carousel: prompt injection bestiary (5 attacks) | CTA: SHIELD |
 | 2026-12-07 | claude-code-subway-map | subway map (unique-slide still carousel) | pro | Carousel: Claude Code, the subway map (12 stops) | CTA: QUESTION |
 | 2026-12-08 | vibe-coder-2am-desk | long desk panorama (night) (unique-slide still carousel) | humor | Carousel: a vibe coder's desk, 11 PM to 4 AM (night panorama) | CTA: SEND |
+| 2026-12-09 | chatbot-deck | collectible card deck (unique-slide still carousel) | beginner | Carousel: the chatbot deck (6 AIs, 6 superpowers) | CTA: SAVE |
+| 2026-12-10 | vibe-app-security-holes | bestiary dark cards (unique-slide still carousel) | expert | Carousel: 5 security holes in your vibe-coded app | CTA: SECURE |
+| 2026-12-11 | what-is-an-api | whiteboard panorama (unique-slide still carousel) | beginner | Carousel: what's an API? The restaurant version (whiteboard) | CTA: SAVE |
+| 2026-12-12 | weather-app-developers | iPhone app screens (Weather) (unique-slide still carousel) | humor | Carousel: the weather app, for developers | CTA: PUNCHLINE |
+| 2026-12-13 | red-pen-ai-landing-page | red-pen review (unique-slide still carousel) | pro | Carousel: I red-penned an AI landing page (5 notes) | CTA: COPY |
+| 2026-12-14 | idea-to-launch-subway-map | subway map (unique-slide still carousel) | beginner to pro | Carousel: idea to launch, the subway map (12 stops) | CTA: QUESTION |
+| 2026-12-15 | week-of-posts-one-morning | long desk panorama (unique-slide still carousel) | pro | Carousel: a week of posts in one morning (desk panorama) | CTA: PUNCHLINE |

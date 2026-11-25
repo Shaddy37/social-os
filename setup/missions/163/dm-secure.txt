@@ -1,0 +1,9 @@
+Paste this into Claude Code or Codex in your repo:
+
+Audit this app for 5 security holes and list file + line for each finding:
+1. Any database table without Row Level Security or access policies.
+2. Any protected page or API route without a server-side auth check.
+3. Any price, total or discount taken from the client.
+4. Any API route (especially AI calls) without rate limiting or a spend cap.
+5. Any storage bucket that is public or uses non-expiring URLs.
+Do not fix anything yet. Show me the list first.
