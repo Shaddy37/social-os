@@ -209,3 +209,4 @@ sb06 · 2026-11-24 · Substack: #7 Graphify + #5 phone on the board, scene cover
 sb07 · 2026-11-24 · Substack: #10 meeting to tasks on the board; #5 phone kit Linux fix
 sb08 · 2026-11-24 · Substack: #11 support bot that says I don't know on the board
 159 · 2026-11-24 · MP4 carousel engine + 42 hero motions pushed to studio/mp4-carousels
+sb09 · 2026-11-25 · Substack: #13 overnight research analyst on the board

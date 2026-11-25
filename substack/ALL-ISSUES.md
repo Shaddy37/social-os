@@ -1,6 +1,6 @@
 # Every Substack issue (Shadab Do AI)
 
-27 complete issues + 1 bench kit waiting for your runs, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
+28 complete issues + 1 bench kit waiting for your runs, made Nov 24, 2026. Sundays = the 12-week series, Tuesdays = flagship builds.
 Each folder has: 02-ARTICLE-TO-PASTE.html (open in Chrome, copy all, paste into Substack), 01 reading copy, 03 plain text,
 04 title + subtitle + SEO, IMAGE-PLACEMENT, START-HERE, images/, and reader-kit/ (the free download).
 
@@ -109,3 +109,6 @@ Models default to polite flattery and the same safe '7/10' answers. Run one loca
 
 ## 2027-03-16 · Build a Support Bot That Says "I Don't Know": Answers Only From Your Docs, Cites the Section, and a 40-Question Test It Has to Pass Before Customers See It
 - Files: dashboard/files/substack/2027-03-16-support-bot-that-says-i-dont-know/ · 2,528 words · reader kit 12 tests
+
+## 2027-03-23 · Build an Overnight Research Analyst: Ask a Question at Night, Get a Brief at Breakfast Where Every Claim Is Quoted From the Page It Came From (Claude + Firecrawl, Free Kit)
+- Files: dashboard/files/substack/2027-03-23-overnight-research-analyst/ · 2,254 words · reader kit 12 tests
