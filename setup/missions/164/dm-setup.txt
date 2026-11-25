@@ -1,0 +1,11 @@
+AI dev setup script (macOS). Install Homebrew first from brew.sh, then:
+
+brew install git gh node pnpm ollama
+brew install --cask visual-studio-code cursor
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+git config --global init.defaultBranch main
+gh auth login
+npm install -g @anthropic-ai/claude-code @openai/codex
+
+Then run: claude (log in) and codex (log in). Pull one small model with ollama pull for offline work.

@@ -1,0 +1,9 @@
+$0 stack setup checklist:
+
+1. GitHub: new private repo, push your code, turn on Dependabot.
+2. Supabase: new project, turn on RLS for every table, copy the URL + anon key into .env.
+3. Vercel: import the repo, add the .env values, check the Hobby terms (personal, non-commercial).
+4. Cloudflare: add your domain, point DNS at Vercel.
+5. Stripe: build in test mode, switch to live only when the flow works end to end.
+6. Ollama: use a local model for dev and testing so you don't burn API credit.
+Before launch: re-read each plan's limits.

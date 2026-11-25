@@ -642,3 +642,10 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2026-12-13 | red-pen-ai-landing-page | red-pen review (unique-slide still carousel) | pro | Carousel: I red-penned an AI landing page (5 notes) | CTA: COPY |
 | 2026-12-14 | idea-to-launch-subway-map | subway map (unique-slide still carousel) | beginner to pro | Carousel: idea to launch, the subway map (12 stops) | CTA: QUESTION |
 | 2026-12-15 | week-of-posts-one-morning | long desk panorama (unique-slide still carousel) | pro | Carousel: a week of posts in one morning (desk panorama) | CTA: PUNCHLINE |
+| 2026-12-16 | ai-budget-monsters | bestiary dark cards (unique-slide still carousel) | expert | Carousel: 5 monsters eating your AI budget | CTA: SAVE |
+| 2026-12-17 | context-window-desk | whiteboard panorama (unique-slide still carousel) | beginner | Carousel: what's a context window? The desk version (whiteboard) | CTA: SEND |
+| 2026-12-18 | find-my-developers | iPhone app screens (Find My) (unique-slide still carousel) | humor | Carousel: Find My, but for developers | CTA: PUNCHLINE |
+| 2026-12-19 | zero-dollar-stack-deck | collectible card deck (unique-slide still carousel) | pro | Carousel: ship an app for $0 a month (stack deck) | CTA: STACK |
+| 2026-12-20 | red-pen-ai-cold-email | red-pen review (unique-slide still carousel) | pro | Carousel: I red-penned an AI cold email (5 notes) | CTA: SAVE |
+| 2026-12-21 | learn-python-with-ai-map | subway map (unique-slide still carousel) | beginner | Carousel: learn Python with AI, the map (12 stops) | CTA: QUESTION |
+| 2026-12-22 | new-laptop-ai-setup | long desk panorama (unique-slide still carousel) | beginner to pro | Carousel: new laptop, AI dev setup in 1 hour (desk panorama) | CTA: SETUP |
