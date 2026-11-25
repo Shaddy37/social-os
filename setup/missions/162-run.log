@@ -1,0 +1,20 @@
+MISSION 162 RUN (sc2), 2026-11-25 07:32 UTC
+bundle url found: yes
+zip 15209139 bytes
+unzipped
+apply.cjs
+pieces-rf1.json
+RESTORE found 2 ig-2026-11-26-px-rf-ex-vs-claude ig-2026-11-29-px-rf-builder-ig-vs-real
+FINAL ADDED ig-2026-11-26-px-rf-ex-vs-claude | due 2026-11-26 | tabs instagram,tiktok,pinterest | empty none | missing none
+FINAL ADDED ig-2026-11-29-px-rf-builder-ig-vs-real | due 2026-11-29 | tabs instagram,tiktok,pinterest | empty none | missing none
+RMPX removed 7 | ig-2026-12-02-px-carousel-prompt-5-parts ig-2026-12-03-px-carousel-website-weekend ig-2026-12-04-px-carousel-learn-20-hours ig-2026-12-05-px-carousel-backup-321 ig-2026-12-06-px-carousel-focus-session ig-2026-12-07-px-carousel-sunday-plan ig-2026-12-08-px-carousel-tell-me-about-yourself
+FINAL ADDED ig-2026-12-02-sc-red-pen-claude-md | due 2026-12-02 | tabs instagram,tiktok,pinterest | empty none | missing none
+FINAL ADDED ig-2026-12-03-sc-prompting-deck | due 2026-12-03 | tabs instagram,tiktok,pinterest | empty none | missing none
+FINAL ADDED ig-2026-12-04-sc-what-is-an-ai-agent | due 2026-12-04 | tabs instagram,tiktok,pinterest | empty none | missing none
+FINAL ADDED ig-2026-12-05-sc-apple-health-developers | due 2026-12-05 | tabs instagram,tiktok,pinterest | empty none | missing none
+FINAL ADDED ig-2026-12-06-sc-prompt-injection-bestiary | due 2026-12-06 | tabs instagram,tiktok,pinterest | empty none | missing none
+FINAL ADDED ig-2026-12-07-sc-claude-code-subway-map | due 2026-12-07 | tabs instagram,tiktok,pinterest | empty none | missing none
+FINAL ADDED ig-2026-12-08-sc-vibe-coder-2am-desk | due 2026-12-08 | tabs instagram,tiktok,pinterest | empty none | missing none
+FINAL USED rows 7 | pieces 7 | problems 0
+FINAL by day {"2026-12-02":1,"2026-12-03":1,"2026-12-04":1,"2026-12-05":1,"2026-12-06":1,"2026-12-07":1,"2026-12-08":1}
+COMMITTED
