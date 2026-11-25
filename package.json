@@ -3,7 +3,7 @@
   "version": "0.9.0",
   "private": true,
   "type": "module",
-  "description": "Shadab's Social OS: LinkedIn, X, Instagram (Reels, MP4 Carousels, Singles), Facebook Groups, Substack, and Pantheon Dashboard.",
+  "description": "Shadab's Social OS: LinkedIn, X, Threads, Instagram (Reels, MP4 Carousels, Singles), Facebook Groups, Substack, and Pantheon Dashboard.",
   "scripts": {
     "setup": "npm install && npx playwright install chromium && node scripts/doctor.mjs",
     "doctor": "node scripts/doctor.mjs",
@@ -27,6 +27,8 @@
     "ig:used": "node scripts/ig-used-check.mjs",
     "x:check": "node scripts/x-check.mjs",
     "x:selftest": "node scripts/x-selftest.mjs",
+    "threads:check": "node scripts/threads-check.mjs",
+    "threads:selftest": "node scripts/threads-check.mjs --selftest",
     "board:check": "node scripts/board-check.mjs",
     "blind": "python3 scripts/blind_ab.py",
     "judge": "python3 scripts/blind_judge.py",
