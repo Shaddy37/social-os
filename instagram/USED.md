@@ -656,3 +656,10 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2026-12-27 | red-pen-ai-readme | red-pen review (unique-slide still carousel) | pro | Carousel: I red-penned an AI README (5 notes) | CTA: SAVE |
 | 2026-12-28 | 2027-ai-year-subway-map | subway map (unique-slide still carousel) | beginner to pro | Carousel: your 2027 with AI, one stop a month (subway map) | CTA: QUESTION |
 | 2026-12-29 | 2026-reset-afternoon | long desk panorama (unique-slide still carousel) | beginner to pro | Carousel: the 2026 reset in one afternoon (desk panorama) | CTA: RESET |
+| 2026-12-30 | red-pen-ai-linkedin-post | red-pen review (unique-slide still carousel) | pro | Carousel: I red-penned an AI LinkedIn post (5 tells) | CTA: SAVE |
+| 2026-12-31 | notes-app-honestly | iPhone app screens (Notes) (unique-slide still carousel) | humor | Carousel: my Notes app, honestly (resolutions vs reality) | CTA: PUNCHLINE |
+| 2027-01-01 | 2027-habit-deck | collectible card deck (unique-slide still carousel) | beginner | Carousel: the 2027 habit deck (6 cards for builders) | CTA: QUESTION |
+| 2027-01-02 | production-nightmares | bestiary dark cards (unique-slide still carousel) | expert | Carousel: 5 production nightmares (after launch) | CTA: OPS |
+| 2027-01-03 | how-websites-load | whiteboard panorama (unique-slide still carousel) | beginner | Carousel: what happens when you open a website (whiteboard) | CTA: SAVE |
+| 2027-01-04 | tiny-saas-one-weekend | long desk panorama (unique-slide still carousel) | pro | Carousel: a tiny SaaS in one weekend (desk panorama) | CTA: WEEKEND |
+| 2027-01-05 | first-ai-agent-subway-map | subway map (unique-slide still carousel) | pro | Carousel: your first AI agent, the subway map (12 stops) | CTA: QUESTION |

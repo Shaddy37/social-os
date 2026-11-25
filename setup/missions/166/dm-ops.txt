@@ -1,0 +1,12 @@
+10-point production checklist:
+
+1. Deploy early in the day, never right before you log off.
+2. Index every column you filter or join on. Review slow queries weekly.
+3. Cron jobs get a lock and a timeout alert.
+4. Log levels on. Never log request bodies, tokens or emails.
+5. Backups run daily AND you test a restore monthly.
+6. Uptime monitor on your main URL.
+7. Error tracking with alerts to your phone.
+8. Rate limits on auth and AI endpoints.
+9. A one-command rollback.
+10. A written note: what to do when it's down.

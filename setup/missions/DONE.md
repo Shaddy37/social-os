@@ -217,3 +217,4 @@ sb10 · 2026-11-25 · Substack: #15 inbox zero without a paid tool on the board
 163 · 2026-11-25 · new-format carousels 2026-12-09 to 2026-12-15
 164 · 2026-11-25 · new-format carousels 2026-12-16 to 2026-12-22
 165 · 2026-11-25 · new-format carousels 2026-12-23 to 2026-12-29
+166 · 2026-11-25 · new-format carousels 2026-12-30 to 2027-01-05

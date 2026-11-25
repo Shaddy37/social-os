@@ -1,0 +1,7 @@
+Plan-mode prompt to start a weekend SaaS:
+
+You are my senior engineer. Plan mode only, no code yet.
+Product: [one sentence]. Users: [who]. The ONE feature: [feature].
+Stack: Next.js, Supabase (RLS on), Stripe test mode, Vercel.
+Give me: 1) the database tables, 2) the pages, 3) a step list where each step ends in a working commit, 4) what to test by hand after each step.
+Keep it to what ships by Sunday night. Ask me 3 questions before you plan.
