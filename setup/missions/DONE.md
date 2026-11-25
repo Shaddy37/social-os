@@ -212,3 +212,4 @@ sb08 · 2026-11-24 · Substack: #11 support bot that says I don't know on the bo
 sb09 · 2026-11-25 · Substack: #13 overnight research analyst on the board
 sb10 · 2026-11-25 · Substack: #15 inbox zero without a paid tool on the board
 160 · 2026-11-25 · still carousel format kit + rules, template banned
+161 · 2026-11-25 · old template carousels Nov 25 to Dec 1 replaced with 7 new-format carousels

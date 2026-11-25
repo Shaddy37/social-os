@@ -621,3 +621,10 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2027-01-10 | mp4-ai-on-your-phone | MP4 carousel 5 slides (Shadab style) | knowledge | run AI on phone offline, PocketPal AI, MLC LLM, Google AI Edge Gallery, on-device LLM | CTA: Comment PHONE |
 | 2027-01-11 | mp4-typescript-ai-agents | MP4 carousel 5 slides (Shadab style) | knowledge | TypeScript AI agent framework, Mastra, Vercel AI SDK, VoltAgent, OpenAI Agents SDK, LangGraph.js | CTA: Comment AGENT |
 | 2027-01-12 | mp4-postman-alternatives | MP4 carousel 5 slides (Shadab style) | knowledge | Postman alternative open source, Hoppscotch, Bruno, Insomnia, HTTPie, Yaak, API client | CTA: Comment API |
+| 2026-11-25 | ai-workday-desk | long desk panorama (unique-slide still carousel) | pro | Carousel: my AI workday, hour by hour (long desk panorama) | CTA: SAVE |
+| 2026-11-26 | oss-starter-deck | collectible card deck (unique-slide still carousel) | beginner | Carousel: the open-source starter deck (6 tool cards) | CTA: DECK |
+| 2026-11-27 | how-chatgpt-answers | whiteboard panorama (unique-slide still carousel) | beginner | Carousel: how ChatGPT actually answers you (whiteboard panorama) | CTA: SAVE |
+| 2026-11-28 | vibe-coding-settings | iPhone Settings screens (unique-slide still carousel) | humor | Carousel: my vibe coding settings, honestly (iPhone Settings) | CTA: SEND |
+| 2026-11-29 | agent-bug-bestiary | bug bestiary dark cards (unique-slide still carousel) | expert | Carousel: the agent bug bestiary (6 monsters) | CTA: BUGS |
+| 2026-11-30 | ai-builder-subway-map | subway map (unique-slide still carousel) | beginner to pro | Carousel: the AI builder subway map (12 stops) | CTA: QUESTION |
+| 2026-12-01 | red-pen-ai-pr | red-pen code review (unique-slide still carousel) | pro | Carousel: I red-penned an AI's pull request (5 notes) | CTA: SAVE |

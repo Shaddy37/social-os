@@ -1,0 +1,9 @@
+Counter sheet (paste into CLAUDE.md):
+
+## Rules
+- Never add a dependency without asking. Check it exists on npm first.
+- Tests are read-only. Fix the code, never the test.
+- One task per session. If the chat gets long, stop and summarise.
+- Touch only the files I name. Ask before touching others.
+- No empty catch blocks. Fail loudly.
+- Never say tests pass unless you ran them in this session. Paste the output.

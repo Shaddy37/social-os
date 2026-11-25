@@ -1,0 +1,10 @@
+The open-source starter deck (full list):
+
+1. Open WebUI: github.com/open-webui/open-webui
+2. Excalidraw: github.com/excalidraw/excalidraw
+3. Browser Use: github.com/browser-use/browser-use
+4. Whisper: github.com/openai/whisper
+5. RAGFlow: github.com/infiniflow/ragflow
+6. Unsloth: github.com/unslothai/unsloth
+
+Start with Open WebUI + Ollama if you only try one.
