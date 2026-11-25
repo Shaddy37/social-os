@@ -9213,13 +9213,19 @@
     "pack": "files/packs/reel-69.txt"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook": "2026-11-25T10:58",
+    "tiktok": "2026-11-25T11:01",
+    "pinterest": "2026-11-25T11:05",
+    "instagram": "2026-11-25T11:05",
+    "youtube": "2026-11-25T11:08"
+   },
    "copy": {
     "instagram": [
      {
@@ -9302,7 +9308,8 @@
      "label": "Reply: tags a friend",
      "text": "Haha, they needed this one."
     }
-   ]
+   ],
+   "skipped": {}
   },
   {
    "id": "reel-70",
@@ -11586,9 +11593,11 @@
     "main": "files/2026-11-24/fbg-meme-new-gemini-again.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-25T15:34"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -11607,7 +11616,8 @@
    },
    "alt": "Two-panel pencil meme. Top: Me finally learning the new Gemini model, closing a thick manual at night with a medal. Bottom: Google the next morning, a Gemini-star-head man pushing a cart stacked with new gift boxes through the door.",
    "thumb": "assets/thumbs/fbg-2026-11-24-meme-new-gemini-again.png",
-   "due": "2026-11-25"
+   "due": "2026-11-25",
+   "skipped": {}
   },
   {
    "id": "fbg-2026-11-25-meme-open-source-free",
@@ -18453,9 +18463,11 @@
     "main": "files/2027-01-02/fbg-meme-starred-never-opened.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-25T15:43"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -18474,7 +18486,8 @@
    },
    "alt": "Two-panel pencil meme. Top: me excitedly clicking a star on a cool project. Bottom: two years later the project is an old dusty box in cobwebs on a shelf and I walk past scrolling my phone.",
    "thumb": "assets/thumbs/fbg-2027-01-02-meme-starred-never-opened.png",
-   "due": "2026-11-25"
+   "due": "2026-11-25",
+   "skipped": {}
   },
   {
    "id": "fbg-2027-01-02-meme-new-year-quiz",
@@ -20117,9 +20130,11 @@
     "main": "files/2027-01-11/fbg-meme-imsg-dev-friend.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-25T15:38"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -20138,7 +20153,8 @@
    },
    "alt": "Text message chat with Old Friend. Friend: hey, you do AI stuff right? Me: kind of. Friend: I have an app idea, it's like Uber but for everything. Me: ... Friend: we split it 50/50. You build it, I have the idea.",
    "thumb": "assets/thumbs/fbg-2027-01-11-meme-imsg-dev-friend.png",
-   "due": "2026-11-25"
+   "due": "2026-11-25",
+   "skipped": {}
   },
   {
    "id": "fbg-2027-01-11-meme-chatgpt-dinner",
@@ -21674,7 +21690,7 @@
    "thumb": "assets/thumbs/reel-98.jpg",
    "duration": 15,
    "style": "Code List",
-   "due": "2026-11-25",
+   "due": "2026-11-27",
    "pack": [
     {
      "label": "How to run this pack",
@@ -21704,7 +21720,12 @@
      "label": "Reply: \"make more like this\"",
      "text": "On it. What should I break down next?"
     }
-   ]
+   ],
+   "moved": {
+    "from": "2026-11-25",
+    "at": "2026-11-25T10:14"
+   },
+   "planned": "2026-11-25T10:14"
   },
   {
    "id": "reel-92",
@@ -21770,7 +21791,7 @@
    "thumb": "assets/thumbs/reel-92.jpg",
    "duration": 42,
    "style": "Kinetic List",
-   "due": "2026-11-25",
+   "due": "2026-11-28",
    "pack": [
     {
      "label": "How to run this pack",
@@ -21800,7 +21821,12 @@
      "label": "Reply: \"make more like this\"",
      "text": "On it. What should I break down next?"
     }
-   ]
+   ],
+   "moved": {
+    "from": "2026-11-25",
+    "at": "2026-11-25T10:14"
+   },
+   "planned": "2026-11-25T10:14"
   },
   {
    "id": "reel-93",
@@ -29020,11 +29046,15 @@
    "thumb": "assets/thumbs/ig-2026-11-25-px-rf-vitamin-c.jpg",
    "alt": "White graphic titled I need more Vitamin C. Four items: the Claude pixel mascot labeled Claude, an MRR card labeled Customers, a coffee mug labeled Coffee, and a buy more usage card labeled Credits.",
    "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook": "2026-11-25T15:48",
+    "instagram": "2026-11-25T15:49",
+    "pinterest": "2026-11-25T15:50"
+   },
    "copy": {
     "instagram": [
      {
@@ -29052,7 +29082,8 @@
       "text": "https://shadabdoai.substack.com"
      }
     ]
-   }
+   },
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-27-px-rf-social-circle",
@@ -30800,10 +30831,12 @@
    "thumb": "assets/thumbs/x-2026-11-25-xv-weekend-mvp.jpg",
    "alt": "Infographic on a white background titled \"Ship a SaaS MVP in one weekend.\", subtitle: solo, with coding agents, without the 3-month detour. A bignum layout in violet, magenta, and orange with a footer linking to shadabdoai.substack.com.",
    "status": {
-    "x": "ready",
+    "x": "posted",
     "facebook": "ready"
    },
-   "posted": {},
+   "posted": {
+    "x": "2026-11-25T15:46"
+   },
    "copy": {
     "x": [
      {
@@ -30825,7 +30858,8 @@
       "text": "The full weekend build checklist (free): https://shadabdoai.substack.com"
      }
     ]
-   }
+   },
+   "skipped": {}
   },
   {
    "id": "x-2026-11-26-xv-security-mistakes",
