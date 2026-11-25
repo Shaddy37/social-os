@@ -1,0 +1,46 @@
+from st import *
+SG='#F2F2F7'; N=7; P=[]
+def tog(on): return f'<span style="width:102px;height:62px;border-radius:31px;background:{"#34C759" if on else "#E5E5EA"};position:relative;flex:none;display:inline-block"><span style="position:absolute;top:4px;{"right:4px" if on else "left:4px"};width:54px;height:54px;border-radius:50%;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.2)"></span></span>'
+def sq(c,inner=''): return f'<span style="width:60px;height:60px;border-radius:15px;background:{c};display:inline-flex;align-items:center;justify-content:center;flex:none;color:#fff;font:900 30px Inter">{inner}</span>'
+def row(icon,label,right,last=False,sub=None):
+    return f'<div style="display:flex;align-items:center;gap:26px;padding:0 0 0 26px"><span>{icon}</span><div style="flex:1;display:flex;align-items:center;min-height:112px;padding-right:30px;{"" if last else "border-bottom:1.5px solid #E5E5EA"}"><div style="flex:1"><div style="font:500 38px Inter">{label}</div>{f"<div style=\'font:500 26px Inter;color:#8E8E93;margin-top:4px\'>{sub}</div>" if sub else ""}</div>{right}</div></div>'
+def grp(rows,top,head=None,foot_=None):
+    h=f'<div style="font:500 26px Inter;color:#6D6D72;letter-spacing:.5px;margin:0 0 12px 30px">{head}</div>' if head else ''
+    f=f'<div style="font:500 26px/1.35 Inter;color:#6D6D72;margin:14px 30px 0">{foot_}</div>' if foot_ else ''
+    return f'<div class="a" style="left:40px;right:40px;top:{top}px">{h}<div style="background:#fff;border-radius:26px;overflow:hidden">{"".join(rows)}</div>{f}</div>'
+def status(): return f'<div class="a" style="left:70px;right:70px;top:34px;display:flex;justify-content:space-between;font:700 32px Inter"><span>9:41</span><span style="display:flex;gap:12px;align-items:center"><span style="width:44px;height:22px;border:3px solid {INK};border-radius:7px;position:relative"><span style="position:absolute;left:2px;top:2px;bottom:2px;width:10px;background:#FF3B30;border-radius:3px"></span></span></span></div>'
+def nav(back,title,big=True): return f'<div class="a" style="left:44px;top:100px;font:500 36px Inter;color:#007AFF">‹ {back}</div><div class="a" style="left:56px;top:160px;font:800 84px Inter;letter-spacing:-2px">{title}</div>' if big else ''
+def cap(t,top=1130): return f'<div class="a" style="left:64px;right:64px;top:{top}px;font:900 50px/1.08 Inter;letter-spacing:-2px">{t}</div>'
+chev='<span style="font:500 40px Inter;color:#C7C7CC">›</span>'
+val=lambda v: f'<span style="font:500 36px Inter;color:#8E8E93;margin-right:14px">{v}</span>{chev}'
+# 1 cover
+P.append(page(status()+f'''<div class="a" style="left:56px;top:110px;font:800 84px Inter;letter-spacing:-2px">Settings</div>
+<div class="a" style="left:40px;right:40px;top:240px;background:#E3E3E8;border-radius:22px;padding:20px 26px;font:500 36px Inter;color:#8E8E93">⌕ Search</div>'''+
+grp([row(sq('#5856D6','V'),'Vibe Coding',chev),row(sq('#FF9500','A'),'Agent',val('YOLO')),row(sq('#FF3B30','!'),'Notifications',val('214')),row(sq('#8E8E93','S'),'Storage',val('Full'),True)],360)+
+f'''<div class="a" style="left:64px;right:64px;top:880px"><div style="font:900 104px/0.92 Inter;letter-spacing:-5px">My vibe coding<br>settings. {gw("Honestly.")}</div></div>'''+foot(1,N),SG))
+# 2 agent page
+P.append(page(status()+nav('Settings','Agent')+grp([row(sq('#34C759','✓'),'Accept all changes',tog(True)),row(sq('#FF9500','≡'),'Read the diff',tog(False)),row(sq('#FF3B30','⌫'),'Ask before deleting',tog(False)),row(sq('#007AFF','⎇'),'Commit first',tog(False),True)],300,'PERMISSIONS','Changes apply instantly. So do the consequences.')+cap(f'This is why my<br>database is {gw("gone.")}',1000)+foot(2,N),SG))
+# 3 screen time
+bars=[22,40,30,64,52,88,76]
+bb=''.join(f'<div style="display:flex;flex-direction:column;align-items:center;gap:10px"><div style="width:84px;height:{h*3}px;border-radius:12px;background:{"#5856D6" if i!=5 else "#FF3B30"}"></div><span style="font:600 24px Inter;color:#8E8E93">{d}</span></div>' for i,(h,d) in enumerate(zip(bars,'MTWTFSS')))
+P.append(page(status()+nav('Settings','Screen Time')+f'''<div class="a" style="left:40px;right:40px;top:290px;background:#fff;border-radius:26px;padding:34px 34px 26px"><div style="font:500 28px Inter;color:#8E8E93">Daily average</div><div style="font:800 76px Inter;letter-spacing:-2px">6h 12m</div><div style="display:flex;justify-content:space-between;align-items:flex-end;height:300px;margin-top:20px">{bb}</div></div>'''+
+grp([row(sq('#5856D6','"'),'Typing “fix it”',val('2h 40m')),row(sq('#FF9500','↻'),'Waiting for the agent',val('2h 05m')),row(sq('#34C759','✎'),'Writing code myself',val('4m'),True)],830,'MOST USED')+foot(3,N),SG))
+# 4 notifications
+def notif(app,icon,t,body,ago,y,s=1):
+    return f'<div class="a" style="left:{60+ (1-s)*200}px;right:{60+(1-s)*200}px;top:{y}px;background:rgba(255,255,255,.92);border-radius:34px;padding:28px 32px;box-shadow:0 20px 40px rgba(0,0,0,.18);transform:scale({s});transform-origin:50% 0"><div style="display:flex;align-items:center;gap:16px"><span style="width:54px;height:54px;border-radius:14px;background:#fff;display:inline-flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1.5px #E5E5EA">{icon}</span><span style="font:600 28px Inter;color:#6D6D72;flex:1">{app.upper()}</span><span style="font:500 26px Inter;color:#8E8E93">{ago}</span></div><div style="font:800 36px Inter;margin-top:14px">{t}</div><div style="font:500 32px/1.3 Inter;margin-top:4px">{body}</div></div>'
+P.append(page(f'<div class="a" style="inset:0;background:linear-gradient(160deg,#C4B5FD,#F9A8D4 55%,#FDBA74)"></div>'+status()+f'<div class="a" style="left:0;right:0;top:110px;text-align:center;font:300 190px/1 Inter;color:#fff">9:41</div><div class="a" style="left:0;right:0;top:300px;text-align:center;font:600 36px Inter;color:#fff">Tuesday, 2 AM energy</div>'+
+notif('Claude',ico('claude',36),'You’re absolutely right!','I’ll fix that right away.','now',440)+notif('Claude',ico('claude',36),'You’re absolutely right!','Fixed. I also rewrote the auth.','1m',650)+notif('GitHub',ico('github',36),'CI failed','47 checks failed on main','2m',860)+notif('Claude',ico('claude',36),'You’re absolutely right!','+213 more like this','3m',1070,.92)+foot(4,N,dark=True),'#F9A8D4'))
+# 5 storage
+segs=[('node_modules',58,'#FF3B30'),('“final_v2_real” branches',17,'#FF9500'),('.env backups',9,'#5856D6'),('Actual code',2,'#34C759'),('Free',14,'#E5E5EA')]
+bar=''.join(f'<span style="display:inline-block;height:44px;width:{p}%;background:{c}"></span>' for _,p,c in segs)
+P.append(page(status()+nav('Settings','Storage')+f'''<div class="a" style="left:40px;right:40px;top:290px;background:#fff;border-radius:26px;padding:34px"><div style="display:flex;justify-content:space-between;font:600 34px Inter"><span>My Laptop</span><span style="color:#8E8E93">498 GB of 512 GB</span></div><div style="margin-top:26px;border-radius:12px;overflow:hidden;display:flex">{bar}</div>
+<div style="margin-top:26px;display:flex;flex-wrap:wrap;gap:14px 30px">{"".join(f'<span style="display:flex;align-items:center;gap:10px;font:500 26px Inter;color:#6D6D72"><span style="width:20px;height:20px;border-radius:50%;background:{c}"></span>{n}</span>' for n,_,c in segs)}</div></div>'''+
+grp([row(sq('#FF3B30','■'),'node_modules',val('290 GB'),sub='Across 41 abandoned side projects'),row(sq('#34C759','</>'),'Actual code',val('9 GB'),True)],720,'RECOMMENDATIONS')+foot(5,N),SG))
+# 6 software update
+P.append(page(status()+nav('General','Software Update')+f'''<div class="a" style="left:40px;right:40px;top:300px;background:#fff;border-radius:26px;padding:40px"><div style="display:flex;align-items:center;gap:26px"><span style="width:120px;height:120px;border-radius:28px;background:{GR};display:inline-flex;align-items:center;justify-content:center;font:900 52px Inter;color:#fff">2.0</span><div><div style="font:800 44px Inter">MyApp 2.0</div><div style="font:500 30px Inter;color:#8E8E93">Rewritten by your agent overnight</div><div style="font:500 30px Inter;color:#8E8E93">1,248 files changed</div></div></div>
+<div style="font:500 32px/1.45 Inter;margin-top:30px;color:#3A3A3C">This update includes:<br>• A new framework you didn’t pick<br>• Tests, rewritten to pass<br>• Your bug, still there</div>
+<div style="margin-top:34px;text-align:center;font:600 38px Inter;color:#fff;background:#007AFF;border-radius:20px;padding:26px">Install Now</div><div style="margin-top:22px;text-align:center;font:600 36px Inter;color:#007AFF">Remind Me Tomorrow</div></div>'''+cap(f'Always pick {gw("tomorrow.")}',1130)+foot(6,N),SG))
+# 7 the fix
+P.append(page(status()+nav('Settings','What I use now')+grp([row(sq('#34C759','✓'),'Plan before code',tog(True)),row(sq('#FF9500','≡'),'Read every diff',tog(True)),row(sq('#007AFF','⎇'),'Commit before each prompt',tog(True)),row(sq('#FF3B30','⌫'),'Ask before deleting',tog(True),True)],300,'THE SAFE PRESET')+
+f'''<div class="a" style="left:40px;right:40px;top:900px;border-radius:28px;border:3px solid {INK};background:#fff;padding:26px 34px;box-shadow:0 10px 0 {INK}"><div style="font:700 26px Inter;color:{G1}">Want the exact config for Claude Code?</div><div style="font:900 64px/1 Inter;letter-spacing:-2.5px;margin-top:6px">Comment {gw("SAFE")}</div></div>'''+foot(7,N,swipe=False),SG))
+save('set',P)

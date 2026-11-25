@@ -1,0 +1,51 @@
+from st import *
+def crumb(path):
+    return f'<div class="a" style="left:64px;top:54px;right:64px;display:flex;align-items:center;gap:14px;font:600 24px Inter;color:{G2}"><span style="display:inline-flex;width:34px;height:34px;border-radius:8px;background:#F4F4F7;align-items:center;justify-content:center;font:800 18px Inter;color:{INK}">S</span>{" <span style=color:#D4D4DA>/</span> ".join(path)}<span style="margin-left:auto;font:600 20px Inter;color:{G2}">Edited Nov 25</span></div><div class="a" style="left:0;right:0;top:112px;height:1.5px;background:{LN}"></div>'
+def code(lines,file=None,w=952,top=None,fs=27):
+    hd=f'<div style="display:flex;align-items:center;gap:10px;padding:16px 24px;border-bottom:1px solid #22222B;font:600 20px JBM;color:#8A8A99"><span style="width:12px;height:12px;border-radius:50%;background:#3A3A46"></span><span style="width:12px;height:12px;border-radius:50%;background:#3A3A46"></span><span style="width:12px;height:12px;border-radius:50%;background:#3A3A46"></span><span style="margin-left:10px">{e(file)}</span></div>' if file else ''
+    body=''.join(f'<div style="white-space:pre">{l}</div>' for l in lines)
+    return f'<div style="width:{w}px;background:#0F0F14;border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(15,15,30,.18)">{hd}<div style="padding:24px 28px;font:500 {fs}px/1.55 JBM;color:#E6E6EE">{body}</div></div>'
+C1='#7DD3FC';C2='#A3A3AD';C3='#F0ABFC';C4='#FDBA74';C5='#86EFAC'
+def sp(t,c): return f'<span style="color:{c}">{e(t)}</span>'
+def callout(t,w=952,tag='Note'):
+    return f'<div style="width:{w}px;display:flex;gap:18px;background:#F6F5FA;border-radius:20px;padding:24px 28px;font:500 28px/1.4 Inter;color:#3A3A44"><span style="flex:none;width:6px;border-radius:3px;background:{GR}"></span><div><b style="font-weight:800;color:{INK}">{tag}:</b> {t}</div></div>'
+def check(t,done=False,strike=True):
+    box=f'<span style="flex:none;width:36px;height:36px;border-radius:9px;{"background:"+INK if done else "border:3px solid #CFCFD8"};display:inline-flex;align-items:center;justify-content:center;color:#fff;font:900 22px Inter">{"✓" if done else ""}</span>'
+    return f'<div style="display:flex;gap:18px;align-items:center;font:600 30px/1.3 Inter;color:{"#9A9AA4" if done and strike else INK};{"text-decoration:line-through;text-decoration-color:#C9C9D2" if done and strike else ""}">{box}{t}</div>'
+def sec(num,title,lead):
+    return f'<div class="a" style="left:64px;top:160px;right:64px"><div style="font:800 24px JBM;color:{G2};letter-spacing:2px">{num}</div><div style="font:900 74px/1.02 Inter;letter-spacing:-3px;margin-top:14px">{title}</div><div style="font:500 32px/1.4 Inter;color:{G1};margin-top:22px;max-width:930px">{lead}</div></div>'
+def kc(t,w=None): return f'<span style="display:inline-flex;align-items:center;justify-content:center;min-width:{w or 90}px;height:84px;padding:0 26px;border-radius:18px;background:#fff;border:2.5px solid #DADAE2;box-shadow:0 6px 0 #DADAE2;font:800 32px Inter">{t}</span>'
+N=8; P=[]; pth=['Shadab’s notes','Setup','Claude Code']
+toc=''.join(f'<div style="display:flex;gap:22px;align-items:baseline;padding:20px 0;border-bottom:1.5px solid {LN};font:700 34px Inter"><span class="m" style="font:700 24px JBM;color:{G2};width:44px">0{i+1}</span>{t}<span style="margin-left:auto;font:600 22px Inter;color:{G2}">{m}</span></div>' for i,(t,m) in enumerate([('Start every repo with /init','30 sec'),('Keep CLAUDE.md short','5 min'),('Plan before it types','habit'),('Save prompts as commands','2 min'),('A hook that runs lint','3 min'),('Clear context between tasks','habit')]))
+P.append(page(crumb(pth)+f'''<div class="a" style="left:64px;top:170px;right:64px">
+<div style="display:flex;align-items:center;gap:18px">{tile("claude",92)}<span style="font:700 26px Inter;color:{G1}">Page · 6 sections · 4 min read</span></div>
+<div style="font:900 112px/0.98 Inter;letter-spacing:-5px;margin-top:34px">My Claude Code<br>setup. {gw("Copy it.")}</div>
+<div style="margin-top:48px">{toc}</div></div>
+<div class="a" style="left:64px;top:1150px">{callout("Everything here works on the normal Pro plan. Nothing extra to buy.",952,"Cost")}</div>'''+foot(1,N)))
+P.append(page(crumb(pth+['01'])+sec('01','Start every repo<br>with /init','It reads your project and writes a CLAUDE.md file. Claude loads that file at the start of every session.')+f'''
+<div class="a" style="left:64px;top:600px">{code([sp("$ ",C2)+"claude",sp("> ",C3)+"/init","",sp("  Reading 214 files…",C2),sp("  ✓ ",C5)+"Created "+sp("CLAUDE.md",C4)],"terminal")}</div>
+<div class="a" style="left:64px;top:1010px;display:flex;flex-direction:column;gap:22px">{check("Run it once per repo")}{check("Then edit the file by hand. Delete anything generic.")}</div>'''+foot(2,N)))
+P.append(page(crumb(pth+['02'])+sec('02','Keep CLAUDE.md short','Only the rules it can’t guess from your code. It is a cheat sheet, not a README.')+f'''
+<div class="a" style="left:64px;top:560px">{code([sp("# Stack",C3),"TanStack Start, React 19, Tailwind v4","",sp("# Commands",C3),"npm run dev    "+sp("# local",C2),"npm run test   "+sp("# before every commit",C2),"",sp("# Rules",C3),"- Never edit src/lib/data.ts by hand","- Ask before adding a dependency","- Small PRs. One feature each."],"CLAUDE.md",fs=26)}</div>
+<div class="a" style="left:64px;top:1160px">{callout("Every line here costs context on every message. Keep it under one screen.",952,"Why")}</div>'''+foot(3,N)))
+P.append(page(crumb(pth+['03'])+sec('03','Plan before it types','Press Shift+Tab to cycle modes until you see plan mode. It reads and proposes. No file changes until you say go.')+f'''
+<div class="a" style="left:64px;top:610px;display:flex;align-items:center;gap:22px">{kc("Shift",170)}<span style="font:800 44px Inter;color:{G2}">+</span>{kc("Tab",150)}<span style="font:800 44px Inter;color:{G2};margin-left:14px">→</span><span style="font:800 34px Inter">cycles the mode</span></div>
+<div class="a" style="left:64px;top:780px;width:952px;display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;align-items:center;gap:18px;padding:22px 28px;border-radius:20px;border:2px solid {LN};font:700 30px Inter;color:{G2}"><span class="m" style="font-size:24px">1</span>normal: asks before each edit</div>
+<div style="display:flex;align-items:center;gap:18px;padding:22px 28px;border-radius:20px;border:2px solid {LN};font:700 30px Inter;color:{G2}"><span class="m" style="font-size:24px">2</span>auto-accept edits</div>
+<div style="display:flex;align-items:center;gap:18px;padding:22px 28px;border-radius:20px;background:{INK};color:#fff;font:800 32px Inter;box-shadow:0 18px 40px rgba(15,15,30,.2)"><span class="m" style="font-size:24px;color:#9A9AA4">3</span>plan mode<span style="margin-left:auto;font:700 22px Inter;padding:8px 16px;border-radius:999px;background:#fff;color:{INK}">use this first</span></div></div>'''+foot(4,N)))
+P.append(page(crumb(pth+['04'])+sec('04','Save prompts as<br>slash commands','Any markdown file in .claude/commands becomes a command. Type it once, reuse it forever.')+f'''
+<div class="a" style="left:64px;top:600px">{code(["Review the staged diff.","List real bugs first, style second.","Max 10 points. Do not rewrite code."],".claude/commands/review.md")}</div>
+<div class="a" style="left:64px;top:900px">{code([sp("> ",C3)+sp("/review",C4),sp("  Reading staged changes…",C2),sp("  1. ",C2)+"Missing await in saveDraft()"],"terminal")}</div>'''+foot(5,N)))
+P.append(page(crumb(pth+['05'])+sec('05','A hook that runs lint','Hooks run your own command after Claude edits a file. It can’t “forget” to check.')+f'''
+<div class="a" style="left:64px;top:560px">{code(["{",'  '+sp('"hooks"',C1)+": {",'    '+sp('"PostToolUse"',C1)+": [{",'      '+sp('"matcher"',C1)+": "+sp('"Edit|Write"',C4)+",",'      '+sp('"hooks"',C1)+": [{",'        '+sp('"type"',C1)+": "+sp('"command"',C4)+",",'        '+sp('"command"',C1)+": "+sp('"npm run lint"',C4),"      }]","    }]","  }","}"],".claude/settings.json",fs=26)}</div>
+<div class="a" style="left:64px;top:1150px">{callout("Swap npm run lint for your test command. If it fails, Claude sees the error and fixes it.",952,"Tip")}</div>'''+foot(6,N)))
+two=lambda cmd,t,b: f'<div style="flex:1;border-radius:26px;border:2px solid {LN};padding:34px;background:#fff;box-shadow:0 12px 30px rgba(15,15,30,.06)"><div class="m" style="display:inline-block;font:800 40px JBM;padding:10px 20px;border-radius:14px;background:#0F0F14;color:#fff">{cmd}</div><div style="font:900 40px/1.1 Inter;letter-spacing:-1px;margin-top:30px">{t}</div><div style="font:500 28px/1.4 Inter;color:{G1};margin-top:16px">{b}</div></div>'
+P.append(page(crumb(pth+['06'])+sec('06','Clear context<br>between tasks','Old chat history makes answers worse and burns your limit faster.')+f'''
+<div class="a" style="left:64px;right:64px;top:620px;display:flex;gap:26px">{two("/clear","New task","Wipes the chat. CLAUDE.md still loads, so nothing important is lost.")}{two("/compact","Same task, long chat","Squashes the history into a short summary and keeps going.")}</div>
+<div class="a" style="left:64px;top:1030px;display:flex;flex-direction:column;gap:22px">{check("Finished a feature? /clear")}{check("Halfway and it starts forgetting? /compact")}</div>'''+foot(7,N)))
+P.append(page(crumb(pth+['End'])+f'''<div class="a" style="left:64px;top:190px;right:64px"><div style="font:900 100px/1 Inter;letter-spacing:-4.5px">Want the<br>exact files?</div><div style="font:500 34px/1.4 Inter;color:{G1};margin-top:26px">Comment the word below and I’ll DM you:</div>
+<div style="margin-top:40px;display:flex;flex-direction:column;gap:24px">{check("My CLAUDE.md template",True,False)}{check("5 slash commands I use daily",True,False)}{check("The lint hook, ready to paste",True,False)}</div></div>
+<div class="a" style="left:64px;right:64px;top:930px;border-radius:28px;border:2.5px solid {INK};padding:30px 34px;display:flex;align-items:center;gap:22px;box-shadow:0 10px 0 {INK}">
+<span style="width:64px;height:64px;border-radius:50%;background:#F0F0F4;flex:none"></span><span style="font:600 34px Inter;color:{G2}">Add a comment…</span><span style="font:900 56px Inter;letter-spacing:-1px;margin-left:8px">{gw("SETUP")}</span><span style="margin-left:auto;font:800 30px Inter;color:#3B82F6">Post</span></div>'''+foot(8,N,swipe=False)))
+save('doc',P)
