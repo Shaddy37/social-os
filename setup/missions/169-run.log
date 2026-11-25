@@ -1,0 +1,23 @@
+MISSION 169 RUN (fix169), 2026-11-25 17:32 UTC
+bundle url found: yes
+unzipped
+--- link test BEFORE the fix
+LINKTEST carousels 110 | links 1158 | failing 162
+LINKTEST by kind {"slides":{"ok":0,"bad":110},"pin":{"ok":1,"bad":0},"slide":{"ok":670,"bad":0},"thumb":{"ok":110,"bad":0},"main":{"ok":109,"bad":0},"mp4":{"ok":0,"bad":52},"linkedin_pdf":{"ok":106,"bad":0}}
+LINKTEST FAIL 404 slides 2026-11-12-ig-carousel-certs files/2026-11-12/carousel/
+LINKTEST FAIL 404 slides ig-2026-11-17-carousel-ship-solo-2 files/2026-11-17/carousel-ship-solo-2/
+LINKTEST FAIL 404 slides ig-2026-11-18-carousel-claude-md files/2026-11-18/carousel-claude-md/
+LINKTEST FAIL 404 slides ig-2026-11-19-carousel-pick-a-model files/2026-11-19/carousel-pick-a-model/
+LINKTEST FAIL 404 slides ig-2026-11-20-carousel-30-things files/2026-11-20/carousel-30-things/
+LINKTEST FAIL 404 mp4 ig-2026-11-20-carousel-30-things files/2026-11-20/carousel-30-things/mp4/
+LINKTEST FAIL 404 slides ig-2026-11-21-carousel-20-mcps files/2026-11-21/carousel-20-mcps/
+LINKTEST FAIL 404 mp4 ig-2026-11-21-carousel-20-mcps files/2026-11-21/carousel-20-mcps/mp4/
+LINKTEST FAIL 404 slides ig-2026-11-23-carousel-20-free-launch-tools files/2026-11-23/carousel-20-free-launch-tools/
+LINKTEST FAIL 404 mp4 ig-2026-11-23-carousel-20-free-launch-tools files/2026-11-23/carousel-20-free-launch-tools/mp4/
+PATCH applied
+--- link test AFTER the fix
+LINKTEST carousels 110 | links 1158 | failing 0
+LINKTEST by kind {"slides":{"ok":110,"bad":0},"pin":{"ok":1,"bad":0},"slide":{"ok":670,"bad":0},"thumb":{"ok":110,"bad":0},"main":{"ok":109,"bad":0},"mp4":{"ok":52,"bad":0},"linkedin_pdf":{"ok":106,"bad":0}}
+LINKTEST today files {"main":"files/2026-11-25/sc-ai-workday-desk/s01.png","slides":"files/2026-11-25/sc-ai-workday-desk/","linkedin_pdf":"files/2026-11-25/sc-ai-workday-desk/ai-workday-desk-linkedin.pdf"}
+LINKTEST zip 200 application/zip 2811776 bytes, PK= PK
+COMMITTED
