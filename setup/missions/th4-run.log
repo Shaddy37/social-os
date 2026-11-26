@@ -1,0 +1,16 @@
+MISSION th4 RUN (threads-th4), 2026-11-26 05:51 UTC
+bundle url found: yes
+unzipped
+--- gates
+THREADS SELFTEST: 19/19 pass
+THREADS CHECK: 29 file(s), 29 pass, 0 fail (0 fails, 0 warnings)
+--- tools
+npm ok
+chromium ok
+--- real repo screenshots
+shots: 28 ok, 0 failed
+--- board
+repo posts on the board: 28/28 (missing image: 0)
+BOARD CHECK: 1174 pieces, 8 routing types
+BOARD CHECK: PASS (0 warn)
+COMMITTED
