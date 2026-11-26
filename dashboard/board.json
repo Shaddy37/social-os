@@ -9428,13 +9428,18 @@
     "pack": "files/packs/reel-71.txt"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-26T10:29",
+    "facebook": "2026-11-26T10:30",
+    "tiktok": "2026-11-26T10:35",
+    "youtube": "2026-11-26T10:38"
+   },
    "copy": {
     "instagram": [
      {
@@ -9517,7 +9522,8 @@
      "label": "Reply: tags a friend",
      "text": "Haha, they needed this one."
     }
-   ]
+   ],
+   "skipped": {}
   },
   {
    "id": "reel-72",
@@ -9828,7 +9834,7 @@
    "type": "carousel",
    "title": "Carousel (MP4 + still): 20 free tools to launch your app",
    "made": "2026-11-22",
-   "due": "2026-11-23",
+   "due": "2026-11-26",
    "note": "MP4 carousel (stack). Month batch. Slides 7 (MP4 + still + LinkedIn PDF)",
    "format": "MP4 carousel (stack)",
    "style": "MP4 carousel (stack)",
@@ -9900,7 +9906,13 @@
     "word": "STACK",
     "gives": "All 20 tools with links, The 3 I'd set up first, The order to connect them",
     "file": "instagram/carousels/2026-11-23-20-free-launch-tools/STACK.txt"
-   }
+   },
+   "skipped": {},
+   "moved": {
+    "from": "2026-11-23",
+    "at": "2026-11-25T22:55"
+   },
+   "planned": "2026-11-25T22:55"
   },
   {
    "id": "ig-2026-11-23-small-change",
@@ -12676,7 +12688,7 @@
     "main": "files/2026-12-03/fbg-meme-deepseek-drop.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "skipped"
    },
    "posted": {},
    "copy": {
@@ -12697,7 +12709,10 @@
    },
    "alt": "Two-panel pencil meme. Top: DeepSeek dropping a new model for free, a friendly blue whale dropping a gift box to happy people. Bottom: Every AI lab, a boardroom in panic with executives screaming and the whale smiling on the screen.",
    "thumb": "assets/thumbs/fbg-2026-12-03-meme-deepseek-drop.png",
-   "due": "2026-11-25"
+   "due": "2026-11-25",
+   "skipped": {
+    "facebook_group": "2026-11-25T22:11"
+   }
   },
   {
    "id": "fbg-2026-12-04-vsfact-dev-trust-gap",
@@ -15908,8 +15923,8 @@
     "main": "files/2026-12-20/fbg-meme-coding-wrapped.png"
    },
    "status": {
-    "facebook_group": "ready",
-    "x": "ready"
+    "facebook_group": "skipped",
+    "x": "skipped"
    },
    "posted": {},
    "copy": {
@@ -15944,7 +15959,11 @@
    },
    "alt": "Year in review card with a purple to orange gradient. Your 2026 coding wrapped. Top collaborator: Claude. Most used phrase: try again. Minutes waiting for AI to think: 14,302. Bugs fixed: 212. Bugs created: 213.",
    "thumb": "assets/thumbs/fbg-2026-12-20-meme-coding-wrapped.png",
-   "due": "2026-11-25"
+   "due": "2026-11-25",
+   "skipped": {
+    "facebook_group": "2026-11-25T22:11",
+    "x": "2026-11-25T22:11"
+   }
   },
   {
    "id": "fbg-2026-12-20-meme-kid-drawing-job",
@@ -19176,9 +19195,11 @@
     "main": "files/2027-01-06/fbg-meme-claude-stranger.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-26T09:52"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -19197,7 +19218,13 @@
    },
    "alt": "Two-panel pencil meme. Top: me and a Claude-logo-head person high-fiving after a long day of work. Bottom: the next morning the Claude-head shakes my hand politely like a stranger while I look heartbroken.",
    "thumb": "assets/thumbs/fbg-2027-01-06-meme-claude-stranger.png",
-   "due": "2027-01-10"
+   "due": "2026-11-26",
+   "skipped": {},
+   "moved": {
+    "from": "2027-01-10",
+    "at": "2026-11-26T09:52"
+   },
+   "planned": "2026-11-26T09:52"
   },
   {
    "id": "fbg-2027-01-06-meme-ai-model-tier",
@@ -30832,7 +30859,7 @@
    "alt": "Infographic on a white background titled \"Ship a SaaS MVP in one weekend.\", subtitle: solo, with coding agents, without the 3-month detour. A bignum layout in violet, magenta, and orange with a footer linking to shadabdoai.substack.com.",
    "status": {
     "x": "posted",
-    "facebook": "ready"
+    "facebook": "skipped"
    },
    "posted": {
     "x": "2026-11-25T15:46"
@@ -30859,7 +30886,9 @@
      }
     ]
    },
-   "skipped": {}
+   "skipped": {
+    "facebook": "2026-11-25T22:11"
+   }
   },
   {
    "id": "x-2026-11-26-xv-security-mistakes",
@@ -46493,11 +46522,15 @@
    "thumb": "assets/thumbs/ig-2026-11-25-sc-ai-workday-desk.jpg",
    "alt": "Seven slides that join into one long white desk. Coffee at 7:30, a laptop with Claude Code in plan mode at 9:00, three agent terminal cards at 10:30, a salad and a GitHub notification at lunch, a pull request with green checks at 3 PM, a deploy card marked Live, and a closed laptop at 6 PM with a save prompt.",
    "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "tiktok": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-25T22:47",
+    "tiktok": "2026-11-25T22:47",
+    "pinterest": "2026-11-25T22:47"
+   },
    "copy": {
     "instagram": [
      {
@@ -46525,7 +46558,8 @@
       "text": "https://shadabdoai.substack.com"
      }
     ]
-   }
+   },
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-26-sc-oss-starter-deck",
