@@ -1,0 +1,10 @@
+MISSION th6 RUN, 2026-11-26 11:28 UTC
+PATCH2 OK
+syntax ok
+THREADS: 119 fixed, 0 missing captions, 0 broken image links
+main file: 200 image/png 599966 bytes
+captions zip: 200 application/zip 872 bytes
+BOARD CHECK: 1174 pieces, 8 routing types
+  WARN  119 missing local asset file(s) (excluding untracked vault MP4s)
+BOARD CHECK: PASS (1 warn)
+COMMITTED
