@@ -163,6 +163,7 @@ const server = http.createServer((req, res) => {
   if (req.method === 'GET' && url === '/api/board') return safeRead(res, BOARD, 'application/json');
   if (req.method === 'GET' && url === '/api/stats') return send(res, 200, JSON.stringify(stats()));
   if (req.method === 'GET' && url === '/api/statues') return send(res, 200, JSON.stringify(statues()));
+  if (url === '/api/rev') return send(res, 200, JSON.stringify({ rev: 'files-zip-2' }));
   if (req.method === 'GET' && (url.startsWith('/assets/') || url.startsWith('/files/'))) return serveFile(res, url.slice(1), (req.url || '').split('?')[1] || '');
 
   if (req.method === 'POST' && url === '/api/board') {

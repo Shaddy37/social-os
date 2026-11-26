@@ -38,6 +38,8 @@ const arch = (key, plaque, cls = '') => `<div class="statue ${cls}"><div class="
 const load = async () => {
   const [b, s, st] = await Promise.all([fetch('/api/board').then(r => r.json()), fetch('/api/stats').then(r => r.json()).catch(() => ({})), fetch('/api/statues').then(r => r.json()).catch(() => [])]);
   B = b; S = s; STAT = st;
+  fetch('/api/rev').then(r => r.ok ? r.json() : null).catch(() => null).then(v => { if (!v || v.rev !== 'files-zip-2') document.body.insertAdjacentHTML('afterbegin', '<div style="position:fixed;top:0;left:0;right:0;z-index:9999;background:#B91C1C;color:#fff;padding:10px 16px;font:600 14px system-ui">An old dashboard server is still running. Close it and run npm run dashboard again so file downloads work.</div>'); });
+
 };
 let saveT;
 const save = (msg) => { clearTimeout(saveT); saveT = setTimeout(async () => {
@@ -278,7 +280,7 @@ function openPiece(id, pl) {
   const p = piece(id); if (!p) return; cur = id;
   const ps = plats(p); curPl = pl && ps.includes(pl) ? pl : (ps.find(k => p.status[k] !== 'posted') || ps[0]);
   const list = visibleList(), idx = list.findIndex(x => x.id === id);
-  const files = Object.entries(p.files || {}).flatMap(([k, u]) => Array.isArray(u) ? u.map((x, i) => [k === 'slides' ? 'Slide ' + (i + 1) : k, String(x)]) : [[k, String(u ?? '')]]).map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${fileIcon(k, u)} ${fileLabel(k, u)}</a>`).join('') + (p.slide_files ? p.slide_files.map((u, i) => `<a href="${u}" target="_blank">🖼 Slide ${i + 1} (full size)</a>`).join('') : '');
+  const files = Object.entries(p.files || {}).flatMap(([k, u]) => Array.isArray(u) ? u.map((x, i) => [k === 'slides' ? 'Slide ' + (i + 1) : k, String(x)]) : [[k, String(u ?? '')]]).map(([k, u]) => fileLink(k, u)).join('') + (p.slide_files ? p.slide_files.map((u, i) => `<a href="${u}" target="_blank">🖼 Slide ${i + 1} (full size)</a>`).join('') : '');
   $('#drawer').innerHTML = `
    <div class="dhead"><div><div class="m">${TYPES[p.type]} · made ${nice(p.made)}${p.format ? ' · ' + esc(p.format) : ''}${p.duration ? ' · ' + p.duration + ' s' : ''}${p.style ? ' · ' + esc(p.style) : ''}</div><h3>${esc(p.title)}</h3></div>
     <div class="x"><button class="btn" id="pprev" ${idx <= 0 ? 'disabled' : ''}>‹ Prev</button><button class="btn" id="pnext" ${idx < 0 || idx >= list.length - 1 ? 'disabled' : ''}>Next ›</button><button class="btn" id="pall">All posted</button><button class="btn" id="pclose">Close ✕</button></div></div>
@@ -304,6 +306,13 @@ const closePiece = () => { cur = null; $('#drawer').classList.remove('on'); $('#
 $('#scrim').onclick = closePiece;
 const visibleList = () => view === 'atelier' ? $$('#v-atelier [data-open]').map(e => piece(e.dataset.open)) : B.pieces.filter(p => !allPosted(p)).concat(B.pieces.filter(allPosted));
 const fileLabel = (k, u) => ({ main: /\.mp4|attachment/.test(u) && !/\.(png|gif|jpg)$/.test(u) ? 'Video (MP4)' : 'Main file', mp4: 'MP4 version', cover: 'Cover (1080×1920)', pin: 'Pinterest pin', texts: 'Captions zip', facebook: 'Facebook 4:5 image', note_image: 'Substack Note image', slides: 'All slides folder' }[k] || k) + (u.startsWith('http') ? ' ↗' : '');
+// Folder links (All slides folder, MP4 version) download as one .zip; a second link opens the gallery view. (mission 172)
+const fileLink = (k, u) => {
+  if (!u.startsWith('http') && !/^\/?(files|assets)\//.test(u)) return `<span style="opacity:.6;font-size:12px;padding:0 8px" title="Source file in the repo, open it in your editor">📄 ${esc(k)}: ${esc(u)}</span>`;
+  const dirLike = !u.startsWith('http') && /\/$/.test(u);
+  if (!dirLike) return `<a href="${esc(u)}" target="_blank" rel="noopener">${fileIcon(k, u)} ${fileLabel(k, u)}</a>`;
+  return `<a href="${esc(u + '?zip=1')}" download>⬇ ${fileLabel(k, u)} (.zip)</a><a href="${esc(u)}" target="_blank" rel="noopener" style="opacity:.75">👁 View ${k === 'mp4' ? 'videos' : 'slides'}</a>`;
+};
 const fileIcon = (k, u) => /mp4/.test(k) || (k === 'main' && !/\.(png|gif|jpg)$/.test(u) && u.startsWith('http')) ? '🎬' : k === 'texts' ? '🗂' : '🖼';
 
 /* platform mocks */

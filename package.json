@@ -78,7 +78,8 @@
     "fb:selftest": "node facebook/engine/selftest.mjs",
     "fb:pack": "node facebook/engine/pack.mjs",
     "dashboard": "node dashboard/server.mjs",
-    "dashboard:add": "node dashboard/add.mjs"
+    "dashboard:add": "node dashboard/add.mjs",
+    "linkcheck": "node dashboard/linkcheck.mjs"
   },
   "dependencies": {
     "playwright": "^1.48.0"
