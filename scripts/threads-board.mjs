@@ -31,3 +31,14 @@ export function threadsCopy(texts, main) {
   else { const r = (copy[0].text.match(/github\.com\/([\w.-]+\/[\w.-]+)/) || [])[1]; alt = r ? `Screenshot of the ${r} README on GitHub` : 'Screenshot of the repo on GitHub'; }
   return { copy: { threads: copy }, alt, notes: `${p.slot} · ${p.type}\nFACTS (never posted)\n${p.sec.FACTS || '-'}` };
 }
+// Board file links must live under dashboard/ (the server only serves /files and /assets).
+// writePack: main -> "files/...", texts -> a caption folder the board downloads as a zip (threads.txt, alt_text.txt, facts.txt).
+export function writePack(id, t, main) {
+  const rel = 'files/threads/captions/' + String(id).replace(/[^a-z0-9-]/gi, '-');
+  const d = path.join('dashboard', rel); fs.mkdirSync(d, { recursive: true });
+  const bl = t.copy.threads || [];
+  fs.writeFileSync(path.join(d, 'threads.txt'), bl.map(b => (bl.length > 1 ? b.label.toUpperCase() + '\n' : '') + b.text).join('\n\n') + '\n');
+  if (t.alt) fs.writeFileSync(path.join(d, 'alt_text.txt'), t.alt + '\n');
+  if (t.notes) fs.writeFileSync(path.join(d, 'facts.txt'), t.notes + '\n');
+  return { main: String(main || '').replace(/^\.?\/?dashboard\//, ''), texts: rel + '/?zip=1' };
+}
