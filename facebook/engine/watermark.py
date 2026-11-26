@@ -2,7 +2,7 @@
 # otherwise on a soft white pill so it reads on any background. Marks the PNG so it never runs twice.
 import sys, os
 from PIL import Image, ImageDraw, ImageFont, PngImagePlugin
-TEXT = os.environ.get('WM_TEXT', 'Shadab Shams')
+TEXT = os.environ.get('WM_TEXT', '@shadabshams')
 FONT = os.environ.get('WM_FONT', os.path.join(os.path.dirname(__file__), 'Inter.ttf'))
 def font(px):
     f = ImageFont.truetype(FONT, px)
