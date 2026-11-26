@@ -51436,6 +51436,538 @@
    "alt": "",
    "thumb": "assets/thumbs/2027-01-25-threads-meme-skill-issue-speedrun.jpg",
    "format": "threads"
+  },
+  {
+   "id": "2026-12-11-threads-oss-smolmaxxing-no-way-someone-r",
+   "type": "threads",
+   "title": "Threads oss: smolmaxxing (No way... someone ran an 80B model on a phone.)",
+   "made": "2026-12-11",
+   "note": "2026-12-11 18:00 PKT · oss · hyperionaidev/smolmaxxing",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-11/t-smolmaxxing.png",
+    "texts": "threads/THREADS-posts-2026-12-11.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-11-threads-oss-smolmaxxing-no-way-someone-r.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-11-threads-oss-phonebox-wtf-your-old-androi",
+   "type": "threads",
+   "title": "Threads oss: phonebox (WTF... your old Android phone is now a Claude Code control p)",
+   "made": "2026-12-11",
+   "note": "2026-12-11 23:00 PKT · oss · ersinkoc/phonebox",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-11/t-phonebox.png",
+    "texts": "threads/THREADS-posts-2026-12-11.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-11-threads-oss-phonebox-wtf-your-old-androi.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-12-threads-oss-poki-okay-wait-claude-code-c",
+   "type": "threads",
+   "title": "Threads oss: poki (Okay wait... Claude Code can now use your iPhone.)",
+   "made": "2026-12-12",
+   "note": "2026-12-12 18:00 PKT · oss · JosssphZhou/poki",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-12/t-poki.png",
+    "texts": "threads/THREADS-posts-2026-12-12.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-12-threads-oss-poki-okay-wait-claude-code-c.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-12-threads-free-cicada-holy-shit-free-live-",
+   "type": "threads",
+   "title": "Threads free: cicada (Holy Shit... free live subtitles for every Zoom call.)",
+   "made": "2026-12-12",
+   "note": "2026-12-12 23:00 PKT · free · wquguru/cicada",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-12/t-cicada.png",
+    "texts": "threads/THREADS-posts-2026-12-12.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-12-threads-free-cicada-holy-shit-free-live-.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-13-threads-oss-open-artifact-bro-your-agent",
+   "type": "threads",
+   "title": "Threads oss: open-artifact (Bro... your agent can now make real slides, not dead HTML.)",
+   "made": "2026-12-13",
+   "note": "2026-12-13 18:00 PKT · oss · JimLiu/open-artifact",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-13/t-open-artifact.png",
+    "texts": "threads/THREADS-posts-2026-12-13.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-13-threads-oss-open-artifact-bro-your-agent.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-13-threads-oss-llm-asm-holy-shit-an-llm-tha",
+   "type": "threads",
+   "title": "Threads oss: llm.asm (Holy Shit... an LLM that boots as a 24 KB operating system.)",
+   "made": "2026-12-13",
+   "note": "2026-12-13 23:00 PKT · oss · alesha-pro/llm.asm",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-13/t-llm.asm.png",
+    "texts": "threads/THREADS-posts-2026-12-13.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-13-threads-oss-llm-asm-holy-shit-an-llm-tha.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-14-threads-oss-timon-oh-my-god-an-ai-dev-te",
+   "type": "threads",
+   "title": "Threads oss: timon (Oh my god... an AI dev team that plans, codes, reviews and m)",
+   "made": "2026-12-14",
+   "note": "2026-12-14 18:00 PKT · oss · ai-timon/timon",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-14/t-timon.png",
+    "texts": "threads/THREADS-posts-2026-12-14.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-14-threads-oss-timon-oh-my-god-an-ai-dev-te.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-14-threads-oss-survival-llm-no-way-a-privat",
+   "type": "threads",
+   "title": "Threads oss: survival-llm (No way... a private offline ChatGPT with 1.5 million article)",
+   "made": "2026-12-14",
+   "note": "2026-12-14 23:00 PKT · oss · anonnerdfrenzy/survival-llm",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-14/t-survival-llm.png",
+    "texts": "threads/THREADS-posts-2026-12-14.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-14-threads-oss-survival-llm-no-way-a-privat.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-15-threads-free-geoinflow-please-man-stop-p",
+   "type": "threads",
+   "title": "Threads free: GEOInflow (Please man... stop paying to see if ChatGPT cites your site.)",
+   "made": "2026-12-15",
+   "note": "2026-12-15 18:00 PKT · free · yaojingang/GEOInflow",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-15/t-geoinflow.png",
+    "texts": "threads/THREADS-posts-2026-12-15.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-15-threads-free-geoinflow-please-man-stop-p.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-15-threads-oss-lot-map-dude-claude-code-s-t",
+   "type": "threads",
+   "title": "Threads oss: lot-map (Dude... Claude Code's tool calls as a live subway map.)",
+   "made": "2026-12-15",
+   "note": "2026-12-15 23:00 PKT · oss · alexeyw/lot-map",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-15/t-lot-map.png",
+    "texts": "threads/THREADS-posts-2026-12-15.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-15-threads-oss-lot-map-dude-claude-code-s-t.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-16-threads-oss-inference-optimisation-skill",
+   "type": "threads",
+   "title": "Threads oss: inference-optimisation-skill (WTF... a skill that tunes your local LLM for you.)",
+   "made": "2026-12-16",
+   "note": "2026-12-16 18:00 PKT · oss · sybil-solutions/inference-optimisation-skill",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-16/t-inference-optimisation-skill.png",
+    "texts": "threads/THREADS-posts-2026-12-16.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-16-threads-oss-inference-optimisation-skill.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-16-threads-oss-ai-texture-forge-oh-my-god-a",
+   "type": "threads",
+   "title": "Threads oss: ai-texture-forge (Oh my god... AI textures inside Blender, for free.)",
+   "made": "2026-12-16",
+   "note": "2026-12-16 23:00 PKT · oss · linknimiball1974/ai-texture-forge",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-16/t-ai-texture-forge.png",
+    "texts": "threads/THREADS-posts-2026-12-16.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-16-threads-oss-ai-texture-forge-oh-my-god-a.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-17-threads-oss-devvm-not-gonna-lie-every-pr",
+   "type": "threads",
+   "title": "Threads oss: devvm (Not gonna lie... every project should get its own VM for Cla)",
+   "made": "2026-12-17",
+   "note": "2026-12-17 18:00 PKT · oss · devvmhq/devvm",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-17/t-devvm.png",
+    "texts": "threads/THREADS-posts-2026-12-17.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-17-threads-oss-devvm-not-gonna-lie-every-pr.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-17-threads-oss-agentes-chat-rip-slack-a-sel",
+   "type": "threads",
+   "title": "Threads oss: agentes-chat (RIP Slack... a self-hosted team chat where AI agents are cow)",
+   "made": "2026-12-17",
+   "note": "2026-12-17 23:00 PKT · oss · agentes-chat/agentes-chat",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-17/t-agentes-chat.png",
+    "texts": "threads/THREADS-posts-2026-12-17.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-17-threads-oss-agentes-chat-rip-slack-a-sel.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-18-threads-oss-nexus-no-way-one-local-mcp-s",
+   "type": "threads",
+   "title": "Threads oss: Nexus (No way... one local MCP server with 332 tools.)",
+   "made": "2026-12-18",
+   "note": "2026-12-18 18:00 PKT · oss · ysunyang4/Nexus",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-18/t-nexus.png",
+    "texts": "threads/THREADS-posts-2026-12-18.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-18-threads-oss-nexus-no-way-one-local-mcp-s.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-18-threads-oss-reveric-dude-a-free-studio-t",
+   "type": "threads",
+   "title": "Threads oss: reveric (Dude... a free studio that turns AI stories into short video)",
+   "made": "2026-12-18",
+   "note": "2026-12-18 23:00 PKT · oss · looplj/reveric",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-18/t-reveric.png",
+    "texts": "threads/THREADS-posts-2026-12-18.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-18-threads-oss-reveric-dude-a-free-studio-t.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-19-threads-free-viralforge-please-man-stop-",
+   "type": "threads",
+   "title": "Threads free: ViralForge (Please man... stop paying for CapCut templates.)",
+   "made": "2026-12-19",
+   "note": "2026-12-19 18:00 PKT · free · fendouai/ViralForge",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-19/t-viralforge.png",
+    "texts": "threads/THREADS-posts-2026-12-19.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-19-threads-free-viralforge-please-man-stop-.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-19-threads-oss-ste80-humanizer-not-gonna-li",
+   "type": "threads",
+   "title": "Threads oss: ste80-humanizer (Not gonna lie... this skill makes AI writing sound human.)",
+   "made": "2026-12-19",
+   "note": "2026-12-19 23:00 PKT · oss · Dodaios/ste80-humanizer",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-19/t-ste80-humanizer.png",
+    "texts": "threads/THREADS-posts-2026-12-19.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-19-threads-oss-ste80-humanizer-not-gonna-li.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-20-threads-oss-mika-wtf-an-android-assistan",
+   "type": "threads",
+   "title": "Threads oss: Mika (WTF... an Android assistant that uses your apps for you.)",
+   "made": "2026-12-20",
+   "note": "2026-12-20 18:00 PKT · oss · wangzan101/Mika",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-20/t-mika.png",
+    "texts": "threads/THREADS-posts-2026-12-20.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-20-threads-oss-mika-wtf-an-android-assistan.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-20-threads-oss-duskbot-bro-every-ai-bot-now",
+   "type": "threads",
+   "title": "Threads oss: duskbot (Bro... every AI bot now gets its own computer.)",
+   "made": "2026-12-20",
+   "note": "2026-12-20 23:00 PKT · oss · DuskBotAI/duskbot",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-20/t-duskbot.png",
+    "texts": "threads/THREADS-posts-2026-12-20.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-20-threads-oss-duskbot-bro-every-ai-bot-now.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-21-threads-oss-pine-okay-wait-an-ai-agent-t",
+   "type": "threads",
+   "title": "Threads oss: pine (Okay wait... an AI agent that wakes up when a folder changes)",
+   "made": "2026-12-21",
+   "note": "2026-12-21 18:00 PKT · oss · pmndre/pine",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-21/t-pine.png",
+    "texts": "threads/THREADS-posts-2026-12-21.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-21-threads-oss-pine-okay-wait-an-ai-agent-t.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-21-threads-oss-sculptforge-rip-zbrush-a-fre",
+   "type": "threads",
+   "title": "Threads oss: SculptForge (RIP ZBrush... a free sculpting app with AI text-to-3D.)",
+   "made": "2026-12-21",
+   "note": "2026-12-21 23:00 PKT · oss · islandmed/SculptForge",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-21/t-sculptforge.png",
+    "texts": "threads/THREADS-posts-2026-12-21.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-21-threads-oss-sculptforge-rip-zbrush-a-fre.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-22-threads-free-arcmd-bro-stop-paying-for-n",
+   "type": "threads",
+   "title": "Threads free: ArcMD (Bro... stop paying for Notion AI.)",
+   "made": "2026-12-22",
+   "note": "2026-12-22 18:00 PKT · free · Ciao1019/ArcMD",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-22/t-arcmd.png",
+    "texts": "threads/THREADS-posts-2026-12-22.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-22-threads-free-arcmd-bro-stop-paying-for-n.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-22-threads-oss-websitebench-wtf-ai-agents-h",
+   "type": "threads",
+   "title": "Threads oss: WebsiteBench (WTF... AI agents had to rebuild 70 real websites by browsing)",
+   "made": "2026-12-22",
+   "note": "2026-12-22 23:00 PKT · oss · TIGER-AI-Lab/WebsiteBench",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-22/t-websitebench.png",
+    "texts": "threads/THREADS-posts-2026-12-22.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-22-threads-oss-websitebench-wtf-ai-agents-h.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-23-threads-oss-phoneuse-dude-codex-can-now-",
+   "type": "threads",
+   "title": "Threads oss: phoneuse (Dude... Codex can now tap your iPhone screen for you.)",
+   "made": "2026-12-23",
+   "note": "2026-12-23 18:00 PKT · oss · lxe/phoneuse",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-23/t-phoneuse.png",
+    "texts": "threads/THREADS-posts-2026-12-23.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-23-threads-oss-phoneuse-dude-codex-can-now-.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-23-threads-oss-whiteboard-ai-tutor-wtf-6-ai",
+   "type": "threads",
+   "title": "Threads oss: whiteboard-ai-tutor (WTF... 6 AI models were tested as whiteboard teachers.)",
+   "made": "2026-12-23",
+   "note": "2026-12-23 23:00 PKT · oss · molly554/whiteboard-ai-tutor",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-23/t-whiteboard-ai-tutor.png",
+    "texts": "threads/THREADS-posts-2026-12-23.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-23-threads-oss-whiteboard-ai-tutor-wtf-6-ai.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-24-threads-oss-pibot-dude-a-local-ai-team-t",
+   "type": "threads",
+   "title": "Threads oss: PiBot (Dude... a local AI team that asks before it runs anything.)",
+   "made": "2026-12-24",
+   "note": "2026-12-24 18:00 PKT · oss · w01fb0ss/PiBot",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-24/t-pibot.png",
+    "texts": "threads/THREADS-posts-2026-12-24.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-24-threads-oss-pibot-dude-a-local-ai-team-t.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-12-24-threads-oss-lastbook-bro-a-free-offline-",
+   "type": "threads",
+   "title": "Threads oss: lastbook (Bro... a free offline library with its own AI.)",
+   "made": "2026-12-24",
+   "note": "2026-12-24 23:00 PKT · oss · Immortal-Protocols/lastbook",
+   "files": {
+    "main": "dashboard/files/threads/2026-12-24/t-lastbook.png",
+    "texts": "threads/THREADS-posts-2026-12-24.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-12-24-threads-oss-lastbook-bro-a-free-offline-.png",
+   "format": "threads"
   }
  ],
  "labels": {

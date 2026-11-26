@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: free · media: t-geoinflow.png =====
+MAIN POST
+Please man... stop paying to see if ChatGPT cites your site.
+GEOInflow is a self-hosted dashboard for AI crawlers, AI referrals and SEO:
+• Tracks AI crawler visits and AI search referrals
+• Today, 7-day and 30-day views
+• AI analysis is off by default
+Grab it: github.com/yaojingang/GEOInflow
+
+FACTS
+• Crawler logs, AI search referrals, content inventory: README
+• Today, 7 days, 30 days: README
+• Optional AI analysis disabled by default: README
+• 876 stars, created 2026-10-26 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-15-pigeon.jpg =====
+MAIN POST
+Funding rounds in 2026
+
+FACTS
+• Meme on the real "pigeon" template, no factual claim. Spec: threads/memes/2026-12-15-pigeon.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-lot-map.png =====
+MAIN POST
+Dude... Claude Code's tool calls as a live subway map.
+lot-map is a local Claude Code plugin that draws every tool call and model step:
+• 16 live activity rows by default
+• 13 custom map colors
+• 8 interface languages
+Repo: github.com/alexeyw/lot-map
+
+FACTS
+• logRows default 16: README
+• 13 configurable colors: README
+• English + 7 more languages: README
+• 1,174 stars, created 2026-11-09 (GitHub)

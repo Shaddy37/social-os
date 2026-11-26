@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-pine.png =====
+MAIN POST
+Okay wait... an AI agent that wakes up when a folder changes.
+Pine is a local agent harness driven by events, MCP servers and schedules:
+• Wakes on file changes, webhooks or a schedule
+• Runs on llama.cpp, vLLM or LM Studio
+• pine init sets up the browser and a Linux sandbox
+Repo: github.com/pmndre/pine
+
+FACTS
+• Events, MCP servers, schedules: README
+• llama.cpp, vLLM, LM Studio: README
+• pine init: browser + user folder + Linux sandbox: README
+• 604 stars, created 2026-11-10 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-21-distracted.jpg =====
+MAIN POST
+My subscriptions page is a crime scene
+
+FACTS
+• Meme on the real "distracted" template, no factual claim. Spec: threads/memes/2026-12-21-distracted.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-sculptforge.png =====
+MAIN POST
+RIP ZBrush... a free sculpting app with AI text-to-3D.
+SculptForge is a free native sculpting app with AI image-to-3D built in:
+• Works offline on Linux, macOS and Windows
+• Turns sketches or text into 3D models
+• Sends to Unreal, Blender, FBX and glTF
+Repo: github.com/islandmed/SculptForge
+
+FACTS
+• Offline on 3 desktop OSes: README
+• Sketch or text to 3D: README
+• Unreal, Blender, OpenUSD, FBX, glTF: README
+• 788 stars, created 2026-10-21 (GitHub)

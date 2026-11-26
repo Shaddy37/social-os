@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-timon.png =====
+MAIN POST
+Oh my god... an AI dev team that plans, codes, reviews and merges.
+Timon is a local workstation that runs your coding agents as reviewed missions:
+• 6 roles: orchestrator, coder, reviewer, merger + 2
+• 9 agent CLIs incl. Claude, Codex, Copilot, Hermes
+• About 50 bundled plugins
+Repo: github.com/ai-timon/timon
+
+FACTS
+• Six roles incl. researcher and ops: README
+• Claude, Codex, Copilot, Grok, opencode, Pi, Kimi, Ollama Cloud, Hermes: README
+• ~50 bundled plugins: README
+• 767 stars, created 2026-11-06 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-14-anakin.jpg =====
+MAIN POST
+Asking the important questions
+
+FACTS
+• Meme on the real "anakin" template, no factual claim. Spec: threads/memes/2026-12-14-anakin.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-survival-llm.png =====
+MAIN POST
+No way... a private offline ChatGPT with 1.5 million articles.
+Survival LLM answers from a cited offline library, no internet needed:
+• About 1.5 million articles offline
+• Reads PDFs, Word, EPUB and web pages
+• Runs Qwen3.8 27B or Granite 4.2 8B
+Repo: github.com/anonnerdfrenzy/survival-llm
+
+FACTS
+• ~1.5 million articles (500,000 in small download): README
+• PDF, Word, EPUB, web pages, text: README
+• Qwen3.8 27B, Granite 4.2 8B: README
+• 1,730 stars, created 2026-10-24 (GitHub)

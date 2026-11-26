@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-phoneuse.png =====
+MAIN POST
+Dude... Codex can now tap your iPhone screen for you.
+phoneuse bridges Claude Code or Codex to a real iPhone:
+• Mac app for macOS 15+
+• Claude Code, Codex and other agents tap and type
+• Optional LilyGO T-Display hardware bridge
+Repo: github.com/lxe/phoneuse
+
+FACTS
+• macOS 15 or later: README
+• Claude Code, Codex and others can tap and type: README
+• LilyGO T-Display bridge: README
+• 717 stars, created 2026-11-07 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-23-panik.jpg =====
+MAIN POST
+Read the diff, people
+
+FACTS
+• Meme on the real "panik" template, no factual claim. Spec: threads/memes/2026-12-23-panik.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-whiteboard-ai-tutor.png =====
+MAIN POST
+WTF... 6 AI models were tested as whiteboard teachers.
+whiteboard-ai-tutor turns any lesson into a replayable whiteboard explainer:
+• 6 models, 288 runs, 64 blind-reviewed boards
+• The whole benchmark cost $4.83
+• Replays need no API key or server
+Repo: github.com/molly554/whiteboard-ai-tutor
+
+FACTS
+• Six models, 288 runs, 64 blind-reviewed boards: README
+• $4.83 total benchmark cost: README
+• Static player, no API key or server: README
+• 567 stars, created 2026-11-11 (GitHub)

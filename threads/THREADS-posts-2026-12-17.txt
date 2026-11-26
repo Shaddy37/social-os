@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-devvm.png =====
+MAIN POST
+Not gonna lie... every project should get its own VM for Claude.
+devvm gives each project an isolated VM sandbox for your coding agent:
+• Claude Code, Codex, opencode, pi and Cursor CLI
+• VMs start in seconds after the first build
+• Built on Lima 2.2+
+Repo: github.com/devvmhq/devvm
+
+FACTS
+• Supported agents: README
+• VMs start in seconds after base image build: README
+• Lima 2.2 or newer: README
+• 805 stars, created 2026-11-06 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-17-uno.jpg =====
+MAIN POST
+Not today
+
+FACTS
+• Meme on the real "uno" template, no factual claim. Spec: threads/memes/2026-12-17-uno.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-agentes-chat.png =====
+MAIN POST
+RIP Slack... a self-hosted team chat where AI agents are coworkers.
+agentes.chat is an open-source team chat where agents use MCP, browsers and coding CLIs:
+• Agents run Claude Code or Codex on your machines
+• 14 languages
+• Postgres is the only dependency
+Repo: github.com/agentes-chat/agentes-chat
+
+FACTS
+• Connected computers run Claude Code or Codex: README
+• 14 languages: README feature table
+• Postgres only self-hosting dependency: README
+• 2,056 stars, created 2026-11-09 (GitHub)

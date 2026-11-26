@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: free · media: t-viralforge.png =====
+MAIN POST
+Please man... stop paying for CapCut templates.
+ViralForge breaks down a viral video and builds editable variants of it:
+• 10 costed variants from one viral structure
+• Local analysis, no API key needed
+• Built on FFmpeg, WhisperX and OpenCV
+Grab it: github.com/fendouai/ViralForge
+
+FACTS
+• 10 costed variants: README
+• Local structural analysis, no model or platform key: README
+• FFmpeg, WhisperX, OpenCV, librosa: README
+• 559 stars, created 2026-11-11 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-19-disaster.jpg =====
+MAIN POST
+Mission accomplished
+
+FACTS
+• Meme on the real "disaster" template, no factual claim. Spec: threads/memes/2026-12-19-disaster.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-ste80-humanizer.png =====
+MAIN POST
+Not gonna lie... this skill makes AI writing sound human.
+ste80-humanizer rewrites AI text into clear, simple technical English:
+• Pass 1 catches 26 AI writing tells
+• Pass 2 applies 15 STE80 structure rules
+• Installs in Claude Code and Cursor via the skills CLI
+Repo: github.com/Dodaios/ste80-humanizer
+
+FACTS
+• 26 AI writing tells: README
+• S1 to S15 STE80 rules: README
+• skills CLI for Claude Code and Cursor: README
+• 1,138 stars, created 2026-11-09 (GitHub)

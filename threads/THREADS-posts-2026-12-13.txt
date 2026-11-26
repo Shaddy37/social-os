@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-open-artifact.png =====
+MAIN POST
+Bro... your agent can now make real slides, not dead HTML.
+Open Artifact gives coding agents local editors for slides, docs and dashboards:
+• 9 artifact types
+• Exports PDF, PPTX, PNG and HTML
+• Plugins for Claude Code, Codex and Cursor
+Repo: github.com/JimLiu/open-artifact
+
+FACTS
+• Nine artifact types: README table
+• PDF, PPTX, HTML, PNG and more exports: README
+• Claude Code, Codex, Cursor plugin installs: README
+• 557 stars, created 2026-11-17 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-13-buffdoge.jpg =====
+MAIN POST
+Evolution, but backwards
+
+FACTS
+• Meme on the real "buffdoge" template, no factual claim. Spec: threads/memes/2026-12-13-buffdoge.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-llm.asm.png =====
+MAIN POST
+Holy Shit... an LLM that boots as a 24 KB operating system.
+llm.asm runs LLM inference in pure assembly, no OS needed:
+• 14 KB Qwen3 inference binary
+• 24 KB bootable bare-metal Qwen3 OS
+• Mini-GPT trainer at 27,662 tokens/sec
+Repo: github.com/alesha-pro/llm.asm
+
+FACTS
+• 14,712-byte Qwen3 inference binary: README
+• 24,252-byte bootable bare-metal Qwen3 OS: README
+• 27,662 train tok/s Mini-GPT: README
+• 524 stars, created 2026-11-25 (GitHub)

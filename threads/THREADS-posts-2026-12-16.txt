@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-inference-optimisation-skill.png =====
+MAIN POST
+WTF... a skill that tunes your local LLM for you.
+inference-optimisation-skill lets your agent tune local LLM serving under a memory cap:
+• 43.6 to 53 tok/s decode on an Intel Arc B390
+• KV cache from 264K tokens to 4 x 256K
+• 6 acceptance gates before it ships a config
+Repo: github.com/sybil-solutions/inference-optimisation-skill
+
+FACTS
+• 43.6 to 53 tok/s median decode on Intel Arc B390: README
+• KV cache 264K to 4 x 256K: README
+• Six acceptance gates: README
+• 2,720 stars, created 2026-11-16 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-16-bellcurve.jpg =====
+MAIN POST
+The midwit AI setup
+
+FACTS
+• Meme on the real "bellcurve" template, no factual claim. Spec: threads/memes/2026-12-16-bellcurve.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-ai-texture-forge.png =====
+MAIN POST
+Oh my god... AI textures inside Blender, for free.
+AI Texture Forge is a Blender add-on for AI textures and PBR maps:
+• PBR material generation in Blender 4.2+
+• 4x AI upscaling for close-ups
+• Local or cloud models
+Repo: github.com/linknimiball1974/ai-texture-forge
+
+FACTS
+• Blender 4.2+ PBR materials: README
+• 4x AI upscaling: README
+• Local or cloud AI textures: README
+• 686 stars, created 2026-11-11 (GitHub)

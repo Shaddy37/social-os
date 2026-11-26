@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-smolmaxxing.png =====
+MAIN POST
+No way... someone ran an 80B model on a phone.
+smolmaxxing is a local LLM stack that fits 16B to 80B models on small devices:
+• Qwen3-Next 80B running on a phone
+• 7.7 tok/s on a Xiaomi TV Box
+• 8 devices measured in the README
+Repo: github.com/hyperionaidev/smolmaxxing
+
+FACTS
+• Qwen3-Next-80B-A3B on a phone: README
+• Qwen3.5-2B 7.7 tok/s on Xiaomi TV Box S: README
+• Eight-device results table: README
+• 1,133 stars, created 2026-11-04 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-11-always.jpg =====
+MAIN POST
+Look closer
+
+FACTS
+• Meme on the real "always" template, no factual claim. Spec: threads/memes/2026-12-11-always.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-phonebox.png =====
+MAIN POST
+WTF... your old Android phone is now a Claude Code control panel.
+PhoneBox turns a spare Android phone into a desk panel for AI coding:
+• 136 widgets in the visual editor
+• 30 ready-made panel templates
+• Approve Claude Code permission prompts from the phone
+Repo: github.com/ersinkoc/phonebox
+
+FACTS
+• 136 widgets: README
+• 30 templates: README
+• Answers Claude Code permission prompts: README
+• 6,606 stars, created 2026-11-07 (GitHub)
