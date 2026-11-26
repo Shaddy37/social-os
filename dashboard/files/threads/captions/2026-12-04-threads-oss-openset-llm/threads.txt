@@ -1,0 +1,6 @@
+WTF... a 27B model running on 8 GB of RAM. No GPU.
+openset-llm is a CPU-only inference engine with an OpenAI-style API:
+• 27B model at 17 to 20 tokens/sec on 8 vCPUs
+• 8 GB RAM, zero GPU
+• Existing agents plug in unchanged
+Repo: github.com/opensetlabs/openset-llm

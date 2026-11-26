@@ -1,0 +1,6 @@
+Bro... this text-to-speech model is 18 MB.
+tiny-voca is an open TTS model that runs on your CPU or right in the browser:
+• 4.5M parameters, 18 MB total
+• About 70x real time on 4 CPU threads
+• 2 voices at 24 kHz, ONNX Runtime Web support
+Repo: github.com/n4ze3m/tiny-voca

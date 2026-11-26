@@ -1,0 +1,6 @@
+No way... Claude Code just learned to keep working after you leave.
+agent-autoloop is a background loop that keeps your coding agent going:
+• Claude Code and Codex pass multi-turn session resume
+• Stops itself after 8 hops and sends you a card
+• Zero-dependency kernel, Node 24+
+Repo: github.com/KKKKhazix/agent-autoloop

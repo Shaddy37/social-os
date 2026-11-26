@@ -1,0 +1,6 @@
+WTF... someone made Prettier 19x faster by rewriting it in Rust.
+rust-anything lets Claude Code & Codex rewrite your app in Rust, one piece at a time:
+• Records what your app does, checks every Rust piece against it
+• json-server idle memory: 74 MB → 3.5 MB
+• Works on TypeScript, Python, Go, Ruby, Java & C
+Repo: github.com/erkamyaman/rust-anything

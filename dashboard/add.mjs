@@ -72,9 +72,9 @@ const plats = (a.platforms ? a.platforms.split(',') : b.routing[a.type]); if (!p
 const id = (a.id || (a.made || new Date().toISOString().slice(0, 10)) + '-' + a.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 40));
 if (b.pieces.some(p => p.id === id)) { console.log('already on the board: ' + id + ' (use --id ' + id + ' --update yes)'); process.exit(0); }
 let cap = a.captions ? captions(a.captions) : { copy: {}, alt: '' };
-if (a.type === 'threads' && a.texts && !cap.copy.threads) { const { threadsCopy } = await import('../scripts/threads-board.mjs'); const t = threadsCopy(a.texts, a.main); if (t) { cap = { copy: { ...cap.copy, ...t.copy }, alt: cap.alt || t.alt }; a.notes_ = t.notes; } }
+if (a.type === 'threads' && a.texts && !cap.copy.threads) { const { threadsCopy, writePack } = await import('../scripts/threads-board.mjs'); const t = threadsCopy(a.texts, a.main); if (t) { cap = { copy: { ...cap.copy, ...t.copy }, alt: cap.alt || t.alt }; a.notes_ = t.notes; const pk = writePack(id, t, a.main); a.src_texts = a.texts; a.main = pk.main; a.texts = pk.texts; } }
 b.pieces.push({ id, type: a.type, title: a.title, made: a.made || new Date().toISOString().slice(0, 10), note: a.note || '',
-  files: Object.fromEntries(['main', 'texts', 'cover', 'pin'].filter(k => a[k]).map(k => [k, a[k]])),
+  files: Object.fromEntries(['main', 'texts', 'cover', 'pin', 'src_texts'].filter(k => a[k]).map(k => [k, a[k]])),
   status: Object.fromEntries(plats.map(p => [p, 'ready'])), posted: {}, ...cap,
   ...(a.thumb ? { thumb: thumb(a.thumb, id) } : {}), ...(a.duration ? { duration: Number(a.duration) } : {}), ...(a.style ? { style: a.style } : {}), ...(a.format ? { format: a.format } : {}), ...(a.notes_ ? { notes: a.notes_ } : {}) });
 writeBoardAtomic(b); console.log('ADDED ' + id + ' (' + plats.join(', ') + ')' + (a.captions ? ' with captions for ' + Object.keys(cap.copy).join(', ') : ''));

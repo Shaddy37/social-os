@@ -1,0 +1,6 @@
+Oh my god... Claude Code can now draw a map of the app it built.
+Floorplan is a Claude Code and Codex plugin that explains your codebase in plain English:
+• Reads the code, draws an interactive map
+• Shows outside services like Stripe and SendGrid
+• Node 18+, zero dependencies
+Repo: github.com/haydenschmitty/floorplan

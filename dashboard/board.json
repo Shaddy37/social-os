@@ -49715,8 +49715,9 @@
    "made": "2026-11-26",
    "note": "18:00 PKT · oss · WTF... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-11-26/t1-rust-anything.png",
-    "texts": "threads/THREADS-posts-2026-11-26.txt"
+    "main": "files/threads/2026-11-26/t1-rust-anything.png",
+    "texts": "files/threads/captions/2026-11-26-threads-oss-rust-anything-prettier-19x-f/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-26.txt"
    },
    "status": {
     "threads": "ready"
@@ -49742,8 +49743,9 @@
    "made": "2026-11-26",
    "note": "23:00 PKT · oss · Please man... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-11-26/t3-yogurt.png",
-    "texts": "threads/THREADS-posts-2026-11-26.txt"
+    "main": "files/threads/2026-11-26/t3-yogurt.png",
+    "texts": "files/threads/captions/2026-11-26-threads-oss-yogurt-stop-paying-for-otter/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-26.txt"
    },
    "status": {
     "threads": "ready"
@@ -49769,8 +49771,9 @@
    "made": "2026-11-27",
    "note": "Nov 27 18:00 PKT · free · Holy Shit... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-11-26/t4-neonclipping.png",
-    "texts": "threads/THREADS-posts-2026-11-27.txt"
+    "main": "files/threads/2026-11-26/t4-neonclipping.png",
+    "texts": "files/threads/captions/2026-11-27-threads-free-neonclipping-opusclip-free-/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-27.txt"
    },
    "status": {
     "threads": "ready"
@@ -49796,8 +49799,9 @@
    "made": "2026-11-27",
    "note": "2026-11-27 23:00 PKT · oss · Dude... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-11-27/t-dsh-superagent-prototype.png",
-    "texts": "threads/THREADS-posts-2026-11-27.txt"
+    "main": "files/threads/2026-11-27/t-dsh-superagent-prototype.png",
+    "texts": "files/threads/captions/2026-11-27-threads-oss-dsh-superagent-prototype/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-27.txt"
    },
    "status": {
     "threads": "ready"
@@ -49823,8 +49827,9 @@
    "made": "2026-11-28",
    "note": "2026-11-28 18:00 PKT · oss · WTF... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-11-28/t-unslop.png",
-    "texts": "threads/THREADS-posts-2026-11-28.txt"
+    "main": "files/threads/2026-11-28/t-unslop.png",
+    "texts": "files/threads/captions/2026-11-28-threads-oss-unslop/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-28.txt"
    },
    "status": {
     "threads": "ready"
@@ -49850,8 +49855,9 @@
    "made": "2026-11-28",
    "note": "2026-11-28 23:00 PKT · free · Please man... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-11-28/t-mroffice.png",
-    "texts": "threads/THREADS-posts-2026-11-28.txt"
+    "main": "files/threads/2026-11-28/t-mroffice.png",
+    "texts": "files/threads/captions/2026-11-28-threads-free-mroffice/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-28.txt"
    },
    "status": {
     "threads": "ready"
@@ -49877,8 +49883,9 @@
    "made": "2026-11-29",
    "note": "2026-11-29 18:00 PKT · oss · Oh my god... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-11-29/t-floorplan.png",
-    "texts": "threads/THREADS-posts-2026-11-29.txt"
+    "main": "files/threads/2026-11-29/t-floorplan.png",
+    "texts": "files/threads/captions/2026-11-29-threads-oss-floorplan/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-29.txt"
    },
    "status": {
     "threads": "ready"
@@ -49904,8 +49911,9 @@
    "made": "2026-11-29",
    "note": "2026-11-29 23:00 PKT · oss · Bro... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-11-29/t-tiny-voca.png",
-    "texts": "threads/THREADS-posts-2026-11-29.txt"
+    "main": "files/threads/2026-11-29/t-tiny-voca.png",
+    "texts": "files/threads/captions/2026-11-29-threads-oss-tiny-voca/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-29.txt"
    },
    "status": {
     "threads": "ready"
@@ -49931,8 +49939,9 @@
    "made": "2026-11-30",
    "note": "2026-11-30 18:00 PKT · oss · No way... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-11-30/t-agent-autoloop.png",
-    "texts": "threads/THREADS-posts-2026-11-30.txt"
+    "main": "files/threads/2026-11-30/t-agent-autoloop.png",
+    "texts": "files/threads/captions/2026-11-30-threads-oss-agent-autoloop/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-30.txt"
    },
    "status": {
     "threads": "ready"
@@ -49958,8 +49967,9 @@
    "made": "2026-11-30",
    "note": "2026-11-30 23:00 PKT · oss · Holy Shit... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-11-30/t-moss-image.png",
-    "texts": "threads/THREADS-posts-2026-11-30.txt"
+    "main": "files/threads/2026-11-30/t-moss-image.png",
+    "texts": "files/threads/captions/2026-11-30-threads-oss-moss-image/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-30.txt"
    },
    "status": {
     "threads": "ready"
@@ -49985,8 +49995,9 @@
    "made": "2026-12-01",
    "note": "2026-12-01 18:00 PKT · oss · WTF... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-01/t-exact.png",
-    "texts": "threads/THREADS-posts-2026-12-01.txt"
+    "main": "files/threads/2026-12-01/t-exact.png",
+    "texts": "files/threads/captions/2026-12-01-threads-oss-exact/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-01.txt"
    },
    "status": {
     "threads": "ready"
@@ -50012,8 +50023,9 @@
    "made": "2026-12-01",
    "note": "2026-12-01 23:00 PKT · free · RIP Descript... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-01/t-scarlet.png",
-    "texts": "threads/THREADS-posts-2026-12-01.txt"
+    "main": "files/threads/2026-12-01/t-scarlet.png",
+    "texts": "files/threads/captions/2026-12-01-threads-free-scarlet/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-01.txt"
    },
    "status": {
     "threads": "ready"
@@ -50039,8 +50051,9 @@
    "made": "2026-12-02",
    "note": "2026-12-02 18:00 PKT · oss · Okay wait... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-02/t-pinky.png",
-    "texts": "threads/THREADS-posts-2026-12-02.txt"
+    "main": "files/threads/2026-12-02/t-pinky.png",
+    "texts": "files/threads/captions/2026-12-02-threads-oss-pinky/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-02.txt"
    },
    "status": {
     "threads": "ready"
@@ -50066,8 +50079,9 @@
    "made": "2026-12-02",
    "note": "2026-12-02 23:00 PKT · oss · Dude... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-02/t-kensaku.png",
-    "texts": "threads/THREADS-posts-2026-12-02.txt"
+    "main": "files/threads/2026-12-02/t-kensaku.png",
+    "texts": "files/threads/captions/2026-12-02-threads-oss-kensaku/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-02.txt"
    },
    "status": {
     "threads": "ready"
@@ -50093,8 +50107,9 @@
    "made": "2026-12-03",
    "note": "2026-12-03 18:00 PKT · oss · Not gonna lie... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-03/t-ui.png",
-    "texts": "threads/THREADS-posts-2026-12-03.txt"
+    "main": "files/threads/2026-12-03/t-ui.png",
+    "texts": "files/threads/captions/2026-12-03-threads-oss-ui/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-03.txt"
    },
    "status": {
     "threads": "ready"
@@ -50120,8 +50135,9 @@
    "made": "2026-12-03",
    "note": "2026-12-03 23:00 PKT · oss · Please man... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-03/t-ming-3.0-tts.png",
-    "texts": "threads/THREADS-posts-2026-12-03.txt"
+    "main": "files/threads/2026-12-03/t-ming-3.0-tts.png",
+    "texts": "files/threads/captions/2026-12-03-threads-oss-ming-3-0-tts/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-03.txt"
    },
    "status": {
     "threads": "ready"
@@ -50147,8 +50163,9 @@
    "made": "2026-12-04",
    "note": "2026-12-04 18:00 PKT · oss · Bro... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-04/t-soduwork.png",
-    "texts": "threads/THREADS-posts-2026-12-04.txt"
+    "main": "files/threads/2026-12-04/t-soduwork.png",
+    "texts": "files/threads/captions/2026-12-04-threads-oss-soduwork/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-04.txt"
    },
    "status": {
     "threads": "ready"
@@ -50174,8 +50191,9 @@
    "made": "2026-12-04",
    "note": "2026-12-04 23:00 PKT · oss · WTF... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-04/t-openset-llm.png",
-    "texts": "threads/THREADS-posts-2026-12-04.txt"
+    "main": "files/threads/2026-12-04/t-openset-llm.png",
+    "texts": "files/threads/captions/2026-12-04-threads-oss-openset-llm/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-04.txt"
    },
    "status": {
     "threads": "ready"
@@ -50201,8 +50219,9 @@
    "made": "2026-12-05",
    "note": "2026-12-05 18:00 PKT · free · RIP AI subscriptions... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-05/t-anymodelbot.png",
-    "texts": "threads/THREADS-posts-2026-12-05.txt"
+    "main": "files/threads/2026-12-05/t-anymodelbot.png",
+    "texts": "files/threads/captions/2026-12-05-threads-free-anymodelbot/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-05.txt"
    },
    "status": {
     "threads": "ready"
@@ -50228,8 +50247,9 @@
    "made": "2026-12-05",
    "note": "2026-12-05 23:00 PKT · oss · Oh my god... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-05/t-browse.png",
-    "texts": "threads/THREADS-posts-2026-12-05.txt"
+    "main": "files/threads/2026-12-05/t-browse.png",
+    "texts": "files/threads/captions/2026-12-05-threads-oss-browse/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-05.txt"
    },
    "status": {
     "threads": "ready"
@@ -50255,8 +50275,9 @@
    "made": "2026-12-06",
    "note": "2026-12-06 18:00 PKT · oss · No way... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-06/t-mobile-agent-testers.png",
-    "texts": "threads/THREADS-posts-2026-12-06.txt"
+    "main": "files/threads/2026-12-06/t-mobile-agent-testers.png",
+    "texts": "files/threads/captions/2026-12-06-threads-oss-mobile-agent-testers/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-06.txt"
    },
    "status": {
     "threads": "ready"
@@ -50282,8 +50303,9 @@
    "made": "2026-12-06",
    "note": "2026-12-06 23:00 PKT · oss · Dude... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-06/t-safe-anything.png",
-    "texts": "threads/THREADS-posts-2026-12-06.txt"
+    "main": "files/threads/2026-12-06/t-safe-anything.png",
+    "texts": "files/threads/captions/2026-12-06-threads-oss-safe-anything/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-06.txt"
    },
    "status": {
     "threads": "ready"
@@ -50309,8 +50331,9 @@
    "made": "2026-12-07",
    "note": "2026-12-07 18:00 PKT · oss · Holy Shit... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-07/t-linger.png",
-    "texts": "threads/THREADS-posts-2026-12-07.txt"
+    "main": "files/threads/2026-12-07/t-linger.png",
+    "texts": "files/threads/captions/2026-12-07-threads-oss-linger/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-07.txt"
    },
    "status": {
     "threads": "ready"
@@ -50336,8 +50359,9 @@
    "made": "2026-12-07",
    "note": "2026-12-07 23:00 PKT · oss · Okay wait... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-07/t-sophon-realtime.png",
-    "texts": "threads/THREADS-posts-2026-12-07.txt"
+    "main": "files/threads/2026-12-07/t-sophon-realtime.png",
+    "texts": "files/threads/captions/2026-12-07-threads-oss-sophon-realtime/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-07.txt"
    },
    "status": {
     "threads": "ready"
@@ -50363,8 +50387,9 @@
    "made": "2026-12-08",
    "note": "2026-12-08 18:00 PKT · free · Please man... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-08/t-freefield.png",
-    "texts": "threads/THREADS-posts-2026-12-08.txt"
+    "main": "files/threads/2026-12-08/t-freefield.png",
+    "texts": "files/threads/captions/2026-12-08-threads-free-freefield/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-08.txt"
    },
    "status": {
     "threads": "ready"
@@ -50390,8 +50415,9 @@
    "made": "2026-12-08",
    "note": "2026-12-08 23:00 PKT · oss · Bro... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-08/t-reason-network.png",
-    "texts": "threads/THREADS-posts-2026-12-08.txt"
+    "main": "files/threads/2026-12-08/t-reason-network.png",
+    "texts": "files/threads/captions/2026-12-08-threads-oss-reason-network/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-08.txt"
    },
    "status": {
     "threads": "ready"
@@ -50417,8 +50443,9 @@
    "made": "2026-12-09",
    "note": "2026-12-09 18:00 PKT · oss · WTF... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-09/t-agy-fast.png",
-    "texts": "threads/THREADS-posts-2026-12-09.txt"
+    "main": "files/threads/2026-12-09/t-agy-fast.png",
+    "texts": "files/threads/captions/2026-12-09-threads-oss-agy-fast/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-09.txt"
    },
    "status": {
     "threads": "ready"
@@ -50444,8 +50471,9 @@
    "made": "2026-12-09",
    "note": "2026-12-09 23:00 PKT · oss · Not gonna lie... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-09/t-minicpm-ocr.png",
-    "texts": "threads/THREADS-posts-2026-12-09.txt"
+    "main": "files/threads/2026-12-09/t-minicpm-ocr.png",
+    "texts": "files/threads/captions/2026-12-09-threads-oss-minicpm-ocr/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-09.txt"
    },
    "status": {
     "threads": "ready"
@@ -50471,8 +50499,9 @@
    "made": "2026-12-10",
    "note": "2026-12-10 18:00 PKT · oss · Oh my god... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-10/t-openjutsu.png",
-    "texts": "threads/THREADS-posts-2026-12-10.txt"
+    "main": "files/threads/2026-12-10/t-openjutsu.png",
+    "texts": "files/threads/captions/2026-12-10-threads-oss-openjutsu/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-10.txt"
    },
    "status": {
     "threads": "ready"
@@ -50498,8 +50527,9 @@
    "made": "2026-12-10",
    "note": "2026-12-10 23:00 PKT · oss · Dude... opener",
    "files": {
-    "main": "dashboard/files/threads/2026-12-10/t-songe.png",
-    "texts": "threads/THREADS-posts-2026-12-10.txt"
+    "main": "files/threads/2026-12-10/t-songe.png",
+    "texts": "files/threads/captions/2026-12-10-threads-oss-songe/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-10.txt"
    },
    "status": {
     "threads": "ready"
@@ -50525,8 +50555,9 @@
    "made": "2026-11-26",
    "note": "2026-11-26 20:30 PKT · meme · drake",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-11-26-drake.jpg",
-    "texts": "threads/THREADS-posts-2026-11-26.txt"
+    "main": "files/threads/memes/2026-11-26-drake.jpg",
+    "texts": "files/threads/captions/2026-11-26-threads-meme-me-after-following-this-acc/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-26.txt"
    },
    "status": {
     "threads": "ready"
@@ -50552,8 +50583,9 @@
    "made": "2026-11-27",
    "note": "2026-11-27 20:30 PKT · meme · distracted",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-11-27-distracted.jpg",
-    "texts": "threads/THREADS-posts-2026-11-27.txt"
+    "main": "files/threads/memes/2026-11-27-distracted.jpg",
+    "texts": "files/threads/captions/2026-11-27-threads-meme-every-model-launch-week/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-27.txt"
    },
    "status": {
     "threads": "ready"
@@ -50579,8 +50611,9 @@
    "made": "2026-11-28",
    "note": "2026-11-28 20:30 PKT · meme · gru",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-11-28-gru.jpg",
-    "texts": "threads/THREADS-posts-2026-11-28.txt"
+    "main": "files/threads/memes/2026-11-28-gru.jpg",
+    "texts": "files/threads/captions/2026-11-28-threads-meme-the-vibe-coding-master-plan/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-28.txt"
    },
    "status": {
     "threads": "ready"
@@ -50606,8 +50639,9 @@
    "made": "2026-11-29",
    "note": "2026-11-29 20:30 PKT · meme · panik",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-11-29-panik.jpg",
-    "texts": "threads/THREADS-posts-2026-11-29.txt"
+    "main": "files/threads/memes/2026-11-29-panik.jpg",
+    "texts": "files/threads/captions/2026-11-29-threads-meme-agent-mode-unsupervised/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-29.txt"
    },
    "status": {
     "threads": "ready"
@@ -50633,8 +50667,9 @@
    "made": "2026-11-30",
    "note": "2026-11-30 20:30 PKT · meme · fine",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-11-30-fine.jpg",
-    "texts": "threads/THREADS-posts-2026-11-30.txt"
+    "main": "files/threads/memes/2026-11-30-fine.jpg",
+    "texts": "files/threads/captions/2026-11-30-threads-meme-trust-the-process/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-11-30.txt"
    },
    "status": {
     "threads": "ready"
@@ -50660,8 +50695,9 @@
    "made": "2026-12-01",
    "note": "2026-12-01 20:30 PKT · meme · buttons",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-01-buttons.jpg",
-    "texts": "threads/THREADS-posts-2026-12-01.txt"
+    "main": "files/threads/memes/2026-12-01-buttons.jpg",
+    "texts": "files/threads/captions/2026-12-01-threads-meme-code-review-honestly/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-01.txt"
    },
    "status": {
     "threads": "ready"
@@ -50687,8 +50723,9 @@
    "made": "2026-12-02",
    "note": "2026-12-02 20:30 PKT · meme · pikachu",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-02-pikachu.jpg",
-    "texts": "threads/THREADS-posts-2026-12-02.txt"
+    "main": "files/threads/memes/2026-12-02-pikachu.jpg",
+    "texts": "files/threads/captions/2026-12-02-threads-meme-who-could-have-seen-this-co/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-02.txt"
    },
    "status": {
     "threads": "ready"
@@ -50714,8 +50751,9 @@
    "made": "2026-12-03",
    "note": "2026-12-03 20:30 PKT · meme · harold",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-03-harold.jpg",
-    "texts": "threads/THREADS-posts-2026-12-03.txt"
+    "main": "files/threads/memes/2026-12-03-harold.jpg",
+    "texts": "files/threads/captions/2026-12-03-threads-meme-freelancers-know/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-03.txt"
    },
    "status": {
     "threads": "ready"
@@ -50741,8 +50779,9 @@
    "made": "2026-12-04",
    "note": "2026-12-04 20:30 PKT · meme · monkey",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-04-monkey.jpg",
-    "texts": "threads/THREADS-posts-2026-12-04.txt"
+    "main": "files/threads/memes/2026-12-04-monkey.jpg",
+    "texts": "files/threads/captions/2026-12-04-threads-meme-don-t-ask/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-04.txt"
    },
    "status": {
     "threads": "ready"
@@ -50768,8 +50807,9 @@
    "made": "2026-12-05",
    "note": "2026-12-05 20:30 PKT · meme · rollsafe",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-05-rollsafe.jpg",
-    "texts": "threads/THREADS-posts-2026-12-05.txt"
+    "main": "files/threads/memes/2026-12-05-rollsafe.jpg",
+    "texts": "files/threads/captions/2026-12-05-threads-meme-big-brain-devops/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-05.txt"
    },
    "status": {
     "threads": "ready"
@@ -50795,8 +50835,9 @@
    "made": "2026-12-06",
    "note": "2026-12-06 20:30 PKT · meme · skeleton",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-06-skeleton.jpg",
-    "texts": "threads/THREADS-posts-2026-12-06.txt"
+    "main": "files/threads/memes/2026-12-06-skeleton.jpg",
+    "texts": "files/threads/captions/2026-12-06-threads-meme-extended-thinking-extended-/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-06.txt"
    },
    "status": {
     "threads": "ready"
@@ -50822,8 +50863,9 @@
    "made": "2026-12-07",
    "note": "2026-12-07 20:30 PKT · meme · pooh",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-07-pooh.jpg",
-    "texts": "threads/THREADS-posts-2026-12-07.txt"
+    "main": "files/threads/memes/2026-12-07-pooh.jpg",
+    "texts": "files/threads/captions/2026-12-07-threads-meme-same-thing-better-name/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-07.txt"
    },
    "status": {
     "threads": "ready"
@@ -50849,8 +50891,9 @@
    "made": "2026-12-08",
    "note": "2026-12-08 20:30 PKT · meme · clown",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-08-clown.jpg",
-    "texts": "threads/THREADS-posts-2026-12-08.txt"
+    "main": "files/threads/memes/2026-12-08-clown.jpg",
+    "texts": "files/threads/captions/2026-12-08-threads-meme-full-automation/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-08.txt"
    },
    "status": {
     "threads": "ready"
@@ -50876,8 +50919,9 @@
    "made": "2026-12-09",
    "note": "2026-12-09 20:30 PKT · meme · brain",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-09-brain.jpg",
-    "texts": "threads/THREADS-posts-2026-12-09.txt"
+    "main": "files/threads/memes/2026-12-09-brain.jpg",
+    "texts": "files/threads/captions/2026-12-09-threads-meme-galaxy-brain-move/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-09.txt"
    },
    "status": {
     "threads": "ready"
@@ -50903,8 +50947,9 @@
    "made": "2026-12-10",
    "note": "2026-12-10 20:30 PKT · meme · yelling",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-10-yelling.jpg",
-    "texts": "threads/THREADS-posts-2026-12-10.txt"
+    "main": "files/threads/memes/2026-12-10-yelling.jpg",
+    "texts": "files/threads/captions/2026-12-10-threads-meme-technically-correct/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-10.txt"
    },
    "status": {
     "threads": "ready"
@@ -50930,8 +50975,9 @@
    "made": "2026-12-11",
    "note": "2026-12-11 20:30 PKT · meme · always",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-11-always.jpg",
-    "texts": "threads/memes/2026-12-11-always.json"
+    "main": "files/threads/memes/2026-12-11-always.jpg",
+    "texts": "files/threads/captions/2026-12-11-threads-meme-look-closer/?zip=1",
+    "src_texts": "threads/memes/2026-12-11-always.json"
    },
    "status": {
     "threads": "ready"
@@ -50957,8 +51003,9 @@
    "made": "2026-12-12",
    "note": "2026-12-12 20:30 PKT · meme · leftexit",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-12-leftexit.jpg",
-    "texts": "threads/memes/2026-12-12-leftexit.json"
+    "main": "files/threads/memes/2026-12-12-leftexit.jpg",
+    "texts": "files/threads/captions/2026-12-12-threads-meme-every-single-weekend/?zip=1",
+    "src_texts": "threads/memes/2026-12-12-leftexit.json"
    },
    "status": {
     "threads": "ready"
@@ -50984,8 +51031,9 @@
    "made": "2026-12-13",
    "note": "2026-12-13 20:30 PKT · meme · buffdoge",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-13-buffdoge.jpg",
-    "texts": "threads/memes/2026-12-13-buffdoge.json"
+    "main": "files/threads/memes/2026-12-13-buffdoge.jpg",
+    "texts": "files/threads/captions/2026-12-13-threads-meme-evolution-but-backwards/?zip=1",
+    "src_texts": "threads/memes/2026-12-13-buffdoge.json"
    },
    "status": {
     "threads": "ready"
@@ -51011,8 +51059,9 @@
    "made": "2026-12-14",
    "note": "2026-12-14 20:30 PKT · meme · anakin",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-14-anakin.jpg",
-    "texts": "threads/memes/2026-12-14-anakin.json"
+    "main": "files/threads/memes/2026-12-14-anakin.jpg",
+    "texts": "files/threads/captions/2026-12-14-threads-meme-asking-the-important-questi/?zip=1",
+    "src_texts": "threads/memes/2026-12-14-anakin.json"
    },
    "status": {
     "threads": "ready"
@@ -51038,8 +51087,9 @@
    "made": "2026-12-15",
    "note": "2026-12-15 20:30 PKT · meme · pigeon",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-15-pigeon.jpg",
-    "texts": "threads/memes/2026-12-15-pigeon.json"
+    "main": "files/threads/memes/2026-12-15-pigeon.jpg",
+    "texts": "files/threads/captions/2026-12-15-threads-meme-funding-rounds-in-2026/?zip=1",
+    "src_texts": "threads/memes/2026-12-15-pigeon.json"
    },
    "status": {
     "threads": "ready"
@@ -51065,8 +51115,9 @@
    "made": "2026-12-16",
    "note": "2026-12-16 20:30 PKT · meme · bellcurve",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-16-bellcurve.jpg",
-    "texts": "threads/memes/2026-12-16-bellcurve.json"
+    "main": "files/threads/memes/2026-12-16-bellcurve.jpg",
+    "texts": "files/threads/captions/2026-12-16-threads-meme-the-midwit-ai-setup/?zip=1",
+    "src_texts": "threads/memes/2026-12-16-bellcurve.json"
    },
    "status": {
     "threads": "ready"
@@ -51092,8 +51143,9 @@
    "made": "2026-12-17",
    "note": "2026-12-17 20:30 PKT · meme · uno",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-17-uno.jpg",
-    "texts": "threads/memes/2026-12-17-uno.json"
+    "main": "files/threads/memes/2026-12-17-uno.jpg",
+    "texts": "files/threads/captions/2026-12-17-threads-meme-not-today/?zip=1",
+    "src_texts": "threads/memes/2026-12-17-uno.json"
    },
    "status": {
     "threads": "ready"
@@ -51119,8 +51171,9 @@
    "made": "2026-12-18",
    "note": "2026-12-18 20:30 PKT · meme · changemymind",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-18-changemymind.jpg",
-    "texts": "threads/memes/2026-12-18-changemymind.json"
+    "main": "files/threads/memes/2026-12-18-changemymind.jpg",
+    "texts": "files/threads/captions/2026-12-18-threads-meme-prove-me-wrong/?zip=1",
+    "src_texts": "threads/memes/2026-12-18-changemymind.json"
    },
    "status": {
     "threads": "ready"
@@ -51146,8 +51199,9 @@
    "made": "2026-12-19",
    "note": "2026-12-19 20:30 PKT · meme · disaster",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-19-disaster.jpg",
-    "texts": "threads/memes/2026-12-19-disaster.json"
+    "main": "files/threads/memes/2026-12-19-disaster.jpg",
+    "texts": "files/threads/captions/2026-12-19-threads-meme-mission-accomplished/?zip=1",
+    "src_texts": "threads/memes/2026-12-19-disaster.json"
    },
    "status": {
     "threads": "ready"
@@ -51173,8 +51227,9 @@
    "made": "2026-12-20",
    "note": "2026-12-20 20:30 PKT · meme · drake",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-20-drake.jpg",
-    "texts": "threads/memes/2026-12-20-drake.json"
+    "main": "files/threads/memes/2026-12-20-drake.jpg",
+    "texts": "files/threads/captions/2026-12-20-threads-meme-debugging-in-2026/?zip=1",
+    "src_texts": "threads/memes/2026-12-20-drake.json"
    },
    "status": {
     "threads": "ready"
@@ -51200,8 +51255,9 @@
    "made": "2026-12-21",
    "note": "2026-12-21 20:30 PKT · meme · distracted",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-21-distracted.jpg",
-    "texts": "threads/memes/2026-12-21-distracted.json"
+    "main": "files/threads/memes/2026-12-21-distracted.jpg",
+    "texts": "files/threads/captions/2026-12-21-threads-meme-my-subscriptions-page-is-a-/?zip=1",
+    "src_texts": "threads/memes/2026-12-21-distracted.json"
    },
    "status": {
     "threads": "ready"
@@ -51227,8 +51283,9 @@
    "made": "2026-12-22",
    "note": "2026-12-22 20:30 PKT · meme · gru",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-22-gru.jpg",
-    "texts": "threads/memes/2026-12-22-gru.json"
+    "main": "files/threads/memes/2026-12-22-gru.jpg",
+    "texts": "files/threads/captions/2026-12-22-threads-meme-my-github-stars-page/?zip=1",
+    "src_texts": "threads/memes/2026-12-22-gru.json"
    },
    "status": {
     "threads": "ready"
@@ -51254,8 +51311,9 @@
    "made": "2026-12-23",
    "note": "2026-12-23 20:30 PKT · meme · panik",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-23-panik.jpg",
-    "texts": "threads/memes/2026-12-23-panik.json"
+    "main": "files/threads/memes/2026-12-23-panik.jpg",
+    "texts": "files/threads/captions/2026-12-23-threads-meme-read-the-diff-people/?zip=1",
+    "src_texts": "threads/memes/2026-12-23-panik.json"
    },
    "status": {
     "threads": "ready"
@@ -51281,8 +51339,9 @@
    "made": "2026-12-24",
    "note": "2026-12-24 20:30 PKT · meme · fine",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-24-fine.jpg",
-    "texts": "threads/memes/2026-12-24-fine.json"
+    "main": "files/threads/memes/2026-12-24-fine.jpg",
+    "texts": "files/threads/captions/2026-12-24-threads-meme-technical-debt-speedrun/?zip=1",
+    "src_texts": "threads/memes/2026-12-24-fine.json"
    },
    "status": {
     "threads": "ready"
@@ -51308,8 +51367,9 @@
    "made": "2026-12-25",
    "note": "2026-12-25 20:30 PKT · meme · buttons",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-25-buttons.jpg",
-    "texts": "threads/memes/2026-12-25-buttons.json"
+    "main": "files/threads/memes/2026-12-25-buttons.jpg",
+    "texts": "files/threads/captions/2026-12-25-threads-meme-it-s-called-learning/?zip=1",
+    "src_texts": "threads/memes/2026-12-25-buttons.json"
    },
    "status": {
     "threads": "ready"
@@ -51335,8 +51395,9 @@
    "made": "2026-12-26",
    "note": "2026-12-26 20:30 PKT · meme · pikachu",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-26-pikachu.jpg",
-    "texts": "threads/memes/2026-12-26-pikachu.json"
+    "main": "files/threads/memes/2026-12-26-pikachu.jpg",
+    "texts": "files/threads/captions/2026-12-26-threads-meme-rotate-your-keys/?zip=1",
+    "src_texts": "threads/memes/2026-12-26-pikachu.json"
    },
    "status": {
     "threads": "ready"
@@ -51362,8 +51423,9 @@
    "made": "2026-12-27",
    "note": "2026-12-27 20:30 PKT · meme · harold",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-27-harold.jpg",
-    "texts": "threads/memes/2026-12-27-harold.json"
+    "main": "files/threads/memes/2026-12-27-harold.jpg",
+    "texts": "files/threads/captions/2026-12-27-threads-meme-every-ai-startup-demo/?zip=1",
+    "src_texts": "threads/memes/2026-12-27-harold.json"
    },
    "status": {
     "threads": "ready"
@@ -51389,8 +51451,9 @@
    "made": "2026-12-28",
    "note": "2026-12-28 20:30 PKT · meme · monkey",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-28-monkey.jpg",
-    "texts": "threads/memes/2026-12-28-monkey.json"
+    "main": "files/threads/memes/2026-12-28-monkey.jpg",
+    "texts": "files/threads/captions/2026-12-28-threads-meme-define-tested/?zip=1",
+    "src_texts": "threads/memes/2026-12-28-monkey.json"
    },
    "status": {
     "threads": "ready"
@@ -51416,8 +51479,9 @@
    "made": "2026-12-29",
    "note": "2026-12-29 20:30 PKT · meme · rollsafe",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-29-rollsafe.jpg",
-    "texts": "threads/memes/2026-12-29-rollsafe.json"
+    "main": "files/threads/memes/2026-12-29-rollsafe.jpg",
+    "texts": "files/threads/captions/2026-12-29-threads-meme-financially-wrong-technical/?zip=1",
+    "src_texts": "threads/memes/2026-12-29-rollsafe.json"
    },
    "status": {
     "threads": "ready"
@@ -51443,8 +51507,9 @@
    "made": "2026-12-30",
    "note": "2026-12-30 20:30 PKT · meme · skeleton",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-30-skeleton.jpg",
-    "texts": "threads/memes/2026-12-30-skeleton.json"
+    "main": "files/threads/memes/2026-12-30-skeleton.jpg",
+    "texts": "files/threads/captions/2026-12-30-threads-meme-mac-and-linux-only-as-alway/?zip=1",
+    "src_texts": "threads/memes/2026-12-30-skeleton.json"
    },
    "status": {
     "threads": "ready"
@@ -51470,8 +51535,9 @@
    "made": "2026-12-31",
    "note": "2026-12-31 20:30 PKT · meme · pooh",
    "files": {
-    "main": "dashboard/files/threads/memes/2026-12-31-pooh.jpg",
-    "texts": "threads/memes/2026-12-31-pooh.json"
+    "main": "files/threads/memes/2026-12-31-pooh.jpg",
+    "texts": "files/threads/captions/2026-12-31-threads-meme-startup-naming-101/?zip=1",
+    "src_texts": "threads/memes/2026-12-31-pooh.json"
    },
    "status": {
     "threads": "ready"
@@ -51497,8 +51563,9 @@
    "made": "2027-01-01",
    "note": "2027-01-01 20:30 PKT · meme · clown",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-01-clown.jpg",
-    "texts": "threads/memes/2027-01-01-clown.json"
+    "main": "files/threads/memes/2027-01-01-clown.jpg",
+    "texts": "files/threads/captions/2027-01-01-threads-meme-every-ai-tool-every-time/?zip=1",
+    "src_texts": "threads/memes/2027-01-01-clown.json"
    },
    "status": {
     "threads": "ready"
@@ -51524,8 +51591,9 @@
    "made": "2027-01-02",
    "note": "2027-01-02 20:30 PKT · meme · brain",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-02-brain.jpg",
-    "texts": "threads/memes/2027-01-02-brain.json"
+    "main": "files/threads/memes/2027-01-02-brain.jpg",
+    "texts": "files/threads/captions/2027-01-02-threads-meme-multi-agent-workflow/?zip=1",
+    "src_texts": "threads/memes/2027-01-02-brain.json"
    },
    "status": {
     "threads": "ready"
@@ -51551,8 +51619,9 @@
    "made": "2027-01-03",
    "note": "2027-01-03 20:30 PKT · meme · yelling",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-03-yelling.jpg",
-    "texts": "threads/memes/2027-01-03-yelling.json"
+    "main": "files/threads/memes/2027-01-03-yelling.jpg",
+    "texts": "files/threads/captions/2027-01-03-threads-meme-new-excuse-unlocked/?zip=1",
+    "src_texts": "threads/memes/2027-01-03-yelling.json"
    },
    "status": {
     "threads": "ready"
@@ -51578,8 +51647,9 @@
    "made": "2027-01-04",
    "note": "2027-01-04 20:30 PKT · meme · always",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-04-always.jpg",
-    "texts": "threads/memes/2027-01-04-always.json"
+    "main": "files/threads/memes/2027-01-04-always.jpg",
+    "texts": "files/threads/captions/2027-01-04-threads-meme-the-secret-of-ai/?zip=1",
+    "src_texts": "threads/memes/2027-01-04-always.json"
    },
    "status": {
     "threads": "ready"
@@ -51605,8 +51675,9 @@
    "made": "2027-01-05",
    "note": "2027-01-05 20:30 PKT · meme · leftexit",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-05-leftexit.jpg",
-    "texts": "threads/memes/2027-01-05-leftexit.json"
+    "main": "files/threads/memes/2027-01-05-leftexit.jpg",
+    "texts": "files/threads/captions/2027-01-05-threads-meme-focus-never-heard-of-it/?zip=1",
+    "src_texts": "threads/memes/2027-01-05-leftexit.json"
    },
    "status": {
     "threads": "ready"
@@ -51632,8 +51703,9 @@
    "made": "2027-01-06",
    "note": "2027-01-06 20:30 PKT · meme · buffdoge",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-06-buffdoge.jpg",
-    "texts": "threads/memes/2027-01-06-buffdoge.json"
+    "main": "files/threads/memes/2027-01-06-buffdoge.jpg",
+    "texts": "files/threads/captions/2027-01-06-threads-meme-choose-wisely/?zip=1",
+    "src_texts": "threads/memes/2027-01-06-buffdoge.json"
    },
    "status": {
     "threads": "ready"
@@ -51659,8 +51731,9 @@
    "made": "2027-01-07",
    "note": "2027-01-07 20:30 PKT · meme · anakin",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-07-anakin.jpg",
-    "texts": "threads/memes/2027-01-07-anakin.json"
+    "main": "files/threads/memes/2027-01-07-anakin.jpg",
+    "texts": "files/threads/captions/2027-01-07-threads-meme-agent-safety-in-2026/?zip=1",
+    "src_texts": "threads/memes/2027-01-07-anakin.json"
    },
    "status": {
     "threads": "ready"
@@ -51686,8 +51759,9 @@
    "made": "2027-01-08",
    "note": "2027-01-08 20:30 PKT · meme · pigeon",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-08-pigeon.jpg",
-    "texts": "threads/memes/2027-01-08-pigeon.json"
+    "main": "files/threads/memes/2027-01-08-pigeon.jpg",
+    "texts": "files/threads/captions/2027-01-08-threads-meme-agentic-technically/?zip=1",
+    "src_texts": "threads/memes/2027-01-08-pigeon.json"
    },
    "status": {
     "threads": "ready"
@@ -51713,8 +51787,9 @@
    "made": "2027-01-09",
    "note": "2027-01-09 20:30 PKT · meme · bellcurve",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-09-bellcurve.jpg",
-    "texts": "threads/memes/2027-01-09-bellcurve.json"
+    "main": "files/threads/memes/2027-01-09-bellcurve.jpg",
+    "texts": "files/threads/captions/2027-01-09-threads-meme-debugging-tiers/?zip=1",
+    "src_texts": "threads/memes/2027-01-09-bellcurve.json"
    },
    "status": {
     "threads": "ready"
@@ -51740,8 +51815,9 @@
    "made": "2027-01-10",
    "note": "2027-01-10 20:30 PKT · meme · uno",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-10-uno.jpg",
-    "texts": "threads/memes/2027-01-10-uno.json"
+    "main": "files/threads/memes/2027-01-10-uno.jpg",
+    "texts": "files/threads/captions/2027-01-10-threads-meme-fix-stuff/?zip=1",
+    "src_texts": "threads/memes/2027-01-10-uno.json"
    },
    "status": {
     "threads": "ready"
@@ -51767,8 +51843,9 @@
    "made": "2027-01-11",
    "note": "2027-01-11 20:30 PKT · meme · changemymind",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-11-changemymind.jpg",
-    "texts": "threads/memes/2027-01-11-changemymind.json"
+    "main": "files/threads/memes/2027-01-11-changemymind.jpg",
+    "texts": "files/threads/captions/2027-01-11-threads-meme-fight-me-in-the-replies/?zip=1",
+    "src_texts": "threads/memes/2027-01-11-changemymind.json"
    },
    "status": {
     "threads": "ready"
@@ -51794,8 +51871,9 @@
    "made": "2027-01-12",
    "note": "2027-01-12 20:30 PKT · meme · disaster",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-12-disaster.jpg",
-    "texts": "threads/memes/2027-01-12-disaster.json"
+    "main": "files/threads/memes/2027-01-12-disaster.jpg",
+    "texts": "files/threads/captions/2027-01-12-threads-meme-it-works-now-somehow-/?zip=1",
+    "src_texts": "threads/memes/2027-01-12-disaster.json"
    },
    "status": {
     "threads": "ready"
@@ -51821,8 +51899,9 @@
    "made": "2027-01-13",
    "note": "2027-01-13 20:30 PKT · meme · drake",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-13-drake.jpg",
-    "texts": "threads/memes/2027-01-13-drake.json"
+    "main": "files/threads/memes/2027-01-13-drake.jpg",
+    "texts": "files/threads/captions/2027-01-13-threads-meme-test-coverage-honestly/?zip=1",
+    "src_texts": "threads/memes/2027-01-13-drake.json"
    },
    "status": {
     "threads": "ready"
@@ -51848,8 +51927,9 @@
    "made": "2027-01-14",
    "note": "2027-01-14 20:30 PKT · meme · distracted",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-14-distracted.jpg",
-    "texts": "threads/memes/2027-01-14-distracted.json"
+    "main": "files/threads/memes/2027-01-14-distracted.jpg",
+    "texts": "files/threads/captions/2027-01-14-threads-meme-builders-will-understand/?zip=1",
+    "src_texts": "threads/memes/2027-01-14-distracted.json"
    },
    "status": {
     "threads": "ready"
@@ -51875,8 +51955,9 @@
    "made": "2027-01-15",
    "note": "2027-01-15 20:30 PKT · meme · gru",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-15-gru.jpg",
-    "texts": "threads/memes/2027-01-15-gru.json"
+    "main": "files/threads/memes/2027-01-15-gru.jpg",
+    "texts": "files/threads/captions/2027-01-15-threads-meme-the-circle-of-ai-coding/?zip=1",
+    "src_texts": "threads/memes/2027-01-15-gru.json"
    },
    "status": {
     "threads": "ready"
@@ -51902,8 +51983,9 @@
    "made": "2027-01-16",
    "note": "2027-01-16 20:30 PKT · meme · panik",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-16-panik.jpg",
-    "texts": "threads/memes/2027-01-16-panik.json"
+    "main": "files/threads/memes/2027-01-16-panik.jpg",
+    "texts": "files/threads/captions/2027-01-16-threads-meme-cloud-gpus-are-a-lifestyle/?zip=1",
+    "src_texts": "threads/memes/2027-01-16-panik.json"
    },
    "status": {
     "threads": "ready"
@@ -51929,8 +52011,9 @@
    "made": "2027-01-17",
    "note": "2027-01-17 20:30 PKT · meme · fine",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-17-fine.jpg",
-    "texts": "threads/memes/2027-01-17-fine.json"
+    "main": "files/threads/memes/2027-01-17-fine.jpg",
+    "texts": "files/threads/captions/2027-01-17-threads-meme-what-could-go-wrong/?zip=1",
+    "src_texts": "threads/memes/2027-01-17-fine.json"
    },
    "status": {
     "threads": "ready"
@@ -51956,8 +52039,9 @@
    "made": "2027-01-18",
    "note": "2027-01-18 20:30 PKT · meme · buttons",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-18-buttons.jpg",
-    "texts": "threads/memes/2027-01-18-buttons.json"
+    "main": "files/threads/memes/2027-01-18-buttons.jpg",
+    "texts": "files/threads/captions/2027-01-18-threads-meme-you-re-welcome/?zip=1",
+    "src_texts": "threads/memes/2027-01-18-buttons.json"
    },
    "status": {
     "threads": "ready"
@@ -51983,8 +52067,9 @@
    "made": "2027-01-19",
    "note": "2027-01-19 20:30 PKT · meme · pikachu",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-19-pikachu.jpg",
-    "texts": "threads/memes/2027-01-19-pikachu.json"
+    "main": "files/threads/memes/2027-01-19-pikachu.jpg",
+    "texts": "files/threads/captions/2027-01-19-threads-meme-quick-fix-they-said/?zip=1",
+    "src_texts": "threads/memes/2027-01-19-pikachu.json"
    },
    "status": {
     "threads": "ready"
@@ -52010,8 +52095,9 @@
    "made": "2027-01-20",
    "note": "2027-01-20 20:30 PKT · meme · harold",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-20-harold.jpg",
-    "texts": "threads/memes/2027-01-20-harold.json"
+    "main": "files/threads/memes/2027-01-20-harold.jpg",
+    "texts": "files/threads/captions/2027-01-20-threads-meme-senior-prompt-engineer/?zip=1",
+    "src_texts": "threads/memes/2027-01-20-harold.json"
    },
    "status": {
     "threads": "ready"
@@ -52037,8 +52123,9 @@
    "made": "2027-01-21",
    "note": "2027-01-21 20:30 PKT · meme · monkey",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-21-monkey.jpg",
-    "texts": "threads/memes/2027-01-21-monkey.json"
+    "main": "files/threads/memes/2027-01-21-monkey.jpg",
+    "texts": "files/threads/captions/2027-01-21-threads-meme-coding-interviews-in-2026/?zip=1",
+    "src_texts": "threads/memes/2027-01-21-monkey.json"
    },
    "status": {
     "threads": "ready"
@@ -52064,8 +52151,9 @@
    "made": "2027-01-22",
    "note": "2027-01-22 20:30 PKT · meme · rollsafe",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-22-rollsafe.jpg",
-    "texts": "threads/memes/2027-01-22-rollsafe.json"
+    "main": "files/threads/memes/2027-01-22-rollsafe.jpg",
+    "texts": "files/threads/captions/2027-01-22-threads-meme-problem-solved-/?zip=1",
+    "src_texts": "threads/memes/2027-01-22-rollsafe.json"
    },
    "status": {
     "threads": "ready"
@@ -52091,8 +52179,9 @@
    "made": "2027-01-23",
    "note": "2027-01-23 20:30 PKT · meme · skeleton",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-23-skeleton.jpg",
-    "texts": "threads/memes/2027-01-23-skeleton.json"
+    "main": "files/threads/memes/2027-01-23-skeleton.jpg",
+    "texts": "files/threads/captions/2027-01-23-threads-meme-still-waiting/?zip=1",
+    "src_texts": "threads/memes/2027-01-23-skeleton.json"
    },
    "status": {
     "threads": "ready"
@@ -52118,8 +52207,9 @@
    "made": "2027-01-24",
    "note": "2027-01-24 20:30 PKT · meme · pooh",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-24-pooh.jpg",
-    "texts": "threads/memes/2027-01-24-pooh.json"
+    "main": "files/threads/memes/2027-01-24-pooh.jpg",
+    "texts": "files/threads/captions/2027-01-24-threads-meme-upgrade-your-taste/?zip=1",
+    "src_texts": "threads/memes/2027-01-24-pooh.json"
    },
    "status": {
     "threads": "ready"
@@ -52145,8 +52235,9 @@
    "made": "2027-01-25",
    "note": "2027-01-25 20:30 PKT · meme · clown",
    "files": {
-    "main": "dashboard/files/threads/memes/2027-01-25-clown.jpg",
-    "texts": "threads/memes/2027-01-25-clown.json"
+    "main": "files/threads/memes/2027-01-25-clown.jpg",
+    "texts": "files/threads/captions/2027-01-25-threads-meme-skill-issue-speedrun/?zip=1",
+    "src_texts": "threads/memes/2027-01-25-clown.json"
    },
    "status": {
     "threads": "ready"
@@ -52172,8 +52263,9 @@
    "made": "2026-12-11",
    "note": "2026-12-11 18:00 PKT · oss · hyperionaidev/smolmaxxing",
    "files": {
-    "main": "dashboard/files/threads/2026-12-11/t-smolmaxxing.png",
-    "texts": "threads/THREADS-posts-2026-12-11.txt"
+    "main": "files/threads/2026-12-11/t-smolmaxxing.png",
+    "texts": "files/threads/captions/2026-12-11-threads-oss-smolmaxxing-no-way-someone-r/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-11.txt"
    },
    "status": {
     "threads": "ready"
@@ -52199,8 +52291,9 @@
    "made": "2026-12-11",
    "note": "2026-12-11 23:00 PKT · oss · ersinkoc/phonebox",
    "files": {
-    "main": "dashboard/files/threads/2026-12-11/t-phonebox.png",
-    "texts": "threads/THREADS-posts-2026-12-11.txt"
+    "main": "files/threads/2026-12-11/t-phonebox.png",
+    "texts": "files/threads/captions/2026-12-11-threads-oss-phonebox-wtf-your-old-androi/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-11.txt"
    },
    "status": {
     "threads": "ready"
@@ -52226,8 +52319,9 @@
    "made": "2026-12-12",
    "note": "2026-12-12 18:00 PKT · oss · JosssphZhou/poki",
    "files": {
-    "main": "dashboard/files/threads/2026-12-12/t-poki.png",
-    "texts": "threads/THREADS-posts-2026-12-12.txt"
+    "main": "files/threads/2026-12-12/t-poki.png",
+    "texts": "files/threads/captions/2026-12-12-threads-oss-poki-okay-wait-claude-code-c/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-12.txt"
    },
    "status": {
     "threads": "ready"
@@ -52253,8 +52347,9 @@
    "made": "2026-12-12",
    "note": "2026-12-12 23:00 PKT · free · wquguru/cicada",
    "files": {
-    "main": "dashboard/files/threads/2026-12-12/t-cicada.png",
-    "texts": "threads/THREADS-posts-2026-12-12.txt"
+    "main": "files/threads/2026-12-12/t-cicada.png",
+    "texts": "files/threads/captions/2026-12-12-threads-free-cicada-holy-shit-free-live-/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-12.txt"
    },
    "status": {
     "threads": "ready"
@@ -52280,8 +52375,9 @@
    "made": "2026-12-13",
    "note": "2026-12-13 18:00 PKT · oss · JimLiu/open-artifact",
    "files": {
-    "main": "dashboard/files/threads/2026-12-13/t-open-artifact.png",
-    "texts": "threads/THREADS-posts-2026-12-13.txt"
+    "main": "files/threads/2026-12-13/t-open-artifact.png",
+    "texts": "files/threads/captions/2026-12-13-threads-oss-open-artifact-bro-your-agent/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-13.txt"
    },
    "status": {
     "threads": "ready"
@@ -52307,8 +52403,9 @@
    "made": "2026-12-13",
    "note": "2026-12-13 23:00 PKT · oss · alesha-pro/llm.asm",
    "files": {
-    "main": "dashboard/files/threads/2026-12-13/t-llm.asm.png",
-    "texts": "threads/THREADS-posts-2026-12-13.txt"
+    "main": "files/threads/2026-12-13/t-llm.asm.png",
+    "texts": "files/threads/captions/2026-12-13-threads-oss-llm-asm-holy-shit-an-llm-tha/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-13.txt"
    },
    "status": {
     "threads": "ready"
@@ -52334,8 +52431,9 @@
    "made": "2026-12-14",
    "note": "2026-12-14 18:00 PKT · oss · ai-timon/timon",
    "files": {
-    "main": "dashboard/files/threads/2026-12-14/t-timon.png",
-    "texts": "threads/THREADS-posts-2026-12-14.txt"
+    "main": "files/threads/2026-12-14/t-timon.png",
+    "texts": "files/threads/captions/2026-12-14-threads-oss-timon-oh-my-god-an-ai-dev-te/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-14.txt"
    },
    "status": {
     "threads": "ready"
@@ -52361,8 +52459,9 @@
    "made": "2026-12-14",
    "note": "2026-12-14 23:00 PKT · oss · anonnerdfrenzy/survival-llm",
    "files": {
-    "main": "dashboard/files/threads/2026-12-14/t-survival-llm.png",
-    "texts": "threads/THREADS-posts-2026-12-14.txt"
+    "main": "files/threads/2026-12-14/t-survival-llm.png",
+    "texts": "files/threads/captions/2026-12-14-threads-oss-survival-llm-no-way-a-privat/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-14.txt"
    },
    "status": {
     "threads": "ready"
@@ -52388,8 +52487,9 @@
    "made": "2026-12-15",
    "note": "2026-12-15 18:00 PKT · free · yaojingang/GEOInflow",
    "files": {
-    "main": "dashboard/files/threads/2026-12-15/t-geoinflow.png",
-    "texts": "threads/THREADS-posts-2026-12-15.txt"
+    "main": "files/threads/2026-12-15/t-geoinflow.png",
+    "texts": "files/threads/captions/2026-12-15-threads-free-geoinflow-please-man-stop-p/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-15.txt"
    },
    "status": {
     "threads": "ready"
@@ -52415,8 +52515,9 @@
    "made": "2026-12-15",
    "note": "2026-12-15 23:00 PKT · oss · alexeyw/lot-map",
    "files": {
-    "main": "dashboard/files/threads/2026-12-15/t-lot-map.png",
-    "texts": "threads/THREADS-posts-2026-12-15.txt"
+    "main": "files/threads/2026-12-15/t-lot-map.png",
+    "texts": "files/threads/captions/2026-12-15-threads-oss-lot-map-dude-claude-code-s-t/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-15.txt"
    },
    "status": {
     "threads": "ready"
@@ -52442,8 +52543,9 @@
    "made": "2026-12-16",
    "note": "2026-12-16 18:00 PKT · oss · sybil-solutions/inference-optimisation-skill",
    "files": {
-    "main": "dashboard/files/threads/2026-12-16/t-inference-optimisation-skill.png",
-    "texts": "threads/THREADS-posts-2026-12-16.txt"
+    "main": "files/threads/2026-12-16/t-inference-optimisation-skill.png",
+    "texts": "files/threads/captions/2026-12-16-threads-oss-inference-optimisation-skill/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-16.txt"
    },
    "status": {
     "threads": "ready"
@@ -52469,8 +52571,9 @@
    "made": "2026-12-16",
    "note": "2026-12-16 23:00 PKT · oss · linknimiball1974/ai-texture-forge",
    "files": {
-    "main": "dashboard/files/threads/2026-12-16/t-ai-texture-forge.png",
-    "texts": "threads/THREADS-posts-2026-12-16.txt"
+    "main": "files/threads/2026-12-16/t-ai-texture-forge.png",
+    "texts": "files/threads/captions/2026-12-16-threads-oss-ai-texture-forge-oh-my-god-a/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-16.txt"
    },
    "status": {
     "threads": "ready"
@@ -52496,8 +52599,9 @@
    "made": "2026-12-17",
    "note": "2026-12-17 18:00 PKT · oss · devvmhq/devvm",
    "files": {
-    "main": "dashboard/files/threads/2026-12-17/t-devvm.png",
-    "texts": "threads/THREADS-posts-2026-12-17.txt"
+    "main": "files/threads/2026-12-17/t-devvm.png",
+    "texts": "files/threads/captions/2026-12-17-threads-oss-devvm-not-gonna-lie-every-pr/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-17.txt"
    },
    "status": {
     "threads": "ready"
@@ -52523,8 +52627,9 @@
    "made": "2026-12-17",
    "note": "2026-12-17 23:00 PKT · oss · agentes-chat/agentes-chat",
    "files": {
-    "main": "dashboard/files/threads/2026-12-17/t-agentes-chat.png",
-    "texts": "threads/THREADS-posts-2026-12-17.txt"
+    "main": "files/threads/2026-12-17/t-agentes-chat.png",
+    "texts": "files/threads/captions/2026-12-17-threads-oss-agentes-chat-rip-slack-a-sel/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-17.txt"
    },
    "status": {
     "threads": "ready"
@@ -52550,8 +52655,9 @@
    "made": "2026-12-18",
    "note": "2026-12-18 18:00 PKT · oss · ysunyang4/Nexus",
    "files": {
-    "main": "dashboard/files/threads/2026-12-18/t-nexus.png",
-    "texts": "threads/THREADS-posts-2026-12-18.txt"
+    "main": "files/threads/2026-12-18/t-nexus.png",
+    "texts": "files/threads/captions/2026-12-18-threads-oss-nexus-no-way-one-local-mcp-s/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-18.txt"
    },
    "status": {
     "threads": "ready"
@@ -52577,8 +52683,9 @@
    "made": "2026-12-18",
    "note": "2026-12-18 23:00 PKT · oss · looplj/reveric",
    "files": {
-    "main": "dashboard/files/threads/2026-12-18/t-reveric.png",
-    "texts": "threads/THREADS-posts-2026-12-18.txt"
+    "main": "files/threads/2026-12-18/t-reveric.png",
+    "texts": "files/threads/captions/2026-12-18-threads-oss-reveric-dude-a-free-studio-t/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-18.txt"
    },
    "status": {
     "threads": "ready"
@@ -52604,8 +52711,9 @@
    "made": "2026-12-19",
    "note": "2026-12-19 18:00 PKT · free · fendouai/ViralForge",
    "files": {
-    "main": "dashboard/files/threads/2026-12-19/t-viralforge.png",
-    "texts": "threads/THREADS-posts-2026-12-19.txt"
+    "main": "files/threads/2026-12-19/t-viralforge.png",
+    "texts": "files/threads/captions/2026-12-19-threads-free-viralforge-please-man-stop-/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-19.txt"
    },
    "status": {
     "threads": "ready"
@@ -52631,8 +52739,9 @@
    "made": "2026-12-19",
    "note": "2026-12-19 23:00 PKT · oss · Dodaios/ste80-humanizer",
    "files": {
-    "main": "dashboard/files/threads/2026-12-19/t-ste80-humanizer.png",
-    "texts": "threads/THREADS-posts-2026-12-19.txt"
+    "main": "files/threads/2026-12-19/t-ste80-humanizer.png",
+    "texts": "files/threads/captions/2026-12-19-threads-oss-ste80-humanizer-not-gonna-li/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-19.txt"
    },
    "status": {
     "threads": "ready"
@@ -52658,8 +52767,9 @@
    "made": "2026-12-20",
    "note": "2026-12-20 18:00 PKT · oss · wangzan101/Mika",
    "files": {
-    "main": "dashboard/files/threads/2026-12-20/t-mika.png",
-    "texts": "threads/THREADS-posts-2026-12-20.txt"
+    "main": "files/threads/2026-12-20/t-mika.png",
+    "texts": "files/threads/captions/2026-12-20-threads-oss-mika-wtf-an-android-assistan/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-20.txt"
    },
    "status": {
     "threads": "ready"
@@ -52685,8 +52795,9 @@
    "made": "2026-12-20",
    "note": "2026-12-20 23:00 PKT · oss · DuskBotAI/duskbot",
    "files": {
-    "main": "dashboard/files/threads/2026-12-20/t-duskbot.png",
-    "texts": "threads/THREADS-posts-2026-12-20.txt"
+    "main": "files/threads/2026-12-20/t-duskbot.png",
+    "texts": "files/threads/captions/2026-12-20-threads-oss-duskbot-bro-every-ai-bot-now/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-20.txt"
    },
    "status": {
     "threads": "ready"
@@ -52712,8 +52823,9 @@
    "made": "2026-12-21",
    "note": "2026-12-21 18:00 PKT · oss · pmndre/pine",
    "files": {
-    "main": "dashboard/files/threads/2026-12-21/t-pine.png",
-    "texts": "threads/THREADS-posts-2026-12-21.txt"
+    "main": "files/threads/2026-12-21/t-pine.png",
+    "texts": "files/threads/captions/2026-12-21-threads-oss-pine-okay-wait-an-ai-agent-t/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-21.txt"
    },
    "status": {
     "threads": "ready"
@@ -52739,8 +52851,9 @@
    "made": "2026-12-21",
    "note": "2026-12-21 23:00 PKT · oss · islandmed/SculptForge",
    "files": {
-    "main": "dashboard/files/threads/2026-12-21/t-sculptforge.png",
-    "texts": "threads/THREADS-posts-2026-12-21.txt"
+    "main": "files/threads/2026-12-21/t-sculptforge.png",
+    "texts": "files/threads/captions/2026-12-21-threads-oss-sculptforge-rip-zbrush-a-fre/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-21.txt"
    },
    "status": {
     "threads": "ready"
@@ -52766,8 +52879,9 @@
    "made": "2026-12-22",
    "note": "2026-12-22 18:00 PKT · free · Ciao1019/ArcMD",
    "files": {
-    "main": "dashboard/files/threads/2026-12-22/t-arcmd.png",
-    "texts": "threads/THREADS-posts-2026-12-22.txt"
+    "main": "files/threads/2026-12-22/t-arcmd.png",
+    "texts": "files/threads/captions/2026-12-22-threads-free-arcmd-bro-stop-paying-for-n/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-22.txt"
    },
    "status": {
     "threads": "ready"
@@ -52793,8 +52907,9 @@
    "made": "2026-12-22",
    "note": "2026-12-22 23:00 PKT · oss · TIGER-AI-Lab/WebsiteBench",
    "files": {
-    "main": "dashboard/files/threads/2026-12-22/t-websitebench.png",
-    "texts": "threads/THREADS-posts-2026-12-22.txt"
+    "main": "files/threads/2026-12-22/t-websitebench.png",
+    "texts": "files/threads/captions/2026-12-22-threads-oss-websitebench-wtf-ai-agents-h/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-22.txt"
    },
    "status": {
     "threads": "ready"
@@ -52820,8 +52935,9 @@
    "made": "2026-12-23",
    "note": "2026-12-23 18:00 PKT · oss · lxe/phoneuse",
    "files": {
-    "main": "dashboard/files/threads/2026-12-23/t-phoneuse.png",
-    "texts": "threads/THREADS-posts-2026-12-23.txt"
+    "main": "files/threads/2026-12-23/t-phoneuse.png",
+    "texts": "files/threads/captions/2026-12-23-threads-oss-phoneuse-dude-codex-can-now-/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-23.txt"
    },
    "status": {
     "threads": "ready"
@@ -52847,8 +52963,9 @@
    "made": "2026-12-23",
    "note": "2026-12-23 23:00 PKT · oss · molly554/whiteboard-ai-tutor",
    "files": {
-    "main": "dashboard/files/threads/2026-12-23/t-whiteboard-ai-tutor.png",
-    "texts": "threads/THREADS-posts-2026-12-23.txt"
+    "main": "files/threads/2026-12-23/t-whiteboard-ai-tutor.png",
+    "texts": "files/threads/captions/2026-12-23-threads-oss-whiteboard-ai-tutor-wtf-6-ai/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-23.txt"
    },
    "status": {
     "threads": "ready"
@@ -52874,8 +52991,9 @@
    "made": "2026-12-24",
    "note": "2026-12-24 18:00 PKT · oss · w01fb0ss/PiBot",
    "files": {
-    "main": "dashboard/files/threads/2026-12-24/t-pibot.png",
-    "texts": "threads/THREADS-posts-2026-12-24.txt"
+    "main": "files/threads/2026-12-24/t-pibot.png",
+    "texts": "files/threads/captions/2026-12-24-threads-oss-pibot-dude-a-local-ai-team-t/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-24.txt"
    },
    "status": {
     "threads": "ready"
@@ -52901,8 +53019,9 @@
    "made": "2026-12-24",
    "note": "2026-12-24 23:00 PKT · oss · Immortal-Protocols/lastbook",
    "files": {
-    "main": "dashboard/files/threads/2026-12-24/t-lastbook.png",
-    "texts": "threads/THREADS-posts-2026-12-24.txt"
+    "main": "files/threads/2026-12-24/t-lastbook.png",
+    "texts": "files/threads/captions/2026-12-24-threads-oss-lastbook-bro-a-free-offline-/?zip=1",
+    "src_texts": "threads/THREADS-posts-2026-12-24.txt"
    },
    "status": {
     "threads": "ready"

@@ -1,0 +1,6 @@
+Oh my god... an AI dev team that plans, codes, reviews and merges.
+Timon is a local workstation that runs your coding agents as reviewed missions:
+• 6 roles: orchestrator, coder, reviewer, merger + 2
+• 9 agent CLIs incl. Claude, Codex, Copilot, Hermes
+• About 50 bundled plugins
+Repo: github.com/ai-timon/timon

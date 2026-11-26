@@ -1,0 +1,6 @@
+WTF... Expo just built an app framework for AI agents.
+Exact gives Claude Code a loop to build, test and open apps on every platform:
+• 10 driver ops: web, iOS, macOS, Android, Linux, Windows
+• 100 ms p50 target for cold start and reload
+• Ships a ready-made Claude Code prompt
+Repo: github.com/expo/exact

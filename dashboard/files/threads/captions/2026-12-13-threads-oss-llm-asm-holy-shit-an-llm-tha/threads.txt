@@ -1,0 +1,6 @@
+Holy Shit... an LLM that boots as a 24 KB operating system.
+llm.asm runs LLM inference in pure assembly, no OS needed:
+• 14 KB Qwen3 inference binary
+• 24 KB bootable bare-metal Qwen3 OS
+• Mini-GPT trainer at 27,662 tokens/sec
+Repo: github.com/alesha-pro/llm.asm

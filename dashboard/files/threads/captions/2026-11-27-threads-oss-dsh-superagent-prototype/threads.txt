@@ -1,0 +1,6 @@
+Dude... DeepSeek just open-sourced a coding agent that opens its own PRs.
+dsh-superagent watches your GitHub repo and picks up work on its own:
+• Listens to GitHub, plus Feishu if your team uses it
+• Turns a request into a work item, then a pull request
+• 24.6k stars in 26 days
+Repo: github.com/deepseek-ai/dsh-superagent-prototype

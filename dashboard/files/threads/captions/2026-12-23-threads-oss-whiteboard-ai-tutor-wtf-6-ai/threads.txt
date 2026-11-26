@@ -1,0 +1,6 @@
+WTF... 6 AI models were tested as whiteboard teachers.
+whiteboard-ai-tutor turns any lesson into a replayable whiteboard explainer:
+• 6 models, 288 runs, 64 blind-reviewed boards
+• The whole benchmark cost $4.83
+• Replays need no API key or server
+Repo: github.com/molly554/whiteboard-ai-tutor

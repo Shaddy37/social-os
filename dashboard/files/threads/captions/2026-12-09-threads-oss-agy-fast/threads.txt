@@ -1,0 +1,6 @@
+WTF... someone fixed Antigravity's slow turns.
+agy-fast is a local MCP plugin that cuts Antigravity latency and quota use:
+• Built from 55 sessions and 17,302 tool calls
+• 5 tools batch searches, reads, edits and checks
+• Node 20+, zero dependencies
+Repo: github.com/INK-Q/agy-fast

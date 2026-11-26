@@ -1,0 +1,7 @@
+18:00 PKT · oss
+FACTS (never posted)
+• Prettier 19x faster: README, "New in 2.0: Prettier, ported to Rust. 19x faster" (128.6 s to 6.9 s on 2,360 files, Apple M4)
+• json-server 74 MB to 3.5 MB idle: README results table
+• Claude Code + Codex: README "Quick start" (setup registers Claude Code, Codex, Cursor, Gemini CLI, OpenCode)
+• Languages: README (Node TS/JS, Python, C, Go, Ruby, Java, Kotlin, plus PHP, C#, PowerShell unit ports)
+• 9.7k stars, Trendshift #2 repo of the day: GitHub, Nov 26 2026

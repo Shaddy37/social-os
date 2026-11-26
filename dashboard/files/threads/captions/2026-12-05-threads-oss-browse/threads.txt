@@ -1,0 +1,6 @@
+Oh my god... your coding agent can now use your real browser tabs.
+browse is an MCP server plus a Chromium extension for agents:
+• Works with OpenCode, Claude Code, Codex and Cursor
+• Your real tabs, through the extension
+• One-time pairing codes expire in 10 minutes
+Repo: github.com/anomalyco/browse

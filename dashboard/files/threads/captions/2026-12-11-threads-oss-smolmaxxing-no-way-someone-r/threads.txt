@@ -1,0 +1,6 @@
+No way... someone ran an 80B model on a phone.
+smolmaxxing is a local LLM stack that fits 16B to 80B models on small devices:
+• Qwen3-Next 80B running on a phone
+• 7.7 tok/s on a Xiaomi TV Box
+• 8 devices measured in the README
+Repo: github.com/hyperionaidev/smolmaxxing

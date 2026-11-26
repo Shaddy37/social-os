@@ -1,0 +1,6 @@
+Dude... Claude Code's tool calls as a live subway map.
+lot-map is a local Claude Code plugin that draws every tool call and model step:
+• 16 live activity rows by default
+• 13 custom map colors
+• 8 interface languages
+Repo: github.com/alexeyw/lot-map

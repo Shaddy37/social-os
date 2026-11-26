@@ -1,0 +1,6 @@
+Not gonna lie... this 1.3B OCR model reads PDFs better than I do.
+MiniCPM-OCR turns PDFs and images into Markdown or JSON, locally:
+• 1.3B model built only for OCR
+• 93.68 on Real5-OmniDocBench
+• 55% faster with DSpark decoding
+Repo: github.com/OpenBMB/MiniCPM-OCR

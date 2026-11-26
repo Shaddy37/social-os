@@ -1,0 +1,6 @@
+Not gonna lie... every project should get its own VM for Claude.
+devvm gives each project an isolated VM sandbox for your coding agent:
+• Claude Code, Codex, opencode, pi and Cursor CLI
+• VMs start in seconds after the first build
+• Built on Lima 2.2+
+Repo: github.com/devvmhq/devvm

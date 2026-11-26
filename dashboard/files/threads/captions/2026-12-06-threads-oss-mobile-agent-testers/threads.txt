@@ -1,0 +1,6 @@
+No way... 20 AI testers on 20 phones at the same time.
+mobile-agent-testers runs parallel AI testers on iOS and Android emulators:
+• 20 testers, 20 phones, in parallel
+• Paths compile into Maestro flows you can replay
+• Runs on GitHub runners, free for public repos
+Repo: github.com/pierridotite/mobile-agent-testers

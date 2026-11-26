@@ -1,0 +1,6 @@
+Dude... your local coding agent can now learn from your corrections.
+songe is a local training proxy that learns how you work with your agent:
+• Quick Dream takes minutes, Deep Dream an hour+
+• Tested end to end with OpenCode and pi
+• Trains on Apple Silicon (MLX) or NVIDIA/AMD GPUs
+Repo: github.com/sous-labs/songe

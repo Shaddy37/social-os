@@ -1,0 +1,6 @@
+Not gonna lie... Vercel just fixed the worst part of AI-built UIs.
+Vercel's UI SDK teaches coding agents how menus and popups should behave:
+• React, Vue, Svelte, Solid and Web Components
+• Focus, keyboard, popups and drag-drop in one core
+• One command installs it as a skill
+Repo: github.com/vercel-labs/ui

@@ -1,0 +1,6 @@
+Bro... your agent can now make real slides, not dead HTML.
+Open Artifact gives coding agents local editors for slides, docs and dashboards:
+• 9 artifact types
+• Exports PDF, PPTX, PNG and HTML
+• Plugins for Claude Code, Codex and Cursor
+Repo: github.com/JimLiu/open-artifact

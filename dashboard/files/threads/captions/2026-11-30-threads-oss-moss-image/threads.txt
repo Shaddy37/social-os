@@ -1,0 +1,6 @@
+Holy Shit... a 5B open image model that can actually write text.
+MOSS-Image is an open image model built for text rendering and layout:
+• Compact 5B backbone
+• Prompts up to 4K tokens long
+• Layout control for where text and visuals go
+Repo: github.com/OpenMOSS/MOSS-Image

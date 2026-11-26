@@ -1,0 +1,6 @@
+WTF... AI agents had to rebuild 70 real websites by browsing them.
+WebsiteBench tests if an agent can rebuild a site just from exploring it:
+• 70 websites
+• 46,916 hidden test cases
+• 302 to 2,016 tests per task
+Repo: github.com/TIGER-AI-Lab/WebsiteBench

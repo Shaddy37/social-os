@@ -1,0 +1,6 @@
+WTF... a skill that tunes your local LLM for you.
+inference-optimisation-skill lets your agent tune local LLM serving under a memory cap:
+• 43.6 to 53 tok/s decode on an Intel Arc B390
+• KV cache from 264K tokens to 4 x 256K
+• 6 acceptance gates before it ships a config
+Repo: github.com/sybil-solutions/inference-optimisation-skill

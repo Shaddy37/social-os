@@ -1,0 +1,6 @@
+Dude... your coding agent just got a security guard.
+safe-anything is a Rust scanner for code, secrets, dependencies and agent setups:
+• 92 rules in one scanner
+• MCP server for Claude Code and Codex
+• Real run: 1,195 Juice Shop files, 67 findings
+Repo: github.com/erkamyaman/safe-anything

@@ -1,0 +1,6 @@
+Oh my god... swap characters in a video, fully local.
+openjutsu swaps characters and objects in video with open weights:
+• MiniMax H3, SAM 3.1 and Qwen3-VL 8B inside
+• Tested on an RTX 4060 Ti 16 GB
+• A 6 s 480p clip takes about 6 to 13 minutes
+Repo: github.com/D3voz/openjutsu

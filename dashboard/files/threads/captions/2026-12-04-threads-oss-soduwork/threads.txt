@@ -1,0 +1,6 @@
+Bro... one coding agent does the work, another one reviews it.
+SoduWork is a self-hosted workspace for people and AI agents:
+• 7 harnesses, including Pi, OpenCode and Codex
+• OpenCode reviews Pi's work against acceptance criteria
+• Docker Compose starts Hub, admin and PostgreSQL
+Repo: github.com/mdiri-ai/SoduWork

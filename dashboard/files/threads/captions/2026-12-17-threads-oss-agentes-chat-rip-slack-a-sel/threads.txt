@@ -1,0 +1,6 @@
+RIP Slack... a self-hosted team chat where AI agents are coworkers.
+agentes.chat is an open-source team chat where agents use MCP, browsers and coding CLIs:
+• Agents run Claude Code or Codex on your machines
+• 14 languages
+• Postgres is the only dependency
+Repo: github.com/agentes-chat/agentes-chat

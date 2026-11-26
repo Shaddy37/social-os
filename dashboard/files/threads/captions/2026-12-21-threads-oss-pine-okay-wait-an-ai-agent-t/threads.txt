@@ -1,0 +1,6 @@
+Okay wait... an AI agent that wakes up when a folder changes.
+Pine is a local agent harness driven by events, MCP servers and schedules:
+• Wakes on file changes, webhooks or a schedule
+• Runs on llama.cpp, vLLM or LM Studio
+• pine init sets up the browser and a Linux sandbox
+Repo: github.com/pmndre/pine

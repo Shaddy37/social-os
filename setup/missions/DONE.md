@@ -226,3 +226,4 @@ th2 · 2026-11-26 · Threads: 87/87 pieces on the board (60 memes Nov 27 to Jan 
 th3 · 2026-11-26 · Threads: stick-figure memes replaced by 61 real-template memes (24 formats, Nov 26 to Jan 25)
 th4 · 2026-11-26 · Threads: 28/28 repo posts on the board (Dec 11 to 24), shots 28 ok / 0 failed
 th5 · 2026-11-26 · Threads captions on the board (Threads tab, mock, alt text, facts)
+th6 · 2026-11-26 · Threads Main file + Captions zip links fixed

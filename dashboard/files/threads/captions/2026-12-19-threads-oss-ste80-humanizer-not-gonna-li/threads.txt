@@ -1,0 +1,6 @@
+Not gonna lie... this skill makes AI writing sound human.
+ste80-humanizer rewrites AI text into clear, simple technical English:
+• Pass 1 catches 26 AI writing tells
+• Pass 2 applies 15 STE80 structure rules
+• Installs in Claude Code and Cursor via the skills CLI
+Repo: github.com/Dodaios/ste80-humanizer
