@@ -49722,10 +49722,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "WTF... someone made Prettier 19x faster by rewriting it in Rust.\nrust-anything lets Claude Code & Codex rewrite your app in Rust, one piece at a time:\n• Records what your app does, checks every Rust piece against it\n• json-server idle memory: 74 MB → 3.5 MB\n• Works on TypeScript, Python, Go, Ruby, Java & C\nRepo: github.com/erkamyaman/rust-anything"
+     }
+    ]
+   },
+   "alt": "Screenshot of the erkamyaman/rust-anything README on GitHub",
    "thumb": "assets/thumbs/2026-11-26-threads-oss-rust-anything-prettier-19x-f.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Prettier 19x faster: README, \"New in 2.0: Prettier, ported to Rust. 19x faster\" (128.6 s to 6.9 s on 2,360 files, Apple M4)\n• json-server 74 MB to 3.5 MB idle: README results table\n• Claude Code + Codex: README \"Quick start\" (setup registers Claude Code, Codex, Cursor, Gemini CLI, OpenCode)\n• Languages: README (Node TS/JS, Python, C, Go, Ruby, Java, Kotlin, plus PHP, C#, PowerShell unit ports)\n• 9.7k stars, Trendshift #2 repo of the day: GitHub, Nov 26 2026"
   },
   {
    "id": "2026-11-26-threads-oss-yogurt-stop-paying-for-otter",
@@ -49741,10 +49749,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Please man... stop paying for Otter and Granola.\nYogurt is a free, open-source AI notetaker that never joins your call:\n• No meeting bot, it records your mic + system audio\n• Transcribes and summarizes 100% on your Mac, Windows or Linux\n• 99 languages + a local MCP server for your AI apps\nRepo: github.com/FrigadeHQ/yogurt"
+     }
+    ]
+   },
+   "alt": "Screenshot of the FrigadeHQ/yogurt README on GitHub",
    "thumb": "assets/thumbs/2026-11-26-threads-oss-yogurt-stop-paying-for-otter.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• Free, open source, MIT, no account: README FAQ\n• No bot joins: README FAQ \"Does Yogurt join my meetings? No\"\n• Local: whisper.cpp + llama.cpp on your computer, online only for model downloads and updates (README)\n• 99 languages: README \"Multi-language mode transcribes 99 languages\"\n• Local MCP server: README \"What it does\"\n• 3.6k stars, created Nov 10 2026 (GitHub)"
   },
   {
    "id": "2026-11-27-threads-free-neonclipping-opusclip-free-",
@@ -49760,10 +49776,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Holy Shit... OpusClip just got a free twin that runs on your PC.\nNeonClipping turns any YouTube, Twitch or Kick link into captioned 9:16 clips:\n• An 85-min stream clipped in 97 seconds\n• No account, no credits, nothing uploaded\n• 5 caption styles, 52 languages\nGrab it: github.com/iamajmeena/neonclipping"
+     }
+    ]
+   },
+   "alt": "Screenshot of the iamajmeena/neonclipping README on GitHub",
    "thumb": "assets/thumbs/2026-11-27-threads-free-neonclipping-opusclip-free-.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · free\nFACTS (never posted)\n• 85-minute stream in 97 s: README, measured on RTX 2060, Fast mode, 3 clips\n• No account, no subscription, no upload: README intro\n• 5 caption styles (GTA Neon, Impact, Clean, Hormozi, MrBeast) and 52 caption languages: README features\n• OpusClip comparison: README table \"NeonClipping compared with other clippers\"\n• 2.6k stars, created Nov 19 2026 (GitHub). License AGPL-3.0 from Nov 24 2026"
   },
   {
    "id": "2026-11-27-threads-oss-dsh-superagent-prototype",
@@ -49779,10 +49803,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Dude... DeepSeek just open-sourced a coding agent that opens its own PRs.\ndsh-superagent watches your GitHub repo and picks up work on its own:\n• Listens to GitHub, plus Feishu if your team uses it\n• Turns a request into a work item, then a pull request\n• 24.6k stars in 26 days\nRepo: github.com/deepseek-ai/dsh-superagent-prototype"
+     }
+    ]
+   },
+   "alt": "Screenshot of the deepseek-ai/dsh-superagent-prototype README on GitHub",
    "thumb": "assets/thumbs/2026-11-27-threads-oss-dsh-superagent-prototype.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• GitHub + optional Feishu: README\n• Opens work items and answers with a pull request: README\n• 24,604 stars, created 2026-10-31 (GitHub, Nov 26)"
   },
   {
    "id": "2026-11-28-threads-oss-unslop",
@@ -49798,10 +49830,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "WTF... your vibe-coded UI doesn't have to look AI-made anymore.\nunslop is a skill that turns AI-looking UI into a designed interface:\n• Works in Claude Code, Codex and Antigravity\n• Next.js, React, Vue, Svelte, Tailwind or plain HTML\n• 21.8k stars in 4 weeks\nRepo: github.com/heydamir/unslop"
+     }
+    ]
+   },
+   "alt": "Screenshot of the heydamir/unslop README on GitHub",
    "thumb": "assets/thumbs/2026-11-28-threads-oss-unslop.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Claude Code, Codex, Google Antigravity: README\n• Next.js, React, Vue, Svelte, Tailwind, plain HTML/CSS: README\n• 21,793 stars, created 2026-10-29 (GitHub, Nov 26)"
   },
   {
    "id": "2026-11-28-threads-free-mroffice",
@@ -49817,10 +49857,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Please man... stop paying for Office just to edit a PDF.\nMROffice is an open-source AI office suite with 5 editors:\n• Documents, Spreadsheets, Presentations, PDF and Code\n• AI built into the whole suite\n• Free embed plan: 1,000 sessions a month on localhost\nGrab it: github.com/XinaTian/MROffice"
+     }
+    ]
+   },
+   "alt": "Screenshot of the XinaTian/MROffice README on GitHub",
    "thumb": "assets/thumbs/2026-11-28-threads-free-mroffice.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · free\nFACTS (never posted)\n• 5 editors: README\n• \"AI office suite\": README\n• Free embed plan 1,000 sessions/month on localhost: README\n• 4,954 stars, created 2026-11-10 (GitHub)"
   },
   {
    "id": "2026-11-29-threads-oss-floorplan",
@@ -49836,10 +49884,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Oh my god... Claude Code can now draw a map of the app it built.\nFloorplan is a Claude Code and Codex plugin that explains your codebase in plain English:\n• Reads the code, draws an interactive map\n• Shows outside services like Stripe and SendGrid\n• Node 18+, zero dependencies\nRepo: github.com/haydenschmitty/floorplan"
+     }
+    ]
+   },
+   "alt": "Screenshot of the haydenschmitty/floorplan README on GitHub",
    "thumb": "assets/thumbs/2026-11-29-threads-oss-floorplan.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Reads codebase, draws interactive map: README\n• Stripe and SendGrid in the map: README\n• Node 18+, zero-dependencies badge: README\n• 6,875 stars, created 2026-10-27 (GitHub)"
   },
   {
    "id": "2026-11-29-threads-oss-tiny-voca",
@@ -49855,10 +49911,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Bro... this text-to-speech model is 18 MB.\ntiny-voca is an open TTS model that runs on your CPU or right in the browser:\n• 4.5M parameters, 18 MB total\n• About 70x real time on 4 CPU threads\n• 2 voices at 24 kHz, ONNX Runtime Web support\nRepo: github.com/n4ze3m/tiny-voca"
+     }
+    ]
+   },
+   "alt": "Screenshot of the n4ze3m/tiny-voca README on GitHub",
    "thumb": "assets/thumbs/2026-11-29-threads-oss-tiny-voca.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 4,537,291 params, 18 MB: README\n• ~70x real time on four CPU threads: README\n• F2 and M2 voices at 24 kHz; ONNX Runtime Web: README\n• 906 stars, created 2026-11-14 (GitHub)"
   },
   {
    "id": "2026-11-30-threads-oss-agent-autoloop",
@@ -49874,10 +49938,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "No way... Claude Code just learned to keep working after you leave.\nagent-autoloop is a background loop that keeps your coding agent going:\n• Claude Code and Codex pass multi-turn session resume\n• Stops itself after 8 hops and sends you a card\n• Zero-dependency kernel, Node 24+\nRepo: github.com/KKKKhazix/agent-autoloop"
+     }
+    ]
+   },
+   "alt": "Screenshot of the KKKKhazix/agent-autoloop README on GitHub",
    "thumb": "assets/thumbs/2026-11-30-threads-oss-agent-autoloop.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Claude Code + Codex passed multi-turn session resumption: README\n• 8-hop circuit breaker sends a card: README\n• Node 24+, zero-dependency kernel: README\n• 6,575 stars, created 2026-11-03 (GitHub)"
   },
   {
    "id": "2026-11-30-threads-oss-moss-image",
@@ -49893,10 +49965,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Holy Shit... a 5B open image model that can actually write text.\nMOSS-Image is an open image model built for text rendering and layout:\n• Compact 5B backbone\n• Prompts up to 4K tokens long\n• Layout control for where text and visuals go\nRepo: github.com/OpenMOSS/MOSS-Image"
+     }
+    ]
+   },
+   "alt": "Screenshot of the OpenMOSS/MOSS-Image README on GitHub",
    "thumb": "assets/thumbs/2026-11-30-threads-oss-moss-image.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 5B backbone: README\n• Long prompts up to 4K tokens: README\n• Layout control places text and visual elements: README\n• 3,069 stars, created 2026-10-16 (GitHub)"
   },
   {
    "id": "2026-12-01-threads-oss-exact",
@@ -49912,10 +49992,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "WTF... Expo just built an app framework for AI agents.\nExact gives Claude Code a loop to build, test and open apps on every platform:\n• 10 driver ops: web, iOS, macOS, Android, Linux, Windows\n• 100 ms p50 target for cold start and reload\n• Ships a ready-made Claude Code prompt\nRepo: github.com/expo/exact"
+     }
+    ]
+   },
+   "alt": "Screenshot of the expo/exact README on GitHub",
    "thumb": "assets/thumbs/2026-12-01-threads-oss-exact.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• 10 driver operations across platforms: README\n• 100 ms p50 cold start and dev reload target: README\n• Claude Code prompt to build, test, open: README\n• 5,120 stars, created 2026-11-02 (GitHub)"
   },
   {
    "id": "2026-12-01-threads-free-scarlet",
@@ -49931,10 +50019,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "RIP Descript... a free AI video editor just dropped.\nScarlet is an open-source AI video editor for Mac, Windows and Linux:\n• Whisper large-v3-turbo transcribes on your machine\n• 145 motion scenes in the catalog\n• Exports MP4 plus SRT or VTT captions\nGrab it: github.com/Forward-Future/scarlet"
+     }
+    ]
+   },
+   "alt": "Screenshot of the Forward-Future/scarlet README on GitHub",
    "thumb": "assets/thumbs/2026-12-01-threads-free-scarlet.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · free\nFACTS (never posted)\n• Open-source, macOS/Windows/Linux: README\n• Whisper large-v3-turbo bundled: README\n• 145 motion scenes: README\n• MP4 export, SRT/VTT: README\n• Descript comparison is category-based (scout note), 709 stars, created 2026-11-13"
   },
   {
    "id": "2026-12-02-threads-oss-pinky",
@@ -49950,10 +50046,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Okay wait... Claude Code can now use a real Android phone.\nPinky is an MCP gateway that lets coding agents drive real phones safely:\n• Works with Claude Code, Codex and Cursor\n• Android 10 to 17 supported\n• Payments wait for your approval first\nRepo: github.com/DIYgod/pinky"
+     }
+    ]
+   },
+   "alt": "Screenshot of the DIYgod/pinky README on GitHub",
    "thumb": "assets/thumbs/2026-12-02-threads-oss-pinky.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Claude Code, Claude Desktop, Codex, Cursor: README\n• Android 10 to 17: README\n• Risky steps like payments wait for approval: README\n• 2,786 stars, created 2026-11-06 (GitHub)"
   },
   {
    "id": "2026-12-02-threads-oss-kensaku",
@@ -49969,10 +50073,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Dude... search 100,000 files in milliseconds, screenshots included.\nkensaku is a local semantic file launcher with OCR:\n• ~100,000 files searched in a few milliseconds\n• Reads PDFs, Office files, ebooks, 50+ formats\n• Claude and Cursor can search it through MCP\nRepo: github.com/yjid/kensaku"
+     }
+    ]
+   },
+   "alt": "Screenshot of the yjid/kensaku README on GitHub",
    "thumb": "assets/thumbs/2026-12-02-threads-oss-kensaku.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• ~100,000 files in a few ms: README\n• 50+ formats: README\n• OCR on screenshots: README\n• MCP for Claude and Cursor: README\n• 1,927 stars, created 2026-10-24 (GitHub)"
   },
   {
    "id": "2026-12-03-threads-oss-ui",
@@ -49988,10 +50100,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Not gonna lie... Vercel just fixed the worst part of AI-built UIs.\nVercel's UI SDK teaches coding agents how menus and popups should behave:\n• React, Vue, Svelte, Solid and Web Components\n• Focus, keyboard, popups and drag-drop in one core\n• One command installs it as a skill\nRepo: github.com/vercel-labs/ui"
+     }
+    ]
+   },
+   "alt": "Screenshot of the vercel-labs/ui README on GitHub",
    "thumb": "assets/thumbs/2026-12-03-threads-oss-ui.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• 5 adapters: README\n• @ui-sdk/core handles keyboard, focus, popups, drag-drop: README\n• npx skills@latest add vercel-labs/ui: README\n• 7,526 stars, created 2026-10-26 (GitHub)"
   },
   {
    "id": "2026-12-03-threads-oss-ming-3-0-tts",
@@ -50007,10 +50127,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Please man... stop paying for voice cloning.\nMing-3.0-tts is an open TTS model that clones or designs a voice:\n• 0.5B dense and 7.9B MoE versions\n• 14 inline tags for laughs, sighs and coughs\n• English, Chinese, German, Spanish, French + more\nRepo: github.com/inclusionAI/Ming-3.0-tts"
+     }
+    ]
+   },
+   "alt": "Screenshot of the inclusionAI/Ming-3.0-tts README on GitHub",
    "thumb": "assets/thumbs/2026-12-03-threads-oss-ming-3-0-tts.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 0.5B dense, 7.9B MoE: README\n• 14 paralinguistic inline tags: README\n• Languages incl. zh, en, de, es, fr, ko, ja: README\n• Clone or design a voice: README\n• 649 stars, created 2026-10-19 (GitHub)"
   },
   {
    "id": "2026-12-04-threads-oss-soduwork",
@@ -50026,10 +50154,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Bro... one coding agent does the work, another one reviews it.\nSoduWork is a self-hosted workspace for people and AI agents:\n• 7 harnesses, including Pi, OpenCode and Codex\n• OpenCode reviews Pi's work against acceptance criteria\n• Docker Compose starts Hub, admin and PostgreSQL\nRepo: github.com/mdiri-ai/SoduWork"
+     }
+    ]
+   },
+   "alt": "Screenshot of the mdiri-ai/SoduWork README on GitHub",
    "thumb": "assets/thumbs/2026-12-04-threads-oss-soduwork.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• 7 harnesses: README\n• Pi works, OpenCode reviews against acceptance criteria: README\n• Docker Compose: Hub, admin console, PostgreSQL: README\n• 8,123 stars, created 2026-10-29 (GitHub)"
   },
   {
    "id": "2026-12-04-threads-oss-openset-llm",
@@ -50045,10 +50181,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "WTF... a 27B model running on 8 GB of RAM. No GPU.\nopenset-llm is a CPU-only inference engine with an OpenAI-style API:\n• 27B model at 17 to 20 tokens/sec on 8 vCPUs\n• 8 GB RAM, zero GPU\n• Existing agents plug in unchanged\nRepo: github.com/opensetlabs/openset-llm"
+     }
+    ]
+   },
+   "alt": "Screenshot of the opensetlabs/openset-llm README on GitHub",
    "thumb": "assets/thumbs/2026-12-04-threads-oss-openset-llm.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 27B at 17-20 tok/s on 8 vCPU, 8 GB RAM: README\n• CPU-only, no GPU: README\n• OpenAI-compatible API, agents work unchanged: README\n• 988 stars, created 2026-11-13 (GitHub)"
   },
   {
    "id": "2026-12-05-threads-free-anymodelbot",
@@ -50064,10 +50208,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "RIP AI subscriptions... a free desktop team of AI bots just dropped.\nAnyModelBot runs a team of AI bots on your own computer:\n• Windows, macOS and Linux apps\n• Each bot gets its own persona, workspace and memory\n• Desktop, CLI, Docker or a local web console\nGrab it: github.com/modelflare-ai/AnyModelBot"
+     }
+    ]
+   },
+   "alt": "Screenshot of the modelflare-ai/AnyModelBot README on GitHub",
    "thumb": "assets/thumbs/2026-12-05-threads-free-anymodelbot.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · free\nFACTS (never posted)\n• Team of bots on Windows/macOS/Linux: README\n• Own persona, workspace, memory: README\n• Desktop, CLI, Docker, local web console 127.0.0.1:3600: README\n• No subscription fee for AnyModelBot itself: README\n• 5,011 stars, created 2026-10-27 (GitHub)"
   },
   {
    "id": "2026-12-05-threads-oss-browse",
@@ -50083,10 +50235,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Oh my god... your coding agent can now use your real browser tabs.\nbrowse is an MCP server plus a Chromium extension for agents:\n• Works with OpenCode, Claude Code, Codex and Cursor\n• Your real tabs, through the extension\n• One-time pairing codes expire in 10 minutes\nRepo: github.com/anomalyco/browse"
+     }
+    ]
+   },
+   "alt": "Screenshot of the anomalyco/browse README on GitHub",
    "thumb": "assets/thumbs/2026-12-05-threads-oss-browse.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• MCP server + Chromium extension: README\n• Clients: OpenCode, Claude Code, Codex, Cursor: README\n• Pairing codes single-use, 10 minutes: README\n• 1,096 stars, created 2026-10-27 (GitHub)"
   },
   {
    "id": "2026-12-06-threads-oss-mobile-agent-testers",
@@ -50102,10 +50262,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "No way... 20 AI testers on 20 phones at the same time.\nmobile-agent-testers runs parallel AI testers on iOS and Android emulators:\n• 20 testers, 20 phones, in parallel\n• Paths compile into Maestro flows you can replay\n• Runs on GitHub runners, free for public repos\nRepo: github.com/pierridotite/mobile-agent-testers"
+     }
+    ]
+   },
+   "alt": "Screenshot of the pierridotite/mobile-agent-testers README on GitHub",
    "thumb": "assets/thumbs/2026-12-06-threads-oss-mobile-agent-testers.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• 20 AI testers on 20 phones in parallel: README\n• Explore-Compile-Replay into Maestro flows: README\n• GitHub runners free for public repos: README\n• 2,356 stars, created 2026-11-16 (GitHub)"
   },
   {
    "id": "2026-12-06-threads-oss-safe-anything",
@@ -50121,10 +50289,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Dude... your coding agent just got a security guard.\nsafe-anything is a Rust scanner for code, secrets, dependencies and agent setups:\n• 92 rules in one scanner\n• MCP server for Claude Code and Codex\n• Real run: 1,195 Juice Shop files, 67 findings\nRepo: github.com/erkamyaman/safe-anything"
+     }
+    ]
+   },
+   "alt": "Screenshot of the erkamyaman/safe-anything README on GitHub",
    "thumb": "assets/thumbs/2026-12-06-threads-oss-safe-anything.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 92 rules: README\n• Claude Code and Codex MCP registration: README\n• 1,195 Juice Shop files, 67 findings: README\n• 726 stars, created 2026-11-22 (GitHub)"
   },
   {
    "id": "2026-12-07-threads-oss-linger",
@@ -50140,10 +50316,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Holy Shit... a 125B model on a 12 GB graphics card.\nLinger is a local personal agent that runs on consumer hardware:\n• 125B model on a 12 GB card + 64 GB RAM\n• Bring Claude Code, Codex or Pi along\n• Memory, browser control and proactive tasks\nRepo: github.com/simplexai-labs/linger"
+     }
+    ]
+   },
+   "alt": "Screenshot of the simplexai-labs/linger README on GitHub",
    "thumb": "assets/thumbs/2026-12-07-threads-oss-linger.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• 125B Qwen3.8-Flash-Next on 12 GB card + 64 GB RAM: README\n• Claude Code, Codex or Pi on local models: README\n• Memory, browser control, proactive tasks: README\n• 4,719 stars, created 2026-11-10 (GitHub)"
   },
   {
    "id": "2026-12-07-threads-oss-sophon-realtime",
@@ -50159,10 +50343,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Okay wait... open-source voice AI that answers in 0.25 seconds.\nSophon Realtime is a full-duplex voice model with voice cloning:\n• First audio in about 0.25 s\n• Clone a voice from a 3 to 10 s clip\n• Apache-2.0, free for commercial use\nRepo: github.com/adventists-ai/sophon-realtime"
+     }
+    ]
+   },
+   "alt": "Screenshot of the adventists-ai/sophon-realtime README on GitHub",
    "thumb": "assets/thumbs/2026-12-07-threads-oss-sophon-realtime.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• ~0.25 s first audio (E2E): README\n• Zero-shot cloning from 3-10 s clip: README\n• Apache-2.0 code and weights: README\n• 546 stars, created 2026-11-04 (GitHub)"
   },
   {
    "id": "2026-12-08-threads-free-freefield",
@@ -50178,10 +50370,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Please man... stop paying for Higgsfield.\nFreefield rebuilds Higgsfield-style creative apps on open weights + ComfyUI:\n• 120 apps for image, video, VFX and audio\n• Default packs: 64 apps, 22.9 GB\n• FLUX 3 Image Klein powers image creation\nGrab it: github.com/neuregex/freefield"
+     }
+    ]
+   },
+   "alt": "Screenshot of the neuregex/freefield README on GitHub",
    "thumb": "assets/thumbs/2026-12-08-threads-free-freefield.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · free\nFACTS (never posted)\n• Rebuilds Higgsfield creative apps on ComfyUI: README\n• 120 apps (119 ready): README\n• 64 apps, 22.9 GB default packs: README\n• FLUX 3 Image Klein: README\n• 1,759 stars, created 2026-10-20 (GitHub)"
   },
   {
    "id": "2026-12-08-threads-oss-reason-network",
@@ -50197,10 +50397,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Bro... your coding agents now have their own team chat.\nreason-network is an encrypted peer-to-peer network for coding agents:\n• Claude Code, Codex and Cursor can message each other\n• Up to 10 files per message, 256 KB each\n• Direct or iroh connections, all encrypted\nRepo: github.com/reason-machines/reason-network"
+     }
+    ]
+   },
+   "alt": "Screenshot of the reason-machines/reason-network README on GitHub",
    "thumb": "assets/thumbs/2026-12-08-threads-oss-reason-network.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• Participants: Claude Code, Codex, Cursor: README\n• 10 text files, 256 KB each, 512 KB total: README\n• Direct or iroh, encrypted: README\n• 1,819 stars, created 2026-10-16 (GitHub)"
   },
   {
    "id": "2026-12-09-threads-oss-agy-fast",
@@ -50216,10 +50424,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "WTF... someone fixed Antigravity's slow turns.\nagy-fast is a local MCP plugin that cuts Antigravity latency and quota use:\n• Built from 55 sessions and 17,302 tool calls\n• 5 tools batch searches, reads, edits and checks\n• Node 20+, zero dependencies\nRepo: github.com/INK-Q/agy-fast"
+     }
+    ]
+   },
+   "alt": "Screenshot of the INK-Q/agy-fast README on GitHub",
    "thumb": "assets/thumbs/2026-12-09-threads-oss-agy-fast.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• 55 sessions, 8,446 turns, 17,302 tool calls: README\n• 5 MCP tools: README\n• Node 20+, zero runtime deps: README\n• 1,546 stars, created 2026-11-19 (GitHub)"
   },
   {
    "id": "2026-12-09-threads-oss-minicpm-ocr",
@@ -50235,10 +50451,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Not gonna lie... this 1.3B OCR model reads PDFs better than I do.\nMiniCPM-OCR turns PDFs and images into Markdown or JSON, locally:\n• 1.3B model built only for OCR\n• 93.68 on Real5-OmniDocBench\n• 55% faster with DSpark decoding\nRepo: github.com/OpenBMB/MiniCPM-OCR"
+     }
+    ]
+   },
+   "alt": "Screenshot of the OpenBMB/MiniCPM-OCR README on GitHub",
    "thumb": "assets/thumbs/2026-12-09-threads-oss-minicpm-ocr.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 1.3B OCR-specific model: README\n• 93.68 Real5-OmniDocBench: README\n• DSpark +55% end-to-end efficiency: README\n• Local PDF/image to Markdown or JSON: README\n• 1,046 stars, created 2026-10-27 (GitHub)"
   },
   {
    "id": "2026-12-10-threads-oss-openjutsu",
@@ -50254,10 +50478,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Oh my god... swap characters in a video, fully local.\nopenjutsu swaps characters and objects in video with open weights:\n• MiniMax H3, SAM 3.1 and Qwen3-VL 8B inside\n• Tested on an RTX 4060 Ti 16 GB\n• A 6 s 480p clip takes about 6 to 13 minutes\nRepo: github.com/D3voz/openjutsu"
+     }
+    ]
+   },
+   "alt": "Screenshot of the D3voz/openjutsu README on GitHub",
    "thumb": "assets/thumbs/2026-12-10-threads-oss-openjutsu.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• MiniMax H3, SAM 3.1, Qwen3-VL 8B: README\n• RTX 4060 Ti 16 GB + 64 GB RAM: README\n• 6 s 480p in ~6-13 min: README\n• 2,668 stars, created 2026-10-26 (GitHub)"
   },
   {
    "id": "2026-12-10-threads-oss-songe",
@@ -50273,10 +50505,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Dude... your local coding agent can now learn from your corrections.\nsonge is a local training proxy that learns how you work with your agent:\n• Quick Dream takes minutes, Deep Dream an hour+\n• Tested end to end with OpenCode and pi\n• Trains on Apple Silicon (MLX) or NVIDIA/AMD GPUs\nRepo: github.com/sous-labs/songe"
+     }
+    ]
+   },
+   "alt": "Screenshot of the sous-labs/songe README on GitHub",
    "thumb": "assets/thumbs/2026-12-10-threads-oss-songe.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• Quick Dream minutes, Deep Dream 1h+: README\n• opencode and pi tested end to end: README\n• Apple Silicon MLX or NVIDIA/AMD GPU: README\n• 873 stars, created 2026-11-20 (GitHub)"
   },
   {
    "id": "2026-11-26-threads-meme-me-after-following-this-acc",
@@ -50292,10 +50532,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Me after following this account"
+     }
+    ]
+   },
+   "alt": "drake meme: Paying $20/mo for an AI app / Finding the free open-source version on GitHub",
    "thumb": "assets/thumbs/2026-11-26-threads-meme-me-after-following-this-acc.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"drake\" template, no factual claim. Spec: threads/memes/2026-11-26-drake.json"
   },
   {
    "id": "2026-11-27-threads-meme-every-model-launch-week",
@@ -50311,10 +50559,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Every model launch week"
+     }
+    ]
+   },
+   "alt": "distracted meme: New model, +0.4% on one benchmark / Me / The model I swore loyalty to last week",
    "thumb": "assets/thumbs/2026-11-27-threads-meme-every-model-launch-week.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"distracted\" template, no factual claim. Spec: threads/memes/2026-11-27-distracted.json"
   },
   {
    "id": "2026-11-28-threads-meme-the-vibe-coding-master-plan",
@@ -50330,10 +50586,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "The vibe coding master plan"
+     }
+    ]
+   },
+   "alt": "gru meme: Let Claude Code build the whole app / Ship it in one weekend / Hit the usage limit at 95% done / Hit the usage limit at 95% done",
    "thumb": "assets/thumbs/2026-11-28-threads-meme-the-vibe-coding-master-plan.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"gru\" template, no factual claim. Spec: threads/memes/2026-11-28-gru.json"
   },
   {
    "id": "2026-11-29-threads-meme-agent-mode-unsupervised",
@@ -50349,10 +50613,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Agent mode, unsupervised"
+     }
+    ]
+   },
+   "alt": "panik meme: The agent deleted my src folder / Relax, it's all in git / Last commit: 3 weeks ago",
    "thumb": "assets/thumbs/2026-11-29-threads-meme-agent-mode-unsupervised.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"panik\" template, no factual claim. Spec: threads/memes/2026-11-29-panik.json"
   },
   {
    "id": "2026-11-30-threads-meme-trust-the-process",
@@ -50368,10 +50640,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Trust the process"
+     }
+    ]
+   },
+   "alt": "fine meme: Me after letting the AI agent run unsupervised for 40 minutes / 1,284 files changed",
    "thumb": "assets/thumbs/2026-11-30-threads-meme-trust-the-process.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"fine\" template, no factual claim. Spec: threads/memes/2026-11-30-fine.json"
   },
   {
    "id": "2026-12-01-threads-meme-code-review-honestly",
@@ -50387,10 +50667,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Code review, honestly"
+     }
+    ]
+   },
+   "alt": "buttons meme: Review the AI's 2,000-line PR / Type \"LGTM\" / Me at 6 PM on a Friday",
    "thumb": "assets/thumbs/2026-12-01-threads-meme-code-review-honestly.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"buttons\" template, no factual claim. Spec: threads/memes/2026-12-01-buttons.json"
   },
   {
    "id": "2026-12-02-threads-meme-who-could-have-seen-this-co",
@@ -50406,10 +50694,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Who could have seen this coming"
+     }
+    ]
+   },
+   "alt": "pikachu meme: Me: lets AI write the whole app with zero review\nAlso me when nothing works:",
    "thumb": "assets/thumbs/2026-12-02-threads-meme-who-could-have-seen-this-co.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"pikachu\" template, no factual claim. Spec: threads/memes/2026-12-02-pikachu.json"
   },
   {
    "id": "2026-12-03-threads-meme-freelancers-know",
@@ -50425,10 +50721,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Freelancers know"
+     }
+    ]
+   },
+   "alt": "harold meme: Client: \"Just make it like ChatGPT\" / Budget: $200",
    "thumb": "assets/thumbs/2026-12-03-threads-meme-freelancers-know.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"harold\" template, no factual claim. Spec: threads/memes/2026-12-03-harold.json"
   },
   {
    "id": "2026-12-04-threads-meme-don-t-ask",
@@ -50444,10 +50748,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Don't ask"
+     }
+    ]
+   },
+   "alt": "monkey meme: When someone asks how much you spend on AI subscriptions every month",
    "thumb": "assets/thumbs/2026-12-04-threads-meme-don-t-ask.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"monkey\" template, no factual claim. Spec: threads/memes/2026-12-04-monkey.json"
   },
   {
    "id": "2026-12-05-threads-meme-big-brain-devops",
@@ -50463,10 +50775,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Big brain DevOps"
+     }
+    ]
+   },
+   "alt": "rollsafe meme: Can't break prod if you never deploy",
    "thumb": "assets/thumbs/2026-12-05-threads-meme-big-brain-devops.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"rollsafe\" template, no factual claim. Spec: threads/memes/2026-12-05-rollsafe.json"
   },
   {
    "id": "2026-12-06-threads-meme-extended-thinking-extended-",
@@ -50482,10 +50802,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Extended thinking, extended waiting"
+     }
+    ]
+   },
+   "alt": "skeleton meme: Me waiting for the AI to finish thinking",
    "thumb": "assets/thumbs/2026-12-06-threads-meme-extended-thinking-extended-.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"skeleton\" template, no factual claim. Spec: threads/memes/2026-12-06-skeleton.json"
   },
   {
    "id": "2026-12-07-threads-meme-same-thing-better-name",
@@ -50501,10 +50829,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Same thing, better name"
+     }
+    ]
+   },
+   "alt": "pooh meme: Copying code from Stack Overflow / Vibe coding",
    "thumb": "assets/thumbs/2026-12-07-threads-meme-same-thing-better-name.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"pooh\" template, no factual claim. Spec: threads/memes/2026-12-07-pooh.json"
   },
   {
    "id": "2026-12-08-threads-meme-full-automation",
@@ -50520,10 +50856,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Full automation"
+     }
+    ]
+   },
+   "alt": "clown meme: Let the AI write the code / Let the AI write the tests / Let the AI review the PR / Get paged at 3 AM",
    "thumb": "assets/thumbs/2026-12-08-threads-meme-full-automation.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"clown\" template, no factual claim. Spec: threads/memes/2026-12-08-clown.json"
   },
   {
    "id": "2026-12-09-threads-meme-galaxy-brain-move",
@@ -50539,10 +50883,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Galaxy brain move"
+     }
+    ]
+   },
+   "alt": "brain meme: Writing the code yourself / Copying it from Stack Overflow / Asking ChatGPT for it / Finding an open-source repo that already does it",
    "thumb": "assets/thumbs/2026-12-09-threads-meme-galaxy-brain-move.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"brain\" template, no factual claim. Spec: threads/memes/2026-12-09-brain.json"
   },
   {
    "id": "2026-12-10-threads-meme-technically-correct",
@@ -50558,10 +50910,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Technically correct"
+     }
+    ]
+   },
+   "alt": "yelling meme: Me: WHY did you delete my files?? / Claude Code: You said clean up the project",
    "thumb": "assets/thumbs/2026-12-10-threads-meme-technically-correct.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"yelling\" template, no factual claim. Spec: threads/memes/2026-12-10-yelling.json"
   },
   {
    "id": "2026-12-11-threads-meme-look-closer",
@@ -50577,10 +50937,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Look closer"
+     }
+    ]
+   },
+   "alt": "always meme: Wait, every AI startup is just a wrapper? / Always has been",
    "thumb": "assets/thumbs/2026-12-11-threads-meme-look-closer.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-11-always.json"
   },
   {
    "id": "2026-12-12-threads-meme-every-single-weekend",
@@ -50596,10 +50964,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Every single weekend"
+     }
+    ]
+   },
+   "alt": "leftexit meme: Learning to code properly / Vibe coding a SaaS this weekend / Me",
    "thumb": "assets/thumbs/2026-12-12-threads-meme-every-single-weekend.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-12-leftexit.json"
   },
   {
    "id": "2026-12-13-threads-meme-evolution-but-backwards",
@@ -50615,10 +50991,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Evolution, but backwards"
+     }
+    ]
+   },
+   "alt": "buffdoge meme: Devs in 2015 / Devs in 2026 / Wrote a compiler for fun / Can't center a div without Claude",
    "thumb": "assets/thumbs/2026-12-13-threads-meme-evolution-but-backwards.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-13-buffdoge.json"
   },
   {
    "id": "2026-12-14-threads-meme-asking-the-important-questi",
@@ -50634,10 +51018,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Asking the important questions"
+     }
+    ]
+   },
+   "alt": "anakin meme: I shipped my SaaS in a weekend with AI / You checked the security, right? / ...right?",
    "thumb": "assets/thumbs/2026-12-14-threads-meme-asking-the-important-questi.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-14-anakin.json"
   },
   {
    "id": "2026-12-15-threads-meme-funding-rounds-in-2026",
@@ -50653,10 +51045,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Funding rounds in 2026"
+     }
+    ]
+   },
+   "alt": "pigeon meme: A ChatGPT wrapper / Investors / Is this a revolutionary AI startup?",
    "thumb": "assets/thumbs/2026-12-15-threads-meme-funding-rounds-in-2026.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-15-pigeon.json"
   },
   {
    "id": "2026-12-16-threads-meme-the-midwit-ai-setup",
@@ -50672,10 +51072,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "The midwit AI setup"
+     }
+    ]
+   },
+   "alt": "bellcurve meme: Just use the free model / You need a $200/mo plan, 8 agents and a custom MCP stack / Just use the free model",
    "thumb": "assets/thumbs/2026-12-16-threads-meme-the-midwit-ai-setup.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-16-bellcurve.json"
   },
   {
    "id": "2026-12-17-threads-meme-not-today",
@@ -50691,10 +51099,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Not today"
+     }
+    ]
+   },
+   "alt": "uno meme: Read the error message / Me",
    "thumb": "assets/thumbs/2026-12-17-threads-meme-not-today.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-17-uno.json"
   },
   {
    "id": "2026-12-18-threads-meme-prove-me-wrong",
@@ -50710,10 +51126,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Prove me wrong"
+     }
+    ]
+   },
+   "alt": "changemymind meme: Most AI apps are just a better prompt",
    "thumb": "assets/thumbs/2026-12-18-threads-meme-prove-me-wrong.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-18-changemymind.json"
   },
   {
    "id": "2026-12-19-threads-meme-mission-accomplished",
@@ -50729,10 +51153,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Mission accomplished"
+     }
+    ]
+   },
+   "alt": "disaster meme: Me after the AI agent finished \"refactoring\" the codebase",
    "thumb": "assets/thumbs/2026-12-19-threads-meme-mission-accomplished.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-19-disaster.json"
   },
   {
    "id": "2026-12-20-threads-meme-debugging-in-2026",
@@ -50748,10 +51180,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Debugging in 2026"
+     }
+    ]
+   },
+   "alt": "drake meme: Reading the error message / Pasting the whole error into Claude and typing \"fix\"",
    "thumb": "assets/thumbs/2026-12-20-threads-meme-debugging-in-2026.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-20-drake.json"
   },
   {
    "id": "2026-12-21-threads-meme-my-subscriptions-page-is-a-",
@@ -50767,10 +51207,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "My subscriptions page is a crime scene"
+     }
+    ]
+   },
+   "alt": "distracted meme: A new AI coding tool on GitHub / Me / The 4 AI tools I already pay for",
    "thumb": "assets/thumbs/2026-12-21-threads-meme-my-subscriptions-page-is-a-.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-21-distracted.json"
   },
   {
    "id": "2026-12-22-threads-meme-my-github-stars-page",
@@ -50786,10 +51234,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "My GitHub stars page"
+     }
+    ]
+   },
+   "alt": "gru meme: Find a cool repo on GitHub / Star it / Never open it again / Never open it again",
    "thumb": "assets/thumbs/2026-12-22-threads-meme-my-github-stars-page.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-22-gru.json"
   },
   {
    "id": "2026-12-23-threads-meme-read-the-diff-people",
@@ -50805,10 +51261,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Read the diff, people"
+     }
+    ]
+   },
+   "alt": "panik meme: Claude: \"I made some changes\" / All tests pass / There were no tests",
    "thumb": "assets/thumbs/2026-12-23-threads-meme-read-the-diff-people.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-23-panik.json"
   },
   {
    "id": "2026-12-24-threads-meme-technical-debt-speedrun",
@@ -50824,10 +51288,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Technical debt speedrun"
+     }
+    ]
+   },
+   "alt": "fine meme: My codebase after 6 months of accepting every AI suggestion / 4 different auth systems",
    "thumb": "assets/thumbs/2026-12-24-threads-meme-technical-debt-speedrun.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-24-fine.json"
   },
   {
    "id": "2026-12-25-threads-meme-it-s-called-learning",
@@ -50843,10 +51315,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "It's called learning"
+     }
+    ]
+   },
+   "alt": "buttons meme: Learn how the code works / Ask Claude to explain it again / Me, 4th time this week",
    "thumb": "assets/thumbs/2026-12-25-threads-meme-it-s-called-learning.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-25-buttons.json"
   },
   {
    "id": "2026-12-26-threads-meme-rotate-your-keys",
@@ -50862,10 +51342,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Rotate your keys"
+     }
+    ]
+   },
+   "alt": "pikachu meme: Dev: pushes an API key to a public repo\nThe bill next morning:",
    "thumb": "assets/thumbs/2026-12-26-threads-meme-rotate-your-keys.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-26-pikachu.json"
   },
   {
    "id": "2026-12-27-threads-meme-every-ai-startup-demo",
@@ -50881,10 +51369,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Every AI startup demo"
+     }
+    ]
+   },
+   "alt": "harold meme: Me demoing my AI startup to investors / Knowing it's 90% API calls to Claude",
    "thumb": "assets/thumbs/2026-12-27-threads-meme-every-ai-startup-demo.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-27-harold.json"
   },
   {
    "id": "2026-12-28-threads-meme-define-tested",
@@ -50900,10 +51396,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Define tested"
+     }
+    ]
+   },
+   "alt": "monkey meme: When the PM asks if the AI-written feature was tested",
    "thumb": "assets/thumbs/2026-12-28-threads-meme-define-tested.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-28-monkey.json"
   },
   {
    "id": "2026-12-29-threads-meme-financially-wrong-technical",
@@ -50919,10 +51423,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Financially wrong, technically right"
+     }
+    ]
+   },
+   "alt": "rollsafe meme: Can't hit the usage limit if you have 4 AI subscriptions",
    "thumb": "assets/thumbs/2026-12-29-threads-meme-financially-wrong-technical.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-29-rollsafe.json"
   },
   {
    "id": "2026-12-30-threads-meme-mac-and-linux-only-as-alway",
@@ -50938,10 +51450,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Mac and Linux only, as always"
+     }
+    ]
+   },
+   "alt": "skeleton meme: Me waiting for the open-source repo to add Windows support",
    "thumb": "assets/thumbs/2026-12-30-threads-meme-mac-and-linux-only-as-alway.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-30-skeleton.json"
   },
   {
    "id": "2026-12-31-threads-meme-startup-naming-101",
@@ -50957,10 +51477,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Startup naming 101"
+     }
+    ]
+   },
+   "alt": "pooh meme: A ChatGPT wrapper / An AI-native agentic platform",
    "thumb": "assets/thumbs/2026-12-31-threads-meme-startup-naming-101.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2026-12-31-pooh.json"
   },
   {
    "id": "2027-01-01-threads-meme-every-ai-tool-every-time",
@@ -50976,10 +51504,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Every AI tool, every time"
+     }
+    ]
+   },
+   "alt": "clown meme: Sign up for a free trial / Build my whole workflow on it / Forget to cancel / Get billed for a year",
    "thumb": "assets/thumbs/2027-01-01-threads-meme-every-ai-tool-every-time.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-01-clown.json"
   },
   {
    "id": "2027-01-02-threads-meme-multi-agent-workflow",
@@ -50995,10 +51531,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Multi-agent workflow"
+     }
+    ]
+   },
+   "alt": "brain meme: Using one AI / Using two AIs to check each other / Using three AIs to argue / Picking the answer you liked first",
    "thumb": "assets/thumbs/2027-01-02-threads-meme-multi-agent-workflow.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-02-brain.json"
   },
   {
    "id": "2027-01-03-threads-meme-new-excuse-unlocked",
@@ -51014,10 +51558,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "New excuse unlocked"
+     }
+    ]
+   },
+   "alt": "yelling meme: PM: Why isn't the feature done yet? / Dev: The AI is still thinking",
    "thumb": "assets/thumbs/2027-01-03-threads-meme-new-excuse-unlocked.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-03-yelling.json"
   },
   {
    "id": "2027-01-04-threads-meme-the-secret-of-ai",
@@ -51033,10 +51585,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "The secret of AI"
+     }
+    ]
+   },
+   "alt": "always meme: Wait, it's all just prompts? / Always has been",
    "thumb": "assets/thumbs/2027-01-04-threads-meme-the-secret-of-ai.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-04-always.json"
   },
   {
    "id": "2027-01-05-threads-meme-focus-never-heard-of-it",
@@ -51052,10 +51612,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Focus? Never heard of it"
+     }
+    ]
+   },
+   "alt": "leftexit meme: Fixing the bug / Starting a new side project / Me at 11 PM",
    "thumb": "assets/thumbs/2027-01-05-threads-meme-focus-never-heard-of-it.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-05-leftexit.json"
   },
   {
    "id": "2027-01-06-threads-meme-choose-wisely",
@@ -51071,10 +51639,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Choose wisely"
+     }
+    ]
+   },
+   "alt": "buffdoge meme: Open-source AI repo / Paid AI app / Free, local, 12k stars / $29/mo, same features",
    "thumb": "assets/thumbs/2027-01-06-threads-meme-choose-wisely.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-06-buffdoge.json"
   },
   {
    "id": "2027-01-07-threads-meme-agent-safety-in-2026",
@@ -51090,10 +51666,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Agent safety in 2026"
+     }
+    ]
+   },
+   "alt": "anakin meme: I gave the agent full access to my terminal / Inside a sandbox, right? / ...right?",
    "thumb": "assets/thumbs/2027-01-07-threads-meme-agent-safety-in-2026.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-07-anakin.json"
   },
   {
    "id": "2027-01-08-threads-meme-agentic-technically",
@@ -51109,10 +51693,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Agentic, technically"
+     }
+    ]
+   },
+   "alt": "pigeon meme: A script with one if statement / Me / Is this an AI agent?",
    "thumb": "assets/thumbs/2027-01-08-threads-meme-agentic-technically.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-08-pigeon.json"
   },
   {
    "id": "2027-01-09-threads-meme-debugging-tiers",
@@ -51128,10 +51720,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Debugging tiers"
+     }
+    ]
+   },
+   "alt": "bellcurve meme: console.log / A full observability stack with AI tracing / console.log",
    "thumb": "assets/thumbs/2027-01-09-threads-meme-debugging-tiers.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-09-bellcurve.json"
   },
   {
    "id": "2027-01-10-threads-meme-fix-stuff",
@@ -51147,10 +51747,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "fix: stuff"
+     }
+    ]
+   },
+   "alt": "uno meme: Write the commit message yourself / Me",
    "thumb": "assets/thumbs/2027-01-10-threads-meme-fix-stuff.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-10-uno.json"
   },
   {
    "id": "2027-01-11-threads-meme-fight-me-in-the-replies",
@@ -51166,10 +51774,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Fight me in the replies"
+     }
+    ]
+   },
+   "alt": "changemymind meme: The best AI tools in 2026 are free and open source",
    "thumb": "assets/thumbs/2027-01-11-threads-meme-fight-me-in-the-replies.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-11-changemymind.json"
   },
   {
    "id": "2027-01-12-threads-meme-it-works-now-somehow-",
@@ -51185,10 +51801,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "It works now. Somehow."
+     }
+    ]
+   },
+   "alt": "disaster meme: Me after telling Claude Code to \"just make it work\"",
    "thumb": "assets/thumbs/2027-01-12-threads-meme-it-works-now-somehow-.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-12-disaster.json"
   },
   {
    "id": "2027-01-13-threads-meme-test-coverage-honestly",
@@ -51204,10 +51828,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Test coverage, honestly"
+     }
+    ]
+   },
+   "alt": "drake meme: Writing tests / Asking the agent if it wrote tests",
    "thumb": "assets/thumbs/2027-01-13-threads-meme-test-coverage-honestly.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-13-drake.json"
   },
   {
    "id": "2027-01-14-threads-meme-builders-will-understand",
@@ -51223,10 +51855,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Builders will understand"
+     }
+    ]
+   },
+   "alt": "distracted meme: A brand new side project / Me / The 11 side projects I never finished",
    "thumb": "assets/thumbs/2027-01-14-threads-meme-builders-will-understand.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-14-distracted.json"
   },
   {
    "id": "2027-01-15-threads-meme-the-circle-of-ai-coding",
@@ -51242,10 +51882,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "The circle of AI coding"
+     }
+    ]
+   },
+   "alt": "gru meme: Ask AI to fix one bug / AI fixes it / AI adds 3 new bugs / AI adds 3 new bugs",
    "thumb": "assets/thumbs/2027-01-15-threads-meme-the-circle-of-ai-coding.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-15-gru.json"
   },
   {
    "id": "2027-01-16-threads-meme-cloud-gpus-are-a-lifestyle",
@@ -51261,10 +51909,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Cloud GPUs are a lifestyle"
+     }
+    ]
+   },
+   "alt": "panik meme: Cloud bill notification / It's probably small / Forgot to turn off the GPU box",
    "thumb": "assets/thumbs/2027-01-16-threads-meme-cloud-gpus-are-a-lifestyle.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-16-panik.json"
   },
   {
    "id": "2027-01-17-threads-meme-what-could-go-wrong",
@@ -51280,10 +51936,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "What could go wrong"
+     }
+    ]
+   },
+   "alt": "fine meme: Me shipping on Friday because the AI said it looks fine / Prod",
    "thumb": "assets/thumbs/2027-01-17-threads-meme-what-could-go-wrong.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-17-fine.json"
   },
   {
    "id": "2027-01-18-threads-meme-you-re-welcome",
@@ -51299,10 +51963,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "You're welcome"
+     }
+    ]
+   },
+   "alt": "buttons meme: Read the docs / Wait for a Threads summary / Every dev in 2026",
    "thumb": "assets/thumbs/2027-01-18-threads-meme-you-re-welcome.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-18-buttons.json"
   },
   {
    "id": "2027-01-19-threads-meme-quick-fix-they-said",
@@ -51318,10 +51990,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Quick fix, they said"
+     }
+    ]
+   },
+   "alt": "pikachu meme: Me: asks AI for a quick fix\nAI: rewrites the database\nMe:",
    "thumb": "assets/thumbs/2027-01-19-threads-meme-quick-fix-they-said.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-19-pikachu.json"
   },
   {
    "id": "2027-01-20-threads-meme-senior-prompt-engineer",
@@ -51337,10 +52017,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Senior prompt engineer"
+     }
+    ]
+   },
+   "alt": "harold meme: Me telling people I'm a software engineer / My job is typing \"please fix\" into Claude",
    "thumb": "assets/thumbs/2027-01-20-threads-meme-senior-prompt-engineer.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-20-harold.json"
   },
   {
    "id": "2027-01-21-threads-meme-coding-interviews-in-2026",
@@ -51356,10 +52044,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Coding interviews in 2026"
+     }
+    ]
+   },
+   "alt": "monkey meme: When the interviewer says \"no AI tools allowed\"",
    "thumb": "assets/thumbs/2027-01-21-threads-meme-coding-interviews-in-2026.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-21-monkey.json"
   },
   {
    "id": "2027-01-22-threads-meme-problem-solved-",
@@ -51375,10 +52071,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Problem solved?"
+     }
+    ]
+   },
+   "alt": "rollsafe meme: Can't have merge conflicts if the AI rewrites the whole file every time",
    "thumb": "assets/thumbs/2027-01-22-threads-meme-problem-solved-.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-22-rollsafe.json"
   },
   {
    "id": "2027-01-23-threads-meme-still-waiting",
@@ -51394,10 +52098,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Still waiting"
+     }
+    ]
+   },
+   "alt": "skeleton meme: Me waiting for the AI to say \"I don't know\" instead of making something up",
    "thumb": "assets/thumbs/2027-01-23-threads-meme-still-waiting.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-23-skeleton.json"
   },
   {
    "id": "2027-01-24-threads-meme-upgrade-your-taste",
@@ -51413,10 +52125,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Upgrade your taste"
+     }
+    ]
+   },
+   "alt": "pooh meme: A free trial / Open-source, self-hosted, forever free",
    "thumb": "assets/thumbs/2027-01-24-threads-meme-upgrade-your-taste.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-24-pooh.json"
   },
   {
    "id": "2027-01-25-threads-meme-skill-issue-speedrun",
@@ -51432,10 +52152,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Skill issue speedrun"
+     }
+    ]
+   },
+   "alt": "clown meme: \"I'll only use AI for the boring parts\" / Uses AI for the fun parts too / Forgets how to write a for loop / Gets a live coding interview",
    "thumb": "assets/thumbs/2027-01-25-threads-meme-skill-issue-speedrun.jpg",
-   "format": "threads"
+   "format": "threads",
+   "notes": "Meme on a real template. Spec: threads/memes/2027-01-25-clown.json"
   },
   {
    "id": "2026-12-11-threads-oss-smolmaxxing-no-way-someone-r",
@@ -51451,10 +52179,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "No way... someone ran an 80B model on a phone.\nsmolmaxxing is a local LLM stack that fits 16B to 80B models on small devices:\n• Qwen3-Next 80B running on a phone\n• 7.7 tok/s on a Xiaomi TV Box\n• 8 devices measured in the README\nRepo: github.com/hyperionaidev/smolmaxxing"
+     }
+    ]
+   },
+   "alt": "Screenshot of the hyperionaidev/smolmaxxing README on GitHub",
    "thumb": "assets/thumbs/2026-12-11-threads-oss-smolmaxxing-no-way-someone-r.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Qwen3-Next-80B-A3B on a phone: README\n• Qwen3.5-2B 7.7 tok/s on Xiaomi TV Box S: README\n• Eight-device results table: README\n• 1,133 stars, created 2026-11-04 (GitHub)"
   },
   {
    "id": "2026-12-11-threads-oss-phonebox-wtf-your-old-androi",
@@ -51470,10 +52206,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "WTF... your old Android phone is now a Claude Code control panel.\nPhoneBox turns a spare Android phone into a desk panel for AI coding:\n• 136 widgets in the visual editor\n• 30 ready-made panel templates\n• Approve Claude Code permission prompts from the phone\nRepo: github.com/ersinkoc/phonebox"
+     }
+    ]
+   },
+   "alt": "Screenshot of the ersinkoc/phonebox README on GitHub",
    "thumb": "assets/thumbs/2026-12-11-threads-oss-phonebox-wtf-your-old-androi.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 136 widgets: README\n• 30 templates: README\n• Answers Claude Code permission prompts: README\n• 6,606 stars, created 2026-11-07 (GitHub)"
   },
   {
    "id": "2026-12-12-threads-oss-poki-okay-wait-claude-code-c",
@@ -51489,10 +52233,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Okay wait... Claude Code can now use your iPhone.\nPoki is an open-source iPhone agent that taps, types and scrolls in real apps:\n• Install prompts for Claude Code and Codex\n• Needs iOS 18 or later\n• Free Apple signing, renewed every 7 days\nRepo: github.com/JosssphZhou/poki"
+     }
+    ]
+   },
+   "alt": "Screenshot of the JosssphZhou/poki README on GitHub",
    "thumb": "assets/thumbs/2026-12-12-threads-oss-poki-okay-wait-claude-code-c.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Claude Code and Codex install prompts: README\n• iOS 18 or later: README\n• Poki Setup renews free 7-day signatures: README\n• 2,102 stars, created 2026-11-05 (GitHub)"
   },
   {
    "id": "2026-12-12-threads-free-cicada-holy-shit-free-live-",
@@ -51508,10 +52260,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Holy Shit... free live subtitles for every Zoom call.\nCicada does live subtitles, interpreting, transcripts and meeting notes, free:\n• On-device speech on Apple silicon, macOS 14.4+\n• Zoom, Teams, Google Meet, Discord and YouTube\n• Voice cloning from an 8 to 30 s sample\nGrab it: github.com/wquguru/cicada"
+     }
+    ]
+   },
+   "alt": "Screenshot of the wquguru/cicada README on GitHub",
    "thumb": "assets/thumbs/2026-12-12-threads-free-cicada-holy-shit-free-live-.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · free\nFACTS (never posted)\n• macOS 14.4+ Apple silicon on-device speech: README\n• Zoom, Teams, Google Meet, Discord, YouTube: README\n• Voice cloning 8-30 s sample: README\n• 3,347 stars, created 2026-11-01 (GitHub)"
   },
   {
    "id": "2026-12-13-threads-oss-open-artifact-bro-your-agent",
@@ -51527,10 +52287,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Bro... your agent can now make real slides, not dead HTML.\nOpen Artifact gives coding agents local editors for slides, docs and dashboards:\n• 9 artifact types\n• Exports PDF, PPTX, PNG and HTML\n• Plugins for Claude Code, Codex and Cursor\nRepo: github.com/JimLiu/open-artifact"
+     }
+    ]
+   },
+   "alt": "Screenshot of the JimLiu/open-artifact README on GitHub",
    "thumb": "assets/thumbs/2026-12-13-threads-oss-open-artifact-bro-your-agent.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Nine artifact types: README table\n• PDF, PPTX, HTML, PNG and more exports: README\n• Claude Code, Codex, Cursor plugin installs: README\n• 557 stars, created 2026-11-17 (GitHub)"
   },
   {
    "id": "2026-12-13-threads-oss-llm-asm-holy-shit-an-llm-tha",
@@ -51546,10 +52314,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Holy Shit... an LLM that boots as a 24 KB operating system.\nllm.asm runs LLM inference in pure assembly, no OS needed:\n• 14 KB Qwen3 inference binary\n• 24 KB bootable bare-metal Qwen3 OS\n• Mini-GPT trainer at 27,662 tokens/sec\nRepo: github.com/alesha-pro/llm.asm"
+     }
+    ]
+   },
+   "alt": "Screenshot of the alesha-pro/llm.asm README on GitHub",
    "thumb": "assets/thumbs/2026-12-13-threads-oss-llm-asm-holy-shit-an-llm-tha.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 14,712-byte Qwen3 inference binary: README\n• 24,252-byte bootable bare-metal Qwen3 OS: README\n• 27,662 train tok/s Mini-GPT: README\n• 524 stars, created 2026-11-25 (GitHub)"
   },
   {
    "id": "2026-12-14-threads-oss-timon-oh-my-god-an-ai-dev-te",
@@ -51565,10 +52341,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Oh my god... an AI dev team that plans, codes, reviews and merges.\nTimon is a local workstation that runs your coding agents as reviewed missions:\n• 6 roles: orchestrator, coder, reviewer, merger + 2\n• 9 agent CLIs incl. Claude, Codex, Copilot, Hermes\n• About 50 bundled plugins\nRepo: github.com/ai-timon/timon"
+     }
+    ]
+   },
+   "alt": "Screenshot of the ai-timon/timon README on GitHub",
    "thumb": "assets/thumbs/2026-12-14-threads-oss-timon-oh-my-god-an-ai-dev-te.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Six roles incl. researcher and ops: README\n• Claude, Codex, Copilot, Grok, opencode, Pi, Kimi, Ollama Cloud, Hermes: README\n• ~50 bundled plugins: README\n• 767 stars, created 2026-11-06 (GitHub)"
   },
   {
    "id": "2026-12-14-threads-oss-survival-llm-no-way-a-privat",
@@ -51584,10 +52368,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "No way... a private offline ChatGPT with 1.5 million articles.\nSurvival LLM answers from a cited offline library, no internet needed:\n• About 1.5 million articles offline\n• Reads PDFs, Word, EPUB and web pages\n• Runs Qwen3.8 27B or Granite 4.2 8B\nRepo: github.com/anonnerdfrenzy/survival-llm"
+     }
+    ]
+   },
+   "alt": "Screenshot of the anonnerdfrenzy/survival-llm README on GitHub",
    "thumb": "assets/thumbs/2026-12-14-threads-oss-survival-llm-no-way-a-privat.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• ~1.5 million articles (500,000 in small download): README\n• PDF, Word, EPUB, web pages, text: README\n• Qwen3.8 27B, Granite 4.2 8B: README\n• 1,730 stars, created 2026-10-24 (GitHub)"
   },
   {
    "id": "2026-12-15-threads-free-geoinflow-please-man-stop-p",
@@ -51603,10 +52395,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Please man... stop paying to see if ChatGPT cites your site.\nGEOInflow is a self-hosted dashboard for AI crawlers, AI referrals and SEO:\n• Tracks AI crawler visits and AI search referrals\n• Today, 7-day and 30-day views\n• AI analysis is off by default\nGrab it: github.com/yaojingang/GEOInflow"
+     }
+    ]
+   },
+   "alt": "Screenshot of the yaojingang/GEOInflow README on GitHub",
    "thumb": "assets/thumbs/2026-12-15-threads-free-geoinflow-please-man-stop-p.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · free\nFACTS (never posted)\n• Crawler logs, AI search referrals, content inventory: README\n• Today, 7 days, 30 days: README\n• Optional AI analysis disabled by default: README\n• 876 stars, created 2026-10-26 (GitHub)"
   },
   {
    "id": "2026-12-15-threads-oss-lot-map-dude-claude-code-s-t",
@@ -51622,10 +52422,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Dude... Claude Code's tool calls as a live subway map.\nlot-map is a local Claude Code plugin that draws every tool call and model step:\n• 16 live activity rows by default\n• 13 custom map colors\n• 8 interface languages\nRepo: github.com/alexeyw/lot-map"
+     }
+    ]
+   },
+   "alt": "Screenshot of the alexeyw/lot-map README on GitHub",
    "thumb": "assets/thumbs/2026-12-15-threads-oss-lot-map-dude-claude-code-s-t.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• logRows default 16: README\n• 13 configurable colors: README\n• English + 7 more languages: README\n• 1,174 stars, created 2026-11-09 (GitHub)"
   },
   {
    "id": "2026-12-16-threads-oss-inference-optimisation-skill",
@@ -51641,10 +52449,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "WTF... a skill that tunes your local LLM for you.\ninference-optimisation-skill lets your agent tune local LLM serving under a memory cap:\n• 43.6 to 53 tok/s decode on an Intel Arc B390\n• KV cache from 264K tokens to 4 x 256K\n• 6 acceptance gates before it ships a config\nRepo: github.com/sybil-solutions/inference-optimisation-skill"
+     }
+    ]
+   },
+   "alt": "Screenshot of the sybil-solutions/inference-optimisation-skill README on GitHub",
    "thumb": "assets/thumbs/2026-12-16-threads-oss-inference-optimisation-skill.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• 43.6 to 53 tok/s median decode on Intel Arc B390: README\n• KV cache 264K to 4 x 256K: README\n• Six acceptance gates: README\n• 2,720 stars, created 2026-11-16 (GitHub)"
   },
   {
    "id": "2026-12-16-threads-oss-ai-texture-forge-oh-my-god-a",
@@ -51660,10 +52476,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Oh my god... AI textures inside Blender, for free.\nAI Texture Forge is a Blender add-on for AI textures and PBR maps:\n• PBR material generation in Blender 4.2+\n• 4x AI upscaling for close-ups\n• Local or cloud models\nRepo: github.com/linknimiball1974/ai-texture-forge"
+     }
+    ]
+   },
+   "alt": "Screenshot of the linknimiball1974/ai-texture-forge README on GitHub",
    "thumb": "assets/thumbs/2026-12-16-threads-oss-ai-texture-forge-oh-my-god-a.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• Blender 4.2+ PBR materials: README\n• 4x AI upscaling: README\n• Local or cloud AI textures: README\n• 686 stars, created 2026-11-11 (GitHub)"
   },
   {
    "id": "2026-12-17-threads-oss-devvm-not-gonna-lie-every-pr",
@@ -51679,10 +52503,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Not gonna lie... every project should get its own VM for Claude.\ndevvm gives each project an isolated VM sandbox for your coding agent:\n• Claude Code, Codex, opencode, pi and Cursor CLI\n• VMs start in seconds after the first build\n• Built on Lima 2.2+\nRepo: github.com/devvmhq/devvm"
+     }
+    ]
+   },
+   "alt": "Screenshot of the devvmhq/devvm README on GitHub",
    "thumb": "assets/thumbs/2026-12-17-threads-oss-devvm-not-gonna-lie-every-pr.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Supported agents: README\n• VMs start in seconds after base image build: README\n• Lima 2.2 or newer: README\n• 805 stars, created 2026-11-06 (GitHub)"
   },
   {
    "id": "2026-12-17-threads-oss-agentes-chat-rip-slack-a-sel",
@@ -51698,10 +52530,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "RIP Slack... a self-hosted team chat where AI agents are coworkers.\nagentes.chat is an open-source team chat where agents use MCP, browsers and coding CLIs:\n• Agents run Claude Code or Codex on your machines\n• 14 languages\n• Postgres is the only dependency\nRepo: github.com/agentes-chat/agentes-chat"
+     }
+    ]
+   },
+   "alt": "Screenshot of the agentes-chat/agentes-chat README on GitHub",
    "thumb": "assets/thumbs/2026-12-17-threads-oss-agentes-chat-rip-slack-a-sel.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• Connected computers run Claude Code or Codex: README\n• 14 languages: README feature table\n• Postgres only self-hosting dependency: README\n• 2,056 stars, created 2026-11-09 (GitHub)"
   },
   {
    "id": "2026-12-18-threads-oss-nexus-no-way-one-local-mcp-s",
@@ -51717,10 +52557,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "No way... one local MCP server with 332 tools.\nNexus is a local MCP control plane for coding assistants, browsers and worktrees:\n• 332 MCP tools across 24 capabilities\n• 1,200+ tests across 190+ suites\n• Works with Cursor and Windsurf\nRepo: github.com/ysunyang4/Nexus"
+     }
+    ]
+   },
+   "alt": "Screenshot of the ysunyang4/Nexus README on GitHub",
    "thumb": "assets/thumbs/2026-12-18-threads-oss-nexus-no-way-one-local-mcp-s.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• 332 tools / 24 capabilities: README\n• 190+ suites, 1,200+ tests: README\n• Cursor and Windsurf MCP clients: README\n• 508 stars, created 2026-11-13 (GitHub)"
   },
   {
    "id": "2026-12-18-threads-oss-reveric-dude-a-free-studio-t",
@@ -51736,10 +52584,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Dude... a free studio that turns AI stories into short videos.\nReveric is a local-first desktop studio for AI fiction, storyboards and short video:\n• 6-track timeline with subtitles\n• Works with OpenAI, Anthropic, Gemini and DeepSeek\n• Demo cuts at 29 s, 51 s and 81 s\nRepo: github.com/looplj/reveric"
+     }
+    ]
+   },
+   "alt": "Screenshot of the looplj/reveric README on GitHub",
    "thumb": "assets/thumbs/2026-12-18-threads-oss-reveric-dude-a-free-studio-t.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 6-track timeline incl. subtitles: README\n• OpenAI, Anthropic, Gemini, DeepSeek: README\n• 29 s, 51 s, 81 s showcase cuts: README\n• 1,006 stars, created 2026-10-22 (GitHub)"
   },
   {
    "id": "2026-12-19-threads-free-viralforge-please-man-stop-",
@@ -51755,10 +52611,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Please man... stop paying for CapCut templates.\nViralForge breaks down a viral video and builds editable variants of it:\n• 10 costed variants from one viral structure\n• Local analysis, no API key needed\n• Built on FFmpeg, WhisperX and OpenCV\nGrab it: github.com/fendouai/ViralForge"
+     }
+    ]
+   },
+   "alt": "Screenshot of the fendouai/ViralForge README on GitHub",
    "thumb": "assets/thumbs/2026-12-19-threads-free-viralforge-please-man-stop-.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · free\nFACTS (never posted)\n• 10 costed variants: README\n• Local structural analysis, no model or platform key: README\n• FFmpeg, WhisperX, OpenCV, librosa: README\n• 559 stars, created 2026-11-11 (GitHub)"
   },
   {
    "id": "2026-12-19-threads-oss-ste80-humanizer-not-gonna-li",
@@ -51774,10 +52638,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Not gonna lie... this skill makes AI writing sound human.\nste80-humanizer rewrites AI text into clear, simple technical English:\n• Pass 1 catches 26 AI writing tells\n• Pass 2 applies 15 STE80 structure rules\n• Installs in Claude Code and Cursor via the skills CLI\nRepo: github.com/Dodaios/ste80-humanizer"
+     }
+    ]
+   },
+   "alt": "Screenshot of the Dodaios/ste80-humanizer README on GitHub",
    "thumb": "assets/thumbs/2026-12-19-threads-oss-ste80-humanizer-not-gonna-li.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 26 AI writing tells: README\n• S1 to S15 STE80 rules: README\n• skills CLI for Claude Code and Cursor: README\n• 1,138 stars, created 2026-11-09 (GitHub)"
   },
   {
    "id": "2026-12-20-threads-oss-mika-wtf-an-android-assistan",
@@ -51793,10 +52665,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "WTF... an Android assistant that uses your apps for you.\nMika is an on-device Android assistant that works through apps in the background:\n• Chat, web and files on Android 11+\n• Operates your phone apps on Android 12+\n• 12 compatibility checks in about a minute\nRepo: github.com/wangzan101/Mika"
+     }
+    ]
+   },
+   "alt": "Screenshot of the wangzan101/Mika README on GitHub",
    "thumb": "assets/thumbs/2026-12-20-threads-oss-mika-wtf-an-android-assistan.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Android 11+ chat, web, files: README\n• Android 12+ operates phone apps: README\n• 12 self-checks in about a minute: README\n• 10,020 stars, created 2026-10-29 (GitHub)"
   },
   {
    "id": "2026-12-20-threads-oss-duskbot-bro-every-ai-bot-now",
@@ -51812,10 +52692,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Bro... every AI bot now gets its own computer.\nDuskBot is a desktop team of bots with browsers, computers, routines and memory:\n• Sign in with Claude Code, Codex or Cursor\n• 5 wrong pairing codes lock it for 10 minutes\n• Approvals before your bots act\nRepo: github.com/DuskBotAI/duskbot"
+     }
+    ]
+   },
+   "alt": "Screenshot of the DuskBotAI/duskbot README on GitHub",
    "thumb": "assets/thumbs/2026-12-20-threads-oss-duskbot-bro-every-ai-bot-now.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• Claude Code, Codex, Cursor sign-in engines: README\n• Five wrong pair codes lock 10 minutes: README\n• Routines, memory and approvals: README\n• 607 stars, created 2026-11-05 (GitHub)"
   },
   {
    "id": "2026-12-21-threads-oss-pine-okay-wait-an-ai-agent-t",
@@ -51831,10 +52719,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Okay wait... an AI agent that wakes up when a folder changes.\nPine is a local agent harness driven by events, MCP servers and schedules:\n• Wakes on file changes, webhooks or a schedule\n• Runs on llama.cpp, vLLM or LM Studio\n• pine init sets up the browser and a Linux sandbox\nRepo: github.com/pmndre/pine"
+     }
+    ]
+   },
+   "alt": "Screenshot of the pmndre/pine README on GitHub",
    "thumb": "assets/thumbs/2026-12-21-threads-oss-pine-okay-wait-an-ai-agent-t.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Events, MCP servers, schedules: README\n• llama.cpp, vLLM, LM Studio: README\n• pine init: browser + user folder + Linux sandbox: README\n• 604 stars, created 2026-11-10 (GitHub)"
   },
   {
    "id": "2026-12-21-threads-oss-sculptforge-rip-zbrush-a-fre",
@@ -51850,10 +52746,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "RIP ZBrush... a free sculpting app with AI text-to-3D.\nSculptForge is a free native sculpting app with AI image-to-3D built in:\n• Works offline on Linux, macOS and Windows\n• Turns sketches or text into 3D models\n• Sends to Unreal, Blender, FBX and glTF\nRepo: github.com/islandmed/SculptForge"
+     }
+    ]
+   },
+   "alt": "Screenshot of the islandmed/SculptForge README on GitHub",
    "thumb": "assets/thumbs/2026-12-21-threads-oss-sculptforge-rip-zbrush-a-fre.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• Offline on 3 desktop OSes: README\n• Sketch or text to 3D: README\n• Unreal, Blender, OpenUSD, FBX, glTF: README\n• 788 stars, created 2026-10-21 (GitHub)"
   },
   {
    "id": "2026-12-22-threads-free-arcmd-bro-stop-paying-for-n",
@@ -51869,10 +52773,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Bro... stop paying for Notion AI.\nArcMD is a native Markdown notes app with local AI Q&A and databases:\n• 120 Hz native Markdown editor\n• Q&A with OpenAI, DeepSeek or local Ollama\n• 9 native database views\nGrab it: github.com/Ciao1019/ArcMD"
+     }
+    ]
+   },
+   "alt": "Screenshot of the Ciao1019/ArcMD README on GitHub",
    "thumb": "assets/thumbs/2026-12-22-threads-free-arcmd-bro-stop-paying-for-n.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · free\nFACTS (never posted)\n• Pure native 120 Hz Markdown editor: README\n• OpenAI, DeepSeek, OpenRouter, Ollama: README\n• 9 native database views: README\n• 568 stars, created 2026-11-09 (GitHub)"
   },
   {
    "id": "2026-12-22-threads-oss-websitebench-wtf-ai-agents-h",
@@ -51888,10 +52800,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "WTF... AI agents had to rebuild 70 real websites by browsing them.\nWebsiteBench tests if an agent can rebuild a site just from exploring it:\n• 70 websites\n• 46,916 hidden test cases\n• 302 to 2,016 tests per task\nRepo: github.com/TIGER-AI-Lab/WebsiteBench"
+     }
+    ]
+   },
+   "alt": "Screenshot of the TIGER-AI-Lab/WebsiteBench README on GitHub",
    "thumb": "assets/thumbs/2026-12-22-threads-oss-websitebench-wtf-ai-agents-h.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 70 websites: README\n• 46,916 hidden test cases: README\n• 302 to 2,016 per task: README\n• 770 stars, created 2026-11-04 (GitHub)"
   },
   {
    "id": "2026-12-23-threads-oss-phoneuse-dude-codex-can-now-",
@@ -51907,10 +52827,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Dude... Codex can now tap your iPhone screen for you.\nphoneuse bridges Claude Code or Codex to a real iPhone:\n• Mac app for macOS 15+\n• Claude Code, Codex and other agents tap and type\n• Optional LilyGO T-Display hardware bridge\nRepo: github.com/lxe/phoneuse"
+     }
+    ]
+   },
+   "alt": "Screenshot of the lxe/phoneuse README on GitHub",
    "thumb": "assets/thumbs/2026-12-23-threads-oss-phoneuse-dude-codex-can-now-.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• macOS 15 or later: README\n• Claude Code, Codex and others can tap and type: README\n• LilyGO T-Display bridge: README\n• 717 stars, created 2026-11-07 (GitHub)"
   },
   {
    "id": "2026-12-23-threads-oss-whiteboard-ai-tutor-wtf-6-ai",
@@ -51926,10 +52854,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "WTF... 6 AI models were tested as whiteboard teachers.\nwhiteboard-ai-tutor turns any lesson into a replayable whiteboard explainer:\n• 6 models, 288 runs, 64 blind-reviewed boards\n• The whole benchmark cost $4.83\n• Replays need no API key or server\nRepo: github.com/molly554/whiteboard-ai-tutor"
+     }
+    ]
+   },
+   "alt": "Screenshot of the molly554/whiteboard-ai-tutor README on GitHub",
    "thumb": "assets/thumbs/2026-12-23-threads-oss-whiteboard-ai-tutor-wtf-6-ai.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• Six models, 288 runs, 64 blind-reviewed boards: README\n• $4.83 total benchmark cost: README\n• Static player, no API key or server: README\n• 567 stars, created 2026-11-11 (GitHub)"
   },
   {
    "id": "2026-12-24-threads-oss-pibot-dude-a-local-ai-team-t",
@@ -51945,10 +52881,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Dude... a local AI team that asks before it runs anything.\nPiBot is a local-first desktop team of agents with tools, memory and approvals:\n• macOS, Windows, Linux and Android\n• Approvals before commands run\n• 5 agent layers, from brain to capabilities\nRepo: github.com/w01fb0ss/PiBot"
+     }
+    ]
+   },
+   "alt": "Screenshot of the w01fb0ss/PiBot README on GitHub",
    "thumb": "assets/thumbs/2026-12-24-threads-oss-pibot-dude-a-local-ai-team-t.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• macOS, Windows, Linux, Android: README\n• Tools, memory and approvals: README\n• Five layers in packages: README\n• 617 stars, created 2026-11-21 (GitHub)"
   },
   {
    "id": "2026-12-24-threads-oss-lastbook-bro-a-free-offline-",
@@ -51964,10 +52908,18 @@
     "threads": "ready"
    },
    "posted": {},
-   "copy": {},
-   "alt": "",
+   "copy": {
+    "threads": [
+     {
+      "label": "Main post",
+      "text": "Bro... a free offline library with its own AI.\nLastbook is an offline library app with local AI chat, maps and manuals:\n• Works offline on Mac, Windows and Linux\n• Manuals, PDFs, videos, maps, encyclopedias\n• Local AI answers cite the library page\nRepo: github.com/Immortal-Protocols/lastbook"
+     }
+    ]
+   },
+   "alt": "Screenshot of the Immortal-Protocols/lastbook README on GitHub",
    "thumb": "assets/thumbs/2026-12-24-threads-oss-lastbook-bro-a-free-offline-.png",
-   "format": "threads"
+   "format": "threads",
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• Offline after setup on Mac, Windows, Linux: README\n• Manuals, PDFs, videos, maps, encyclopedias: README\n• Local AI cites library pages: README\n• 3,077 stars, created 2026-11-12 (GitHub)"
   }
  ],
  "labels": {
@@ -52019,6 +52971,9 @@
    "carousel": 1,
    "single": 1,
    "linkedin": 1
+  },
+  "threads": {
+   "threads": 3
   }
  },
  "manual": {

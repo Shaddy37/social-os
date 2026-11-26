@@ -14,9 +14,10 @@ const PL = {
   youtube: { n: 'YouTube Shorts', a: 'YT', c: '#E62117' }, tiktok: { n: 'TikTok', a: 'TT', c: '#161823' },
   facebook: { n: 'Facebook profile', a: 'FB', c: '#1877F2' }, facebook_group: { n: 'Facebook groups', a: 'FG', c: '#3B5998' },
   x: { n: 'X', a: 'X', c: '#0F1419' }, pinterest: { n: 'Pinterest', a: 'P', c: '#E60023' },
-  substack_note: { n: 'Substack Note', a: 'SN', c: '#FF6719' }, substack: { n: 'Substack', a: 'SS', c: '#FF6719' }
+  substack_note: { n: 'Substack Note', a: 'SN', c: '#FF6719' }, substack: { n: 'Substack', a: 'SS', c: '#FF6719' },
+  threads: { n: 'Threads', a: '@', c: '#101010' }
 };
-const TYPES = { linkedin: 'LinkedIn', reel: 'Reel', carousel: 'Carousel', single: 'Single', facebook: 'Facebook', x: 'X post', substack: 'Substack', note: 'Note' };
+const TYPES = { linkedin: 'LinkedIn', reel: 'Reel', carousel: 'Carousel', single: 'Single', facebook: 'Facebook', x: 'X post', substack: 'Substack', note: 'Note', threads: 'Threads' };
 const GOALT = { linkedin: 'LinkedIn', reel: 'Reels', carousel: 'Carousel', single: 'Singles', facebook: 'Facebook', x: 'X posts' };
 const STATUS = ['ready', 'scheduled', 'posted'];
 const STATUS_ALL = ['ready', 'scheduled', 'posted', 'skipped'];
@@ -142,6 +143,7 @@ function tipFor(p) {
   const best = bestSlot();
   if (p.type === 'linkedin') return best ? `Your LinkedIn posts do best on ${best}. Comment 1 within 60 seconds.` : 'Comment 1 within 60 seconds, then pin it.';
   if (p.type === 'reel') return 'Instagram first (AI label on), then YouTube, TikTok, Facebook profile, Pinterest.';
+  if (p.type === 'threads') return 'Post the main post with its image. Reply to every comment in the first 30 minutes.';
   if (p.type === 'x') return 'Main post, then the replies straight after. Links only in replies.';
   if (p.type === 'facebook') return 'One group at a time, 30+ minutes apart, rotate v1 / v2 / v3.';
   return 'Captions, alt text and previews are inside.';
@@ -158,10 +160,11 @@ const PLAN_DEFAULT = {
   substack_note: { linkedin: 1 },
   tiktok: { reel: 2, carousel: 1 },
   youtube: { reel: 2 },
-  pinterest: { reel: 2, carousel: 1, single: 1, linkedin: 1 }
+  pinterest: { reel: 2, carousel: 1, single: 1, linkedin: 1 },
+  threads: { threads: 3 }
 };
 const plan = () => B.plan || PLAN_DEFAULT;
-const TN = { reel: ['reel', 'reels'], carousel: ['carousel', 'carousels'], single: ['single image', 'single images'], linkedin: ['LinkedIn post', 'LinkedIn posts'], x: ['X post', 'X posts'], facebook: ['group post', 'group posts'], substack: ['article', 'articles'], note: ['note', 'notes'] };
+const TN = { threads: ['Threads post', 'Threads posts'], reel: ['reel', 'reels'], carousel: ['carousel', 'carousels'], single: ['single image', 'single images'], linkedin: ['LinkedIn post', 'LinkedIn posts'], x: ['X post', 'X posts'], facebook: ['group post', 'group posts'], substack: ['article', 'articles'], note: ['note', 'notes'] };
 const tn = (t, n) => (TN[t] || [t, t + 's'])[n === 1 ? 0 : 1];
 const nowLocal = () => new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 16);
 const postedOn = (d, pl, t) => B.pieces.filter(p => p.type === t && p.status?.[pl] === 'posted' && (p.posted?.[pl] || '').slice(0, 10) === d);
@@ -363,6 +366,11 @@ function mock(p, pl) {
     const bl = p.copy.x || [];
     return `<div class="mock xx">${bl.map((b, i) => `<div class="tw">${i < bl.length - 1 ? '<span class="line"></span>' : ''}<img class="av" src="${AV}" style="width:40px;height:40px"><div style="flex:1;min-width:0"><span class="nm">Shadab</span> <span class="hn">@ShadabLoveAi · ${i ? 'reply' : 'now'}</span><div class="txt">${linkify(b.text)}</div>${!i && thumbOf(p) ? `<div class="mm"><img class="media" src="${thumbOf(p)}" style="max-height:320px;object-fit:cover"></div>` : ''}<div class="meter">${xlen(b.text)} / 280</div></div></div>`).join('')}</div>`;
   }
+  if (pl === 'threads') {
+    const bl = (p.copy?.threads || []).filter(b => !/attachment/i.test(b.label));
+    if (!bl.length) return `<div class="mock" style="padding:20px;width:420px"><div class="txt">No caption saved for this platform yet.</div></div>`;
+    return `<div class="mock xx">${bl.map((b, i) => `<div class="tw">${i < bl.length - 1 ? '<span class="line"></span>' : ''}<img class="av" src="${AV}" style="width:40px;height:40px"><div style="flex:1;min-width:0"><span class="nm">shadab_shams7</span> <span class="hn">${i ? 'reply' : 'now'}</span><div class="txt">${linkify(b.text)}</div>${!i && thumbOf(p) ? `<div class="mm"><img class="media" src="${thumbOf(p)}" style="max-height:420px;object-fit:contain"></div>` : ''}<div class="meter">${[...clean(b.text)].length} / 500</div></div></div>`).join('')}</div>`;
+  }
   if (pl === 'pinterest') {
     const bl = p.copy.pinterest || [];
     const t = (bl.find(b => /title/i.test(b.label)) || {}).text || p.title, d = (bl.find(b => /description/i.test(b.label)) || {}).text || '', l = (bl.find(b => /link/i.test(b.label)) || {}).text || 'shadabdoai.substack.com';
@@ -383,6 +391,7 @@ const xlen = t => { let s = clean(t).replace(/\n{2,}/g, '\n\n'); s = s.replace(/
 /* copy side + quality checks */
 function limits(pl, label) {
   if (pl === 'x') return 280;
+  if (pl === 'threads') return 500;
   if (pl === 'linkedin') return /comment/i.test(label) ? 1250 : 1300;
   if (pl === 'youtube') return /title/i.test(label) ? 100 : 5000;
   if (pl === 'pinterest') return /title/i.test(label) ? 100 : /desc/i.test(label) ? 500 : 0;
