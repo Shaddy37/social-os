@@ -12,7 +12,7 @@ Show Shadab this list as it is, then ask what he wants to do. He never needs npm
 - `/reel`: faceless r47 HTML Kinetic reels (2/day, 38-45s, Puck voice; NO Cream Cut, NO face).
 - `/ig`: Instagram singles (2/day, white bg, upright Inter) and MP4 carousels (1/day, comment trigger).
 - `/fb`: Facebook groups lane (5 memes/day, 3 rotated captions, `npm run fb:check` + `fb:pack`).
-- `/threads`: Threads by Meta (3 posts/day: 1 native take, 1 IG repost, 1 LinkedIn compression, plus 10 reply ideas; `npm run threads:check`).
+- `/threads`: Threads @shadab_shams7 (3/day: open-source repo, meme, open-source repo; real GitHub screenshots with `npm run threads:shot`, checked by `npm run threads:check`).
 - `/substack`: Substack long-form articles, Notes, visuals (Riso art, real logos, no mockups/banners), and review.
 - `/dm`: someone commented, viewed your profile, connected or replied. Say it in plain words ("Ali commented BUILD") and get the DM to paste.
 - Health check: `npm run doctor` and `npm run os:verify` (proves Reels, FB, X, Substack, Carousels, USED, and Dashboard all pass). Threads: `npm run threads:selftest`.
