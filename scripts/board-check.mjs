@@ -34,7 +34,7 @@ for (const p of (b.pieces || [])) {
       placeholders++;
       if (samplePlaceholders.length < 5) samplePlaceholders.push(`${p.id}.${k}=${v}`);
     } else if (!/^https?:\/\//i.test(v) && !v.includes('/vault/')) {
-      const rel = v.replace(/^\/+/, '');
+      const rel = v.replace(/^\/+/, '').split('?')[0]; // folder links like files/x/?zip=1 (Nov 26)
       if (!fs.existsSync(path.join(DASH, rel)) && !fs.existsSync(path.join(ROOT, rel))) {
         missingFiles++;
       }
