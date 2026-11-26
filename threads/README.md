@@ -2,7 +2,7 @@
 
 Rebuilt Nov 26, 2026 from Shadab's own posts and numbers. Owner's words: "So this is the type of the post I post on thread ... build me a OS, a completely OS".
 
-Profile: **@shadab_shams7**, 541 followers (Nov 26). Bio "I Build AI Products That Ship | Breaking Down How I Really Use AI", link = LinkedIn.
+Profile: **@shadab_shams7**, 541 followers (Nov 26). New bio, link (Substack) and interests: `threads/PROFILE.md`.
 
 ## What already works (his data, not theory)
 - Average post: **5k to 15k views**. A few hit **100k**.
@@ -35,18 +35,21 @@ Repo: github.com/OpenBMB/VoxCPM                           <- last line, link IN 
 - **Hook patterns that worked**: "<big paid tool> just got open-sourced." / "stop <painful habit>." / "<big company> just fixed <problem>." / "This is straight witchcraft for Claude Code."
 - **Bullets**: 3, short, every number from the README or the repo page. The `FACTS` block (never posted) says where each one came from.
 - Under 500 characters (Threads cap). His posts run 250 to 350.
-- **Image**: a REAL screenshot of the repo. `npm run threads:shot -- owner/repo threads/media/<date>/<slug>.png` (README top, dark theme, framed). `--page` for the repo page with stars and forks. Never a generated or edited screenshot.
+- **Image**: a REAL screenshot (light or dark theme both fine) of the repo. `npm run threads:shot -- owner/repo threads/media/<date>/<slug>.png` (README top, dark theme, framed). `--page` for the repo page with stars and forks. Never a generated or edited screenshot.
 
 ## Picking repos
 - New or trending in the last 14 days, 500+ stars, and useful for builders: AI coding agents, MCP servers, Claude Code / Cursor / Codex skills, local AI, free alternatives to paid SaaS, automation, video and voice tools.
 - Free and open source first. A big name in the hook beats a niche one ("Granola", "OpusClip", "ElevenLabs").
 - Check `threads/USED.md` first: no repo ever twice. Log every posted repo there the same day.
 - Find them: GitHub search `created:>DATE stars:>500 sort:stars`, Trendshift, GitHub Trending (daily + weekly), X and Reddit AI dev chatter.
-- Skip: crypto, NSFW, piracy, credential extractors, jailbreaks, game ports with legal risk as oss posts (fine as a meme).
+- Skip: crypto, NSFW, piracy, credential extractors, jailbreaks, game ports with legal risk.
 
-## The meme post
-- Short caption (under 200 chars), the image does the work. Dev / AI humor his audience lives in: Claude vs ChatGPT vs Gemini, vibe coding, open-source drops, AI labs, GitHub star races.
-- Images: a real screenshot used as a punchline (like a 12.7k-star "GTA VI on PC" repo) or a meme made with the facebook/ meme engine. Never fake a screenshot or a quote.
+## The meme post (NOT about a repo)
+- AI-industry humor: the AI labs and their bosses, Claude vs ChatGPT vs Gemini vs DeepSeek vs Grok, launch days, benchmarks, open weights, vibe coding pain.
+- His reference (Nov 26): "Current condition of Ai in 2026", AI bosses as stick figures over their own logos (Grok, Gemini, ChatGPT, Claude, DeepSeek, Copilot, Qwen), one short bubble line each. **107 likes, 10 replies.**
+- Format: a lineup of stick figures, REAL logos as heads or labels, one short line each, the name under each, white background. Caption = one short line ("Current condition of AI in 2026").
+- Make it: write `threads/memes/<date>-<slug>.json`, then `npm run threads:meme -- threads/memes/<file>.json <out.png>`. Logos only from `brand/assets/logos` (add new ones with `npm run logos -- <name>`).
+- A found viral template is fine to remix. Never draw or generate a fake logo, a fake screenshot or a fake quote.
 
 ## The free post
 - Same shape as oss: OPENER... + "stop paying for X" or "X just got a free twin", 3 bullets, then the link (`Grab it:` or `Check it:`).
