@@ -1,0 +1,17 @@
+MISSION th2 RUN (threads-th2), 2026-11-26 04:54 UTC
+bundle url found: yes
+unzipped
+--- gates
+THREADS SELFTEST: 19/19 pass
+THREADS CHECK: 15 file(s), 15 pass, 0 fail (0 fails, 0 warnings)
+--- tools
+npm ok
+chromium ok
+MEME /tmp/meme-smoke.png
+--- real repo screenshots
+shots: 27 ok, 0 failed
+--- board
+pieces on the board: 87/87 (missing image: 0)
+BOARD CHECK: 1146 pieces, 8 routing types
+BOARD CHECK: PASS (0 warn)
+COMMITTED
