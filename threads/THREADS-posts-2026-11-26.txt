@@ -1,0 +1,41 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t1-rust-anything.png =====
+MAIN POST
+WTF... someone made Prettier 19x faster by rewriting it in Rust.
+rust-anything lets Claude Code & Codex rewrite your app in Rust, one piece at a time:
+• Records what your app does, checks every Rust piece against it
+• json-server idle memory: 74 MB → 3.5 MB
+• Works on TypeScript, Python, Go, Ruby, Java & C
+Repo: github.com/erkamyaman/rust-anything
+
+FACTS
+• Prettier 19x faster: README, "New in 2.0: Prettier, ported to Rust. 19x faster" (128.6 s to 6.9 s on 2,360 files, Apple M4)
+• json-server 74 MB to 3.5 MB idle: README results table
+• Claude Code + Codex: README "Quick start" (setup registers Claude Code, Codex, Cursor, Gemini CLI, OpenCode)
+• Languages: README (Node TS/JS, Python, C, Go, Ruby, Java, Kotlin, plus PHP, C#, PowerShell unit ports)
+• 9.7k stars, Trendshift #2 repo of the day: GitHub, Nov 26 2026
+
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: t2-meme-ai-launch-day.png =====
+MAIN POST
+Every AI launch day in 2026
+
+FACTS
+• Joke, no number. Logos are the real files in brand/assets/logos (openai.svg, claude.svg, deepseek.svg). DeepSeek ships open-weight models (deepseek-ai on Hugging Face). Spec: threads/memes/2026-11-26-ai-launch-day.json
+
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t3-yogurt.png =====
+MAIN POST
+Please man... stop paying for Otter and Granola.
+Yogurt is a free, open-source AI notetaker that never joins your call:
+• No meeting bot, it records your mic + system audio
+• Transcribes and summarizes 100% on your Mac, Windows or Linux
+• 99 languages + a local MCP server for your AI apps
+Repo: github.com/FrigadeHQ/yogurt
+
+FACTS
+• Free, open source, MIT, no account: README FAQ
+• No bot joins: README FAQ "Does Yogurt join my meetings? No"
+• Local: whisper.cpp + llama.cpp on your computer, online only for model downloads and updates (README)
+• 99 languages: README "Multi-language mode transcribes 99 languages"
+• Local MCP server: README "What it does"
+• 3.6k stars, created Nov 10 2026 (GitHub)

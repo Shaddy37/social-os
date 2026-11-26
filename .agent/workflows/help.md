@@ -6,15 +6,16 @@ description: Everything this OS can do, in plain English. Shadab types /help whe
 
 Show Shadab this list as it is, then ask what he wants to do. He never needs npm or git: you run those.
 
-**All lanes (daily cadence: 1 LI, 2 Reels, 1 MP4 Carousel, 2 IG Singles, 5 FB Memes, 3 X)**
+**All lanes (daily cadence: 1 LI, 2 Reels, 1 MP4 Carousel, 2 IG Singles, 5 FB Memes, 3 X, 3 Threads)**
 - `/update`: get the newest OS from GitHub. First thing, every session.
 - `/post`: the daily LinkedIn post, start to finish.
 - `/reel`: faceless r47 HTML Kinetic reels (2/day, 38-45s, Puck voice; NO Cream Cut, NO face).
 - `/ig`: Instagram singles (2/day, white bg, upright Inter) and MP4 carousels (1/day, comment trigger).
 - `/fb`: Facebook groups lane (5 memes/day, 3 rotated captions, `npm run fb:check` + `fb:pack`).
+- `/threads`: Threads @shadab_shams7 (3/day: open-source repo, meme, open-source repo; real GitHub screenshots with `npm run threads:shot`, checked by `npm run threads:check`).
 - `/substack`: Substack long-form articles, Notes, visuals (Riso art, real logos, no mockups/banners), and review.
 - `/dm`: someone commented, viewed your profile, connected or replied. Say it in plain words ("Ali commented BUILD") and get the DM to paste.
-- Health check: `npm run doctor` and `npm run os:verify` (proves Reels, FB, X, Substack, Carousels, USED, and Dashboard all pass).
+- Health check: `npm run doctor` and `npm run os:verify` (proves Reels, FB, X, Substack, Carousels, USED, and Dashboard all pass). Threads: `npm run threads:selftest`.
 
 **Substack system**
 - `/substack ideas`: native reader signals, primary facts and up to three supported topics.

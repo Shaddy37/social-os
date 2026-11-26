@@ -1,6 +1,6 @@
 # social-os
 
-Shadab's AI Social OS across LinkedIn, X, Instagram (Reels, MP4 Carousels, Singles), Facebook Groups, Substack, and the Pantheon Dashboard.
+Shadab's AI Social OS across LinkedIn, X, Threads, Instagram (Reels, MP4 Carousels, Singles), Facebook Groups, Substack, and the Pantheon Dashboard.
 
 ## Canonical Daily Cadence (Nov 24, 2026)
 
@@ -12,6 +12,7 @@ Shadab's AI Social OS across LinkedIn, X, Instagram (Reels, MP4 Carousels, Singl
 | Instagram Singles | 2 singles/day (@iampascio white bg, upright Inter, cutouts + UI cards) | `instagram/PLAYBOOK.md`, `instagram/SINGLES-STYLE.md` |
 | Facebook Groups | 5 memes/day (2-panel AI-logo-head style, 3 rotated captions) | `facebook/README.md`, `facebook/engine/`, `/fb` |
 | X (@ShadabLoveAi) | 3 posts/day (NO reels, NO tweet cards on X, links in replies only) | `x/README.md`, `npm run x:check`, X Radar |
+| Threads (@shadab_shams7) | 3 posts/day: open-source repo, meme, open-source repo (real GitHub screenshots, Repo link in the post, free-stuff post about 2x/week) | `threads/README.md`, `/threads`, `npm run threads:shot`, `npm run threads:check` |
 | Substack | Long-form articles + Notes (Riso art, violet/magenta/orange, real logos, no mockups/banners) | `substack/README.md`, `/substack` |
 
 Run **`npm run os:verify`** any time to verify all non-LinkedIn lanes end-to-end (syntax, Reels judge + faceless template, Facebook selftest, X validator selftest, Substack selftest, IG/FB USED ledgers, MP4 carousel gate, Dashboard board check, and live Dashboard HTTP smoke test).
@@ -43,6 +44,13 @@ Commands (the agent runs them): `npm run fb:new -- <slug> --look x-card --angle 
 - 3 posts/day in `x/X-posts-YYYY-MM-DD.txt` (UTF-8 BOM, CRLF, blank lines as `⠀`). No links in `MAIN POST`, no reels, no tweet cards.
 - Commands: `npm run x:check` (all files or pass a file path), `npm run x:selftest`.
 
+## Threads (@shadab_shams7, by Meta)
+
+- 3 posts/day in `threads/THREADS-posts-YYYY-MM-DD.txt`: oss (18:00 PKT), meme (20:30), oss (23:00). A free-stuff post swaps in for one oss about 2x/week.
+- oss format: `OPENER...` hook, what it is, exactly 3 `•` bullets, `Repo: github.com/owner/repo`. FACTS block under every post (never posted). No repeats (`threads/USED.md`).
+- Images are real repo screenshots: `npm run threads:shot -- owner/repo <out.png>` (README top, dark theme, framed like the 857-like Obscura post; `--page` for the repo page).
+- Commands: `npm run threads:check` (all files or pass a file path), `npm run threads:selftest`. A GPT/Codex agent can run the whole day from `threads/AGENT-PROMPT.md`.
+
 ## Setup (once, about 10 minutes)
 
 1. Install **Node.js LTS** (nodejs.org), **Python 3.10+**, and **ffmpeg**:
@@ -62,7 +70,7 @@ Commands (the agent runs them): `npm run fb:new -- <slug> --look x-card --angle 
 
 ## Every day (in Antigravity)
 
-Type **`/post`** for LinkedIn, **`/reel`** for Reels, **`/ig`** for IG singles/carousels, **`/fb`** for Facebook Groups, or **`/substack`** for Substack. Start the Pantheon dashboard any time with `npm run dashboard` (`http://127.0.0.1:4321`).
+Type **`/post`** for LinkedIn, **`/reel`** for Reels, **`/ig`** for IG singles/carousels, **`/fb`** for Facebook Groups, **`/threads`** for Threads, or **`/substack`** for Substack. Start the Pantheon dashboard any time with `npm run dashboard` (`http://127.0.0.1:4321`).
 
 ## Missions from Brain (setup/missions)
 
@@ -84,13 +92,17 @@ Skills Antigravity installs live in `.agents/skills/` (`.agents/skills/README.md
 | `npm run ig:used -- [motifs...]` | checks `instagram/USED.md` + `facebook/USED.md` integrity and tests candidate motifs |
 | `npm run x:check -- [file]` | judges saved `x/X-posts-*.txt` files (280 chars, no links in main, no slop/dashes, U+2800, no reels) |
 | `npm run x:selftest` | self-tests the X validator |
+| `npm run threads:shot -- <owner/repo> <out.png> [--page] [--light]` | real GitHub screenshot (Playwright), framed for Threads |
+| `npm run threads:frame -- <in.png> <out.png> [--crop x,y,w,h]` | frames an existing real screenshot the same way |
+| `npm run threads:check -- [file]` | judges `threads/THREADS-posts-*.txt` (type, opener, 3 bullets, Repo line, FACTS, no repeats, 500 chars, no slop/dashes) |
+| `npm run threads:selftest` | self-tests the Threads checker (19 cases) |
 | `npm run fb:new` / `fb:render` / `fb:check` / `fb:pack` / `fb:selftest` | Facebook groups lane generator, renderer, judge, packer (supports `--bare`), and selftest |
 | `npm run substack` / `substack:check` / `substack:selftest` | Substack lane CLI, checker, and isolated 35-test fixture suite |
 | `npm run today` / `li:today` / `trends` / `new` / `design` / `render` / `gif` / `check` / `gate` / `ship` / `result` / `selftest` | LinkedIn OS lane commands |
 
 ## Workflows (type these in Antigravity)
 
-`/update` · `/help` · `/post` · `/ig` · `/reel` · `/fb` · `/substack` · `/idea` · `/detail` · `/hooks` · `/facts` · `/design` · `/graphic` · `/caption` · `/check` · `/ship` · `/result` · `/onboard` · `/refresh` · `/snap` · `/new-world` · `/sticker` · `/dm`
+`/update` · `/help` · `/post` · `/ig` · `/reel` · `/fb` · `/threads` · `/substack` · `/idea` · `/detail` · `/hooks` · `/facts` · `/design` · `/graphic` · `/caption` · `/check` · `/ship` · `/result` · `/onboard` · `/refresh` · `/snap` · `/new-world` · `/sticker` · `/dm`
 
 ## Files to copy in (git can't carry these from ClickUp)
 
