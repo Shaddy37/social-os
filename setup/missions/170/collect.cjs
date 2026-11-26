@@ -1,0 +1,5 @@
+// List every Facebook group meme image: board pieces of type facebook (main + slides) and any fbg-*.png in dashboard/files.
+const fs=require('fs'),path=require('path');const b=JSON.parse(fs.readFileSync('dashboard/board.json','utf8'));const out=new Set();
+for(const p of b.pieces.filter(p=>p.type==='facebook'||/^fbg|fb-?group/i.test(p.id))){for(const v of Object.values(p.files||{}))(Array.isArray(v)?v:[v]).forEach(u=>{u=String(u||'');if(!/^https?:/.test(u)&&/\.png$/i.test(u))out.add('dashboard/'+u.replace(/^\/+/,''))});(p.slides||[]).forEach(u=>/\.png$/i.test(u)&&out.add('dashboard/'+String(u).replace(/^\/+/,'')))}
+const walk=d=>{for(const n of fs.readdirSync(d)){const f=path.join(d,n);const s=fs.statSync(f);if(s.isDirectory())walk(f);else if(/^fbg-.*\.png$/i.test(n))out.add(f.split(path.sep).join('/'))}};walk('dashboard/files');
+const list=[...out].filter(f=>fs.existsSync(f));fs.writeFileSync('/tmp/wm-list.txt',list.join('\n')+'\n');console.log('WM files found',list.length,'| missing on disk',out.size-list.length);
