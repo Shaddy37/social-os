@@ -1,0 +1,47 @@
+MISSION 172 RUN (fix172), 2026-11-26 17:36 UTC
+bundle url found: yes
+unzipped
+PATCH applied
+LINKCHECK server up true | pieces 1174 | local links 3630 | failing 119
+LINKCHECK by kind {"thumb":{"ok":1172,"bad":0},"main":{"ok":1067,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"slide":{"ok":670,"bad":0},"note_image":{"ok":1,"bad":0},"pin":{"ok":2,"bad":0},"slides":{"ok":110,"bad":0},"cover":{"ok":33,"bad":0},"still":{"ok":5,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":30,"bad":0},"text":{"ok":1,"bad":0},"map":{"ok":1,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"title":{"ok":1,"bad":0},"placement":{"ok":1,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":149,"bad":0},"start_here":{"ok":30,"bad":0},"diagram":{"ok":29,"bad":0},"src_texts":{"ok":0,"bad":119}}
+LINKCHECK FAIL 404 src_texts 2026-11-26-threads-oss-rust-anything-prettier-19x-f threads/THREADS-posts-2026-11-26.txt
+LINKCHECK FAIL 404 src_texts 2026-11-26-threads-oss-yogurt-stop-paying-for-otter threads/THREADS-posts-2026-11-26.txt
+LINKCHECK FAIL 404 src_texts 2026-11-27-threads-free-neonclipping-opusclip-free- threads/THREADS-posts-2026-11-27.txt
+LINKCHECK FAIL 404 src_texts 2026-11-27-threads-oss-dsh-superagent-prototype threads/THREADS-posts-2026-11-27.txt
+LINKCHECK FAIL 404 src_texts 2026-11-28-threads-oss-unslop threads/THREADS-posts-2026-11-28.txt
+LINKCHECK FAIL 404 src_texts 2026-11-28-threads-free-mroffice threads/THREADS-posts-2026-11-28.txt
+LINKCHECK FAIL 404 src_texts 2026-11-29-threads-oss-floorplan threads/THREADS-posts-2026-11-29.txt
+LINKCHECK FAIL 404 src_texts 2026-11-29-threads-oss-tiny-voca threads/THREADS-posts-2026-11-29.txt
+LINKCHECK FAIL 404 src_texts 2026-11-30-threads-oss-agent-autoloop threads/THREADS-posts-2026-11-30.txt
+LINKCHECK FAIL 404 src_texts 2026-11-30-threads-oss-moss-image threads/THREADS-posts-2026-11-30.txt
+LINKCHECK FAIL 404 src_texts 2026-12-01-threads-free-scarlet threads/THREADS-posts-2026-12-01.txt
+LINKCHECK FAIL 404 src_texts 2026-12-01-threads-oss-exact threads/THREADS-posts-2026-12-01.txt
+LINKCHECK FAIL 404 src_texts 2026-12-02-threads-oss-pinky threads/THREADS-posts-2026-12-02.txt
+LINKCHECK FAIL 404 src_texts 2026-12-02-threads-oss-kensaku threads/THREADS-posts-2026-12-02.txt
+LINKCHECK FAIL 404 src_texts 2026-12-03-threads-oss-ui threads/THREADS-posts-2026-12-03.txt
+LINKCHECK FAIL 404 src_texts 2026-12-03-threads-oss-ming-3-0-tts threads/THREADS-posts-2026-12-03.txt
+LINKCHECK FAIL 404 src_texts 2026-12-04-threads-oss-soduwork threads/THREADS-posts-2026-12-04.txt
+LINKCHECK FAIL 404 src_texts 2026-12-04-threads-oss-openset-llm threads/THREADS-posts-2026-12-04.txt
+LINKCHECK FAIL 404 src_texts 2026-12-05-threads-free-anymodelbot threads/THREADS-posts-2026-12-05.txt
+LINKCHECK FAIL 404 src_texts 2026-12-05-threads-oss-browse threads/THREADS-posts-2026-12-05.txt
+LINKCHECK FAIL 404 src_texts 2026-12-06-threads-oss-mobile-agent-testers threads/THREADS-posts-2026-12-06.txt
+LINKCHECK FAIL 404 src_texts 2026-12-06-threads-oss-safe-anything threads/THREADS-posts-2026-12-06.txt
+LINKCHECK FAIL 404 src_texts 2026-12-07-threads-oss-linger threads/THREADS-posts-2026-12-07.txt
+LINKCHECK FAIL 404 src_texts 2026-12-07-threads-oss-sophon-realtime threads/THREADS-posts-2026-12-07.txt
+LINKCHECK FAIL 404 src_texts 2026-12-08-threads-free-freefield threads/THREADS-posts-2026-12-08.txt
+LINKCHECK FAIL 404 src_texts 2026-12-08-threads-oss-reason-network threads/THREADS-posts-2026-12-08.txt
+LINKCHECK FAIL 404 src_texts 2026-12-09-threads-oss-agy-fast threads/THREADS-posts-2026-12-09.txt
+LINKCHECK FAIL 404 src_texts 2026-12-09-threads-oss-minicpm-ocr threads/THREADS-posts-2026-12-09.txt
+LINKCHECK FAIL 404 src_texts 2026-12-10-threads-oss-openjutsu threads/THREADS-posts-2026-12-10.txt
+LINKCHECK FAIL 404 src_texts 2026-12-10-threads-oss-songe threads/THREADS-posts-2026-12-10.txt
+LINKCHECK FAIL 404 src_texts 2026-11-26-threads-meme-me-after-following-this-acc threads/THREADS-posts-2026-11-26.txt
+LINKCHECK FAIL 404 src_texts 2026-11-27-threads-meme-every-model-launch-week threads/THREADS-posts-2026-11-27.txt
+LINKCHECK FAIL 404 src_texts 2026-11-28-threads-meme-the-vibe-coding-master-plan threads/THREADS-posts-2026-11-28.txt
+LINKCHECK FAIL 404 src_texts 2026-11-29-threads-meme-agent-mode-unsupervised threads/THREADS-posts-2026-11-29.txt
+LINKCHECK FAIL 404 src_texts 2026-11-30-threads-meme-trust-the-process threads/THREADS-posts-2026-11-30.txt
+LINKCHECK FAIL 404 src_texts 2026-12-01-threads-meme-code-review-honestly threads/THREADS-posts-2026-12-01.txt
+LINKCHECK FAIL 404 src_texts 2026-12-02-threads-meme-who-could-have-seen-this-co threads/THREADS-posts-2026-12-02.txt
+LINKCHECK FAIL 404 src_texts 2026-12-03-threads-meme-freelancers-know threads/THREADS-posts-2026-12-03.txt
+LINKCHECK FAIL 404 src_texts 2026-12-04-threads-meme-don-t-ask threads/THREADS-posts-2026-12-04.txt
+LINKCHECK FAIL 404 src_texts 2026-12-05-threads-meme-big-brain-devops threads/THREADS-posts-2026-12-05.txt
+NOT COMMITTED (patch 0, checks 0/0, linkcheck 1)
