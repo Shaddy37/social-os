@@ -49673,6 +49673,82 @@
     "word": "RESEARCH",
     "file": "setup/missions/168/dm-research.txt"
    }
+  },
+  {
+   "id": "2026-11-26-threads-oss-rust-anything-prettier-19x-f",
+   "type": "threads",
+   "title": "Threads oss: rust-anything (Prettier 19x faster)",
+   "made": "2026-11-26",
+   "note": "18:00 PKT · oss · WTF... opener",
+   "files": {
+    "main": "dashboard/files/threads/2026-11-26/t1-rust-anything.png",
+    "texts": "threads/THREADS-posts-2026-11-26.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-11-26-threads-oss-rust-anything-prettier-19x-f.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-11-26-threads-meme-every-ai-launch-day-in-2026",
+   "type": "threads",
+   "title": "Threads meme: Every AI launch day in 2026",
+   "made": "2026-11-26",
+   "note": "20:30 PKT · meme · OpenAI/Claude/DeepSeek lineup",
+   "files": {
+    "main": "dashboard/files/threads/2026-11-26/t2-meme-ai-launch-day.png",
+    "texts": "threads/THREADS-posts-2026-11-26.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-11-26-threads-meme-every-ai-launch-day-in-2026.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-11-26-threads-oss-yogurt-stop-paying-for-otter",
+   "type": "threads",
+   "title": "Threads oss: Yogurt (stop paying for Otter and Granola)",
+   "made": "2026-11-26",
+   "note": "23:00 PKT · oss · Please man... opener",
+   "files": {
+    "main": "dashboard/files/threads/2026-11-26/t3-yogurt.png",
+    "texts": "threads/THREADS-posts-2026-11-26.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-11-26-threads-oss-yogurt-stop-paying-for-otter.png",
+   "format": "threads"
+  },
+  {
+   "id": "2026-11-27-threads-free-neonclipping-opusclip-free-",
+   "type": "threads",
+   "title": "Threads free: NeonClipping (OpusClip free twin)",
+   "made": "2026-11-27",
+   "note": "Nov 27 18:00 PKT · free · Holy Shit... opener",
+   "files": {
+    "main": "dashboard/files/threads/2026-11-26/t4-neonclipping.png",
+    "texts": "threads/THREADS-posts-2026-11-27.txt"
+   },
+   "status": {
+    "threads": "ready"
+   },
+   "posted": {},
+   "copy": {},
+   "alt": "",
+   "thumb": "assets/thumbs/2026-11-27-threads-free-neonclipping-opusclip-free-.png",
+   "format": "threads"
   }
  ],
  "labels": {
