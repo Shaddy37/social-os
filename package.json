@@ -31,6 +31,7 @@
     "threads:selftest": "node scripts/threads-check.mjs --selftest",
     "threads:shot": "node scripts/threads-shot.mjs",
     "threads:frame": "python3 scripts/threads_frame.py",
+    "threads:meme": "python3 scripts/threads_meme.py",
     "board:check": "node scripts/board-check.mjs",
     "blind": "python3 scripts/blind_ab.py",
     "judge": "python3 scripts/blind_judge.py",
