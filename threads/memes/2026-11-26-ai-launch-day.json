@@ -1,8 +1,0 @@
-{
-  "caption": "Every AI launch day in 2026",
-  "figures": [
-    {"logo": "openai.svg", "name": "OpenAI", "lines": ["Our smartest", "model ever."]},
-    {"logo": "claude.svg", "name": "Claude", "lines": ["Our smartest", "model ever."]},
-    {"logo": "deepseek.svg", "name": "DeepSeek", "lines": ["Same thing.", "Free. Open weights."], "bold": true}
-  ]
-}

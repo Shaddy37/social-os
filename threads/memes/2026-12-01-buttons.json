@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-01",
+ "template": "buttons",
+ "texts": [
+  "Review the AI's 2,000-line PR",
+  "Type \"LGTM\"",
+  "Me at 6 PM on a Friday"
+ ],
+ "caption": "Code review, honestly"
+}

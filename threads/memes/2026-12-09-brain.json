@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-09",
+ "template": "brain",
+ "texts": [
+  "Writing the code yourself",
+  "Copying it from Stack Overflow",
+  "Asking ChatGPT for it",
+  "Finding an open-source repo that already does it"
+ ],
+ "caption": "Galaxy brain move"
+}

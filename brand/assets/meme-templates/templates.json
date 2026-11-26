@@ -1,0 +1,578 @@
+{
+ "_doc": "Real meme templates for Threads (scripts/threads_meme.py). scale = upscale before drawing. crop = [x0,y0,x1,y1] on the original. boxes = text slots in SCALED pixels: [cx, cy, width, size, style, rotate]. style dark = black text, light = white text with black outline. topbar = the spec's 'top' text goes in a white bar above the image.",
+ "drake": {
+  "file": "drake.png",
+  "scale": 1,
+  "boxes": [
+   [
+    900,
+    300,
+    520,
+    58,
+    "dark",
+    0
+   ],
+   [
+    900,
+    900,
+    520,
+    54,
+    "dark",
+    0
+   ]
+  ]
+ },
+ "distracted": {
+  "file": "distracted.png",
+  "scale": 1,
+  "boxes": [
+   [
+    330,
+    600,
+    330,
+    44,
+    "light",
+    0
+   ],
+   [
+    730,
+    520,
+    250,
+    54,
+    "light",
+    0
+   ],
+   [
+    1010,
+    600,
+    300,
+    40,
+    "light",
+    0
+   ]
+  ]
+ },
+ "gru": {
+  "file": "gru.png",
+  "scale": 2,
+  "boxes": [
+   [
+    526,
+    250,
+    260,
+    40,
+    "dark",
+    0
+   ],
+   [
+    1234,
+    260,
+    260,
+    40,
+    "dark",
+    0
+   ],
+   [
+    530,
+    710,
+    260,
+    40,
+    "dark",
+    0
+   ],
+   [
+    1236,
+    710,
+    260,
+    40,
+    "dark",
+    0
+   ]
+  ]
+ },
+ "panik": {
+  "file": "panik.png",
+  "scale": 2,
+  "boxes": [
+   [
+    312,
+    300,
+    500,
+    56,
+    "dark",
+    0
+   ],
+   [
+    312,
+    890,
+    500,
+    56,
+    "dark",
+    0
+   ],
+   [
+    312,
+    1475,
+    500,
+    56,
+    "dark",
+    0
+   ]
+  ]
+ },
+ "fine": {
+  "file": "fine.png",
+  "scale": 2,
+  "crop": [
+   0,
+   19,
+   580,
+   301
+  ],
+  "topbar": true,
+  "boxes": [
+   [
+    290,
+    90,
+    300,
+    34,
+    "light",
+    0
+   ]
+  ]
+ },
+ "buttons": {
+  "file": "buttons.png",
+  "scale": 2,
+  "boxes": [
+   [
+    320,
+    255,
+    250,
+    44,
+    "dark",
+    12
+   ],
+   [
+    620,
+    175,
+    200,
+    44,
+    "dark",
+    12
+   ],
+   [
+    600,
+    1700,
+    700,
+    50,
+    "light",
+    0
+   ]
+  ]
+ },
+ "brain": {
+  "file": "brain.png",
+  "scale": 1,
+  "boxes": [
+   [
+    214,
+    150,
+    390,
+    40,
+    "dark",
+    0
+   ],
+   [
+    214,
+    450,
+    390,
+    40,
+    "dark",
+    0
+   ],
+   [
+    214,
+    750,
+    390,
+    40,
+    "dark",
+    0
+   ],
+   [
+    214,
+    1050,
+    390,
+    40,
+    "dark",
+    0
+   ]
+  ]
+ },
+ "yelling": {
+  "file": "yelling.png",
+  "scale": 2,
+  "boxes": [
+   [
+    340,
+    80,
+    620,
+    52,
+    "light",
+    0
+   ],
+   [
+    1020,
+    80,
+    620,
+    52,
+    "light",
+    0
+   ]
+  ]
+ },
+ "always": {
+  "file": "always.png",
+  "scale": 1,
+  "boxes": [
+   [
+    280,
+    50,
+    500,
+    38,
+    "light",
+    0
+   ],
+   [
+    760,
+    470,
+    360,
+    42,
+    "light",
+    0
+   ]
+  ]
+ },
+ "leftexit": {
+  "file": "leftexit.png",
+  "scale": 1,
+  "boxes": [
+   [
+    290,
+    190,
+    200,
+    30,
+    "light",
+    0
+   ],
+   [
+    495,
+    170,
+    180,
+    30,
+    "light",
+    0
+   ],
+   [
+    410,
+    560,
+    380,
+    40,
+    "light",
+    0
+   ]
+  ]
+ },
+ "buffdoge": {
+  "file": "buffdoge.png",
+  "scale": 1,
+  "boxes": [
+   [
+    210,
+    45,
+    400,
+    38,
+    "dark",
+    0
+   ],
+   [
+    780,
+    120,
+    320,
+    38,
+    "dark",
+    0
+   ],
+   [
+    210,
+    610,
+    400,
+    34,
+    "dark",
+    0
+   ],
+   [
+    780,
+    610,
+    320,
+    34,
+    "dark",
+    0
+   ]
+  ]
+ },
+ "anakin": {
+  "file": "anakin.png",
+  "scale": 1,
+  "boxes": [
+   [
+    192,
+    320,
+    350,
+    30,
+    "light",
+    0
+   ],
+   [
+    576,
+    320,
+    350,
+    30,
+    "light",
+    0
+   ],
+   [
+    576,
+    700,
+    350,
+    32,
+    "light",
+    0
+   ]
+  ]
+ },
+ "harold": {
+  "file": "harold.png",
+  "scale": 2,
+  "boxes": [
+   [
+    480,
+    530,
+    900,
+    40,
+    "light",
+    0
+   ],
+   [
+    480,
+    1130,
+    900,
+    40,
+    "light",
+    0
+   ]
+  ]
+ },
+ "monkey": {
+  "file": "monkey.png",
+  "scale": 1,
+  "boxes": [
+   [
+    461,
+    135,
+    860,
+    44,
+    "dark",
+    0
+   ]
+  ]
+ },
+ "rollsafe": {
+  "file": "rollsafe.png",
+  "scale": 2,
+  "topbar": true,
+  "boxes": []
+ },
+ "skeleton": {
+  "file": "skeleton.png",
+  "scale": 3,
+  "topbar": true,
+  "boxes": []
+ },
+ "pigeon": {
+  "file": "pigeon.png",
+  "scale": 1,
+  "boxes": [
+   [
+    1310,
+    560,
+    440,
+    50,
+    "light",
+    0
+   ],
+   [
+    420,
+    1100,
+    560,
+    50,
+    "light",
+    0
+   ],
+   [
+    790,
+    1345,
+    1450,
+    58,
+    "light",
+    0
+   ]
+  ]
+ },
+ "pikachu": {
+  "file": "pikachu.png",
+  "scale": 1,
+  "boxes": [
+   [
+    946,
+    320,
+    1760,
+    92,
+    "dark",
+    0
+   ]
+  ]
+ },
+ "bellcurve": {
+  "file": "bellcurve.png",
+  "scale": 2,
+  "boxes": [
+   [
+    200,
+    560,
+    330,
+    40,
+    "dark",
+    0
+   ],
+   [
+    680,
+    60,
+    640,
+    40,
+    "dark",
+    0
+   ],
+   [
+    1160,
+    460,
+    330,
+    40,
+    "dark",
+    0
+   ]
+  ]
+ },
+ "pooh": {
+  "file": "pooh.png",
+  "scale": 2,
+  "boxes": [
+   [
+    1150,
+    290,
+    820,
+    52,
+    "dark",
+    0
+   ],
+   [
+    1150,
+    870,
+    820,
+    52,
+    "dark",
+    0
+   ]
+  ]
+ },
+ "clown": {
+  "file": "clown.png",
+  "scale": 2,
+  "boxes": [
+   [
+    420,
+    200,
+    760,
+    60,
+    "dark",
+    0
+   ],
+   [
+    420,
+    600,
+    760,
+    60,
+    "dark",
+    0
+   ],
+   [
+    420,
+    1000,
+    760,
+    60,
+    "dark",
+    0
+   ],
+   [
+    420,
+    1400,
+    760,
+    60,
+    "dark",
+    0
+   ]
+  ]
+ },
+ "uno": {
+  "file": "uno.png",
+  "scale": 2,
+  "boxes": [
+   [
+    300,
+    390,
+    250,
+    34,
+    "dark",
+    0
+   ],
+   [
+    760,
+    610,
+    400,
+    38,
+    "light",
+    0
+   ]
+  ]
+ },
+ "changemymind": {
+  "file": "changemymind.png",
+  "scale": 2,
+  "boxes": [
+   [
+    624,
+    505,
+    410,
+    32,
+    "dark",
+    0
+   ]
+  ]
+ },
+ "disaster": {
+  "file": "disaster.png",
+  "scale": 2,
+  "topbar": true,
+  "boxes": []
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-25",
+ "template": "buttons",
+ "texts": [
+  "Learn how the code works",
+  "Ask Claude to explain it again",
+  "Me, 4th time this week"
+ ],
+ "caption": "It's called learning"
+}

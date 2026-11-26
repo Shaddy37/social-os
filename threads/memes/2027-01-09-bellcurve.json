@@ -1,0 +1,10 @@
+{
+ "date": "2027-01-09",
+ "template": "bellcurve",
+ "texts": [
+  "console.log",
+  "A full observability stack with AI tracing",
+  "console.log"
+ ],
+ "caption": "Debugging tiers"
+}

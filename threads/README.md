@@ -44,12 +44,13 @@ Repo: github.com/OpenBMB/VoxCPM                           <- last line, link IN 
 - Find them: GitHub search `created:>DATE stars:>500 sort:stars`, Trendshift, GitHub Trending (daily + weekly), X and Reddit AI dev chatter.
 - Skip: crypto, NSFW, piracy, credential extractors, jailbreaks, game ports with legal risk.
 
-## The meme post (NOT about a repo)
-- AI-industry humor: the AI labs and their bosses, Claude vs ChatGPT vs Gemini vs DeepSeek vs Grok, launch days, benchmarks, open weights, vibe coding pain.
-- His reference (Nov 26): "Current condition of Ai in 2026", AI bosses as stick figures over their own logos (Grok, Gemini, ChatGPT, Claude, DeepSeek, Copilot, Qwen), one short bubble line each. **107 likes, 10 replies.**
-- Format: a lineup of stick figures, REAL logos as heads or labels, one short line each, the name under each, white background. Caption = one short line ("Current condition of AI in 2026").
-- Make it: write `threads/memes/<date>-<slug>.json`, then `npm run threads:meme -- threads/memes/<file>.json <out.png>`. Logos only from `brand/assets/logos` (add new ones with `npm run logos -- <name>`).
-- A found viral template is fine to remix. Never draw or generate a fake logo, a fake screenshot or a fake quote.
+## The meme post (20:30, the middle slot)
+
+- NOT about a repo. AI and dev-life humor a Claude Code / Cursor user has actually lived: usage limits, agents going rogue, model-hopping, vibe coding, subscriptions, code review, free vs paid tools.
+- Always a REAL, famous meme template (Shadab, Nov 26: "not the same format again and again"): Drake, Distracted Boyfriend, Gru's Plan, Panik Kalm Panik, This Is Fine, Two Buttons, Expanding Brain, Woman Yelling at Cat, Always Has Been, Left Exit 12, Buff Doge vs Cheems, Anakin Padme, Hide the Pain Harold, Monkey Puppet, Roll Safe, Waiting Skeleton, Is This a Pigeon, Surprised Pikachu, Bell Curve, Tuxedo Pooh, Clown Makeup, UNO Draw 25, Change My Mind, Disaster Girl (brand/assets/meme-templates).
+- **Never the same template twice in 14 days.** Never the stick-figure lineup. No fake screenshots, no fake quotes from real people, no emojis in the image.
+- Post text = one short line (the caption). The joke lives in the image.
+- Make one: write threads/memes/<date>-<template>.json ({"template", "texts", "top", "caption"}), then `npm run threads:meme -- <spec> <out.jpg>`. New template: add the PNG + its text slots to templates.json.
 
 ## The free post
 - Same shape as oss: OPENER... + "stop paying for X" or "X just got a free twin", 3 bullets, then the link (`Grab it:` or `Check it:`).

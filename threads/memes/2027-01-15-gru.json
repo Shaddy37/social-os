@@ -1,0 +1,11 @@
+{
+ "date": "2027-01-15",
+ "template": "gru",
+ "texts": [
+  "Ask AI to fix one bug",
+  "AI fixes it",
+  "AI adds 3 new bugs",
+  "AI adds 3 new bugs"
+ ],
+ "caption": "The circle of AI coding"
+}

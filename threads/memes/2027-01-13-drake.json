@@ -1,0 +1,9 @@
+{
+ "date": "2027-01-13",
+ "template": "drake",
+ "texts": [
+  "Writing tests",
+  "Asking the agent if it wrote tests"
+ ],
+ "caption": "Test coverage, honestly"
+}

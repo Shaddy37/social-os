@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-23",
+ "template": "panik",
+ "texts": [
+  "Claude: \"I made some changes\"",
+  "All tests pass",
+  "There were no tests"
+ ],
+ "caption": "Read the diff, people"
+}

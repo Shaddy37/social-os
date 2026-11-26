@@ -223,3 +223,4 @@ sb10 · 2026-11-25 · Substack: #15 inbox zero without a paid tool on the board
 169 · 2026-11-25 · dashboard: folder links open a slides gallery + Download all zip
 th1 · 2026-11-26 · board: Threads day-1 set (rust-anything, AI launch-day meme, Yogurt, NeonClipping)
 th2 · 2026-11-26 · Threads: 87/87 pieces on the board (60 memes Nov 27 to Jan 25, repo posts to Dec 10), shots 27 ok / 0 failed
+th3 · 2026-11-26 · Threads: stick-figure memes replaced by 61 real-template memes (24 formats, Nov 26 to Jan 25)
