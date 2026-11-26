@@ -1,61 +1,61 @@
-# Threads lane (@shadabdoai on Threads, by Meta): 3 posts a day (started Nov 26, 2026)
+# Threads OS (@shadab_shams7 on Threads, by Meta)
 
-Owner's words (Nov 25): "i want same thing for thread app ... be ready for threa os too like we have for other platform".
+Rebuilt Nov 26, 2026 from Shadab's own posts and numbers. Owner's words: "So this is the type of the post I post on thread ... build me a OS, a completely OS".
 
-Threads uses the Instagram account, so the handle is **@shadabdoai** (the IG handle). The @shadabdoai watermark on IG images is correct here too.
+Profile: **@shadab_shams7**, 541 followers (Nov 26). Bio "I Build AI Products That Ship | Breaking Down How I Really Use AI", link = LinkedIn.
 
-## Why Threads is its own lane (not an X copy)
-Facts checked Nov 25, 2026 (sources at the bottom):
-- A post holds **500 characters**. A **text attachment** holds up to **10,000 characters** with formatting and **1 link**.
-- **One topic tag per post** (1 to 50 chars, no #). Topics with a Community show a badge on the tag, so the right tag drops the post into that Community.
-- Meta: **replies are almost half of all views** on Threads. Ranking predicts likes, replies, profile taps, time spent and scroll-past, and reads replies from the last hour and last 6 hours. Translation: the first hour after posting decides the post.
-- Most distribution happens **within a few hours**, so timely beats evergreen (head of Threads, Oct 2024).
-- Extras worth using: carousels (photos), GIFs, polls, spoilers, **ghost posts** (text only, auto-archive after 24 hours).
+## What already works (his data, not theory)
+- Average post: **5k to 15k views**. A few hit **100k**.
+- Best post so far: **Obscura**, an open-source repo post, **857 likes, 42 replies, 66 reposts, 215 shares**. The image was the README framed in a rounded window on a slate backdrop.
+- A meme (AI lab bosses peeing in a row, "When OpenAI leaks the sauce") got **107 likes, 10 replies**. Memes swing: some get zero, some pop.
+- Free stuff gets asked for: freellm.sh ("stop paying for AI APIs") got 38 likes.
+- He stopped for about 2 weeks before Nov 26. First job: get back to daily.
 
-## The daily 3 (+ replies)
-1. **Native take** (text only, the conversation starter). Under 300 chars. A specific question, a hot take, a "which one do you use" roll call or a tiny receipt. Ends on one concrete ask Shadab can answer in the replies. This is the one Threads rewards most.
-2. **IG single or carousel, reposted natively.** Same image (or up to 10 carousel stills), a Threads caption, its own tag. Upload the file, never the IG "share to Threads" button (the caption needs rewriting anyway).
-3. **The LinkedIn post, compressed.** Same hook, MAIN POST under 500, the meat in CHAIN 2 and 3 (max 3 parts), or the full LinkedIn text as the ATTACHMENT. On a slow day: a meme from `facebook/library/x/` or a take on AI news under 48 hours old.
-- **Plus 10 replies a day** on bigger AI/dev accounts (Claude, OpenAI, Cursor, Vercel, indie hackers). A real opinion or a useful detail, never "great post". These grow the account as much as his own posts.
-- Optional: 1 **ghost post** a week for an unfiltered take that should not live forever.
+## The daily set (3 posts)
+| slot (PKT) | US East | type | what |
+|---|---|---|---|
+| 18:00 | 08:00 | **oss** | open-source repo #1 |
+| 20:30 | 10:30 | **meme** | one meme, dev / AI humor |
+| 23:00 | 13:00 | **oss** | open-source repo #2 |
 
-Default slots (Asia/Karachi, global audience): **13:00** (UK/EU morning), **18:00** (US East 08:00), **22:00** (US East 12:00). Block 30 minutes after each to answer replies: every answer is a reply to a reply, the signal the ranker reads in the first hour.
+- **free** replaces one oss slot about 2 times a week (a free tool, free credits, a free alternative to a paid app). Never 2 free posts in a day.
+- 30 minutes after each post: reply to every comment. Replies push reach on Threads (Meta: replies are almost half of all views).
+- Timing is a start, not a law. After 2 weeks, move slots to the hours `threads/RESULTS.csv` says win.
 
-## Rules
-- MAIN POST: hook in line 1, under 100 chars, a number or a named tool. Short lines, `→` for lists. Aim under 300 chars; 500 is the hard cap for every MAIN, CHAIN and REPLY.
-- **Exactly 1 topic tag** in the header (`tag: Vibe Coding`). Never hashtags in the text. Pick from `threads/TOPICS.md`; before posting check the tag shows a Community badge.
-- **No links in MAIN POST or CHAIN.** Links go in REPLY 1 or the ATTACHMENT (an attachment holds 1 link).
-- One ask per post. A specific ask ("which agent do you open first?") is fine; "What do you think?" stays banned.
-- Last REPLY of the day can point to the Substack: `https://shadabdoai.substack.com`.
-- Credit the maker by name and real handle. Never claim he built someone else's tool. Every number has a source (brand/rules.json, AGENTS laws).
-- Teach, no pitch (option C). Banned words, phrases, claims, dashes and local words: same as every lane.
-- Reels: NOT by default (Threads is text-first). Only when Shadab says so, uploaded natively.
+## The oss post format (copy this shape exactly)
+```
+WTF... ElevenLabs just got open-sourced.                  <- line 1: OPENER... + hook (big name, pain or "just fixed")
+VoxCPM2 is a 2B tokenizer-free TTS engine:                <- line 2: what it is, named tools (Claude Code, Cursor...)
+• 48kHz studio audio from 30 languages                    <- exactly 3 bullets, each a number or a named feature
+• Voice Design: Text prompt → custom voice
+• Real-time (RTF ~0.13) & Apache-2.0
+Repo: github.com/OpenBMB/VoxCPM                           <- last line, link IN the post (his posts do this and work)
+```
+- **Opener**: one crazy word from `threads/OPENERS.md` + `...`. Never the same opener twice in a day, never the same one 2 days in a row in the same slot.
+- **Hook patterns that worked**: "<big paid tool> just got open-sourced." / "stop <painful habit>." / "<big company> just fixed <problem>." / "This is straight witchcraft for Claude Code."
+- **Bullets**: 3, short, every number from the README or the repo page. The `FACTS` block (never posted) says where each one came from.
+- Under 500 characters (Threads cap). His posts run 250 to 350.
+- **Image**: a REAL screenshot of the repo. `npm run threads:shot -- owner/repo threads/media/<date>/<slug>.png` (README top, dark theme, framed). `--page` for the repo page with stars and forks. Never a generated or edited screenshot.
+
+## Picking repos
+- New or trending in the last 14 days, 500+ stars, and useful for builders: AI coding agents, MCP servers, Claude Code / Cursor / Codex skills, local AI, free alternatives to paid SaaS, automation, video and voice tools.
+- Free and open source first. A big name in the hook beats a niche one ("Granola", "OpusClip", "ElevenLabs").
+- Check `threads/USED.md` first: no repo ever twice. Log every posted repo there the same day.
+- Find them: GitHub search `created:>DATE stars:>500 sort:stars`, Trendshift, GitHub Trending (daily + weekly), X and Reddit AI dev chatter.
+- Skip: crypto, NSFW, piracy, credential extractors, jailbreaks, game ports with legal risk as oss posts (fine as a meme).
+
+## The meme post
+- Short caption (under 200 chars), the image does the work. Dev / AI humor his audience lives in: Claude vs ChatGPT vs Gemini, vibe coding, open-source drops, AI labs, GitHub star races.
+- Images: a real screenshot used as a punchline (like a 12.7k-star "GTA VI on PC" repo) or a meme made with the facebook/ meme engine. Never fake a screenshot or a quote.
+
+## The free post
+- Same shape as oss: OPENER... + "stop paying for X" or "X just got a free twin", 3 bullets, then the link (`Grab it:` or `Check it:`).
 
 ## Files
-Every day: one `threads/THREADS-posts-<date>.txt` (UTF-8, blank lines as ⠀). Block format:
+- Day file: `threads/THREADS-posts-<date>.txt`, header `===== THREADS POST 1 · 18:00 PKT · type: oss · media: file.png =====`, then `MAIN POST`, optional `REPLY 1`, then `FACTS`. Blank lines as ⠀.
+- Check: `npm run threads:check -- threads/THREADS-posts-<date>.txt` until PASS (`npm run threads:selftest` tests the checker).
+- Media: `threads/media/<date>/` (git ignores big images; keep the PNGs on the posting task).
+- `threads/USED.md` (no repeats), `threads/OPENERS.md`, `threads/RESULTS.csv` (48h numbers), `threads/LEARNED.md` (his feedback), `threads/AGENT-PROMPT.md` (paste into a GPT / Codex agent to make a day).
 
-```
-===== THREADS POST 1 · 13:00 PKT · tag: Vibe Coding · media: none =====
-MAIN POST
-...
-CHAIN 2            (optional, a self-reply that continues the post, max 3 CHAIN parts)
-...
-REPLY 1            (optional, links, sources, the honest catch)
-...
-ATTACHMENT         (optional, up to 10,000 chars, 1 link)
-...
-```
-
-Then `npm run threads:check -- threads/THREADS-posts-<date>.txt` until PASS. Validator self-test: `npm run threads:selftest`.
-
-Board: `node dashboard/add.mjs --type threads --platforms threads --title "..." --made <date> --note "18:00"`. A repost of a LinkedIn or IG piece gets a `threads` tab on that piece instead.
-
-Learning: anything Shadab says goes in `threads/LEARNED.md` the same day (date, his words, the rule, where it lives). 48 hours after posting, numbers (views, replies, reposts, follows) go in `threads/RESULTS.csv`.
-
-## Sources (checked Nov 25, 2026)
-- Meta for Developers, "What's new in the Threads API" (Apr 14, 2026): text attachments 10,000 chars, ghost posts, spoilers, GIFs.
-- Threads API docs via postnext.io (Oct 29, 2026): 500 chars per post, 1 topic tag of 1 to 50 chars, up to 5 links per post.
-- Meta, "Find your community with new Threads insights" (Oct 21, 2024): replies are almost half of views.
-- Meta Transparency Center, Threads Feed AI system card: predicted actions, 1 hour and 6 hour reply signals.
-- Business Insider (Oct 15, 2024), Emily Dalton Smith: most distribution happens within a few hours.
-- Digital Trends (Jun 17, 2026): Communities out of beta, 500 million monthly users.
+## Rules that never bend
+No invented numbers, every number in FACTS. No em/en dashes. No banned words (brand/rules.json). No hashtags (Threads takes 1 optional topic tag in the header). Global audience. Shadab posts by hand: the model never posts.

@@ -1,34 +1,43 @@
-===== THREADS POST 1 · 13:00 PKT · tag: Vibe Coding · media: none =====
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t1-rust-anything.png =====
 MAIN POST
-Which coding agent do you open first every morning?
-⠀
-Mine rotate between 4:
-→ Claude Code
-→ Codex
-→ OpenCode
-→ Hermes Agent
-⠀
-Drop yours below. Weird answers welcome.
+WTF... someone made Prettier 19x faster by rewriting it in Rust.
+rust-anything lets Claude Code & Codex rewrite your app in Rust, one piece at a time:
+• Records what your app does, checks every Rust piece against it
+• json-server idle memory: 74 MB → 3.5 MB
+• Works on TypeScript, Python, Go, Ruby, Java & C
+Repo: github.com/erkamyaman/rust-anything
+
+FACTS
+• Prettier 19x faster: README, "New in 2.0: Prettier, ported to Rust. 19x faster" (128.6 s to 6.9 s on 2,360 files, Apple M4)
+• json-server 74 MB to 3.5 MB idle: README results table
+• Claude Code + Codex: README "Quick start" (setup registers Claude Code, Codex, Cursor, Gemini CLI, OpenCode)
+• Languages: README (Node TS/JS, Python, C, Go, Ruby, Java, Kotlin, plus PHP, C#, PowerShell unit ports)
+• 9.7k stars, Trendshift #2 repo of the day: GitHub, Nov 26 2026
 
 
-===== THREADS POST 2 · 18:00 PKT · tag: AI Tools · media: ig-new-framework-receipt.png =====
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: t2-meme-gta6-victory.png =====
 MAIN POST
-Learning one new framework, the receipt 🧾
+Rockstar: GTA VI is console only
 ⠀
-Setting up the project: 2h 10m
-Fighting one error: 3h 05m
-Reading the docs, finally: 25m
-⠀
-The docs had the answer at minute 3.
+GitHub devs, 3 days later:
+
+FACTS
+• Marvisak/VIctory "An attempt at running GTA VI on PC": created Nov 23 2026, 12.7k stars, 2.1k forks (GitHub, Nov 26)
 
 
-===== THREADS POST 3 · 22:00 PKT · tag: Coding · media: ig-sixth-ai-tool.png =====
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t3-yogurt.png =====
 MAIN POST
-Nobody:
-⠀
-Me, adding a 6th AI tool to my workflow 😅
-⠀
-(the actual work has not started)
+Please man... stop paying for Otter and Granola.
+Yogurt is a free, open-source AI notetaker that never joins your call:
+• No meeting bot, it records your mic + system audio
+• Transcribes and summarizes 100% on your Mac, Windows or Linux
+• 99 languages + a local MCP server for your AI apps
+Repo: github.com/FrigadeHQ/yogurt
 
-REPLY 1
-I send free notes on how I build with AI: https://shadabdoai.substack.com
+FACTS
+• Free, open source, MIT, no account: README FAQ
+• No bot joins: README FAQ "Does Yogurt join my meetings? No"
+• Local: whisper.cpp + llama.cpp on your computer, online only for model downloads and updates (README)
+• 99 languages: README "Multi-language mode transcribes 99 languages"
+• Local MCP server: README "What it does"
+• 3.6k stars, created Nov 10 2026 (GitHub)

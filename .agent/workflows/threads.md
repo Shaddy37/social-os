@@ -1,14 +1,14 @@
 ---
-description: Make the day's Threads posts for Shadab (3 posts + 10 replies), the approved way
+description: Make the day's Threads set for Shadab (@shadab_shams7): oss, meme, oss, with real GitHub screenshots
 ---
 
 # /threads: the daily Threads set
 
-1. Read `threads/README.md`, `threads/TOPICS.md`, `threads/LEARNED.md` (newest first), the last 10 rows of `threads/RESULTS.csv`, the newest entries of `brand/LEARNED.md` and `brand/REJECTED.md`, and `brand/rules.json`. Open today's LinkedIn post, today's IG singles and today's MP4 carousel (the board) so posts 2 and 3 reuse real pieces.
-2. Plan the 3 slots (13:00, 18:00, 22:00 PKT): 1 native text take, 1 IG single or carousel repost, 1 LinkedIn compression (or a meme / AI news under 48 hours old if there is no LinkedIn post). Each gets its own topic tag from TOPICS.md, never the same tag 3 in a row.
-3. Native take: pitch 3 options, one line each (hook, tag, the one ask). **STOP: Shadab picks 1.** (If the slot is due and he has seen the plan, build your recommended one and say it can be swapped.) News and numbers need a real source under 48 hours old; write it in REPLY 1.
-4. Write `threads/THREADS-posts-<date>.txt` in the block format of threads/README.md. MAIN POST hook in line 1 (under 100 chars, a number or a named tool), aim under 300 chars, no links (links go in REPLY 1 or ATTACHMENT), no hashtags, blank lines as U+2800.
-5. `npm run threads:check -- threads/THREADS-posts-<date>.txt`. Fix every FAIL. Loop until PASS. After 5 loops stop and show Shadab the FAIL lines.
-6. Also give him 10 reply ideas for today: the account or post type to reply under (big AI/dev accounts posting in the last few hours) and a one-line real opinion or useful detail for each. Never "great post".
-7. Show Shadab the file. **STOP: only his yes makes it final.** He posts by hand. You never post and never message anyone.
-8. On his yes: add each post to the board (`node dashboard/add.mjs --type threads --platforms threads --title "..." --made <date> --note "<slot>"`, or a `threads` tab on the source piece). 48 hours later his numbers go in `threads/RESULTS.csv`. Anything he says goes in `threads/LEARNED.md` the same day.
+1. Read `threads/README.md`, `threads/OPENERS.md`, `threads/USED.md`, the newest 5 entries of `threads/LEARNED.md`, the last 10 rows of `threads/RESULTS.csv`, and `brand/rules.json`.
+2. Find 4 candidate repos (created or trending in the last 14 days, 500+ stars, useful for builders). GitHub search `created:>DATE stars:>500` sorted by stars, GitHub Trending, Trendshift. Drop anything in USED.md. Open every README and note the real numbers with the line they came from.
+3. Pitch the 2 best oss picks + 1 meme idea, one line each (opener + hook, repo, the 3 bullet numbers). If a free post is due this week (about 2 a week), swap one oss for it. **STOP: Shadab picks.** (If the slot is due and he has seen the plan, build your recommended set and say it can be swapped.)
+4. Screenshots: `npm run threads:shot -- owner/repo threads/media/<date>/<slug>.png` for each oss/free post (`--page` for the star-count view, good for memes). Open each PNG and check it shows the real repo.
+5. Write `threads/THREADS-posts-<date>.txt`: post 1 oss (18:00), post 2 meme (20:30), post 3 oss (23:00). Different openers. FACTS block under every post.
+6. `npm run threads:check -- threads/THREADS-posts-<date>.txt`. Fix every FAIL. Loop until PASS. After 5 loops stop and show Shadab the FAIL lines.
+7. Show Shadab the 3 posts + images. **STOP: only his yes makes it final.** He posts by hand. You never post and never message anyone.
+8. On his yes: add the repos to `threads/USED.md` (with today's date) and each post to the board (`node dashboard/add.mjs --type threads --platforms threads --title "..." --made <date> --note "<slot>"`). 48 hours later his numbers go in `threads/RESULTS.csv`. Anything he says goes in `threads/LEARNED.md` the same day.
