@@ -1,0 +1,45 @@
+{
+ "layout": "panels",
+ "panels": [
+  {
+   "title": "Me",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "3 days",
+      "debugging."
+     ],
+     "pose": "laptop",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "title": "Claude Code",
+   "figures": [
+    {
+     "logo": "claudecode.svg",
+     "name": "Claude Code",
+     "lines": [
+      "Missing",
+      "comma."
+     ],
+     "pose": "present"
+    },
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "..."
+     ],
+     "pose": "down",
+     "face": "shock"
+    }
+   ]
+  }
+ ],
+ "caption": "AI found it in 2 seconds",
+ "date": "2027-01-10"
+}

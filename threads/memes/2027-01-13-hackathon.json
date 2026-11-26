@@ -1,0 +1,37 @@
+{
+ "layout": "panels",
+ "panels": [
+  {
+   "title": "Hackathon start",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "We'll build",
+      "an AI startup."
+     ],
+     "pose": "laptop",
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "title": "Hackathon end",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "We built a",
+      "ChatGPT wrapper."
+     ],
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ]
+  }
+ ],
+ "caption": "Every hackathon ever",
+ "date": "2027-01-13"
+}

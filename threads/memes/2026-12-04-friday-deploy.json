@@ -1,0 +1,37 @@
+{
+ "layout": "panels",
+ "panels": [
+  {
+   "title": "Friday",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "AI wrote the tests.",
+      "Ship it."
+     ],
+     "pose": "present",
+     "face": "smug"
+    }
+   ]
+  },
+  {
+   "title": "Monday",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "The tests",
+      "tested nothing."
+     ],
+     "pose": "down",
+     "face": "sad"
+    }
+   ]
+  }
+ ],
+ "caption": "Friday deploys hit different",
+ "date": "2026-12-04"
+}

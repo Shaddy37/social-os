@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-soduwork.png =====
+MAIN POST
+Bro... one coding agent does the work, another one reviews it.
+SoduWork is a self-hosted workspace for people and AI agents:
+• 7 harnesses, including Pi, OpenCode and Codex
+• OpenCode reviews Pi's work against acceptance criteria
+• Docker Compose starts Hub, admin and PostgreSQL
+Repo: github.com/mdiri-ai/SoduWork
+
+FACTS
+• 7 harnesses: README
+• Pi works, OpenCode reviews against acceptance criteria: README
+• Docker Compose: Hub, admin console, PostgreSQL: README
+• 8,123 stars, created 2026-10-29 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-04-friday-deploy.png =====
+MAIN POST
+Friday deploys hit different
+
+FACTS
+• Meme, no factual claim. Real logos from brand/assets/logos. Spec: threads/memes/2026-12-04-friday-deploy.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-openset-llm.png =====
+MAIN POST
+WTF... a 27B model running on 8 GB of RAM. No GPU.
+openset-llm is a CPU-only inference engine with an OpenAI-style API:
+• 27B model at 17 to 20 tokens/sec on 8 vCPUs
+• 8 GB RAM, zero GPU
+• Existing agents plug in unchanged
+Repo: github.com/opensetlabs/openset-llm
+
+FACTS
+• 27B at 17-20 tok/s on 8 vCPU, 8 GB RAM: README
+• CPU-only, no GPU: README
+• OpenAI-compatible API, agents work unchanged: README
+• 988 stars, created 2026-11-13 (GitHub)

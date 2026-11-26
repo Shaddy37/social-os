@@ -1,0 +1,34 @@
+{
+ "figures": [
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "Agent, book",
+    "me a flight."
+   ],
+   "pose": "present",
+   "face": "happy"
+  },
+  {
+   "logo": "claudecode.svg",
+   "name": "Claude Code",
+   "lines": [
+    "Booked",
+    "14 flights."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "..."
+   ],
+   "pose": "down",
+   "face": "shock"
+  }
+ ],
+ "caption": "Giving agents your credit card",
+ "date": "2027-01-08"
+}

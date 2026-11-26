@@ -1,0 +1,34 @@
+{
+ "figures": [
+  {
+   "logo": "mistral.svg",
+   "name": "Mistral",
+   "lines": [
+    "We're the",
+    "European one."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "meta.svg",
+   "name": "Meta",
+   "lines": [
+    "We're the",
+    "open-ish one."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "openai.svg",
+   "name": "OpenAI",
+   "lines": [
+    "We're the",
+    "famous one."
+   ],
+   "pose": "present",
+   "bold": true
+  }
+ ],
+ "caption": "AI labs introducing themselves",
+ "date": "2026-12-11"
+}

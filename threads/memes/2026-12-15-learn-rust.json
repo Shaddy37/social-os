@@ -1,0 +1,34 @@
+{
+ "figures": [
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "I'll learn Rust",
+    "this weekend."
+   ],
+   "pose": "present",
+   "face": "happy"
+  },
+  {
+   "logo": "claudecode.svg",
+   "name": "Claude Code",
+   "lines": [
+    "I'll learn it",
+    "for you."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "Deal."
+   ],
+   "pose": "shrug",
+   "face": "smug"
+  }
+ ],
+ "caption": "Weekend plans of every dev",
+ "date": "2026-12-15"
+}

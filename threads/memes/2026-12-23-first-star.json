@@ -1,0 +1,33 @@
+{
+ "figures": [
+  {
+   "logo": "github.svg",
+   "name": "GitHub",
+   "lines": [
+    "Your repo got",
+    "its first star!"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "I'm famous."
+   ],
+   "pose": "shrug",
+   "face": "happy"
+  },
+  {
+   "logo": "github.svg",
+   "name": "GitHub",
+   "lines": [
+    "Starred by:",
+    "your mom."
+   ],
+   "pose": "present"
+  }
+ ],
+ "caption": "Open source success story",
+ "date": "2026-12-23"
+}

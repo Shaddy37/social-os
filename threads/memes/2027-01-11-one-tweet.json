@@ -1,0 +1,34 @@
+{
+ "figures": [
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "Write",
+    "one post."
+   ],
+   "pose": "laptop",
+   "face": "happy"
+  },
+  {
+   "logo": "openai.svg",
+   "name": "OpenAI",
+   "lines": [
+    "Here's a",
+    "12-part thread."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "One."
+   ],
+   "pose": "down",
+   "face": "sad"
+  }
+ ],
+ "caption": "I asked for 1 post",
+ "date": "2027-01-11"
+}

@@ -1,0 +1,36 @@
+{
+ "layout": "panels",
+ "panels": [
+  {
+   "title": "What I wanted",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "A new GPU."
+     ],
+     "pose": "present",
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "title": "What I got",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "Socks.",
+      "With GPUs on them."
+     ],
+     "pose": "down",
+     "face": "sad"
+    }
+   ]
+  }
+ ],
+ "caption": "Dev Christmas",
+ "date": "2026-12-26"
+}

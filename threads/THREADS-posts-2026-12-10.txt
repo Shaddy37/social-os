@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-openjutsu.png =====
+MAIN POST
+Oh my god... swap characters in a video, fully local.
+openjutsu swaps characters and objects in video with open weights:
+• MiniMax H3, SAM 3.1 and Qwen3-VL 8B inside
+• Tested on an RTX 4060 Ti 16 GB
+• A 6 s 480p clip takes about 6 to 13 minutes
+Repo: github.com/D3voz/openjutsu
+
+FACTS
+• MiniMax H3, SAM 3.1, Qwen3-VL 8B: README
+• RTX 4060 Ti 16 GB + 64 GB RAM: README
+• 6 s 480p in ~6-13 min: README
+• 2,668 stars, created 2026-10-26 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-10-code-review.png =====
+MAIN POST
+Code review is humbling
+
+FACTS
+• Meme, no factual claim. Real logos from brand/assets/logos. Spec: threads/memes/2026-12-10-code-review.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-songe.png =====
+MAIN POST
+Dude... your local coding agent can now learn from your corrections.
+songe is a local training proxy that learns how you work with your agent:
+• Quick Dream takes minutes, Deep Dream an hour+
+• Tested end to end with OpenCode and pi
+• Trains on Apple Silicon (MLX) or NVIDIA/AMD GPUs
+Repo: github.com/sous-labs/songe
+
+FACTS
+• Quick Dream minutes, Deep Dream 1h+: README
+• opencode and pi tested end to end: README
+• Apple Silicon MLX or NVIDIA/AMD GPU: README
+• 873 stars, created 2026-11-20 (GitHub)

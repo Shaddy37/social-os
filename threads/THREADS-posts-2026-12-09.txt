@@ -1,0 +1,37 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-agy-fast.png =====
+MAIN POST
+WTF... someone fixed Antigravity's slow turns.
+agy-fast is a local MCP plugin that cuts Antigravity latency and quota use:
+• Built from 55 sessions and 17,302 tool calls
+• 5 tools batch searches, reads, edits and checks
+• Node 20+, zero dependencies
+Repo: github.com/INK-Q/agy-fast
+
+FACTS
+• 55 sessions, 8,446 turns, 17,302 tool calls: README
+• 5 MCP tools: README
+• Node 20+, zero runtime deps: README
+• 1,546 stars, created 2026-11-19 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-09-tab-tab.png =====
+MAIN POST
+Copilot users at 2 AM
+
+FACTS
+• Meme, no factual claim. Real logos from brand/assets/logos. Spec: threads/memes/2026-12-09-tab-tab.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-minicpm-ocr.png =====
+MAIN POST
+Not gonna lie... this 1.3B OCR model reads PDFs better than I do.
+MiniCPM-OCR turns PDFs and images into Markdown or JSON, locally:
+• 1.3B model built only for OCR
+• 93.68 on Real5-OmniDocBench
+• 55% faster with DSpark decoding
+Repo: github.com/OpenBMB/MiniCPM-OCR
+
+FACTS
+• 1.3B OCR-specific model: README
+• 93.68 Real5-OmniDocBench: README
+• DSpark +55% end-to-end efficiency: README
+• Local PDF/image to Markdown or JSON: README
+• 1,046 stars, created 2026-10-27 (GitHub)

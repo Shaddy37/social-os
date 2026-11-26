@@ -1,0 +1,33 @@
+{
+ "figures": [
+  {
+   "logo": "perplexity.svg",
+   "name": "Perplexity",
+   "lines": [
+    "Answer with",
+    "9 sources."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "gemini.svg",
+   "name": "Gemini",
+   "lines": [
+    "Answer with",
+    "1 source."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "grok-x.svg",
+   "name": "Grok",
+   "lines": [
+    "Answer with",
+    "vibes."
+   ],
+   "pose": "shrug"
+  }
+ ],
+ "caption": "AI search engines, ranked",
+ "date": "2027-01-09"
+}

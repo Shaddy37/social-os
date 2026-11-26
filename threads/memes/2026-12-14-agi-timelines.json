@@ -1,0 +1,43 @@
+{
+ "figures": [
+  {
+   "logo": "openai.svg",
+   "name": "OpenAI",
+   "lines": [
+    "AGI",
+    "next year."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "claude.svg",
+   "name": "Claude",
+   "lines": [
+    "AGI",
+    "soon-ish."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "gemini.svg",
+   "name": "Gemini",
+   "lines": [
+    "AGI",
+    "any day now."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "My printer",
+    "still won't work."
+   ],
+   "pose": "shrug",
+   "face": "sad"
+  }
+ ],
+ "caption": "AGI timelines vs my printer",
+ "date": "2026-12-14"
+}

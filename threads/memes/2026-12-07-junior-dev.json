@@ -1,0 +1,37 @@
+{
+ "layout": "panels",
+ "panels": [
+  {
+   "title": "Junior dev, 2020",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "Reads docs",
+      "for 3 hours."
+     ],
+     "pose": "laptop",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "title": "Junior dev, 2026",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "Asks Claude.",
+      "Ships in 3 min."
+     ],
+     "pose": "laptop",
+     "face": "smug"
+    }
+   ]
+  }
+ ],
+ "caption": "The docs are crying",
+ "date": "2026-12-07"
+}

@@ -1,0 +1,41 @@
+{
+ "figures": [
+  {
+   "logo": "cursor.svg",
+   "name": "Cursor",
+   "lines": [
+    "Use me!"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "claudecode.svg",
+   "name": "Claude Code",
+   "lines": [
+    "No, me!"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "copilot.svg",
+   "name": "Copilot",
+   "lines": [
+    "I'm already",
+    "installed!"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "I'm paying",
+    "for all 3."
+   ],
+   "pose": "shrug",
+   "face": "sad"
+  }
+ ],
+ "caption": "Every dev's AI subscription list",
+ "date": "2026-12-17"
+}

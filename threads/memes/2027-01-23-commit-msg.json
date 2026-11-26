@@ -1,0 +1,34 @@
+{
+ "figures": [
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "Write the",
+    "commit message."
+   ],
+   "pose": "laptop",
+   "face": "plain"
+  },
+  {
+   "logo": "claudecode.svg",
+   "name": "Claude Code",
+   "lines": [
+    "fix: stuff"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "Perfect.",
+    "Ship it."
+   ],
+   "pose": "shrug",
+   "face": "smug"
+  }
+ ],
+ "caption": "AI-written commit history",
+ "date": "2027-01-23"
+}

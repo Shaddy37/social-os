@@ -1,0 +1,37 @@
+{
+ "layout": "panels",
+ "panels": [
+  {
+   "title": "2025 me",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "I write",
+      "all my code."
+     ],
+     "pose": "laptop",
+     "face": "plain"
+    }
+   ]
+  },
+  {
+   "title": "2026 me",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "I write prompts",
+      "that write code."
+     ],
+     "pose": "laptop",
+     "face": "smug"
+    }
+   ]
+  }
+ ],
+ "caption": "Year in review",
+ "date": "2026-12-29"
+}

@@ -88,7 +88,7 @@ export function checkThreadsFile(filePath, rules = loadRules(), used = loadUsed(
   const fileDate = (path.basename(filePath).match(/(\d{4}-\d{2}-\d{2})/) || [])[1] || '';
   if (!posts.length) { fails.push('no "===== THREADS POST N ... =====" blocks found'); return { file: filePath, posts: 0, fails, warns }; }
   const order = posts.map(p => p.type).join(',');
-  if (order !== 'oss,meme,oss') warns.push(`day order is ${order || 'empty'} (default day is oss, meme, oss; a free post may replace one oss)`);
+  if (order.replace(/free/g, 'oss') !== 'oss,meme,oss') warns.push(`day order is ${order || 'empty'} (default day is oss, meme, oss; a free post may replace one oss)`);
   const openers = new Map();
 
   for (const p of posts) {

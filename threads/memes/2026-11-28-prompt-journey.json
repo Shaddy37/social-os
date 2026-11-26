@@ -1,0 +1,37 @@
+{
+ "layout": "panels",
+ "panels": [
+  {
+   "title": "Hour 1",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "Build me a",
+      "todo app."
+     ],
+     "pose": "laptop",
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "title": "Hour 3",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "PLEASE just make",
+      "the button blue."
+     ],
+     "pose": "laptop",
+     "face": "sad"
+    }
+   ]
+  }
+ ],
+ "caption": "Prompt engineering is a journey",
+ "date": "2026-11-28"
+}

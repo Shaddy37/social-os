@@ -13,3 +13,24 @@ FACTS
 • 5 caption styles (GTA Neon, Impact, Clean, Hormozi, MrBeast) and 52 caption languages: README features
 • OpusClip comparison: README table "NeonClipping compared with other clippers"
 • 2.6k stars, created Nov 19 2026 (GitHub). License AGPL-3.0 from Nov 24 2026
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-11-27-black-friday.png =====
+MAIN POST
+AI Black Friday sales be like
+
+FACTS
+• Meme, no factual claim. Real logos from brand/assets/logos. Spec: threads/memes/2026-11-27-black-friday.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-dsh-superagent-prototype.png =====
+MAIN POST
+Dude... DeepSeek just open-sourced a coding agent that opens its own PRs.
+dsh-superagent watches your GitHub repo and picks up work on its own:
+• Listens to GitHub, plus Feishu if your team uses it
+• Turns a request into a work item, then a pull request
+• 24.6k stars in 26 days
+Repo: github.com/deepseek-ai/dsh-superagent-prototype
+
+FACTS
+• GitHub + optional Feishu: README
+• Opens work items and answers with a pull request: README
+• 24,604 stars, created 2026-10-31 (GitHub, Nov 26)

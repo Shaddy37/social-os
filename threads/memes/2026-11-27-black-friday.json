@@ -1,0 +1,34 @@
+{
+ "figures": [
+  {
+   "logo": "openai.svg",
+   "name": "OpenAI",
+   "lines": [
+    "Black Friday:",
+    "20% off!"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "claude.svg",
+   "name": "Claude",
+   "lines": [
+    "Black Friday:",
+    "more usage!"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "deepseek.svg",
+   "name": "DeepSeek",
+   "lines": [
+    "Every day is",
+    "Black Friday."
+   ],
+   "pose": "present",
+   "bold": true
+  }
+ ],
+ "caption": "AI Black Friday sales be like",
+ "date": "2026-11-27"
+}

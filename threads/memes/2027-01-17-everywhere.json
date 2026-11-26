@@ -1,0 +1,43 @@
+{
+ "figures": [
+  {
+   "logo": "gemini.svg",
+   "name": "Gemini",
+   "lines": [
+    "I'm in your",
+    "Gmail."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "meta.svg",
+   "name": "Meta",
+   "lines": [
+    "I'm in your",
+    "WhatsApp."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "copilot.svg",
+   "name": "Copilot",
+   "lines": [
+    "I'm in your",
+    "Word doc."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "Can I be",
+    "alone?"
+   ],
+   "pose": "run",
+   "face": "shock"
+  }
+ ],
+ "caption": "AI is everywhere now",
+ "date": "2027-01-17"
+}

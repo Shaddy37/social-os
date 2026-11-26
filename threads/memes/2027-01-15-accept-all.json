@@ -1,0 +1,34 @@
+{
+ "figures": [
+  {
+   "logo": "copilot.svg",
+   "name": "Copilot",
+   "lines": [
+    "Suggested",
+    "200 lines."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "Accept."
+   ],
+   "pose": "laptop",
+   "face": "happy"
+  },
+  {
+   "logo": "me",
+   "name": "Me, later",
+   "lines": [
+    "What does",
+    "this do?"
+   ],
+   "pose": "shrug",
+   "face": "shock"
+  }
+ ],
+ "caption": "Accept all suggestions",
+ "date": "2027-01-15"
+}

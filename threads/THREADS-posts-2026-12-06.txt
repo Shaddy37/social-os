@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-mobile-agent-testers.png =====
+MAIN POST
+No way... 20 AI testers on 20 phones at the same time.
+mobile-agent-testers runs parallel AI testers on iOS and Android emulators:
+• 20 testers, 20 phones, in parallel
+• Paths compile into Maestro flows you can replay
+• Runs on GitHub runners, free for public repos
+Repo: github.com/pierridotite/mobile-agent-testers
+
+FACTS
+• 20 AI testers on 20 phones in parallel: README
+• Explore-Compile-Replay into Maestro flows: README
+• GitHub runners free for public repos: README
+• 2,356 stars, created 2026-11-16 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-06-number-one.png =====
+MAIN POST
+Every AI is #1 at something
+
+FACTS
+• Meme, no factual claim. Real logos from brand/assets/logos. Spec: threads/memes/2026-12-06-number-one.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-safe-anything.png =====
+MAIN POST
+Dude... your coding agent just got a security guard.
+safe-anything is a Rust scanner for code, secrets, dependencies and agent setups:
+• 92 rules in one scanner
+• MCP server for Claude Code and Codex
+• Real run: 1,195 Juice Shop files, 67 findings
+Repo: github.com/erkamyaman/safe-anything
+
+FACTS
+• 92 rules: README
+• Claude Code and Codex MCP registration: README
+• 1,195 Juice Shop files, 67 findings: README
+• 726 stars, created 2026-11-22 (GitHub)

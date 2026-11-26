@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-floorplan.png =====
+MAIN POST
+Oh my god... Claude Code can now draw a map of the app it built.
+Floorplan is a Claude Code and Codex plugin that explains your codebase in plain English:
+• Reads the code, draws an interactive map
+• Shows outside services like Stripe and SendGrid
+• Node 18+, zero dependencies
+Repo: github.com/haydenschmitty/floorplan
+
+FACTS
+• Reads codebase, draws interactive map: README
+• Stripe and SendGrid in the map: README
+• Node 18+, zero-dependencies badge: README
+• 6,875 stars, created 2026-10-27 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-11-29-fix-this.png =====
+MAIN POST
+Every vibe coding session
+
+FACTS
+• Meme, no factual claim. Real logos from brand/assets/logos. Spec: threads/memes/2026-11-29-fix-this.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-tiny-voca.png =====
+MAIN POST
+Bro... this text-to-speech model is 18 MB.
+tiny-voca is an open TTS model that runs on your CPU or right in the browser:
+• 4.5M parameters, 18 MB total
+• About 70x real time on 4 CPU threads
+• 2 voices at 24 kHz, ONNX Runtime Web support
+Repo: github.com/n4ze3m/tiny-voca
+
+FACTS
+• 4,537,291 params, 18 MB: README
+• ~70x real time on four CPU threads: README
+• F2 and M2 voices at 24 kHz; ONNX Runtime Web: README
+• 906 stars, created 2026-11-14 (GitHub)

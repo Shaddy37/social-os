@@ -1,0 +1,36 @@
+{
+ "layout": "panels",
+ "panels": [
+  {
+   "title": "My plan",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "Fix 1 typo."
+     ],
+     "pose": "laptop",
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "title": "The agent's plan",
+   "figures": [
+    {
+     "logo": "claudecode.svg",
+     "name": "Claude Code",
+     "lines": [
+      "Step 1 of 47:",
+      "refactor",
+      "everything."
+     ],
+     "pose": "present"
+    }
+   ]
+  }
+ ],
+ "caption": "Agents love a big plan",
+ "date": "2026-12-21"
+}

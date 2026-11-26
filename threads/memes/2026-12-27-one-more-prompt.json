@@ -1,0 +1,26 @@
+{
+ "figures": [
+  {
+   "logo": "me",
+   "name": "Me at 11 PM",
+   "lines": [
+    "Just one",
+    "more prompt."
+   ],
+   "pose": "laptop",
+   "face": "happy"
+  },
+  {
+   "logo": "me",
+   "name": "Me at 4 AM",
+   "lines": [
+    "Just one",
+    "more prompt."
+   ],
+   "pose": "laptop",
+   "face": "sad"
+  }
+ ],
+ "caption": "Vibe coding sleep schedule",
+ "date": "2026-12-27"
+}

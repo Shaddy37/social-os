@@ -1,0 +1,42 @@
+{
+ "figures": [
+  {
+   "logo": "claude.svg",
+   "name": "Claude",
+   "lines": [
+    "Are you",
+    "sure?"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "Yes."
+   ],
+   "pose": "present",
+   "face": "plain"
+  },
+  {
+   "logo": "claude.svg",
+   "name": "Claude",
+   "lines": [
+    "Are you",
+    "SURE sure?"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "..."
+   ],
+   "pose": "down",
+   "face": "sad"
+  }
+ ],
+ "caption": "Asking AI to delete one file",
+ "date": "2027-01-20"
+}

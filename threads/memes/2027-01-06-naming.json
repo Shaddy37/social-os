@@ -1,0 +1,42 @@
+{
+ "figures": [
+  {
+   "logo": "openai.svg",
+   "name": "OpenAI",
+   "lines": [
+    "Model X"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "openai.svg",
+   "name": "OpenAI",
+   "lines": [
+    "Model X",
+    "Pro"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "openai.svg",
+   "name": "OpenAI",
+   "lines": [
+    "Model X",
+    "Pro mini"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "Which one",
+    "is better?"
+   ],
+   "pose": "shrug",
+   "face": "shock"
+  }
+ ],
+ "caption": "AI model naming in 2026",
+ "date": "2027-01-06"
+}

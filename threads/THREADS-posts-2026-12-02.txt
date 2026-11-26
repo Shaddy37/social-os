@@ -1,0 +1,37 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-pinky.png =====
+MAIN POST
+Okay wait... Claude Code can now use a real Android phone.
+Pinky is an MCP gateway that lets coding agents drive real phones safely:
+• Works with Claude Code, Codex and Cursor
+• Android 10 to 17 supported
+• Payments wait for your approval first
+Repo: github.com/DIYgod/pinky
+
+FACTS
+• Claude Code, Claude Desktop, Codex, Cursor: README
+• Android 10 to 17: README
+• Risky steps like payments wait for approval: README
+• 2,786 stars, created 2026-11-06 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-02-context-windows.png =====
+MAIN POST
+Context windows in 2026
+
+FACTS
+• Meme, no factual claim. Real logos from brand/assets/logos. Spec: threads/memes/2026-12-02-context-windows.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-kensaku.png =====
+MAIN POST
+Dude... search 100,000 files in milliseconds, screenshots included.
+kensaku is a local semantic file launcher with OCR:
+• ~100,000 files searched in a few milliseconds
+• Reads PDFs, Office files, ebooks, 50+ formats
+• Claude and Cursor can search it through MCP
+Repo: github.com/yjid/kensaku
+
+FACTS
+• ~100,000 files in a few ms: README
+• 50+ formats: README
+• OCR on screenshots: README
+• MCP for Claude and Cursor: README
+• 1,927 stars, created 2026-10-24 (GitHub)

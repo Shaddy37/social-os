@@ -1,0 +1,44 @@
+{
+ "layout": "panels",
+ "panels": [
+  {
+   "title": "Jan 1",
+   "figures": [
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "No AI",
+      "this year."
+     ],
+     "pose": "present",
+     "face": "smug"
+    }
+   ]
+  },
+  {
+   "title": "Jan 2",
+   "figures": [
+    {
+     "logo": "claudecode.svg",
+     "name": "Claude Code",
+     "lines": [
+      "Hi again."
+     ],
+     "pose": "present"
+    },
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "...hi."
+     ],
+     "pose": "laptop",
+     "face": "plain"
+    }
+   ]
+  }
+ ],
+ "caption": "New Year's resolutions",
+ "date": "2027-01-01"
+}

@@ -1,0 +1,37 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-exact.png =====
+MAIN POST
+WTF... Expo just built an app framework for AI agents.
+Exact gives Claude Code a loop to build, test and open apps on every platform:
+• 10 driver ops: web, iOS, macOS, Android, Linux, Windows
+• 100 ms p50 target for cold start and reload
+• Ships a ready-made Claude Code prompt
+Repo: github.com/expo/exact
+
+FACTS
+• 10 driver operations across platforms: README
+• 100 ms p50 cold start and dev reload target: README
+• Claude Code prompt to build, test, open: README
+• 5,120 stars, created 2026-11-02 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-01-monday-discipline.png =====
+MAIN POST
+Discipline lasted 5 minutes
+
+FACTS
+• Meme, no factual claim. Real logos from brand/assets/logos. Spec: threads/memes/2026-12-01-monday-discipline.json
+
+===== THREADS POST 3 · 23:00 PKT · type: free · media: t-scarlet.png =====
+MAIN POST
+RIP Descript... a free AI video editor just dropped.
+Scarlet is an open-source AI video editor for Mac, Windows and Linux:
+• Whisper large-v3-turbo transcribes on your machine
+• 145 motion scenes in the catalog
+• Exports MP4 plus SRT or VTT captions
+Grab it: github.com/Forward-Future/scarlet
+
+FACTS
+• Open-source, macOS/Windows/Linux: README
+• Whisper large-v3-turbo bundled: README
+• 145 motion scenes: README
+• MP4 export, SRT/VTT: README
+• Descript comparison is category-based (scout note), 709 stars, created 2026-11-13

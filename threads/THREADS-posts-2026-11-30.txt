@@ -1,0 +1,36 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-agent-autoloop.png =====
+MAIN POST
+No way... Claude Code just learned to keep working after you leave.
+agent-autoloop is a background loop that keeps your coding agent going:
+• Claude Code and Codex pass multi-turn session resume
+• Stops itself after 8 hops and sends you a card
+• Zero-dependency kernel, Node 24+
+Repo: github.com/KKKKhazix/agent-autoloop
+
+FACTS
+• Claude Code + Codex passed multi-turn session resumption: README
+• 8-hop circuit breaker sends a card: README
+• Node 24+, zero-dependency kernel: README
+• 6,575 stars, created 2026-11-03 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-11-30-cyber-monday.png =====
+MAIN POST
+Cyber Monday for devs
+
+FACTS
+• Meme, no factual claim. Real logos from brand/assets/logos. Spec: threads/memes/2026-11-30-cyber-monday.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-moss-image.png =====
+MAIN POST
+Holy Shit... a 5B open image model that can actually write text.
+MOSS-Image is an open image model built for text rendering and layout:
+• Compact 5B backbone
+• Prompts up to 4K tokens long
+• Layout control for where text and visuals go
+Repo: github.com/OpenMOSS/MOSS-Image
+
+FACTS
+• 5B backbone: README
+• Long prompts up to 4K tokens: README
+• Layout control places text and visual elements: README
+• 3,069 stars, created 2026-10-16 (GitHub)

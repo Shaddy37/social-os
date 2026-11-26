@@ -1,0 +1,44 @@
+{
+ "layout": "panels",
+ "panels": [
+  {
+   "title": "The AI",
+   "figures": [
+    {
+     "logo": "openai.svg",
+     "name": "OpenAI",
+     "lines": [
+      "Just call",
+      "fixEverything()"
+     ],
+     "pose": "present"
+    }
+   ]
+  },
+  {
+   "title": "The docs",
+   "figures": [
+    {
+     "logo": "github.svg",
+     "name": "GitHub",
+     "lines": [
+      "404",
+      "Not Found"
+     ],
+     "pose": "shrug"
+    },
+    {
+     "logo": "me",
+     "name": "Me",
+     "lines": [
+      "Of course."
+     ],
+     "pose": "down",
+     "face": "sad"
+    }
+   ]
+  }
+ ],
+ "caption": "AI hallucinations, 2026 edition",
+ "date": "2026-12-16"
+}

@@ -1,0 +1,42 @@
+{
+ "figures": [
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "Is my",
+    "job safe?"
+   ],
+   "pose": "present",
+   "face": "plain"
+  },
+  {
+   "logo": "openai.svg",
+   "name": "OpenAI",
+   "lines": [
+    "Yes."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "claude.svg",
+   "name": "Claude",
+   "lines": [
+    "Absolutely."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "That was",
+    "too fast."
+   ],
+   "pose": "down",
+   "face": "shock"
+  }
+ ],
+ "caption": "Asking AI about AI taking jobs",
+ "date": "2026-12-22"
+}

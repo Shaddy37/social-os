@@ -1,0 +1,37 @@
+===== THREADS POST 1 · 18:00 PKT · type: oss · media: t-ui.png =====
+MAIN POST
+Not gonna lie... Vercel just fixed the worst part of AI-built UIs.
+Vercel's UI SDK teaches coding agents how menus and popups should behave:
+• React, Vue, Svelte, Solid and Web Components
+• Focus, keyboard, popups and drag-drop in one core
+• One command installs it as a skill
+Repo: github.com/vercel-labs/ui
+
+FACTS
+• 5 adapters: README
+• @ui-sdk/core handles keyboard, focus, popups, drag-drop: README
+• npx skills@latest add vercel-labs/ui: README
+• 7,526 stars, created 2026-10-26 (GitHub)
+
+===== THREADS POST 2 · 20:30 PKT · type: meme · media: 2026-12-03-open-weights.png =====
+MAIN POST
+The open weights race in one picture
+
+FACTS
+• Meme, no factual claim. Real logos from brand/assets/logos. Spec: threads/memes/2026-12-03-open-weights.json
+
+===== THREADS POST 3 · 23:00 PKT · type: oss · media: t-ming-3.0-tts.png =====
+MAIN POST
+Please man... stop paying for voice cloning.
+Ming-3.0-tts is an open TTS model that clones or designs a voice:
+• 0.5B dense and 7.9B MoE versions
+• 14 inline tags for laughs, sighs and coughs
+• English, Chinese, German, Spanish, French + more
+Repo: github.com/inclusionAI/Ming-3.0-tts
+
+FACTS
+• 0.5B dense, 7.9B MoE: README
+• 14 paralinguistic inline tags: README
+• Languages incl. zh, en, de, es, fr, ko, ja: README
+• Clone or design a voice: README
+• 649 stars, created 2026-10-19 (GitHub)

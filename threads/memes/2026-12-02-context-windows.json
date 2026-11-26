@@ -1,0 +1,34 @@
+{
+ "figures": [
+  {
+   "logo": "gemini.svg",
+   "name": "Gemini",
+   "lines": [
+    "Huge context",
+    "window!"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "claude.svg",
+   "name": "Claude",
+   "lines": [
+    "Even bigger",
+    "context window!"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "I paste the",
+    "same 3 files."
+   ],
+   "pose": "shrug",
+   "face": "plain"
+  }
+ ],
+ "caption": "Context windows in 2026",
+ "date": "2026-12-02"
+}

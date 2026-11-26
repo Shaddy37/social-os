@@ -1,0 +1,52 @@
+{
+ "figures": [
+  {
+   "logo": "openai.svg",
+   "name": "OpenAI",
+   "lines": [
+    "#1 on",
+    "MMLU"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "claude.svg",
+   "name": "Claude",
+   "lines": [
+    "#1 on",
+    "SWE-bench"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "gemini.svg",
+   "name": "Gemini",
+   "lines": [
+    "#1 on",
+    "LMArena"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "grok-x.svg",
+   "name": "Grok",
+   "lines": [
+    "#1 on",
+    "X"
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "deepseek.svg",
+   "name": "DeepSeek",
+   "lines": [
+    "#1 on",
+    "price"
+   ],
+   "pose": "present",
+   "bold": true
+  }
+ ],
+ "caption": "Every AI is #1 at something",
+ "date": "2026-12-06"
+}

@@ -1,0 +1,34 @@
+{
+ "figures": [
+  {
+   "logo": "openai.svg",
+   "name": "OpenAI",
+   "lines": [
+    "See you",
+    "in 2027."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "claude.svg",
+   "name": "Claude",
+   "lines": [
+    "Context",
+    "reset."
+   ],
+   "pose": "present"
+  },
+  {
+   "logo": "me",
+   "name": "Me",
+   "lines": [
+    "New year,",
+    "new side project."
+   ],
+   "pose": "present",
+   "face": "happy"
+  }
+ ],
+ "caption": "Last post of 2026",
+ "date": "2026-12-31"
+}
