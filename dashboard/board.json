@@ -9432,13 +9432,14 @@
     "youtube": "posted",
     "tiktok": "posted",
     "facebook": "posted",
-    "pinterest": "ready"
+    "pinterest": "posted"
    },
    "posted": {
     "instagram": "2026-11-26T10:29",
     "facebook": "2026-11-26T10:30",
     "tiktok": "2026-11-26T10:35",
-    "youtube": "2026-11-26T16:10"
+    "youtube": "2026-11-26T16:10",
+    "pinterest": "2026-11-26T18:49"
    },
    "copy": {
     "instagram": [
@@ -9538,13 +9539,19 @@
     "pack": "files/packs/reel-72.txt"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook": "2026-11-26T18:10",
+    "instagram": "2026-11-26T18:11",
+    "tiktok": "2026-11-26T18:14",
+    "pinterest": "2026-11-26T18:34",
+    "youtube": "2026-11-26T18:48"
+   },
    "copy": {
     "instagram": [
      {
@@ -9627,7 +9634,8 @@
      "label": "Reply: tags a friend",
      "text": "Haha, they needed this one."
     }
-   ]
+   ],
+   "skipped": {}
   },
   {
    "id": "reel-73",
@@ -10330,7 +10338,7 @@
     "main": "files/2026-11-28/fbg-meme-kill-child-process.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "skipped"
    },
    "posted": {},
    "copy": {
@@ -10351,7 +10359,10 @@
    },
    "alt": "Two-panel meme. Top: Me asking a simple Linux question: How do I kill a child process that will not stop. Bottom: The AI: I cannot help with harming anyone. If someone is in danger, please contact local emergency services.",
    "thumb": "assets/thumbs/fbg-2026-11-28-meme-kill-child-process.png",
-   "due": "2026-11-26"
+   "due": "2026-11-26",
+   "skipped": {
+    "facebook_group": "2026-11-26T21:51"
+   }
   },
   {
    "id": "fbg-2026-11-28-meme-simple-solution",
@@ -11016,7 +11027,12 @@
    },
    "alt": "Two-panel ink comic. Top: When the vibe coding works, the developer dancing with headphones. Bottom: When I have to read the code, the developer crying in a mountain of printed code.",
    "thumb": "assets/thumbs/fbg-2026-12-07-meme-vibe-vs-read.png",
-   "due": "2026-11-26"
+   "due": "2027-01-13",
+   "moved": {
+    "from": "2026-11-26",
+    "at": "2026-11-26T18:51"
+   },
+   "planned": "2026-11-26T18:51"
   },
   {
    "id": "fbg-2026-12-08-meme-long-prompt",
@@ -12159,7 +12175,12 @@
    },
    "alt": "Two-panel pencil meme. Top: ChatGPT saying the answer is definitely A, a ChatGPT-head man confidently holding an arrow sign pointing right. Bottom: Me asking are you sure, the ChatGPT-head man instantly flipping the sign left with a nervous bow.",
    "thumb": "assets/thumbs/fbg-2026-11-29-meme-are-you-sure.png",
-   "due": "2026-11-26"
+   "due": "2027-01-13",
+   "moved": {
+    "from": "2026-11-26",
+    "at": "2026-11-26T18:51"
+   },
+   "planned": "2026-11-26T18:51"
   },
   {
    "id": "fbg-2026-11-29-meme-codebase-elephant",
@@ -15318,9 +15339,11 @@
     "main": "files/2026-12-16/fbg-meme-two-buttons-learn.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-26T22:05"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -15339,7 +15362,13 @@
    },
    "alt": "Two buttons meme. A hand hovers between red LEARN TO CODE and blue KEEP VIBE CODING. Below, a sweating developer wipes his face with a towel.",
    "thumb": "assets/thumbs/fbg-2026-12-16-meme-two-buttons-learn.png",
-   "due": "2026-12-27"
+   "due": "2026-11-26",
+   "skipped": {},
+   "moved": {
+    "from": "2026-12-27",
+    "at": "2026-11-26T22:02"
+   },
+   "planned": "2026-11-26T22:02"
   },
   {
    "id": "fbg-2026-12-17-meme-vibe-four-steps",
@@ -16863,7 +16892,12 @@
    },
    "alt": "Two kinds of people meme. Left: laptop closed, phone off, full rest. Right: just one small feature, at the dinner table.",
    "thumb": "assets/thumbs/fbg-2026-12-24-meme-two-kinds-holiday.png",
-   "due": "2026-11-26"
+   "due": "2027-01-14",
+   "moved": {
+    "from": "2026-11-26",
+    "at": "2026-11-26T18:51"
+   },
+   "planned": "2026-11-26T18:51"
   },
   {
    "id": "fbg-2026-12-25-meme-christmas-agent",
@@ -18383,7 +18417,12 @@
    },
    "alt": "Fake dictionary entry. context window, noun. 1. The amount of your conversation an AI remembers. 2. Why it forgot the thing you said at the start. 3. Also my memory after 3 meetings.",
    "thumb": "assets/thumbs/fbg-2027-01-01-meme-context-window-def.png",
-   "due": "2026-11-26"
+   "due": "2027-01-14",
+   "moved": {
+    "from": "2026-11-26",
+    "at": "2026-11-26T18:51"
+   },
+   "planned": "2026-11-26T18:51"
   },
   {
    "id": "fbg-2027-01-02-meme-most-opened-podium",
@@ -22920,7 +22959,7 @@
    "type": "single",
    "title": "Single: debugging as a junior vs a senior",
    "made": "2026-11-22",
-   "due": "2026-11-26",
+   "due": "2027-01-13",
    "note": "then vs now. Pascio real-object style (Nov 24 redo): white, real product cutouts, real UI cards, gradient accent only.",
    "format": "then vs now · Pascio real-object style",
    "style": "then vs now · Pascio real-object style",
@@ -22977,7 +23016,12 @@
       "text": "I send free notes on how I build with AI: https://shadabdoai.substack.com"
      }
     ]
-   }
+   },
+   "moved": {
+    "from": "2026-11-26",
+    "at": "2026-11-26T18:51"
+   },
+   "planned": "2026-11-26T18:51"
   },
   {
    "id": "ig-2026-11-27-px-screen-time-ages",
@@ -42891,7 +42935,7 @@
    "type": "carousel",
    "title": "MP4 carousel: 11 free GitHub courses to learn AI from zero",
    "made": "2026-11-22",
-   "due": "2026-11-26",
+   "due": "2027-01-13",
    "note": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4). Month batch. Slides 6 (MP4 + still + LinkedIn PDF)",
    "format": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4)",
    "style": "MP4 carousel, 6 slides x 8s · Shadab style (EXTRA daily MP4)",
@@ -42952,7 +42996,12 @@
       "text": "https://shadabdoai.substack.com"
      }
     ]
-   }
+   },
+   "moved": {
+    "from": "2026-11-26",
+    "at": "2026-11-26T18:51"
+   },
+   "planned": "2026-11-26T18:51"
   },
   {
    "id": "ig-2026-11-27-mp4-ai-agent-frameworks",
@@ -46566,7 +46615,7 @@
    "type": "carousel",
    "title": "Carousel: the open-source starter deck (6 tool cards)",
    "made": "2026-11-22",
-   "due": "2026-11-26",
+   "due": "2027-01-14",
    "note": "collectible card deck · beginner · ending DECK. Month batch. Slides 8 (still PNG + LinkedIn PDF)",
    "format": "collectible card deck · beginner · ending DECK",
    "style": "collectible card deck · beginner · ending DECK",
@@ -46629,7 +46678,12 @@
    "trigger": {
     "word": "DECK",
     "file": "setup/missions/161/dm-deck.txt"
-   }
+   },
+   "moved": {
+    "from": "2026-11-26",
+    "at": "2026-11-26T18:51"
+   },
+   "planned": "2026-11-26T18:51"
   },
   {
    "id": "ig-2026-11-27-sc-how-chatgpt-answers",
@@ -46948,7 +47002,7 @@
    "type": "carousel",
    "title": "Carousel: your ex vs Claude (Ramon style) · EXTRA",
    "made": "2026-11-22",
-   "due": "2026-11-26",
+   "due": "2027-01-15",
    "note": "comparison carousel, 5 slides · Ramon Frost style (extra). Month batch. Slides 5 (still PNG + LinkedIn PDF)",
    "format": "comparison carousel, 5 slides · Ramon Frost style (extra)",
    "style": "comparison carousel, 5 slides · Ramon Frost style (extra)",
@@ -47000,7 +47054,12 @@
       "text": "https://shadabdoai.substack.com"
      }
     ]
-   }
+   },
+   "moved": {
+    "from": "2026-11-26",
+    "at": "2026-11-26T18:51"
+   },
+   "planned": "2026-11-26T18:51"
   },
   {
    "id": "ig-2026-11-29-px-rf-builder-ig-vs-real",
@@ -49720,9 +49779,11 @@
     "src_texts": "threads/THREADS-posts-2026-11-26.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-11-26T18:00"
+   },
    "copy": {
     "threads": [
      {
@@ -49734,7 +49795,8 @@
    "alt": "Screenshot of the erkamyaman/rust-anything README on GitHub",
    "thumb": "assets/thumbs/2026-11-26-threads-oss-rust-anything-prettier-19x-f.png",
    "format": "threads",
-   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Prettier 19x faster: README, \"New in 2.0: Prettier, ported to Rust. 19x faster\" (128.6 s to 6.9 s on 2,360 files, Apple M4)\n• json-server 74 MB to 3.5 MB idle: README results table\n• Claude Code + Codex: README \"Quick start\" (setup registers Claude Code, Codex, Cursor, Gemini CLI, OpenCode)\n• Languages: README (Node TS/JS, Python, C, Go, Ruby, Java, Kotlin, plus PHP, C#, PowerShell unit ports)\n• 9.7k stars, Trendshift #2 repo of the day: GitHub, Nov 26 2026"
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Prettier 19x faster: README, \"New in 2.0: Prettier, ported to Rust. 19x faster\" (128.6 s to 6.9 s on 2,360 files, Apple M4)\n• json-server 74 MB to 3.5 MB idle: README results table\n• Claude Code + Codex: README \"Quick start\" (setup registers Claude Code, Codex, Cursor, Gemini CLI, OpenCode)\n• Languages: README (Node TS/JS, Python, C, Go, Ruby, Java, Kotlin, plus PHP, C#, PowerShell unit ports)\n• 9.7k stars, Trendshift #2 repo of the day: GitHub, Nov 26 2026",
+   "skipped": {}
   },
   {
    "id": "2026-11-26-threads-oss-yogurt-stop-paying-for-otter",
@@ -49748,9 +49810,11 @@
     "src_texts": "threads/THREADS-posts-2026-11-26.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-11-26T22:08"
+   },
    "copy": {
     "threads": [
      {
@@ -49762,7 +49826,8 @@
    "alt": "Screenshot of the FrigadeHQ/yogurt README on GitHub",
    "thumb": "assets/thumbs/2026-11-26-threads-oss-yogurt-stop-paying-for-otter.png",
    "format": "threads",
-   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• Free, open source, MIT, no account: README FAQ\n• No bot joins: README FAQ \"Does Yogurt join my meetings? No\"\n• Local: whisper.cpp + llama.cpp on your computer, online only for model downloads and updates (README)\n• 99 languages: README \"Multi-language mode transcribes 99 languages\"\n• Local MCP server: README \"What it does\"\n• 3.6k stars, created Nov 10 2026 (GitHub)"
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• Free, open source, MIT, no account: README FAQ\n• No bot joins: README FAQ \"Does Yogurt join my meetings? No\"\n• Local: whisper.cpp + llama.cpp on your computer, online only for model downloads and updates (README)\n• 99 languages: README \"Multi-language mode transcribes 99 languages\"\n• Local MCP server: README \"What it does\"\n• 3.6k stars, created Nov 10 2026 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-11-27-threads-free-neonclipping-opusclip-free-",
@@ -50574,7 +50639,13 @@
    "alt": "drake meme: Paying $20/mo for an AI app / Finding the free open-source version on GitHub",
    "thumb": "assets/thumbs/2026-11-26-threads-meme-me-after-following-this-acc.jpg",
    "format": "threads",
-   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"drake\" template, no factual claim. Spec: threads/memes/2026-11-26-drake.json"
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"drake\" template, no factual claim. Spec: threads/memes/2026-11-26-drake.json",
+   "due": "2026-11-27",
+   "moved": {
+    "from": "2026-11-26",
+    "at": "2026-11-26T22:33"
+   },
+   "planned": "2026-11-26T22:33"
   },
   {
    "id": "2026-11-27-threads-meme-every-model-launch-week",
