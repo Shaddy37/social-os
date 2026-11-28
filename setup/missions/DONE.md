@@ -232,3 +232,4 @@ th6 · 2026-11-26 · Threads Main file + Captions zip links fixed
 173 · 2026-11-26 · folder links download as zip, npm run linkcheck
 rv88 · 2026-11-28 · reel-99 30 best Claude plugins (v2 real logos) on the board, due Nov 29
 tts4 · 2026-11-28 · Gemini Puck lines for 10 Claude animation styles reel
+rv89 · 2026-11-28 · reel-100 10 Claude animation styles (voice only) on the board, due Nov 29

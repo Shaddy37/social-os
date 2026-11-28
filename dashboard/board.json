@@ -53203,6 +53203,75 @@
    "duration": 57,
    "style": "Sansser Grid",
    "due": "2026-11-29"
+  },
+  {
+   "id": "reel-100",
+   "type": "reel",
+   "title": "100 10 Claude animation styles that went viral",
+   "made": "2026-11-28",
+   "note": "viashaan-style recreation in my colors: 10 code-made mini animations in a phone frame, list on the left, 6-card CTA grid. Gemini Puck voice + whooshes only, NO music: add your own track before posting. Post Nov 29.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/bb25b366-20e9-47aa-a353-ba6c55f065e6/rv89-main.mp4?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NDQ4MzMsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My9iYjI1YjM2Ni0yMGU5LTQ3YWEtYTM1My1iYTZjNTVmMDY1ZTYvcnY4OS1tYWluLm1wNCIsIm1heFVzYWdlIjoxLCJyYW5kIjoiTkdqSyJ9.J6weR6pkQMKzC-EsHqKrWVcx_g6XYroU3WS2HMNtW9A",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/4b27bb48-4dd8-46c9-bee3-c1b781b759b8/rv89-cover.jpg?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NDQ4MzMsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My80YjI3YmI0OC00ZGQ4LTQ2YzktYmVlMy1jMWI3ODFiNzU5YjgvcnY4OS1jb3Zlci5qcGciLCJtYXhVc2FnZSI6MSwicmFuZCI6IlZPdDYifQ.oC7RHoVP68JYL8xODqKUh4VkyY0xxXJzxJqDBkMntKM",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/7af1e6af-7a7c-4a7c-a1a5-d7cee73d9ec6/rv89-pin.jpg?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NDQ4MzMsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My83YWYxZTZhZi03YTdjLTRhN2MtYTFhNS1kN2NlZTczZDllYzYvcnY4OS1waW4uanBnIiwibWF4VXNhZ2UiOjEsInJhbmQiOiJGUURYIn0.5ZGqsrZt0Mv-4xPJfb2t9Pc4ZlIZ6FZ2AlF3eBlngBU"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "10 Claude animation styles that went viral, and every one is a single prompt.\n⠀\n01 Globe arcs\n02 Turntable\n03 Hologram\n04 Flat cartoon\n05 3D map route\n06 Billboard\n07 Ink doodle\n08 Glow world\n09 3D teardown\n10 Iceberg dive\n⠀\nAsk Claude for an HTML animation, name the style, and it writes the whole thing in code. No After Effects, no editor.\n⠀\nComment ANIMATE and I'll send you every prompt.\n⠀\n#claude #claudeai #aianimation #motiondesign #aitools"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "10 Claude Animation Styles That Went Viral (One Prompt Each)"
+     },
+     {
+      "label": "Description",
+      "text": "Globe arcs, turntable, hologram, flat cartoon, 3D map route, billboard, ink doodle, glow world, 3D teardown and iceberg dive. Each one is a single Claude prompt that writes the animation in code.\n⠀\nComment ANIMATE and I'll send you every prompt.\n⠀\n#claude #aianimation #shorts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "10 animation styles Claude makes from one prompt. Which one are you stealing first? Comment ANIMATE for every prompt.\n⠀\n#claude #aianimation #motiondesign #aitools #coding"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "You don't need After Effects for this anymore.\n⠀\nEvery animation in this reel is one Claude prompt: name the style, describe the scene, and it writes the animation in code. Globe arcs, a product turntable, a hologram warehouse, an exploded keyboard teardown, an iceberg dive and five more.\n⠀\nComment ANIMATE and I'll send you every prompt."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "10 Claude Animation Styles That Went Viral (Free Prompts)"
+     },
+     {
+      "label": "Description",
+      "text": "10 animation styles you can make with one Claude prompt each: globe arcs, product turntable, hologram, flat cartoon, 3D map route, billboard, ink doodle, glow world, 3D teardown and iceberg dive. Code-made motion design without After Effects."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Reel on a dark violet and plum background with an orange glow. The title \"10 Claude animation styles that went viral\" sits at the top, with a numbered list on the left that lights up as each style plays in a phone-shaped frame on the right: a dotted globe with arcs, a rotating speaker on a turntable, a cyan hologram warehouse, a panicking cartoon businessman, a 3D city map route, a Black Friday billboard on a night road, an ink doodle on a bench, glowing crystals in space, an exploded keyboard and an iceberg dive. It ends on six cards around \"Comment Animate for every prompt\".",
+   "thumb": "assets/thumbs/reel-100.jpg",
+   "duration": 18,
+   "style": "Phone Frame List",
+   "due": "2026-11-29"
   }
  ],
  "labels": {
