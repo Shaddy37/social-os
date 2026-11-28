@@ -1,0 +1,13 @@
+MISSION rl2 RUN, 2026-11-28 17:25 UTC
+avatars ok=60 bad=0
+VOICE OK python gemini-3.8-flash-tts 1909468 bytes
+VOICE OK terminal gemini-3.8-flash-tts 1655548 bytes
+VOICE OK stack gemini-3.8-flash-tts 2056348 bytes
+total 5508
+drwxr-xr-x 2 runner runner    4096 Nov 28 17:27 .
+drwxr-xr-x 4 runner runner    4096 Nov 28 17:27 ..
+-rw-r--r-- 1 runner runner 1909468 Nov 28 17:27 python_vo.wav
+-rw-r--r-- 1 runner runner 2056348 Nov 28 17:27 stack_vo.wav
+-rw-r--r-- 1 runner runner 1655548 Nov 28 17:27 terminal_vo.wav
+zip 5016753
+UPLOADED rl2-assets.zip
