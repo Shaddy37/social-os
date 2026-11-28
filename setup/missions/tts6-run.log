@@ -1,0 +1,11 @@
+MISSION tts6 RUN, 2026-11-28 16:53 UTC
+VOICE OK learn gemini-3.8-flash-tts 2717788 bytes
+VOICE OK college gemini-3.8-flash-tts 2950588 bytes
+VOICE OK design gemini-3.8-flash-tts 1961308 bytes
+total 7464
+drwxr-xr-x  2 runner runner    4096 Nov 28 16:54 .
+drwxrwxrwt 13 root   root      4096 Nov 28 16:53 ..
+-rw-r--r--  1 runner runner 2950588 Nov 28 16:54 college_vo.wav
+-rw-r--r--  1 runner runner 1961308 Nov 28 16:54 design_vo.wav
+-rw-r--r--  1 runner runner 2717788 Nov 28 16:53 learn_vo.wav
+UPLOADED tts6-voices.zip
