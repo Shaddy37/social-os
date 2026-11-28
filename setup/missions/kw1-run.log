@@ -10,3 +10,6 @@ UPDATED reel-107
 UPDATED reel-101
 UPDATED reel-100
 UPDATED reels with new mp4: 7 of 7
+linkcheck exit 0
+LINKCHECK server up true | pieces 1183 | local links 3520 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1181,"bad":0},"main":{"ok":1067,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"note_image":{"ok":1,"bad":0},"pin":{"ok":2,"bad":0},"slide":{"ok":670,"bad":0},"slides":{"ok":110,"bad":0},"cover":{"ok":33,"bad":0},"still":{"ok":5,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":30,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":1,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":1,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":149,"bad":0},"start_here":{"ok":30,"bad":0},"diagram":{"ok":29,"bad":0}}
