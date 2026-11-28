@@ -14352,7 +14352,12 @@
    },
    "alt": "Two-panel pencil meme. Top: Claude in the chat app, wearing full safety gear refusing to step over a tiny puddle. Bottom: Claude Code in my terminal, jumping a motorcycle over a canyon of fire, no helmet.",
    "thumb": "assets/thumbs/fbg-2026-12-09-meme-chat-vs-code.png",
-   "due": "2027-01-01"
+   "due": "2026-11-28",
+   "moved": {
+    "from": "2027-01-01",
+    "at": "2026-11-28T09:51"
+   },
+   "planned": "2026-11-28T09:51"
   },
   {
    "id": "fbg-2026-12-09-meme-thinking-yes",
@@ -49918,9 +49923,11 @@
     "src_texts": "threads/THREADS-posts-2026-11-28.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-11-28T09:55"
+   },
    "copy": {
     "threads": [
      {
@@ -49932,7 +49939,8 @@
    "alt": "Screenshot of the heydamir/unslop README on GitHub",
    "thumb": "assets/thumbs/2026-11-28-threads-oss-unslop.png",
    "format": "threads",
-   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Claude Code, Codex, Google Antigravity: README\n• Next.js, React, Vue, Svelte, Tailwind, plain HTML/CSS: README\n• 21,793 stars, created 2026-10-29 (GitHub, Nov 26)"
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Claude Code, Codex, Google Antigravity: README\n• Next.js, React, Vue, Svelte, Tailwind, plain HTML/CSS: README\n• 21,793 stars, created 2026-10-29 (GitHub, Nov 26)",
+   "skipped": {}
   },
   {
    "id": "2026-11-28-threads-free-mroffice",
