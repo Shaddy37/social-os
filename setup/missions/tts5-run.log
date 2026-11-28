@@ -1,0 +1,11 @@
+MISSION tts5 RUN, 2026-11-28 06:08 UTC
+FAIL r5-apps gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 1h51m38s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+FAIL r5-apps gemini-3.8-flash-lite-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 1h51m38s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+FAIL r6-local gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 1h51m8s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+FAIL r6-local gemini-3.8-flash-lite-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 1h51m8s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+FAIL r7-agents gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 1h50m37s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+FAIL r7-agents gemini-3.8-flash-lite-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 1h50m37s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+total 8
+drwxr-xr-x  2 runner runner 4096 Nov 28 06:08 .
+drwxrwxrwt 13 root   root   4096 Nov 28 06:09 ..
+NO WAV MADE
