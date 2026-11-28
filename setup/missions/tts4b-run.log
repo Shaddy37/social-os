@@ -1,0 +1,11 @@
+MISSION tts4b RUN, 2026-11-28 05:23 UTC
+VOICE OK anim-09 gemini-3.8-flash-lite-tts 86908 bytes
+VOICE OK anim-10 gemini-3.8-flash-lite-tts 76348 bytes
+VOICE OK anim-11 gemini-3.8-flash-lite-tts 203068 bytes
+total 372
+drwxr-xr-x  2 runner runner   4096 Nov 28 05:25 .
+drwxrwxrwt 13 root   root     4096 Nov 28 05:24 ..
+-rw-r--r--  1 runner runner  86908 Nov 28 05:24 anim-09_vo.wav
+-rw-r--r--  1 runner runner  76348 Nov 28 05:24 anim-10_vo.wav
+-rw-r--r--  1 runner runner 203068 Nov 28 05:25 anim-11_vo.wav
+UPLOADED tts4b-anim-voice.zip
