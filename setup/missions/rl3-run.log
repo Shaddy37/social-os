@@ -1,0 +1,13 @@
+MISSION rl3 RUN, 2026-11-28 18:28 UTC
+avatars ok=65 bad=0
+VOICE OK ship gemini-3.8-flash-tts 1400668 bytes
+VOICE OK secure gemini-3.8-flash-tts 1687708 bytes
+VOICE OK brain gemini-3.8-flash-tts 1924348 bytes
+total 4908
+drwxr-xr-x 2 runner runner    4096 Nov 28 18:30 .
+drwxr-xr-x 4 runner runner    4096 Nov 28 18:30 ..
+-rw-r--r-- 1 runner runner 1924348 Nov 28 18:30 brain_vo.wav
+-rw-r--r-- 1 runner runner 1687708 Nov 28 18:30 secure_vo.wav
+-rw-r--r-- 1 runner runner 1400668 Nov 28 18:30 ship_vo.wav
+zip 4566487
+UPLOADED rl3-assets.zip
