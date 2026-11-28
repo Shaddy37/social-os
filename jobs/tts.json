@@ -1,13 +1,5 @@
 {"jobs": [
- {"reel": "anim-01", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [{"style": "Confident tech creator naming a style, crisp and punchy, a vocal smile", "text": "Globe arcs."}]},
- {"reel": "anim-02", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [{"style": "Confident tech creator naming a style, crisp and punchy, a vocal smile", "text": "Turntable."}]},
- {"reel": "anim-03", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [{"style": "Confident tech creator naming a style, crisp and punchy, a vocal smile", "text": "Hologram."}]},
- {"reel": "anim-04", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [{"style": "Confident tech creator naming a style, crisp and punchy, a vocal smile", "text": "Flat cartoon."}]},
- {"reel": "anim-05", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [{"style": "Confident tech creator naming a style, crisp and punchy, a vocal smile", "text": "3D map route."}]},
- {"reel": "anim-06", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [{"style": "Confident tech creator naming a style, crisp and punchy, a vocal smile", "text": "Billboard."}]},
- {"reel": "anim-07", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [{"style": "Confident tech creator naming a style, crisp and punchy, a vocal smile", "text": "Ink doodle."}]},
- {"reel": "anim-08", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [{"style": "Confident tech creator naming a style, crisp and punchy, a vocal smile", "text": "Glow world."}]},
- {"reel": "anim-09", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [{"style": "Confident tech creator naming a style, crisp and punchy, a vocal smile", "text": "3D teardown."}]},
- {"reel": "anim-10", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [{"style": "Confident tech creator naming a style, crisp and punchy, a vocal smile", "text": "Iceberg dive."}]},
- {"reel": "anim-11", "voice": "Puck", "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"], "parts": [{"style": "Warm and a little slower, a friendly offer with a grin", "text": "Comment animate, and I'll send you every prompt."}]}
+ {"reel": "anim-09", "voice": "Puck", "models": ["gemini-3.8-flash-lite-tts"], "parts": [{"style": "Confident tech creator naming a style, crisp and punchy, a vocal smile", "text": "3D teardown."}]},
+ {"reel": "anim-10", "voice": "Puck", "models": ["gemini-3.8-flash-lite-tts"], "parts": [{"style": "Confident tech creator naming a style, crisp and punchy, a vocal smile", "text": "Iceberg dive."}]},
+ {"reel": "anim-11", "voice": "Puck", "models": ["gemini-3.8-flash-lite-tts"], "parts": [{"style": "Warm and a little slower, a friendly offer with a grin", "text": "Comment animate, and I'll send you every prompt."}]}
 ]}
