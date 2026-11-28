@@ -53349,6 +53349,213 @@
    "duration": 58,
    "style": "Sansser Bars",
    "due": "2026-11-28"
+  },
+  {
+   "id": "reel-102",
+   "type": "reel",
+   "title": "102 20 best AI coding agents, sorted by how you work",
+   "made": "2026-11-28",
+   "note": "Charlie Hills style: rolling star total 1,260,856, 20 real logos into a collection dock, slot-machine hero card, row picker ending. Live stars Nov 28. Stand-in Puck voice, no music (add your own). Which row CTA.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/084a3800-1adb-4571-aeb7-02b410a924df/rv91-main.mp4?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NTAzOTAsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My8wODRhMzgwMC0xYWRiLTQ1NzEtYWViNy0wMmI0MTBhOTI0ZGYvcnY5MS1tYWluLm1wNCIsIm1heFVzYWdlIjoxLCJyYW5kIjoiUDVGRyJ9.D87yJ3nAM3JSViSiinU15_KZpqYKxyQjGbWcURp-2Us",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/a894826a-c461-4960-a197-fcfea1ad653d/rv91-cover.jpg?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NTAzOTAsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My9hODk0ODI2YS1jNDYxLTQ5NjAtYTE5Ny1mY2ZlYTFhZDY1M2QvcnY5MS1jb3Zlci5qcGciLCJtYXhVc2FnZSI6MSwicmFuZCI6IkQ1ZXEifQ.bwQ3hvpsYQfpP8lNTvEC4f3QP4ENdOccSa3724htivg",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/c8c54f05-858c-47cf-b9e9-90c3e4484dc0/rv91-pin.jpg?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NTAzOTAsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My9jOGM1NGYwNS04NThjLTQ3Y2YtYjllOS05MGMzZTQ0ODRkYzAvcnY5MS1waW4uanBnIiwibWF4VXNhZ2UiOjEsInJhbmQiOiJYZUpUIn0.wThBPfhPIuWKNiSxYnszA6i9UmtivoPP5FASh1gJVPw"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "The 20 best AI coding agents on GitHub, sorted by how you work (OpenCode, Claude Code, Codex, Cline, OpenHands and more)\n⠀\nTerminal: OpenCode, Claude Code, Codex, Gemini CLI, Aider\nEditor: Zed, Cline, Continue, Tabby, Kilo Code\nHand off the whole ticket: OpenHands, Goose, SWE-agent, Devika, Plandex\nApp from one prompt: Open Lovable, Onlook, Dyad, Bolt, Llama Coder\n⠀\n1.26 million GitHub stars between them. Don't switch agents every week. Pick your row and get really good at one.\n⠀\nWhich row are you? Tell me in the comments.\n⠀\n#aicoding #claudecode #opensource #developer #github"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "20 Best AI Coding Agents on GitHub, Sorted by How You Work"
+     },
+     {
+      "label": "Description",
+      "text": "Live GitHub stars as of Nov 28.\n⠀\nTerminal: OpenCode 229.7K, Claude Code 157.3K, Codex 136.7K, Gemini CLI 109.3K, Aider 50.3K\nEditor: Zed 95.9K, Cline 72.0K, Continue 36.6K, Tabby 33.9K, Kilo Code 28.1K\nHands-off: OpenHands 94.5K, Goose 57.1K, SWE-agent 20.9K, Devika 19.5K, Plandex 15.9K\nApp builders: Open Lovable 29.0K, Onlook 28.0K, Dyad 22.5K, Bolt.new 16.6K, Llama Coder 7.2K\n⠀\n#aicoding #claudecode #shorts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "20 AI coding agents sorted by how you work: terminal, editor, hands-off, app builders. Which row are you?\n#aicoding #claudecode #opensource #devtok"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "I sorted the 20 most starred AI coding agents on GitHub by how people actually work: terminal, editor, hands-off, or \"build me an app\".\n⠀\nMy take: stop switching every week. Pick the row that fits you and go deep on one agent. I live in the terminal row."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "20 Best AI Coding Agents on GitHub, Sorted by How You Work"
+     },
+     {
+      "label": "Description",
+      "text": "Open source and GitHub AI coding agents grouped by workflow: terminal (OpenCode, Claude Code, Codex, Gemini CLI, Aider), editor (Zed, Cline, Continue, Tabby, Kilo Code), hands-off (OpenHands, Goose, SWE-agent, Devika, Plandex) and app builders (Open Lovable, Onlook, Dyad, Bolt, Llama Coder)."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Animated reel on a white background. The headline \"The 20 best AI coding agents\" sits over a rolling counter of 1,260,856 GitHub stars and a grid of 20 real logos that drops into a collection dock. A center card flips through each agent with its logo, name and star count while the dock fills up. It ends with 4 labeled rows (Terminal, Editor, Hands-off, App builders) and a gradient outline that picks the terminal row.",
+   "thumb": "assets/thumbs/reel-102.jpg",
+   "duration": 29,
+   "style": "Charlie Dock",
+   "due": "2026-11-30"
+  },
+  {
+   "id": "reel-103",
+   "type": "reel",
+   "title": "103 8 free apps that replace your subscriptions (v2)",
+   "made": "2026-11-28",
+   "note": "Sansser style v2: receipt hook (8 paid apps struck, 8 FREE SWAPS stamp), real logos, live stars Nov 28, INSTEAD OF tag, custom animation per app. Stand-in Puck voice, no music (add your own). Save CTA.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/0e4f5bea-58b9-43cd-878a-279d293611bd/rv92-main.mp4?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NTAzOTAsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My8wZTRmNWJlYS01OGI5LTQzY2QtODc4YS0yNzlkMjkzNjExYmQvcnY5Mi1tYWluLm1wNCIsIm1heFVzYWdlIjoxLCJyYW5kIjoiWnBoSSJ9.YqTqhYcWoWaEXLgBw0ZkAeU_NK9KgPO_KaKh9dMmqwk",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/563e2c5c-e387-412a-8a07-6115a73851a1/rv92-cover.jpg?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NTAzOTAsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My81NjNlMmM1Yy1lMzg3LTQxMmEtOGEwNy02MTE1YTczODUxYTEvcnY5Mi1jb3Zlci5qcGciLCJtYXhVc2FnZSI6MSwicmFuZCI6ImJqQkgifQ.Nk9uuijm9ixAtQNzAMzUqEgIar9xVmE5FPa1Oi0_Pxc",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/1955a40b-d8ce-43d7-9dab-79e49974ca52/rv92-pin.jpg?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NTAzOTAsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My8xOTU1YTQwYi1kOGNlLTQzZDctOWRhYi03OWU0OTk3NGNhNTIvcnY5Mi1waW4uanBnIiwibWF4VXNhZ2UiOjEsInJhbmQiOiJzVVowIn0.AIAQdqglZ6oMpaUgOSGdvw-GN-ZM-IEm53yzz-ILfwc"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "8 free open source apps that replace your paid subscriptions (Miro, Notion, Figma, Google Photos and more)\n⠀\n1. Excalidraw replaces Miro (136.4K stars)\n2. Stirling PDF replaces Adobe Acrobat (97.6K)\n3. AFFiNE replaces Notion (79.6K)\n4. Vaultwarden replaces 1Password (71.7K)\n5. Penpot replaces Figma (62.8K)\n6. Jellyfin replaces Netflix for your own movies (59.8K)\n7. Nextcloud replaces Google Drive (37.7K)\n8. Immich replaces Google Photos (120.3K)\n⠀\nAll free, all on GitHub, and your files stay on your own machine.\n⠀\nSave this before your next subscription renews.\n⠀\n#opensource #selfhosted #freeapps #productivity #github"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "8 Free Open Source Apps That Replace Paid Subscriptions"
+     },
+     {
+      "label": "Description",
+      "text": "Free swaps for Miro, Adobe Acrobat, Notion, 1Password, Figma, Netflix, Google Drive and Google Photos. Live GitHub stars as of Nov 28.\n⠀\nExcalidraw: github.com/excalidraw/excalidraw\nStirling PDF: github.com/Stirling-Tools/Stirling-PDF\nAFFiNE: github.com/toeverything/AFFiNE\nVaultwarden: github.com/dani-garcia/vaultwarden\nPenpot: github.com/penpot/penpot\nJellyfin: github.com/jellyfin/jellyfin\nNextcloud: github.com/nextcloud/server\nImmich: github.com/immich-app/immich\n⠀\n#opensource #selfhosted #shorts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "8 free apps that replace your subscriptions: Excalidraw, Stirling PDF, AFFiNE, Vaultwarden, Penpot, Jellyfin, Nextcloud, Immich. Save this before your next renewal.\n#opensource #selfhosted #freeapps #techtok"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "I counted the subscriptions most people pay for every month and found a free, open source app for each one.\n⠀\nExcalidraw for Miro, Stirling PDF for Acrobat, AFFiNE for Notion, Vaultwarden for 1Password, Penpot for Figma, Jellyfin for your own movie library, Nextcloud for Google Drive, and Immich for Google Photos.\n⠀\nWhich one are you cancelling first?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "8 Free Open Source Apps That Replace Paid Subscriptions"
+     },
+     {
+      "label": "Description",
+      "text": "Free alternatives to Miro, Adobe Acrobat, Notion, 1Password, Figma, Netflix, Google Drive and Google Photos: Excalidraw, Stirling PDF, AFFiNE, Vaultwarden, Penpot, Jellyfin, Nextcloud and Immich. Self-hosted, open source, with live GitHub star counts."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Animated reel on a light violet grid. A receipt lists 8 paid subscriptions (Miro, Adobe Acrobat, Notion, 1Password, Figma, Netflix, Google Drive, Google Photos), each gets crossed out and stamped \"8 free swaps\". Then 8 white cards show each free open source replacement with its real logo, GitHub star count and a small animation of what it does, ending on a \"Save this\" button.",
+   "thumb": "assets/thumbs/reel-103.jpg",
+   "duration": 35,
+   "style": "Sansser Cards",
+   "due": "2026-11-30"
+  },
+  {
+   "id": "reel-104",
+   "type": "reel",
+   "title": "104 8 free tools to run AI on your laptop, offline (v2)",
+   "made": "2026-11-28",
+   "note": "Sansser style v2 countdown 8 to 1: Wi-Fi off hook, real logos, live stars Nov 28, custom animation per tool, Ollama number one. Stand-in Puck voice, no music (add your own). Send CTA.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/6f67426b-2fd6-41ff-afa2-8295213a29f8/rv93-main.mp4?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NTAzOTAsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My82ZjY3NDI2Yi0yZmQ2LTQxZmYtYWZhMi04Mjk1MjEzYTI5ZjgvcnY5My1tYWluLm1wNCIsIm1heFVzYWdlIjoxLCJyYW5kIjoiT21xcSJ9.-zE9239LbMxHGMHg_CoJz4n29xY7Qyl4dEROxZIfOas",
+    "cover": "https://t9018822343.p.clickup-attachments.com/t9018822343/304eda25-0d77-4b8c-a0b4-904e30680d77/rv93-cover.jpg?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NTAzOTAsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My8zMDRlZGEyNS0wZDc3LTRiOGMtYTBiNC05MDRlMzA2ODBkNzcvcnY5My1jb3Zlci5qcGciLCJtYXhVc2FnZSI6MSwicmFuZCI6Impram0ifQ.XlW2-yn0Q1S_1opajNrGEFdK_bKArYEvF_CAwtRJjWg",
+    "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/c6a4eb02-a4cd-4f0e-b7b6-c1c15ad5b6bf/rv93-pin.jpg?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NTAzOTAsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My9jNmE0ZWIwMi1hNGNkLTRmMGUtYjdiNi1jMWMxNWFkNWI2YmYvcnY5My1waW4uanBnIiwibWF4VXNhZ2UiOjEsInJhbmQiOiJ4SHNIIn0.rp4CPhPBsozSiA963i-7XwAz4DedIlLyKXxPMqkbETI"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Run AI on your own laptop for free: the 8 best open source tools, counted down (Ollama, ComfyUI, llama.cpp and more)\n⠀\n8. Jan: offline ChatGPT alternative (46.3K stars)\n7. LocalAI: swap the OpenAI API for local models (50.6K)\n6. AnythingLLM: a private assistant for your files (68.7K)\n5. GPT4All: chat with your documents offline (77.3K)\n4. llama.cpp: runs models without a big GPU (136.5K)\n3. ComfyUI: images and video on your own GPU (149.0K)\n2. Open WebUI: a ChatGPT style screen in your browser (159.7K)\n1. Ollama: one command and the model runs (188.3K)\n⠀\nNo cloud, no subscription, your data stays on your machine.\n⠀\nSend this to the friend who still pastes work files into ChatGPT.\n⠀\n#localai #ollama #opensource #aitools #privacy"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "8 Free Tools to Run AI on Your Own Laptop (No Cloud)"
+     },
+     {
+      "label": "Description",
+      "text": "The best open source local AI tools, counted down, with live GitHub stars as of Nov 28.\n⠀\n8. Jan: github.com/janhq/jan\n7. LocalAI: github.com/mudler/LocalAI\n6. AnythingLLM: github.com/Mintplex-Labs/anything-llm\n5. GPT4All: github.com/nomic-ai/gpt4all\n4. llama.cpp: github.com/ggml-org/llama.cpp\n3. ComfyUI: github.com/Comfy-Org/ComfyUI\n2. Open WebUI: github.com/open-webui/open-webui\n1. Ollama: github.com/ollama/ollama\n⠀\n#localai #ollama #shorts"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Run AI on your laptop for free. Countdown: Jan, LocalAI, AnythingLLM, GPT4All, llama.cpp, ComfyUI, Open WebUI, and number one Ollama. Send this to the friend who pastes work files into ChatGPT.\n#localai #ollama #opensource #aitools"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "You don't need a subscription to use AI every day. These 8 free tools run models on your own laptop, so your files never leave it.\n⠀\nStart with Ollama (one command), add Open WebUI for a ChatGPT style screen, and use ComfyUI if you want images.\n⠀\nTag the friend who still pastes work documents into a chatbot."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "8 Free Tools to Run AI on Your Own Laptop"
+     },
+     {
+      "label": "Description",
+      "text": "Run AI locally and offline with free open source tools: Ollama, Open WebUI, ComfyUI, llama.cpp, GPT4All, AnythingLLM, LocalAI and Jan. No cloud, no subscription, private by default, with live GitHub star counts."
+     },
+     {
+      "label": "Link",
+      "text": "https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Animated reel on a light violet background. It opens on a Wi-Fi toggle switching off while a chat still answers: Yep, I run on your laptop. Then a countdown of 8 free open source tools to run AI locally, each on a card with its real GitHub logo, live star count and a short animation: Jan, LocalAI, AnythingLLM, GPT4All, llama.cpp, ComfyUI, Open WebUI and Ollama at number one with 188,000 stars. Ends on a send-to-a-friend screen.",
+   "thumb": "assets/thumbs/reel-104.jpg",
+   "duration": 39,
+   "style": "Sansser Countdown",
+   "due": "2026-12-01"
   }
  ],
  "labels": {

@@ -234,3 +234,4 @@ rv88 · 2026-11-28 · reel-99 30 best Claude plugins (v2 real logos) on the boar
 tts4 · 2026-11-28 · Gemini Puck lines for 10 Claude animation styles reel
 rv89 · 2026-11-28 · reel-100 10 Claude animation styles (voice only) on the board, due Nov 29
 rv90 · 2026-11-28 · reel-101 9 fastest growing repos on the board, due Nov 28 7pm
+rv91 · 2026-11-28 · reel-102 reel-103 reel-104 on the board (coding agents + free apps v2 due Nov 30, local AI v2 due Dec 1)
