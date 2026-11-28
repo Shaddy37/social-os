@@ -20,3 +20,5 @@ legacy CREATOR -> reel-105 | Sun Dec 6, 8:00 PM PKT
 legacy SAAS -> reel-106 | Mon Dec 7, 1:00 PM PKT
 legacy MAC -> reel-107 | Mon Dec 7, 8:00 PM PKT
 schedule rows 18
+linkcheck exit 0
+LINKCHECK server up true | pieces 1192 | local links 3520 | failing 0 | repo source refs (shown as text, not links) 119
