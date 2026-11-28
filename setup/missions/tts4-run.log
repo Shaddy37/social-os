@@ -1,0 +1,33 @@
+MISSION tts4 RUN, 2026-11-28 05:18 UTC
+VOICE OK anim-01 gemini-3.8-flash-tts 58108 bytes
+FAIL anim-02 gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 2h41m30s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+VOICE OK anim-02 gemini-3.8-flash-lite-tts 57628 bytes
+VOICE OK anim-03 gemini-3.8-flash-tts 59548 bytes
+FAIL anim-04 gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 2h41m24s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+VOICE OK anim-04 gemini-3.8-flash-lite-tts 65788 bytes
+FAIL anim-05 gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 3 requests per minute on Free Tier). Please retry in 21s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+VOICE OK anim-05 gemini-3.8-flash-lite-tts 72508 bytes
+FAIL anim-06 gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 2h41m19s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+VOICE OK anim-06 gemini-3.8-flash-lite-tts 56668 bytes
+FAIL anim-07 gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 2h41m14s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+VOICE OK anim-07 gemini-3.8-flash-lite-tts 51388 bytes
+FAIL anim-08 gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 3 requests per minute on Free Tier). Please retry in 12s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+VOICE OK anim-08 gemini-3.8-flash-lite-tts 60988 bytes
+FAIL anim-09 gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 3 requests per minute on Free Tier). Please retry in 9s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+FAIL anim-09 gemini-3.8-flash-lite-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 3 requests per minute on Free Tier). Please retry in 9s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+FAIL anim-10 gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 2h41m9s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+FAIL anim-10 gemini-3.8-flash-lite-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 3 requests per minute on Free Tier). Please retry in 9s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+FAIL anim-11 gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 3 requests per minute on Free Tier). Please retry in 9s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+FAIL anim-11 gemini-3.8-flash-lite-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 3 requests per minute on Free Tier). Please retry in 9s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+total 496
+drwxr-xr-x  2 runner runner  4096 Nov 28 05:18 .
+drwxrwxrwt 13 root   root    4096 Nov 28 05:18 ..
+-rw-r--r--  1 runner runner 58108 Nov 28 05:18 anim-01_vo.wav
+-rw-r--r--  1 runner runner 57628 Nov 28 05:18 anim-02_vo.wav
+-rw-r--r--  1 runner runner 59548 Nov 28 05:18 anim-03_vo.wav
+-rw-r--r--  1 runner runner 65788 Nov 28 05:18 anim-04_vo.wav
+-rw-r--r--  1 runner runner 72508 Nov 28 05:18 anim-05_vo.wav
+-rw-r--r--  1 runner runner 56668 Nov 28 05:18 anim-06_vo.wav
+-rw-r--r--  1 runner runner 51388 Nov 28 05:18 anim-07_vo.wav
+-rw-r--r--  1 runner runner 60988 Nov 28 05:18 anim-08_vo.wav
+UPLOADED tts4-anim-voice.zip
