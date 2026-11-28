@@ -1,0 +1,12 @@
+MISSION logo7 RUN, 2026-11-28 07:19 UTC
+exelban/stats truncated=false
+app FAIL exelban/stats ()
+p0deje/Maccy truncated=false
+335578 Maccy/Assets.xcassets/AppIcon.appiconset/AppIcon (Big Sur)-1024w.png
+111914 Maccy/Assets.xcassets/AppIcon.appiconset/AppIcon (Big Sur)-512w-1.png
+111914 Maccy/Assets.xcassets/AppIcon.appiconset/AppIcon (Big Sur)-512w.png
+39457 Maccy/Assets.xcassets/AppIcon.appiconset/AppIcon (Big Sur)-256w-1.png
+app ok p0deje/Maccy <- Maccy/Assets.xcassets/AppIcon.appiconset/AppIcon%20(Big%20Sur)-1024w.png (335578)
+iina/iina truncated=false
+app FAIL iina/iina ()
+UPLOADED logo7-icons.zip
