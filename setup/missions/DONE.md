@@ -230,3 +230,4 @@ th6 · 2026-11-26 · Threads Main file + Captions zip links fixed
 170 · 2026-11-26 · Shadab Shams watermark on every FB group meme
 171 · 2026-11-26 · meme watermark is now @shadabshams on every meme
 173 · 2026-11-26 · folder links download as zip, npm run linkcheck
+rv88 · 2026-11-28 · reel-99 30 best Claude plugins (v2 real logos) on the board, due Nov 29
