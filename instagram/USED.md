@@ -670,3 +670,12 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 | 2027-01-10 | ai-feature-failures | bestiary (unique-slide still carousel) | pro | 5 ways AI features fail users | CTA: SAVE |
 | 2027-01-11 | learn-to-code-tier-list | tier list (unique-slide still carousel) | beginner | I ranked 12 ways to learn to code in 2027 | CTA: QUESTION |
 | 2027-01-12 | research-workflow-desk | desk panorama (unique-slide still carousel) | pro | Any question, answered in 30 minutes | CTA: COMMENT |
+
+## Nov 28: winner-format list reels (30 plugins style, one unique world each)
+- reel-108 LEARN: 25 free GitHub repos to learn AI, 5 levels (Level Map world)
+- reel-109 COLLEGE: 30 free GitHub repos better than college, 6 shelves (Bookshelf world)
+- reel-110 DESIGN: 20 free repos that make your app look expensive (App Upgrade world)
+- reel-111 PYTHON: 25 Python libraries that feel like cheating (Snake Game world)
+- reel-112 TERMINAL: 20 terminal tools that make you look like a hacker (Keyboard world)
+- reel-113 STACK: 25 free repos to build your own AI agent (Card Binder world)
+- Worlds used, do not reuse back to back: Level Map, Bookshelf, App Upgrade, Snake Game, Keyboard, Card Binder.
