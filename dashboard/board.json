@@ -9650,13 +9650,19 @@
     "pack": "files/packs/reel-73.txt"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook": "2026-11-27T10:52",
+    "instagram": "2026-11-27T10:53",
+    "pinterest": "2026-11-27T10:53",
+    "youtube": "2026-11-27T10:57",
+    "tiktok": "2026-11-27T15:08"
+   },
    "copy": {
     "instagram": [
      {
@@ -9739,7 +9745,8 @@
      "label": "Reply: tags a friend",
      "text": "Haha, they needed this one."
     }
-   ]
+   ],
+   "skipped": {}
   },
   {
    "id": "li-2026-11-21-ai-roadmap",
@@ -16631,9 +16638,11 @@
     "main": "files/2026-12-23/fbg-meme-chatgpt-why.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-27T10:34"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -16652,7 +16661,8 @@
    },
    "alt": "Google search box meme. Query: chatgpt why. Suggestions: do you say great question, is my answer 900 words, did you make a table, do you apologize so much, are you so confident.",
    "thumb": "assets/thumbs/fbg-2026-12-23-meme-chatgpt-why.png",
-   "due": "2026-11-27"
+   "due": "2026-11-27",
+   "skipped": {}
   },
   {
    "id": "fbg-2026-12-23-meme-prompt-engineer-def",
@@ -46711,11 +46721,15 @@
    "thumb": "assets/thumbs/ig-2026-11-27-sc-how-chatgpt-answers.jpg",
    "alt": "Six slides that join into one long whiteboard with sticky notes and marker arrows: words chopped into tokens, a bar chart of next-word guesses for The sky is, a sentence growing one token at a time, a chat window box, and a final note on why AI makes things up.",
    "status": {
-    "instagram": "ready",
-    "tiktok": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "tiktok": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "tiktok": "2026-11-27T10:46",
+    "instagram": "2026-11-27T15:08",
+    "pinterest": "2026-11-27T15:08"
+   },
    "copy": {
     "instagram": [
      {
@@ -46743,7 +46757,8 @@
       "text": "https://shadabdoai.substack.com"
      }
     ]
-   }
+   },
+   "skipped": {}
   },
   {
    "id": "ig-2026-11-28-sc-vibe-coding-settings",
@@ -49841,9 +49856,11 @@
     "src_texts": "threads/THREADS-posts-2026-11-27.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-11-27T10:37"
+   },
    "copy": {
     "threads": [
      {
@@ -49855,7 +49872,8 @@
    "alt": "Screenshot of the iamajmeena/neonclipping README on GitHub",
    "thumb": "assets/thumbs/2026-11-27-threads-free-neonclipping-opusclip-free-.png",
    "format": "threads",
-   "notes": "18:00 PKT · free\nFACTS (never posted)\n• 85-minute stream in 97 s: README, measured on RTX 2060, Fast mode, 3 clips\n• No account, no subscription, no upload: README intro\n• 5 caption styles (GTA Neon, Impact, Clean, Hormozi, MrBeast) and 52 caption languages: README features\n• OpusClip comparison: README table \"NeonClipping compared with other clippers\"\n• 2.6k stars, created Nov 19 2026 (GitHub). License AGPL-3.0 from Nov 24 2026"
+   "notes": "18:00 PKT · free\nFACTS (never posted)\n• 85-minute stream in 97 s: README, measured on RTX 2060, Fast mode, 3 clips\n• No account, no subscription, no upload: README intro\n• 5 caption styles (GTA Neon, Impact, Clean, Hormozi, MrBeast) and 52 caption languages: README features\n• OpusClip comparison: README table \"NeonClipping compared with other clippers\"\n• 2.6k stars, created Nov 19 2026 (GitHub). License AGPL-3.0 from Nov 24 2026",
+   "skipped": {}
   },
   {
    "id": "2026-11-27-threads-oss-dsh-superagent-prototype",
@@ -49869,9 +49887,11 @@
     "src_texts": "threads/THREADS-posts-2026-11-27.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-11-27T22:37"
+   },
    "copy": {
     "threads": [
      {
@@ -49883,7 +49903,8 @@
    "alt": "Screenshot of the deepseek-ai/dsh-superagent-prototype README on GitHub",
    "thumb": "assets/thumbs/2026-11-27-threads-oss-dsh-superagent-prototype.png",
    "format": "threads",
-   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• GitHub + optional Feishu: README\n• Opens work items and answers with a pull request: README\n• 24,604 stars, created 2026-10-31 (GitHub, Nov 26)"
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• GitHub + optional Feishu: README\n• Opens work items and answers with a pull request: README\n• 24,604 stars, created 2026-10-31 (GitHub, Nov 26)",
+   "skipped": {}
   },
   {
    "id": "2026-11-28-threads-oss-unslop",
@@ -50625,9 +50646,11 @@
     "src_texts": "threads/THREADS-posts-2026-11-26.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-11-27T15:10"
+   },
    "copy": {
     "threads": [
      {
@@ -50645,7 +50668,8 @@
     "from": "2026-11-26",
     "at": "2026-11-26T22:33"
    },
-   "planned": "2026-11-26T22:33"
+   "planned": "2026-11-26T22:33",
+   "skipped": {}
   },
   {
    "id": "2026-11-27-threads-meme-every-model-launch-week",
