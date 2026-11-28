@@ -54108,6 +54108,177 @@
    "alt": "Animated trading card binder where 25 free AI agent repos flip in as holographic cards, sorted into 5 packs: code frameworks, lightweight kits, memory, visual builders and testing.",
    "duration": 35,
    "style": "Card Binder"
+  },
+  {
+   "id": "reel-114",
+   "type": "reel",
+   "title": "20 free repos to ship a SaaS this weekend (SHIP)",
+   "made": "2026-11-28",
+   "note": "Winner format, Rocket Launch world. Gemini Puck VO, CC0 bed. Keyword CTA: comment SHIP, DM https://gopickstack.com/reels/ship (20 links). Post only after that page is live.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/022271ec-08dc-4a0c-961c-4f98d103bc64/reel-114-SHIP.mp4?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4OTEyNDMsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My8wMjIyNzFlYy0wOGRjLTRhMGMtOTYxYy00Zjk4ZDEwM2JjNjQvcmVlbC0xMTQtU0hJUC5tcDQiLCJtYXhVc2FnZSI6MSwicmFuZCI6IkllWlkifQ.pMO53jMaIookGeFwemysvGo33Op9VkMQzKqvT9cPwhk"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "20 free repos to ship a SaaS this weekend\n⠀\nTemplate, login, backend, payments, launch. The whole stack is free and open source.\n⠀\nStart from a template:\n→ Create T3 App (t3-oss/create-t3-app)\n→ Open SaaS (wasp-lang/open-saas)\n→ Next.js SaaS Starter (nextjs/saas-starter)\n→ SaaS Boilerplate (ixartz/SaaS-Boilerplate)\n→ BoxyHQ Starter Kit (boxyhq/saas-starter-kit)\n⠀\nLog people in:\n→ Better Auth (better-auth/better-auth)\n→ Auth.js (nextauthjs/next-auth)\n→ SuperTokens (supertokens/supertokens-core)\n→ Logto (logto-io/logto)\n→ Ory Kratos (ory/kratos)\n⠀\nBackend, email, payments:\n→ Appwrite (appwrite/appwrite)\n→ Drizzle (drizzle-team/drizzle-orm)\n→ Novu (novuhq/novu)\n→ React Email (resend/react-email)\n→ Polar (polarsource/polar)\n⠀\nLaunch and watch it:\n→ Sentry (getsentry/sentry)\n→ Umami (umami-software/umami)\n→ Dokploy (Dokploy/dokploy)\n→ Plausible (plausible/analytics)\n→ OpenStatus (openstatusHQ/openstatus)\n⠀\nPick one from each row and launch by Sunday.\n⠀\nComment SHIP and I will DM you all 20 links in one page.\n⠀\nSave this so you find it later.\n⠀\n#saas #buildinpublic #indiehackers #nextjs #opensource"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "20 Free Repos to Ship a SaaS This Weekend"
+     },
+     {
+      "label": "Description",
+      "text": "Template, login, backend, payments, launch. The whole stack is free and open source.\n⠀\nStart from a template:\n→ Create T3 App (t3-oss/create-t3-app)\n→ Open SaaS (wasp-lang/open-saas)\n→ Next.js SaaS Starter (nextjs/saas-starter)\n→ SaaS Boilerplate (ixartz/SaaS-Boilerplate)\n→ BoxyHQ Starter Kit (boxyhq/saas-starter-kit)\n⠀\nLog people in:\n→ Better Auth (better-auth/better-auth)\n→ Auth.js (nextauthjs/next-auth)\n→ SuperTokens (supertokens/supertokens-core)\n→ Logto (logto-io/logto)\n→ Ory Kratos (ory/kratos)\n⠀\nBackend, email, payments:\n→ Appwrite (appwrite/appwrite)\n→ Drizzle (drizzle-team/drizzle-orm)\n→ Novu (novuhq/novu)\n→ React Email (resend/react-email)\n→ Polar (polarsource/polar)\n⠀\nLaunch and watch it:\n→ Sentry (getsentry/sentry)\n→ Umami (umami-software/umami)\n→ Dokploy (Dokploy/dokploy)\n→ Plausible (plausible/analytics)\n→ OpenStatus (openstatusHQ/openstatus)\n⠀\nAll 20 links: https://gopickstack.com/reels/ship\n⠀\n#saas #buildinpublic #indiehackers\n⠀"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "20 free repos to ship a SaaS this weekend. Comment SHIP for all 20 links.\n⠀\n#saas #buildinpublic #indiehackers #nextjs\n⠀"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "20 free repos to ship a SaaS this weekend\n⠀\nTemplate, login, backend, payments, launch. The whole stack is free and open source.\n⠀\nStart from a template:\n→ Create T3 App\n→ Open SaaS\n→ Next.js SaaS Starter\n→ SaaS Boilerplate\n→ BoxyHQ Starter Kit\n⠀\nLog people in:\n→ Better Auth\n→ Auth.js\n→ SuperTokens\n→ Logto\n→ Ory Kratos\n⠀\nBackend, email, payments:\n→ Appwrite\n→ Drizzle\n→ Novu\n→ React Email\n→ Polar\n⠀\nLaunch and watch it:\n→ Sentry\n→ Umami\n→ Dokploy\n→ Plausible\n→ OpenStatus\n⠀\nAll 20 links in one page: https://gopickstack.com/reels/ship\n⠀"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin",
+      "text": "TITLE:\n20 Free Repos to Ship a SaaS This Weekend\n⠀\nDESCRIPTION:\n20 free repos to ship a SaaS this weekend. 508K GitHub stars combined, all free and open source. Pick one from each row and launch by Sunday. Full list with links at gopickstack.com/reels/ship\n⠀\nALT TEXT:\nAnimated rocket where each of 20 free open source SaaS repos fills a porthole on one of 4 stages while a pre-flight checklist ticks off, then the rocket lifts off."
+     }
+    ]
+   },
+   "alt": "Animated rocket where each of 20 free open source SaaS repos fills a porthole on one of 4 stages while a pre-flight checklist ticks off, then the rocket lifts off.",
+   "duration": 30,
+   "style": "Rocket Launch"
+  },
+  {
+   "id": "reel-115",
+   "type": "reel",
+   "title": "20 free tools that make you very hard to hack (SECURE)",
+   "made": "2026-11-28",
+   "note": "Winner format, Vault Door world. Gemini Puck VO, CC0 bed. Keyword CTA: comment SECURE, DM https://gopickstack.com/reels/secure (20 links). Post only after that page is live.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/d77a2c0c-a8d4-412a-9b72-83c1d23d36e6/reel-115-SECURE.mp4?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4OTEyNDMsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My9kNzdhMmMwYy1hOGQ0LTQxMmEtOWI3Mi04M2MxZDIzZDM2ZTYvcmVlbC0xMTUtU0VDVVJFLm1wNCIsIm1heFVzYWdlIjoxLCJyYW5kIjoiYzZlUCJ9.9dT3w4dItPYfkJTiMxMgCWMF7OiAQR9rGnc411_M3C0"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "20 free tools that make you very hard to hack\n⠀\nPasswords, trackers, private network and leak scans. 20 free open source tools.\n⠀\nPasswords and files:\n→ KeePassXC (keepassxreboot/keepassxc)\n→ Bitwarden (bitwarden/clients)\n→ Aegis (beemdevelopment/Aegis)\n→ Cryptomator (cryptomator/cryptomator)\n→ VeraCrypt (veracrypt/VeraCrypt)\n⠀\nBlock the trackers:\n→ uBlock Origin (gorhill/uBlock)\n→ Pi-hole (pi-hole/pi-hole)\n→ AdGuard Home (AdguardTeam/AdGuardHome)\n→ StevenBlack hosts (StevenBlack/hosts)\n→ Arkenfox (arkenfox/user.js)\n⠀\nPrivate network:\n→ Headscale (juanfont/headscale)\n→ Tailscale (tailscale/tailscale)\n→ NetBird (netbirdio/netbird)\n→ Firezone (firezone/firezone)\n→ Mullvad (mullvad/mullvadvpn-app)\n⠀\nScan for leaks:\n→ Trivy (aquasecurity/trivy)\n→ Nuclei (projectdiscovery/nuclei)\n→ Gitleaks (gitleaks/gitleaks)\n→ TruffleHog (trufflesecurity/trufflehog)\n→ Lynis (CISOfy/lynis)\n⠀\nStart with the first row today. It takes about 10 minutes.\n⠀\nComment SECURE and I will DM you all 20 links in one page.\n⠀\nSave this so you find it later.\n⠀\n#cybersecurity #privacy #infosec #opensource #security"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "20 Free Tools That Make You Very Hard to Hack"
+     },
+     {
+      "label": "Description",
+      "text": "Passwords, trackers, private network and leak scans. 20 free open source tools.\n⠀\nPasswords and files:\n→ KeePassXC (keepassxreboot/keepassxc)\n→ Bitwarden (bitwarden/clients)\n→ Aegis (beemdevelopment/Aegis)\n→ Cryptomator (cryptomator/cryptomator)\n→ VeraCrypt (veracrypt/VeraCrypt)\n⠀\nBlock the trackers:\n→ uBlock Origin (gorhill/uBlock)\n→ Pi-hole (pi-hole/pi-hole)\n→ AdGuard Home (AdguardTeam/AdGuardHome)\n→ StevenBlack hosts (StevenBlack/hosts)\n→ Arkenfox (arkenfox/user.js)\n⠀\nPrivate network:\n→ Headscale (juanfont/headscale)\n→ Tailscale (tailscale/tailscale)\n→ NetBird (netbirdio/netbird)\n→ Firezone (firezone/firezone)\n→ Mullvad (mullvad/mullvadvpn-app)\n⠀\nScan for leaks:\n→ Trivy (aquasecurity/trivy)\n→ Nuclei (projectdiscovery/nuclei)\n→ Gitleaks (gitleaks/gitleaks)\n→ TruffleHog (trufflesecurity/trufflehog)\n→ Lynis (CISOfy/lynis)\n⠀\nAll 20 links: https://gopickstack.com/reels/secure\n⠀\n#cybersecurity #privacy #infosec\n⠀"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "20 free tools that make you very hard to hack. Comment SECURE for all 20 links.\n⠀\n#cybersecurity #privacy #infosec #opensource\n⠀"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "20 free tools that make you very hard to hack\n⠀\nPasswords, trackers, private network and leak scans. 20 free open source tools.\n⠀\nPasswords and files:\n→ KeePassXC\n→ Bitwarden\n→ Aegis\n→ Cryptomator\n→ VeraCrypt\n⠀\nBlock the trackers:\n→ uBlock Origin\n→ Pi-hole\n→ AdGuard Home\n→ StevenBlack hosts\n→ Arkenfox\n⠀\nPrivate network:\n→ Headscale\n→ Tailscale\n→ NetBird\n→ Firezone\n→ Mullvad\n⠀\nScan for leaks:\n→ Trivy\n→ Nuclei\n→ Gitleaks\n→ TruffleHog\n→ Lynis\n⠀\nAll 20 links in one page: https://gopickstack.com/reels/secure\n⠀"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin",
+      "text": "TITLE:\n20 Free Tools That Make You Very Hard to Hack\n⠀\nDESCRIPTION:\n20 free tools that make you very hard to hack. 588K GitHub stars combined, all free and open source. Start with the first row today. It takes about 10 minutes. Full list with links at gopickstack.com/reels/secure\n⠀\nALT TEXT:\nAnimated vault door where 20 free security and privacy tools lock in one bolt at a time around the rim while the center dial turns and counts to 20 of 20 locked."
+     }
+    ]
+   },
+   "alt": "Animated vault door where 20 free security and privacy tools lock in one bolt at a time around the rim while the center dial turns and counts to 20 of 20 locked.",
+   "duration": 27,
+   "style": "Vault Door"
+  },
+  {
+   "id": "reel-116",
+   "type": "reel",
+   "title": "25 free apps to build a second brain (BRAIN)",
+   "made": "2026-11-28",
+   "note": "Winner format, Pinboard world. Gemini Puck VO, CC0 bed. Keyword CTA: comment BRAIN, DM https://gopickstack.com/reels/brain (25 links). Post only after that page is live.",
+   "files": {
+    "main": "https://t9018822343.p.clickup-attachments.com/t9018822343/a922db22-984b-4cb6-a0f1-748b8199119a/reel-116-BRAIN.mp4?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4OTEyNDMsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My9hOTIyZGIyMi05ODRiLTRjYjYtYTBmMS03NDhiODE5OTExOWEvcmVlbC0xMTYtQlJBSU4ubXA0IiwibWF4VXNhZ2UiOjEsInJhbmQiOiI1eHpmIn0.omXgH-uTAqO16PnGmBK-FXhXWlLOsD6YFJnxTdvPXN0"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "25 free apps to build a second brain\n⠀\nNotes, workspaces, diagrams, read-later and AI on your notes. All free, all open source.\n⠀\nTake notes:\n→ Memos (usememos/memos)\n→ Joplin (laurent22/joplin)\n→ SiYuan (siyuan-note/siyuan)\n→ Logseq (logseq/logseq)\n→ Trilium (TriliumNext/Trilium)\n⠀\nNotion-style workspaces:\n→ AppFlowy (AppFlowy-IO/AppFlowy)\n→ Outline (outline/outline)\n→ Docmost (docmost/docmost)\n→ Anytype (anyproto/anytype-ts)\n→ Standard Notes (standardnotes/app)\n⠀\nThink visually:\n→ Mermaid (mermaid-js/mermaid)\n→ draw.io (jgraph/drawio-desktop)\n→ tldraw (tldraw/tldraw)\n→ PlantUML (plantuml/plantuml)\n→ Markmap (markmap/markmap)\n⠀\nSave everything:\n→ Paperless-ngx (paperless-ngx/paperless-ngx)\n→ Karakeep (karakeep-app/karakeep)\n→ Linkwarden (linkwarden/linkwarden)\n→ FreshRSS (FreshRSS/FreshRSS)\n→ Zotero (zotero/zotero)\n⠀\nAI on your notes:\n→ RAGFlow (infiniflow/ragflow)\n→ PrivateGPT (zylon-ai/private-gpt)\n→ Open Notebook (lfnovo/open-notebook)\n→ Khoj (khoj-ai/khoj)\n→ SurfSense (MODSetter/SurfSense)\n⠀\nDo not switch apps every week. Pick one per row and keep it for a month.\n⠀\nComment BRAIN and I will DM you all 25 links in one page.\n⠀\nSave this so you find it later.\n⠀\n#secondbrain #productivity #notetaking #pkm #opensource"
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "25 Free Apps to Build a Second Brain"
+     },
+     {
+      "label": "Description",
+      "text": "Notes, workspaces, diagrams, read-later and AI on your notes. All free, all open source.\n⠀\nTake notes:\n→ Memos (usememos/memos)\n→ Joplin (laurent22/joplin)\n→ SiYuan (siyuan-note/siyuan)\n→ Logseq (logseq/logseq)\n→ Trilium (TriliumNext/Trilium)\n⠀\nNotion-style workspaces:\n→ AppFlowy (AppFlowy-IO/AppFlowy)\n→ Outline (outline/outline)\n→ Docmost (docmost/docmost)\n→ Anytype (anyproto/anytype-ts)\n→ Standard Notes (standardnotes/app)\n⠀\nThink visually:\n→ Mermaid (mermaid-js/mermaid)\n→ draw.io (jgraph/drawio-desktop)\n→ tldraw (tldraw/tldraw)\n→ PlantUML (plantuml/plantuml)\n→ Markmap (markmap/markmap)\n⠀\nSave everything:\n→ Paperless-ngx (paperless-ngx/paperless-ngx)\n→ Karakeep (karakeep-app/karakeep)\n→ Linkwarden (linkwarden/linkwarden)\n→ FreshRSS (FreshRSS/FreshRSS)\n→ Zotero (zotero/zotero)\n⠀\nAI on your notes:\n→ RAGFlow (infiniflow/ragflow)\n→ PrivateGPT (zylon-ai/private-gpt)\n→ Open Notebook (lfnovo/open-notebook)\n→ Khoj (khoj-ai/khoj)\n→ SurfSense (MODSetter/SurfSense)\n⠀\nAll 25 links: https://gopickstack.com/reels/brain\n⠀\n#secondbrain #productivity #notetaking\n⠀"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "25 free apps to build a second brain. Comment BRAIN for all 25 links.\n⠀\n#secondbrain #productivity #notetaking #pkm\n⠀"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "25 free apps to build a second brain\n⠀\nNotes, workspaces, diagrams, read-later and AI on your notes. All free, all open source.\n⠀\nTake notes:\n→ Memos\n→ Joplin\n→ SiYuan\n→ Logseq\n→ Trilium\n⠀\nNotion-style workspaces:\n→ AppFlowy\n→ Outline\n→ Docmost\n→ Anytype\n→ Standard Notes\n⠀\nThink visually:\n→ Mermaid\n→ draw.io\n→ tldraw\n→ PlantUML\n→ Markmap\n⠀\nSave everything:\n→ Paperless-ngx\n→ Karakeep\n→ Linkwarden\n→ FreshRSS\n→ Zotero\n⠀\nAI on your notes:\n→ RAGFlow\n→ PrivateGPT\n→ Open Notebook\n→ Khoj\n→ SurfSense\n⠀\nAll 25 links in one page: https://gopickstack.com/reels/brain\n⠀"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin",
+      "text": "TITLE:\n25 Free Apps to Build a Second Brain\n⠀\nDESCRIPTION:\n25 free apps to build a second brain. 1.03 million GitHub stars combined, all free and open source. Do not switch apps every week. Pick one per row and keep it for a month. Full list with links at gopickstack.com/reels/brain\n⠀\nALT TEXT:\nAnimated pinboard where 25 free note taking and knowledge apps are pinned as polaroids in 5 clusters joined by string: notes, workspaces, diagrams, saving and AI."
+     }
+    ]
+   },
+   "alt": "Animated pinboard where 25 free note taking and knowledge apps are pinned as polaroids in 5 clusters joined by string: notes, workspaces, diagrams, saving and AI.",
+   "duration": 34,
+   "style": "Pinboard"
   }
  ],
  "labels": {
