@@ -679,3 +679,7 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 - reel-112 TERMINAL: 20 terminal tools that make you look like a hacker (Keyboard world)
 - reel-113 STACK: 25 free repos to build your own AI agent (Card Binder world)
 - Worlds used, do not reuse back to back: Level Map, Bookshelf, App Upgrade, Snake Game, Keyboard, Card Binder.
+- reel-114 SHIP: 20 free repos to ship a SaaS this weekend (Rocket Launch world)
+- reel-115 SECURE: 20 free tools that make you very hard to hack (Vault Door world)
+- reel-116 BRAIN: 25 free apps to build a second brain (Pinboard world)
+- Worlds used so far: Level Map, Bookshelf, App Upgrade, Snake Game, Keyboard, Card Binder, Rocket Launch, Vault Door, Pinboard.
