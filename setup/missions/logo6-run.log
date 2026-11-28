@@ -1,0 +1,65 @@
+MISSION logo6 RUN, 2026-11-28 07:16 UTC
+gh ok AUTOMATIC1111 351855
+gh ok lllyasviel 4002
+gh ok invoke-ai 1472
+gh ok upscayl 15796
+gh ok xinntao 44446
+gh ok OpenCut-app 124594
+gh ok mifi 15583
+gh ok Wan-Video 19655
+gh ok Tencent-Hunyuan 33557
+gh ok Lightricks 11116
+gh ok coqui-ai 22467
+gh ok RVC-Project 77969
+gh ok fishaudio 54188
+gh ok resemble-ai 36715
+gh ok SWivid 15393
+gh ok SYSTRAN 45780
+gh ok deezer 18251
+gh ok Anjok07 31103
+gh ok facebookresearch 17945
+gh ok documenso 21575
+gh ok chatwoot 10694
+gh ok PostHog 22904
+gh ok twentyhq 11564
+gh ok makeplane 7515
+gh ok coollabsio 3605
+gh ok hoppscotch 105517
+gh ok supabase 14081
+gh ok docusign 906
+gh ok intercom 11752
+gh ok mixpanel 67923
+gh ok salesforce 13433
+gh ok atlassian 21353
+gh ok vercel 4961
+gh ok postmanlabs 12661
+gh ok firebase 13958
+gh ok exelban 60278
+gh ok rxhanson 15316
+gh ok jordanbaird 46993
+gh ok p0deje 54810
+gh ok lwouis 25020
+gh ok Caldis 705328
+gh ok MonitorControl 48827
+gh ok iina 121709
+gh ok apple 7288
+si ok docusign
+si ok intercom
+si ok mixpanel
+si ok salesforce
+si ok jira
+si ok vercel
+si ok postman
+si ok firebase
+si ok apple
+si ok macos
+app FAIL exelban/stats ()
+app ok rxhanson/Rectangle <- Rectangle/Assets.xcassets/AppIcon.appiconset/mac512pts2x.png (597510)
+app ok jordanbaird/Ice <- Ice/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png (613863)
+app FAIL p0deje/Maccy (Maccy/Assets.xcassets/AppIcon.appiconset/AppIcon (Big Sur)-1024w.png)
+app ok lwouis/alt-tab-macos <- resources/icons/app/app.png (164721)
+app ok Caldis/Mos <- Mos/Assets.xcassets/AppIcon.appiconset/Base-1024.png (911320)
+app ok MonitorControl/MonitorControl <- MonitorControl/Assets.xcassets/AppIcon.appiconset/Icon-1024.png (623187)
+app ok iina/iina <- iina/Assets.xcassets/DocIcons/doc_ogg.iconset/icon_512x512@2x.png (364399)
+app ok mifi/lossless-cut <- website/public/apple-touch-icon.png (7294)
+UPLOADED logo6-logos.zip
