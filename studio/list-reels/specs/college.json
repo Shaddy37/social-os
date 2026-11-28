@@ -1,0 +1,257 @@
+{
+ "name": "college",
+ "keyword": "COLLEGE",
+ "world": "bookshelf",
+ "board_id": "reel-109",
+ "title": "30 free GitHub repos that teach more than a CS degree",
+ "rows": [
+  {
+   "label": "Learn the basics",
+   "tools": [
+    {
+     "name": "freeCodeCamp",
+     "repo": "freeCodeCamp/freeCodeCamp",
+     "stars": 459694,
+     "note": "Learn to code and earn free certifications."
+    },
+    {
+     "name": "Free Programming Books",
+     "repo": "EbookFoundation/free-programming-books",
+     "stars": 402394,
+     "note": "Thousands of free programming books."
+    },
+    {
+     "name": "Developer Roadmap",
+     "repo": "nilbuild/developer-roadmap",
+     "stars": 372932,
+     "note": "Step-by-step roadmaps for every dev path."
+    },
+    {
+     "name": "Coding Interview University",
+     "repo": "jwasham/coding-interview-university",
+     "stars": 365163,
+     "note": "A full CS study plan to become an engineer."
+    },
+    {
+     "name": "OSSU Computer Science",
+     "repo": "ossu/computer-science",
+     "stars": 211635,
+     "note": "A free, self-taught CS degree path.",
+     "say": "O S S U Computer Science"
+    }
+   ]
+  },
+  {
+   "label": "Build to learn",
+   "tools": [
+    {
+     "name": "Build Your Own X",
+     "repo": "codecrafters-io/build-your-own-x",
+     "stars": 566145,
+     "note": "Rebuild Git, Docker or a database from scratch."
+    },
+    {
+     "name": "Project-Based Learning",
+     "repo": "practical-tutorials/project-based-learning",
+     "stars": 290632,
+     "note": "Tutorials where you build a real project."
+    },
+    {
+     "name": "App Ideas",
+     "repo": "florinpop17/app-ideas",
+     "stars": 98767,
+     "note": "App ideas from beginner to advanced."
+    },
+    {
+     "name": "Projects",
+     "repo": "karan/Projects",
+     "stars": 48124,
+     "note": "Practical projects in any language.",
+     "say": "Karan's Projects"
+    },
+    {
+     "name": "Project Ideas",
+     "repo": "The-Cool-Coders/Project-Ideas-And-Resources",
+     "stars": 17334,
+     "note": "Project ideas with resources for each."
+    }
+   ]
+  },
+  {
+   "label": "Get hired",
+   "tools": [
+    {
+     "name": "System Design Primer",
+     "repo": "donnemartin/system-design-primer",
+     "stars": 379583,
+     "note": "Learn to design large systems. Interview ready."
+    },
+    {
+     "name": "The Algorithms",
+     "repo": "TheAlgorithms/Python",
+     "stars": 226522,
+     "note": "Every classic algorithm, written in Python."
+    },
+    {
+     "name": "Tech Interview Handbook",
+     "repo": "yangshun/tech-interview-handbook",
+     "stars": 143759,
+     "note": "Interview prep for busy engineers."
+    },
+    {
+     "name": "Interviews",
+     "repo": "kdn251/interviews",
+     "stars": 65579,
+     "note": "Everything you need to know to get the job."
+    },
+    {
+     "name": "System Design Resources",
+     "repo": "ashishps1/awesome-system-design-resources",
+     "stars": 43643,
+     "note": "Free system design resources."
+    }
+   ]
+  },
+  {
+   "label": "Free stuff to build with",
+   "tools": [
+    {
+     "name": "Awesome",
+     "repo": "sindresorhus/awesome",
+     "stars": 544272,
+     "note": "The list of awesome lists, on every topic."
+    },
+    {
+     "name": "Public APIs",
+     "repo": "public-apis/public-apis",
+     "stars": 501885,
+     "note": "A huge list of free APIs."
+    },
+    {
+     "name": "Awesome Self-Hosted",
+     "repo": "awesome-selfhosted/awesome-selfhosted",
+     "stars": 341315,
+     "note": "Free software you can host yourself."
+    },
+    {
+     "name": "Free for Dev",
+     "repo": "ripienaar/free-for-dev",
+     "stars": 144136,
+     "note": "Every SaaS with a useful free tier."
+    },
+    {
+     "name": "Design Resources",
+     "repo": "bradtraversy/design-resources-for-developers",
+     "stars": 67483,
+     "note": "Free design and UI resources for devs."
+    }
+   ]
+  },
+  {
+   "label": "Own the terminal",
+   "tools": [
+    {
+     "name": "Book of Secret Knowledge",
+     "repo": "trimstray/the-book-of-secret-knowledge",
+     "stars": 262055,
+     "note": "Cheatsheets, one-liners and CLI tools."
+    },
+    {
+     "name": "Art of Command Line",
+     "repo": "jlevy/the-art-of-command-line",
+     "stars": 162847,
+     "note": "Master the command line in one page."
+    },
+    {
+     "name": "tldr",
+     "repo": "tldr-pages/tldr",
+     "stars": 64327,
+     "note": "Short, practical help for every command.",
+     "say": "T L D R"
+    },
+    {
+     "name": "Pure Bash Bible",
+     "repo": "dylanaraps/pure-bash-bible",
+     "stars": 41705,
+     "note": "Pure bash tricks, no extra tools."
+    },
+    {
+     "name": "Bash Handbook",
+     "repo": "denysdovhan/bash-handbook",
+     "stars": 6091,
+     "note": "Learn Bash from the ground up."
+    }
+   ]
+  },
+  {
+   "label": "Write cleaner code",
+   "tools": [
+    {
+     "name": "Airbnb JavaScript",
+     "repo": "airbnb/javascript",
+     "stars": 148018,
+     "note": "The JavaScript style guide most teams copy."
+    },
+    {
+     "name": "30 Seconds of Code",
+     "repo": "Chalarangelo/30-seconds-of-code",
+     "stars": 129626,
+     "note": "Short code snippets you read in 30 seconds.",
+     "say": "Thirty Seconds of Code"
+    },
+    {
+     "name": "Node Best Practices",
+     "repo": "goldbergyoni/nodebestpractices",
+     "stars": 105776,
+     "note": "The Node.js best practices list."
+    },
+    {
+     "name": "Clean Code JavaScript",
+     "repo": "ryanmcdermott/clean-code-javascript",
+     "stars": 94683,
+     "note": "Clean Code ideas, adapted for JavaScript."
+    },
+    {
+     "name": "33 JS Concepts",
+     "repo": "leonardomso/33-js-concepts",
+     "stars": 66530,
+     "note": "33 JavaScript concepts every dev should know.",
+     "say": "Thirty-three JS Concepts"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "a little cheeky",
+  "hook": "These thirty free GitHub repos teach you more than most colleges.",
+  "cta": [
+   "Don't bookmark all thirty.",
+   "Pick one row, and build ONE thing from it.",
+   "Comment College, and I'll DM you all thirty links."
+  ]
+ },
+ "text": {},
+ "music": {
+  "file": "ov0.mp3",
+  "offset": 0
+ },
+ "captions": {
+  "ig_head": "30 free GitHub repos that teach more than a CS degree",
+  "hook": "$0 tuition. 6.35 million GitHub stars. 30 repos.",
+  "why": "Pick one shelf. Build one thing from it this month.",
+  "tags": "#github #learntocode #computerscience #opensource #developer",
+  "yt": "30 FREE GitHub Repos Better Than College",
+  "alt": "Animated bookshelf of 30 free GitHub repositories for learning to code, split into 6 shelves, each book showing the repo owner avatar and live star count.",
+  "total": "6.35 million"
+ },
+ "page": {
+  "title": "30 free GitHub repos that teach more than a CS degree",
+  "intro": "Pick one shelf. Build one thing from it this month."
+ },
+ "checked": "2026-11-28"
+}

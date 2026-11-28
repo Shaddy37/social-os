@@ -1,0 +1,22 @@
+MISSION ws1 RUN, 2026-11-28 19:06 UTC
+package 19153494 bytes
+installed: 56 files
+DM set on reel-108 | slot Sun Nov 29, 1:00 PM PKT
+DM set on reel-112 | slot Sun Nov 29, 8:00 PM PKT
+DM set on reel-110 | slot Mon Nov 30, 1:00 PM PKT
+DM set on reel-114 | slot Mon Nov 30, 8:00 PM PKT
+DM set on reel-109 | slot Tue Dec 1, 1:00 PM PKT
+DM set on reel-115 | slot Tue Dec 1, 8:00 PM PKT
+DM set on reel-111 | slot Wed Dec 2, 1:00 PM PKT
+DM set on reel-116 | slot Wed Dec 2, 8:00 PM PKT
+DM set on reel-113 | slot Thu Dec 3, 1:00 PM PKT
+legacy STARS -> reel-101 | Thu Dec 3, 8:00 PM PKT
+legacy ANIMATE -> reel-100 | Fri Dec 4, 1:00 PM PKT
+legacy PLUGINS -> reel-99 | Fri Dec 4, 8:00 PM PKT
+legacy AGENTS -> reel-102 | Sat Dec 5, 1:00 PM PKT
+legacy FREE -> reel-103 | Sat Dec 5, 8:00 PM PKT
+legacy OFFLINE -> reel-104 | Sun Dec 6, 1:00 PM PKT
+legacy CREATOR -> reel-105 | Sun Dec 6, 8:00 PM PKT
+legacy SAAS -> reel-106 | Mon Dec 7, 1:00 PM PKT
+legacy MAC -> reel-107 | Mon Dec 7, 8:00 PM PKT
+schedule rows 18

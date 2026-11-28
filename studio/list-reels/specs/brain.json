@@ -1,0 +1,228 @@
+{
+ "name": "brain",
+ "keyword": "BRAIN",
+ "world": "pinboard",
+ "board_id": "reel-116",
+ "title": "25 free apps to build a second brain",
+ "rows": [
+  {
+   "label": "Take notes",
+   "tools": [
+    {
+     "name": "Memos",
+     "repo": "usememos/memos",
+     "stars": 64757,
+     "note": "Quick notes in a private timeline."
+    },
+    {
+     "name": "Joplin",
+     "repo": "laurent22/joplin",
+     "stars": 57397,
+     "note": "Private notes that sync on every device."
+    },
+    {
+     "name": "SiYuan",
+     "repo": "siyuan-note/siyuan",
+     "stars": 47446,
+     "note": "A local first knowledge base with AI.",
+     "say": "SiYuan /sɪˈjuːæn/"
+    },
+    {
+     "name": "Logseq",
+     "repo": "logseq/logseq",
+     "stars": 45736,
+     "note": "Outliner notes that link like your brain.",
+     "say": "Logseq /ˈlɒɡsiːk/"
+    },
+    {
+     "name": "Trilium",
+     "repo": "TriliumNext/Trilium",
+     "stars": 39127,
+     "note": "A personal wiki for big knowledge bases."
+    }
+   ]
+  },
+  {
+   "label": "Notion-style workspaces",
+   "tools": [
+    {
+     "name": "AppFlowy",
+     "repo": "AppFlowy-IO/AppFlowy",
+     "stars": 79708,
+     "note": "The leading open source Notion alternative."
+    },
+    {
+     "name": "Outline",
+     "repo": "outline/outline",
+     "stars": 41407,
+     "note": "A fast wiki for your team."
+    },
+    {
+     "name": "Docmost",
+     "repo": "docmost/docmost",
+     "stars": 22448,
+     "note": "Docs and wiki, a Confluence swap."
+    },
+    {
+     "name": "Anytype",
+     "repo": "anyproto/anytype-ts",
+     "stars": 9162,
+     "note": "Local first, encrypted, offline workspace."
+    },
+    {
+     "name": "Standard Notes",
+     "repo": "standardnotes/app",
+     "stars": 6740,
+     "note": "End-to-end encrypted notes and files."
+    }
+   ]
+  },
+  {
+   "label": "Think visually",
+   "tools": [
+    {
+     "name": "Mermaid",
+     "repo": "mermaid-js/mermaid",
+     "stars": 91294,
+     "note": "Diagrams from plain text."
+    },
+    {
+     "name": "draw.io",
+     "repo": "jgraph/drawio-desktop",
+     "stars": 64194,
+     "note": "Free diagrams and flowcharts on your desktop.",
+     "say": "draw dot I O"
+    },
+    {
+     "name": "tldraw",
+     "repo": "tldraw/tldraw",
+     "stars": 51645,
+     "note": "An infinite canvas whiteboard.",
+     "say": "T L draw"
+    },
+    {
+     "name": "PlantUML",
+     "repo": "plantuml/plantuml",
+     "stars": 13447,
+     "note": "UML diagrams written as text.",
+     "say": "Plant U M L"
+    },
+    {
+     "name": "Markmap",
+     "repo": "markmap/markmap",
+     "stars": 13309,
+     "note": "Mind maps from markdown."
+    }
+   ]
+  },
+  {
+   "label": "Save everything",
+   "tools": [
+    {
+     "name": "Paperless-ngx",
+     "repo": "paperless-ngx/paperless-ngx",
+     "stars": 48743,
+     "note": "Scan, search and archive every document.",
+     "say": "Paperless N G X"
+    },
+    {
+     "name": "Karakeep",
+     "repo": "karakeep-app/karakeep",
+     "stars": 30905,
+     "note": "Bookmark everything, AI tags it for you."
+    },
+    {
+     "name": "Linkwarden",
+     "repo": "linkwarden/linkwarden",
+     "stars": 20550,
+     "note": "Save and preserve links before they die."
+    },
+    {
+     "name": "FreshRSS",
+     "repo": "FreshRSS/FreshRSS",
+     "stars": 16696,
+     "note": "Your own news feed reader.",
+     "say": "Fresh R S S"
+    },
+    {
+     "name": "Zotero",
+     "repo": "zotero/zotero",
+     "stars": 16067,
+     "note": "Collect and cite research for free.",
+     "say": "Zotero /zoʊˈtɛroʊ/"
+    }
+   ]
+  },
+  {
+   "label": "AI on your notes",
+   "tools": [
+    {
+     "name": "RAGFlow",
+     "repo": "infiniflow/ragflow",
+     "stars": 94865,
+     "note": "Ask questions across all your documents.",
+     "say": "RAG Flow"
+    },
+    {
+     "name": "PrivateGPT",
+     "repo": "zylon-ai/private-gpt",
+     "stars": 57663,
+     "note": "Chat with your files, fully private.",
+     "say": "Private G P T"
+    },
+    {
+     "name": "Open Notebook",
+     "repo": "lfnovo/open-notebook",
+     "stars": 42302,
+     "note": "An open source NotebookLM."
+    },
+    {
+     "name": "Khoj",
+     "repo": "khoj-ai/khoj",
+     "stars": 38270,
+     "note": "An AI second brain you can self host.",
+     "say": "Khoj /koʊdʒ/"
+    },
+    {
+     "name": "SurfSense",
+     "repo": "MODSetter/SurfSense",
+     "stars": 17194,
+     "note": "Private AI research on your own docs."
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "curious",
+  "hook": "Twenty-five free apps to build a second brain.",
+  "cta": [
+   "Don't switch apps every week.",
+   "Pick one from each row, and keep it for a month.",
+   "Comment Brain, and I'll DM you all twenty-five links."
+  ]
+ },
+ "text": {},
+ "music": {
+  "file": "ov1.mp3",
+  "offset": 12
+ },
+ "captions": {
+  "ig_head": "25 free apps to build a second brain",
+  "hook": "Notes, workspaces, diagrams, read-later and AI on your notes. All free, all open source.",
+  "why": "Do not switch apps every week. Pick one per row and keep it for a month.",
+  "tags": "#secondbrain #productivity #notetaking #pkm #opensource",
+  "yt": "25 Free Apps to Build a Second Brain",
+  "alt": "Animated pinboard where 25 free note taking and knowledge apps are pinned as polaroids in 5 clusters joined by string: notes, workspaces, diagrams, saving and AI.",
+  "total": "1.03 million"
+ },
+ "page": {
+  "title": "25 free apps to build a second brain",
+  "intro": "Do not switch apps every week. Pick one per row and keep it for a month."
+ },
+ "checked": "2026-11-28"
+}

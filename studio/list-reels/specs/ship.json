@@ -1,0 +1,188 @@
+{
+ "name": "ship",
+ "keyword": "SHIP",
+ "world": "rocket",
+ "board_id": "reel-114",
+ "title": "20 free repos to ship a SaaS this weekend",
+ "rows": [
+  {
+   "label": "Start from a template",
+   "tools": [
+    {
+     "name": "Create T3 App",
+     "repo": "t3-oss/create-t3-app",
+     "stars": 29260,
+     "note": "The best way to start a typesafe Next.js app."
+    },
+    {
+     "name": "Open SaaS",
+     "repo": "wasp-lang/open-saas",
+     "stars": 16501,
+     "note": "A free SaaS boilerplate with auth, payments and email."
+    },
+    {
+     "name": "Next.js SaaS Starter",
+     "repo": "nextjs/saas-starter",
+     "stars": 16277,
+     "note": "Next.js, Postgres, Stripe and shadcn/ui, ready to go."
+    },
+    {
+     "name": "SaaS Boilerplate",
+     "repo": "ixartz/SaaS-Boilerplate",
+     "stars": 7496,
+     "note": "Auth, teams, roles and a landing page included."
+    },
+    {
+     "name": "BoxyHQ Starter Kit",
+     "repo": "boxyhq/saas-starter-kit",
+     "stars": 4973,
+     "note": "An enterprise ready SaaS starter."
+    }
+   ]
+  },
+  {
+   "label": "Log people in",
+   "tools": [
+    {
+     "name": "Better Auth",
+     "repo": "better-auth/better-auth",
+     "stars": 30914,
+     "note": "The most complete auth framework for TypeScript."
+    },
+    {
+     "name": "Auth.js",
+     "repo": "nextauthjs/next-auth",
+     "stars": 28391,
+     "note": "Authentication for the web, free and open.",
+     "say": "Auth J S"
+    },
+    {
+     "name": "SuperTokens",
+     "repo": "supertokens/supertokens-core",
+     "stars": 15344,
+     "note": "An open source Auth0 alternative."
+    },
+    {
+     "name": "Logto",
+     "repo": "logto-io/logto",
+     "stars": 15001,
+     "note": "Auth with SSO, multi-tenancy and roles.",
+     "say": "Logto /ˈlɒɡtoʊ/"
+    },
+    {
+     "name": "Ory Kratos",
+     "repo": "ory/kratos",
+     "stars": 14003,
+     "note": "Headless identity that scales to a billion users.",
+     "say": "Ory Kratos /ˈɔːri ˈkreɪtɒs/"
+    }
+   ]
+  },
+  {
+   "label": "Backend, email, payments",
+   "tools": [
+    {
+     "name": "Appwrite",
+     "repo": "appwrite/appwrite",
+     "stars": 58606,
+     "note": "Auth, database, storage and functions in one."
+    },
+    {
+     "name": "Drizzle",
+     "repo": "drizzle-team/drizzle-orm",
+     "stars": 36440,
+     "note": "A TypeScript ORM that feels like SQL."
+    },
+    {
+     "name": "Novu",
+     "repo": "novuhq/novu",
+     "stars": 40434,
+     "note": "Email, SMS, push and in-app notifications.",
+     "say": "Novu /ˈnoʊvuː/"
+    },
+    {
+     "name": "React Email",
+     "repo": "resend/react-email",
+     "stars": 20013,
+     "note": "Build beautiful emails with React."
+    },
+    {
+     "name": "Polar",
+     "repo": "polarsource/polar",
+     "stars": 10517,
+     "note": "Billing and payments for your product."
+    }
+   ]
+  },
+  {
+   "label": "Launch and watch it",
+   "tools": [
+    {
+     "name": "Sentry",
+     "repo": "getsentry/sentry",
+     "stars": 45894,
+     "note": "Catch errors before your users email you."
+    },
+    {
+     "name": "Umami",
+     "repo": "umami-software/umami",
+     "stars": 40459,
+     "note": "Privacy first analytics, no cookies.",
+     "say": "Umami /uːˈmɑːmi/"
+    },
+    {
+     "name": "Dokploy",
+     "repo": "Dokploy/dokploy",
+     "stars": 38765,
+     "note": "Deploy on your own server like Vercel.",
+     "say": "Dokploy /ˈdɒkplɔɪ/"
+    },
+    {
+     "name": "Plausible",
+     "repo": "plausible/analytics",
+     "stars": 29965,
+     "note": "Simple, cookie free Google Analytics swap."
+    },
+    {
+     "name": "OpenStatus",
+     "repo": "openstatusHQ/openstatus",
+     "stars": 9287,
+     "note": "Status page and uptime monitoring."
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Twenty free repos to ship a SaaS this weekend.",
+  "cta": [
+   "Don't use all twenty.",
+   "Pick one from each row, and launch by Sunday.",
+   "Comment Ship, and I'll DM you all twenty links."
+  ]
+ },
+ "text": {},
+ "music": {
+  "file": "ov5.mp3",
+  "offset": 0
+ },
+ "captions": {
+  "ig_head": "20 free repos to ship a SaaS this weekend",
+  "hook": "Template, login, backend, payments, launch. The whole stack is free and open source.",
+  "why": "Pick one from each row and launch by Sunday.",
+  "tags": "#saas #buildinpublic #indiehackers #nextjs #opensource",
+  "yt": "20 Free Repos to Ship a SaaS This Weekend",
+  "alt": "Animated rocket where each of 20 free open source SaaS repos fills a porthole on one of 4 stages while a pre-flight checklist ticks off, then the rocket lifts off.",
+  "total": "508K"
+ },
+ "page": {
+  "title": "20 free repos to ship a SaaS this weekend",
+  "intro": "Pick one from each row and launch by Sunday."
+ },
+ "checked": "2026-11-28"
+}

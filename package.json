@@ -79,7 +79,8 @@
     "fb:pack": "node facebook/engine/pack.mjs",
     "dashboard": "node dashboard/server.mjs",
     "dashboard:add": "node dashboard/add.mjs",
-    "linkcheck": "node dashboard/linkcheck.mjs"
+    "linkcheck": "node dashboard/linkcheck.mjs",
+    "reel": "python3 studio/list-reels/make_reel.py"
   },
   "dependencies": {
     "playwright": "^1.48.0"

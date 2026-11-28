@@ -1,0 +1,189 @@
+{
+ "name": "secure",
+ "keyword": "SECURE",
+ "world": "vault",
+ "board_id": "reel-115",
+ "title": "20 free tools that make you very hard to hack",
+ "rows": [
+  {
+   "label": "Passwords and files",
+   "tools": [
+    {
+     "name": "KeePassXC",
+     "repo": "keepassxreboot/keepassxc",
+     "stars": 30255,
+     "note": "An offline password manager you fully own.",
+     "say": "KeePass X C"
+    },
+    {
+     "name": "Bitwarden",
+     "repo": "bitwarden/clients",
+     "stars": 14351,
+     "note": "Open source password manager on every device."
+    },
+    {
+     "name": "Aegis",
+     "repo": "beemdevelopment/Aegis",
+     "stars": 13663,
+     "note": "Free 2FA codes on Android, encrypted.",
+     "say": "Aegis /ˈiːdʒɪs/"
+    },
+    {
+     "name": "Cryptomator",
+     "repo": "cryptomator/cryptomator",
+     "stars": 16616,
+     "note": "Encrypts your files before they hit the cloud."
+    },
+    {
+     "name": "VeraCrypt",
+     "repo": "veracrypt/VeraCrypt",
+     "stars": 12232,
+     "note": "Encrypt a whole drive."
+    }
+   ]
+  },
+  {
+   "label": "Block the trackers",
+   "tools": [
+    {
+     "name": "uBlock Origin",
+     "repo": "gorhill/uBlock",
+     "stars": 69804,
+     "note": "The ad and tracker blocker that just works."
+    },
+    {
+     "name": "Pi-hole",
+     "repo": "pi-hole/pi-hole",
+     "stars": 62268,
+     "note": "Blocks ads for every device on your Wi-Fi."
+    },
+    {
+     "name": "AdGuard Home",
+     "repo": "AdguardTeam/AdGuardHome",
+     "stars": 38913,
+     "note": "Network-wide ad and tracker blocking."
+    },
+    {
+     "name": "StevenBlack hosts",
+     "repo": "StevenBlack/hosts",
+     "stars": 31531,
+     "note": "One hosts file that blocks malware and ads.",
+     "say": "Steven Black hosts"
+    },
+    {
+     "name": "Arkenfox",
+     "repo": "arkenfox/user.js",
+     "stars": 13013,
+     "note": "Hardens Firefox for privacy in one file."
+    }
+   ]
+  },
+  {
+   "label": "Private network",
+   "tools": [
+    {
+     "name": "Headscale",
+     "repo": "juanfont/headscale",
+     "stars": 46189,
+     "note": "Run your own Tailscale control server."
+    },
+    {
+     "name": "Tailscale",
+     "repo": "tailscale/tailscale",
+     "stars": 39796,
+     "note": "A private network between all your devices."
+    },
+    {
+     "name": "NetBird",
+     "repo": "netbirdio/netbird",
+     "stars": 31351,
+     "note": "Zero trust networking over WireGuard."
+    },
+    {
+     "name": "Firezone",
+     "repo": "firezone/firezone",
+     "stars": 9207,
+     "note": "Fast, secure remote access."
+    },
+    {
+     "name": "Mullvad",
+     "repo": "mullvad/mullvadvpn-app",
+     "stars": 7826,
+     "note": "The open source app of a no-logs VPN.",
+     "say": "Mullvad /ˈmʊlvɑːd/"
+    }
+   ]
+  },
+  {
+   "label": "Scan for leaks",
+   "tools": [
+    {
+     "name": "Trivy",
+     "repo": "aquasecurity/trivy",
+     "stars": 39849,
+     "note": "Finds vulnerabilities and secrets in your code.",
+     "say": "Trivy /ˈtrɪvi/"
+    },
+    {
+     "name": "Nuclei",
+     "repo": "projectdiscovery/nuclei",
+     "stars": 33404,
+     "note": "Scans your app for known security holes.",
+     "say": "Nuclei /ˈnuːkliaɪ/"
+    },
+    {
+     "name": "Gitleaks",
+     "repo": "gitleaks/gitleaks",
+     "stars": 31403,
+     "note": "Stops API keys from landing in git."
+    },
+    {
+     "name": "TruffleHog",
+     "repo": "trufflesecurity/trufflehog",
+     "stars": 29773,
+     "note": "Finds and verifies leaked credentials."
+    },
+    {
+     "name": "Lynis",
+     "repo": "CISOfy/lynis",
+     "stars": 16858,
+     "note": "Audits your Linux or Mac for weak spots.",
+     "say": "Lynis /ˈlɪnɪs/"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "a little serious",
+  "hook": "Twenty free tools that make you very hard to hack.",
+  "cta": [
+   "Don't install all twenty.",
+   "Start with the first row, today.",
+   "Comment Secure, and I'll DM you all twenty links."
+  ]
+ },
+ "text": {},
+ "music": {
+  "file": "ov7.mp3",
+  "offset": 0
+ },
+ "captions": {
+  "ig_head": "20 free tools that make you very hard to hack",
+  "hook": "Passwords, trackers, private network and leak scans. 20 free open source tools.",
+  "why": "Start with the first row today. It takes about 10 minutes.",
+  "tags": "#cybersecurity #privacy #infosec #opensource #security",
+  "yt": "20 Free Tools That Make You Very Hard to Hack",
+  "alt": "Animated vault door where 20 free security and privacy tools lock in one bolt at a time around the rim while the center dial turns and counts to 20 of 20 locked.",
+  "total": "588K"
+ },
+ "page": {
+  "title": "20 free tools that make you very hard to hack",
+  "intro": "Start with the first row today. It takes about 10 minutes."
+ },
+ "checked": "2026-11-28"
+}

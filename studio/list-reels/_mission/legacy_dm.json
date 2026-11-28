@@ -1,0 +1,11 @@
+{
+ "STARS": "Here are all 9 fast-growing repos from the reel, with links and star counts: https://gopickstack.com/reels/stars\nWant next week's list too? There's a one-click email signup on the same page.",
+ "ANIMATE": "Here are all 10 animation prompts. Paste one into Claude, ask for a single HTML file, then screen record it: https://gopickstack.com/reels/animate",
+ "PLUGINS": "Here are all 30 Claude Code plugins, sorted by job: https://gopickstack.com/reels/plugins\nPick one row, add one plugin, and read the repo before you install it.",
+ "AGENTS": "Here are all 20 AI coding agents, sorted by how you work: https://gopickstack.com/reels/agents",
+ "FREE": "Here are all 8 free apps that replace your subscriptions: https://gopickstack.com/reels/free\nIf you want to self-host them, there's a hosting note at the bottom of the list.",
+ "OFFLINE": "Here are all 8 tools to run AI on your own laptop: https://gopickstack.com/reels/offline\nStart with Ollama, then add Open WebUI for a chat screen.",
+ "CREATOR": "Here are all 20 free AI creator tools, sorted by what you make: https://gopickstack.com/reels/creator",
+ "SAAS": "Here are all 8 free tools that replace your startup's SaaS bill: https://gopickstack.com/reels/saas\nEach one shows the paid tool it replaces and links to our review of it.",
+ "MAC": "Here are all 8 free Mac apps that should come built in: https://gopickstack.com/reels/mac"
+}

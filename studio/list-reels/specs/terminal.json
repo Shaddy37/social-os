@@ -1,0 +1,194 @@
+{
+ "name": "terminal",
+ "keyword": "TERMINAL",
+ "world": "keyboard",
+ "board_id": "reel-112",
+ "title": "20 terminal tools that make you look like a hacker",
+ "rows": [
+  {
+   "label": "Glow up your shell",
+   "tools": [
+    {
+     "name": "Oh My Zsh",
+     "repo": "ohmyzsh/ohmyzsh",
+     "stars": 190852,
+     "note": "300+ plugins and 140+ themes for zsh.",
+     "say": "Oh My Z S H"
+    },
+    {
+     "name": "fzf",
+     "repo": "junegunn/fzf",
+     "stars": 84541,
+     "note": "Fuzzy find anything: files, history, branches.",
+     "say": "F Z F"
+    },
+    {
+     "name": "Starship",
+     "repo": "starship/starship",
+     "stars": 60978,
+     "note": "A fast, pretty prompt for any shell."
+    },
+    {
+     "name": "zoxide",
+     "repo": "ajeetdsouza/zoxide",
+     "stars": 40829,
+     "note": "A smarter cd that learns where you go.",
+     "say": "zoxide /zɒkˈsaɪd/"
+    },
+    {
+     "name": "Atuin",
+     "repo": "atuinsh/atuin",
+     "stars": 32685,
+     "note": "Searchable shell history, synced across machines.",
+     "say": "Atuin /əˈtuːɪn/"
+    }
+   ]
+  },
+  {
+   "label": "Find anything",
+   "tools": [
+    {
+     "name": "ripgrep",
+     "repo": "BurntSushi/ripgrep",
+     "stars": 70423,
+     "note": "Searches your code faster than grep."
+    },
+    {
+     "name": "bat",
+     "repo": "sharkdp/bat",
+     "stars": 61524,
+     "note": "cat with syntax highlighting and git marks."
+    },
+    {
+     "name": "fd",
+     "repo": "sharkdp/fd",
+     "stars": 45261,
+     "note": "A simple, fast alternative to find.",
+     "say": "F D"
+    },
+    {
+     "name": "jq",
+     "repo": "jqlang/jq",
+     "stars": 36381,
+     "note": "Slice and filter JSON on the command line.",
+     "say": "J Q"
+    },
+    {
+     "name": "eza",
+     "repo": "eza-community/eza",
+     "stars": 24114,
+     "note": "A modern ls with colors and icons.",
+     "say": "eza /ˈiːzə/"
+    }
+   ]
+  },
+  {
+   "label": "Git and Docker",
+   "tools": [
+    {
+     "name": "lazygit",
+     "repo": "jesseduffield/lazygit",
+     "stars": 84145,
+     "note": "A simple terminal UI for git."
+    },
+    {
+     "name": "lazydocker",
+     "repo": "jesseduffield/lazydocker",
+     "stars": 53480,
+     "note": "Manage Docker from one screen."
+    },
+    {
+     "name": "GitHub CLI",
+     "repo": "cli/cli",
+     "stars": 47297,
+     "note": "Pull requests and issues from your terminal."
+    },
+    {
+     "name": "Yazi",
+     "repo": "sxyazi/yazi",
+     "stars": 43705,
+     "note": "A blazing fast terminal file manager.",
+     "say": "Yazi /ˈjɑːzi/"
+    },
+    {
+     "name": "delta",
+     "repo": "dandavison/delta",
+     "stars": 32907,
+     "note": "Beautiful diffs for git and grep."
+    }
+   ]
+  },
+  {
+   "label": "The cockpit",
+   "tools": [
+    {
+     "name": "Neovim",
+     "repo": "neovim/neovim",
+     "stars": 103889,
+     "note": "The editor people never leave."
+    },
+    {
+     "name": "Ghostty",
+     "repo": "ghostty-org/ghostty",
+     "stars": 64563,
+     "note": "A fast, native, GPU powered terminal.",
+     "say": "Ghostty /ˈɡoʊsti/"
+    },
+    {
+     "name": "tmux",
+     "repo": "tmux/tmux",
+     "stars": 50613,
+     "note": "Split panes and sessions that survive.",
+     "say": "T mux"
+    },
+    {
+     "name": "Zellij",
+     "repo": "zellij-org/zellij",
+     "stars": 36330,
+     "note": "A terminal workspace with batteries included.",
+     "say": "Zellij /ˈzɛlɪdʒ/"
+    },
+    {
+     "name": "btop",
+     "repo": "aristocratos/btop",
+     "stars": 35565,
+     "note": "A gorgeous system monitor.",
+     "say": "B top"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "playful",
+  "hook": "Twenty terminal tools that make you look like a hacker.",
+  "cta": [
+   "Don't install all twenty.",
+   "Start with one row, and your terminal feels new by Monday.",
+   "Comment Terminal, and I'll DM you all twenty links."
+  ]
+ },
+ "text": {},
+ "music": {
+  "file": "ov12.mp3",
+  "offset": 0
+ },
+ "captions": {
+  "ig_head": "20 terminal tools that make you look like a hacker",
+  "hook": "Your terminal can look and feel this good. 20 free tools, 1.2 million GitHub stars.",
+  "why": "Start with one row. Your terminal feels new by Monday.",
+  "tags": "#terminal #linux #developer #opensource #programming",
+  "yt": "20 Terminal Tools That Make You Look Like a Hacker",
+  "alt": "Animated mechanical keyboard where each keycap lights up with the logo of one of 20 free terminal tools while a terminal window types its real install command.",
+  "total": "1.2 million"
+ },
+ "page": {
+  "title": "20 terminal tools that make you look like a hacker",
+  "intro": "Start with one row. Your terminal feels new by Monday."
+ },
+ "checked": "2026-11-28"
+}

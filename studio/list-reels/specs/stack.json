@@ -1,0 +1,225 @@
+{
+ "name": "stack",
+ "keyword": "STACK",
+ "world": "card_binder",
+ "board_id": "reel-113",
+ "title": "25 free repos to build your own AI agent, from code to production",
+ "rows": [
+  {
+   "label": "Build it in code",
+   "tools": [
+    {
+     "name": "LangChain",
+     "repo": "langchain-ai/langchain",
+     "stars": 150102,
+     "note": "The agent engineering platform."
+    },
+    {
+     "name": "CrewAI",
+     "repo": "crewAIInc/crewAI",
+     "stars": 61336,
+     "note": "Teams of role-playing agents that work together."
+    },
+    {
+     "name": "LangGraph",
+     "repo": "langchain-ai/langgraph",
+     "stars": 45536,
+     "note": "Build resilient, stateful agents."
+    },
+    {
+     "name": "Agno",
+     "repo": "agno-agi/agno",
+     "stars": 43329,
+     "note": "A fast framework for agent teams.",
+     "say": "Agno /ˈæɡnoʊ/"
+    },
+    {
+     "name": "OpenAI Agents SDK",
+     "repo": "openai/openai-agents-python",
+     "stars": 30911,
+     "note": "Lightweight multi-agent workflows."
+    }
+   ]
+  },
+  {
+   "label": "Keep it light",
+   "tools": [
+    {
+     "name": "smolagents",
+     "repo": "huggingface/smolagents",
+     "stars": 30576,
+     "note": "Agents that think in code, tiny library.",
+     "say": "smol agents"
+    },
+    {
+     "name": "Mastra",
+     "repo": "mastra-ai/mastra",
+     "stars": 29872,
+     "note": "The TypeScript framework for agents."
+    },
+    {
+     "name": "Vercel AI SDK",
+     "repo": "vercel/ai",
+     "stars": 28265,
+     "note": "Build AI apps and agents in TypeScript."
+    },
+    {
+     "name": "Haystack",
+     "repo": "deepset-ai/haystack",
+     "stars": 27125,
+     "note": "Pipelines for agents and RAG."
+    },
+    {
+     "name": "Google ADK",
+     "repo": "google/adk-python",
+     "stars": 22404,
+     "note": "Google's code-first agent toolkit.",
+     "say": "Google A D K"
+    }
+   ]
+  },
+  {
+   "label": "Give it memory",
+   "tools": [
+    {
+     "name": "mem0",
+     "repo": "mem0ai/mem0",
+     "stars": 69585,
+     "note": "A drop-in memory layer for agents.",
+     "say": "mem zero"
+    },
+    {
+     "name": "LlamaIndex",
+     "repo": "run-llama/llama_index",
+     "stars": 53044,
+     "note": "Connect agents to your documents."
+    },
+    {
+     "name": "Cognee",
+     "repo": "topoteretes/cognee",
+     "stars": 33689,
+     "note": "Long-term memory with knowledge graphs.",
+     "say": "Cognee /ˈkɒɡniː/"
+    },
+    {
+     "name": "Graphiti",
+     "repo": "getzep/graphiti",
+     "stars": 33168,
+     "note": "Real-time knowledge graphs for agents.",
+     "say": "Graphiti /ɡrəˈfiːti/"
+    },
+    {
+     "name": "Letta",
+     "repo": "letta-ai/letta",
+     "stars": 25573,
+     "note": "Stateful agents that learn over time."
+    }
+   ]
+  },
+  {
+   "label": "Build it visually",
+   "tools": [
+    {
+     "name": "AutoGPT",
+     "repo": "Significant-Gravitas/AutoGPT",
+     "stars": 188205,
+     "note": "Build and run autonomous agents."
+    },
+    {
+     "name": "Dify",
+     "repo": "langgenius/dify",
+     "stars": 162049,
+     "note": "Agent workflows and RAG on one canvas.",
+     "say": "Dify /ˈdɪfaɪ/"
+    },
+    {
+     "name": "Langflow",
+     "repo": "langflow-ai/langflow",
+     "stars": 156995,
+     "note": "Drag and drop agents and flows."
+    },
+    {
+     "name": "Sim",
+     "repo": "simstudioai/sim",
+     "stars": 30228,
+     "note": "Build, deploy and monitor agent workflows."
+    },
+    {
+     "name": "Activepieces",
+     "repo": "activepieces/activepieces",
+     "stars": 25768,
+     "note": "AI automations with 400 MCP servers."
+    }
+   ]
+  },
+  {
+   "label": "Watch and test it",
+   "tools": [
+    {
+     "name": "Langfuse",
+     "repo": "langfuse/langfuse",
+     "stars": 37950,
+     "note": "See every call your agent makes."
+    },
+    {
+     "name": "promptfoo",
+     "repo": "promptfoo/promptfoo",
+     "stars": 27785,
+     "note": "Test and red-team your prompts and agents."
+    },
+    {
+     "name": "Opik",
+     "repo": "comet-ml/opik",
+     "stars": 23521,
+     "note": "Trace, evaluate and monitor LLM apps.",
+     "say": "Opik /ˈoʊpɪk/"
+    },
+    {
+     "name": "DeepEval",
+     "repo": "confident-ai/deepeval",
+     "stars": 19718,
+     "note": "Unit tests for LLM outputs."
+    },
+    {
+     "name": "Phoenix",
+     "repo": "Arize-ai/phoenix",
+     "stars": 12466,
+     "note": "AI observability and evals."
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Twenty-five free repos to build your own AI agent, from code to production.",
+  "cta": [
+   "Don't use all twenty-five.",
+   "Pick one from each row, and ship ONE agent.",
+   "Comment Stack, and I'll DM you all twenty-five links."
+  ]
+ },
+ "text": {},
+ "music": {
+  "file": "chillbeat.mp3",
+  "offset": 6
+ },
+ "captions": {
+  "ig_head": "25 free repos to build your own AI agent, from code to production",
+  "hook": "Frameworks, memory, visual builders and testing. The full open source agent stack.",
+  "why": "Pick one from each row and ship one agent.",
+  "tags": "#aiagents #opensource #llm #python #buildinpublic",
+  "yt": "25 Free Repos to Build Your Own AI Agent",
+  "alt": "Animated trading card binder where 25 free AI agent repos flip in as holographic cards, sorted into 5 packs: code frameworks, lightweight kits, memory, visual builders and testing.",
+  "total": "1.37 million"
+ },
+ "page": {
+  "title": "25 free repos to build your own AI agent, from code to production",
+  "intro": "Pick one from each row and ship one agent."
+ },
+ "checked": "2026-11-28"
+}

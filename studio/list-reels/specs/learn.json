@@ -1,0 +1,221 @@
+{
+ "name": "learn",
+ "keyword": "LEARN",
+ "world": "level_map",
+ "board_id": "reel-108",
+ "title": "25 free GitHub repos to learn AI, sorted into 5 levels",
+ "rows": [
+  {
+   "label": "Start from zero",
+   "tools": [
+    {
+     "name": "Generative AI for Beginners",
+     "repo": "microsoft/generative-ai-for-beginners",
+     "stars": 124476,
+     "note": "21 lessons to start building with generative AI."
+    },
+    {
+     "name": "ML for Beginners",
+     "repo": "microsoft/ML-For-Beginners",
+     "stars": 92516,
+     "note": "12 weeks, 26 lessons, classic machine learning."
+    },
+    {
+     "name": "LLM Course",
+     "repo": "mlabonne/llm-course",
+     "stars": 85311,
+     "note": "Roadmaps and Colab notebooks to get into LLMs."
+    },
+    {
+     "name": "Prompt Engineering Guide",
+     "repo": "dair-ai/Prompt-Engineering-Guide",
+     "stars": 80421,
+     "note": "Prompting, context engineering, RAG and agents."
+    },
+    {
+     "name": "AI for Beginners",
+     "repo": "microsoft/AI-For-Beginners",
+     "stars": 71327,
+     "note": "12 weeks, 24 lessons on AI for everyone."
+    }
+   ]
+  },
+  {
+   "label": "Build your own LLM",
+   "tools": [
+    {
+     "name": "LLMs from Scratch",
+     "repo": "rasbt/LLMs-from-scratch",
+     "stars": 109176,
+     "note": "Build a ChatGPT-like model in PyTorch, step by step."
+    },
+    {
+     "name": "MiniMind",
+     "repo": "jingyaogong/minimind",
+     "stars": 72483,
+     "note": "Train a 64M model from zero in about 2 hours."
+    },
+    {
+     "name": "nanoGPT",
+     "repo": "karpathy/nanoGPT",
+     "stars": 65171,
+     "note": "The simplest repo to train a GPT yourself.",
+     "say": "nanoGPT /ˈnænoʊ dʒiː piː tiː/"
+    },
+    {
+     "name": "nanochat",
+     "repo": "karpathy/nanochat",
+     "stars": 60963,
+     "note": "The best ChatGPT that $100 can buy."
+    },
+    {
+     "name": "Zero to Hero",
+     "repo": "karpathy/nn-zero-to-hero",
+     "stars": 26071,
+     "note": "Karpathy's neural networks course, in code."
+    }
+   ]
+  },
+  {
+   "label": "Build agents",
+   "tools": [
+    {
+     "name": "AI Agents for Beginners",
+     "repo": "microsoft/ai-agents-for-beginners",
+     "stars": 81155,
+     "note": "18 lessons to build your first AI agents."
+    },
+    {
+     "name": "Agents Course",
+     "repo": "huggingface/agents-course",
+     "stars": 35528,
+     "note": "Hugging Face's free agents course."
+    },
+    {
+     "name": "GenAI Agents",
+     "repo": "NirDiamant/GenAI_Agents",
+     "stars": 25155,
+     "note": "50+ agent tutorials, simple bots to multi-agent."
+    },
+    {
+     "name": "Anthropic Courses",
+     "repo": "anthropics/courses",
+     "stars": 23228,
+     "note": "Anthropic's own courses on prompting and tools."
+    },
+    {
+     "name": "Agents to Production",
+     "repo": "NirDiamant/agents-towards-production",
+     "stars": 21956,
+     "note": "Take an agent from prototype to production."
+    }
+   ]
+  },
+  {
+   "label": "RAG and fine-tuning",
+   "tools": [
+    {
+     "name": "RAG Techniques",
+     "repo": "NirDiamant/RAG_Techniques",
+     "stars": 30567,
+     "note": "Every RAG technique, each with a notebook.",
+     "say": "RAG /ræɡ/ Techniques"
+    },
+    {
+     "name": "AI Engineering",
+     "repo": "chiphuyen/aie-book",
+     "stars": 18444,
+     "note": "Chip Huyen's resources for AI engineers."
+    },
+    {
+     "name": "LLM Zoomcamp",
+     "repo": "DataTalksClub/llm-zoomcamp",
+     "stars": 7780,
+     "note": "A free 10-week course on real LLM apps."
+    },
+    {
+     "name": "Smol Course",
+     "repo": "huggingface/smol-course",
+     "stars": 6811,
+     "note": "Align and fine-tune small models.",
+     "say": "Smol /smɔːl/ Course"
+    },
+    {
+     "name": "Unsloth Notebooks",
+     "repo": "unslothai/notebooks",
+     "stars": 5860,
+     "note": "250+ free fine-tuning notebooks.",
+     "say": "Unsloth /ʌnˈslɔːθ/ Notebooks"
+    }
+   ]
+  },
+  {
+   "label": "Ship real apps",
+   "tools": [
+    {
+     "name": "Awesome LLM Apps",
+     "repo": "Shubhamsaboo/awesome-llm-apps",
+     "stars": 146018,
+     "note": "100+ agent and RAG apps you can run."
+    },
+    {
+     "name": "OpenAI Cookbook",
+     "repo": "openai/openai-cookbook",
+     "stars": 77552,
+     "note": "Examples and guides for the OpenAI API."
+    },
+    {
+     "name": "Claude Cookbooks",
+     "repo": "anthropics/claude-cookbooks",
+     "stars": 55373,
+     "note": "Recipes for building with Claude."
+    },
+    {
+     "name": "AI Engineering Hub",
+     "repo": "patchy631/ai-engineering-hub",
+     "stars": 42169,
+     "note": "Deep tutorials on LLMs, RAG and agents."
+    },
+    {
+     "name": "Gemini Cookbook",
+     "repo": "google-gemini/cookbook",
+     "stars": 18032,
+     "note": "Examples and guides for the Gemini API."
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "leaning into the mic",
+  "hook": "Here are the twenty-five best free GitHub repos to learn AI, sorted by level.",
+  "cta": [
+   "Don't start all twenty-five.",
+   "Pick your level, and finish ONE repo this month.",
+   "Comment Learn, and I'll DM you all twenty-five links."
+  ]
+ },
+ "text": {},
+ "music": {
+  "file": "ov2.mp3",
+  "offset": 3
+ },
+ "captions": {
+  "ig_head": "25 free GitHub repos to learn AI, sorted into 5 levels",
+  "hook": "Stop paying for AI courses. These 25 repos teach it free.",
+  "why": "Start at level 1. Finish one repo before you open the next.",
+  "tags": "#learnai #github #opensource #aiengineering #llm",
+  "yt": "25 FREE GitHub Repos to Learn AI (Zero to Shipping)",
+  "alt": "Animated level map of 25 free GitHub repositories for learning AI, grouped into 5 levels from beginner to shipping real apps, with live GitHub star counts.",
+  "total": "1.38 million"
+ },
+ "page": {
+  "title": "25 free GitHub repos to learn AI, sorted into 5 levels",
+  "intro": "Start at level 1. Finish one repo before you open the next."
+ },
+ "checked": "2026-11-28"
+}

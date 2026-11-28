@@ -1,0 +1,193 @@
+{
+ "name": "design",
+ "keyword": "DESIGN",
+ "world": "app_upgrade",
+ "board_id": "reel-110",
+ "title": "20 free repos that make your vibe-coded app look expensive",
+ "rows": [
+  {
+   "label": "Components",
+   "tools": [
+    {
+     "name": "shadcn/ui",
+     "repo": "shadcn-ui/ui",
+     "stars": 129330,
+     "note": "Copy-paste components you fully own.",
+     "say": "shadcn /ˈʃædˌsiː ɛn/ UI"
+    },
+    {
+     "name": "daisyUI",
+     "repo": "saadeghi/daisyui",
+     "stars": 43038,
+     "note": "The most popular Tailwind component library.",
+     "say": "daisy UI"
+    },
+    {
+     "name": "HeroUI",
+     "repo": "heroui-inc/heroui",
+     "stars": 31331,
+     "note": "Beautiful, fast React components.",
+     "say": "Hero UI"
+    },
+    {
+     "name": "Magic UI",
+     "repo": "magicuidesign/magicui",
+     "stars": 23646,
+     "note": "Animated components you copy into your app."
+    },
+    {
+     "name": "Radix Primitives",
+     "repo": "radix-ui/primitives",
+     "stars": 19631,
+     "note": "Accessible building blocks for your own UI.",
+     "say": "Radix /ˈreɪdɪks/ Primitives"
+    }
+   ]
+  },
+  {
+   "label": "Icons",
+   "tools": [
+    {
+     "name": "Simple Icons",
+     "repo": "simple-icons/simple-icons",
+     "stars": 26296,
+     "note": "SVG logos for thousands of brands."
+    },
+    {
+     "name": "Lucide",
+     "repo": "lucide-icons/lucide",
+     "stars": 26059,
+     "note": "2,000+ clean, consistent icons.",
+     "say": "Lucide /luːˈsaɪd/"
+    },
+    {
+     "name": "Feather",
+     "repo": "feathericons/feather",
+     "stars": 26047,
+     "note": "Simply beautiful open source icons."
+    },
+    {
+     "name": "Heroicons",
+     "repo": "tailwindlabs/heroicons",
+     "stars": 23927,
+     "note": "Hand-made SVG icons from the Tailwind team."
+    },
+    {
+     "name": "Tabler Icons",
+     "repo": "tabler/tabler-icons",
+     "stars": 22865,
+     "note": "6,500+ free MIT icons."
+    }
+   ]
+  },
+  {
+   "label": "Motion",
+   "tools": [
+    {
+     "name": "Animate.css",
+     "repo": "animate-css/animate.css",
+     "stars": 83081,
+     "note": "Drop-in CSS animations, one class each.",
+     "say": "Animate CSS"
+    },
+    {
+     "name": "Anime.js",
+     "repo": "juliangarnier/anime",
+     "stars": 75198,
+     "note": "A light JavaScript animation engine.",
+     "say": "Anime JS"
+    },
+    {
+     "name": "Motion",
+     "repo": "motiondivision/motion",
+     "stars": 35713,
+     "note": "Spring animations for React and JavaScript."
+    },
+    {
+     "name": "AOS",
+     "repo": "michalsnik/aos",
+     "stars": 28052,
+     "note": "Animate elements as you scroll.",
+     "say": "A O S"
+    },
+    {
+     "name": "AutoAnimate",
+     "repo": "formkit/auto-animate",
+     "stars": 13975,
+     "note": "Smooth transitions with one line.",
+     "say": "Auto Animate"
+    }
+   ]
+  },
+  {
+   "label": "Final polish",
+   "tools": [
+    {
+     "name": "Tailwind CSS",
+     "repo": "tailwindlabs/tailwindcss",
+     "stars": 98869,
+     "note": "Style everything without leaving your HTML."
+    },
+    {
+     "name": "Inter",
+     "repo": "rsms/inter",
+     "stars": 20124,
+     "note": "The font half the good apps use."
+    },
+    {
+     "name": "Sonner",
+     "repo": "emilkowalski/sonner",
+     "stars": 13321,
+     "note": "Toasts that look designed, not default."
+    },
+    {
+     "name": "cmdk",
+     "repo": "dip/cmdk",
+     "stars": 13251,
+     "note": "A fast command menu, like Linear's.",
+     "say": "Command K"
+    },
+    {
+     "name": "Vaul",
+     "repo": "emilkowalski/vaul",
+     "stars": 8803,
+     "note": "Mobile-style drawers for React.",
+     "say": "Vaul /vɔːl/"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "punchy",
+  "hook": "Twenty free repos that make your vibe coded app look EXPENSIVE.",
+  "cta": [
+   "Don't install all twenty.",
+   "Take one from each row, and it stops looking like a template.",
+   "Comment Design, and I'll DM you all twenty links."
+  ]
+ },
+ "text": {},
+ "music": {
+  "file": "ov14.mp3",
+  "offset": 0
+ },
+ "captions": {
+  "ig_head": "20 free repos that make your vibe-coded app look expensive",
+  "hook": "Your app looks like a template. These 20 free repos fix it.",
+  "why": "Take one from each row. That is enough.",
+  "tags": "#vibecoding #webdesign #uidesign #react #opensource",
+  "yt": "20 FREE Repos That Make Your App Look Expensive",
+  "alt": "Before and after animation of a plain web dashboard being upgraded step by step by 20 free open source UI repos for components, icons, motion and polish.",
+  "total": "760K"
+ },
+ "page": {
+  "title": "20 free repos that make your vibe-coded app look expensive",
+  "intro": "Take one from each row. That is enough."
+ },
+ "checked": "2026-11-28"
+}

@@ -29,3 +29,4 @@ linkedin/posts/*/_preview.html
 # Charlie's design engine: synced from charlie--os by npm run charlie:sync, never committed (his code stays in his repo)
 design/charlie/
 _charlie/
+studio/list-reels/work/

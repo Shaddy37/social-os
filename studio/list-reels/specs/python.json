@@ -1,0 +1,225 @@
+{
+ "name": "python",
+ "keyword": "PYTHON",
+ "world": "snake",
+ "board_id": "reel-111",
+ "title": "25 Python libraries that feel like cheating",
+ "rows": [
+  {
+   "label": "Speed it up",
+   "tools": [
+    {
+     "name": "uv",
+     "repo": "astral-sh/uv",
+     "stars": 92669,
+     "note": "A Python package manager way faster than pip.",
+     "say": "uv /juː viː/"
+    },
+    {
+     "name": "Ruff",
+     "repo": "astral-sh/ruff",
+     "stars": 51471,
+     "note": "Lints and formats your code in milliseconds."
+    },
+    {
+     "name": "Polars",
+     "repo": "pola-rs/polars",
+     "stars": 40564,
+     "note": "Fast DataFrames, written in Rust."
+    },
+    {
+     "name": "DuckDB",
+     "repo": "duckdb/duckdb",
+     "stars": 43457,
+     "note": "SQL on CSV and Parquet files, no server."
+    },
+    {
+     "name": "Pydantic",
+     "repo": "pydantic/pydantic",
+     "stars": 29715,
+     "note": "Validate any data with type hints."
+    }
+   ]
+  },
+  {
+   "label": "Build apps",
+   "tools": [
+    {
+     "name": "FastAPI",
+     "repo": "fastapi/fastapi",
+     "stars": 104970,
+     "note": "Build APIs fast with type hints."
+    },
+    {
+     "name": "Streamlit",
+     "repo": "streamlit/streamlit",
+     "stars": 46533,
+     "note": "Turn a script into a web app."
+    },
+    {
+     "name": "Gradio",
+     "repo": "gradio-app/gradio",
+     "stars": 44180,
+     "note": "A UI for your model in a few lines."
+    },
+    {
+     "name": "Textual",
+     "repo": "Textualize/textual",
+     "stars": 37757,
+     "note": "Full apps that run in your terminal."
+    },
+    {
+     "name": "marimo",
+     "repo": "marimo-team/marimo",
+     "stars": 23788,
+     "note": "A reactive notebook stored as pure Python."
+    }
+   ]
+  },
+  {
+   "label": "Scrape and automate",
+   "tools": [
+    {
+     "name": "Browser Use",
+     "repo": "browser-use/browser-use",
+     "stars": 122272,
+     "note": "Lets an AI agent drive a real browser."
+    },
+    {
+     "name": "Scrapling",
+     "repo": "D4Vinci/Scrapling",
+     "stars": 106744,
+     "note": "Scraping that adapts when the site changes."
+    },
+    {
+     "name": "Crawl4AI",
+     "repo": "unclecode/crawl4ai",
+     "stars": 88084,
+     "note": "Turns any website into clean markdown for LLMs.",
+     "say": "Crawl for AI"
+    },
+    {
+     "name": "Scrapy",
+     "repo": "scrapy/scrapy",
+     "stars": 65671,
+     "note": "The classic framework for big crawls.",
+     "say": "Scrapy /ˈskreɪpi/"
+    },
+    {
+     "name": "Playwright",
+     "repo": "microsoft/playwright-python",
+     "stars": 15137,
+     "note": "Automate Chrome, Firefox and Safari."
+    }
+   ]
+  },
+  {
+   "label": "Talk to AI",
+   "tools": [
+    {
+     "name": "LiteLLM",
+     "repo": "BerriAI/litellm",
+     "stars": 64071,
+     "note": "Call 100+ LLM APIs in one format.",
+     "say": "Lite L L M"
+    },
+    {
+     "name": "DSPy",
+     "repo": "stanfordnlp/dspy",
+     "stars": 39282,
+     "note": "Program language models instead of prompting.",
+     "say": "D S Py"
+    },
+    {
+     "name": "MCP Python SDK",
+     "repo": "modelcontextprotocol/python-sdk",
+     "stars": 24995,
+     "note": "Build MCP servers and clients in Python."
+    },
+    {
+     "name": "Pydantic AI",
+     "repo": "pydantic/pydantic-ai",
+     "stars": 21438,
+     "note": "Typed AI agents, the Pydantic way."
+    },
+    {
+     "name": "Instructor",
+     "repo": "567-labs/instructor",
+     "stars": 14151,
+     "note": "Structured outputs from any LLM."
+    }
+   ]
+  },
+  {
+   "label": "Terminal joy",
+   "tools": [
+    {
+     "name": "Rich",
+     "repo": "Textualize/rich",
+     "stars": 57916,
+     "note": "Tables, colors and progress bars in the terminal."
+    },
+    {
+     "name": "tqdm",
+     "repo": "tqdm/tqdm",
+     "stars": 31403,
+     "note": "A progress bar for any loop.",
+     "say": "T Q D M"
+    },
+    {
+     "name": "Loguru",
+     "repo": "Delgan/loguru",
+     "stars": 24173,
+     "note": "Logging without the setup.",
+     "say": "Loguru /ˈlɒɡʊruː/"
+    },
+    {
+     "name": "Typer",
+     "repo": "fastapi/typer",
+     "stars": 20457,
+     "note": "Build CLIs from type hints."
+    },
+    {
+     "name": "HTTPX",
+     "repo": "encode/httpx",
+     "stars": 15871,
+     "note": "A modern HTTP client, sync and async.",
+     "say": "H T T P X"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "a little cheeky",
+  "hook": "Twenty-five Python libraries that feel like cheating.",
+  "cta": [
+   "Don't learn all twenty-five.",
+   "Pick the row you need this week.",
+   "Comment Python, and I'll DM you all twenty-five links."
+  ]
+ },
+ "text": {},
+ "music": {
+  "file": "ov13.mp3",
+  "offset": 0
+ },
+ "captions": {
+  "ig_head": "25 Python libraries that feel like cheating",
+  "hook": "Faster code, real apps, scraping and AI. 25 free libraries, sorted by what you need.",
+  "why": "Do not learn all 25. Pick the row you need this week.",
+  "tags": "#python #programming #opensource #coding #developer",
+  "yt": "25 Python Libraries That Feel Like Cheating",
+  "alt": "Animated snake game where a snake eats the logos of 25 free Python libraries, grouped into 5 levels: speed, apps, scraping, AI and terminal tools, with live GitHub star counts.",
+  "total": "1.23 million"
+ },
+ "page": {
+  "title": "25 Python libraries that feel like cheating",
+  "intro": "Do not learn all 25. Pick the row you need this week."
+ },
+ "checked": "2026-11-28"
+}
