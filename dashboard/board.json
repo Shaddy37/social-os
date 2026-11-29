@@ -49957,9 +49957,11 @@
     "src_texts": "threads/THREADS-posts-2026-11-28.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-11-28T20:31"
+   },
    "copy": {
     "threads": [
      {
@@ -49971,7 +49973,8 @@
    "alt": "Screenshot of the XinaTian/MROffice README on GitHub",
    "thumb": "assets/thumbs/2026-11-28-threads-free-mroffice.png",
    "format": "threads",
-   "notes": "23:00 PKT · free\nFACTS (never posted)\n• 5 editors: README\n• \"AI office suite\": README\n• Free embed plan 1,000 sessions/month on localhost: README\n• 4,954 stars, created 2026-11-10 (GitHub)"
+   "notes": "23:00 PKT · free\nFACTS (never posted)\n• 5 editors: README\n• \"AI office suite\": README\n• Free embed plan 1,000 sessions/month on localhost: README\n• 4,954 stars, created 2026-11-10 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-11-29-threads-oss-floorplan",
@@ -53322,13 +53325,19 @@
     "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/9f754af4-18b2-4d5d-a097-9a186fc1ceae/rv90-pin.jpg?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NDUyMzAsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My85Zjc1NGFmNC0xOGIyLTRkNWQtYTA5Ny05YTE4NmZjMWNlYWUvcnY5MC1waW4uanBnIiwibWF4VXNhZ2UiOjEsInJhbmQiOiI2dnBLIn0.M2cNn8crHL38lbJFARhJ6feP7epyFBLAoxwq5F6Krh8"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-28T20:33",
+    "facebook": "2026-11-28T20:37",
+    "tiktok": "2026-11-28T20:58",
+    "pinterest": "2026-11-28T20:58",
+    "youtube": "2026-11-28T21:00"
+   },
    "copy": {
     "instagram": [
      {
@@ -53390,7 +53399,8 @@
     "keyword": "STARS",
     "text": "Here are all 9 fast-growing repos from the reel, with links and star counts: https://gopickstack.com/reels/stars\nWant next week's list too? There's a one-click email signup on the same page."
    },
-   "slot": "Thu Dec 3, 8:00 PM PKT"
+   "slot": "Thu Dec 3, 8:00 PM PKT",
+   "skipped": {}
   },
   {
    "id": "reel-102",
