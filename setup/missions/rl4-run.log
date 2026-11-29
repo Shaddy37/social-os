@@ -1,1 +1,21 @@
 MISSION rl4 RUN, 2026-11-29 12:52 UTC
+avatars ok=160 bad=0
+VOICE OK windows gemini-3.8-flash-tts 1679068 bytes
+VOICE OK android gemini-3.8-flash-tts 2025148 bytes
+VOICE OK extensions gemini-3.8-flash-tts 2536828 bytes
+VOICE OK homelab gemini-3.8-flash-tts 2210908 bytes
+VOICE OK gamedev gemini-3.8-flash-tts 2029948 bytes
+VOICE OK app gemini-3.8-flash-tts 1709308 bytes
+VOICE OK data gemini-3.8-flash-tts 2031388 bytes
+total 13908
+drwxr-xr-x 2 runner runner    4096 Nov 29 12:56 .
+drwxr-xr-x 4 runner runner    4096 Nov 29 12:56 ..
+-rw-r--r-- 1 runner runner 2025148 Nov 29 12:56 android_vo.wav
+-rw-r--r-- 1 runner runner 1709308 Nov 29 12:56 app_vo.wav
+-rw-r--r-- 1 runner runner 2031388 Nov 29 12:56 data_vo.wav
+-rw-r--r-- 1 runner runner 2536828 Nov 29 12:56 extensions_vo.wav
+-rw-r--r-- 1 runner runner 2029948 Nov 29 12:56 gamedev_vo.wav
+-rw-r--r-- 1 runner runner 2210908 Nov 29 12:56 homelab_vo.wav
+-rw-r--r-- 1 runner runner 1679068 Nov 29 12:56 windows_vo.wav
+zip 13494650
+UPLOADED rl4-assets.zip
