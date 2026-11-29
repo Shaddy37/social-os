@@ -1,21 +1,23 @@
 #!/usr/bin/env bash
-# Make every reel on the board playable (Nov 29 fix).
-# A reel whose main is a remote ClickUp link downloads instead of playing and has no thumbnail.
-# This copies the mp4 into dashboard/files/<made>/<id>.mp4 (faststart, plays at once), makes a thumb from frame 0.3 s
-# (the payoff frame), and points the piece at the local file. Safe to run again: it only touches remote mains.
+# Optional: copy remote reel mp4s into dashboard/files/<made>/<id>.mp4 so they stream from the board.
+# Nov 29 lesson: ClickUp main links can return a non-video page to curl. This version checks the file is a real mp4
+# (ftyp box) before copying, and never touches a piece unless both the mp4 and its thumb are valid.
+# Usage: bash studio/list-reels/tools/localize.sh [id ...]   (no ids = only reels that have no thumb)
 set -u
+IDS="$*"
 node -e '
-const b=require("./dashboard/board.json");
-const loc=b.pieces.map(p=>(p.files||{}).main||"").find(m=>/files\/.*\.mp4$/i.test(m)&&!/^https?:/i.test(m))||"files/x.mp4";
-const pre=loc.slice(0,loc.indexOf("files/"));
+const b=require("./dashboard/board.json"); const want=process.argv[1].split(" ").filter(Boolean);
 for(const p of b.pieces){ if(p.type!=="reel")continue; const m=(p.files||{}).main||"";
-  if(/^https?:\/\/[^/]*clickup/i.test(m)) console.log([p.id,p.made||"2026-11-28",m,pre].join("\t")); }' > /tmp/remote.tsv < /dev/null
-echo "remote reel mains: $(wc -l < /tmp/remote.tsv)"
-while IFS=$'\t' read -r ID MADE URL PRE; do
+  if(!/^https?:/i.test(m))continue; if(want.length? !want.includes(p.id) : !!p.thumb) continue;
+  console.log([p.id,p.made||"2026-11-28",m].join("\t")); }' "$IDS" > /tmp/remote.tsv < /dev/null
+echo "candidates: $(wc -l < /tmp/remote.tsv)"
+while IFS=$'\t' read -r ID MADE URL; do
+  rm -f /tmp/r.mp4
+  curl -fsSL -H "Authorization: ${CLICKUP_TOKEN:-}" "$URL" -o /tmp/r.mp4 < /dev/null || { echo "SKIP $ID download failed"; continue; }
+  if ! head -c 12 /tmp/r.mp4 | grep -q ftyp; then echo "SKIP $ID not an mp4 ($(stat -c%s /tmp/r.mp4) bytes, starts: $(head -c 40 /tmp/r.mp4 | tr -dc '[:print:]'))"; continue; fi
   D=dashboard/files/$MADE; mkdir -p "$D"; F="$D/$ID.mp4"
-  if ! curl -fsSL "$URL" -o /tmp/r.mp4 < /dev/null; then echo "LOCALIZE FAIL download $ID"; continue; fi
-  ffmpeg -v error -y -i /tmp/r.mp4 -c copy -movflags +faststart "$F" < /dev/null || cp /tmp/r.mp4 "$F"
+  ffmpeg -v error -y -i /tmp/r.mp4 -c copy -movflags +faststart "$F" < /dev/null || { echo "SKIP $ID remux failed"; rm -f "$F"; continue; }
   ffmpeg -v error -y -ss 0.3 -i "$F" -frames:v 1 -vf scale=540:-2 -q:v 3 "/tmp/thumb-$ID.jpg" < /dev/null
-  node dashboard/add.mjs --id "$ID" --update yes --main "${PRE}files/$MADE/$ID.mp4" --thumb "/tmp/thumb-$ID.jpg" < /dev/null
-  echo "LOCALIZED $ID -> ${PRE}files/$MADE/$ID.mp4 ($(stat -c%s "$F") bytes, thumb $([ -f /tmp/thumb-$ID.jpg ] && echo ok || echo MISSING))"
+  if [ ! -s "/tmp/thumb-$ID.jpg" ]; then echo "SKIP $ID no thumb"; rm -f "$F"; continue; fi
+  node dashboard/add.mjs --id "$ID" --update yes --main "files/$MADE/$ID.mp4" --thumb "/tmp/thumb-$ID.jpg" < /dev/null && echo "LOCALIZED $ID"
 done < /tmp/remote.tsv
