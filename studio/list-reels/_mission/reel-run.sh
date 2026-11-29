@@ -39,6 +39,7 @@ for S in $SPECS; do
   node $R/tools/board_dm.mjs "$S" "$SLOT" < /dev/null | tee -a "$LOG"
   echo "- $ID0 $KW: $TITLE ($WORLD world)" >> instagram/USED.md
 done
+bash studio/list-reels/tools/localize.sh 2>&1 | tee -a "$LOG"
 timeout 900 npm run linkcheck > /tmp/lc.log 2>&1 < /dev/null; grep -E "failing" /tmp/lc.log | head -1 | tee -a "$LOG"
 if grep -q "failing 0" /tmp/lc.log; then git add dashboard $R/specs $R/pages instagram/USED.md "$LOG"; git commit -qm "mission $M: $SPECS"; say COMMITTED; else say "LINKCHECK not clean"; git checkout -- dashboard; git add "$LOG"; git commit -qm "mission $M: log"; fi
 push

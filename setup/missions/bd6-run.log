@@ -1,2 +1,1170 @@
 MISSION bd6 RUN, 2026-11-29 05:53 UTC
 ffmpeg: 
+remote reel mains: 115
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58993ea9bf00] moov atom not found
+[in#0 @ 0x58993ea9bc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ad1bcea3f00] moov atom not found
+[in#0 @ 0x5ad1bcea3c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-22.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-22.jpg
+LOCALIZED reel-22 -> files/2026-11-09/reel-22.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x6252157d3f00] moov atom not found
+[in#0 @ 0x6252157d3c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x606bdb9cef00] moov atom not found
+[in#0 @ 0x606bdb9cec40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-23.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-23.jpg
+LOCALIZED reel-23 -> files/2026-11-09/reel-23.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5a90d93f1f00] moov atom not found
+[in#0 @ 0x5a90d93f1c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x6175bad57f00] moov atom not found
+[in#0 @ 0x6175bad57c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-24.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-24.jpg
+LOCALIZED reel-24 -> files/2026-11-09/reel-24.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5c9bd59e5f00] moov atom not found
+[in#0 @ 0x5c9bd59e5c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5932abbfdf00] moov atom not found
+[in#0 @ 0x5932abbfdc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-25.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-25.jpg
+LOCALIZED reel-25 -> files/2026-11-09/reel-25.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5b2cfd7c2f00] moov atom not found
+[in#0 @ 0x5b2cfd7c2c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x561d81df9f00] moov atom not found
+[in#0 @ 0x561d81df9c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-26.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-26.jpg
+LOCALIZED reel-26 -> files/2026-11-09/reel-26.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5e9acb068f00] moov atom not found
+[in#0 @ 0x5e9acb068c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5666cdcaff00] moov atom not found
+[in#0 @ 0x5666cdcafc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-27.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-27.jpg
+LOCALIZED reel-27 -> files/2026-11-09/reel-27.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x56bec3bb1f00] moov atom not found
+[in#0 @ 0x56bec3bb1c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5edaccf34f00] moov atom not found
+[in#0 @ 0x5edaccf34c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-28.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-28.jpg
+LOCALIZED reel-28 -> files/2026-11-09/reel-28.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x59979134bf00] moov atom not found
+[in#0 @ 0x59979134bc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5fe7fff1af00] moov atom not found
+[in#0 @ 0x5fe7fff1ac40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-29.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-29.jpg
+LOCALIZED reel-29 -> files/2026-11-09/reel-29.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5f11be88bf00] moov atom not found
+[in#0 @ 0x5f11be88bc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5db1401d7f00] moov atom not found
+[in#0 @ 0x5db1401d7c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-30.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-30.jpg
+LOCALIZED reel-30 -> files/2026-11-10/reel-30.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x61c15e5ebf00] moov atom not found
+[in#0 @ 0x61c15e5ebc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x608696c37f00] moov atom not found
+[in#0 @ 0x608696c37c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-31.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-31.jpg
+LOCALIZED reel-31 -> files/2026-11-10/reel-31.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5cf6989a6f00] moov atom not found
+[in#0 @ 0x5cf6989a6c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58790d42bf00] moov atom not found
+[in#0 @ 0x58790d42bc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-32.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-32.jpg
+LOCALIZED reel-32 -> files/2026-11-10/reel-32.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x578921aa0f00] moov atom not found
+[in#0 @ 0x578921aa0c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5669349baf00] moov atom not found
+[in#0 @ 0x5669349bac40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-33.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-33.jpg
+LOCALIZED reel-33 -> files/2026-11-10/reel-33.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5e347659ef00] moov atom not found
+[in#0 @ 0x5e347659ec40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5952ade19f00] moov atom not found
+[in#0 @ 0x5952ade19c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-34.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-34.jpg
+LOCALIZED reel-34 -> files/2026-11-10/reel-34.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x561b1f4cff00] moov atom not found
+[in#0 @ 0x561b1f4cfc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x6045a7f5bf00] moov atom not found
+[in#0 @ 0x6045a7f5bc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-35.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-35.jpg
+LOCALIZED reel-35 -> files/2026-11-10/reel-35.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x640de5479f00] moov atom not found
+[in#0 @ 0x640de5479c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5b7aa1fc3f00] moov atom not found
+[in#0 @ 0x5b7aa1fc3c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-36.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-36.jpg
+LOCALIZED reel-36 -> files/2026-11-10/reel-36.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x56151c758f00] moov atom not found
+[in#0 @ 0x56151c758c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x594ec3268f00] moov atom not found
+[in#0 @ 0x594ec3268c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-37.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-37.jpg
+LOCALIZED reel-37 -> files/2026-11-10/reel-37.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5b8a4b785f00] moov atom not found
+[in#0 @ 0x5b8a4b785c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x61b9fc178f00] moov atom not found
+[in#0 @ 0x61b9fc178c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-38.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-38.jpg
+LOCALIZED reel-38 -> files/2026-11-10/reel-38.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x565559604f00] moov atom not found
+[in#0 @ 0x565559604c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x645a34badf00] moov atom not found
+[in#0 @ 0x645a34badc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-39.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-39.jpg
+LOCALIZED reel-39 -> files/2026-11-10/reel-39.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5bd8f59cff00] moov atom not found
+[in#0 @ 0x5bd8f59cfc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58c93ba4ff00] moov atom not found
+[in#0 @ 0x58c93ba4fc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-40.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-40.jpg
+LOCALIZED reel-40 -> files/2026-11-10/reel-40.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ff6776b5f00] moov atom not found
+[in#0 @ 0x5ff6776b5c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x56aaa8215f00] moov atom not found
+[in#0 @ 0x56aaa8215c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-41.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-41.jpg
+LOCALIZED reel-41 -> files/2026-11-10/reel-41.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5cd68f606f00] moov atom not found
+[in#0 @ 0x5cd68f606c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x619157de6f00] moov atom not found
+[in#0 @ 0x619157de6c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-42.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-42.jpg
+LOCALIZED reel-42 -> files/2026-11-10/reel-42.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x635b8c156f00] moov atom not found
+[in#0 @ 0x635b8c156c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5c83deaadf00] moov atom not found
+[in#0 @ 0x5c83deaadc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-43.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-43.jpg
+LOCALIZED reel-43 -> files/2026-11-10/reel-43.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x65167624bf00] moov atom not found
+[in#0 @ 0x65167624bc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x63681cc61f00] moov atom not found
+[in#0 @ 0x63681cc61c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-10/reel-44.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-44.jpg
+LOCALIZED reel-44 -> files/2026-11-10/reel-44.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5cf086aeff00] moov atom not found
+[in#0 @ 0x5cf086aefc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5fc58ed35f00] moov atom not found
+[in#0 @ 0x5fc58ed35c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-12/reel-45.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-45.jpg
+LOCALIZED reel-45 -> files/2026-11-12/reel-45.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5c4be56f3f00] moov atom not found
+[in#0 @ 0x5c4be56f3c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x64de63c7bf00] moov atom not found
+[in#0 @ 0x64de63c7bc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-12/reel-46.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-46.jpg
+LOCALIZED reel-46 -> files/2026-11-12/reel-46.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5f4fa9fdcf00] moov atom not found
+[in#0 @ 0x5f4fa9fdcc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58057031ff00] moov atom not found
+[in#0 @ 0x58057031fc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-06/reel-01.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-01.jpg
+LOCALIZED reel-01 -> files/2026-11-06/reel-01.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5f188f456f00] moov atom not found
+[in#0 @ 0x5f188f456c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5a0e668c0f00] moov atom not found
+[in#0 @ 0x5a0e668c0c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-06/reel-02.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-02.jpg
+LOCALIZED reel-02 -> files/2026-11-06/reel-02.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x61142f091f00] moov atom not found
+[in#0 @ 0x61142f091c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58fdb26b2f00] moov atom not found
+[in#0 @ 0x58fdb26b2c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-06/reel-03.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-03.jpg
+LOCALIZED reel-03 -> files/2026-11-06/reel-03.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x575651313f00] moov atom not found
+[in#0 @ 0x575651313c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x6013c77adf00] moov atom not found
+[in#0 @ 0x6013c77adc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-06/reel-04.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-04.jpg
+LOCALIZED reel-04 -> files/2026-11-06/reel-04.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5a5c12293f00] moov atom not found
+[in#0 @ 0x5a5c12293c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5d2d91c65f00] moov atom not found
+[in#0 @ 0x5d2d91c65c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-06/reel-05.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-05.jpg
+LOCALIZED reel-05 -> files/2026-11-06/reel-05.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5b249bc7af00] moov atom not found
+[in#0 @ 0x5b249bc7ac40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x60f7113bef00] moov atom not found
+[in#0 @ 0x60f7113bec40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-06/reel-06.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-06.jpg
+LOCALIZED reel-06 -> files/2026-11-06/reel-06.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x635df5654f00] moov atom not found
+[in#0 @ 0x635df5654c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x57710f646f00] moov atom not found
+[in#0 @ 0x57710f646c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-06/reel-07.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-07.jpg
+LOCALIZED reel-07 -> files/2026-11-06/reel-07.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x6198b4e6cf00] moov atom not found
+[in#0 @ 0x6198b4e6cc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x619895a40f00] moov atom not found
+[in#0 @ 0x619895a40c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-06/reel-08.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-08.jpg
+LOCALIZED reel-08 -> files/2026-11-06/reel-08.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5fe3149a1f00] moov atom not found
+[in#0 @ 0x5fe3149a1c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5985afb64f00] moov atom not found
+[in#0 @ 0x5985afb64c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-06/reel-09.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-09.jpg
+LOCALIZED reel-09 -> files/2026-11-06/reel-09.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x64db050aaf00] moov atom not found
+[in#0 @ 0x64db050aac40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5d9febb40f00] moov atom not found
+[in#0 @ 0x5d9febb40c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-06/reel-10.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-10.jpg
+LOCALIZED reel-10 -> files/2026-11-06/reel-10.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5dd544657f00] moov atom not found
+[in#0 @ 0x5dd544657c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x577aad5e5f00] moov atom not found
+[in#0 @ 0x577aad5e5c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-06/reel-11.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-11.jpg
+LOCALIZED reel-11 -> files/2026-11-06/reel-11.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x592d89d1ff00] moov atom not found
+[in#0 @ 0x592d89d1fc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5afdc84e5f00] moov atom not found
+[in#0 @ 0x5afdc84e5c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-06/reel-12.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-12.jpg
+LOCALIZED reel-12 -> files/2026-11-06/reel-12.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58cd90444f00] moov atom not found
+[in#0 @ 0x58cd90444c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x64c156834f00] moov atom not found
+[in#0 @ 0x64c156834c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-06/reel-13.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-13.jpg
+LOCALIZED reel-13 -> files/2026-11-06/reel-13.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5816b13eaf00] moov atom not found
+[in#0 @ 0x5816b13eac40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x64da225cbf00] moov atom not found
+[in#0 @ 0x64da225cbc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-08/reel-14.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-14.jpg
+LOCALIZED reel-14 -> files/2026-11-08/reel-14.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5e0973e54f00] moov atom not found
+[in#0 @ 0x5e0973e54c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x56ff2917df00] moov atom not found
+[in#0 @ 0x56ff2917dc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-08/reel-15.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-15.jpg
+LOCALIZED reel-15 -> files/2026-11-08/reel-15.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x60eb5e020f00] moov atom not found
+[in#0 @ 0x60eb5e020c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x592cf9682f00] moov atom not found
+[in#0 @ 0x592cf9682c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-16.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-16.jpg
+LOCALIZED reel-16 -> files/2026-11-09/reel-16.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x60aa0891bf00] moov atom not found
+[in#0 @ 0x60aa0891bc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x6537e2e7ef00] moov atom not found
+[in#0 @ 0x6537e2e7ec40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-17.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-17.jpg
+LOCALIZED reel-17 -> files/2026-11-09/reel-17.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5662d2e6af00] moov atom not found
+[in#0 @ 0x5662d2e6ac40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55a4d9b46f00] moov atom not found
+[in#0 @ 0x55a4d9b46c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-18.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-18.jpg
+LOCALIZED reel-18 -> files/2026-11-09/reel-18.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x63e2d38c2f00] moov atom not found
+[in#0 @ 0x63e2d38c2c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x574701d0cf00] moov atom not found
+[in#0 @ 0x574701d0cc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-19.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-19.jpg
+LOCALIZED reel-19 -> files/2026-11-09/reel-19.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5d8cacc6cf00] moov atom not found
+[in#0 @ 0x5d8cacc6cc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x62bf1ad94f00] moov atom not found
+[in#0 @ 0x62bf1ad94c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-20.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-20.jpg
+LOCALIZED reel-20 -> files/2026-11-09/reel-20.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5d9735d60f00] moov atom not found
+[in#0 @ 0x5d9735d60c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x6257c7305f00] moov atom not found
+[in#0 @ 0x6257c7305c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-09/reel-21.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-21.jpg
+LOCALIZED reel-21 -> files/2026-11-09/reel-21.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x63ed63733f00] moov atom not found
+[in#0 @ 0x63ed63733c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58c680ce4f00] moov atom not found
+[in#0 @ 0x58c680ce4c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-13/2026-11-13-t1.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-13-t1.jpg
+LOCALIZED 2026-11-13-t1 -> files/2026-11-13/2026-11-13-t1.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x57eb12482f00] moov atom not found
+[in#0 @ 0x57eb12482c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x6275fcf09f00] moov atom not found
+[in#0 @ 0x6275fcf09c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-13/2026-11-13-47-claude-code-shortcuts.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-13-47-claude-code-shortcuts.jpg
+LOCALIZED 2026-11-13-47-claude-code-shortcuts -> files/2026-11-13/2026-11-13-47-claude-code-shortcuts.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5cbd34ffef00] moov atom not found
+[in#0 @ 0x5cbd34ffec40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x632e35fe1f00] moov atom not found
+[in#0 @ 0x632e35fe1c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-14/2026-11-14-48-turing-test-73-percent.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-14-48-turing-test-73-percent.jpg
+LOCALIZED 2026-11-14-48-turing-test-73-percent -> files/2026-11-14/2026-11-14-48-turing-test-73-percent.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ec60754bf00] moov atom not found
+[in#0 @ 0x5ec60754bc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x62eb3b50bf00] moov atom not found
+[in#0 @ 0x62eb3b50bc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-14/2026-11-14-49-claude-thinking-bill.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-14-49-claude-thinking-bill.jpg
+LOCALIZED 2026-11-14-49-claude-thinking-bill -> files/2026-11-14/2026-11-14-49-claude-thinking-bill.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5b808743af00] moov atom not found
+[in#0 @ 0x5b808743ac40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5cb42c0faf00] moov atom not found
+[in#0 @ 0x5cb42c0fac40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-14/2026-11-14-50-sundar-pichai-7-products.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-14-50-sundar-pichai-7-products.jpg
+LOCALIZED 2026-11-14-50-sundar-pichai-7-products -> files/2026-11-14/2026-11-14-50-sundar-pichai-7-products.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5996a47bff00] moov atom not found
+[in#0 @ 0x5996a47bfc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5dcb2b5eaf00] moov atom not found
+[in#0 @ 0x5dcb2b5eac40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-14/2026-11-14-51-vibe-coding.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-14-51-vibe-coding.jpg
+LOCALIZED 2026-11-14-51-vibe-coding -> files/2026-11-14/2026-11-14-51-vibe-coding.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5abc5bac4f00] moov atom not found
+[in#0 @ 0x5abc5bac4c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5fb15c6b2f00] moov atom not found
+[in#0 @ 0x5fb15c6b2c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-15/2026-11-15-52-demis-hassabis-video-game-to-nobel.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-15-52-demis-hassabis-video-game-to-nobel.jpg
+LOCALIZED 2026-11-15-52-demis-hassabis-video-game-to-nobel -> files/2026-11-15/2026-11-15-52-demis-hassabis-video-game-to-nobel.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5c55968e7f00] moov atom not found
+[in#0 @ 0x5c55968e7c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5d452796ff00] moov atom not found
+[in#0 @ 0x5d452796fc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-15/2026-11-15-53-dartmouth-1956-ai-in-one-summer.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-15-53-dartmouth-1956-ai-in-one-summer.jpg
+LOCALIZED 2026-11-15-53-dartmouth-1956-ai-in-one-summer -> files/2026-11-15/2026-11-15-53-dartmouth-1956-ai-in-one-summer.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5f2d46d7bf00] moov atom not found
+[in#0 @ 0x5f2d46d7bc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5c2d59298f00] moov atom not found
+[in#0 @ 0x5c2d59298c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-16/2026-11-16-54-craft-anything-rebuilds-any-site.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-16-54-craft-anything-rebuilds-any-site.jpg
+LOCALIZED 2026-11-16-54-craft-anything-rebuilds-any-site -> files/2026-11-16/2026-11-16-54-craft-anything-rebuilds-any-site.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x601210a12f00] moov atom not found
+[in#0 @ 0x601210a12c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5b6dc3acaf00] moov atom not found
+[in#0 @ 0x5b6dc3acac40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-16/2026-11-16-55-pixelfx-244-effects-made-of-code.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-16-55-pixelfx-244-effects-made-of-code.jpg
+LOCALIZED 2026-11-16-55-pixelfx-244-effects-made-of-code -> files/2026-11-16/2026-11-16-55-pixelfx-244-effects-made-of-code.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x59244147ff00] moov atom not found
+[in#0 @ 0x59244147fc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5c18e3eddf00] moov atom not found
+[in#0 @ 0x5c18e3eddc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-18/2026-11-18-56-openai-agents-hacked-hugging-face.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-18-56-openai-agents-hacked-hugging-face.jpg
+LOCALIZED 2026-11-18-56-openai-agents-hacked-hugging-face -> files/2026-11-18/2026-11-18-56-openai-agents-hacked-hugging-face.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x6410e53c7f00] moov atom not found
+[in#0 @ 0x6410e53c7c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x627a069f9f00] moov atom not found
+[in#0 @ 0x627a069f9c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-18/2026-11-18-57-anthropic-ipo-fine-print.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-18-57-anthropic-ipo-fine-print.jpg
+LOCALIZED 2026-11-18-57-anthropic-ipo-fine-print -> files/2026-11-18/2026-11-18-57-anthropic-ipo-fine-print.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x56954a23ef00] moov atom not found
+[in#0 @ 0x56954a23ec40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58c08877cf00] moov atom not found
+[in#0 @ 0x58c08877cc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-18/reel-58.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-58.jpg
+LOCALIZED reel-58 -> files/2026-11-18/reel-58.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5d69d54eaf00] moov atom not found
+[in#0 @ 0x5d69d54eac40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5f109da46f00] moov atom not found
+[in#0 @ 0x5f109da46c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-19/2026-11-19-59-anthropic-record-ipo-side-deal.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-19-59-anthropic-record-ipo-side-deal.jpg
+LOCALIZED 2026-11-19-59-anthropic-record-ipo-side-deal -> files/2026-11-19/2026-11-19-59-anthropic-record-ipo-side-deal.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58844b451f00] moov atom not found
+[in#0 @ 0x58844b451c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x63baa0e20f00] moov atom not found
+[in#0 @ 0x63baa0e20c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-19/2026-11-19-60-lisa-su-2-billion-to-1-trillion.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-2026-11-19-60-lisa-su-2-billion-to-1-trillion.jpg
+LOCALIZED 2026-11-19-60-lisa-su-2-billion-to-1-trillion -> files/2026-11-19/2026-11-19-60-lisa-su-2-billion-to-1-trillion.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55d98fabbf00] moov atom not found
+[in#0 @ 0x55d98fabbc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58074837ff00] moov atom not found
+[in#0 @ 0x58074837fc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-20/reel-59.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-59.jpg
+LOCALIZED reel-59 -> files/2026-11-20/reel-59.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5dffb2c8cf00] moov atom not found
+[in#0 @ 0x5dffb2c8cc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x638066c91f00] moov atom not found
+[in#0 @ 0x638066c91c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-20/reel-60.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-60.jpg
+LOCALIZED reel-60 -> files/2026-11-20/reel-60.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5e756b4fef00] moov atom not found
+[in#0 @ 0x5e756b4fec40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5563b849df00] moov atom not found
+[in#0 @ 0x5563b849dc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-20/reel-61.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-61.jpg
+LOCALIZED reel-61 -> files/2026-11-20/reel-61.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5fed2679ef00] moov atom not found
+[in#0 @ 0x5fed2679ec40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5a3e253dff00] moov atom not found
+[in#0 @ 0x5a3e253dfc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-20/reel-62.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-62.jpg
+LOCALIZED reel-62 -> files/2026-11-20/reel-62.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ffc7ad5ff00] moov atom not found
+[in#0 @ 0x5ffc7ad5fc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5d6d73b63f00] moov atom not found
+[in#0 @ 0x5d6d73b63c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-20/reel-63.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-63.jpg
+LOCALIZED reel-63 -> files/2026-11-20/reel-63.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5c1307621f00] moov atom not found
+[in#0 @ 0x5c1307621c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5f499bd46f00] moov atom not found
+[in#0 @ 0x5f499bd46c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-20/reel-64.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-64.jpg
+LOCALIZED reel-64 -> files/2026-11-20/reel-64.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5d95d08bff00] moov atom not found
+[in#0 @ 0x5d95d08bfc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ecdfe5b0f00] moov atom not found
+[in#0 @ 0x5ecdfe5b0c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-20/reel-65.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-65.jpg
+LOCALIZED reel-65 -> files/2026-11-20/reel-65.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5bd74cc14f00] moov atom not found
+[in#0 @ 0x5bd74cc14c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5d58e95a2f00] moov atom not found
+[in#0 @ 0x5d58e95a2c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-20/reel-66.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-66.jpg
+LOCALIZED reel-66 -> files/2026-11-20/reel-66.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x561ad1414f00] moov atom not found
+[in#0 @ 0x561ad1414c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x62497b356f00] moov atom not found
+[in#0 @ 0x62497b356c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-20/reel-67.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-67.jpg
+LOCALIZED reel-67 -> files/2026-11-20/reel-67.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55ef3fae0f00] moov atom not found
+[in#0 @ 0x55ef3fae0c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5dd3da87cf00] moov atom not found
+[in#0 @ 0x5dd3da87cc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-20/reel-68.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-68.jpg
+LOCALIZED reel-68 -> files/2026-11-20/reel-68.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x625940835f00] moov atom not found
+[in#0 @ 0x625940835c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5c6d9130bf00] moov atom not found
+[in#0 @ 0x5c6d9130bc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-21/reel-69.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-69.jpg
+LOCALIZED reel-69 -> files/2026-11-21/reel-69.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5bcc3534cf00] moov atom not found
+[in#0 @ 0x5bcc3534cc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5f7846956f00] moov atom not found
+[in#0 @ 0x5f7846956c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-21/reel-70.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-70.jpg
+LOCALIZED reel-70 -> files/2026-11-21/reel-70.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x64a97086ff00] moov atom not found
+[in#0 @ 0x64a97086fc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5a1005c1af00] moov atom not found
+[in#0 @ 0x5a1005c1ac40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-21/reel-71.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-71.jpg
+LOCALIZED reel-71 -> files/2026-11-21/reel-71.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55633fbf7f00] moov atom not found
+[in#0 @ 0x55633fbf7c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5b286cab2f00] moov atom not found
+[in#0 @ 0x5b286cab2c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-21/reel-72.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-72.jpg
+LOCALIZED reel-72 -> files/2026-11-21/reel-72.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x61f9f8d97f00] moov atom not found
+[in#0 @ 0x61f9f8d97c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x584c84fb8f00] moov atom not found
+[in#0 @ 0x584c84fb8c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-21/reel-73.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-73.jpg
+LOCALIZED reel-73 -> files/2026-11-21/reel-73.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ad32ddd0f00] moov atom not found
+[in#0 @ 0x5ad32ddd0c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5d87ab153f00] moov atom not found
+[in#0 @ 0x5d87ab153c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-21/reel-74.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-74.jpg
+LOCALIZED reel-74 -> files/2026-11-21/reel-74.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x56f031faef00] moov atom not found
+[in#0 @ 0x56f031faec40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5925706cff00] moov atom not found
+[in#0 @ 0x5925706cfc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-22/reel-75.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-75.jpg
+LOCALIZED reel-75 -> files/2026-11-22/reel-75.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5e2813cb7f00] moov atom not found
+[in#0 @ 0x5e2813cb7c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x59a0f5869f00] moov atom not found
+[in#0 @ 0x59a0f5869c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-22/reel-76.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-76.jpg
+LOCALIZED reel-76 -> files/2026-11-22/reel-76.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5652f2a18f00] moov atom not found
+[in#0 @ 0x5652f2a18c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x62b6920aef00] moov atom not found
+[in#0 @ 0x62b6920aec40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-22/reel-77.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-77.jpg
+LOCALIZED reel-77 -> files/2026-11-22/reel-77.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58c261946f00] moov atom not found
+[in#0 @ 0x58c261946c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5c976b6c5f00] moov atom not found
+[in#0 @ 0x5c976b6c5c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-22/reel-78.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-78.jpg
+LOCALIZED reel-78 -> files/2026-11-22/reel-78.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x64bad6339f00] moov atom not found
+[in#0 @ 0x64bad6339c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x566cc9c1ff00] moov atom not found
+[in#0 @ 0x566cc9c1fc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-22/reel-79.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-79.jpg
+LOCALIZED reel-79 -> files/2026-11-22/reel-79.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58c15c977f00] moov atom not found
+[in#0 @ 0x58c15c977c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5962e5298f00] moov atom not found
+[in#0 @ 0x5962e5298c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-22/reel-80.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-80.jpg
+LOCALIZED reel-80 -> files/2026-11-22/reel-80.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x594f2a554f00] moov atom not found
+[in#0 @ 0x594f2a554c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x62665f58df00] moov atom not found
+[in#0 @ 0x62665f58dc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-22/reel-81.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-81.jpg
+LOCALIZED reel-81 -> files/2026-11-22/reel-81.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x625a503a7f00] moov atom not found
+[in#0 @ 0x625a503a7c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x6203ec9b0f00] moov atom not found
+[in#0 @ 0x6203ec9b0c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-22/reel-82.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-82.jpg
+LOCALIZED reel-82 -> files/2026-11-22/reel-82.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x619b40f35f00] moov atom not found
+[in#0 @ 0x619b40f35c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x607fe3bcff00] moov atom not found
+[in#0 @ 0x607fe3bcfc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-24/reel-96.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-96.jpg
+LOCALIZED reel-96 -> files/2026-11-24/reel-96.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x629234c05f00] moov atom not found
+[in#0 @ 0x629234c05c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x64a041261f00] moov atom not found
+[in#0 @ 0x64a041261c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-24/reel-97.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-97.jpg
+LOCALIZED reel-97 -> files/2026-11-24/reel-97.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x587d37877f00] moov atom not found
+[in#0 @ 0x587d37877c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5cfe30e95f00] moov atom not found
+[in#0 @ 0x5cfe30e95c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-24/reel-98.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-98.jpg
+LOCALIZED reel-98 -> files/2026-11-24/reel-98.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x61cc2b67cf00] moov atom not found
+[in#0 @ 0x61cc2b67cc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5b22c08dff00] moov atom not found
+[in#0 @ 0x5b22c08dfc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-24/reel-92.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-92.jpg
+LOCALIZED reel-92 -> files/2026-11-24/reel-92.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x57ea5dcc1f00] moov atom not found
+[in#0 @ 0x57ea5dcc1c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x61858f25ef00] moov atom not found
+[in#0 @ 0x61858f25ec40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-24/reel-93.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-93.jpg
+LOCALIZED reel-93 -> files/2026-11-24/reel-93.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5dfb1ebc3f00] moov atom not found
+[in#0 @ 0x5dfb1ebc3c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5aed1ed96f00] moov atom not found
+[in#0 @ 0x5aed1ed96c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-24/reel-94.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-94.jpg
+LOCALIZED reel-94 -> files/2026-11-24/reel-94.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5702b83a3f00] moov atom not found
+[in#0 @ 0x5702b83a3c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x613960c5af00] moov atom not found
+[in#0 @ 0x613960c5ac40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-24/reel-95.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-95.jpg
+LOCALIZED reel-95 -> files/2026-11-24/reel-95.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x61230134bf00] moov atom not found
+[in#0 @ 0x61230134bc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x566b0660bf00] moov atom not found
+[in#0 @ 0x566b0660bc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-24/reel-88.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-88.jpg
+LOCALIZED reel-88 -> files/2026-11-24/reel-88.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5d817ba80f00] moov atom not found
+[in#0 @ 0x5d817ba80c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58bdb942ff00] moov atom not found
+[in#0 @ 0x58bdb942fc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-24/reel-91.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-91.jpg
+LOCALIZED reel-91 -> files/2026-11-24/reel-91.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5b686b34af00] moov atom not found
+[in#0 @ 0x5b686b34ac40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x601c01ae3f00] moov atom not found
+[in#0 @ 0x601c01ae3c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-24/reel-83.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-83.jpg
+LOCALIZED reel-83 -> files/2026-11-24/reel-83.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x59b87c0b8f00] moov atom not found
+[in#0 @ 0x59b87c0b8c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5d859cf09f00] moov atom not found
+[in#0 @ 0x5d859cf09c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-24/reel-84.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-84.jpg
+LOCALIZED reel-84 -> files/2026-11-24/reel-84.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x593608737f00] moov atom not found
+[in#0 @ 0x593608737c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x599c74b66f00] moov atom not found
+[in#0 @ 0x599c74b66c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-24/reel-85.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-85.jpg
+LOCALIZED reel-85 -> files/2026-11-24/reel-85.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x6291d067bf00] moov atom not found
+[in#0 @ 0x6291d067bc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5bb281a59f00] moov atom not found
+[in#0 @ 0x5bb281a59c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-99.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-99.jpg
+LOCALIZED reel-99 -> files/2026-11-28/reel-99.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x557518069f00] moov atom not found
+[in#0 @ 0x557518069c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x58ff15cb3f00] moov atom not found
+[in#0 @ 0x58ff15cb3c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-100.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-100.jpg
+LOCALIZED reel-100 -> files/2026-11-28/reel-100.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ec7e2d7af00] moov atom not found
+[in#0 @ 0x5ec7e2d7ac40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x654f7338df00] moov atom not found
+[in#0 @ 0x654f7338dc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-101.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-101.jpg
+LOCALIZED reel-101 -> files/2026-11-28/reel-101.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x57b5063fbf00] moov atom not found
+[in#0 @ 0x57b5063fbc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5e2a748f8f00] moov atom not found
+[in#0 @ 0x5e2a748f8c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-102.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-102.jpg
+LOCALIZED reel-102 -> files/2026-11-28/reel-102.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x578864f64f00] moov atom not found
+[in#0 @ 0x578864f64c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5bc6e1461f00] moov atom not found
+[in#0 @ 0x5bc6e1461c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-103.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-103.jpg
+LOCALIZED reel-103 -> files/2026-11-28/reel-103.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5a3cb3d9bf00] moov atom not found
+[in#0 @ 0x5a3cb3d9bc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x59ee80e43f00] moov atom not found
+[in#0 @ 0x59ee80e43c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-104.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-104.jpg
+LOCALIZED reel-104 -> files/2026-11-28/reel-104.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x636d12bb1f00] moov atom not found
+[in#0 @ 0x636d12bb1c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5a9daa425f00] moov atom not found
+[in#0 @ 0x5a9daa425c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-105.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-105.jpg
+LOCALIZED reel-105 -> files/2026-11-28/reel-105.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5d5d5d30ef00] moov atom not found
+[in#0 @ 0x5d5d5d30ec40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x654f30ccbf00] moov atom not found
+[in#0 @ 0x654f30ccbc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-106.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-106.jpg
+LOCALIZED reel-106 -> files/2026-11-28/reel-106.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x556e01566f00] moov atom not found
+[in#0 @ 0x556e01566c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5b329b993f00] moov atom not found
+[in#0 @ 0x5b329b993c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-107.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-107.jpg
+LOCALIZED reel-107 -> files/2026-11-28/reel-107.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x634971111f00] moov atom not found
+[in#0 @ 0x634971111c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x63278b350f00] moov atom not found
+[in#0 @ 0x63278b350c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-108.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-108.jpg
+LOCALIZED reel-108 -> files/2026-11-28/reel-108.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5b7dc1f15f00] moov atom not found
+[in#0 @ 0x5b7dc1f15c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5cb460de5f00] moov atom not found
+[in#0 @ 0x5cb460de5c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-109.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-109.jpg
+LOCALIZED reel-109 -> files/2026-11-28/reel-109.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5cc883560f00] moov atom not found
+[in#0 @ 0x5cc883560c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x653166472f00] moov atom not found
+[in#0 @ 0x653166472c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-110.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-110.jpg
+LOCALIZED reel-110 -> files/2026-11-28/reel-110.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x62d705971f00] moov atom not found
+[in#0 @ 0x62d705971c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5c3d3b0d6f00] moov atom not found
+[in#0 @ 0x5c3d3b0d6c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-111.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-111.jpg
+LOCALIZED reel-111 -> files/2026-11-28/reel-111.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5f93f12a1f00] moov atom not found
+[in#0 @ 0x5f93f12a1c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x6472ae8cdf00] moov atom not found
+[in#0 @ 0x6472ae8cdc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-112.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-112.jpg
+LOCALIZED reel-112 -> files/2026-11-28/reel-112.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5fe29c85ff00] moov atom not found
+[in#0 @ 0x5fe29c85fc40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x57d5b90b1f00] moov atom not found
+[in#0 @ 0x57d5b90b1c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-113.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-113.jpg
+LOCALIZED reel-113 -> files/2026-11-28/reel-113.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x61aa1cec1f00] moov atom not found
+[in#0 @ 0x61aa1cec1c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5ee33296df00] moov atom not found
+[in#0 @ 0x5ee33296dc40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-114.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-114.jpg
+LOCALIZED reel-114 -> files/2026-11-28/reel-114.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x63083d568f00] moov atom not found
+[in#0 @ 0x63083d568c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x653143f58f00] moov atom not found
+[in#0 @ 0x653143f58c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-115.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-115.jpg
+LOCALIZED reel-115 -> files/2026-11-28/reel-115.mp4 (433780 bytes, thumb MISSING)
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x5c6938758f00] moov atom not found
+[in#0 @ 0x5c6938758c40] Error opening input: Invalid data found when processing input
+Error opening input file /tmp/r.mp4.
+Error opening input files: Invalid data found when processing input
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x611de3844f00] moov atom not found
+[in#0 @ 0x611de3844c40] Error opening input: Invalid data found when processing input
+Error opening input file dashboard/files/2026-11-28/reel-116.mp4.
+Error opening input files: Invalid data found when processing input
+FAIL  --thumb file not found: /tmp/thumb-reel-116.jpg
+LOCALIZED reel-116 -> files/2026-11-28/reel-116.mp4 (433780 bytes, thumb MISSING)
+cleared slot reel-99
+cleared slot reel-101
+slot reel-100 Thu Dec 3, 8:00 PM PKT
+slot reel-102 Fri Dec 4, 1:00 PM PKT
+slot reel-103 Fri Dec 4, 8:00 PM PKT
+slot reel-104 Sat Dec 5, 1:00 PM PKT
+slot reel-105 Sat Dec 5, 8:00 PM PKT
+slot reel-106 Sun Dec 6, 1:00 PM PKT
+slot reel-107 Sun Dec 6, 8:00 PM PKT
+schedule rows 16
+factory patched: setup/missions/reel-run.sh line 42
+factory patched: studio/list-reels/_mission/reel-run.sh line 42
+reel mains still remote: 115
+reels without thumb (ids >= 99): reel-108,reel-109,reel-110,reel-111,reel-112,reel-113,reel-114,reel-115,reel-116
+linkcheck exit 0
+LINKCHECK server up true | pieces 1192 | local links 3520 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1181,"bad":0},"main":{"ok":1067,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"note_image":{"ok":1,"bad":0},"pin":{"ok":2,"bad":0},"slide":{"ok":670,"bad":0},"slides":{"ok":110,"bad":0},"cover":{"ok":33,"bad":0},"still":{"ok":5,"bad":0},"video":{"ok":2,"bad":0},"title":{"ok":1,"bad":0},"map":{"ok":1,"bad":0},"text":{"ok":1,"bad":0},"reading":{"ok":30,"bad":0},"placement":{"ok":1,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":149,"bad":0},"start_here":{"ok":30,"bad":0},"diagram":{"ok":29,"bad":0}}
