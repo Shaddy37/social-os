@@ -12356,9 +12356,11 @@
     "main": "files/2026-11-30/fbg-meme-leaderboard-week.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-11-29T10:59"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -12377,7 +12379,13 @@
    },
    "alt": "Two-panel pencil meme. Top: AI leaderboard on Monday, the Claude-head man on top of the podium with a trophy. Bottom: AI leaderboard on Friday, the OpenAI-head man shoving him off and the Gemini-head man climbing up with a ladder.",
    "thumb": "assets/thumbs/fbg-2026-11-30-meme-leaderboard-week.png",
-   "due": "2027-01-10"
+   "due": "2026-11-29",
+   "skipped": {},
+   "moved": {
+    "from": "2027-01-10",
+    "at": "2026-11-29T10:59"
+   },
+   "planned": "2026-11-29T10:59"
   },
   {
    "id": "fbg-2026-12-01-meme-simplified-database",
@@ -49988,9 +49996,11 @@
     "src_texts": "threads/THREADS-posts-2026-11-29.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-11-29T10:44"
+   },
    "copy": {
     "threads": [
      {
@@ -50002,7 +50012,8 @@
    "alt": "Screenshot of the haydenschmitty/floorplan README on GitHub",
    "thumb": "assets/thumbs/2026-11-29-threads-oss-floorplan.png",
    "format": "threads",
-   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Reads codebase, draws interactive map: README\n• Stripe and SendGrid in the map: README\n• Node 18+, zero-dependencies badge: README\n• 6,875 stars, created 2026-10-27 (GitHub)"
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Reads codebase, draws interactive map: README\n• Stripe and SendGrid in the map: README\n• Node 18+, zero-dependencies badge: README\n• 6,875 stars, created 2026-10-27 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-11-29-threads-oss-tiny-voca",
