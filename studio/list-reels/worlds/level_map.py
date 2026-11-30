@@ -5,7 +5,7 @@ import ctakw
 segs,SEG=load(NAME); L=SPEC_ROWS; AG=flat(L); N=len(AG); TOTAL=sum(a[4] for a in AG)
 IT=item_times(SEG,L); DUR=round(segs[-1]['t1']+1.2,2)
 T_HOOK_END=SEG['r0i0']['t0']-0.35; T_CTA=SEG['cta']['t0']-0.1; T_KW=SEG['cta3']['t0']-0.1
-LV=['Start from zero','Build your own LLM','Build agents','RAG and fine-tuning','Ship real apps']
+LV=[l for l,_ in SPEC_ROWS] or ['Start from zero','Build your own LLM','Build agents','RAG and fine-tuning','Ship real apps']
 XS=[170,355,540,725,910]; WY=[0,-46,18,-34,8]; ROWH=560
 def npos(j):
     r,i=divmod(j,5); i2=i if r%2==0 else 4-i

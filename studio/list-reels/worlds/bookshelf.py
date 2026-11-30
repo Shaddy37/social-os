@@ -106,12 +106,12 @@ def tally(ctx,t):
     for j in range(N):
         x=x0+j*28; got=j<=k
         rr(ctx,x,y+(0 if got else 8),20,56 if got else 48,5); fill(ctx,(V if bcol(j)=='#F3ECFB' else bcol(j)) if got else '#E9E2F3')
-    text(ctx,f'{k+1} / 30 on your shelf',('Bold',30),W/2,1478,MUTED,1,'ct')
+    text(ctx,f'{k+1} / {N} '+TX('shelf_word','on your shelf'),('Bold',30),W/2,1478,MUTED,1,'ct')
 def top(ctx,t):
     if t<T_HOOK_END:
         text(ctx,TX('hook1','30 FREE GITHUB REPOS'),('Black',74),W/2,140,INK,1,'ct')
         text(ctx,TX('hook2','BETTER THAN COLLEGE'),('Black',74),W/2,224,V,1,'ct')
-        n=int(TOTAL*(0.72+0.28*ease(clamp(t/1.6)))); st=f'{n:,}'; f=('ExtraBold',50); rest='GitHub stars · $0 tuition'
+        n=int(TOTAL*(0.72+0.28*ease(clamp(t/1.6)))); st=f'{n:,}'; f=('ExtraBold',50); rest=TX('stars_label','GitHub stars · $0 tuition')
         tot=tw(st,f)+16+tw(rest,('SemiBold',32))+46; x0=W/2-tot/2
         star(ctx,x0+18,352,20,G(x0,0,x0+40,0)); text(ctx,st,f,x0+46,324,V); text(ctx,rest,('SemiBold',32),x0+62+tw(st,f),336,MUTED)
         return

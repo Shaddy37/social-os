@@ -31,3 +31,6 @@ italics, no emoji cards. Add a row to the table above.
 - reel-108 LEARN level_map · reel-109 COLLEGE bookshelf · reel-110 DESIGN app_upgrade
 - reel-111 PYTHON snake · reel-112 TERMINAL keyboard · reel-113 STACK card_binder
 - reel-114 SHIP rocket · reel-115 SECURE vault · reel-116 BRAIN pinboard
+- reel-117 WINDOWS keyboard · reel-118 ANDROID snake · reel-119 EXTENSIONS card_binder · reel-120 HOMELAB bookshelf
+- reel-121 GAMEDEV level_map · reel-122 APP rocket · reel-123 DATA pinboard · reel-124 VIDEO vault
+- reel-125 CLAUDE keyboard · reel-126 CONNECT card_binder

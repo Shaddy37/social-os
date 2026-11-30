@@ -21,3 +21,15 @@ PLUGINS (reel-99) and STARS (reel-101) are already posted, so they have no slot.
 | Sat Dec 5, 8:00 PM PKT | reel-105 | CREATOR | 105 20 best free AI tools for creators, sorted by what you make |
 | Sun Dec 6, 1:00 PM PKT | reel-106 | SAAS | 106 8 free tools that replace your startup's SaaS bill |
 | Sun Dec 6, 8:00 PM PKT | reel-107 | MAC | 107 8 free Mac apps that should come built in |
+
+## Dec 7 to Dec 11 (added Nov 30)
+- Mon Dec 7, 1:00 PM PKT: reel-117 WINDOWS (20 free apps that fix Windows 11)
+- Mon Dec 7, 8:00 PM PKT: reel-118 ANDROID (25 free Android apps Google won't show you)
+- Tue Dec 8, 1:00 PM PKT: reel-119 EXTENSIONS (25 free browser extensions that feel illegal to know)
+- Tue Dec 8, 8:00 PM PKT: reel-120 HOMELAB (30 free apps to replace your cloud subscriptions)
+- Wed Dec 9, 1:00 PM PKT: reel-121 GAMEDEV (25 free tools to make your first game)
+- Wed Dec 9, 8:00 PM PKT: reel-122 APP (20 free repos to build a mobile app this month)
+- Thu Dec 10, 1:00 PM PKT: reel-123 DATA (25 free tools to build dashboards like a data team)
+- Thu Dec 10, 8:00 PM PKT: reel-124 VIDEO (20 free repos to make videos with Claude Code)
+- Fri Dec 11, 1:00 PM PKT: reel-125 CLAUDE (20 free add-ons that make Claude Code 10x better)
+- Fri Dec 11, 8:00 PM PKT: reel-126 CONNECT (25 free MCP servers that plug Claude Code into your apps)

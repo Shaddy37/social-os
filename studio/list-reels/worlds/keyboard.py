@@ -7,11 +7,11 @@ IT=item_times(SEG,L); DUR=round(segs[-1]['t1']+1.2,2)
 T_HOOK_END=SEG['r0i0']['t0']-0.45; T_CTA=SEG['cta']['t0']-0.1; T_KW=SEG['cta3']['t0']-0.1
 ROWS=[l for l,_ in L]; NR=len(L)
 CMD0={'Oh My Zsh':'sh -c "$(curl -fsSL https://install.ohmyz.sh)"','fzf':'brew install fzf','Starship':'brew install starship','zoxide':'brew install zoxide','Atuin':'brew install atuin',
-CMD=EXTRA('cmd',CMD0)
-def CMDF(n): return CMD.get(n, 'brew install '+n.lower().replace(' ','-'))
 'ripgrep':'brew install ripgrep','bat':'brew install bat','fd':'brew install fd','jq':'brew install jq','eza':'brew install eza',
 'lazygit':'brew install lazygit','lazydocker':'brew install lazydocker','GitHub CLI':'brew install gh','Yazi':'brew install yazi','delta':'brew install git-delta',
 'Neovim':'brew install neovim','Ghostty':'brew install --cask ghostty','tmux':'brew install tmux','Zellij':'brew install zellij','btop':'brew install btop'}
+CMD=EXTRA('cmd',CMD0)
+def CMDF(n): return CMD.get(n, 'brew install '+n.lower().replace(' ','-'))
 KS=166; KG=18; KX0=(W-(5*KS+4*KG))/2; KY0=880; STAG=[0,26,52,26]
 def kpos(j):
     r,i=divmod(j,5); return KX0+i*(KS+KG)+STAG[r]-26, KY0+r*(KS+KG)
@@ -57,23 +57,23 @@ def term(ctx,t):
     x,y,w,h=60,330,960,470
     draw_shadow(ctx,x,y,w,h,30,36,0.18); rr(ctx,x,y,w,h,30); fill(ctx,'#17121F')
     for i,c in enumerate(['#FF5F57','#FEBC2E','#28C840']): circle(ctx,x+40+i*30,y+34,9); fill(ctx,c)
-    text(ctx,'~ zsh',('MonoB',24),x+w/2,y+34,'#8E84A3',1,'cm')
+    text(ctx,TX('kb_title','~ zsh'),('MonoB',24),x+w/2,y+34,'#8E84A3',1,'cm')
     f=('MonoB',34); lh=56; ty=y+92
     def prompt(yy,cmd,p=1.0,cursor=True):
-        text(ctx,'$',f,x+40,yy,'#C084FC'); c=cmd[:int(len(cmd)*p+0.001)]
+        text(ctx,TX('kb_ps','$'),f,x+40,yy,'#C084FC'); c=cmd[:int(len(cmd)*p+0.001)]
         ff=f
         while tw(cmd,ff)>w-130 and ff[1]>20: ff=(ff[0],ff[1]-1)
         text(ctx,c,ff,x+84,yy+(f[1]-ff[1])/2,'#FFFFFF')
         if cursor and int(t*3)%2==0: rr(ctx,x+86+tw(c,ff),yy+2,18,ff[1]+4,3); fill(ctx,'#FFFFFF',0.8)
     if t<T_HOOK_END:
-        prompt(ty,'brew install --all-the-good-stuff',1.0)
-        text(ctx,f'20 tools  ·  {TOTAL:,} stars',f,x+40,ty+lh,'#F9A8D4')
+        prompt(ty,TX('kb_hook','brew install --all-the-good-stuff'),1.0)
+        text(ctx,f'{N} tools  ·  {TOTAL:,} stars',f,x+40,ty+lh,'#F9A8D4')
         text(ctx,'ready.',f,x+40,ty+2*lh,'#86EFAC'); return
     if t>=T_CTA:
         u=t-T_CTA; t2=SEG['cta2']['t0']-T_CTA
-        if u<t2: prompt(ty,'brew install everything',1.0); text(ctx,'nope. too much.',f,x+40,ty+lh,'#FCA5A5')
+        if u<t2: prompt(ty,TX('kb_all','brew install everything'),1.0); text(ctx,'nope. too much.',f,x+40,ty+lh,'#FCA5A5')
         else:
-            prompt(ty,'brew install fzf starship zoxide atuin',clamp((u-t2)/0.8))
+            prompt(ty,TX('kb_one','brew install fzf starship zoxide atuin'),clamp((u-t2)/0.8))
             if u>t2+0.9: text(ctx,'one row. done.',f,x+40,ty+lh,'#86EFAC')
         return
     k=cur(IT,t)

@@ -683,3 +683,15 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 - reel-115 SECURE: 20 free tools that make you very hard to hack (Vault Door world)
 - reel-116 BRAIN: 25 free apps to build a second brain (Pinboard world)
 - Worlds used so far: Level Map, Bookshelf, App Upgrade, Snake Game, Keyboard, Card Binder, Rocket Launch, Vault Door, Pinboard.
+
+## List reels Nov 29
+- reel-117 WINDOWS: 20 free apps that fix Windows 11 (world keyboard)
+- reel-118 ANDROID: 25 free Android apps Google won't show you (world snake)
+- reel-119 EXTENSIONS: 25 free browser extensions that feel illegal to know (world card_binder)
+- reel-120 HOMELAB: 30 free apps to replace your cloud subscriptions (world bookshelf)
+- reel-121 GAMEDEV: 25 free tools to make your first game (world level_map)
+- reel-122 APP: 20 free repos to build a mobile app this month (world rocket)
+- reel-123 DATA: 25 free tools to build dashboards like a data team (world pinboard)
+- reel-124 VIDEO: 20 free repos to make videos with Claude Code (world vault)
+- reel-125 CLAUDE: 20 free add-ons that make Claude Code 10x better (world keyboard)
+- reel-126 CONNECT: 25 free MCP servers that plug Claude Code into your apps (world card_binder)
