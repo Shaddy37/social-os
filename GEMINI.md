@@ -1,3 +1,7 @@
+## LinkedIn graphics routing (Dec 1, 2026: read this before any LinkedIn visual)
+
+For any LinkedIn graphic, read `linkedin/VISUALS.md` first. It overrides law 22, `npm run design`, `npm run variants` and `references/templates/` for LinkedIn. Build a bespoke page per post like `linkedin/posts/2026-11-26-claude-plugin-store/_build/`. Never refill the pyramid, iceberg, tree, hub, versus or rulesfile templates by default. White `#FFFFFF` only (never dark unless Shadab types "dark"), upright Inter, real logos, real headshot byline, 20 to 40 packed items, no layout from the last 7 posts.
+
 ## Substack request routing
 
 For Substack or newsletter requests, start at `substack/README.md` and `.agent/workflows/substack.md`. This channel route takes precedence over the LinkedIn-only numbered defaults below, including `npm run today`, caption geometry and graphic variants. Load shared identity/proof and Substack voice/research/visual/learning modules. Run `npm run substack -- status`. Do not invent personal experience or publication. Other channel workflows remain unchanged.
@@ -8,8 +12,8 @@ Read `AGENTS.md` now. It is the full instruction set for this repo (`Shaddy37/so
 
 1. First command of every session: `/update`, then `npm run today` (for LinkedIn) or the requested lane's start command. Run `npm run os:verify` after any non-LinkedIn system edit.
 2. Never invent a number or a story. Numbers go in facts.json with a source first. Story comes from Shadab's answers.
-3. References first: `npm run design` lists approved templates and references that fit. Worlds only when Shadab says (law 22). Never a BLOCKED one.
-4. Copy the shape of `examples/_gold/<world>.json` before filling a world file. Change words, never structure.
+3. LinkedIn graphics: `linkedin/VISUALS.md` (bespoke build, white, packed, new layout every post). Templates and worlds only when Shadab names one. Never a BLOCKED one.
+4. Copy the craft level of the gold in `linkedin/posts/` (and `examples/_gold/<world>.json` when he asks for a world). Never reuse a layout from the last 7 posts.
 5. Never edit `worlds/`, `scripts/` or `brand/rules.json` unless Shadab says "edit the system".
 6. `npm run check` is the LinkedIn judge. Apply its FIX lines exactly until it says READY.
 7. A graphic never explains itself: no "stars read", dates, "GitHub API", "mock", "session" or "README" on it. The footer is proof in Shadab's voice or a credit.
