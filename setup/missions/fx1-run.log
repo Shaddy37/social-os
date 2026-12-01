@@ -1,0 +1,43 @@
+MISSION fx1 RUN, 2026-12-01 15:58 UTC
+pack 1 ok 85057353
+pack 2 ok 65981335
+pack 3 ok 60456663
+UPDATE FAIL reel-100: FAIL  --thumb file not found: /tmp/thumb-reel-100.jpg
+UPDATE FAIL reel-102: FAIL  --thumb file not found: /tmp/thumb-reel-102.jpg
+UPDATE FAIL reel-103: FAIL  --thumb file not found: /tmp/thumb-reel-103.jpg
+UPDATE FAIL reel-104: FAIL  --thumb file not found: /tmp/thumb-reel-104.jpg
+UPDATE FAIL reel-105: FAIL  --thumb file not found: /tmp/thumb-reel-105.jpg
+UPDATE FAIL reel-106: FAIL  --thumb file not found: /tmp/thumb-reel-106.jpg
+UPDATE FAIL reel-107: FAIL  --thumb file not found: /tmp/thumb-reel-107.jpg
+UPDATE FAIL reel-108: FAIL  --thumb file not found: /tmp/thumb-reel-108.jpg
+UPDATE FAIL reel-109: FAIL  --thumb file not found: /tmp/thumb-reel-109.jpg
+UPDATE FAIL reel-110: FAIL  --thumb file not found: /tmp/thumb-reel-110.jpg
+UPDATE FAIL reel-111: FAIL  --thumb file not found: /tmp/thumb-reel-111.jpg
+UPDATE FAIL reel-112: FAIL  --thumb file not found: /tmp/thumb-reel-112.jpg
+UPDATE FAIL reel-113: FAIL  --thumb file not found: /tmp/thumb-reel-113.jpg
+UPDATE FAIL reel-114: FAIL  --thumb file not found: /tmp/thumb-reel-114.jpg
+UPDATE FAIL reel-115: FAIL  --thumb file not found: /tmp/thumb-reel-115.jpg
+UPDATE FAIL reel-116: FAIL  --thumb file not found: /tmp/thumb-reel-116.jpg
+UPDATE FAIL reel-117: FAIL  --thumb file not found: /tmp/thumb-reel-117.jpg
+UPDATE FAIL reel-118: FAIL  --thumb file not found: /tmp/thumb-reel-118.jpg
+UPDATE FAIL reel-119: FAIL  --thumb file not found: /tmp/thumb-reel-119.jpg
+UPDATE FAIL reel-120: FAIL  --thumb file not found: /tmp/thumb-reel-120.jpg
+UPDATE FAIL reel-121: FAIL  --thumb file not found: /tmp/thumb-reel-121.jpg
+UPDATE FAIL reel-122: FAIL  --thumb file not found: /tmp/thumb-reel-122.jpg
+UPDATE FAIL reel-123: FAIL  --thumb file not found: /tmp/thumb-reel-123.jpg
+UPDATE FAIL reel-124: FAIL  --thumb file not found: /tmp/thumb-reel-124.jpg
+UPDATE FAIL reel-125: FAIL  --thumb file not found: /tmp/thumb-reel-125.jpg
+UPDATE FAIL reel-126: FAIL  --thumb file not found: /tmp/thumb-reel-126.jpg
+UPDATE FAIL reel-127: FAIL  --thumb file not found: /tmp/thumb-reel-127.jpg
+UPDATE FAIL reel-128: FAIL  --thumb file not found: /tmp/thumb-reel-128.jpg
+UPDATE FAIL reel-129: FAIL  --thumb file not found: /tmp/thumb-reel-129.jpg
+UPDATE FAIL reel-130: FAIL  --thumb file not found: /tmp/thumb-reel-130.jpg
+UPDATE FAIL reel-131: FAIL  --thumb file not found: /tmp/thumb-reel-131.jpg
+UPDATE FAIL reel-132: FAIL  --thumb file not found: /tmp/thumb-reel-132.jpg
+UPDATE FAIL reel-133: FAIL  --thumb file not found: /tmp/thumb-reel-133.jpg
+UPDATE FAIL reel-134: FAIL  --thumb file not found: /tmp/thumb-reel-134.jpg
+UPDATE FAIL reel-135: FAIL  --thumb file not found: /tmp/thumb-reel-135.jpg
+LOCALIZED 0, problems 35
+reels still on remote links: 134 reel-22,reel-23,reel-24,reel-25,reel-26,reel-27,reel-28,reel-29,reel-30,reel-31,reel-32,reel-33,reel-34,reel-35,reel-36,reel-37,reel-38,reel-39,reel-40,reel-41,reel-42,reel-43,reel-44,reel-45,reel-46,reel-01,reel-02,reel-03,reel-04,reel-05,reel-06,reel-07,reel-08,reel-09,reel-10,reel-11,reel-12,reel-13,reel-14,reel-15,reel-16,reel-17,reel-18,reel-19,reel-20,reel-21,2026-11-13-t1,2026-11-13-47-claude-code-shortcuts,2026-11-14-48-turing-test-73-percent,2026-11-14-49-claude-thinking-bill,2026-11-14-50-sundar-pichai-7-products,2026-11-14-51-vibe-coding,2026-11-15-52-demis-hassabis-video-game-to-nobel,2026-11-15-53-dartmouth-1956-ai-in-one-summer,2026-11-16-54-craft-anything-rebuilds-any-site,2026-11-16-55-pixelfx-244-effects-made-of-code,2026-11-18-56-openai-agents-hacked-hugging-face,2026-11-18-57-anthropic-ipo-fine-print,reel-58,2026-11-19-59-anthropic-record-ipo-side-deal,2026-11-19-60-lisa-su-2-billion-to-1-trillion,reel-59,reel-60,reel-61,reel-62,reel-63,reel-64,reel-65,reel-66,reel-67,reel-68,reel-69,reel-70,reel-71,reel-72,reel-73,reel-74,reel-75,reel-76,reel-77,reel-78,reel-79,reel-80,reel-81,reel-82,reel-96,reel-97,reel-98,reel-92,reel-93,reel-94,reel-95,reel-88,reel-91,reel-83,reel-84,reel-85,reel-99,reel-100,reel-101,reel-102,reel-103,reel-104,reel-105,reel-106,reel-107,reel-108,reel-109,reel-110,reel-111,reel-112,reel-113,reel-114,reel-115,reel-116,reel-117,reel-118,reel-119,reel-120,reel-121,reel-122,reel-123,reel-124,reel-125,reel-126,reel-127,reel-128,reel-129,reel-130,reel-131,reel-132,reel-133,reel-134,reel-135
+linkcheck exit 0
+LINKCHECK server up true | pieces 1212 | local links 3552 | failing 0 | repo source refs (shown as text, not links) 119

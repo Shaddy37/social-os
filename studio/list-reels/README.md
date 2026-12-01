@@ -63,3 +63,5 @@ Paste this prompt into Antigravity for a NEW reel:
 Puck leaves a pause after every name (the body uses `<short pause>` tags). `cut` picks exactly one pause per name with a
 small optimizer that checks each piece's length against its words, then rebuilds the voice with tight even gaps
 (0.12 s between names, 0.42 s between rows). If it prints CHECK, look at a still: the caption word must match the card.
+
+Dec 1 rule: every reel main is a local file in dashboard/files/<made>/<id>.mp4. Never point a card at a ClickUp attachment link (it downloads a login page).
