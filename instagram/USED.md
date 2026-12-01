@@ -702,3 +702,9 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 - reel-129 COMPUTER: 20 free repos that let AI use your computer (world rocket)
 - reel-130 VOICE: 20 free repos to build your own voice AI (world keyboard)
 - reel-131 IMAGE: 25 free tools to make AI images on your own PC (world level_map)
+
+## List reels Dec 1, batch 2
+- reel-132 VIBE: 25 free repos to vibe code a real app (world card_binder)
+- reel-133 SANDBOX: 20 free sandboxes so your AI agent can't wreck your PC (world vault)
+- reel-134 DOCS: 25 free repos that turn any PDF into AI-ready text (world snake)
+- reel-135 RESEARCH: 20 free repos to build your own Perplexity (world rocket)

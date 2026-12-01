@@ -40,3 +40,9 @@ PLUGINS (reel-99) and STARS (reel-101) are already posted, so they have no slot.
 - Sun Dec 13, 1:00 PM PKT: reel-129 COMPUTER (20 free repos that let AI use your computer)
 - Sun Dec 13, 8:00 PM PKT: reel-130 VOICE (20 free repos to build your own voice AI)
 - Mon Dec 14, 1:00 PM PKT: reel-131 IMAGE (25 free tools to make AI images on your own PC)
+
+## Dec 14 to Dec 16 (added Dec 1, batch 2)
+- Mon Dec 14, 8:00 PM PKT: reel-132 VIBE (25 free repos to vibe code a real app)
+- Tue Dec 15, 1:00 PM PKT: reel-133 SANDBOX (20 free sandboxes so your AI agent can't wreck your PC)
+- Tue Dec 15, 8:00 PM PKT: reel-134 DOCS (25 free repos that turn any PDF into AI-ready text)
+- Wed Dec 16, 1:00 PM PKT: reel-135 RESEARCH (20 free repos to build your own Perplexity)

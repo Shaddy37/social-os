@@ -35,3 +35,4 @@ italics, no emoji cards. Add a row to the table above.
 - reel-121 GAMEDEV level_map · reel-122 APP rocket · reel-123 DATA pinboard · reel-124 VIDEO vault
 - reel-125 CLAUDE keyboard · reel-126 CONNECT card_binder
 - reel-127 PROMPTS vault · reel-128 MEMORY pinboard · reel-129 COMPUTER rocket · reel-130 VOICE keyboard · reel-131 IMAGE level_map
+- reel-132 VIBE card_binder · reel-133 SANDBOX vault · reel-134 DOCS snake · reel-135 RESEARCH rocket
