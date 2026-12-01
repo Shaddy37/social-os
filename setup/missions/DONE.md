@@ -237,3 +237,4 @@ rv90 · 2026-11-28 · reel-101 9 fastest growing repos on the board, due Nov 28 
 rv91 · 2026-11-28 · reel-102 reel-103 reel-104 on the board (coding agents + free apps v2 due Nov 30, local AI v2 due Dec 1)
 rv94 · 2026-11-28 · reel-105 reel-106 reel-107 on the board (creators Dec 1, SaaS bill + Mac apps Dec 2)
 180 · 2026-12-01 · LinkedIn Dec 2: 99 video styles for Claude Code (Lemo-Opuscar GIF + still) + 5 hooks + DM + repurposes; LinkedIn visual gate npm run li:check
+180 · 2026-12-01 · LinkedIn Dec 2: 99 video styles for Claude Code (Lemo-Opuscar GIF + still) + 5 hooks + DM + repurposes; LinkedIn visual gate npm run li:check
