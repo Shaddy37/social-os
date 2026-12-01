@@ -33,3 +33,10 @@ PLUGINS (reel-99) and STARS (reel-101) are already posted, so they have no slot.
 - Thu Dec 10, 8:00 PM PKT: reel-124 VIDEO (20 free repos to make videos with Claude Code)
 - Fri Dec 11, 1:00 PM PKT: reel-125 CLAUDE (20 free add-ons that make Claude Code 10x better)
 - Fri Dec 11, 8:00 PM PKT: reel-126 CONNECT (25 free MCP servers that plug Claude Code into your apps)
+
+## Dec 12 to Dec 14 (added Dec 1)
+- Sat Dec 12, 1:00 PM PKT: reel-127 PROMPTS (20 free repos with the secret prompts behind AI)
+- Sat Dec 12, 8:00 PM PKT: reel-128 MEMORY (25 free repos that give your AI agent a memory)
+- Sun Dec 13, 1:00 PM PKT: reel-129 COMPUTER (20 free repos that let AI use your computer)
+- Sun Dec 13, 8:00 PM PKT: reel-130 VOICE (20 free repos to build your own voice AI)
+- Mon Dec 14, 1:00 PM PKT: reel-131 IMAGE (25 free tools to make AI images on your own PC)

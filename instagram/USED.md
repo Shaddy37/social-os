@@ -695,3 +695,10 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 - reel-124 VIDEO: 20 free repos to make videos with Claude Code (world vault)
 - reel-125 CLAUDE: 20 free add-ons that make Claude Code 10x better (world keyboard)
 - reel-126 CONNECT: 25 free MCP servers that plug Claude Code into your apps (world card_binder)
+
+## List reels Dec 1
+- reel-127 PROMPTS: 20 free repos with the secret prompts behind AI (world vault)
+- reel-128 MEMORY: 25 free repos that give your AI agent a memory (world pinboard)
+- reel-129 COMPUTER: 20 free repos that let AI use your computer (world rocket)
+- reel-130 VOICE: 20 free repos to build your own voice AI (world keyboard)
+- reel-131 IMAGE: 25 free tools to make AI images on your own PC (world level_map)
