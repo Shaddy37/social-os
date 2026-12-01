@@ -1,1 +1,17 @@
 MISSION rl6 RUN, 2026-12-01 13:31 UTC
+avatars ok=101 bad=0
+VOICE OK prompts gemini-3.8-flash-tts 1827868 bytes
+VOICE OK memory gemini-3.8-flash-tts 1807708 bytes
+VOICE OK computer gemini-3.8-flash-tts 1477948 bytes
+VOICE OK voice gemini-3.8-flash-tts 1890268 bytes
+VOICE OK image gemini-3.8-flash-tts 2305468 bytes
+total 9108
+drwxr-xr-x 2 runner runner    4096 Dec  1 13:34 .
+drwxr-xr-x 4 runner runner    4096 Dec  1 13:34 ..
+-rw-r--r-- 1 runner runner 1477948 Dec  1 13:34 computer_vo.wav
+-rw-r--r-- 1 runner runner 2305468 Dec  1 13:34 image_vo.wav
+-rw-r--r-- 1 runner runner 1807708 Dec  1 13:34 memory_vo.wav
+-rw-r--r-- 1 runner runner 1827868 Dec  1 13:34 prompts_vo.wav
+-rw-r--r-- 1 runner runner 1890268 Dec  1 13:34 voice_vo.wav
+zip 8829712
+UPLOADED rl6-assets.zip
