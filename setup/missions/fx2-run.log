@@ -1,0 +1,10 @@
+MISSION fx2 RUN, 2026-12-01 16:06 UTC
+POINTED 35 local, problems 0
+reel-102 main = files/2026-11-28/reel-102.mp4
+reel-105 main = files/2026-11-28/reel-105.mp4
+reel-116 main = files/2026-11-28/reel-116.mp4
+reel-135 main = files/2026-12-01/reel-135.mp4
+--- audit of remaining remote reel links (one real download test per host)
+t9018822343.p.clickup-attachments.com | 99 reels | sample reel-22 | NOT_MP4 (<!DOCTYPE html><html dir="ltr")
+linkcheck exit 0
+LINKCHECK server up true | pieces 1212 | local links 3587 | failing 0 | repo source refs (shown as text, not links) 119
