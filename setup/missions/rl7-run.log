@@ -1,1 +1,15 @@
 MISSION rl7 RUN, 2026-12-01 15:08 UTC
+avatars ok=83 bad=0
+VOICE OK vibe gemini-3.8-flash-tts 2281468 bytes
+VOICE OK sandbox gemini-3.8-flash-tts 1778428 bytes
+VOICE OK docs gemini-3.8-flash-tts 2434108 bytes
+VOICE OK research gemini-3.8-flash-tts 2123068 bytes
+total 8432
+drwxr-xr-x 2 runner runner    4096 Dec  1 15:11 .
+drwxr-xr-x 4 runner runner    4096 Dec  1 15:11 ..
+-rw-r--r-- 1 runner runner 2434108 Dec  1 15:11 docs_vo.wav
+-rw-r--r-- 1 runner runner 2123068 Dec  1 15:11 research_vo.wav
+-rw-r--r-- 1 runner runner 1778428 Dec  1 15:11 sandbox_vo.wav
+-rw-r--r-- 1 runner runner 2281468 Dec  1 15:11 vibe_vo.wav
+zip 7538900
+UPLOADED rl7-assets.zip
