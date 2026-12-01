@@ -80,7 +80,8 @@
     "dashboard": "node dashboard/server.mjs",
     "dashboard:add": "node dashboard/add.mjs",
     "linkcheck": "node dashboard/linkcheck.mjs",
-    "reel": "python3 studio/list-reels/make_reel.py"
+    "reel": "python3 studio/list-reels/make_reel.py",
+    "li:check": "node scripts/li-visual-check.mjs"
   },
   "dependencies": {
     "playwright": "^1.48.0"

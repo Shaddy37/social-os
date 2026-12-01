@@ -55726,6 +55726,86 @@
     "text": "Here you go, all 25 links from the reel: 25 free tools to make AI images on your own PC.\nhttps://gopickstack.com/reels/image\n⠀\nStart at level one and make your first image tonight."
    },
    "slot": "Mon Dec 14, 1:00 PM PKT"
+  },
+  {
+   "type": "linkedin",
+   "made": "2026-12-01",
+   "files": {
+    "main": "files/2026-12-02/li-lemo-opuscar.gif",
+    "cover": "files/2026-12-02/li-lemo-opuscar-still.png",
+    "pin": "files/2026-12-02/li-lemo-opuscar-still.png"
+   },
+   "thumb": "assets/thumbs/li-2026-12-02-lemo-opuscar.png",
+   "style": "Charlie logo roster",
+   "due": "2026-12-02",
+   "id": "li-2026-12-02-lemo-opuscar",
+   "title": "LinkedIn: 99 video styles for Claude Code, free on GitHub (Lemo-Opuscar GIF)",
+   "note": "Wed Dec 2 · GIF + still. Upload the GIF to LinkedIn 12:00 to 1:00 PM PKT, drop C1 within 60 s, C2 45 min later. Everyone who comments STYLES gets the DM block (repo + gallery). Hook #1 is in the post, 4 more in block 2. FB profile + Substack Note + Pinterest get the still PNG, X gets the GIF. Built to linkedin/VISUALS.md (sticker, no code block, Substack footer).",
+   "status": {
+    "linkedin": "ready",
+    "facebook": "ready",
+    "substack_note": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (Wed Dec 2, 12:00 to 1:00 PM PKT, upload the GIF)",
+      "text": "99 video styles for Claude Code. All free on GitHub.\nInk wash, pixel RPG, 80s anime, blueprint. One sentence each.\n⠀\nThe repo is Lemo-Opuscar. 23K+ stars.\n⠀\nNo video model. No stock footage.\nClaude writes the script, draws every frame, adds the voice and music, and cuts the film. All in code.\n⠀\nAn explainer used to mean an editor, a stock site and a voice actor. Here it's one prompt and an hour of waiting.\n⠀\n15 categories, from Documentary and Painting to Games, 3D and Data Maps.\n⠀\nHow it works:\n⠀\n1. Pick a style in the gallery. Each one has a real demo film.\n2. Add the plugin to Claude Code (2 install lines).\n3. Type one sentence: \"Make a 45 second film in the Watercolor style about my coffee farm.\"\n4. Wait 30 to 60 minutes while your agent works alone.\n⠀\nThe styles I'd try first:\n→ Whiteboard Explainer for tutorials\n→ Swiss Motion Graphics for product launches\n→ Spreadsheet Film for data stories\n→ 16-bit Pixel RPG for anything fun\n⠀\n3 things before your first film:\n→ Type /effort high first. The styles come out weaker without it.\n→ Use Opus or Sonnet, with Node 20+, Python 3.11+ and ffmpeg 7+ installed.\n→ You can build your own style with your brand colours and logo.\n⠀\nThe films you make are yours, client work included.\n⠀\nComment STYLES and I'll send you the repo and the gallery."
+     },
+     {
+      "label": "5 hook options (pick #1)",
+      "text": "5 HOOK OPTIONS (line 1 + line 2). Swap the first 2 lines of the post. Pick: #1.\n⠀\n1) 99 video styles for Claude Code. All free on GitHub.\nInk wash, pixel RPG, 80s anime, blueprint. One sentence each.\n⠀\n2) 15 films, zero video models. Claude Code wrote every frame.\nScript, drawing, voice, music and the cut, all in code.\n⠀\n3) Your next explainer video is one sentence in Claude Code.\n99 free styles on GitHub, each with a real demo film.\n⠀\n4) Stop paying for stock footage. 99 film styles live on GitHub.\nClaude Code draws, voices and cuts the whole film.\n⠀\n5) 23,000+ developers starred this repo. It turns Claude into a film studio.\n99 styles, one sentence per film, 30 to 60 minutes."
+     },
+     {
+      "label": "C1 (within 60 s)",
+      "text": "Fastest way to pick a style: open the gallery, watch 3 demo films, pick 1, then write your sentence.\n⠀\nComment STYLES and I'll DM you both links."
+     },
+     {
+      "label": "C2 (45 min later)",
+      "text": "If you repost the demo stills, credit Lemomo: they are CC BY 4.0. The films you make yourself are yours."
+     },
+     {
+      "label": "DM to send (everyone who comments STYLES)",
+      "text": "Here you go:\n⠀\nRepo: github.com/lemomo-ai/lemo-opuscar\nGallery (all 99 demo films): lemomo-ai.github.io/lemo-opuscar\n⠀\nTip: type /effort high in Claude Code before your first film."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "FB profile (attach the still PNG)",
+      "text": "99 video styles for Claude Code, free on GitHub.\n⠀\nNo video model, no stock footage. Claude writes the script, draws every frame, adds voice and music, and cuts the film in code.\n⠀\nPick a style, add the plugin, type one sentence. 30 to 60 minutes later you have a film.\n⠀\nTry first: Whiteboard Explainer, Swiss Motion Graphics, Spreadsheet Film, 16-bit Pixel RPG.\n⠀\nRepo: github.com/lemomo-ai/lemo-opuscar\n⠀\nSave this for your next explainer video."
+     }
+    ],
+    "substack_note": [
+     {
+      "label": "Substack Note (attach the still PNG)",
+      "text": "99 video styles for Claude Code, free on GitHub.\n\nNo video model, no stock footage. Claude writes the script, draws every frame, adds the voice and music, and cuts the film, all in code. You type one sentence.\n\nType /effort high first, or the styles come out weaker.\n\ngithub.com/lemomo-ai/lemo-opuscar"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "99 Free Video Styles for Claude Code: Make Films in Code"
+     },
+     {
+      "label": "Pin description (use the still PNG)",
+      "text": "Make AI videos with Claude Code and the free Lemo-Opuscar repo: 99 film styles in 15 categories (whiteboard explainer, watercolor, ukiyo-e, 80s anime, pixel RPG, spreadsheet film). No video model, no stock footage, one sentence per film. #ClaudeCode #AIVideo #GitHub #Animation"
+     }
+    ],
+    "x": [
+     {
+      "label": "X post (attach the GIF)",
+      "text": "99 video styles for Claude Code, free on GitHub.\n\nNo video model, no stock footage. Claude writes, draws, voices and cuts the film in code.\n\nOne sentence per film. 30 to 60 min. Repo below."
+     },
+     {
+      "label": "Reply 1 (right after)",
+      "text": "Repo: github.com/lemomo-ai/lemo-opuscar\nGallery with all 99 demo films: lemomo-ai.github.io/lemo-opuscar\n\nType /effort high before your first one."
+     }
+    ]
+   },
+   "alt": "Infographic on a white grid. Headline: 99 video styles for Claude Code, free on GitHub. Subline: Pick a style, type one sentence. Claude codes the whole film. Top right, Muhammad Shadab Shams sticker with a speech bubble: Comment STYLES and I will send you the link. A YouTube channel page for Lemo-Opuscar by Lemomo with 23K+ stars shows 14 real demo film posters with run times: Whiteboard Explainer, Watercolor Brush, Ukiyo-e, Risograph Print, Swiss Motion Graphics, Blueprint, 80s Cel Anime, 16-bit Pixel RPG, CRT ASCII Terminal, Spreadsheet Film, Neon Tubes, Brick Toy, LiDAR Survey, Transit Map, plus a +85 more styles tile. Below: How it works in 4 steps and Before you start: Claude Code with Opus or Sonnet, Node 20+, Python 3.11+, ffmpeg 7+, 30 to 60 min per film, make your own style. Footer: Get one free AI build guide every week, shadabdoai.substack.com."
   }
  ],
  "labels": {
