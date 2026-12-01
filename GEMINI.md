@@ -1,6 +1,8 @@
 ## LinkedIn graphics routing (Dec 1, 2026: read this before any LinkedIn visual)
 
-For any LinkedIn graphic, read `linkedin/VISUALS.md` first. It overrides law 22, `npm run design`, `npm run variants` and `references/templates/` for LinkedIn. Build a bespoke page per post like `linkedin/posts/2026-11-26-claude-plugin-store/_build/`. Never refill the pyramid, iceberg, tree, hub, versus or rulesfile templates by default. White `#FFFFFF` only (never dark unless Shadab types "dark"), upright Inter, real logos, real headshot byline, 20 to 40 packed items, no layout from the last 7 posts.
+For any LinkedIn graphic, read `linkedin/VISUALS.md` first. It overrides law 22, `npm run design`, `npm run variants` and `references/templates/` for LinkedIn. Build a bespoke page per post like `linkedin/posts/2026-11-26-claude-plugin-store/_build/` and `linkedin/posts/2026-12-02-lemo-opuscar/_build/`. Never refill the pyramid, iceberg, tree, hub, versus or rulesfile templates by default. White `#FFFFFF` only (never dark unless Shadab types "dark"), upright Inter, real logos, 20 to 40 packed items, no layout from the last 7 posts.
+
+Hard rules (Shadab, Dec 1): the byline is ALWAYS the sticker `brand/assets/face.png` (never headshot.jpg, never a GitHub avatar). NO code blocks or terminals in the image. Every LinkedIn graphic ends on the Substack footer (shadabdoai.substack.com). Resource posts get the small Comment WORD bubble by the sticker. Before you show Shadab ANY LinkedIn graphic, run `npm run li:check -- linkedin/posts/<folder>` until it says red 0. A graphic that fails it is never shown.
 
 ## Substack request routing
 
@@ -12,11 +14,11 @@ Read `AGENTS.md` now. It is the full instruction set for this repo (`Shaddy37/so
 
 1. First command of every session: `/update`, then `npm run today` (for LinkedIn) or the requested lane's start command. Run `npm run os:verify` after any non-LinkedIn system edit.
 2. Never invent a number or a story. Numbers go in facts.json with a source first. Story comes from Shadab's answers.
-3. LinkedIn graphics: `linkedin/VISUALS.md` (bespoke build, white, packed, new layout every post). Templates and worlds only when Shadab names one. Never a BLOCKED one.
+3. LinkedIn graphics: `linkedin/VISUALS.md` (bespoke build, white, packed, new layout every post, sticker byline, no code blocks, Substack footer) and `npm run li:check` before showing. Templates and worlds only when Shadab names one. Never a BLOCKED one.
 4. Copy the craft level of the gold in `linkedin/posts/` (and `examples/_gold/<world>.json` when he asks for a world). Never reuse a layout from the last 7 posts.
 5. Never edit `worlds/`, `scripts/` or `brand/rules.json` unless Shadab says "edit the system".
 6. `npm run check` is the LinkedIn judge. Apply its FIX lines exactly until it says READY.
-7. A graphic never explains itself: no "stars read", dates, "GitHub API", "mock", "session" or "README" on it. The footer is proof in Shadab's voice or a credit.
+7. A graphic never explains itself: no "stars read", dates, "GitHub API", "mock", "session" or "README" on it. The footer is the Substack CTA, with a small credit line above it when images are borrowed.
 8. Every LinkedIn post: LinkedIn + X post (under 280) + DM reply (Facebook profile only; groups are law 13), and 2 comments (C1 the link or the trigger, C2 the repost with out/repost.jpg). Paste both comments in chat. Posts teach, never pitch: no "DM me BUILD", no price (law 24).
 9. Read `brand/REJECTED.md` before every graphic and caption. Shadab already said no to everything in it. Never bring one back.
 10. After any system edit: run `npm run os:verify` (and `npm run selftest` for LinkedIn edits) until PASS before pushing.
