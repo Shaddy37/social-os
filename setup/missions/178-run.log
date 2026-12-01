@@ -1,0 +1,54 @@
+MISSION 178 RUN, 2026-12-01 13:41 UTC
+TWEET MEMES 9
+KEYS id,type,title,made,note,format,style,files,status,posted,copy,alt,thumb,due
+ROW {"id":"fb-2026-11-14-gemini-receipts","status":{"facebook_group":"posted"},"title":"FB group x-card: Gemini 4 Hydrogen, one point behind OpenAI for $4.99","format":"image","files":{"main":"files/2026-11-14/fb-gemini-receipts.png"},"text":null,"alt":"Tweet-style card by Shadab Shams: Google shipped Gemini 4 Hydrogen, replacing 3.8 Flash. It scores 54 on the Artificial Analysis Intelligence Index, GPT-6.1 Sol scores 55, and it comes with the 4.99 dollar Google AI Plus plan. One point behind OpenAI. For 4.99. Below: Gemini logo on white and OpenAI logo on black.","posted":{"facebook_group":"2026-11-14T18:58"}}
+ROW {"id":"fb-2026-11-14-gemini-take","status":{"facebook_group":"posted"},"title":"FB group x-card: I'm keeping Claude Code (opinion)","format":"image","files":{"main":"files/2026-11-14/fb-gemini-take.png"},"text":null,"alt":"Tweet-style card by Shadab Shams: Everyone's saying Gemini 4 Hydrogen means they don't need Claude anymore. For chat, fair, 4.99 dollars for a model this fast is the best deal in AI. For building, I'm keeping Claude Code, it runs my agents for hours. Cheap chat and real building are two different jobs. Below: Gemini logo and Claude logo.","posted":{"facebook_group":"2026-11-14T18:56"}}
+ROW {"id":"fbg-2026-12-07-meme-ninety-percent-done","due":"2026-12-22","status":{"facebook_group":"ready","x":"ready"},"title":"Meme: vibe coder hires a dev to finish the last 10%","format":"image","files":{"main":"files/2026-12-07/fbg-meme-ninety-percent-done.png"},"text":null,"alt":"Two-panel pencil meme. Top: Vibe coder saying it is 90% done, just need a dev to finish it, shaking hands with a senior engineer. Bottom: The dev opening the code, in a hazmat suit over a dumpster fire box while Claude tiptoes out waving.","posted":{}}
+ROW {"id":"fbg-2026-12-12-meme-interview-banana","due":"2026-11-27","status":{"facebook_group":"ready","x":"ready"},"title":"Meme: vibe coder in a whiteboard interview","format":"image","files":{"main":"files/2026-12-12/fbg-meme-interview-banana.png"},"text":null,"alt":"Two-panel pencil meme. Top: Interviewer saying reverse a string on the whiteboard, no AI. Bottom: Me, hiding behind the whiteboard whispering into a banana like a phone.","posted":{}}
+ROW {"id":"fbg-2026-12-26-meme-tweet-copy-paste","due":"2026-12-01","status":{"facebook_group":"ready"},"title":"Meme: AI won't replace developers, copy-paste will","format":"image","files":{"main":"files/2026-12-26/fbg-meme-tweet-copy-paste.png"},"text":null,"alt":"Text post screenshot style. Senior Dev: AI won't replace developers. Developers who paste the AI's answer without reading it will replace themselves.","posted":{}}
+ROW {"id":"fbg-2026-12-30-meme-resolution-tweet","due":"2026-12-30","status":{"facebook_group":"ready"},"title":"Meme: my 2027 resolution is to finish the 2026 resolution","format":"image","files":{"main":"files/2026-12-30/fbg-meme-resolution-tweet.png"},"text":null,"alt":"Text post screenshot. Indie Hacker: my 2027 resolution is to finish my 2026 resolution, which was to finish my 2025 side project.","posted":{}}
+ROW {"id":"fbg-2027-01-03-meme-tweet-whats-new","due":"2026-11-30","status":{"facebook_group":"ready"},"title":"Meme: normal people vs AI people, what is new","format":"image","files":{"main":"files/2027-01-03/fbg-meme-tweet-whats-new.png"},"text":null,"alt":"Text post screenshot. Normal people: what's new? AI people: a new model, 3 new agents, a new framework, and the one from Tuesday is already old.","posted":{}}
+ROW {"id":"fbg-2027-01-07-meme-venn-senior-dev","due":"2026-12-18","status":{"facebook_group":"ready"},"title":"Meme: what a senior developer does, venn diagram","format":"image","files":{"main":"files/2027-01-07/fbg-meme-venn-senior-dev.png"},"text":null,"alt":"Venn diagram meme. Left: knows how to code. Right: knows when not to. Middle: senior developer.","posted":{}}
+ROW {"id":"fbg-2027-01-08-meme-tweet-junior-senior","due":"2026-12-03","status":{"facebook_group":"ready"},"title":"Meme: junior devs ask AI how, seniors ask AI why","format":"image","files":{"main":"files/2027-01-08/fbg-meme-tweet-junior-senior.png"},"text":null,"alt":"Text post screenshot. Tech Lead: juniors ask the AI how to build it. Seniors ask the AI why it built it like that. Staff engineers ask the AI to stop.","posted":{}}
+--- files named like tweet memes
+dashboard/files/2027-01-08/fbg-meme-tweet-junior-senior.png
+dashboard/files/2026-12-26/fbg-meme-tweet-copy-paste.png
+dashboard/files/2026-12-30/fbg-meme-resolution-tweet.png
+dashboard/files/2026-12-31/ig-new-year-new-me-tweet.png
+dashboard/files/2027-01-03/fbg-meme-tweet-whats-new.png
+facebook/library/posts/2026-12-30-meme-resolution-tweet
+facebook/library/posts/2026-12-26-meme-tweet-copy-paste
+facebook/library/posts/2027-01-03-meme-tweet-whats-new
+facebook/library/posts/2027-01-08-meme-tweet-junior-senior
+facebook/library/meme-refs/2026-11-16/02-tweet-plus-anime-reaction.jpg
+facebook/library/meme-refs/2026-11-16/05-news-card-elon-tweet.jpg
+--- text files mentioning Senior Dev or senior_dev
+./scratch/gps-reels/reels.ts
+./instagram/carousels/2026-11-20-30-things/s02.html
+./instagram/carousels/2026-11-20-30-things/data.json
+./instagram/library/singles/2026-11-21/app-store-reviews/appstore.py
+./instagram/library/singles/2026-11-21/app-store-reviews/appstore.html
+./instagram/USED.md
+./instagram/drafts/look-test/p2.html
+./setup/missions/105/pieces105.json
+./setup/missions/110/pieces-w2.json
+./setup/missions/14-edit-docs.py
+./setup/missions/134/pieces-px1.json
+./setup/missions/132/fb-spec.json
+./setup/missions/132/used.txt
+./setup/missions/178-run.sh
+./setup/missions/178-run.log
+./setup/missions/130/fb-spec.json
+./data/me/study-instagram-history.md
+./data/me/study-linkedin.json
+./data/me/study-linkedin.md
+./data/me/study-instagram-history.json
+./data/posts.json
+./data/corpus/muhammad-shadab-shams.md
+./dashboard/board.json
+./facebook/library/posts/2027-01-07-meme-venn-senior-dev/POST.md
+./facebook/library/posts/2027-01-07-meme-venn-senior-dev/v1.txt
+./facebook/library/posts/2027-01-07-meme-venn-senior-dev/v3.txt
+./facebook/library/posts/2026-12-26-meme-tweet-copy-paste/POST.md
+./facebook/USED.md
+./facebook/GROUPS.md
