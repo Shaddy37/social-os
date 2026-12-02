@@ -56169,8 +56169,8 @@
    "style": "Charlie logo roster",
    "due": "2026-12-03",
    "id": "li-2026-12-03-agent-checks",
-   "title": "LinkedIn: My AI agent kept making me the same pyramid graphic (checks GIF)",
-   "note": "Thu Dec 3 · GIF + still. System Reveal. Upload the GIF to LinkedIn 12:00 to 1:00 PM PKT, drop C1 within 60 s, C2 45 min later. No comment word today (ends on a question). Hook #1 is in the post, 4 more in block 2. FB profile + Substack Note + Pinterest get the still PNG, X gets the GIF. Built from linkedin/kit, passed npm run li:check.",
+   "title": "LinkedIn: My AI agent kept making me the same pyramid graphic (airport security GIF)",
+   "note": "Thu Dec 3 · GIF + still. System Reveal. Upload the GIF to LinkedIn 12:00 to 1:00 PM PKT, drop C1 within 60 s, C2 45 min later. No comment word today (ends on a question). Hook #1 is in the post, 4 more in block 2. FB profile + Substack Note + Pinterest get the still PNG, X gets the GIF. Rebuilt Dec 2 as a new composition (airport security scene, frame: scene) after Shadab said the Dec 2 skeleton was repeating. Passed npm run li:check with the new frame and tiny-text rules.",
    "status": {
     "linkedin": "ready",
     "facebook": "ready",
@@ -56231,7 +56231,7 @@
      }
     ]
    },
-   "alt": "A GitHub style pull request page titled LinkedIn graphic, Dec 2, with all checks passed. Left: six dark template tiles (pyramid, iceberg, tree, hub, versus, rules file) under a red stamp reading same 6, every post, and the passing 99 video styles graphic below. Right: six checks, five passed by script and one checked by Shadab. Bottom: four things rejected on Dec 1, three steps to do this yourself, and a Substack footer."
+   "alt": "An airport security scene for graphics. Four rejected graphics wait in the queue (a code block card, a wrong face, a dark pyramid, a dark iceberg) on a conveyor belt that runs through a Graphic security check scanner with six lights: sticker byline, no code blocks, white background, Substack footer, new layout vs last 7, and real assets checked by Shadab. Below, a Confiscated on Dec 1 tray holds the four rejections, and a Cleared to post boarding pass shows the 99 video styles for Claude Code graphic, 5 of 5 checks. Three steps to build your own checkpoint, the line Prompts get ignored. Checks don't, and a Substack footer."
   }
  ],
  "labels": {

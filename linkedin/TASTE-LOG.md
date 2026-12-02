@@ -5,7 +5,8 @@ Every time Shadab approves or rejects a LinkedIn graphic or post, add one line h
 Agents: read this before every LinkedIn graphic (see `linkedin/VISUALS.md`, step 0).
 
 ## 2026-12-02
-- BUILT, waiting for Shadab: the Dec 3 System Reveal, a GitHub pull request checks page (layout `github-pr-checks`) with real numbers (1,212 pieces, 6 templates, 5 of 5), a real Before/After and 4 rejections as red cards.
+- REJECTED: the Dec 3 graphic reused the Dec 2 page skeleton (headline, byline, one app window, a row of cards, steps, footer). "dont keep repeating same thing again and again, see from charlie hills design and learn his latest". Check added: `frame:` must differ from the previous post. Rebuilt as an airport security scene (frame `scene`, layout `airport-security-check`).
+- LEARNED: Charlie Hills' current loop (linkedin/CHARLIE-LATEST.md). Check added: no text under 12px ("nothing tiny, it has to read on a phone").
 - WANTS: posts in his own POV ("give it my touch from my pov"). First person, built from real facts about his setup (reels made in code, GoPickStack built solo with agents, 224+ tools). Never an invented story. If a personal line can't be verified, flag it before posting.
 - WANTS: the OS to learn from every rejection (this file, the kit, the gate).
 - CHECK ADDED: the repeat guard now compares `layout:` against the last 7 post folders (it used to only check that the line existed).

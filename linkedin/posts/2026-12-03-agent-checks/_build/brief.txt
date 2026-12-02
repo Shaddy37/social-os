@@ -1,2 +1,4 @@
-layout: github-pr-checks
+layout: airport-security-check
+frame: scene
 pillar: System Reveals
+replaces: github-pr-checks (Shadab, Dec 2: "dont keep repeating same thing again and again", it reused the Dec 2 skeleton)

@@ -1,0 +1,7 @@
+// Mission 181b (Wed Dec 2): Dec 3 graphic rebuilt as a new composition (airport security scene). Same file paths, new alt + note.
+const fs=require('fs');const F='dashboard/board.json';const b=JSON.parse(fs.readFileSync(F,'utf8'));
+const p=b.pieces.find(q=>q.id==='li-2026-12-03-agent-checks');if(!p){console.log('PIECE NOT FOUND');process.exit(1)}
+p.alt="An airport security scene for graphics. Four rejected graphics wait in the queue (a code block card, a wrong face, a dark pyramid, a dark iceberg) on a conveyor belt that runs through a Graphic security check scanner with six lights: sticker byline, no code blocks, white background, Substack footer, new layout vs last 7, and real assets checked by Shadab. Below, a Confiscated on Dec 1 tray holds the four rejections, and a Cleared to post boarding pass shows the 99 video styles for Claude Code graphic, 5 of 5 checks. Three steps to build your own checkpoint, the line Prompts get ignored. Checks don't, and a Substack footer.";
+p.title='LinkedIn: My AI agent kept making me the same pyramid graphic (airport security GIF)';
+p.note=(p.note||'').replace('Built from linkedin/kit, passed npm run li:check.','Rebuilt Dec 2 as a new composition (airport security scene, frame: scene) after Shadab said the Dec 2 skeleton was repeating. Passed npm run li:check with the new frame and tiny-text rules.');
+fs.writeFileSync(F,JSON.stringify(b,null,1)+'\n');console.log('UPDATED',p.id,'| note ok',/airport/.test(p.note));

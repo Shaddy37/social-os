@@ -2,7 +2,6 @@
 // LinkedIn visual gate (Shadab, Dec 1, 2026: "make sure the OS never makes these mistakes again").
 // Checks every HTML in a LinkedIn build folder against linkedin/VISUALS.md. Exit 1 on any red.
 // Usage: npm run li:check -- linkedin/posts/<date-slug>   (no arg = newest folder in linkedin/posts/)
-// Dec 2: the repeat guard now compares layout: against the last 7 post folders, and strips the BOM from brief.txt.
 import fs from 'node:fs'; import path from 'node:path';
 const root = 'linkedin/posts';
 let dir = process.argv[2];
@@ -26,9 +25,13 @@ for (const f of html) {
   t(/font-style\s*:\s*italic/i, 'italic text');
 }
 if (/font-style\s*:\s*italic/i.test(css)) red.push('css: italic text');
+// Dec 2 (Charlie Hills' polish rule: "nothing tiny, it has to read on a phone"): no font-size under 12px.
+const tiny = [...(css + '\n' + html.map(f => fs.readFileSync(f, 'utf8')).join('\n')).matchAll(/font-size\s*:\s*(\d+(?:\.\d+)?)px/gi)].map(m => +m[1]).filter(v => v < 12);
+if (tiny.length) red.push(`tiny text: font-size ${[...new Set(tiny)].join(', ')}px (12px minimum, it has to read on a phone)`);
 const bg = (css.match(/(?:body|\.fx-page|\.page)\s*\{[^}]*background(?:-color)?\s*:\s*(#[0-9a-f]{3,6})/i) || [])[1];
 if (bg) { const h = bg.length === 4 ? bg.replace(/#(.)(.)(.)/, '#$1$1$2$2$3$3') : bg; const v = parseInt(h.slice(1), 16); const l = ((v >> 16) * 299 + ((v >> 8) & 255) * 587 + (v & 255) * 114) / 1000; if (l < 128) red.push(`css: dark page background ${bg} (white only unless Shadab says dark)`); else ok.push(`page background ${bg}`); }
-// Repeat guard: brief.txt needs "layout: <name>", and it must not match any of the last 7 LinkedIn post folders.
+// Repeat guard (Dec 2): brief.txt needs "layout: <name>", and it must not match the last 7 LinkedIn posts.
+const readKey = (d, k) => { for (const f of [path.join(d, 'brief.txt'), path.join(d, '_build', 'brief.txt')]) { if (fs.existsSync(f)) { const m = fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, '').match(new RegExp('^' + k + ':\\s*(\\S+)', 'm')); if (m) return m[1].toLowerCase(); } } return null; };
 const readLayout = d => { for (const f of [path.join(d, 'brief.txt'), path.join(d, '_build', 'brief.txt')]) { if (fs.existsSync(f)) { const m = fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, '').match(/^layout:\s*(\S+)/m); if (m) return m[1].toLowerCase(); } } return null; };
 const mine = readLayout(dir);
 if (!mine) red.push('brief.txt has no "layout: <name>" line (repeat guard)');
@@ -38,6 +41,12 @@ else {
   const hit = prev.filter(n => readLayout(path.join(base, n)) === mine);
   if (hit.length) red.push(`layout "${mine}" was already used in the last 7 posts: ${hit.join(', ')}`);
   else ok.push(`layout "${mine}" is new vs the last ${prev.length} posts`);
+  // Dec 2 (Shadab: "dont keep repeating same thing again and again"): the frame family must change from the previous post.
+  const fr = readKey(dir, 'frame'); const FR = ['app-ui', 'scene', 'diagram', 'poster', 'document', 'data'];
+  if (!fr || !FR.includes(fr)) red.push(`brief.txt needs "frame: <${FR.join('|')}>" (the whole page skeleton, not just the layout)`);
+  else { const last = prev.slice(-1)[0]; const lf = last ? readKey(path.join(base, last), 'frame') : null;
+    if (lf && lf === fr) red.push(`frame "${fr}" is the same as the previous post (${last}): change the whole composition, not just the content`);
+    else ok.push(`frame "${fr}" differs from the previous post${lf ? ' (' + lf + ')' : ''}`); }
 }
 console.log(`li-visual-check ${dir} | html ${html.length} | red ${red.length}`);
 for (const r of red) console.log('RED ' + r);

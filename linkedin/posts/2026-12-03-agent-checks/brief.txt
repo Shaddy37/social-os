@@ -1,4 +1,4 @@
-﻿layout: github-pr-checks
+layout: airport-security-check
+frame: scene
 pillar: System Reveals
-topic: the li:check visual gate added Dec 1 after the Antigravity graphics failed
-proof: 1,212 pieces (mission 180a linkcheck), 6 templates in references/templates, 5 of 5 on li-2026-12-02-lemo-opuscar
+replaces: github-pr-checks (Shadab, Dec 2: "dont keep repeating same thing again and again", it reused the Dec 2 skeleton)

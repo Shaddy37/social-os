@@ -5,9 +5,23 @@ Read this before ANY LinkedIn graphic. For LinkedIn graphics it overrides law 22
 ## Step 0, every time (Shadab, Dec 2, 2026: "add assets to linkedin os to not make bad posts again")
 
 1. Read `linkedin/TASTE-LOG.md`, newest first. It lists what Shadab approved and rejected, by date. Never repeat a rejection.
-2. Open `linkedin/GOLD.md` and look at 2 of the gold builds.
+2. Read `linkedin/CHARLIE-LATEST.md` (his current loop and composition menu), then open `linkedin/GOLD.md` and look at 2 gold builds.
 3. Start from `linkedin/kit/` (`base.css`, `start.html`, `shot.cjs`, `make-gif.sh`). The approved look, sticker byline and Substack footer are already in it. Never rebuild them from memory.
 4. After Shadab answers, add one line to `TASTE-LOG.md`. If he rejects the same thing twice, add a check to `scripts/li-visual-check.mjs`.
+
+## Variety: change the whole composition (Shadab, Dec 2, 2026: "dont keep repeating same thing again and again")
+
+The Dec 3 graphic was first built with the same skeleton as Dec 2 (headline, sub, byline, one app window, a row of cards, steps, footer). Shadab rejected it. Only the BRAND is fixed: the sticker byline, the colours, Inter and the Substack footer. Everything else changes from post to post:
+
+- `brief.txt` needs `frame: <app-ui|scene|diagram|poster|document|data>`. li:check fails if it matches the previous post's frame.
+  - app-ui: a real app screen (YouTube, GitHub, Finder, a spreadsheet)
+  - scene: a metaphor object or place (airport security, a kitchen line, a football tactics board, a desk)
+  - diagram: Charlie's menu (org chart, iceberg, pyramid, roadmap, bento, decision tree, funnel, staircase)
+  - poster: one huge number or claim with a few supporting cards
+  - document: a cheat sheet, a receipt, a boarding pass, a report card
+  - data: a chart, a leaderboard or a scoreboard with real numbers
+- Move the headline, the byline and the teach card around too. The same top-to-bottom order two posts running is a repeat.
+- Make 3 versions in 3 different frames before picking (Charlie's loop, CHARLIE-LATEST.md).
 
 ## The gate (Shadab, Dec 1, 2026: "make sure the OS never makes these mistakes again")
 
@@ -18,7 +32,7 @@ node shot.cjs                                   (inside _build: layout report, e
 npm run li:check -- linkedin/posts/<YYYY-MM-DD-slug>
 ```
 
-`li:check` fails (red) on: a code block or terminal in the image; headshot.jpg or a GitHub avatar instead of the sticker; a missing `face.png` byline; a missing Substack footer; aifloxium or @shadabdoai; dashes, emoji or italic; a dark page background; and a `brief.txt` with no `layout:` line or a layout that one of the last 7 post folders already used. `shot.cjs` fails on spill under the footer, broken images, a title over 2 lines or a missing sticker, and warns on empty gaps. Fix every RED and WARN and run again. A graphic that fails is never shown and never goes on the board.
+`li:check` fails (red) on: a code block or terminal in the image; headshot.jpg or a GitHub avatar instead of the sticker; a missing `face.png` byline; a missing Substack footer; aifloxium or @shadabdoai; dashes, emoji or italic; a dark page background; tiny text under 12px; a `brief.txt` with no `layout:` line or a layout that one of the last 7 post folders already used; and a `frame:` that is missing or the same as the previous post's. `shot.cjs` fails on spill under the footer, broken images, a title over 2 lines or a missing sticker, and warns on empty gaps. Fix every RED and WARN and run again. A graphic that fails is never shown and never goes on the board.
 
 ## Why this file exists (Shadab, Dec 1, 2026)
 
