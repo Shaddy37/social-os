@@ -1,1 +1,17 @@
 MISSION rl8 RUN, 2026-12-02 07:58 UTC
+avatars ok=93 bad=0
+VOICE OK aivideo gemini-3.8-flash-tts 2350160 bytes
+VOICE OK music gemini-3.8-flash-tts 1797680 bytes
+VOICE OK 3d gemini-3.8-flash-tts 2330960 bytes
+VOICE OK avatar gemini-3.8-flash-tts 2267600 bytes
+VOICE OK guard gemini-3.8-flash-tts 1872560 bytes
+total 10388
+drwxr-xr-x 2 runner runner    4096 Dec  2 08:02 .
+drwxr-xr-x 4 runner runner    4096 Dec  2 08:02 ..
+-rw-r--r-- 1 runner runner 2330960 Dec  2 08:02 3d_vo.wav
+-rw-r--r-- 1 runner runner 2350160 Dec  2 08:02 aivideo_vo.wav
+-rw-r--r-- 1 runner runner 2267600 Dec  2 08:02 avatar_vo.wav
+-rw-r--r-- 1 runner runner 1872560 Dec  2 08:02 guard_vo.wav
+-rw-r--r-- 1 runner runner 1797680 Dec  2 08:02 music_vo.wav
+zip 9341455
+UPLOADED rl8-assets.zip
