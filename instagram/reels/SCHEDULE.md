@@ -46,3 +46,10 @@ PLUGINS (reel-99) and STARS (reel-101) are already posted, so they have no slot.
 - Tue Dec 15, 1:00 PM PKT: reel-133 SANDBOX (20 free sandboxes so your AI agent can't wreck your PC)
 - Tue Dec 15, 8:00 PM PKT: reel-134 DOCS (25 free repos that turn any PDF into AI-ready text)
 - Wed Dec 16, 1:00 PM PKT: reel-135 RESEARCH (20 free repos to build your own Perplexity)
+
+## Dec 16 to Dec 18 (added Dec 2)
+- Wed Dec 16, 8:00 PM PKT: reel-136 AIVIDEO (25 free AI video generators you can run yourself)
+- Thu Dec 17, 1:00 PM PKT: reel-137 MUSIC (20 free repos to make music with AI)
+- Thu Dec 17, 8:00 PM PKT: reel-138 3D (25 free repos to turn photos into 3D)
+- Fri Dec 18, 1:00 PM PKT: reel-139 AVATAR (25 free repos to make AI talking avatars)
+- Fri Dec 18, 8:00 PM PKT: reel-140 GUARD (20 free repos to stop your AI agent getting hacked)

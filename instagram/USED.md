@@ -708,3 +708,10 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 - reel-133 SANDBOX: 20 free sandboxes so your AI agent can't wreck your PC (world vault)
 - reel-134 DOCS: 25 free repos that turn any PDF into AI-ready text (world snake)
 - reel-135 RESEARCH: 20 free repos to build your own Perplexity (world rocket)
+
+## List reels Dec 2
+- reel-136 AIVIDEO: 25 free AI video generators you can run yourself (world level_map)
+- reel-137 MUSIC: 20 free repos to make music with AI (world keyboard)
+- reel-138 3D: 25 free repos to turn photos into 3D (world pinboard)
+- reel-139 AVATAR: 25 free repos to make AI talking avatars (world card_binder)
+- reel-140 GUARD: 20 free repos to stop your AI agent getting hacked (world vault)
