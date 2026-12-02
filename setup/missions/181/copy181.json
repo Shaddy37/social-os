@@ -1,0 +1,53 @@
+{
+ "linkedin": [
+  {
+   "label": "Post (Thu Dec 3, 12:00 to 1:00 PM PKT, upload the GIF)",
+   "text": "My AI agent kept making me the same pyramid graphic.\nSo I stopped fixing prompts and wrote checks it can't skip.\n⠀\nI run my content on a system of agents. One board, 1,212 pieces, every LinkedIn graphic built in code.\n⠀\nOn Dec 1 I let a different model run it for a day.\nThe graphics fell apart. Same pyramid. Same iceberg. Dark backgrounds. A code block nobody could read.\n⠀\nThe cause was boring. My own rule told it to use templates first, and it only had 6.\nSo it kept picking the same 6.\n⠀\nI stopped rewriting prompts and wrote down what I rejected that day:\n⠀\n1. A dark theme on all 5 versions\n2. A code block in the install box\n3. The wrong photo instead of my sticker\n4. Pyramid and iceberg, again\n⠀\nEach one became a yes or no check that runs before I see anything. Sticker byline. No code blocks. White background. Substack footer. A new layout that can't match my last 7 posts.\n⠀\nOne check stays human: every logo and screenshot has to be real. I still look at that one myself.\n⠀\nThe first graphic through the checks went out today. 99 video styles for Claude Code. 5 of 5 passed.\n⠀\nIf your agent keeps making the same mistake, try this:\n⠀\n1. Write down the last 3 things you rejected.\n2. Turn each one into a yes or no check a script can run.\n3. Make the agent run them before it shows you anything.\n⠀\nPrompts get ignored. Checks don't.\n⠀\nWhat's the one mistake your agent keeps repeating?"
+  },
+  {
+   "label": "5 hook options (pick #1, in the post)",
+   "text": "5 HOOK OPTIONS (line 1 + line 2). Swap the first 2 lines of the post. Pick: #1.\n⠀\n1) My AI agent kept making me the same pyramid graphic.\nSo I stopped fixing prompts and wrote checks it can't skip.\n⠀\n2) 6 templates. 1,212 posts. My agent picked the same 6 every time.\nHere's the fix that took one afternoon.\n⠀\n3) I rejected 4 things on Dec 1. Each one is now a check.\nMy agent runs them before I see anything.\n⠀\n4) Better prompts never fixed my AI's ugly graphics.\n5 yes or no checks did.\n⠀\n5) My AI agent made 5 dark graphics in one day.\nNow it can't show me one."
+  },
+  {
+   "label": "C1 (pin within 60 s)",
+   "text": "The check is a small script in my repo. It reads the graphic's HTML before anything renders.\nNo AI inside the check, so the agent can't talk its way past it."
+  },
+  {
+   "label": "C2 (45 min later)",
+   "text": "Day 1: 6 checks, 5 run by a script, 1 by my eyes.\nMy rule now: if I reject the same thing twice, it becomes check number 7."
+  }
+ ],
+ "facebook": [
+  {
+   "label": "FB profile (attach the still PNG)",
+   "text": "My AI agent kept making me the same pyramid graphic.\n⠀\nSo I wrote down everything I rejected in one day and turned each one into a yes or no check. Sticker byline, no code blocks, white background, a footer, and a layout that can't repeat my last 7 posts.\n⠀\nThe agent runs them before it shows me anything. Prompts get ignored. Checks don't.\n⠀\nTry it: write down the last 3 things you rejected from your AI, and make each one a check."
+  }
+ ],
+ "substack_note": [
+  {
+   "label": "Substack Note (attach the still PNG)",
+   "text": "My AI agent kept making me the same pyramid graphic.\n⠀\nFix that took one afternoon: I wrote down the 4 things I rejected that day and turned each into a yes or no check it runs before I see anything.\n⠀\nPrompts get ignored. Checks don't."
+  }
+ ],
+ "pinterest": [
+  {
+   "label": "Pin title",
+   "text": "Stop your AI agent repeating bad graphics: 6 checks"
+  },
+  {
+   "label": "Pin description",
+   "text": "How I stopped my AI agent from making the same pyramid graphic: write down what you reject, turn each into a yes or no check, run them before review. Sticker byline, no code blocks, white background, footer, new layout."
+  }
+ ],
+ "x": [
+  {
+   "label": "X post (attach the GIF)",
+   "text": "My AI agent kept making me the same pyramid graphic.\n\nSo I wrote down what I rejected and turned each one into a check it runs before I see anything.\n\nPrompts get ignored. Checks don't."
+  },
+  {
+   "label": "X reply",
+   "text": "The 3 steps:\n1. Write down the last 3 things you rejected\n2. Make each one a yes or no check\n3. Agent runs them before it shows you"
+  }
+ ],
+ "alt": "A GitHub style pull request page titled LinkedIn graphic, Dec 2, with all checks passed. Left: six dark template tiles (pyramid, iceberg, tree, hub, versus, rules file) under a red stamp reading same 6, every post, and the passing 99 video styles graphic below. Right: six checks, five passed by script and one checked by Shadab. Bottom: four things rejected on Dec 1, three steps to do this yourself, and a Substack footer."
+}

@@ -1,0 +1,33 @@
+﻿My AI agent kept making me the same pyramid graphic.
+So I stopped fixing prompts and wrote checks it can't skip.
+⠀
+I run my content on a system of agents. One board, 1,212 pieces, every LinkedIn graphic built in code.
+⠀
+On Dec 1 I let a different model run it for a day.
+The graphics fell apart. Same pyramid. Same iceberg. Dark backgrounds. A code block nobody could read.
+⠀
+The cause was boring. My own rule told it to use templates first, and it only had 6.
+So it kept picking the same 6.
+⠀
+I stopped rewriting prompts and wrote down what I rejected that day:
+⠀
+1. A dark theme on all 5 versions
+2. A code block in the install box
+3. The wrong photo instead of my sticker
+4. Pyramid and iceberg, again
+⠀
+Each one became a yes or no check that runs before I see anything. Sticker byline. No code blocks. White background. Substack footer. A new layout that can't match my last 7 posts.
+⠀
+One check stays human: every logo and screenshot has to be real. I still look at that one myself.
+⠀
+The first graphic through the checks went out today. 99 video styles for Claude Code. 5 of 5 passed.
+⠀
+If your agent keeps making the same mistake, try this:
+⠀
+1. Write down the last 3 things you rejected.
+2. Turn each one into a yes or no check a script can run.
+3. Make the agent run them before it shows you anything.
+⠀
+Prompts get ignored. Checks don't.
+⠀
+What's the one mistake your agent keeps repeating?

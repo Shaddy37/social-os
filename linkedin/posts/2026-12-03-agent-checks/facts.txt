@@ -1,0 +1,6 @@
+﻿1,212 pieces: mission 180a linkcheck, Dec 2 04:27 UTC
+6 templates: references/templates (r02, r13, r15, r20, r21, r25) + AGENTS.md law 22
+5 dark versions: Antigravity Dec 1 chat (ref-r22-bento, finder, library, orgchart, pipeline, all dark)
+4 rejections: Dec 1 Brain chat (dark, code block, wrong photo, same shapes)
+5 of 5 passed: mission 180 log, li:check on 2026-12-02-lemo-opuscar
+checks: scripts/li-visual-check.mjs (no AI)

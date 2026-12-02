@@ -1,0 +1,11 @@
+﻿My AI agent kept making me the same pyramid graphic.
+
+So I wrote down what I rejected and turned each one into a check it runs before I see anything.
+
+Prompts get ignored. Checks don't.
+
+---- reply ----
+The 3 steps:
+1. Write down the last 3 things you rejected
+2. Make each one a yes or no check
+3. Agent runs them before it shows you
