@@ -14827,9 +14827,11 @@
     "main": "files/2026-12-13/fbg-meme-four-hours-30-seconds.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-12-01T18:11"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -14848,7 +14850,8 @@
    },
    "alt": "Two-panel pencil meme. Top: Me, 4 hours trying to fix a bug, exhausted at night. Bottom: Claude Code, fixing it with one key in 30 seconds while I lie on the floor in an existential crisis.",
    "thumb": "assets/thumbs/fbg-2026-12-13-meme-four-hours-30-seconds.png",
-   "due": "2026-12-01"
+   "due": "2026-12-01",
+   "skipped": {}
   },
   {
    "id": "fbg-2026-12-13-meme-keynote-features",
@@ -50055,9 +50058,11 @@
     "src_texts": "threads/THREADS-posts-2026-11-30.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-11-30T14:16"
+   },
    "copy": {
     "threads": [
      {
@@ -50069,7 +50074,8 @@
    "alt": "Screenshot of the KKKKhazix/agent-autoloop README on GitHub",
    "thumb": "assets/thumbs/2026-11-30-threads-oss-agent-autoloop.png",
    "format": "threads",
-   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Claude Code + Codex passed multi-turn session resumption: README\n• 8-hop circuit breaker sends a card: README\n• Node 24+, zero-dependency kernel: README\n• 6,575 stars, created 2026-11-03 (GitHub)"
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Claude Code + Codex passed multi-turn session resumption: README\n• 8-hop circuit breaker sends a card: README\n• Node 24+, zero-dependency kernel: README\n• 6,575 stars, created 2026-11-03 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-11-30-threads-oss-moss-image",
@@ -50111,9 +50117,11 @@
     "src_texts": "threads/THREADS-posts-2026-12-01.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-12-01T18:05"
+   },
    "copy": {
     "threads": [
      {
@@ -50125,7 +50133,8 @@
    "alt": "Screenshot of the expo/exact README on GitHub",
    "thumb": "assets/thumbs/2026-12-01-threads-oss-exact.png",
    "format": "threads",
-   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• 10 driver operations across platforms: README\n• 100 ms p50 cold start and dev reload target: README\n• Claude Code prompt to build, test, open: README\n• 5,120 stars, created 2026-11-02 (GitHub)"
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• 10 driver operations across platforms: README\n• 100 ms p50 cold start and dev reload target: README\n• Claude Code prompt to build, test, open: README\n• 5,120 stars, created 2026-11-02 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-12-01-threads-free-scarlet",
@@ -50167,9 +50176,11 @@
     "src_texts": "threads/THREADS-posts-2026-12-02.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-12-02T09:51"
+   },
    "copy": {
     "threads": [
      {
@@ -50181,7 +50192,8 @@
    "alt": "Screenshot of the DIYgod/pinky README on GitHub",
    "thumb": "assets/thumbs/2026-12-02-threads-oss-pinky.png",
    "format": "threads",
-   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Claude Code, Claude Desktop, Codex, Cursor: README\n• Android 10 to 17: README\n• Risky steps like payments wait for approval: README\n• 2,786 stars, created 2026-11-06 (GitHub)"
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Claude Code, Claude Desktop, Codex, Cursor: README\n• Android 10 to 17: README\n• Risky steps like payments wait for approval: README\n• 2,786 stars, created 2026-11-06 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-12-02-threads-oss-kensaku",
@@ -50764,9 +50776,11 @@
     "src_texts": "threads/THREADS-posts-2026-11-29.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-11-29T14:47"
+   },
    "copy": {
     "threads": [
      {
@@ -50778,7 +50792,8 @@
    "alt": "panik meme: The agent deleted my src folder / Relax, it's all in git / Last commit: 3 weeks ago",
    "thumb": "assets/thumbs/2026-11-29-threads-meme-agent-mode-unsupervised.jpg",
    "format": "threads",
-   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"panik\" template, no factual claim. Spec: threads/memes/2026-11-29-panik.json"
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"panik\" template, no factual claim. Spec: threads/memes/2026-11-29-panik.json",
+   "skipped": {}
   },
   {
    "id": "2026-11-30-threads-meme-trust-the-process",
@@ -53669,13 +53684,19 @@
     "pin": "https://t9018822343.p.clickup-attachments.com/t9018822343/f5e0300b-1f22-42ef-a3f2-bde8ae1341fd/rv94-pin.jpg?authz_token=eyJhbGciOiJIUzI1NiIsImtpZCI6ImVwb2NoOjIiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOi0xLCJleHAiOjE3OTU4NTEzMjAsInN1YiI6Imh0dHBzOi8vdDkwMTg4MjIzNDMucC5jbGlja3VwLWF0dGFjaG1lbnRzLmNvbS90OTAxODgyMjM0My9mNWUwMzAwYi0xZjIyLTQyZWYtYTNmMi1iZGU4YWUxMzQxZmQvcnY5NC1waW4uanBnIiwibWF4VXNhZ2UiOjEsInJhbmQiOiI1SHdHIn0.D7IgzWTL7Jj-HvQGvN7Pxi0rJHDT8PAjSx7D41ap2No"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-12-02T10:17",
+    "facebook": "2026-12-02T10:18",
+    "pinterest": "2026-12-02T10:18",
+    "tiktok": "2026-12-02T10:33",
+    "youtube": "2026-12-02T11:01"
+   },
    "copy": {
     "instagram": [
      {
@@ -53732,12 +53753,18 @@
    "thumb": "assets/thumbs/reel-105.jpg",
    "duration": 31,
    "style": "Charlie Dock",
-   "due": "2026-12-01",
+   "due": "2026-12-02",
    "dm": {
     "keyword": "CREATOR",
     "text": "Here are all 20 free AI creator tools, sorted by what you make: https://gopickstack.com/reels/creator"
    },
-   "slot": "Sat Dec 5, 8:00 PM PKT"
+   "slot": "Sat Dec 5, 8:00 PM PKT",
+   "skipped": {},
+   "moved": {
+    "from": "2026-12-01",
+    "at": "2026-12-02T10:17"
+   },
+   "planned": "2026-12-02T10:17"
   },
   {
    "id": "reel-106",
@@ -54410,13 +54437,19 @@
     "main": "files/2026-11-28/reel-115.mp4"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-11-29T11:38",
+    "tiktok": "2026-11-29T11:40",
+    "facebook": "2026-11-29T11:40",
+    "pinterest": "2026-11-29T11:40",
+    "youtube": "2026-11-29T11:42"
+   },
    "copy": {
     "instagram": [
      {
@@ -54469,7 +54502,8 @@
     "text": "Here you go, all 20 links from the reel: 20 free tools that make you very hard to hack.\nhttps://gopickstack.com/reels/secure\n⠀\nStart with the first row today. It takes about 10 minutes."
    },
    "slot": "Tue Dec 1, 8:00 PM PKT",
-   "thumb": "assets/thumbs/reel-115.jpg"
+   "thumb": "assets/thumbs/reel-115.jpg",
+   "skipped": {}
   },
   {
    "id": "reel-116",
