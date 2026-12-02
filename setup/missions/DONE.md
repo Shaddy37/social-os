@@ -238,3 +238,4 @@ rv91 · 2026-11-28 · reel-102 reel-103 reel-104 on the board (coding agents + f
 rv94 · 2026-11-28 · reel-105 reel-106 reel-107 on the board (creators Dec 1, SaaS bill + Mac apps Dec 2)
 180 · 2026-12-01 · LinkedIn Dec 2: 99 video styles for Claude Code (Lemo-Opuscar GIF + still) + 5 hooks + DM + repurposes; LinkedIn visual gate npm run li:check
 180 · 2026-12-01 · LinkedIn Dec 2: 99 video styles for Claude Code (Lemo-Opuscar GIF + still) + 5 hooks + DM + repurposes; LinkedIn visual gate npm run li:check
+180a · 2026-12-02 · LinkedIn Dec 2 post text swapped to Shadab's POV version

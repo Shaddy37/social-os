@@ -1,32 +1,27 @@
-﻿99 video styles for Claude Code. All free on GitHub.
-Ink wash, pixel RPG, 80s anime, blueprint. One sentence each.
+﻿99 video styles for Claude Code. Free on GitHub.
+I spent weeks getting one style right. This repo ships 99.
 ⠀
-The repo is Lemo-Opuscar. 23K+ stars.
+I already make my reels in code. An HTML engine, a Gemini voice, a quiet music bed, and Claude Code doing the edits.
+Getting one style to look right took me weeks of small fixes.
+⠀
+Then I opened Lemo-Opuscar. 23K+ stars.
+99 styles in 15 categories. Ink wash, pixel RPG, 80s anime, blueprint, even a spreadsheet film.
 ⠀
 No video model. No stock footage.
 Claude writes the script, draws every frame, adds the voice and music, and cuts the film. All in code.
-⠀
-An explainer used to mean an editor, a stock site and a voice actor. Here it's one prompt and an hour of waiting.
-⠀
-15 categories, from Documentary and Painting to Games, 3D and Data Maps.
 ⠀
 How it works:
 ⠀
 1. Pick a style in the gallery. Each one has a real demo film.
 2. Add the plugin to Claude Code (2 install lines).
 3. Type one sentence: "Make a 45 second film in the Watercolor style about my coffee farm."
-4. Wait 30 to 60 minutes while your agent works alone.
+4. Wait 30 to 60 minutes while the agent works alone.
 ⠀
-The styles I'd try first:
-→ Whiteboard Explainer for tutorials
-→ Swiss Motion Graphics for product launches
-→ Spreadsheet Film for data stories
-→ 16-bit Pixel RPG for anything fun
+The first one I'm making: a 45 second Whiteboard Explainer on how I test tools for GoPickStack. 224+ tools, one site, built solo with agents. That story has never had a video.
 ⠀
-3 things before your first film:
-→ Type /effort high first. The styles come out weaker without it.
-→ Use Opus or Sonnet, with Node 20+, Python 3.11+ and ffmpeg 7+ installed.
-→ You can build your own style with your brand colours and logo.
+Two things before your first film.
+Type /effort high first. The styles come out weaker without it.
+And build your own style with your brand colours and logo. That's the part I care about most.
 ⠀
 The films you make are yours, client work included.
 ⠀
