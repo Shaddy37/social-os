@@ -56632,7 +56632,7 @@
    "id": "fbg-2026-12-03-meme-missing-usage-limit",
    "type": "facebook",
    "title": "FB group meme: Missing poster: my Claude usage limit",
-   "made": "2026-12-26",
+   "made": "2026-12-02",
    "format": "new-format meme (logo heads, Dec 2 strategy)",
    "style": "meme",
    "files": {
@@ -56644,28 +56644,22 @@
    "copy": {
     "facebook_group": [
      {
-      "label": "Version 1 (rotate across groups)",
-      "text": "Saw this and felt personally attacked 😅\n⠀\nAgree or disagree?"
-     },
-     {
-      "label": "Version 2 (rotate across groups)",
-      "text": "Read before you paste. Every time.\n⠀\nDo you read every line the AI writes? Yes or no 👇"
-     },
-     {
-      "label": "Version 3 (rotate across groups)",
-      "text": "The AI is fine. The copy-paste is the problem.\n⠀\nTag a friend who needs this reminder 😂"
+      "label": "Version 1 (post in every AI group)",
+      "text": "Have you seen it? Last seen in the middle of my refactor."
      }
     ]
    },
    "alt": "Missing poster on a lamp post: MISSING, my Claude usage limit, last seen 2:14 PM in the middle of a refactor, reward: will wait 5 hours. A sad developer holds a stack of posters.",
    "thumb": "assets/thumbs/fbg-2026-12-03-meme-missing-usage-limit.jpg",
-   "due": "2026-12-03"
+   "due": "2026-12-03",
+   "note": "FB group meme, new logo-head format (Dec 2 strategy). Post evening PKT. No links in the post.",
+   "posted": {}
   },
   {
    "id": "fbg-2026-12-04-meme-claude-hospital-context",
    "type": "facebook",
    "title": "FB group meme: Claude in hospital: context 100%",
-   "made": "2026-12-26",
+   "made": "2026-12-02",
    "format": "new-format meme (logo heads, Dec 2 strategy)",
    "style": "meme",
    "files": {
@@ -56677,28 +56671,22 @@
    "copy": {
     "facebook_group": [
      {
-      "label": "Version 1 (rotate across groups)",
-      "text": "Saw this and felt personally attacked 😅\n⠀\nAgree or disagree?"
-     },
-     {
-      "label": "Version 2 (rotate across groups)",
-      "text": "Read before you paste. Every time.\n⠀\nDo you read every line the AI writes? Yes or no 👇"
-     },
-     {
-      "label": "Version 3 (rotate across groups)",
-      "text": "The AI is fine. The copy-paste is the problem.\n⠀\nTag a friend who needs this reminder 😂"
+      "label": "Version 1 (post in every AI group)",
+      "text": "Tag the friend who pastes the whole repo \"for context\"."
      }
     ]
    },
    "alt": "Pencil cartoon: Claude with an orange logo head lies in a hospital bed, the monitor reads CONTEXT 100%. Caption: Claude after I paste my whole repo for context.",
    "thumb": "assets/thumbs/fbg-2026-12-04-meme-claude-hospital-context.jpg",
-   "due": "2026-12-04"
+   "due": "2026-12-04",
+   "note": "FB group meme, new logo-head format (Dec 2 strategy). Post evening PKT. No links in the post.",
+   "posted": {}
   },
   {
    "id": "fbg-2026-12-05-meme-lock-screen-2pm",
    "type": "facebook",
    "title": "FB group meme: My lock screen at 2 PM",
-   "made": "2026-12-26",
+   "made": "2026-12-02",
    "format": "new-format meme (logo heads, Dec 2 strategy)",
    "style": "meme",
    "files": {
@@ -56710,28 +56698,22 @@
    "copy": {
     "facebook_group": [
      {
-      "label": "Version 1 (rotate across groups)",
-      "text": "Saw this and felt personally attacked 😅\n⠀\nAgree or disagree?"
-     },
-     {
-      "label": "Version 2 (rotate across groups)",
-      "text": "Read before you paste. Every time.\n⠀\nDo you read every line the AI writes? Yes or no 👇"
-     },
-     {
-      "label": "Version 3 (rotate across groups)",
-      "text": "The AI is fine. The copy-paste is the problem.\n⠀\nTag a friend who needs this reminder 😂"
+      "label": "Version 1 (post in every AI group)",
+      "text": "2 PM on a Wednesday. Every single week."
      }
     ]
    },
    "alt": "Phone lock screen at 2:14 with notifications: Claude usage limit reached, Cursor 500 fast requests used, ChatGPT new model available again, Gemini 2M context, GitHub build failed on main.",
    "thumb": "assets/thumbs/fbg-2026-12-05-meme-lock-screen-2pm.jpg",
-   "due": "2026-12-05"
+   "due": "2026-12-05",
+   "note": "FB group meme, new logo-head format (Dec 2 strategy). Post evening PKT. No links in the post.",
+   "posted": {}
   },
   {
    "id": "fbg-2026-12-06-meme-claude-court-absolutely-right",
    "type": "facebook",
    "title": "FB group meme: Claude in court: You are absolutely right",
-   "made": "2026-12-26",
+   "made": "2026-12-02",
    "format": "new-format meme (logo heads, Dec 2 strategy)",
    "style": "meme",
    "files": {
@@ -56743,28 +56725,22 @@
    "copy": {
     "facebook_group": [
      {
-      "label": "Version 1 (rotate across groups)",
-      "text": "Saw this and felt personally attacked 😅\n⠀\nAgree or disagree?"
-     },
-     {
-      "label": "Version 2 (rotate across groups)",
-      "text": "Read before you paste. Every time.\n⠀\nDo you read every line the AI writes? Yes or no 👇"
-     },
-     {
-      "label": "Version 3 (rotate across groups)",
-      "text": "The AI is fine. The copy-paste is the problem.\n⠀\nTag a friend who needs this reminder 😂"
+      "label": "Version 1 (post in every AI group)",
+      "text": "Claude's only defense in every case."
      }
     ]
    },
    "alt": "Pencil courtroom cartoon. Judge: You were told not to change anything else. Claude with an orange logo head on the stand: You are absolutely right! I apologize for the confusion.",
    "thumb": "assets/thumbs/fbg-2026-12-06-meme-claude-court-absolutely-right.jpg",
-   "due": "2026-12-06"
+   "due": "2026-12-06",
+   "note": "FB group meme, new logo-head format (Dec 2 strategy). Post evening PKT. No links in the post.",
+   "posted": {}
   },
   {
    "id": "fbg-2026-12-07-meme-ai-launch-week-poster",
    "type": "facebook",
    "title": "FB group meme: Every AI launch week fight poster",
-   "made": "2026-12-26",
+   "made": "2026-12-02",
    "format": "new-format meme (logo heads, Dec 2 strategy)",
    "style": "meme",
    "files": {
@@ -56776,28 +56752,22 @@
    "copy": {
     "facebook_group": [
      {
-      "label": "Version 1 (rotate across groups)",
-      "text": "Saw this and felt personally attacked 😅\n⠀\nAgree or disagree?"
-     },
-     {
-      "label": "Version 2 (rotate across groups)",
-      "text": "Read before you paste. Every time.\n⠀\nDo you read every line the AI writes? Yes or no 👇"
-     },
-     {
-      "label": "Version 3 (rotate across groups)",
-      "text": "The AI is fine. The copy-paste is the problem.\n⠀\nTag a friend who needs this reminder 😂"
+      "label": "Version 1 (post in every AI group)",
+      "text": "Every launch week, three #1 models. Who's actually your #1?"
      }
     ]
    },
    "alt": "Realistic boxing fight poster: three boxers with Claude, ChatGPT and Gemini app-icon heads each hold a #1 belt. EVERY AI LAUNCH WEEK. Three champions. One benchmark. Live every Tuesday.",
    "thumb": "assets/thumbs/fbg-2026-12-07-meme-ai-launch-week-poster.jpg",
-   "due": "2026-12-07"
+   "due": "2026-12-07",
+   "note": "FB group meme, new logo-head format (Dec 2 strategy). Post evening PKT. No links in the post.",
+   "posted": {}
   },
   {
    "id": "fbg-2026-12-08-meme-ai-wedding-objection",
    "type": "facebook",
    "title": "FB group meme: Committing to one AI tool",
-   "made": "2026-12-26",
+   "made": "2026-12-02",
    "format": "new-format meme (logo heads, Dec 2 strategy)",
    "style": "meme",
    "files": {
@@ -56809,28 +56779,22 @@
    "copy": {
     "facebook_group": [
      {
-      "label": "Version 1 (rotate across groups)",
-      "text": "Saw this and felt personally attacked 😅\n⠀\nAgree or disagree?"
-     },
-     {
-      "label": "Version 2 (rotate across groups)",
-      "text": "Read before you paste. Every time.\n⠀\nDo you read every line the AI writes? Yes or no 👇"
-     },
-     {
-      "label": "Version 3 (rotate across groups)",
-      "text": "The AI is fine. The copy-paste is the problem.\n⠀\nTag a friend who needs this reminder 😂"
+      "label": "Version 1 (post in every AI group)",
+      "text": "Me finally committing to one AI tool. The ex is not taking it well."
      }
     ]
    },
    "alt": "Watercolor cartoon wedding: a developer marries Claude, ChatGPT cries in the pew, Gemini objects, Cursor holds a PICK ME sign.",
    "thumb": "assets/thumbs/fbg-2026-12-08-meme-ai-wedding-objection.jpg",
-   "due": "2026-12-08"
+   "due": "2026-12-08",
+   "note": "FB group meme, new logo-head format (Dec 2 strategy). Post evening PKT. No links in the post.",
+   "posted": {}
   },
   {
    "id": "fbg-2026-12-09-meme-deepseek-interview-free",
    "type": "facebook",
    "title": "FB group meme: DeepSeek at the job interview",
-   "made": "2026-12-26",
+   "made": "2026-12-02",
    "format": "new-format meme (logo heads, Dec 2 strategy)",
    "style": "meme",
    "files": {
@@ -56842,28 +56806,22 @@
    "copy": {
     "facebook_group": [
      {
-      "label": "Version 1 (rotate across groups)",
-      "text": "Saw this and felt personally attacked 😅\n⠀\nAgree or disagree?"
-     },
-     {
-      "label": "Version 2 (rotate across groups)",
-      "text": "Read before you paste. Every time.\n⠀\nDo you read every line the AI writes? Yes or no 👇"
-     },
-     {
-      "label": "Version 3 (rotate across groups)",
-      "text": "The AI is fine. The copy-paste is the problem.\n⠀\nTag a friend who needs this reminder 😂"
+      "label": "Version 1 (post in every AI group)",
+      "text": "Same skills. $0. HR is sweating."
      }
     ]
    },
    "alt": "Cartoon interview bench: Claude, ChatGPT and Gemini candidates sweat while DeepSeek in sunglasses holds a $0 resume. Caption: every AI company when DeepSeek drops a new model.",
    "thumb": "assets/thumbs/fbg-2026-12-09-meme-deepseek-interview-free.jpg",
-   "due": "2026-12-09"
+   "due": "2026-12-09",
+   "note": "FB group meme, new logo-head format (Dec 2 strategy). Post evening PKT. No links in the post.",
+   "posted": {}
   },
   {
    "id": "fbg-2026-12-10-meme-claude-no-yes-purple",
    "type": "facebook",
    "title": "FB group meme: Claude says no to clean UI, yes to purple",
-   "made": "2026-12-26",
+   "made": "2026-12-02",
    "format": "new-format meme (logo heads, Dec 2 strategy)",
    "style": "meme",
    "files": {
@@ -56875,28 +56833,22 @@
    "copy": {
     "facebook_group": [
      {
-      "label": "Version 1 (rotate across groups)",
-      "text": "Saw this and felt personally attacked 😅\n⠀\nAgree or disagree?"
-     },
-     {
-      "label": "Version 2 (rotate across groups)",
-      "text": "Read before you paste. Every time.\n⠀\nDo you read every line the AI writes? Yes or no 👇"
-     },
-     {
-      "label": "Version 3 (rotate across groups)",
-      "text": "The AI is fine. The copy-paste is the problem.\n⠀\nTag a friend who needs this reminder 😂"
+      "label": "Version 1 (post in every AI group)",
+      "text": "Claude's design process in one picture."
      }
     ]
    },
    "alt": "Two-row pencil meme: Claude rejects a clean simple UI and happily points at purple gradient on everything.",
    "thumb": "assets/thumbs/fbg-2026-12-10-meme-claude-no-yes-purple.jpg",
-   "due": "2026-12-10"
+   "due": "2026-12-10",
+   "note": "FB group meme, new logo-head format (Dec 2 strategy). Post evening PKT. No links in the post.",
+   "posted": {}
   },
   {
    "id": "fbg-2026-12-11-meme-expanding-brain-make-it-work",
    "type": "facebook",
    "title": "FB group meme: Expanding brain: telling Claude make it work",
-   "made": "2026-12-26",
+   "made": "2026-12-02",
    "format": "new-format meme (logo heads, Dec 2 strategy)",
    "style": "meme",
    "files": {
@@ -56908,22 +56860,16 @@
    "copy": {
     "facebook_group": [
      {
-      "label": "Version 1 (rotate across groups)",
-      "text": "Saw this and felt personally attacked 😅\n⠀\nAgree or disagree?"
-     },
-     {
-      "label": "Version 2 (rotate across groups)",
-      "text": "Read before you paste. Every time.\n⠀\nDo you read every line the AI writes? Yes or no 👇"
-     },
-     {
-      "label": "Version 3 (rotate across groups)",
-      "text": "The AI is fine. The copy-paste is the problem.\n⠀\nTag a friend who needs this reminder 😂"
+      "label": "Version 1 (post in every AI group)",
+      "text": "Peak engineering. Which brain are you?"
      }
     ]
    },
    "alt": "Expanding brain pencil meme: writing code yourself, copying from Stack Overflow, asking AI to write it, telling Claude make it work and going to sleep.",
    "thumb": "assets/thumbs/fbg-2026-12-11-meme-expanding-brain-make-it-work.jpg",
-   "due": "2026-12-11"
+   "due": "2026-12-11",
+   "note": "FB group meme, new logo-head format (Dec 2 strategy). Post evening PKT. No links in the post.",
+   "posted": {}
   }
  ],
  "labels": {
