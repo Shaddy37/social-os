@@ -2,6 +2,7 @@
 // LinkedIn visual gate (Shadab, Dec 1, 2026: "make sure the OS never makes these mistakes again").
 // Checks every HTML in a LinkedIn build folder against linkedin/VISUALS.md. Exit 1 on any red.
 // Usage: npm run li:check -- linkedin/posts/<date-slug>   (no arg = newest folder in linkedin/posts/)
+// Dec 2: the repeat guard now compares layout: against the last 7 post folders, and strips the BOM from brief.txt.
 import fs from 'node:fs'; import path from 'node:path';
 const root = 'linkedin/posts';
 let dir = process.argv[2];
@@ -27,8 +28,17 @@ for (const f of html) {
 if (/font-style\s*:\s*italic/i.test(css)) red.push('css: italic text');
 const bg = (css.match(/(?:body|\.fx-page|\.page)\s*\{[^}]*background(?:-color)?\s*:\s*(#[0-9a-f]{3,6})/i) || [])[1];
 if (bg) { const h = bg.length === 4 ? bg.replace(/#(.)(.)(.)/, '#$1$1$2$2$3$3') : bg; const v = parseInt(h.slice(1), 16); const l = ((v >> 16) * 299 + ((v >> 8) & 255) * 587 + (v & 255) * 114) / 1000; if (l < 128) red.push(`css: dark page background ${bg} (white only unless Shadab says dark)`); else ok.push(`page background ${bg}`); }
-const brief = path.join(dir, 'brief.txt');
-if (!fs.existsSync(brief) || !/^layout:\s*\S+/m.test(fs.readFileSync(brief, 'utf8'))) red.push('brief.txt has no "layout: <name>" line (repeat guard)');
+// Repeat guard: brief.txt needs "layout: <name>", and it must not match any of the last 7 LinkedIn post folders.
+const readLayout = d => { for (const f of [path.join(d, 'brief.txt'), path.join(d, '_build', 'brief.txt')]) { if (fs.existsSync(f)) { const m = fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, '').match(/^layout:\s*(\S+)/m); if (m) return m[1].toLowerCase(); } } return null; };
+const mine = readLayout(dir);
+if (!mine) red.push('brief.txt has no "layout: <name>" line (repeat guard)');
+else {
+  const base = path.dirname(path.resolve(dir)); const me = path.basename(path.resolve(dir));
+  const prev = fs.existsSync(base) ? fs.readdirSync(base).filter(n => /^\d{4}-\d{2}-\d{2}/.test(n) && n < me).sort().slice(-7) : [];
+  const hit = prev.filter(n => readLayout(path.join(base, n)) === mine);
+  if (hit.length) red.push(`layout "${mine}" was already used in the last 7 posts: ${hit.join(', ')}`);
+  else ok.push(`layout "${mine}" is new vs the last ${prev.length} posts`);
+}
 console.log(`li-visual-check ${dir} | html ${html.length} | red ${red.length}`);
 for (const r of red) console.log('RED ' + r);
 for (const o of ok) console.log('OK  ' + o);
