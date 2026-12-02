@@ -1,29 +1,15 @@
-MISSION 180 RUN (li180), 2026-12-01 15:15 UTC
-unzipped 6187820 bytes
-OK dashboard/files/2026-12-02/li-lemo-opuscar.gif 816232 bytes
-OK dashboard/files/2026-12-02/li-lemo-opuscar-still.png 1730607 bytes
-OK dashboard/assets/thumbs/li-2026-12-02-lemo-opuscar.png 238016 bytes
-OK linkedin/posts/2026-12-02-lemo-opuscar/linkedin.txt 1373 bytes
-OK linkedin/posts/2026-12-02-lemo-opuscar/_build/v1.html 6022 bytes
-OK linkedin/posts/2026-12-02-lemo-opuscar/_build/face.png 762851 bytes
-OK setup/missions/180/apply180.cjs 3049 bytes
-OK setup/missions/180/copy180.json 5682 bytes
-OK scripts/li-visual-check.mjs 2891 bytes
-npm script li:check added
-li-visual-check linkedin/posts/2026-12-02-lemo-opuscar | html 1 | red 0
-OK  page background #fff
-TEMPLATE 2026-11-24-claude-plugin-store-36-plugins-in-6-fold
-FINAL li-2026-12-02-lemo-opuscar | tabs linkedin,facebook,substack_note,pinterest,x | empty none | li chars 1302
-FILE files/2026-12-02/li-lemo-opuscar.gif ok
-FILE files/2026-12-02/li-lemo-opuscar-still.png ok
-FILE assets/thumbs/li-2026-12-02-lemo-opuscar.png ok
-DUE 2026-12-02 19 | facebook:fbg-2026-12-04-meme-bug-fix-loop, facebook:fbg-2026-11-27-meme-dark-mode-rust, facebook:fbg-2026-12-17-meme-github-two-kinds, facebook:fbg-2026-12-26-meme-demo-excuse-tier, facebook:fbg-2026-12-27-meme-run-it-locally, reel:reel-81, reel:reel-82, single:ig-2026-12-02-px-learning-school-vs-25, single:ig-2026-12-02-px-hack-nobody-sells, single:ig-2026-12-02-px-rf-three-choices, x:x-2026-12-02-xv-validate-week, carousel:ig-2026-12-02-mp4-free-coding-agents, carousel:ig-2026-12-02-sc-red-pen-claude-md, threads:2026-12-02-threads-oss-pinky, threads:2026-12-02-threads-oss-kensaku, threads:2026-12-02-threads-meme-who-could-have-seen-this-co, reel:reel-106, reel:reel-107, linkedin:li-2026-12-02-lemo-opuscar
-board.json valid
-LINKCHECK server up true | pieces 1208 | local links 3548 | failing 0 | repo source refs (shown as text, not links) 119
-LINKCHECK by kind {"thumb":{"ok":1206,"bad":0},"main":{"ok":1068,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"note_image":{"ok":1,"bad":0},"slide":{"ok":670,"bad":0},"pin":{"ok":3,"bad":0},"slides":{"ok":110,"bad":0},"cover":{"ok":34,"bad":0},"still":{"ok":5,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":30,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":1,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"start":{"ok":1,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":149,"bad":0},"start_here":{"ok":30,"bad":0},"diagram":{"ok":29,"bad":0}}
-SLOP SCAN linkedin/posts/2026-12-02-lemo-opuscar/linkedin.txt: score 90 | red 0 | amber 2 | 1292 chars | line 1 52 chars
-  AMBER Short for a build story [1292 chars] : 1,300 to 2,000 earns more dwell when the material is there
-  AMBER Many arrow bullets [7 arrow lines] : Keep one short list, the rest as sentences
-  ok    Line 1 length [52 chars, 10 words]
-  ok    Has a number
+MISSION 180 RUN, 2026-12-02 13:20 UTC
+TEMPLATE KEYS {'id': 'fbg-2026-12-26-meme-tweet-copy-paste', 'type': 'facebook', 'title': "Meme: AI won't replace developers, copy-paste will", 'made': '2026-12-26', 'note': 'FB group meme (midday). Share in: every AI group (ChatGPT, Claude, Gem', 'format': 'image', 'style': 'meme', 'files': "{'main': 'files/2026-12-26/fbg-meme-tweet-copy-paste.png'}", 'status': "{'facebook_group': 'ready'}", 'posted': '{}', 'copy': "{'facebook_group': [{'label': 'Version 1 (rotate across groups)', 'tex", 'alt': "X post by Shadab Shams (@shadabshams): AI won't replace developers. De", 'thumb': 'assets/thumbs/fbg-2026-12-26-meme-tweet-copy-paste.png', 'due': '2026-12-01'}
+ADDED fbg-2026-12-03-meme-missing-usage-limit | dashboard/files/2026-12-03/fbg-meme-missing-usage-limit.png | (1080, 1350)
+ADDED fbg-2026-12-04-meme-claude-hospital-context | dashboard/files/2026-12-04/fbg-meme-claude-hospital-context.png | (1080, 1350)
+ADDED fbg-2026-12-05-meme-lock-screen-2pm | dashboard/files/2026-12-05/fbg-meme-lock-screen-2pm.png | (1080, 1350)
+ADDED fbg-2026-12-06-meme-claude-court-absolutely-right | dashboard/files/2026-12-06/fbg-meme-claude-court-absolutely-right.png | (1080, 1350)
+ADDED fbg-2026-12-07-meme-ai-launch-week-poster | dashboard/files/2026-12-07/fbg-meme-ai-launch-week-poster.png | (1080, 1350)
+ADDED fbg-2026-12-08-meme-ai-wedding-objection | dashboard/files/2026-12-08/fbg-meme-ai-wedding-objection.png | (1080, 1350)
+ADDED fbg-2026-12-09-meme-deepseek-interview-free | dashboard/files/2026-12-09/fbg-meme-deepseek-interview-free.png | (1080, 1350)
+ADDED fbg-2026-12-10-meme-claude-no-yes-purple | dashboard/files/2026-12-10/fbg-meme-claude-no-yes-purple.png | (1080, 1080)
+ADDED fbg-2026-12-11-meme-expanding-brain-make-it-work | dashboard/files/2026-12-11/fbg-meme-expanding-brain-make-it-work.png | (1080, 1350)
+ADDED TOTAL 9 | missing 0
+LINKCHECK server up true | pieces 1227 | local links 3619 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1225,"bad":0},"main":{"ok":1118,"bad":0},"mp4":{"ok":56,"bad":0},"pin":{"ok":4,"bad":0},"slide":{"ok":670,"bad":0},"facebook":{"ok":2,"bad":0},"note_image":{"ok":1,"bad":0},"slides":{"ok":110,"bad":0},"cover":{"ok":35,"bad":0},"still":{"ok":5,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":30,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":1,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":1,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":149,"bad":0},"start_here":{"ok":30,"bad":0},"diagram":{"ok":29,"bad":0}}
 COMMITTED
