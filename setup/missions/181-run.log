@@ -1,0 +1,33 @@
+MISSION 181 RUN (li181), 2026-12-02 06:17 UTC
+unzipped 2791486 bytes
+OK dashboard/files/2026-12-03/li-agent-checks.gif 228073 bytes
+OK dashboard/files/2026-12-03/li-agent-checks-still.png 698986 bytes
+OK dashboard/assets/thumbs/li-2026-12-03-agent-checks.png 161926 bytes
+OK linkedin/posts/2026-12-03-agent-checks/linkedin.txt 1461 bytes
+OK linkedin/posts/2026-12-03-agent-checks/_build/v1.html 7892 bytes
+OK linkedin/posts/2026-12-03-agent-checks/_build/face.png 762851 bytes
+OK setup/missions/181/apply181.cjs 3040 bytes
+OK setup/missions/181/copy181.json 4778 bytes
+OK scripts/li-visual-check.mjs 3797 bytes
+OK linkedin/kit/base.css 4133 bytes
+OK linkedin/TASTE-LOG.md 2136 bytes
+li-visual-check linkedin/posts/2026-12-03-agent-checks | html 1 | red 0
+OK  page background #fff
+OK  layout "github-pr-checks" is new vs the last 7 posts
+li-visual-check linkedin/posts/2026-12-02-lemo-opuscar | html 1 | red 0
+OK  page background #fff
+OK  layout "youtube-channel-page" is new vs the last 7 posts
+TEMPLATE li-2026-12-02-lemo-opuscar
+FINAL li-2026-12-03-agent-checks | tabs linkedin,facebook,substack_note,pinterest,x | empty none | li chars 1400
+FILE files/2026-12-03/li-agent-checks.gif ok
+FILE files/2026-12-03/li-agent-checks-still.png ok
+FILE assets/thumbs/li-2026-12-03-agent-checks.png ok
+DUE 2026-12-03 17 | facebook:fbg-2026-12-07-meme-sandcastle-users, facebook:fbg-2026-12-17-meme-is-this-ai, facebook:fbg-2026-12-18-meme-renaissance-idea, facebook:fbg-2027-01-06-meme-dialog-tokens, facebook:fbg-2027-01-08-meme-tweet-junior-senior, reel:reel-93, reel:reel-94, single:ig-2026-12-03-px-developer-2016-2026, single:ig-2026-12-03-px-no-burnout-builder, single:ig-2026-12-03-px-rf-vitamin-d, x:x-2026-12-03-xv-vibe-myths, carousel:ig-2026-12-03-mp4-free-ai-video-tools, carousel:ig-2026-12-03-sc-prompting-deck, threads:2026-12-03-threads-oss-ui, threads:2026-12-03-threads-oss-ming-3-0-tts, threads:2026-12-03-threads-meme-freelancers-know, linkedin:li-2026-12-03-agent-checks
+board.json valid
+LINKCHECK server up true | pieces 1213 | local links 3591 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1211,"bad":0},"main":{"ok":1104,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"note_image":{"ok":1,"bad":0},"slide":{"ok":670,"bad":0},"pin":{"ok":4,"bad":0},"slides":{"ok":110,"bad":0},"cover":{"ok":35,"bad":0},"still":{"ok":5,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":30,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":1,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":1,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":149,"bad":0},"start_here":{"ok":30,"bad":0},"diagram":{"ok":29,"bad":0}}
+SLOP SCAN linkedin/posts/2026-12-03-agent-checks/linkedin.txt: score 100 | red 0 | amber 0 | 1388 chars | line 1 52 chars
+  ok    Line 1 length [52 chars, 10 words]
+  ok    Length [1388 chars]
+  ok    Has a number
+COMMITTED
