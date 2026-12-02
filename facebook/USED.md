@@ -307,3 +307,12 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2027-01-12 | meme-podium-excuses | meme (podium) | humor | podium reasons app not live picking a name waiting next model redesigning logo |
 | 2027-01-12 | meme-search-claude-code | meme (search) | humor | google autocomplete claude code undo everything changed 40 files how to say stop thank you plan mode |
 | 2027-01-12 | meme-dictn-agent | meme (dictn) | humor | dictionary AI agent does tasks while you watch nervously, intern never sleeps never asks, 400 new files |
+| 2026-12-03 | fbg-meme-missing-usage-limit | Missing poster: my Claude usage limit | Have you seen it? Last seen in the middle of my refactor. |
+| 2026-12-04 | fbg-meme-claude-hospital-context | Claude in hospital: context 100% | Tag the friend who pastes the whole repo "for context". |
+| 2026-12-05 | fbg-meme-lock-screen-2pm | My lock screen at 2 PM | 2 PM on a Wednesday. Every single week. |
+| 2026-12-06 | fbg-meme-claude-court-absolutely-right | Claude in court: You are absolutely right | Claude's only defense in every case. |
+| 2026-12-07 | fbg-meme-ai-launch-week-poster | Every AI launch week fight poster | Every launch week, three #1 models. Who's actually your #1? |
+| 2026-12-08 | fbg-meme-ai-wedding-objection | Committing to one AI tool | Me finally committing to one AI tool. The ex is not taking it well. |
+| 2026-12-09 | fbg-meme-deepseek-interview-free | DeepSeek at the job interview | Same skills. $0. HR is sweating. |
+| 2026-12-10 | fbg-meme-claude-no-yes-purple | Claude says no to clean UI, yes to purple | Claude's design process in one picture. |
+| 2026-12-11 | fbg-meme-expanding-brain-make-it-work | Expanding brain: telling Claude make it work | Peak engineering. Which brain are you? |
