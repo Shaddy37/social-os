@@ -1,0 +1,30 @@
+MISSION 182 RUN (li182), 2026-12-03 06:58 UTC
+unzipped 6652495 bytes
+OK dashboard/files/2026-12-03/li-playwright-20.gif 1985586 bytes
+OK dashboard/files/2026-12-03/li-playwright-20-still.png 871811 bytes
+OK dashboard/assets/thumbs/li-2026-12-03-playwright-20.png 210773 bytes
+OK linkedin/posts/2026-12-03-playwright-20/linkedin.txt 1758 bytes
+OK linkedin/posts/2026-12-03-playwright-20/_build/playwright.html 17068 bytes
+OK linkedin/posts/2026-12-03-playwright-20/_build/face.png 762851 bytes
+OK setup/missions/182/apply182.cjs 2994 bytes
+OK setup/missions/182/copy182.json 5223 bytes
+OK scripts/li-visual-check.mjs 5097 bytes
+li-visual-check linkedin/posts/2026-12-03-playwright-20 | html 2 | red 0
+OK  page background #fff
+OK  layout "hub-ring-20" is new vs the last 7 posts
+OK  frame "diagram" differs from the previous post (scene)
+TEMPLATE li-2026-12-03-agent-checks
+FINAL li-2026-12-03-playwright-20 | tabs linkedin,facebook,substack_note,pinterest,x | empty none | li chars 1681
+FILE files/2026-12-03/li-playwright-20.gif ok
+FILE files/2026-12-03/li-playwright-20-still.png ok
+FILE assets/thumbs/li-2026-12-03-playwright-20.png ok
+DUE 2026-12-03 19 | facebook:fbg-2026-12-07-meme-sandcastle-users, facebook:fbg-2026-12-17-meme-is-this-ai, facebook:fbg-2026-12-18-meme-renaissance-idea, facebook:fbg-2027-01-06-meme-dialog-tokens, facebook:fbg-2027-01-08-meme-tweet-junior-senior, reel:reel-93, reel:reel-94, single:ig-2026-12-03-px-developer-2016-2026, single:ig-2026-12-03-px-no-burnout-builder, single:ig-2026-12-03-px-rf-vitamin-d, x:x-2026-12-03-xv-vibe-myths, carousel:ig-2026-12-03-mp4-free-ai-video-tools, carousel:ig-2026-12-03-sc-prompting-deck, threads:2026-12-03-threads-oss-ui, threads:2026-12-03-threads-oss-ming-3-0-tts, threads:2026-12-03-threads-meme-freelancers-know, linkedin:li-2026-12-03-agent-checks, facebook:fbg-2026-12-03-meme-missing-usage-limit, linkedin:li-2026-12-03-playwright-20
+board.json valid
+LINKCHECK server up true | pieces 1228 | local links 3623 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1226,"bad":0},"main":{"ok":1119,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"note_image":{"ok":1,"bad":0},"slide":{"ok":670,"bad":0},"pin":{"ok":5,"bad":0},"slides":{"ok":110,"bad":0},"cover":{"ok":36,"bad":0},"still":{"ok":5,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":30,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":1,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":1,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":149,"bad":0},"start_here":{"ok":30,"bad":0},"diagram":{"ok":29,"bad":0}}
+SLOP SCAN linkedin/posts/2026-12-03-playwright-20/linkedin.txt: score 95 | red 0 | amber 1 | 1669 chars | line 1 41 chars
+  AMBER Lecturing tone [1 I/my vs 7 you/your] : More "I did" than "you should"
+  ok    Line 1 length [41 chars, 8 words]
+  ok    Length [1669 chars]
+  ok    Has a number
+COMMITTED
