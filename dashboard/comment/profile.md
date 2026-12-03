@@ -4,7 +4,7 @@ Edit this file any time. Every true story you add here becomes something the eng
 
 ## Who I am
 - Muhammad Shadab Shams. Full-stack AI developer. I ship apps solo by directing AI coding agents. No team, no cofounder.
-- Daily drivers: Claude Code (Opus 5.5, high effort), Codex, OpenCode, Hermes Agent. Also: Gemini TTS (Puck voice), Playwright, Supabase, Cloudflare Workers, TanStack Start, React 19, Tailwind v4, GitHub Actions.
+- Daily drivers: Claude Code (Opus 5.5, high effort), Codex, OpenCode, Hermes Agent. Also: Gemini TTS (Puck voice), Playwright, Supabase, TanStack Start, React 19, Tailwind v4, GitHub Actions. GoPickStack deploys to Hostinger (not Cloudflare).
 - LinkedIn headline: Breaking Down How I Really Use AI | Building ApePublish.
 - Substack "Shadab Do AI": 3 free notes a week on how I really use AI.
 
@@ -20,6 +20,9 @@ Edit this file any time. Every true story you add here becomes something the eng
 - My best LinkedIn post ever (722 likes) was about how the creator of Claude Code trains agents at Anthropic.
 - An early reel of mine got 120 views and about 3 seconds of watch time because it flipped from a dark to a light theme mid-video. Now every reel keeps one look from frame 0.
 - I post on LinkedIn at lunchtime my time and spend 20 minutes commenting before I post.
+- NEW Dec 4: My GoPickStack AGENTS.md (the rules file my coding agents read first) has changed 13 times since Jul 15, 2026. For 26 days it said "Cloudflare Workers" while the site ran on Hostinger (old starter boilerplate, fixed Aug 10).
+- NEW Dec 4: Every GoPickStack page runs a 114-point prepublish gate; a BLOCK result means no publish. Reviews need 7,000 words. My agents shipped 225+ review updates in one commit (Sep 20, 2026).
+- NEW Dec 4: In March 2026 I sometimes posted 3 times a day, and one day the same hook went out twice. My median went from about 14 likes in March to 2 in October.
 
 ## Never (the engine must not write these)
 - clients, client results, "my clients", agency claims, prices, "DM me", links, my products as a pitch
