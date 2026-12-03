@@ -1,0 +1,47 @@
+﻿I'd install this before any paid AI tool.
+⠀
+Here are 20 jobs it runs for you, for free:
+⠀
+Playwright is Microsoft's free browser robot.
+Its MCP server lets Claude Code click, type and read.
+⠀
+No paid plan. No extension. One line to add it.
+⠀
+Test and watch (1 to 6):
+1. Sign-up test: signs up like a new user.
+2. Dead link hunt: lists broken links in a sheet.
+3. Competitor shots: saves 10 homepages in one go.
+4. Price watch: posts every pricing change to Slack.
+5. Checkout test: runs a full Stripe test-mode order.
+6. Phone check: opens your site as an iPhone and Pixel.
+⠀
+Bugs show up in a test run, not a refund email.
+⠀
+Fill, grab and audit (7 to 10):
+7. Form filler: fills a form once per sheet row.
+8. Table grabber: copies web tables into a sheet.
+9. SEO audit: flags any missing title or meta tag.
+10. Screen reader pass: flags buttons with no label.
+⠀
+The boring browser work, done while you code.
+⠀
+Guard and save (11 to 15):
+11. Login guard: tests your login each morning.
+12. Test writer: saves its clicks as a test file.
+13. Bug repro: follows a GitHub issue to confirm it.
+14. Page to PDF: turns any web page into a clean PDF.
+15. Job radar: sends new careers page roles to Notion.
+⠀
+Your morning checks run before you open the laptop.
+⠀
+Research and launch (16 to 20):
+16. Reddit pulse: sums up a subreddit's pain.
+17. Dark mode check: shows what dark mode breaks.
+18. Visual diff: sends homepage changes into Slack.
+19. Launch forms: fills in product directory signups.
+20. Deploy smoke test: checks your site after a deploy.
+⠀
+Launch day stops being a guessing game.
+⠀
+Add it once, then ask in plain English.
+The free server → github.com/microsoft/playwright-mcp

@@ -56870,6 +56870,80 @@
    "due": "2026-12-11",
    "note": "FB group meme, new logo-head format (Dec 2 strategy). Post evening PKT. No links in the post.",
    "posted": {}
+  },
+  {
+   "type": "linkedin",
+   "made": "2026-12-03",
+   "files": {
+    "main": "files/2026-12-03/li-playwright-20.gif",
+    "cover": "files/2026-12-03/li-playwright-20-still.png",
+    "pin": "files/2026-12-03/li-playwright-20-still.png"
+   },
+   "thumb": "assets/thumbs/li-2026-12-03-playwright-20.png",
+   "style": "Charlie logo roster",
+   "due": "2026-12-03",
+   "id": "li-2026-12-03-playwright-20",
+   "title": "LinkedIn: 20 browser jobs Claude Code does with Playwright (ring GIF)",
+   "note": "Thu Dec 3 · POSTED on LinkedIn by Shadab (GIF). Repurpose now: FB profile, Substack Note and Pinterest get the still PNG, X gets the GIF with the repo link in the reply. Charlie Hills ring layout in Shadab look, 20 logos wired 1:1, passed npm run li:check.",
+   "status": {
+    "linkedin": "posted",
+    "facebook": "ready",
+    "substack_note": "ready",
+    "pinterest": "ready",
+    "x": "ready"
+   },
+   "posted": {
+    "linkedin": "2026-12-03"
+   },
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (POSTED Thu Dec 3 by Shadab, GIF)",
+      "text": "I'd install this before any paid AI tool.\n⠀\nHere are 20 jobs it runs for you, for free:\n⠀\nPlaywright is Microsoft's free browser robot.\nIts MCP server lets Claude Code click, type and read.\n⠀\nNo paid plan. No extension. One line to add it.\n⠀\nTest and watch (1 to 6):\n1. Sign-up test: signs up like a new user.\n2. Dead link hunt: lists broken links in a sheet.\n3. Competitor shots: saves 10 homepages in one go.\n4. Price watch: posts every pricing change to Slack.\n5. Checkout test: runs a full Stripe test-mode order.\n6. Phone check: opens your site as an iPhone and Pixel.\n⠀\nBugs show up in a test run, not a refund email.\n⠀\nFill, grab and audit (7 to 10):\n7. Form filler: fills a form once per sheet row.\n8. Table grabber: copies web tables into a sheet.\n9. SEO audit: flags any missing title or meta tag.\n10. Screen reader pass: flags buttons with no label.\n⠀\nThe boring browser work, done while you code.\n⠀\nGuard and save (11 to 15):\n11. Login guard: tests your login each morning.\n12. Test writer: saves its clicks as a test file.\n13. Bug repro: follows a GitHub issue to confirm it.\n14. Page to PDF: turns any web page into a clean PDF.\n15. Job radar: sends new careers page roles to Notion.\n⠀\nYour morning checks run before you open the laptop.\n⠀\nResearch and launch (16 to 20):\n16. Reddit pulse: sums up a subreddit's pain.\n17. Dark mode check: shows what dark mode breaks.\n18. Visual diff: sends homepage changes into Slack.\n19. Launch forms: fills in product directory signups.\n20. Deploy smoke test: checks your site after a deploy.\n⠀\nLaunch day stops being a guessing game.\n⠀\nAdd it once, then ask in plain English.\nThe free server → github.com/microsoft/playwright-mcp"
+     },
+     {
+      "label": "5 hook options (#1 is live)",
+      "text": "5 HOOK OPTIONS (line 1). #1 is the one you posted.\n⠀\n1) I'd install this before any paid AI tool.\n2) My favourite free MCP clicks a browser for me.\n3) I'd give every agent a browser before anything else.\n4) One free install gave my agent eyes and hands.\n5) I'd test my site with this before hiring a tester.\n⠀\nLine 2 stays: Here are 20 jobs it runs for you, for free:"
+     },
+     {
+      "label": "C1 (optional tip)",
+      "text": "Tip: start with the sign-up test. It finds the bugs a new user hits first."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "FB profile (attach the still PNG)",
+      "text": "I'd install this before any paid AI tool.\n⠀\nPlaywright MCP is free and open source, from Microsoft. It lets Claude Code open a real browser, click, type and read the page.\n⠀\n20 jobs it can run for you are on the graphic. 5 to start with:\n⠀\n1. Sign-up test: signs up like a new user and reports what broke.\n2. Dead link hunt: lists every broken link in a sheet.\n3. Checkout test: runs a full Stripe test-mode order.\n4. Phone check: opens your site as an iPhone and a Pixel.\n5. Deploy smoke test: checks your site after every deploy.\n⠀\nNo paid plan. One line to add it.\n⠀\nThe free server: github.com/microsoft/playwright-mcp"
+     }
+    ],
+    "substack_note": [
+     {
+      "label": "Substack Note (attach the still PNG)",
+      "text": "Playwright MCP gives Claude Code a real browser. Free, open source, from Microsoft.\n⠀\nI mapped 20 jobs it can run: sign-up tests, dead link hunts, Stripe checkout tests, competitor screenshots, SEO audits and deploy smoke tests.\n⠀\nAdd it once, then ask in plain English.\n⠀\ngithub.com/microsoft/playwright-mcp"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "20 Browser Jobs Claude Code Does with Playwright MCP (Free)"
+     },
+     {
+      "label": "Pin description",
+      "text": "Playwright MCP cheat sheet: 20 browser automations Claude Code runs with Microsoft's free, open source Playwright MCP server. Sign-up tests, dead link checks, Stripe checkout tests, iPhone and Pixel screenshots, SEO audits, dark mode checks and deploy smoke tests. Save it for your next build."
+     }
+    ],
+    "x": [
+     {
+      "label": "X post (attach the GIF, no link here)",
+      "text": "Playwright MCP gives Claude Code a real browser.\n\nFree. Open source. One line to add.\n\n20 jobs it runs for you: sign-up tests, dead links, Stripe checkouts, phone views, SEO audits, deploy checks.\n\nServer in the reply."
+     },
+     {
+      "label": "X reply (the link)",
+      "text": "Playwright MCP: github.com/microsoft/playwright-mcp\n\nAdd it once, then ask Claude Code in plain English."
+     }
+    ]
+   },
+   "alt": "A white infographic titled 20 Browser Jobs Claude Code Does with Playwright. A violet to orange gradient circle in the centre holds the Claude Code and Playwright logos and the line Free and open source, one MCP server. 20 numbered cards ring the edge, each with a job, one line on what it does and the tools it uses, such as Sign-up test, Dead link hunt, Checkout test with Stripe, Phone check on iPhone and Android, SEO audit, Job radar into Notion and Deploy smoke test after a Vercel deploy. Each card is wired by a dotted line to its own logo, and each logo to the centre. Footer: Muhammad Shadab Shams with his sticker and a free weekly AI build guide at shadabdoai.substack.com."
   }
  ],
  "labels": {

@@ -243,3 +243,4 @@ rv94 · 2026-11-28 · reel-105 reel-106 reel-107 on the board (creators Dec 1, S
 181b · 2026-12-02 · Dec 3 LinkedIn graphic rebuilt as an airport security scene (frame scene); li:check adds frame-vs-previous-post + 12px minimum text; CHARLIE-LATEST.md
 180 · 2026-12-02 · 9 new FB group memes Dec 3 to 11
 fb183 · 2026-12-02 · captions for the 9 new FB memes
+182 · 2026-12-03 · Playwright 20 posted on LinkedIn Dec 3; FB, Substack Note, X, Pinterest versions on the board

@@ -1,0 +1,2 @@
+MCP_T=['github','supabase','figma','sentry','linear','stripe','playwright','chrome','vercel','cloudflare','notion','slack','jira','clickup','asana','canva','postgresql','linear','supabase','github']
+PW_T=['playwright','googlesheets','chrome','slack','stripe','apple','chrome','googlesheets','google','playwright','slack','github','github','chrome','notion','reddit','playwright','slack','chrome','vercel']

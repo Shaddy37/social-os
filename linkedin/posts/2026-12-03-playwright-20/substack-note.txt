@@ -1,0 +1,7 @@
+﻿Playwright MCP gives Claude Code a real browser. Free, open source, from Microsoft.
+⠀
+I mapped 20 jobs it can run: sign-up tests, dead link hunts, Stripe checkout tests, competitor screenshots, SEO audits and deploy smoke tests.
+⠀
+Add it once, then ask in plain English.
+⠀
+github.com/microsoft/playwright-mcp

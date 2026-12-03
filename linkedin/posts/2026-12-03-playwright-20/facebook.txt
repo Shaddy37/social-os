@@ -1,0 +1,15 @@
+﻿I'd install this before any paid AI tool.
+⠀
+Playwright MCP is free and open source, from Microsoft. It lets Claude Code open a real browser, click, type and read the page.
+⠀
+20 jobs it can run for you are on the graphic. 5 to start with:
+⠀
+1. Sign-up test: signs up like a new user and reports what broke.
+2. Dead link hunt: lists every broken link in a sheet.
+3. Checkout test: runs a full Stripe test-mode order.
+4. Phone check: opens your site as an iPhone and a Pixel.
+5. Deploy smoke test: checks your site after every deploy.
+⠀
+No paid plan. One line to add it.
+⠀
+The free server: github.com/microsoft/playwright-mcp
