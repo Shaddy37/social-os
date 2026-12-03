@@ -1,0 +1,9 @@
+topic: 16 paid startup apps and their free open source twins (LinkedIn) + 12 paid AI apps and their twins (FB, Substack Note, X, Threads, Pinterest)
+layout: paid-vs-free-split
+frame: data
+pillar: Tool Breakdowns (MOFU)
+ask: save (no comment word, no link in the post)
+due: LinkedIn Fri 2026-12-04, 12 to 1 PM PKT
+facts: every repo, star count and licence read from GitHub on Dec 3, 2026 (see _build/facts-*.json). Logos: simple-icons or the project's own repo, nothing redrawn.
+dropped (no verifiable logo or repo): Slack, DocuSign, Airtable/NocoDB (Sustainable Use License, not open source), Midjourney, ElevenLabs/Kokoro, Otter, Topaz, Devin, bolt.diy
+rebuild: cd _build && python3 gen.py && node chk.cjs && node rec.cjs (then ffmpeg palette GIF, 12 fps, 3.5 s hold)

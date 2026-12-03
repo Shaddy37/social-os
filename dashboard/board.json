@@ -56969,6 +56969,103 @@
    },
    "alt": "A white infographic titled 20 Browser Jobs Claude Code Does with Playwright. A violet to orange gradient circle in the centre holds the Claude Code and Playwright logos and the line Free and open source, one MCP server. 20 numbered cards ring the edge, each with a job, one line on what it does and the tools it uses, such as Sign-up test, Dead link hunt, Checkout test with Stripe, Phone check on iPhone and Android, SEO audit, Job radar into Notion and Deploy smoke test after a Vercel deploy. Each card is wired by a dotted line to its own logo, and each logo to the centre. Footer: Muhammad Shadab Shams with his sticker and a free weekly AI build guide at shadabdoai.substack.com.",
    "skipped": {}
+  },
+  {
+   "type": "linkedin",
+   "made": "2026-12-03",
+   "files": {
+    "main": "files/2026-12-04/li-startup-16.gif",
+    "cover": "files/2026-12-04/li-startup-16-still.png",
+    "pin": "files/2026-12-04/li-startup-16-still.png"
+   },
+   "thumb": "assets/thumbs/li-2026-12-04-startup-16.png",
+   "style": "Charlie logo roster",
+   "due": "2026-12-04",
+   "id": "li-2026-12-04-startup-16",
+   "title": "LinkedIn: 16 paid startup apps and their free open source twins (paid vs free GIF)",
+   "note": "Fri Dec 4 · LinkedIn only, 12 to 1 PM PKT, GIF. Umami tip as first comment. 16 pairs, real logos (simple-icons or the project repo), stars and licences read from GitHub Dec 3. The AI 12 version goes to the other platforms (piece oss-2026-12-04-ai-12).",
+   "status": {
+    "linkedin": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (Fri Dec 4, 12 to 1 PM PKT, GIF)",
+      "text": "16 paid apps in a startup stack have a free open source twin.\nI checked every GitHub repo today. Here they are:\n⠀\nFree here means $0 in licences.\nYou still pay for a server and an hour of setup.\n⠀\nBuild and ship (1 to 4):\n1. Firebase → Supabase (115.8k stars): Postgres, auth and storage.\n2. Vercel → Coolify (67.6k): deploys to your own server.\n3. Postman → Bruno (48.7k): API collections as files in git.\n4. 1Password → Vaultwarden (72.1k): works with the Bitwarden apps.\n⠀\nYour backend, your server, your data.\n⠀\nPlan and design (5 to 8):\n5. Notion → AFFiNE (82.0k): docs and whiteboards in one.\n6. Jira → Plane (63.7k): tasks, sprints and triage.\n7. Figma → Penpot (63.1k): design and prototypes in the browser.\n8. Calendly → Cal.diy (50.6k): booking links, from the Cal.com team.\n⠀\nSell and support (9 to 12):\n9. HubSpot → Twenty (61.9k): an open CRM.\n10. Intercom → Chatwoot (41.0k): live chat and a help desk.\n11. Mailchimp → Listmonk (24.6k): newsletters from one binary.\n12. Zapier → Activepieces (25.9k): automations, about 400 MCP servers.\n⠀\nRun the team (13 to 16):\n13. Google Analytics → Umami (40.6k): analytics with no cookies.\n14. Dropbox → Nextcloud (37.7k): your own file cloud.\n15. Zoom → Jitsi Meet (30.3k): video calls you host.\n16. Loom → Cap (25.9k): screen recordings by link.\n⠀\nTesting 224+ tools for GoPickStack taught me one rule:\nread the licence before the star count.\n\"MIT core\" means the main app is open and the enterprise parts are not.\n⠀\nSave this for your next tool audit."
+     },
+     {
+      "label": "5 hook options (#1 is in the post)",
+      "text": "5 HOOK OPTIONS (line 1). Line 2 stays: I checked every GitHub repo today. Here they are:\n⠀\n1) 16 paid apps in a startup stack have a free open source twin.\n2) I'd check these 16 free twins before renewing any startup tool.\n3) 16 startup tools you pay for, and the free ones that do the job.\n4) Your startup stack has 16 free open source twins on GitHub.\n5) Before your next SaaS renewal, check these 16 free twins."
+     },
+     {
+      "label": "C1 (first comment tip)",
+      "text": "Tip: start with Umami. It runs from one docker compose file, and you see your traffic the same day."
+     }
+    ]
+   },
+   "alt": "A white infographic titled 16 paid apps in a startup stack, and their free open source twins. On the left, a grey column of 16 paid apps, each marked cancelled: Firebase, Notion, 1Password, Vercel, Jira, Figma, HubSpot, Calendly, Postman, Intercom, Google Analytics, Dropbox, Zoom, Loom, Zapier and Mailchimp. Arrows point to a column of 16 open source twins with logo, GitHub stars and licence: Supabase 115.8k Apache-2.0, AFFiNE 82.0k, Vaultwarden 72.1k, Coolify 67.6k, Plane 63.7k, Penpot 63.1k, Twenty 61.9k, Cal.diy 50.6k, Bruno 48.7k, Chatwoot 41.0k, Umami 40.6k, Nextcloud 37.7k, Jitsi Meet 30.3k, Cap 25.9k, Activepieces 25.9k and Listmonk 24.6k. A total row says $0 in licences for all 16, you still pay for a server or hardware, an API key if you pick one, and an hour of setup. Byline: Muhammad Shadab Shams with his sticker. Footer: free weekly AI build guide at shadabdoai.substack.com."
+  },
+  {
+   "type": "linkedin",
+   "made": "2026-12-03",
+   "files": {
+    "main": "files/2026-12-04/oss-ai-12.gif",
+    "cover": "files/2026-12-04/oss-ai-12-still.png",
+    "pin": "files/2026-12-04/oss-ai-12-still.png"
+   },
+   "thumb": "assets/thumbs/oss-2026-12-04-ai-12.png",
+   "style": "Charlie logo roster",
+   "due": "2026-12-04",
+   "id": "oss-2026-12-04-ai-12",
+   "title": "FB, Substack Note, X, Pinterest: 12 paid AI apps and their free open source twins",
+   "note": "Fri Dec 4 · NOT for LinkedIn (LinkedIn gets the startup 16). FB profile, Substack Note and Pinterest get the still PNG, X gets the GIF with the repos in 2 replies. Threads text: linkedin/posts/2026-12-04-startup-16/ai12/threads.txt. 12 pairs: Midjourney, ElevenLabs, Otter and Topaz dropped (no verifiable logo).",
+   "status": {
+    "facebook": "ready",
+    "substack_note": "ready",
+    "x": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "facebook": [
+     {
+      "label": "FB profile (attach the still PNG)",
+      "text": "12 AI apps people pay for have a free, open source twin.\n⠀\nI checked every one on GitHub today. Sorted by stars:\n⠀\n1. Cursor → OpenCode (230.8k stars): the open source coding agent, in your terminal.\n2. ChatGPT → Ollama (189.0k stars): runs open models on your own computer.\n3. Adobe Photoshop → ComfyUI (149.8k stars): images and video with open models, in a node editor.\n4. Replit Agent → OpenHands (94.8k stars): an AI agent that writes code and runs commands.\n5. NotebookLM → Open Notebook (42.4k stars): an open take on NotebookLM.\n6. Perplexity → Vane (was Perplexica) (38.4k stars): AI answers with sources.\n7. GitHub Copilot → Continue (36.6k stars): a coding agent inside VS Code and JetBrains.\n8. remove.bg → rembg (25.9k stars): removes image backgrounds offline.\n9. Zapier → Activepieces (25.9k stars): automations and AI agents.\n10. DeepL → LibreTranslate (17.9k stars): a translation API you self-host.\n11. Grammarly → LanguageTool (15.3k stars): grammar and style for 25+ languages.\n12. Suno → ACE-Step (5.2k stars): a music model: text and lyrics in, songs out.\n⠀\nFree means $0 in licences. You still need a decent computer or a server, and some of them want an API key.\n⠀\nSave this for the next time a renewal email shows up."
+     }
+    ],
+    "substack_note": [
+     {
+      "label": "Substack Note (attach the still PNG)",
+      "text": "12 AI apps people pay for have a free, open source twin on GitHub.\n⠀\nCursor → OpenCode (230.8k stars). ChatGPT → Ollama (189.0k). NotebookLM → Open Notebook (42.4k). Perplexity → Vane (38.4k). Suno → ACE-Step (5.2k).\n⠀\nFree means $0 in licences, not $0 in effort. You still need a computer or a server, and an hour of setup.\n⠀\nThe full list of 12 is on the graphic."
+     }
+    ],
+    "x": [
+     {
+      "label": "Post (attach the GIF)",
+      "text": "12 AI apps you pay for, and their free open source twins.\n\nCursor → OpenCode\nChatGPT → Ollama\nPerplexity → Vane\nNotebookLM → Open Notebook\nSuno → ACE-Step\n+ 7 more on the card.\n\nStars read today on GitHub. Repos in the reply."
+     },
+     {
+      "label": "Reply 1",
+      "text": "The repos:\ngithub.com/anomalyco/opencode\ngithub.com/ollama/ollama\ngithub.com/Comfy-Org/ComfyUI\ngithub.com/OpenHands/OpenHands\ngithub.com/lfnovo/open-notebook\ngithub.com/ItzCrazyKns/Vane"
+     },
+     {
+      "label": "Reply 2",
+      "text": "github.com/continuedev/continue\ngithub.com/danielgatis/rembg\ngithub.com/activepieces/activepieces\ngithub.com/LibreTranslate/LibreTranslate\ngithub.com/languagetool-org/languagetool\ngithub.com/ACE-Music/ACE-Step"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "12 Free Open Source Alternatives to Paid AI Apps (2026)"
+     },
+     {
+      "label": "Pin description (still PNG)",
+      "text": "Free open source alternatives to paid AI apps, sorted by GitHub stars (Dec 2026): Cursor to OpenCode, ChatGPT to Ollama, Photoshop AI to ComfyUI, Replit Agent to OpenHands, NotebookLM to Open Notebook, Perplexity to Vane, GitHub Copilot to Continue, remove.bg to rembg, Zapier to Activepieces, DeepL to LibreTranslate, Grammarly to LanguageTool, Suno to ACE-Step. Licences and stars on every row. Save it for your next AI tool audit."
+     }
+    ]
+   },
+   "alt": "A white infographic titled 12 AI apps you pay for, and their free open source twins. A grey column lists 12 paid apps marked cancelled: Cursor, ChatGPT, Adobe Photoshop, Replit Agent, NotebookLM, Perplexity, GitHub Copilot, remove.bg, Zapier, DeepL, Grammarly and Suno. Arrows point to their open source twins with logo, GitHub stars, licence and one line on what each does: OpenCode 230.8k, Ollama 189.0k, ComfyUI 149.8k, OpenHands 94.8k, Open Notebook 42.4k, Vane 38.4k, Continue 36.6k, rembg 25.9k, Activepieces 25.9k, LibreTranslate 17.9k, LanguageTool 15.3k and ACE-Step 5.2k. A total row says $0 in licences for all 12. Byline: Muhammad Shadab Shams with his sticker. Footer: shadabdoai.substack.com."
   }
  ],
  "labels": {

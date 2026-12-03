@@ -1,0 +1,20 @@
+12 AI apps people pay for have a free, open source twin.
+⠀
+I checked every one on GitHub today. Sorted by stars:
+⠀
+1. Cursor → OpenCode (230.8k stars): the open source coding agent, in your terminal.
+2. ChatGPT → Ollama (189.0k stars): runs open models on your own computer.
+3. Adobe Photoshop → ComfyUI (149.8k stars): images and video with open models, in a node editor.
+4. Replit Agent → OpenHands (94.8k stars): an AI agent that writes code and runs commands.
+5. NotebookLM → Open Notebook (42.4k stars): an open take on NotebookLM.
+6. Perplexity → Vane (was Perplexica) (38.4k stars): AI answers with sources.
+7. GitHub Copilot → Continue (36.6k stars): a coding agent inside VS Code and JetBrains.
+8. remove.bg → rembg (25.9k stars): removes image backgrounds offline.
+9. Zapier → Activepieces (25.9k stars): automations and AI agents.
+10. DeepL → LibreTranslate (17.9k stars): a translation API you self-host.
+11. Grammarly → LanguageTool (15.3k stars): grammar and style for 25+ languages.
+12. Suno → ACE-Step (5.2k stars): a music model: text and lyrics in, songs out.
+⠀
+Free means $0 in licences. You still need a decent computer or a server, and some of them want an API key.
+⠀
+Save this for the next time a renewal email shows up.
