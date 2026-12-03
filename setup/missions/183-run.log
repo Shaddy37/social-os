@@ -1,0 +1,42 @@
+MISSION 183 RUN (li183), 2026-12-03 18:03 UTC
+unzipped 15261102 bytes
+OK dashboard/files/2026-12-04/li-startup-16.gif 2094867 bytes
+OK dashboard/files/2026-12-04/li-startup-16-still.png 678958 bytes
+OK dashboard/files/2026-12-04/oss-ai-12.gif 1931265 bytes
+OK dashboard/files/2026-12-04/oss-ai-12-still.png 634546 bytes
+OK dashboard/assets/thumbs/li-2026-12-04-startup-16.png 170341 bytes
+OK dashboard/assets/thumbs/oss-2026-12-04-ai-12.png 163367 bytes
+OK linkedin/posts/2026-12-04-startup-16/linkedin.txt 1556 bytes
+OK linkedin/posts/2026-12-04-startup-16/brief.txt 769 bytes
+OK linkedin/posts/2026-12-04-startup-16/ai12/threads.txt 284 bytes
+OK linkedin/posts/2026-12-04-startup-16/_build/startup16.html 15257 bytes
+OK linkedin/posts/2026-12-04-startup-16/_build/ai12.html 13391 bytes
+OK linkedin/posts/2026-12-04-startup-16/_build/face.png 762851 bytes
+OK setup/missions/183/apply183.cjs 3636 bytes
+OK setup/missions/183/copy183.json 7350 bytes
+OK scripts/li-visual-check.mjs 5097 bytes
+li-visual-check linkedin/posts/2026-12-04-startup-16 | html 2 | red 0
+OK  page background #fff
+OK  layout "paid-vs-free-split" is new vs the last 7 posts
+OK  frame "data" differs from the previous post (diagram)
+TEMPLATE li-2026-12-03-playwright-20
+ADDED li-2026-12-04-startup-16
+FINAL li-2026-12-04-startup-16 | tabs linkedin | blocks linkedin:3 | empty none
+FILE files/2026-12-04/li-startup-16.gif ok
+FILE files/2026-12-04/li-startup-16-still.png ok
+FILE assets/thumbs/li-2026-12-04-startup-16.png ok
+ADDED oss-2026-12-04-ai-12
+FINAL oss-2026-12-04-ai-12 | tabs facebook,substack_note,x,pinterest | blocks facebook:1 substack_note:1 x:3 pinterest:2 | empty none
+FILE files/2026-12-04/oss-ai-12.gif ok
+FILE files/2026-12-04/oss-ai-12-still.png ok
+FILE assets/thumbs/oss-2026-12-04-ai-12.png ok
+DUE 2026-12-04 21 | facebook:fbg-2026-12-03-meme-junior-then-now, facebook:fbg-2026-12-03-meme-trust-rows, facebook:fbg-2026-12-04-vsfact-dev-trust-gap, facebook:fbg-2026-12-04-take-reading-code-skill, facebook:fbg-2026-12-16-meme-vibe-coding-definition, facebook:fbg-2027-01-07-meme-facade-app, facebook:fbg-2027-01-07-meme-pie-meeting, reel:reel-95, reel:reel-88, single:ig-2026-12-04-px-desk-18-22-26, single:ig-2026-12-04-px-free-life-changers, single:ig-2026-12-04-px-rf-searches-over-years, x:x-2026-12-04-xv-bookmark-post, carousel:ig-2026-12-04-mp4-free-ai-voice-tools, carousel:ig-2026-12-04-sc-what-is-an-ai-agent, threads:2026-12-04-threads-oss-soduwork, threads:2026-12-04-threads-oss-openset-llm, threads:2026-12-04-threads-meme-don-t-ask, facebook:fbg-2026-12-04-meme-claude-hospital-context, linkedin:li-2026-12-04-startup-16, linkedin:oss-2026-12-04-ai-12
+board.json valid
+LINKCHECK server up true | pieces 1230 | local links 3631 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1228,"bad":0},"main":{"ok":1121,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"pin":{"ok":7,"bad":0},"slide":{"ok":670,"bad":0},"note_image":{"ok":1,"bad":0},"slides":{"ok":110,"bad":0},"cover":{"ok":38,"bad":0},"still":{"ok":5,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":30,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":1,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":1,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"start_here":{"ok":30,"bad":0},"diagram":{"ok":29,"bad":0},"texts":{"ok":149,"bad":0}}
+SLOP SCAN linkedin/posts/2026-12-04-startup-16/linkedin.txt: score 95 | red 0 | amber 1 | 1499 chars | line 1 61 chars
+  AMBER Lecturing tone [2 I/my vs 8 you/your] : More "I did" than "you should"
+  ok    Line 1 length [61 chars, 13 words]
+  ok    Length [1499 chars]
+  ok    Has a number
+COMMITTED
