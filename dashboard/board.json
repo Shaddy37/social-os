@@ -50235,9 +50235,11 @@
     "src_texts": "threads/THREADS-posts-2026-12-03.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-12-03T11:06"
+   },
    "copy": {
     "threads": [
      {
@@ -50249,7 +50251,8 @@
    "alt": "Screenshot of the vercel-labs/ui README on GitHub",
    "thumb": "assets/thumbs/2026-12-03-threads-oss-ui.png",
    "format": "threads",
-   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• 5 adapters: README\n• @ui-sdk/core handles keyboard, focus, popups, drag-drop: README\n• npx skills@latest add vercel-labs/ui: README\n• 7,526 stars, created 2026-10-26 (GitHub)"
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• 5 adapters: README\n• @ui-sdk/core handles keyboard, focus, popups, drag-drop: README\n• npx skills@latest add vercel-labs/ui: README\n• 7,526 stars, created 2026-10-26 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-12-03-threads-oss-ming-3-0-tts",
@@ -55297,13 +55300,18 @@
     "main": "files/2026-11-29/reel-126.mp4"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-12-03T11:13",
+    "facebook": "2026-12-03T11:13",
+    "tiktok": "2026-12-03T11:43",
+    "youtube": "2026-12-03T11:46"
+   },
    "copy": {
     "instagram": [
      {
@@ -55364,7 +55372,14 @@
     "keyword": "CONNECT",
     "text": "Here you go, all 25 links from the reel: 25 free MCP servers that plug Claude Code into your apps.\nhttps://gopickstack.com/reels/connect\n⠀\nAdd one from the row you use every day."
    },
-   "slot": "Fri Dec 11, 8:00 PM PKT"
+   "slot": "Fri Dec 11, 8:00 PM PKT",
+   "skipped": {},
+   "due": "2026-12-03",
+   "moved": {
+    "from": "2026-11-29",
+    "at": "2026-12-03T11:10"
+   },
+   "planned": "2026-12-03T11:10"
   },
   {
    "id": "reel-127",
@@ -55776,13 +55791,18 @@
    "title": "LinkedIn: 99 video styles for Claude Code, free on GitHub (Lemo-Opuscar GIF)",
    "note": "Wed Dec 2 · GIF + still. Upload the GIF to LinkedIn 12:00 to 1:00 PM PKT, drop C1 within 60 s, C2 45 min later. Everyone who comments STYLES gets the DM block (repo + gallery). Hook #1 is in the post, 4 more in block 2. FB profile + Substack Note + Pinterest get the still PNG, X gets the GIF. Built to linkedin/VISUALS.md (sticker, no code block, Substack footer).",
    "status": {
-    "linkedin": "ready",
-    "facebook": "ready",
-    "substack_note": "ready",
-    "pinterest": "ready",
+    "linkedin": "posted",
+    "facebook": "posted",
+    "substack_note": "posted",
+    "pinterest": "posted",
     "x": "ready"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-12-02T11:09",
+    "substack_note": "2026-12-02T11:20",
+    "facebook": "2026-12-02T11:25",
+    "pinterest": "2026-12-02T11:27"
+   },
    "copy": {
     "linkedin": [
      {
@@ -55839,7 +55859,8 @@
      }
     ]
    },
-   "alt": "Infographic on a white grid. Headline: 99 video styles for Claude Code, free on GitHub. Subline: Pick a style, type one sentence. Claude codes the whole film. Top right, Muhammad Shadab Shams sticker with a speech bubble: Comment STYLES and I will send you the link. A YouTube channel page for Lemo-Opuscar by Lemomo with 23K+ stars shows 14 real demo film posters with run times: Whiteboard Explainer, Watercolor Brush, Ukiyo-e, Risograph Print, Swiss Motion Graphics, Blueprint, 80s Cel Anime, 16-bit Pixel RPG, CRT ASCII Terminal, Spreadsheet Film, Neon Tubes, Brick Toy, LiDAR Survey, Transit Map, plus a +85 more styles tile. Below: How it works in 4 steps and Before you start: Claude Code with Opus or Sonnet, Node 20+, Python 3.11+, ffmpeg 7+, 30 to 60 min per film, make your own style. Footer: Get one free AI build guide every week, shadabdoai.substack.com."
+   "alt": "Infographic on a white grid. Headline: 99 video styles for Claude Code, free on GitHub. Subline: Pick a style, type one sentence. Claude codes the whole film. Top right, Muhammad Shadab Shams sticker with a speech bubble: Comment STYLES and I will send you the link. A YouTube channel page for Lemo-Opuscar by Lemomo with 23K+ stars shows 14 real demo film posters with run times: Whiteboard Explainer, Watercolor Brush, Ukiyo-e, Risograph Print, Swiss Motion Graphics, Blueprint, 80s Cel Anime, 16-bit Pixel RPG, CRT ASCII Terminal, Spreadsheet Film, Neon Tubes, Brick Toy, LiDAR Survey, Transit Map, plus a +85 more styles tile. Below: How it works in 4 steps and Before you start: Claude Code with Opus or Sonnet, Node 20+, Python 3.11+, ffmpeg 7+, 30 to 60 min per film, make your own style. Footer: Get one free AI build guide every week, shadabdoai.substack.com.",
+   "skipped": {}
   },
   {
    "id": "reel-132",
@@ -56887,13 +56908,16 @@
    "note": "Thu Dec 3 · POSTED on LinkedIn by Shadab (GIF). Repurpose now: FB profile, Substack Note and Pinterest get the still PNG, X gets the GIF with the repo link in the reply. Charlie Hills ring layout in Shadab look, 20 logos wired 1:1, passed npm run li:check.",
    "status": {
     "linkedin": "posted",
-    "facebook": "ready",
-    "substack_note": "ready",
-    "pinterest": "ready",
+    "facebook": "posted",
+    "substack_note": "posted",
+    "pinterest": "posted",
     "x": "ready"
    },
    "posted": {
-    "linkedin": "2026-12-03"
+    "linkedin": "2026-12-03",
+    "facebook": "2026-12-03T18:48",
+    "pinterest": "2026-12-03T18:49",
+    "substack_note": "2026-12-03T18:55"
    },
    "copy": {
     "linkedin": [
@@ -56943,7 +56967,8 @@
      }
     ]
    },
-   "alt": "A white infographic titled 20 Browser Jobs Claude Code Does with Playwright. A violet to orange gradient circle in the centre holds the Claude Code and Playwright logos and the line Free and open source, one MCP server. 20 numbered cards ring the edge, each with a job, one line on what it does and the tools it uses, such as Sign-up test, Dead link hunt, Checkout test with Stripe, Phone check on iPhone and Android, SEO audit, Job radar into Notion and Deploy smoke test after a Vercel deploy. Each card is wired by a dotted line to its own logo, and each logo to the centre. Footer: Muhammad Shadab Shams with his sticker and a free weekly AI build guide at shadabdoai.substack.com."
+   "alt": "A white infographic titled 20 Browser Jobs Claude Code Does with Playwright. A violet to orange gradient circle in the centre holds the Claude Code and Playwright logos and the line Free and open source, one MCP server. 20 numbered cards ring the edge, each with a job, one line on what it does and the tools it uses, such as Sign-up test, Dead link hunt, Checkout test with Stripe, Phone check on iPhone and Android, SEO audit, Job radar into Notion and Deploy smoke test after a Vercel deploy. Each card is wired by a dotted line to its own logo, and each logo to the centre. Footer: Muhammad Shadab Shams with his sticker and a free weekly AI build guide at shadabdoai.substack.com.",
+   "skipped": {}
   }
  ],
  "labels": {
