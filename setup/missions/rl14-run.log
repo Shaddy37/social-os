@@ -1,1 +1,17 @@
 MISSION rl14 RUN, 2026-12-04 13:38 UTC
+avatars 50, failed 0
+VOICE OK analytics gemini-3.8-flash-lite-tts 1150640 bytes
+VOICE OK email gemini-3.8-flash-lite-tts 974000 bytes
+VOICE OK uptime gemini-3.8-flash-lite-tts 1061360 bytes
+VOICE OK payments gemini-3.8-flash-lite-tts 1082960 bytes
+VOICE OK uikit gemini-3.8-flash-lite-tts 1370480 bytes
+total 5524
+drwxr-xr-x 2 runner runner    4096 Dec  4 13:39 .
+drwxr-xr-x 4 runner runner    4096 Dec  4 13:38 ..
+-rw-r--r-- 1 runner runner 1150640 Dec  4 13:38 analytics_vo.wav
+-rw-r--r-- 1 runner runner  974000 Dec  4 13:38 email_vo.wav
+-rw-r--r-- 1 runner runner 1082960 Dec  4 13:38 payments_vo.wav
+-rw-r--r-- 1 runner runner 1370480 Dec  4 13:39 uikit_vo.wav
+-rw-r--r-- 1 runner runner 1061360 Dec  4 13:38 uptime_vo.wav
+zip 5012699
+UPLOADED rl14-assets.zip
