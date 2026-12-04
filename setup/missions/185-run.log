@@ -1,0 +1,21 @@
+MISSION 185 RUN (os185), 2026-12-04 03:02 UTC
+unzipped 11115 bytes
+OK linkedin/PLAYBOOK-CHARLIE.md 5199 bytes
+OK linkedin/SYSTEM-CHARLIE.md 3679 bytes
+OK linkedin/COMMENTS.md 2485 bytes
+OK scripts/li-caption-check.mjs 3020 bytes
+OK setup/missions/185/patch-postday.cjs 5036 bytes
+li-caption-check linkedin/posts/2026-12-04-startup-16/linkedin.txt: 1499 chars | red 2 | amber 1
+RED   hook line 1 is 61 chars (max 55)
+RED   exactly one link (0.49x): give the full link list or none
+AMBER 2 line(s) over 60 chars
+(caption check run on Friday post, info only)
+postday.html patched 16810 -> 19458 bytes
+OK Never again: the algorithm killers
+OK name:'1 · 15 min before'
+OK 1 funny comment
+OK Charlie system (locked Dec 4)
+page script parses
+LINKCHECK server up true | pieces 1230 | local links 3631 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1228,"bad":0},"main":{"ok":1121,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"note_image":{"ok":1,"bad":0},"slide":{"ok":670,"bad":0},"pin":{"ok":7,"bad":0},"slides":{"ok":110,"bad":0},"cover":{"ok":38,"bad":0},"still":{"ok":5,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":30,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":1,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":1,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":149,"bad":0},"start_here":{"ok":30,"bad":0},"diagram":{"ok":29,"bad":0}}
+COMMITTED
