@@ -1,0 +1,205 @@
+{
+ "name": "files",
+ "keyword": "FILES",
+ "world": "slot_machine",
+ "board_id": "reel-152",
+ "title": "20 free repos to chat with your own files",
+ "rows": [
+  {
+   "label": "Chat with your docs",
+   "tools": [
+    {
+     "name": "RAGFlow",
+     "repo": "infiniflow/ragflow",
+     "stars": 95156,
+     "note": "A RAG engine for deep document chat.",
+     "say": "Rag Flow"
+    },
+    {
+     "name": "AnythingLLM",
+     "repo": "Mintplex-Labs/anything-llm",
+     "stars": 68901,
+     "note": "Local-first chat with your files.",
+     "say": "Anything L L M"
+    },
+    {
+     "name": "PrivateGPT",
+     "repo": "zylon-ai/private-gpt",
+     "stars": 57667,
+     "note": "Private AI on your own models.",
+     "say": "Private G P T"
+    },
+    {
+     "name": "Khoj",
+     "repo": "khoj-ai/khoj",
+     "stars": 38340,
+     "note": "Your self-hosted AI second brain.",
+     "say": "Kodge"
+    },
+    {
+     "name": "Kotaemon",
+     "repo": "Cinnamon/kotaemon",
+     "stars": 25951,
+     "note": "Clean UI to chat with documents.",
+     "say": "Koh-tah-eh-mon"
+    }
+   ]
+  },
+  {
+   "label": "Smarter retrieval",
+   "tools": [
+    {
+     "name": "LightRAG",
+     "repo": "HKUDS/LightRAG",
+     "stars": 41025,
+     "note": "Simple, fast graph RAG.",
+     "say": "Light Rag"
+    },
+    {
+     "name": "GraphRAG",
+     "repo": "microsoft/graphrag",
+     "stars": 36830,
+     "note": "Microsoft's graph-based RAG.",
+     "say": "Graph Rag"
+    },
+    {
+     "name": "RAG-Anything",
+     "repo": "HKUDS/RAG-Anything",
+     "stars": 25396,
+     "note": "RAG over text, images and tables.",
+     "say": "Rag Anything"
+    },
+    {
+     "name": "txtai",
+     "repo": "neuml/txtai",
+     "stars": 13770,
+     "note": "Semantic search plus LLM workflows.",
+     "say": "text A I"
+    },
+    {
+     "name": "R2R",
+     "repo": "SciPhi-AI/R2R",
+     "stars": 8125,
+     "note": "Agentic RAG with a REST API.",
+     "say": "R two R"
+    }
+   ]
+  },
+  {
+   "label": "Store the vectors",
+   "tools": [
+    {
+     "name": "Milvus",
+     "repo": "milvus-io/milvus",
+     "stars": 46808,
+     "note": "Vector search at massive scale.",
+     "say": "Mil-vus"
+    },
+    {
+     "name": "Qdrant",
+     "repo": "qdrant/qdrant",
+     "stars": 35881,
+     "note": "Fast vector search in Rust.",
+     "say": "Quadrant"
+    },
+    {
+     "name": "Chroma",
+     "repo": "chroma-core/chroma",
+     "stars": 29830,
+     "note": "The simple vector store for AI apps."
+    },
+    {
+     "name": "Weaviate",
+     "repo": "weaviate/weaviate",
+     "stars": 16985,
+     "note": "Vectors plus filters in one database.",
+     "say": "Wee-vee-ate"
+    },
+    {
+     "name": "LanceDB",
+     "repo": "lancedb/lancedb",
+     "stars": 12039,
+     "note": "Embedded vector database, no server.",
+     "say": "Lance D B"
+    }
+   ]
+  },
+  {
+   "label": "Turn text into vectors",
+   "tools": [
+    {
+     "name": "Sentence Transformers",
+     "repo": "huggingface/sentence-transformers",
+     "stars": 19334,
+     "note": "The go-to embeddings library."
+    },
+    {
+     "name": "FlagEmbedding",
+     "repo": "FlagOpen/FlagEmbedding",
+     "stars": 12386,
+     "note": "BGE embeddings and rerankers.",
+     "say": "Flag Embedding"
+    },
+    {
+     "name": "FastEmbed",
+     "repo": "qdrant/fastembed",
+     "stars": 3324,
+     "note": "Light, fast embeddings in Python.",
+     "say": "Fast Embed"
+    },
+    {
+     "name": "Infinity",
+     "repo": "michaelfeil/infinity",
+     "stars": 2997,
+     "note": "Serve embeddings at high speed."
+    },
+    {
+     "name": "Model2Vec",
+     "repo": "MinishLab/model2vec",
+     "stars": 2300,
+     "note": "Tiny static embeddings, very fast.",
+     "say": "Model to Vec"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Twenty free repos to chat with your own files, all open source.",
+  "cta": [
+   "Don't install all twenty.",
+   "Start with row one, and ask your PDFs a question tonight.",
+   "Comment Files, and I'll DM you all twenty links."
+  ]
+ },
+ "text": {
+  "hook1": "20 FREE REPOS TO CHAT",
+  "hook2": "WITH YOUR OWN FILES",
+  "cta1": "Don't install all 20",
+  "cta_strike": "all 20",
+  "cta2": "Start with row one, tonight."
+ },
+ "music": {
+  "file": "ov2.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "20 free repos to chat with your own files",
+  "hook": "Chat apps, smarter retrieval, vector databases and embeddings.",
+  "why": "Start with row one and ask your PDFs a question tonight.",
+  "tags": "#rag #ai #opensource #llm #python",
+  "yt": "20 free repos to chat with your own files",
+  "alt": "Animated slot machine where 4 rows of reels spin and land on 20 free repos to chat with your own files: chat apps, smarter retrieval, vector databases and embedding libraries, with live GitHub stars.",
+  "total": "593 thousand"
+ },
+ "page": {
+  "title": "20 free repos to chat with your own files",
+  "intro": "Start with row one and ask your PDFs a question tonight."
+ },
+ "checked": "2026-12-04"
+}

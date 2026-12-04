@@ -1,0 +1,164 @@
+{
+ "name": "trace",
+ "keyword": "TRACE",
+ "world": "subway_map",
+ "board_id": "reel-149",
+ "title": "15 free tools to see what your AI agent is doing",
+ "rows": [
+  {
+   "label": "Trace every step",
+   "tools": [
+    {
+     "name": "Langfuse",
+     "repo": "langfuse/langfuse",
+     "stars": 38203,
+     "note": "Traces, evals and prompts in one place.",
+     "say": "Lang-fuse"
+    },
+    {
+     "name": "MLflow",
+     "repo": "mlflow/mlflow",
+     "stars": 29079,
+     "note": "Debug and monitor agents and models.",
+     "say": "M L flow"
+    },
+    {
+     "name": "Opik",
+     "repo": "comet-ml/opik",
+     "stars": 23565,
+     "note": "Trace, evaluate and score agent runs.",
+     "say": "Oh-pick"
+    },
+    {
+     "name": "Phoenix",
+     "repo": "Arize-ai/phoenix",
+     "stars": 12536,
+     "note": "Open AI observability and evals."
+    },
+    {
+     "name": "OpenLLMetry",
+     "repo": "traceloop/openllmetry",
+     "stars": 7565,
+     "note": "OpenTelemetry tracing for LLM apps.",
+     "say": "Open L L Metry"
+    }
+   ]
+  },
+  {
+   "label": "Test before you ship",
+   "tools": [
+    {
+     "name": "promptfoo",
+     "repo": "promptfoo/promptfoo",
+     "stars": 27996,
+     "note": "Test and red-team prompts and agents.",
+     "say": "prompt foo"
+    },
+    {
+     "name": "DeepEval",
+     "repo": "confident-ai/deepeval",
+     "stars": 19891,
+     "note": "Unit tests for LLM answers.",
+     "say": "Deep Eval"
+    },
+    {
+     "name": "OpenAI Evals",
+     "repo": "openai/evals",
+     "stars": 19834,
+     "note": "OpenAI's eval framework and registry."
+    },
+    {
+     "name": "Ragas",
+     "repo": "vibrantlabsai/ragas",
+     "stars": 16538,
+     "note": "Score your RAG answers.",
+     "say": "Rah-gas"
+    },
+    {
+     "name": "Giskard",
+     "repo": "Giskard-AI/giskard-oss",
+     "stars": 5989,
+     "note": "Find agent failures before users do.",
+     "say": "Jis-kard"
+    }
+   ]
+  },
+  {
+   "label": "Watch it live",
+   "tools": [
+    {
+     "name": "Evidently",
+     "repo": "evidentlyai/evidently",
+     "stars": 8095,
+     "note": "100+ checks for drift and quality."
+    },
+    {
+     "name": "Helicone",
+     "repo": "Helicone/helicone",
+     "stars": 6304,
+     "note": "One line to log cost and latency.",
+     "say": "Heli-cone"
+    },
+    {
+     "name": "AgentOps",
+     "repo": "AgentOps-AI/agentops",
+     "stars": 5985,
+     "note": "Replay agent sessions and track spend.",
+     "say": "Agent Ops"
+    },
+    {
+     "name": "Laminar",
+     "repo": "lmnr-ai/lmnr",
+     "stars": 3547,
+     "note": "Observability built for AI agents."
+    },
+    {
+     "name": "OpenLIT",
+     "repo": "openlit/openlit",
+     "stars": 3131,
+     "note": "OpenTelemetry for agents, with GPU stats.",
+     "say": "Open Lit"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Fifteen free tools that show you exactly what your AI agent is doing.",
+  "cta": [
+   "Don't add all fifteen.",
+   "Pick one tracer, and watch your next agent run.",
+   "Comment Trace, and I'll DM you all fifteen links."
+  ]
+ },
+ "text": {
+  "hook1": "15 FREE TOOLS THAT SHOW",
+  "hook2": "WHAT YOUR AI AGENT DOES",
+  "cta1": "Don't add all 15",
+  "cta_strike": "all 15",
+  "cta2": "Pick one tracer. Watch one run."
+ },
+ "music": {
+  "file": "ov1.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "15 free tools to see what your AI agent is doing",
+  "hook": "Three lines: trace every step, test before you ship, watch it live.",
+  "why": "Pick one tracer and watch your next agent run.",
+  "tags": "#aiagents #llmops #opensource #observability #developer",
+  "yt": "15 free tools to see what your AI agent is doing",
+  "alt": "Animated subway map with 3 colored lines; a train stops at 15 stations, each a free tool to trace, test and watch AI agents, with live GitHub stars.",
+  "total": "228 thousand"
+ },
+ "page": {
+  "title": "15 free tools to see what your AI agent is doing",
+  "intro": "Pick one tracer and watch your next agent run."
+ },
+ "checked": "2026-12-04"
+}

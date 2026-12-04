@@ -1,0 +1,199 @@
+{
+ "name": "cut",
+ "keyword": "CUT",
+ "world": "homescreen",
+ "board_id": "reel-151",
+ "title": "19 free video editors you can run yourself, some with AI",
+ "rows": [
+  {
+   "label": "Full editors",
+   "tools": [
+    {
+     "name": "OpenCut",
+     "repo": "OpenCut-app/OpenCut",
+     "stars": 99850,
+     "note": "The open source CapCut alternative.",
+     "say": "Open Cut"
+    },
+    {
+     "name": "Shotcut",
+     "repo": "mltframework/shotcut",
+     "stars": 15861,
+     "note": "Cross-platform editor, totally free.",
+     "say": "Shot cut"
+    },
+    {
+     "name": "Olive",
+     "repo": "olive-editor/olive",
+     "stars": 9167,
+     "note": "A fast non-linear editor."
+    },
+    {
+     "name": "OpenShot",
+     "repo": "OpenShot/openshot-qt",
+     "stars": 6875,
+     "note": "Award-winning, beginner friendly.",
+     "say": "Open Shot"
+    },
+    {
+     "name": "Kdenlive",
+     "repo": "KDE/kdenlive",
+     "stars": 6255,
+     "note": "KDE's pro editor for every OS.",
+     "say": "K den live"
+    }
+   ]
+  },
+  {
+   "label": "Cut in seconds",
+   "tools": [
+    {
+     "name": "LosslessCut",
+     "repo": "mifi/lossless-cut",
+     "stars": 46695,
+     "note": "Trim video with zero quality loss.",
+     "say": "Lossless Cut"
+    },
+    {
+     "name": "HandBrake",
+     "repo": "HandBrake/HandBrake",
+     "stars": 25235,
+     "note": "Shrink any video to any format.",
+     "say": "Hand Brake"
+    },
+    {
+     "name": "auto-editor",
+     "repo": "WyattBlue/auto-editor",
+     "stars": 6289,
+     "note": "Cuts the silent parts for you.",
+     "say": "auto editor"
+    },
+    {
+     "name": "editly",
+     "repo": "mifi/editly",
+     "stars": 5669,
+     "note": "Edit videos from a config file.",
+     "say": "edit-lee"
+    },
+    {
+     "name": "Avidemux",
+     "repo": "mean00/avidemux2",
+     "stars": 1006,
+     "note": "Simple cuts and filters.",
+     "say": "Avi demux"
+    }
+   ]
+  },
+  {
+   "label": "AI does the edit",
+   "tools": [
+    {
+     "name": "MoneyPrinterTurbo",
+     "repo": "harry0703/MoneyPrinterTurbo",
+     "stars": 147512,
+     "note": "A topic in, a finished short out.",
+     "say": "Money Printer Turbo"
+    },
+    {
+     "name": "OpenShorts",
+     "repo": "mutonby/openshorts",
+     "stars": 10229,
+     "note": "Long videos into 9:16 shorts.",
+     "say": "Open Shorts"
+    },
+    {
+     "name": "ShortGPT",
+     "repo": "RayVentura/ShortGPT",
+     "stars": 8241,
+     "note": "Automates shorts and TikToks.",
+     "say": "Short G P T"
+    },
+    {
+     "name": "FunClip",
+     "repo": "modelscope/FunClip",
+     "stars": 6669,
+     "note": "Transcribe, then clip with an LLM.",
+     "say": "Fun Clip"
+    },
+    {
+     "name": "Clips AI",
+     "repo": "ClipsAI/clipsai",
+     "stars": 755,
+     "note": "Turns long videos into clips.",
+     "say": "Clips A I"
+    }
+   ]
+  },
+  {
+   "label": "Subtitles and sound",
+   "tools": [
+    {
+     "name": "Vocal Remover",
+     "repo": "Anjok07/ultimatevocalremovergui",
+     "stars": 27511,
+     "note": "Split voice and music with AI.",
+     "say": "Ultimate Vocal Remover"
+    },
+    {
+     "name": "WhisperX",
+     "repo": "m-bain/whisperX",
+     "stars": 26475,
+     "note": "Word-level timestamps for captions.",
+     "say": "Whisper X"
+    },
+    {
+     "name": "Subtitle Edit",
+     "repo": "SubtitleEdit/subtitleedit",
+     "stars": 15219,
+     "note": "The classic subtitle editor."
+    },
+    {
+     "name": "auto-subtitle",
+     "repo": "m1guelpf/auto-subtitle",
+     "stars": 2304,
+     "note": "Burns subtitles in automatically.",
+     "say": "auto subtitle"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Nineteen free video editors you can run yourself, some with AI built in.",
+  "cta": [
+   "Don't download all nineteen.",
+   "Pick one editor and one AI tool, and cut your next video tonight.",
+   "Comment Cut, and I'll DM you all nineteen links."
+  ]
+ },
+ "text": {
+  "hook1": "19 FREE VIDEO EDITORS",
+  "hook2": "YOU CAN RUN YOURSELF",
+  "cta1": "Don't download all 19",
+  "cta_strike": "all 19",
+  "cta2": "One editor + one AI tool. Tonight."
+ },
+ "music": {
+  "file": "ov7.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "19 free video editors you can run yourself, some with AI",
+  "hook": "Full editors, quick cutters, AI that edits for you, and subtitle tools.",
+  "why": "Pick one editor and one AI tool and cut your next video tonight.",
+  "tags": "#videoediting #opensource #contentcreator #ai #reels",
+  "yt": "19 free video editors you can run yourself, some with AI",
+  "alt": "Animated phone home screen where 19 free video editing apps install one by one across 4 pages: full editors, quick cutters, AI editors and subtitle tools, with live GitHub stars.",
+  "total": "468 thousand"
+ },
+ "page": {
+  "title": "19 free video editors you can run yourself, some with AI",
+  "intro": "Pick one editor and one AI tool and cut your next video tonight."
+ },
+ "checked": "2026-12-04"
+}

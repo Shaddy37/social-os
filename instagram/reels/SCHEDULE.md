@@ -62,3 +62,10 @@ PLUGINS (reel-99) and STARS (reel-101) are already posted, so they have no slot.
 - Mon Dec 21, 1:00 PM PKT: reel-145 GPU (20 free repos to run AI models fast on your own hardware)
 - Mon Dec 21, 8:00 PM PKT: reel-146 UNLIMITED (One Claude skill makes unlimited animated reels)
 - Tue Dec 22, 1:00 PM PKT: reel-147 DIRECTOR (Lemo-Opuscar: one free Claude plugin, 99 film styles)
+
+## Dec 22 to Dec 24 (added Dec 4)
+- Tue Dec 22, 8:00 PM PKT: reel-148 TOKENS (20 free tools to cut your AI coding bill)
+- Wed Dec 23, 1:00 PM PKT: reel-149 TRACE (15 free tools to see what your AI agent is doing)
+- Wed Dec 23, 8:00 PM PKT: reel-150 TEAM (15 free tools to run a team of coding agents)
+- Thu Dec 24, 1:00 PM PKT: reel-151 CUT (19 free video editors you can run yourself, some with AI)
+- Thu Dec 24, 8:00 PM PKT: reel-152 FILES (20 free repos to chat with your own files)

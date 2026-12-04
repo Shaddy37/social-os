@@ -724,3 +724,10 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 - reel-145 GPU: 20 free repos to run AI models fast on your own hardware (world keyboard)
 - reel-146 UNLIMITED: One Claude skill makes unlimited animated reels (world explainer)
 - reel-147 DIRECTOR: Lemo-Opuscar: one free Claude plugin, 99 film styles (world director)
+
+## Reels Dec 4 (new worlds)
+- reel-148 TOKENS: 20 free tools to cut your AI coding bill (world receipt)
+- reel-149 TRACE: 15 free tools to see what your AI agent is doing (world subway_map)
+- reel-150 TEAM: 15 free tools to run a team of coding agents (world periodic)
+- reel-151 CUT: 19 free video editors you can run yourself, some with AI (world homescreen)
+- reel-152 FILES: 20 free repos to chat with your own files (world slot_machine)

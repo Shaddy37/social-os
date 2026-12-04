@@ -1,0 +1,161 @@
+{
+ "name": "team",
+ "keyword": "TEAM",
+ "world": "periodic",
+ "board_id": "reel-150",
+ "title": "15 free tools to run a team of coding agents",
+ "rows": [
+  {
+   "label": "Hire subagents",
+   "tools": [
+    {
+     "name": "Agents Pack",
+     "repo": "wshobson/agents",
+     "stars": 43205,
+     "note": "Plugins, agents and skills for any agent.",
+     "say": "Agents pack"
+    },
+    {
+     "name": "Awesome Subagents",
+     "repo": "VoltAgent/awesome-claude-code-subagents",
+     "stars": 26914,
+     "note": "100+ ready Claude Code subagents."
+    },
+    {
+     "name": "Studio Agents",
+     "repo": "contains-studio/agents",
+     "stars": 12425,
+     "note": "A real studio's agent roster.",
+     "say": "Studio agents"
+    },
+    {
+     "name": "Sub-Agents Kit",
+     "repo": "lst97/claude-code-sub-agents",
+     "stars": 1716,
+     "note": "Full-stack subagents for Claude Code.",
+     "say": "Sub agents kit"
+    },
+    {
+     "name": "Subagents 100",
+     "repo": "0xfurai/claude-code-subagents",
+     "stars": 1032,
+     "note": "100+ production-ready subagents.",
+     "say": "Subagents one hundred"
+    }
+   ]
+  },
+  {
+   "label": "Run them side by side",
+   "tools": [
+    {
+     "name": "Vibe Kanban",
+     "repo": "BloopAI/vibe-kanban",
+     "stars": 28911,
+     "note": "A kanban board for Claude Code and Codex."
+    },
+    {
+     "name": "Claude Squad",
+     "repo": "smtg-ai/claude-squad",
+     "stars": 8921,
+     "note": "Many terminal agents in one place."
+    },
+    {
+     "name": "Container Use",
+     "repo": "dagger/container-use",
+     "stars": 4112,
+     "note": "Each agent gets its own safe box."
+    },
+    {
+     "name": "Crystal",
+     "repo": "stravu/crystal",
+     "stars": 3129,
+     "note": "Parallel sessions in git worktrees."
+    },
+    {
+     "name": "CCManager",
+     "repo": "kbwo/ccmanager",
+     "stars": 1282,
+     "note": "Session manager for 8 coding agents.",
+     "say": "C C Manager"
+    }
+   ]
+  },
+  {
+   "label": "Plan before they code",
+   "tools": [
+    {
+     "name": "Spec Kit",
+     "repo": "github/spec-kit",
+     "stars": 153731,
+     "note": "GitHub's spec-driven toolkit."
+    },
+    {
+     "name": "OpenSpec",
+     "repo": "Fission-AI/OpenSpec",
+     "stars": 76383,
+     "note": "Agree on the spec before code.",
+     "say": "Open Spec"
+    },
+    {
+     "name": "BMAD Method",
+     "repo": "bmad-code-org/BMAD-METHOD",
+     "stars": 56156,
+     "note": "Agile roles for AI agents.",
+     "say": "B mad method"
+    },
+    {
+     "name": "Task Master",
+     "repo": "eyaltoledano/claude-task-master",
+     "stars": 28602,
+     "note": "Turns a PRD into agent tasks."
+    },
+    {
+     "name": "HumanLayer",
+     "repo": "humanlayer/humanlayer",
+     "stars": 12998,
+     "note": "Agents that solve hard problems in big code.",
+     "say": "Human Layer"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Fifteen free tools to run a whole team of coding agents at once.",
+  "cta": [
+   "Don't run all fifteen.",
+   "Plan with row three, then run two agents side by side.",
+   "Comment Team, and I'll DM you all fifteen links."
+  ]
+ },
+ "text": {
+  "hook1": "15 FREE TOOLS TO RUN A",
+  "hook2": "TEAM OF CODING AGENTS",
+  "cta1": "Don't run all 15",
+  "cta_strike": "all 15",
+  "cta2": "Plan first. Then run two at once."
+ },
+ "music": {
+  "file": "ov14.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "15 free tools to run a team of coding agents",
+  "hook": "Hire subagents, run them side by side, plan before they code.",
+  "why": "Plan with row three, then run two agents side by side.",
+  "tags": "#claudecode #codex #aiagents #opensource #developer",
+  "yt": "15 free tools to run a team of coding agents",
+  "alt": "Animated periodic table of 15 free tools to run a team of coding agents, grouped into subagent packs, parallel runners and planning kits, each tile lighting up with its live GitHub stars.",
+  "total": "460 thousand"
+ },
+ "page": {
+  "title": "15 free tools to run a team of coding agents",
+  "intro": "Plan with row three, then run two agents side by side."
+ },
+ "checked": "2026-12-04"
+}
