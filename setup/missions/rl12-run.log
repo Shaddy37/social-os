@@ -1,1 +1,17 @@
 MISSION rl12 RUN, 2026-12-04 08:56 UTC
+avatars 85, failed 0
+VOICE OK tokens gemini-3.8-flash-tts 2089520 bytes
+VOICE OK trace gemini-3.8-flash-tts 1523120 bytes
+VOICE OK team gemini-3.8-flash-tts 1464560 bytes
+VOICE OK cut gemini-3.8-flash-tts 1968080 bytes
+VOICE OK files gemini-3.8-flash-tts 1885040 bytes
+total 8740
+drwxr-xr-x 2 runner runner    4096 Dec  4 08:58 .
+drwxr-xr-x 4 runner runner    4096 Dec  4 08:56 ..
+-rw-r--r-- 1 runner runner 1968080 Dec  4 08:58 cut_vo.wav
+-rw-r--r-- 1 runner runner 1885040 Dec  4 08:58 files_vo.wav
+-rw-r--r-- 1 runner runner 1464560 Dec  4 08:57 team_vo.wav
+-rw-r--r-- 1 runner runner 2089520 Dec  4 08:57 tokens_vo.wav
+-rw-r--r-- 1 runner runner 1523120 Dec  4 08:57 trace_vo.wav
+zip 8541965
+UPLOADED rl12-assets.zip
