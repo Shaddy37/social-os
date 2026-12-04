@@ -1,1 +1,51 @@
 MISSION rl11 RUN, 2026-12-04 07:37 UTC
+ffmpeg ok
+clip stained-glass dur=56.512000
+clip shadow-puppet dur=54.400000
+clip cel-anime-80s dur=59.008000
+clip neon-tubes dur=48.000000
+clip papercut-red dur=49.002000
+clip blueprint dur=46.666667
+clip lowpoly-island dur=53.013000
+clip silent-film dur=54.208333
+clip art-deco dur=58.375000
+clip manga-panels dur=48.000000
+clip ink-wash dur=48.000000
+clip woodcut dur=58.517000
+VOICE OK director gemini-3.8-flash-tts 1994960 bytes
+/tmp/rl11/clips:
+total 32676
+drwxr-xr-x 2 runner runner    4096 Dec  4 07:38 .
+drwxr-xr-x 7 runner runner    4096 Dec  4 07:38 ..
+-rw-r--r-- 1 runner runner  638942 Dec  4 07:38 art-deco_1.mp4
+-rw-r--r-- 1 runner runner  642037 Dec  4 07:38 art-deco_2.mp4
+-rw-r--r-- 1 runner runner  666482 Dec  4 07:37 blueprint_1.mp4
+-rw-r--r-- 1 runner runner  991540 Dec  4 07:37 blueprint_2.mp4
+-rw-r--r-- 1 runner runner 1532066 Dec  4 07:37 cel-anime-80s_1.mp4
+-rw-r--r-- 1 runner runner  726814 Dec  4 07:37 cel-anime-80s_2.mp4
+-rw-r--r-- 1 runner runner  381230 Dec  4 07:38 ink-wash_1.mp4
+-rw-r--r-- 1 runner runner  666488 Dec  4 07:38 ink-wash_2.mp4
+-rw-r--r-- 1 runner runner  551233 Dec  4 07:37 lowpoly-island_1.mp4
+-rw-r--r-- 1 runner runner  435395 Dec  4 07:38 lowpoly-island_2.mp4
+-rw-r--r-- 1 runner runner 4341765 Dec  4 07:38 manga-panels_1.mp4
+-rw-r--r-- 1 runner runner 5368024 Dec  4 07:38 manga-panels_2.mp4
+-rw-r--r-- 1 runner runner  778768 Dec  4 07:37 neon-tubes_1.mp4
+-rw-r--r-- 1 runner runner  800478 Dec  4 07:37 neon-tubes_2.mp4
+-rw-r--r-- 1 runner runner  799425 Dec  4 07:37 papercut-red_1.mp4
+-rw-r--r-- 1 runner runner 1233242 Dec  4 07:37 papercut-red_2.mp4
+-rw-r--r-- 1 runner runner  854409 Dec  4 07:37 shadow-puppet_1.mp4
+-rw-r--r-- 1 runner runner  838280 Dec  4 07:37 shadow-puppet_2.mp4
+-rw-r--r-- 1 runner runner 2946876 Dec  4 07:38 silent-film_1.mp4
+-rw-r--r-- 1 runner runner 1487392 Dec  4 07:38 silent-film_2.mp4
+-rw-r--r-- 1 runner runner  449525 Dec  4 07:37 stained-glass_1.mp4
+-rw-r--r-- 1 runner runner  578890 Dec  4 07:37 stained-glass_2.mp4
+-rw-r--r-- 1 runner runner 3558757 Dec  4 07:38 woodcut_1.mp4
+-rw-r--r-- 1 runner runner 2126722 Dec  4 07:38 woodcut_2.mp4
+
+/tmp/rl11/vo:
+total 1960
+drwxr-xr-x 2 runner runner    4096 Dec  4 07:38 .
+drwxr-xr-x 7 runner runner    4096 Dec  4 07:38 ..
+-rw-r--r-- 1 runner runner 1994960 Dec  4 07:38 director_vo.wav
+zip 39306571
+UPLOADED rl11-assets.zip
