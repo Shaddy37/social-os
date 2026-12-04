@@ -1,1 +1,17 @@
 MISSION rl9 RUN, 2026-12-04 05:38 UTC
+avatars ok=100 bad=0
+VOICE OK vision gemini-3.8-flash-tts 2267120 bytes
+VOICE OK robot gemini-3.8-flash-tts 2128880 bytes
+VOICE OK trade gemini-3.8-flash-tts 2301680 bytes
+VOICE OK slides gemini-3.8-flash-tts 1695440 bytes
+VOICE OK gpu gemini-3.8-flash-tts 2056400 bytes
+total 10220
+drwxr-xr-x 2 runner runner    4096 Dec  4 05:42 .
+drwxr-xr-x 4 runner runner    4096 Dec  4 05:42 ..
+-rw-r--r-- 1 runner runner 2056400 Dec  4 05:42 gpu_vo.wav
+-rw-r--r-- 1 runner runner 2128880 Dec  4 05:42 robot_vo.wav
+-rw-r--r-- 1 runner runner 1695440 Dec  4 05:42 slides_vo.wav
+-rw-r--r-- 1 runner runner 2301680 Dec  4 05:42 trade_vo.wav
+-rw-r--r-- 1 runner runner 2267120 Dec  4 05:42 vision_vo.wav
+zip 9300043
+UPLOADED rl9-assets.zip
