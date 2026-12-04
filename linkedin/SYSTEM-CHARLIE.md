@@ -1,8 +1,11 @@
 # LOCKED Dec 4, 2026: LinkedIn runs on the Charlie Hills model
 
-Shadab picked this on Dec 4, 2026 ("this Charlie system totally aligns with me"). Full reasoning: ClickUp doc "LinkedIn playbook B: the Charlie Hills model (Dec 2026)". The Lara playbook (A) is kept for reference only.
+Shadab picked this on Dec 4, 2026 ("this Charlie system totally aligns with me"). Full reasoning: linkedin/PLAYBOOK-CHARLIE.md (ClickUp doc "LinkedIn playbook B: the Charlie Hills model (Dec 2026)"). The Lara framework (SLAY, playbook A) is RETIRED: never use it.
 
-Every LinkedIn post, caption, hook and comment follows this file first, then VISUALS.md, then the Charlie OS rules (charlie--os: references/hook-patterns.md, references/caption-craft.md, references/coach-charlie.md).
+Every LinkedIn post, caption, hook and comment follows this file first, then VISUALS.md, then the Charlie OS rules (charlie--os: references/hook-patterns.md, references/caption-craft.md, references/coach-charlie.md). Goal: Charlie's craft, done better: every fact from Shadab's own repos and builds, never borrowed.
+
+## Gate (run before showing any caption)
+node scripts/li-caption-check.mjs <linkedin.txt> must show 0 red. It blocks the saved algorithm killers (linkedin/ALGORITHM-2026-12.md): dead openers, question hooks, hook lines over 55 chars, hashtags, exactly one link, dashes, slop words, promo/launch/webinar asks, more than one closing ask.
 
 ## The core idea
 The reader is the hero. Hand them something useful (a stack, a swap, a cheat sheet, the exact rules or prompt). Shadab's own build is ONE proof line inside the post, never the whole post. Charlie's data: personal origin stories 0.35x, his own stack/swaps 1.90x.
@@ -34,10 +37,12 @@ The reader is the hero. Hand them something useful (a stack, a swap, a cheat she
 - 20% trust: real workflows (AGENTS.md rules, the 114-point gate, board missions, what agents got wrong).
 - 10% money: newsletter push, free kit, later a product. No "I'll build it for you" posts.
 
-## Daily 90 minutes
-15 min warm-list comments before posting, 5 min publish (12 to 1 PM PKT), 60 min replies and comments, 10 min connection requests. Comment system: linkedin/COMMENTS.md.
+## Cadence (decided Dec 4)
+Post EVERY DAY, one post, never two (Shadab: "posting daily is my thing"). Richard van der Blom's data says 6+ a week costs about 28% per post, so every daily post must earn its slot: real number, real moment, 0 red.
 
-## Open decisions for the next session
-1. Cadence: Charlie posts daily; Richard van der Blom's Nov 2026 data (ALGORITHM-2026-12.md) says 4 to 5 a week = 4.96x and 6+ a week = -28% per post. Brain's pick: 5 a week, weekends included.
-2. Rewire Charlie OS profile (voice.md, story-bank.md, proof-bank.md) so post-writer and hook-generator run on Shadab's real facts.
-3. Retire memory rule "Comment WORD max 1 in 3" (Charlie OS warns comment gates read as bait).
+## Daily routine (board: Post Day timer, mission 185)
+15 min warm-list comments before posting, 5 min publish (12 to 1 PM PKT), 60 min replies and 5 more human comments + 1 funny comment, 10 connection requests. Comment system: linkedin/COMMENTS.md.
+
+## Settled (Dec 4)
+- Charlie OS profile files stay as they are: no rebuild.
+- The memory rule "Comment WORD max 1 in 3" stays.

@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Post Day · LinkedIn timer</title>
-<!-- Post Day: the LinkedIn routine as a timer (Nov 16, 2026). Rules: .agent/rules/02-linkedin-2026.md, linkedin/ALGORITHM-2026-11.md. State lives in localStorage, per day. -->
+<!-- Post Day: the LinkedIn routine as a timer (Nov 16, 2026; Charlie routine + Never again card Dec 4, mission 185). Rules: linkedin/SYSTEM-CHARLIE.md, linkedin/ALGORITHM-2026-12.md, .agent/rules/02-linkedin-2026.md. State lives in localStorage, per day. -->
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#111;--mut:#6B6B76;--line:#ECECF0;--g:linear-gradient(90deg,#6D28D9,#C026D3 55%,#EA580C);--ok:#16A34A;--warn:#EA580C}
@@ -57,8 +57,9 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{fon
 <a href="/assets/comments.html" style="position:fixed;right:18px;bottom:18px;z-index:99;background:#fff;color:#111;border:1px solid #E5E5EA;font:700 15px DM Sans,system-ui,sans-serif;padding:11px 18px;border-radius:999px;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.10)">Comment Studio</a><div class="wrap">
 <div class="top"><a class="back" href="/">← Dashboard</a><a class="back" href="/assets/scroll.html">The Scroll</a></div>
 <h1>Post Day. <span>20 before, 60 after.</span></h1>
-<div class="sub">The LinkedIn routine as a timer. Post 12:00 to 13:00 PKT, 20+ hours after the last one, one ask, 0 red on the checker.</div>
+<div class="sub">Charlie system (locked Dec 4). Post every day 12:00 to 13:00 PKT, one ask, 0 hashtags, 0 red on li-caption-check. Comments: say "let's get ready for comments" in Brain.</div>
 <div class="now"><div class="pill" id="pNow"><b>Now (PKT)</b><div>--:--</div></div><div class="pill" id="pWin"><b>Posting window</b><div>--</div></div><div class="pill" id="pGap"><b>Since last post</b><div>--</div></div></div>
+<div class="card" style="border-color:#FECACA;background:#FFFBFB"><div class="head"><div><h2>Never again: the algorithm killers</h2><p>Saved Dec 4 from Richard van der Blom's Nov 2026 data (via Marina Panova) and Charlie's own numbers. scripts/li-caption-check.mjs blocks the ones it can read.</p></div></div><ul class="steps" style="margin-top:14px"><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>Copy-paste AI posts</b><span>-35% reach. Every post carries your own number and moment.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>No real detail or story</b><span>-28%. One real number + one real moment = +14%.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>Launch, webinar and promo posts</b><span>0.55x, 0.60x and 0.77x. Teach instead; teaching posts get the saves.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>AI-written comments</b><span>75% fewer views, 1 reply in 17. Human comments: 1 reply in 3.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>Carousels over 9 slides</b><span>Keep carousels at 9 slides or fewer.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>Hashtags or exactly one link</b><span>Hashtags 0.36x, one link 0.49x (Charlie). Use 0 hashtags; full link list or none.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>Dead hooks</b><span>"Most people", "Stop", "99% of", a question in line 1. 2 lines, 55 chars max each.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>Repeats</b><span>The same hook twice, or 2 posts in one day. You post daily, so every post must earn its slot (6+ a week costs about 28% per post).</span></div></li></ul></div>
 <div class="phases" id="tabs"></div>
 <div id="view"></div>
 <div class="card"><div class="head"><div><h2>24-hour scorecard</h2><p>Fill this in tomorrow at 11 AM from the post's analytics. Likes come last: out-of-network %, saves, sends and profile viewers tell you if strangers found it.</p></div></div>
@@ -75,13 +76,12 @@ const PH=[
  ['Featured: best post + the Substack guide','The 722-like Claude Code post is the proof.'],
  ['Post visibility: Anyone','Settings, Visibility, Posts.']],
  why:'<b>Why:</b> since Nov 9 LinkedIn matches post text to viewers\' profiles (Profile Relevance). A profile that says something else breaks the match.'},
-{id:'before',name:'1 · 20 min before',mins:20,title:'Warm up: comment like a builder',desc:'Start at 11:40. The aim is one reaction from someone outside your network: LinkedIn needs that before it recommends a post to strangers.',steps:[
- ['5 real comments on fresh posts (under 2 h old)','Charlie Hills, Ruben Hassid, Muhammad Ayan, Anthropic / Claude team posts, rising AI dev creators.',5],
- ['Every comment: 2 to 3 sentences + your own number or experience','Never "Great post", never AI-written. Slop comments get cut too.'],
- ['5 connection requests to relevant builders','AI engineers, dev tool founders, people commenting on Claude Code posts.',5],
- ['Post draft: checker shows 0 red','The Scroll, Post checker. One ask, no link in the body, hook 4 to 10 words.'],
- ['Every number checked against its source','Today: the reel is 39 s, not 58.']],
- why:'<b>Why:</b> "a post needs 1 viral action from an unconnected member" (LinkedIn Engineering, Nov 9). Your comments put your name in front of their audience minutes before your post goes live.'},
+{id:'before',name:'1 · 15 min before',mins:15,title:'Warm list: 5 human comments',desc:'Start at 11:45. Your warm list is about 50 people: 50% builders your size, 30% devs and founders on Claude Code, 20% bigger AI creators. Say "let\'s get ready for comments" in Brain for drafts.',steps:[
+ ['5 comments on warm-list posts (under 2 h old)','Rotate so each person gets about 3 comments a week. That puts you in their feed.',5],
+ ['Every comment human: add your YOUR EDIT detail','AI comments get 75% fewer views and 1 reply in 17. Human ones get 1 in 3.'],
+ ['Caption: li-caption-check shows 0 red','2-line hook, 55 chars max each. 0 hashtags. Never exactly 1 link. One ask.'],
+ ['Every number checked against its source','A real number + a real moment in every post (+14%).']],
+ why:'<b>Why:</b> "a post needs 1 viral action from an unconnected member" (LinkedIn Engineering, Nov 9). Human comments put your name in front of their audience minutes before your post goes live.'},
 {id:'post',name:'2 · Post it',mins:5,title:'Publish between 12:00 and 13:00',desc:'Post by hand (scheduling is fine, but you need to be here for the next hour).',steps:[
  ['Paste the post + the portrait image or GIF','Portrait beats square (1,204 vs 831 median impressions).'],
  ['First comment C1 within 1 minute','Repo + Substack link go here, never in the body.'],
@@ -90,10 +90,11 @@ const PH=[
  why:'<b>Why:</b> the link preview card in the body costs about 15%. A link in the first comment shows no real difference. Posts less than 24 h apart lose about 10%.'},
 {id:'after',name:'3 · 60 min after',mins:60,title:'Stay in the room',desc:'Never post and disappear. Every reply you write adds a new line to the thread.',steps:[
  ['Reply to every real comment within minutes','Add something new: a detail, a number, a question back.',0],
- ['SKILL comments: reply in the thread + send the repo by DM','Private sends are a hidden signal that LinkedIn counts.',0],
- ['3 to 5 more comments on other creators\' posts','People who see you there come back to yours.',5],
+ ['5 more human comments on other posts','Warm list first. 2+ sentences with a number or an example.',5],
+ ['1 funny comment','A dry builder joke on one real detail of their post. Stop after the line.',1],
+ ['10 connection requests to relevant builders','People commenting on Claude Code and agent posts.',10],
  ['No pods, no second account, no "engage pls" messages','LinkedIn detects and cuts these on purpose (Mar 2026).']],
- why:'<b>Why:</b> 75% of comments land in the first 12 to 24 hours, and threads with author replies travel further. Skips count against you, so a quiet thread hurts.'},
+ why:'<b>Why:</b> 1 in 3 human comments gets a reply (Richard van der Blom, Nov 2026). Threads with author replies travel further, and saves beat likes.'},
 {id:'later',name:'4 · Later today',mins:0,title:'Evening sweep + tomorrow\'s check',desc:'Two short visits keep the post alive.',steps:[
  ['8 to 9 PM: reply to late comments','A reminder fires at 20:00 if this page is open.'],
  ['Note your best comment of the day','Your best comments become next week\'s posts.'],
