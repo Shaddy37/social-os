@@ -10,6 +10,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const STRICT_FROM = "2026-11-22";
 // Round 2 of Charlie's winners (Nov 22): idea check, Idea + Layout in the brief, picture check. Folders dated 2026-11-23 or later.
 export const NEXT_FROM = "2026-11-23";
+// Dec 4 (owner): two frameworks + the daily 90 (linkedin/FRAMEWORKS.md). Folders dated 2026-12-05 or later.
+export const FRAME_FROM = "2026-12-05";
+export const isFrame = dir => folderDate(dir) >= FRAME_FROM;
 export const LAYOUTS = ["table", "steps", "list", "grid", "flow", "hub", "before-after", "certificate", "screenshot", "chart", "quote", "other"];
 import { spawnSync } from "node:child_process";
 const STAMP = ".gate.json";
@@ -135,6 +138,19 @@ export async function gate(dir, opt = {}) {
   { const n = (l1 + l2).length; if (n > 210) bad(`lines 1 + 2 are ${n} characters: LinkedIn cuts at about 210 on mobile`, "cut line 2 to one twist"); else { ok("lines 1 + 2 above the fold"); if (n >= 140) warn(`lines 1 + 2 are ${n} characters (under 140 reads fastest)`); } }
   if (!TOOLS.test(L.slice(0, 3).join(" "))) warn("no tool named in the first 3 lines (rule 3)");
 
+  if (isFrame(dir)) { log.push("\nframework + daily 90 (linkedin/FRAMEWORKS.md)");
+    const fw = (((brief || "").match(/^Framework[^:\n]*:\s*(\w+)/mi) || [])[1] || "").toLowerCase();
+    if (!["charlie", "lara"].includes(fw)) bad('brief.txt has no "Framework: charlie" or "Framework: lara" line', "pick it with linkedin/FRAMEWORKS.md step 1");
+    else { ok("framework: " + fw); const max1 = fw === "lara" ? 60 : 55;
+      if (l1.length > max1) bad(`line 1 is ${l1.length} characters (${fw}: ${max1} max)`, "cut it to one specific claim");
+      if (fw === "charlie" && l2.length > 55) bad(`line 2 is ${l2.length} characters (charlie: 55 max)`, "one promise with a number, ending on a colon");
+      if (fw === "charlie" && /^(most people|stop|here|how|the|this)\b/i.test(l1)) bad("line 1 opens with a dead opener (0.77x in Charlie's data)", "open on your claim: a number, a named tool or a stake");
+      if (fw === "charlie" && !/:\s*$/.test(l2)) warn("line 2 does not end on a colon (Charlie house hook)");
+      if (!/\([^)]{2,30}\)|\b(NEVER|ONE|ALWAYS|EVERY|ONLY|ZERO|NOT)\b/.test(L.slice(0, 3).join(" "))) warn("no (bracket) or CAPS voice mark in lines 1 to 3"); }
+    try { const m90 = await import(pathToFileURL(path.join(ROOT, "scripts/li-90.mjs")).href); const s90 = m90.status(folderDate(dir));
+      if (s90.locked) bad("90-minute lock: " + s90.why, "do the 90 (15 before, 5 publish, 60 reply + comment, 10 connections), then npm run li:90 -- done --date " + s90.day);
+      else ok("90-minute lock: " + s90.why); } catch (e) { bad("90-minute lock not readable: " + e.message, "check scripts/li-90.mjs"); } }
+
   log.push("\nhook menu (hooks.txt)");
   if (!hooks) bad("hooks.txt is missing", "write 5 hook options, each line 1 + line 2");
   else { const opts = blank(hooks).split("\n").map(l => l.trim()).filter(l => /^\d\)\s+/.test(l)).map(l => l.replace(/^\d\)\s+/, ""));
@@ -148,7 +164,7 @@ export async function gate(dir, opt = {}) {
   if (chars < 1300 || chars > 2000) warn(`${chars} characters (rule 4: 1,300 to 2,000 when the material is there)`); else ok(`${chars} characters`);
   const links = body.match(URL_RE) || []; if (links.length) bad("link in the body: " + links[0], "move every link to c1.txt"); else ok("no links in the body");
   const tags = (body.match(/(^|\s)#[A-Za-z]\w*/g) || []).map(t => t.trim().toLowerCase());
-  if (tags.length > 3) bad(`${tags.length} hashtags (max 3)`, "keep 0 to 3, specific (#ClaudeCode)"); const banned = tags.filter(t => BAD_TAGS.includes(t)); if (banned.length) bad("dropped hashtag: " + banned.join(", "), "delete it (rule 8)");
+  if (isFrame(dir) && tags.length) bad(`${tags.length} hashtag(s): 0 allowed from ${FRAME_FROM} (0.36x in Charlie's data)`, "delete every hashtag"); else if (tags.length > 3) bad(`${tags.length} hashtags (max 3)`, "keep 0 to 3, specific (#ClaudeCode)"); const banned = tags.filter(t => BAD_TAGS.includes(t)); if (banned.length) bad("dropped hashtag: " + banned.join(", "), "delete it (rule 8)");
   const qs = L.slice(2).filter(l => /\?\s*$/.test(l)); if (qs.length > 1) bad(`${qs.length} questions to the reader (one ask per post)`, "keep the one real question, cut the rest");
   else ok(qs.length ? "one question: " + qs[0].slice(0, 50) : "no closing question");
 

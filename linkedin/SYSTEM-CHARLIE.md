@@ -1,3 +1,5 @@
+> Read linkedin/FRAMEWORKS.md first (Dec 4): it holds both frameworks, the router and the 90-minute lock. This file stays as the Charlie background.
+
 # LOCKED Dec 4, 2026: LinkedIn runs on the Charlie Hills model
 
 Shadab picked this on Dec 4, 2026 ("this Charlie system totally aligns with me"). Full reasoning: linkedin/PLAYBOOK-CHARLIE.md (ClickUp doc "LinkedIn playbook B: the Charlie Hills model (Dec 2026)"). The Lara framework (SLAY, playbook A) is RETIRED: never use it.

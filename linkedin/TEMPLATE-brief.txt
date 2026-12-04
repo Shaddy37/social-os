@@ -5,3 +5,4 @@ Proof: <<FILL: the number, screenshot or link they will believe>>
 Idea: <<FILL: one sentence, what the post says and what the reader gets. Then run: npm run idea -- <folder>>>
 Layout: <<FILL: table, steps, list, grid, flow, hub, before-after, certificate, screenshot, chart, quote or other>>
 Design: <<FILL: mine (worlds kit) or charlie (design/charlie, see design/CHARLIE-LOOK.md). Make both and run npm run blind when unsure>>
+Framework: <<charlie or lara, see linkedin/FRAMEWORKS.md step 1>>

@@ -6,6 +6,8 @@ description: The whole daily post, start to finish. Run this every day.
 
 Do these in order. Each step points to its own workflow. Never skip a STOP.
 
+0. Run `npm run li:90`. LOCKED = stop and tell Shadab (`linkedin/FRAMEWORKS.md` step 0). Then pick the framework (step 1) and write `Framework: charlie` or `Framework: lara` in brief.txt.
+
 1. Run `npm run today`. Read the pillar, funnel, format and theme.
 2. If it lists an OPEN POST, do its "next" step and continue from there. Do not start a new post.
 3. Run `npm run trends` (skip only if `today` says trends are under 12h old). Then run /idea. **STOP: Shadab picks one idea.**

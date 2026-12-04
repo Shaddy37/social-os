@@ -1,5 +1,7 @@
 # HOOKS.md: pick from here, never invent a new shape
 
+> Dec 4: for LinkedIn post hooks, `linkedin/FRAMEWORKS.md` wins. These formulas stay for graphic titles and other platforms.
+
 Reels: use instagram/reels/REEL-HOOKS.md (research Nov 18, 2026). This file is the LinkedIn line-1 sheet.
 
 ## Hook formulas (line 1 of the LinkedIn post, max 60 characters, must contain a number)

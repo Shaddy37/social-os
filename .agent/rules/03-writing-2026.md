@@ -4,6 +4,8 @@ trigger: always_on
 
 # Writing LinkedIn posts, Nov 2026 (agents: always on)
 
+> **Dec 4 override (owner):** hooks and body shape now come from `linkedin/FRAMEWORKS.md` (Charlie by default, Lara SLAY for stories). The kill list and the gate below still apply.
+
 Long reference with every number, hook type, skeleton and example: `dashboard/assets/scroll.html` (Shadab reads the same page at localhost:4321/assets/scroll.html before every post). Algorithm rules: `02-linkedin-2026.md`. Where these clash with gold examples or `brand/VOICE.md`, these win.
 
 ## Before you draft

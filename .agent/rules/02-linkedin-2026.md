@@ -4,6 +4,8 @@ trigger: always_on
 
 # LinkedIn rules, Nov 2026 (always on for LinkedIn posts)
 
+> **Dec 4 override (owner):** for LinkedIn posts in folders dated 2026-12-05 or later, `linkedin/FRAMEWORKS.md` replaces rule 3 (hook), rule 5 (shape: colon-led blocks are allowed), rule 8 (hashtags: 0), rules 12 and 13 (now the daily 90, `linkedin/DAILY-90.md`) and the Hook menu. Step 0 is the 90-minute lock. Every other rule here still applies.
+
 Why: `linkedin/ALGORITHM-2026-11.md`. How to write: `03-writing-2026.md` and the dashboard page `dashboard/assets/scroll.html`. Where these clash with `examples/_gold/caption.md`, `brand/VOICE.md` or `/caption`, these win.
 
 1. Topics come from anywhere (owner, Nov 17): AI news, model and tool releases, other builders' projects, research, viral demos, his own builds. No need to center Shadab. Claude Code + AI agents stays the home topic. Credit the source by name in C1, never in the hook.

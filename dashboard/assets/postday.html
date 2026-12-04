@@ -56,7 +56,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{fon
 </style></head><body>
 <a href="/assets/comments.html" style="position:fixed;right:18px;bottom:18px;z-index:99;background:#fff;color:#111;border:1px solid #E5E5EA;font:700 15px DM Sans,system-ui,sans-serif;padding:11px 18px;border-radius:999px;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,.10)">Comment Studio</a><div class="wrap">
 <div class="top"><a class="back" href="/">← Dashboard</a><a class="back" href="/assets/scroll.html">The Scroll</a></div>
-<h1>Post Day. <span>20 before, 60 after.</span></h1>
+<h1>Post Day. <span>15 + 5 + 60 + 10 = 90.</span></h1>
 <div class="sub">Charlie system (locked Dec 4). Post every day 12:00 to 13:00 PKT, one ask, 0 hashtags, 0 red on li-caption-check. Comments: say "let's get ready for comments" in Brain.</div>
 <div class="now"><div class="pill" id="pNow"><b>Now (PKT)</b><div>--:--</div></div><div class="pill" id="pWin"><b>Posting window</b><div>--</div></div><div class="pill" id="pGap"><b>Since last post</b><div>--</div></div></div>
 <div class="card" style="border-color:#FECACA;background:#FFFBFB"><div class="head"><div><h2>Never again: the algorithm killers</h2><p>Saved Dec 4 from Richard van der Blom's Nov 2026 data (via Marina Panova) and Charlie's own numbers. scripts/li-caption-check.mjs blocks the ones it can read.</p></div></div><ul class="steps" style="margin-top:14px"><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>Copy-paste AI posts</b><span>-35% reach. Every post carries your own number and moment.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>No real detail or story</b><span>-28%. One real number + one real moment = +14%.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>Launch, webinar and promo posts</b><span>0.55x, 0.60x and 0.77x. Teach instead; teaching posts get the saves.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>AI-written comments</b><span>75% fewer views, 1 reply in 17. Human comments: 1 reply in 3.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>Carousels over 9 slides</b><span>Keep carousels at 9 slides or fewer.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>Hashtags or exactly one link</b><span>Hashtags 0.36x, one link 0.49x (Charlie). Use 0 hashtags; full link list or none.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>Dead hooks</b><span>"Most people", "Stop", "99% of", a question in line 1. 2 lines, 55 chars max each.</span></div></li><li class="step" style="cursor:default;border-color:#FEE2E2"><div class="box" style="border-color:#FCA5A5;background:#FEF2F2"></div><div class="tx"><b>Repeats</b><span>The same hook twice, or 2 posts in one day. You post daily, so every post must earn its slot (6+ a week costs about 28% per post).</span></div></li></ul></div>
@@ -82,20 +82,24 @@ const PH=[
  ['Caption: li-caption-check shows 0 red','2-line hook, 55 chars max each. 0 hashtags. Never exactly 1 link. One ask.'],
  ['Every number checked against its source','A real number + a real moment in every post (+14%).']],
  why:'<b>Why:</b> "a post needs 1 viral action from an unconnected member" (LinkedIn Engineering, Nov 9). Human comments put your name in front of their audience minutes before your post goes live.'},
-{id:'post',name:'2 · Post it',mins:5,title:'Publish between 12:00 and 13:00',desc:'Post by hand (scheduling is fine, but you need to be here for the next hour).',steps:[
- ['Paste the post + the portrait image or GIF','Portrait beats square (1,204 vs 831 median impressions).'],
- ['First comment C1 within 1 minute','Repo + Substack link go here, never in the body.'],
- ['Tag only people who really worked on it','Never strangers. 1 real tag: +35%, under 1K followers up to +98%.'],
- ['Save the time: next post not before +20 h','Press "Mark posted" below.']],
- why:'<b>Why:</b> the link preview card in the body costs about 15%. A link in the first comment shows no real difference. Posts less than 24 h apart lose about 10%.'},
-{id:'after',name:'3 · 60 min after',mins:60,title:'Stay in the room',desc:'Never post and disappear. Every reply you write adds a new line to the thread.',steps:[
+{id:'post',name:'2 · 5 min publish',mins:5,title:'Publish between 12:00 and 13:00',desc:'Post by hand. You need to be here for the next 60 minutes.',steps:[
+ ['Paste the post + the portrait GIF or PNG','0 hashtags, no link in the body (the gate checks both).'],
+ ['First comment C1 within 1 minute','The full link list goes here, never in the body.'],
+ ['Tag only people who really are in the post','Never strangers.'],
+ ['Press "Mark posted"','It starts the 60-minute block.']],
+ why:'<b>Why:</b> exactly one link scored 0.49x and hashtags 0.36x in Charlie\'s numbers. The first hour decides who sees it.'},
+{id:'after',name:'3 · 60 min reply + comment',mins:60,title:'Stay in the room',desc:'Never post and disappear. Every reply you write adds a new line to the thread.',steps:[
  ['Reply to every real comment within minutes','Add something new: a detail, a number, a question back.',0],
- ['5 more human comments on other posts','Warm list first. 2+ sentences with a number or an example.',5],
- ['1 funny comment','A dry builder joke on one real detail of their post. Stop after the line.',1],
- ['10 connection requests to relevant builders','People commenting on Claude Code and agent posts.',10],
- ['No pods, no second account, no "engage pls" messages','LinkedIn detects and cuts these on purpose (Mar 2026).']],
- why:'<b>Why:</b> 1 in 3 human comments gets a reply (Richard van der Blom, Nov 2026). Threads with author replies travel further, and saves beat likes.'},
-{id:'later',name:'4 · Later today',mins:0,title:'Evening sweep + tomorrow\'s check',desc:'Two short visits keep the post alive.',steps:[
+ ['5 more human comments on other posts','Warm list first. 2+ sentences with a number or an example. Add YOUR EDIT.',5],
+ ['1 funny comment','A dry builder joke on one real detail of their post.',1],
+ ['Resource asks: reply in the thread + send it by DM','Private sends are a hidden signal LinkedIn counts.',0],
+ ['No pods, no second account, no "engage pls" messages','LinkedIn cuts these on purpose.']],
+ why:'<b>Why:</b> 1 in 3 human comments gets a reply, AI comments 1 in 17 (Richard van der Blom, Nov 2026). Threads with author replies travel further.'},
+{id:'connect',name:'4 · 10 min connections',mins:10,title:'10 connection requests, then log the 90',desc:'Builders who commented on Claude Code or agent posts today. A short real note beats a blank request.',steps:[
+ ['10 connection requests to relevant builders','AI engineers, dev tool founders, people from today\'s threads.',10],
+ ['Log the 90: tell Brain "did my 90" or run npm run li:90 -- done','No log = the next post stays LOCKED.']],
+ why:'<b>Why:</b> the 90 minutes are the price of the next post (linkedin/DAILY-90.md). Skips are allowed, but they are logged with a reason.'},
+{id:'later',name:'5 · Later today',mins:0,title:'Evening sweep + tomorrow\'s check',desc:'Two short visits keep the post alive.',steps:[
  ['8 to 9 PM: reply to late comments','A reminder fires at 20:00 if this page is open.'],
  ['Note your best comment of the day','Your best comments become next week\'s posts.'],
  ['Tomorrow 11:00: fill in the 24-hour scorecard below','Out-of-network %, saves, sends, profile viewers, followers gained.']],
@@ -128,7 +132,7 @@ function tick(){const now=new Date();const h=Number(new Intl.DateTimeFormat('en-
  const lp=lastPost();if(lp){const hrs=(Date.now()-lp)/3600000;set('pGap',hrs.toFixed(1)+' h'+(hrs<20?' · next after '+hm(new Date(lp+72e6)):' · ok to post'),hrs<20?'bad':'good')}else set('pGap','not logged yet');
  const p=PH.find(x=>x.id===S.tab);if(p&&p.mins){const s=left(p),t=document.getElementById('t'),bar=document.getElementById('bar');if(t){t.textContent=fmt(s);t.className='t '+(S.timers[p.id]?(s<0?'over':'run'):'')}
   if(bar)bar.style.width=S.timers[p.id]?Math.min(100,100*(1-s/(p.mins*60)))+'%':'0';}
- S.fired=S.fired||{};for(const q of PH){if(q.mins&&S.timers[q.id]&&left(q)<=0&&!S.fired[q.id]){S.fired[q.id]=1;save();ping(q.id==='before'?'20 minutes done: post now':q.id==='after'?'60 minutes done':'Time',q.id==='before'?'Window is 12:00 to 13:00. Paste, add the GIF, then C1.':'Come back at 8 PM for late comments.')}}
+ S.fired=S.fired||{};for(const q of PH){if(q.mins&&S.timers[q.id]&&left(q)<=0&&!S.fired[q.id]){S.fired[q.id]=1;save();ping(q.id==='before'?'15 minutes done: post now':q.id==='after'?'60 minutes done':'Time',q.id==='before'?'Window is 12:00 to 13:00. Paste, add the GIF, then C1.':'Come back at 8 PM for late comments.')}}
  if(h===20&&m===0&&!S.fired.evening){S.fired.evening=1;save();ping('Evening sweep','Reply to the late comments on today\'s post.')}}
 setInterval(tick,1000);
 // scorecard

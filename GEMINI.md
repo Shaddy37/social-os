@@ -26,3 +26,6 @@ Read `AGENTS.md` now. It is the full instruction set for this repo (`Shaddy37/so
 12. **Instagram & Reels** (laws 27 & 28): daily mix is **2 reels + 1 MP4 carousel + 2 singles**. Singles/carousels: pure white `#FFFFFF`, BIG upright Inter (NEVER italic), small violet-magenta-orange gradient accent, real cutouts + real UI cards + real logos, `@shadabdoai` footer (IG ONLY), check `npm run ig:used`. Reels: **r47 HTML Kinetic engine only** (NO Cream Cut, NO Glass Fintech, **NO Shadab face**), 38-45s, Puck voice, judged by `npm run reel:check`. Global audience: never Pakistan/desi. Workflows: `/ig`, `/reel`.
 13. **Facebook Groups** (law 29): **5 memes/day** (2-panel AI-logo-head style) plus X-cards/fact-cards/list-cards. Read `facebook/README.md`, `facebook/PLAYBOOK.md`, `facebook/USED.md` and `instagram/USED.md`. Reels and LinkedIn posts never go into groups as they are. 3 rotated caption versions, no links in captions, `npm run fb:check` is the judge, `npm run fb:pack` prepares the folder. Workflow: `/fb`.
 14. **X (@ShadabLoveAi)**: **3 posts/day** (`x/X-posts-YYYY-MM-DD.txt`), under 280 chars, no links in main post, no reels, no tweet cards, blank lines as `⠀`. Validate with `npm run x:check`.
+
+
+LinkedIn (Dec 4, 2026): follow `linkedin/FRAMEWORKS.md` (two frameworks) and run `npm run li:90` before writing any post (`linkedin/DAILY-90.md`).

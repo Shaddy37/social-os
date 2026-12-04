@@ -4,6 +4,8 @@ description: Write 3 hooks and 5 graphic titles from the formulas in brand/HOOKS
 
 # /hooks: 3 hooks, 5 titles
 
+> Dec 4: LinkedIn hooks come from the post's framework in `linkedin/FRAMEWORKS.md` (Charlie's 9 patterns or the Lara hook), 5 options into hooks.txt. The formulas below are only for the graphic titles.
+
 1. Open `brand/HOOKS.md`. Open `posts/<folder>/brief.md`.
 2. Create `posts/<folder>/hooks.md` in this exact shape:
 

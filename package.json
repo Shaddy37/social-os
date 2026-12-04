@@ -81,7 +81,9 @@
     "dashboard:add": "node dashboard/add.mjs",
     "linkcheck": "node dashboard/linkcheck.mjs",
     "reel": "python3 studio/list-reels/make_reel.py",
-    "li:check": "node scripts/li-visual-check.mjs"
+    "li:check": "node scripts/li-visual-check.mjs",
+    "li:90": "node scripts/li-90.mjs",
+    "li:caption": "node scripts/li-caption-check.mjs"
   },
   "dependencies": {
     "playwright": "^1.48.0"

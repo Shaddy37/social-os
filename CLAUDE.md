@@ -17,3 +17,6 @@ Read these two files first at the start of every session before making any edits
 - Zero invented numbers, client results, or calling ApePublish "live" (waitlist open only).
 - Teach in public, sell behind the profile (Option C).
 - Never post or send messages autonomously — hand Shadab finished, copy-ready files.
+
+
+LinkedIn (Dec 4, 2026): follow `linkedin/FRAMEWORKS.md` (two frameworks) and run `npm run li:90` before writing any post (`linkedin/DAILY-90.md`).
