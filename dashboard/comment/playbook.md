@@ -1,4 +1,4 @@
-# The LinkedIn comment playbook (v3, Dec 4 2026). v2 (Nov 16) built from RESEARCH.md (LinkedIn's own 2026 posts, Hootsuite's 40 vs 40 test, Josh S.'s 3,000-comment study, and how Alić, Welsh, Hassid, Ayan, Barker, Hills and Mollick comment). v3 adds the Dec 2026 reply data, the Charlie warm list and the daily session flow (linkedin/COMMENTS.md).
+# The LinkedIn comment playbook (v4, Dec 4 2026). v2 (Nov 16) built from RESEARCH.md (LinkedIn's own 2026 posts, Hootsuite's 40 vs 40 test, Josh S.'s 3,000-comment study, and how Alić, Welsh, Hassid, Ayan, Barker, Hills and Mollick comment). v3 adds the Dec 2026 reply data, the Charlie warm list and the daily session flow (linkedin/COMMENTS.md). v4 adds Mischa Collins' comment ladder (bottom of this file).
 
 ## What a comment is for
 A comment is a tiny post shown to the author's audience. LinkedIn counts "comment impressions" and "profile appearances" from it, and your headline travels with it. The job: make one stranger in the thread think "who is this?" and tap the name. That only happens when the comment says something only Shadab could say.
@@ -8,10 +8,10 @@ A comment is a tiny post shown to the author's audience. LinkedIn counts "commen
 - NEW Dec 2026 (Richard van der Blom, Nov 2026 update, via Marina Panova): AI comments get 75% fewer views. Only 1 in 17 AI comments gets a reply, against 1 in 3 human comments. 3 comments a week on one person puts you in their feed.
 - Longer, personal comments win profile views and replies, not likes: Hootsuite's test, 40 short vs 40 long, got 24 vs 14 profile views and 14 vs 6 replies. Default 25 to 90 words, but a sharp one-liner still wins on big creator posts with 500+ comments.
 - Ruben Hassid says about 80% of the comments he gets are AI, spotted by "no typos, no personality, no pulse". Ethan Mollick (Nov 14 2026) ranked the AI reply tells: repeating the post, fake expertise, lame semi-joke plus emoji, "X is the part I would keep", fake "as a builder" stories, objections that ignore the post, questions faking curiosity. Never write any of these.
-- 3 to 8 real comments a day, 1 or 2 deep ones. Early (first 10 to 60 minutes of a post) helps, hollow-and-fast does not.
+- 10 real comments a day (the ladder in v4 below), 1 or 2 deep ones. Early (first 10 to 60 minutes of a post) helps, hollow-and-fast does not.
 
 ## Who to comment on (Charlie's warm list, v3)
-- Keep a list of about 50 people: 50% builders his size, 30% the people he wants to reach (devs and founders who use Claude Code and agents), 20% bigger AI creators.
+- Daily core: the 20 accounts in dashboard/comment/warm-list.md. Grow the wider list toward about 50: 50% builders his size, 30% the people he wants to reach (devs and founders who use Claude Code and agents), 20% bigger AI creators.
 - Aim for 3 comments a week on the same people, so he shows up in their feed.
 - 15 minutes on the list before he posts, 60 minutes of replies and comments after.
 
@@ -43,3 +43,35 @@ A comment is a tiny post shown to the author's audience. LinkedIn counts "commen
 - build-on: take their idea one step further with a concrete next move.
 - cheer-specific: real support for one precise line and why it matters to him.
 - mini-post: only for high-fit posts where he has uncommon evidence; detail, 2 useful points, no CTA.
+
+## v4 additions (Dec 4 2026, from Mischa Collins' "How to Grow on LinkedIn Through Commenting")
+
+### The comment ladder: 10 a day, every day, posting or not
+- Big creators (100k+): 5 a day. Purpose: visibility. Be the most insightful voice in the thread. Engage with their last 3 posts before commenting on a new one.
+- Mid creators (10k to 100k): 3 a day. Purpose: relationships, because they read every comment. Comment for 2 weeks before any DM.
+- Peers (2k to 20k, his level): 2 a day. Purpose: community. Be the first comment when they post.
+- Days without a post: still 10 comments. Consistency beats intensity.
+
+### When (inside the daily 90, linkedin/DAILY-90.md)
+- 15 min before posting: 5 comments on fresh niche posts, big creators first.
+- 60 min after: reply to every comment on his own post first, then 5 more (mid creators and peers).
+- End of day: top up to 10 with peers and mid creators, outside peak hours.
+
+### Finding the right posts
+- dashboard/comment/warm-list.md = the 20 accounts checked daily. Bell notifications on the 5 big ones.
+- Check who his target readers already follow, and add the creators that keep showing up.
+
+### What good looks like (on top of the rules above)
+- 3 to 5 lines, specific to this post, his own perspective, ending on a question or an insight.
+- Good moves: a real opinion or a respectful disagreement with a reason; hype someone with a specific reason; a 2 to 3 line true story that relates; validate their point and add the next logical step.
+
+### Never (new, on top of rule 11 and the Mollick tells)
+- One word or one emoji. Polite but empty agreement. Arguing without substance.
+- Passive-aggressive replies, political takes, public grammar corrections, sympathy-seeking in threads.
+- "Every comment is a public record. Write like your next client is reading it."
+
+### Track it weekly (Sunday)
+Profile views, new followers, inbound DMs, post impressions, replies from creators, booked calls or leads. Rising profile views = the comments are making people curious.
+
+### Commenters to study (Mischa's picks)
+Jasmin Alić (already in RESEARCH.md), Fatima Khan, Aaron Agostini, Mahmoud Owies, Magali De Reu.
