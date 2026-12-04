@@ -1,1 +1,19 @@
+All 16 repos, in post order:
+1. github.com/supabase/supabase
+2. github.com/usebruno/bruno
+3. github.com/coollabsio/coolify
+4. github.com/dani-garcia/vaultwarden
+5. github.com/makeplane/plane
+6. github.com/penpot/penpot
+7. github.com/toeverything/AFFiNE
+8. github.com/calcom/cal.diy
+9. github.com/twentyhq/twenty
+10. github.com/chatwoot/chatwoot
+11. github.com/activepieces/activepieces
+12. github.com/knadh/listmonk
+13. github.com/umami-software/umami
+14. github.com/CapSoftware/Cap
+15. github.com/jitsi/jitsi-meet
+16. github.com/nextcloud/server
+
 Tip: start with Umami. It runs from one docker compose file, and you see your traffic the same day.

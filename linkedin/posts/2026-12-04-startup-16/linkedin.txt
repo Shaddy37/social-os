@@ -1,39 +1,42 @@
-16 paid startup apps have a free open source twin.
-⠀
-I checked every GitHub repo today (all 16):
-⠀
-Free here means $0 in licences.
-You still pay for a server and an hour of setup.
-⠀
-Build and ship (1 to 4):
-1. Firebase → Supabase (115.8k stars): Postgres, auth and storage.
-2. Vercel → Coolify (67.6k): deploys to your own server.
-3. Postman → Bruno (48.7k): API collections as files in git.
-4. 1Password → Vaultwarden (72.1k): works with the Bitwarden apps.
-⠀
-Your backend, your server, your data.
-⠀
-Plan and design (5 to 8):
-5. Notion → AFFiNE (82.0k): docs and whiteboards in one.
-6. Jira → Plane (63.7k): tasks, sprints and triage.
-7. Figma → Penpot (63.1k): design and prototypes in the browser.
-8. Calendly → Cal.diy (50.6k): booking links, from the Cal.com team.
-⠀
-Sell and support (9 to 12):
-9. HubSpot → Twenty (61.9k): an open CRM.
-10. Intercom → Chatwoot (41.0k): live chat and a help desk.
-11. Mailchimp → Listmonk (24.6k): newsletters from one binary.
-12. Zapier → Activepieces (25.9k): automations, about 400 MCP servers.
-⠀
-Run the team (13 to 16):
-13. Google Analytics → Umami (40.6k): analytics with no cookies.
-14. Dropbox → Nextcloud (37.7k): your own file cloud.
-15. Zoom → Jitsi Meet (30.3k): video calls you host.
-16. Loom → Cap (25.9k): screen recordings by link.
-⠀
-Testing 224+ tools for GoPickStack taught me one rule:
-read the licence before the star count.
+Firebase, Notion and 14 more apps have free twins.
+
+Here are all 16, with GitHub stars (links below):
+
+I test AI and SaaS tools for GoPickStack.
+Every twin here is open source and on GitHub.
+Free means $0 in licences. You still pay for a server.
+
+Build and ship:
+- Firebase → Supabase (115.8k): Postgres and auth.
+- Postman → Bruno (48.7k): collections as plain files.
+- Vercel → Coolify (67.6k): deploys on your own server.
+- 1Password → Vaultwarden (72.1k): Bitwarden apps work.
+
+Plan and design:
+- Jira → Plane (63.7k): tasks, sprints and triage.
+- Figma → Penpot (63.1k): design right in the browser.
+- Notion → AFFiNE (82.0k): docs and whiteboards in one.
+- Calendly → Cal.diy (50.6k): booking links by Cal.com.
+
+Sell and support:
+- HubSpot → Twenty (61.9k): an open source CRM.
+- Intercom → Chatwoot (41.0k): chat and a help desk.
+- Zapier → Activepieces (25.9k): about 400 MCP servers.
+- Mailchimp → Listmonk (24.6k): one-binary newsletters.
+
+Run the team:
+- Google Analytics → Umami (40.6k): no cookies.
+- Loom → Cap (25.9k): screen recordings by link.
+- Zoom → Jitsi Meet (30.3k): video calls you host.
+- Dropbox → Nextcloud (37.7k): your own file cloud.
+
+Every star count was read on GitHub on Dec 3, 2026.
+
+224+ tools in, one rule stuck with me.
+Read the licence before the star count.
 "MIT core" means the main app is open.
 The enterprise parts are not.
-⠀
+
+Pick one swap this month, then the next one.
+
 Save this for your next tool audit.
