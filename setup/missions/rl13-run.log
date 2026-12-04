@@ -1,1 +1,18 @@
 MISSION rl13 RUN, 2026-12-04 09:48 UTC
+avatars 62, failed 0
+VOICE OK codex gemini-3.8-flash-tts 1906160 bytes
+VOICE OK scrape gemini-3.8-flash-tts 1328720 bytes
+VOICE OK backend gemini-3.8-flash-tts 1307600 bytes
+VOICE OK tests gemini-3.8-flash-tts 1179920 bytes
+FAIL meeting gemini-3.8-flash-tts 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 22h10m18s or upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}}
+VOICE OK meeting gemini-3.8-flash-lite-tts 1161200 bytes
+total 6744
+drwxr-xr-x 2 runner runner    4096 Dec  4 09:49 .
+drwxr-xr-x 4 runner runner    4096 Dec  4 09:48 ..
+-rw-r--r-- 1 runner runner 1307600 Dec  4 09:49 backend_vo.wav
+-rw-r--r-- 1 runner runner 1906160 Dec  4 09:49 codex_vo.wav
+-rw-r--r-- 1 runner runner 1161200 Dec  4 09:49 meeting_vo.wav
+-rw-r--r-- 1 runner runner 1328720 Dec  4 09:49 scrape_vo.wav
+-rw-r--r-- 1 runner runner 1179920 Dec  4 09:49 tests_vo.wav
+zip 6081876
+UPLOADED rl13-assets.zip
