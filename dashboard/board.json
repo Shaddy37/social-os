@@ -58373,6 +58373,141 @@
     "text": "Here you go, all 10 links from the reel: 10 free tools to record and transcribe your meetings.\nhttps://gopickstack.com/reels/meeting\n⠀\nTranscribe one call from Side A tonight."
    },
    "slot": "Sun Dec 27, 1:00 PM PKT"
+  },
+  {
+   "id": "fbg-2026-12-04-meme-claude-i-see-the-issue-now",
+   "type": "facebook",
+   "title": "FB group meme: Claude: Ah, I see the issue now! (9th time)",
+   "made": "2026-12-04",
+   "format": "pencil 2-panel meme (700K template)",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-04/fbg-meme-claude-i-see-the-issue-now.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (post in every AI group)",
+      "text": "Claude has seen the issue 9 times now. The issue has not seen a fix once.\nDrop your record below 👇"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Me pasting the same error for the 9th time: a tired developer hands Claude the same sticky note. Claude: holds a sign saying Ah, I see the issue now! in front of a wall of sticky notes while the developer face-plants on the desk.",
+   "thumb": "assets/thumbs/fbg-2026-12-04-meme-claude-i-see-the-issue-now.jpg",
+   "due": "2026-12-04",
+   "note": "FB group meme on the 700K pencil 2-panel template (Me / Claude). Post evening PKT. No links in the post.",
+   "posted": {}
+  },
+  {
+   "id": "fbg-2026-12-05-meme-claude-back-in-5-hours",
+   "type": "facebook",
+   "title": "FB group meme: Claude: back in 5 hours",
+   "made": "2026-12-04",
+   "format": "pencil 2-panel meme (700K template)",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-05/fbg-meme-claude-back-in-5-hours.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (post in every AI group)",
+      "text": "Spent 40 minutes explaining my whole project. Claude finally gets it. \"You've reached your usage limit.\"\nTag the friend this happened to this week"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Me explaining my whole project to Claude: developer points at a whiteboard while Claude takes notes. Claude, right when it finally gets it: Claude walks out the door, a sign on the handle reads Back in 5 hours.",
+   "thumb": "assets/thumbs/fbg-2026-12-05-meme-claude-back-in-5-hours.jpg",
+   "due": "2026-12-05",
+   "note": "FB group meme on the 700K pencil 2-panel template (Me / Claude). Post evening PKT. No links in the post.",
+   "posted": {}
+  },
+  {
+   "id": "fbg-2026-12-06-meme-mom-ai-engineer-fix-it",
+   "type": "facebook",
+   "title": "FB group meme: My mom: my son is an AI engineer",
+   "made": "2026-12-04",
+   "format": "pencil 2-panel meme (700K template)",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-06/fbg-meme-mom-ai-engineer-fix-it.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (post in every AI group)",
+      "text": "My mom tells the whole family I build AI. I type \"bro please fix it\" at 3 AM.\nWho else is the family AI engineer? 😂"
+     }
+    ]
+   },
+   "alt": "Top: a 1950s style mom proudly shows the family a framed picture of her son as a futuristic AI genius. Bottom: the real son at 3 AM in a stained hoodie typing fix it, still broken, bro, PLEASE FIX IT into a chat.",
+   "thumb": "assets/thumbs/fbg-2026-12-06-meme-mom-ai-engineer-fix-it.jpg",
+   "due": "2026-12-06",
+   "note": "FB group meme on the 700K pencil 2-panel template (Me / Claude). Post evening PKT. No links in the post.",
+   "posted": {}
+  },
+  {
+   "id": "fbg-2026-12-07-meme-one-last-prompt-2am",
+   "type": "facebook",
+   "title": "FB group meme: Me at 2 AM: one last prompt",
+   "made": "2026-12-04",
+   "format": "pencil 2-panel meme (700K template)",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-07/fbg-meme-one-last-prompt-2am.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (post in every AI group)",
+      "text": "\"One last prompt\" is the biggest lie in vibe coding.\nWhat time did you finally sleep last night?"
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Me at 2 AM: one last prompt, then sleep: yawning developer holds up one finger. Me at 7 AM: sunrise, wrecked developer still typing among coffee mugs while Claude offers one more.",
+   "thumb": "assets/thumbs/fbg-2026-12-07-meme-one-last-prompt-2am.jpg",
+   "due": "2026-12-07",
+   "note": "FB group meme on the 700K pencil 2-panel template (Me / Claude). Post evening PKT. No links in the post.",
+   "posted": {}
+  },
+  {
+   "id": "fbg-2026-12-08-meme-claude-button-color-repaint",
+   "type": "facebook",
+   "title": "FB group meme: Me: change the button color. Nothing else.",
+   "made": "2026-12-04",
+   "format": "pencil 2-panel meme (700K template)",
+   "style": "meme",
+   "files": {
+    "main": "files/2026-12-08/fbg-meme-claude-button-color-repaint.png"
+   },
+   "status": {
+    "facebook_group": "ready"
+   },
+   "copy": {
+    "facebook_group": [
+     {
+      "label": "Version 1 (post in every AI group)",
+      "text": "I asked for one color change. I got a new codebase, a refactor, and 14 new files. The button is still the same color."
+     }
+    ]
+   },
+   "alt": "Two-panel pencil meme. Me: change the button color. Nothing else: developer hands Claude a tiny paint can. Claude: the whole office repainted blue with a new staircase and chandelier, Claude proud with a paint roller, developer horrified.",
+   "thumb": "assets/thumbs/fbg-2026-12-08-meme-claude-button-color-repaint.jpg",
+   "due": "2026-12-08",
+   "note": "FB group meme on the 700K pencil 2-panel template (Me / Claude). Post evening PKT. No links in the post.",
+   "posted": {}
   }
  ],
  "labels": {

@@ -316,3 +316,8 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-12-09 | fbg-meme-deepseek-interview-free | DeepSeek at the job interview | Same skills. $0. HR is sweating. |
 | 2026-12-10 | fbg-meme-claude-no-yes-purple | Claude says no to clean UI, yes to purple | Claude's design process in one picture. |
 | 2026-12-11 | fbg-meme-expanding-brain-make-it-work | Expanding brain: telling Claude make it work | Peak engineering. Which brain are you? |
+| 2026-12-04 | fbg-meme-claude-i-see-the-issue-now | Claude: Ah, I see the issue now! (9th time) | Claude has seen the issue 9 times now. The issue has not seen a fix once. Drop your record below 👇 |
+| 2026-12-05 | fbg-meme-claude-back-in-5-hours | Claude: back in 5 hours | Spent 40 minutes explaining my whole project. Claude finally gets it. "You've reached your usage limit." Tag the friend this happened to this week |
+| 2026-12-06 | fbg-meme-mom-ai-engineer-fix-it | My mom: my son is an AI engineer | My mom tells the whole family I build AI. I type "bro please fix it" at 3 AM. Who else is the family AI engineer? 😂 |
+| 2026-12-07 | fbg-meme-one-last-prompt-2am | Me at 2 AM: one last prompt | "One last prompt" is the biggest lie in vibe coding. What time did you finally sleep last night? |
+| 2026-12-08 | fbg-meme-claude-button-color-repaint | Me: change the button color. Nothing else. | I asked for one color change. I got a new codebase, a refactor, and 14 new files. The button is still the same color. |
