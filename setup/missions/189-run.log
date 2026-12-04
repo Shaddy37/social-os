@@ -1,0 +1,14 @@
+MISSION 189 RUN, 2026-12-04 06:04 UTC
+selftest before: 22/22 every check sees what it should
+OK gate: Most people = warning
+OK gate: body links allowed from Dec 5
+OK gate: body links are checked alive too
+OK caption check: Most people = amber
+OK caption check: one link = amber
+OK FRAMEWORKS decisions
+PATCH OK
+selftest after:  22/22 every check sees what it should
+li-caption-check /tmp/t189.txt: 135 chars | red 0 | amber 2
+AMBER hook opens with "Most people": allowed (your 53k and 10.7k posts), keep the rest specific
+AMBER length 135 chars (sweet spot 1,000 to 2,000)
+COMMITTED
