@@ -715,3 +715,12 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 - reel-138 3D: 25 free repos to turn photos into 3D (world pinboard)
 - reel-139 AVATAR: 25 free repos to make AI talking avatars (world card_binder)
 - reel-140 GUARD: 20 free repos to stop your AI agent getting hacked (world vault)
+
+## Reels Dec 4
+- reel-141 VISION: 25 free repos that let AI see (world snake)
+- reel-142 ROBOT: 25 free repos to build your own AI robot (world level_map)
+- reel-143 TRADE: 30 free repos for AI trading (world bookshelf)
+- reel-144 SLIDES: 20 free repos to make slides with AI (world rocket)
+- reel-145 GPU: 20 free repos to run AI models fast on your own hardware (world keyboard)
+- reel-146 UNLIMITED: One Claude skill makes unlimited animated reels (world explainer)
+- reel-147 DIRECTOR: Lemo-Opuscar: one free Claude plugin, 99 film styles (world director)

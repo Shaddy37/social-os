@@ -37,3 +37,4 @@ italics, no emoji cards. Add a row to the table above.
 - reel-127 PROMPTS vault · reel-128 MEMORY pinboard · reel-129 COMPUTER rocket · reel-130 VOICE keyboard · reel-131 IMAGE level_map
 - reel-132 VIBE card_binder · reel-133 SANDBOX vault · reel-134 DOCS snake · reel-135 RESEARCH rocket
 - reel-136 AIVIDEO level_map · reel-137 MUSIC keyboard · reel-138 3D pinboard · reel-139 AVATAR card_binder · reel-140 GUARD vault
+- reel-141 VISION snake · reel-142 ROBOT level_map · reel-143 TRADE bookshelf · reel-144 SLIDES rocket · reel-145 GPU keyboard · reel-146 UNLIMITED explainer (story reel, ref-style hook) · reel-147 DIRECTOR director (story reel, Lemo-Opuscar films CC BY 4.0)

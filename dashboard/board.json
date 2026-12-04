@@ -57066,6 +57066,523 @@
     ]
    },
    "alt": "A white infographic titled 12 AI apps you pay for, and their free open source twins. A grey column lists 12 paid apps marked cancelled: Cursor, ChatGPT, Adobe Photoshop, Replit Agent, NotebookLM, Perplexity, GitHub Copilot, remove.bg, Zapier, DeepL, Grammarly and Suno. Arrows point to their open source twins with logo, GitHub stars, licence and one line on what each does: OpenCode 230.8k, Ollama 189.0k, ComfyUI 149.8k, OpenHands 94.8k, Open Notebook 42.4k, Vane 38.4k, Continue 36.6k, rembg 25.9k, Activepieces 25.9k, LibreTranslate 17.9k, LanguageTool 15.3k and ACE-Step 5.2k. A total row says $0 in licences for all 12. Byline: Muhammad Shadab Shams with his sticker. Footer: shadabdoai.substack.com."
+  },
+  {
+   "id": "reel-141",
+   "type": "reel",
+   "title": "25 free repos that let AI see (VISION)",
+   "made": "2026-12-04",
+   "note": "POST Sat Dec 19, 1:00 PM PKT. Keyword VISION: DM https://gopickstack.com/reels/vision",
+   "files": {
+    "main": "files/2026-12-04/reel-141.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "25 free repos that let AI see\n⠀\nObject detection, cut out anything, AI that reads images, the classic vision libraries and tools to label your data. All free on GitHub.\n⠀\nSpot anything:\n→ Ultralytics YOLO (ultralytics/ultralytics)\n→ Supervision (roboflow/supervision)\n→ YOLOv10 (THU-MIG/yolov10)\n→ RF-DETR (roboflow/rf-detr)\n→ YOLO-World (AILab-CVC/YOLO-World)\n⠀\nCut out anything:\n→ Segment Anything (facebookresearch/segment-anything)\n→ SAM 2 (facebookresearch/sam2)\n→ SAM 3 (facebookresearch/sam3)\n→ Grounding DINO (IDEA-Research/GroundingDINO)\n→ Grounded SAM 2 (IDEA-Research/Grounded-SAM-2)\n⠀\nAI that reads images:\n→ CLIP (openai/CLIP)\n→ MiniCPM-V (OpenBMB/MiniCPM-V)\n→ LLaVA (haotian-liu/LLaVA)\n→ Qwen3-VL (QwenLM/Qwen3-VL)\n→ InternVL (OpenGVLab/InternVL)\n⠀\nThe classics:\n→ OpenCV (opencv/opencv)\n→ MediaPipe (google-ai-edge/mediapipe)\n→ Detectron2 (facebookresearch/detectron2)\n→ MMDetection (open-mmlab/mmdetection)\n→ DINOv2 (facebookresearch/dinov2)\n⠀\nLabel and ship:\n→ Label Studio (HumanSignal/label-studio)\n→ CVAT (cvat-ai/cvat)\n→ FiftyOne (voxel51/fiftyone)\n→ X-AnyLabeling (CVHub520/X-AnyLabeling)\n→ Roboflow Inference (roboflow/inference)\n⠀\nPick one from row one and point it at your webcam tonight.\n⠀\nComment VISION and I will DM you all 25 links in one page.\n⠀\nSave this so you find it later.\n⠀\n#computervision #ai #yolo #opensource #python"
+     },
+     {
+      "label": "DM reply (when someone comments VISION)",
+      "text": "Here you go, all 25 links from the reel: 25 free repos that let AI see.\nhttps://gopickstack.com/reels/vision\n⠀\nPick one from row one and point it at your webcam tonight."
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "25 Free Repos That Let AI See"
+     },
+     {
+      "label": "Description",
+      "text": "Object detection, cut out anything, AI that reads images, the classic vision libraries and tools to label your data. All free on GitHub.\n⠀\nSpot anything:\n→ Ultralytics YOLO (ultralytics/ultralytics)\n→ Supervision (roboflow/supervision)\n→ YOLOv10 (THU-MIG/yolov10)\n→ RF-DETR (roboflow/rf-detr)\n→ YOLO-World (AILab-CVC/YOLO-World)\n⠀\nCut out anything:\n→ Segment Anything (facebookresearch/segment-anything)\n→ SAM 2 (facebookresearch/sam2)\n→ SAM 3 (facebookresearch/sam3)\n→ Grounding DINO (IDEA-Research/GroundingDINO)\n→ Grounded SAM 2 (IDEA-Research/Grounded-SAM-2)\n⠀\nAI that reads images:\n→ CLIP (openai/CLIP)\n→ MiniCPM-V (OpenBMB/MiniCPM-V)\n→ LLaVA (haotian-liu/LLaVA)\n→ Qwen3-VL (QwenLM/Qwen3-VL)\n→ InternVL (OpenGVLab/InternVL)\n⠀\nThe classics:\n→ OpenCV (opencv/opencv)\n→ MediaPipe (google-ai-edge/mediapipe)\n→ Detectron2 (facebookresearch/detectron2)\n→ MMDetection (open-mmlab/mmdetection)\n→ DINOv2 (facebookresearch/dinov2)\n⠀\nLabel and ship:\n→ Label Studio (HumanSignal/label-studio)\n→ CVAT (cvat-ai/cvat)\n→ FiftyOne (voxel51/fiftyone)\n→ X-AnyLabeling (CVHub520/X-AnyLabeling)\n→ Roboflow Inference (roboflow/inference)\n⠀\nAll 25 links: https://gopickstack.com/reels/vision\n⠀\n#computervision #ai #yolo"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "25 free repos that let AI see. Comment VISION for all 25 links.\n⠀\n#computervision #ai #yolo #opensource"
+     },
+     {
+      "label": "DM reply (when someone comments VISION)",
+      "text": "Here you go, all 25 links from the reel: 25 free repos that let AI see.\nhttps://gopickstack.com/reels/vision\n⠀\nPick one from row one and point it at your webcam tonight."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "25 free repos that let AI see\n⠀\nObject detection, cut out anything, AI that reads images, the classic vision libraries and tools to label your data. All free on GitHub.\n⠀\nSpot anything:\n→ Ultralytics YOLO\n→ Supervision\n→ YOLOv10\n→ RF-DETR\n→ YOLO-World\n⠀\nCut out anything:\n→ Segment Anything\n→ SAM 2\n→ SAM 3\n→ Grounding DINO\n→ Grounded SAM 2\n⠀\nAI that reads images:\n→ CLIP\n→ MiniCPM-V\n→ LLaVA\n→ Qwen3-VL\n→ InternVL\n⠀\nThe classics:\n→ OpenCV\n→ MediaPipe\n→ Detectron2\n→ MMDetection\n→ DINOv2\n⠀\nLabel and ship:\n→ Label Studio\n→ CVAT\n→ FiftyOne\n→ X-AnyLabeling\n→ Roboflow Inference\n⠀\nAll 25 links in one page: https://gopickstack.com/reels/vision"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "25 Free Repos That Let AI See"
+     },
+     {
+      "label": "Description",
+      "text": "25 free repos that let AI see. 647K GitHub stars combined, all free and open source. Pick one from row one and point it at your webcam tonight. Full list at https://gopickstack.com/reels/vision"
+     },
+     {
+      "label": "Link",
+      "text": "https://gopickstack.com/reels/vision"
+     }
+    ]
+   },
+   "alt": "Animated snake game that collects 25 free computer vision repos in 5 rows: object detection, segmentation, vision language models, classic libraries and data labeling.",
+   "thumb": "assets/thumbs/reel-141.jpg",
+   "duration": 38.7,
+   "style": "snake",
+   "dm": {
+    "keyword": "VISION",
+    "text": "Here you go, all 25 links from the reel: 25 free repos that let AI see.\nhttps://gopickstack.com/reels/vision\n⠀\nPick one from row one and point it at your webcam tonight."
+   },
+   "slot": "Sat Dec 19, 1:00 PM PKT"
+  },
+  {
+   "id": "reel-142",
+   "type": "reel",
+   "title": "25 free repos to build your own AI robot (ROBOT)",
+   "made": "2026-12-04",
+   "note": "POST Sat Dec 19, 8:00 PM PKT. Keyword ROBOT: DM https://gopickstack.com/reels/robot",
+   "files": {
+    "main": "files/2026-12-04/reel-142.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "25 free repos to build your own AI robot\n⠀\nStarter robots, simulators, robot brains, robots that learn from humans, and open software for cars and drones. All free on GitHub.\n⠀\nStart here:\n→ LeRobot (huggingface/lerobot)\n→ SO-ARM100 (TheRobotStudio/SO-ARM100)\n→ ROS 2 (ros2/ros2)\n→ dora-rs (dora-rs/dora)\n→ Reachy Mini (pollen-robotics/reachy_mini)\n⠀\nSimulate first:\n→ MuJoCo (google-deepmind/mujoco)\n→ Bullet (bulletphysics/bullet3)\n→ Gymnasium (Farama-Foundation/Gymnasium)\n→ Isaac Lab (isaac-sim/IsaacLab)\n→ MuJoCo Menagerie (google-deepmind/mujoco_menagerie)\n⠀\nRobot brains:\n→ openpi (Physical-Intelligence/openpi)\n→ Stable Baselines3 (DLR-RM/stable-baselines3)\n→ Isaac GR00T (NVIDIA/Isaac-GR00T)\n→ Diffusion Policy (real-stanford/diffusion_policy)\n→ Octo (octo-models/octo)\n⠀\nLearn from humans:\n→ Mobile ALOHA (MarkFzp/mobile-aloha)\n→ Unitree RL Gym (unitreerobotics/unitree_rl_gym)\n→ ALOHA (tonyzhaozh/aloha)\n→ cuRobo (NVlabs/curobo)\n→ AgiBot X1 (AgibotTech/agibot_x1_train)\n⠀\nCars and drones:\n→ openpilot (commaai/openpilot)\n→ ArduPilot (ArduPilot/ardupilot)\n→ CARLA (carla-simulator/carla)\n→ PX4 (PX4/PX4-Autopilot)\n→ Autoware (autowarefoundation/autoware)\n⠀\nStart at level one and train your first robot arm in simulation before you buy anything.\n⠀\nComment ROBOT and I will DM you all 25 links in one page.\n⠀\nSave this so you find it later.\n⠀\n#robotics #ai #lerobot #opensource #embodiedai"
+     },
+     {
+      "label": "DM reply (when someone comments ROBOT)",
+      "text": "Here you go, all 25 links from the reel: 25 free repos to build your own AI robot.\nhttps://gopickstack.com/reels/robot\n⠀\nStart at level one and train your first robot arm in simulation before you buy anything."
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "25 Free Repos To Build Your Own AI Robot"
+     },
+     {
+      "label": "Description",
+      "text": "Starter robots, simulators, robot brains, robots that learn from humans, and open software for cars and drones. All free on GitHub.\n⠀\nStart here:\n→ LeRobot (huggingface/lerobot)\n→ SO-ARM100 (TheRobotStudio/SO-ARM100)\n→ ROS 2 (ros2/ros2)\n→ dora-rs (dora-rs/dora)\n→ Reachy Mini (pollen-robotics/reachy_mini)\n⠀\nSimulate first:\n→ MuJoCo (google-deepmind/mujoco)\n→ Bullet (bulletphysics/bullet3)\n→ Gymnasium (Farama-Foundation/Gymnasium)\n→ Isaac Lab (isaac-sim/IsaacLab)\n→ MuJoCo Menagerie (google-deepmind/mujoco_menagerie)\n⠀\nRobot brains:\n→ openpi (Physical-Intelligence/openpi)\n→ Stable Baselines3 (DLR-RM/stable-baselines3)\n→ Isaac GR00T (NVIDIA/Isaac-GR00T)\n→ Diffusion Policy (real-stanford/diffusion_policy)\n→ Octo (octo-models/octo)\n⠀\nLearn from humans:\n→ Mobile ALOHA (MarkFzp/mobile-aloha)\n→ Unitree RL Gym (unitreerobotics/unitree_rl_gym)\n→ ALOHA (tonyzhaozh/aloha)\n→ cuRobo (NVlabs/curobo)\n→ AgiBot X1 (AgibotTech/agibot_x1_train)\n⠀\nCars and drones:\n→ openpilot (commaai/openpilot)\n→ ArduPilot (ArduPilot/ardupilot)\n→ CARLA (carla-simulator/carla)\n→ PX4 (PX4/PX4-Autopilot)\n→ Autoware (autowarefoundation/autoware)\n⠀\nAll 25 links: https://gopickstack.com/reels/robot\n⠀\n#robotics #ai #lerobot"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "25 free repos to build your own AI robot. Comment ROBOT for all 25 links.\n⠀\n#robotics #ai #lerobot #opensource"
+     },
+     {
+      "label": "DM reply (when someone comments ROBOT)",
+      "text": "Here you go, all 25 links from the reel: 25 free repos to build your own AI robot.\nhttps://gopickstack.com/reels/robot\n⠀\nStart at level one and train your first robot arm in simulation before you buy anything."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "25 free repos to build your own AI robot\n⠀\nStarter robots, simulators, robot brains, robots that learn from humans, and open software for cars and drones. All free on GitHub.\n⠀\nStart here:\n→ LeRobot\n→ SO-ARM100\n→ ROS 2\n→ dora-rs\n→ Reachy Mini\n⠀\nSimulate first:\n→ MuJoCo\n→ Bullet\n→ Gymnasium\n→ Isaac Lab\n→ MuJoCo Menagerie\n⠀\nRobot brains:\n→ openpi\n→ Stable Baselines3\n→ Isaac GR00T\n→ Diffusion Policy\n→ Octo\n⠀\nLearn from humans:\n→ Mobile ALOHA\n→ Unitree RL Gym\n→ ALOHA\n→ cuRobo\n→ AgiBot X1\n⠀\nCars and drones:\n→ openpilot\n→ ArduPilot\n→ CARLA\n→ PX4\n→ Autoware\n⠀\nAll 25 links in one page: https://gopickstack.com/reels/robot"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "25 Free Repos To Build Your Own AI Robot"
+     },
+     {
+      "label": "Description",
+      "text": "25 free repos to build your own AI robot. 289K GitHub stars combined, all free and open source. Start at level one and train your first robot arm in simulation before you buy anything. Full list at https://gopickstack.com/reels/robot"
+     },
+     {
+      "label": "Link",
+      "text": "https://gopickstack.com/reels/robot"
+     }
+    ]
+   },
+   "alt": "Animated game level map that unlocks 25 free robotics repos across 5 levels: start here, simulate first, robot brains, learn from humans, cars and drones.",
+   "thumb": "assets/thumbs/reel-142.jpg",
+   "duration": 37,
+   "style": "level_map",
+   "dm": {
+    "keyword": "ROBOT",
+    "text": "Here you go, all 25 links from the reel: 25 free repos to build your own AI robot.\nhttps://gopickstack.com/reels/robot\n⠀\nStart at level one and train your first robot arm in simulation before you buy anything."
+   },
+   "slot": "Sat Dec 19, 8:00 PM PKT"
+  },
+  {
+   "id": "reel-143",
+   "type": "reel",
+   "title": "30 free repos for AI trading (TRADE)",
+   "made": "2026-12-04",
+   "note": "POST Sun Dec 20, 1:00 PM PKT. Keyword TRADE: DM https://gopickstack.com/reels/trade",
+   "files": {
+    "main": "files/2026-12-04/reel-143.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "30 free repos for AI trading\n⠀\nAI trading agents, trading bots, AI research for markets, backtesting, market data and tools to track results. All free on GitHub. Not financial advice.\n⠀\nAI trading agents:\n→ TradingAgents (TauricResearch/TradingAgents)\n→ AI Hedge Fund (virattt/ai-hedge-fund)\n→ AI-Trader (HKUDS/AI-Trader)\n→ FinRobot (AI4Finance-Foundation/FinRobot)\n→ Lumibot (Lumiwealth/lumibot)\n⠀\nTrading bots:\n→ Freqtrade (freqtrade/freqtrade)\n→ vn.py (vnpy/vnpy)\n→ Nautilus Trader (nautechsystems/nautilus_trader)\n→ Hummingbot (hummingbot/hummingbot)\n→ Jesse (jesse-ai/jesse)\n⠀\nAI research for markets:\n→ Qlib (microsoft/qlib)\n→ ML for Trading (stefan-jansen/machine-learning-for-trading)\n→ FinGPT (AI4Finance-Foundation/FinGPT)\n→ FinRL (AI4Finance-Foundation/FinRL)\n→ RD-Agent (microsoft/RD-Agent)\n⠀\nBacktest before you risk:\n→ Backtrader (mementum/backtrader)\n→ Lean (QuantConnect/Lean)\n→ Zipline (quantopian/zipline)\n→ vectorbt (polakowo/vectorbt)\n→ Backtesting.py (kernc/backtesting.py)\n⠀\nMarket data:\n→ CCXT (ccxt/ccxt)\n→ yfinance (ranaroussi/yfinance)\n→ AKShare (akfamily/akshare)\n→ GS Quant (goldmansachs/gs-quant)\n→ TA-Lib (TA-Lib/ta-lib-python)\n⠀\nTrack results:\n→ Awesome Quant (wilsonfreitas/awesome-quant)\n→ QuantStats (ranaroussi/quantstats)\n→ pyfolio (quantopian/pyfolio)\n→ Beancount (beancount/beancount)\n→ bt (pmorissette/bt)\n⠀\nBacktest first and paper trade for a month before you risk real money. None of this is financial advice.\n⠀\nComment TRADE and I will DM you all 30 links in one page.\n⠀\nSave this so you find it later.\n⠀\n#algotrading #aiagents #python #quant #opensource"
+     },
+     {
+      "label": "DM reply (when someone comments TRADE)",
+      "text": "Here you go, all 30 links from the reel: 30 free repos for AI trading.\nhttps://gopickstack.com/reels/trade\n⠀\nBacktest first and paper trade for a month before you risk real money. None of this is financial advice."
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "30 Free Repos For AI Trading (Not Financial Advice)"
+     },
+     {
+      "label": "Description",
+      "text": "AI trading agents, trading bots, AI research for markets, backtesting, market data and tools to track results. All free on GitHub. Not financial advice.\n⠀\nAI trading agents:\n→ TradingAgents (TauricResearch/TradingAgents)\n→ AI Hedge Fund (virattt/ai-hedge-fund)\n→ AI-Trader (HKUDS/AI-Trader)\n→ FinRobot (AI4Finance-Foundation/FinRobot)\n→ Lumibot (Lumiwealth/lumibot)\n⠀\nTrading bots:\n→ Freqtrade (freqtrade/freqtrade)\n→ vn.py (vnpy/vnpy)\n→ Nautilus Trader (nautechsystems/nautilus_trader)\n→ Hummingbot (hummingbot/hummingbot)\n→ Jesse (jesse-ai/jesse)\n⠀\nAI research for markets:\n→ Qlib (microsoft/qlib)\n→ ML for Trading (stefan-jansen/machine-learning-for-trading)\n→ FinGPT (AI4Finance-Foundation/FinGPT)\n→ FinRL (AI4Finance-Foundation/FinRL)\n→ RD-Agent (microsoft/RD-Agent)\n⠀\nBacktest before you risk:\n→ Backtrader (mementum/backtrader)\n→ Lean (QuantConnect/Lean)\n→ Zipline (quantopian/zipline)\n→ vectorbt (polakowo/vectorbt)\n→ Backtesting.py (kernc/backtesting.py)\n⠀\nMarket data:\n→ CCXT (ccxt/ccxt)\n→ yfinance (ranaroussi/yfinance)\n→ AKShare (akfamily/akshare)\n→ GS Quant (goldmansachs/gs-quant)\n→ TA-Lib (TA-Lib/ta-lib-python)\n⠀\nTrack results:\n→ Awesome Quant (wilsonfreitas/awesome-quant)\n→ QuantStats (ranaroussi/quantstats)\n→ pyfolio (quantopian/pyfolio)\n→ Beancount (beancount/beancount)\n→ bt (pmorissette/bt)\n⠀\nAll 30 links: https://gopickstack.com/reels/trade\n⠀\n#algotrading #aiagents #python"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "30 free repos for AI trading. Comment TRADE for all 30 links.\n⠀\n#algotrading #aiagents #python #quant"
+     },
+     {
+      "label": "DM reply (when someone comments TRADE)",
+      "text": "Here you go, all 30 links from the reel: 30 free repos for AI trading.\nhttps://gopickstack.com/reels/trade\n⠀\nBacktest first and paper trade for a month before you risk real money. None of this is financial advice."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "30 free repos for AI trading\n⠀\nAI trading agents, trading bots, AI research for markets, backtesting, market data and tools to track results. All free on GitHub. Not financial advice.\n⠀\nAI trading agents:\n→ TradingAgents\n→ AI Hedge Fund\n→ AI-Trader\n→ FinRobot\n→ Lumibot\n⠀\nTrading bots:\n→ Freqtrade\n→ vn.py\n→ Nautilus Trader\n→ Hummingbot\n→ Jesse\n⠀\nAI research for markets:\n→ Qlib\n→ ML for Trading\n→ FinGPT\n→ FinRL\n→ RD-Agent\n⠀\nBacktest before you risk:\n→ Backtrader\n→ Lean\n→ Zipline\n→ vectorbt\n→ Backtesting.py\n⠀\nMarket data:\n→ CCXT\n→ yfinance\n→ AKShare\n→ GS Quant\n→ TA-Lib\n⠀\nTrack results:\n→ Awesome Quant\n→ QuantStats\n→ pyfolio\n→ Beancount\n→ bt\n⠀\nAll 30 links in one page: https://gopickstack.com/reels/trade"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "30 Free Repos For AI Trading (Not Financial Advice)"
+     },
+     {
+      "label": "Description",
+      "text": "30 free repos for AI trading. 781K GitHub stars combined, all free and open source. Backtest first and paper trade for a month before you risk real money. None of this is financial advice. Full list at https://gopickstack.com/reels/trade"
+     },
+     {
+      "label": "Link",
+      "text": "https://gopickstack.com/reels/trade"
+     }
+    ]
+   },
+   "alt": "Animated bookshelf that fills with 30 free trading repos on 6 shelves: AI trading agents, trading bots, AI market research, backtesting, market data and result tracking.",
+   "thumb": "assets/thumbs/reel-143.jpg",
+   "duration": 42.9,
+   "style": "bookshelf",
+   "dm": {
+    "keyword": "TRADE",
+    "text": "Here you go, all 30 links from the reel: 30 free repos for AI trading.\nhttps://gopickstack.com/reels/trade\n⠀\nBacktest first and paper trade for a month before you risk real money. None of this is financial advice."
+   },
+   "slot": "Sun Dec 20, 1:00 PM PKT"
+  },
+  {
+   "id": "reel-144",
+   "type": "reel",
+   "title": "20 free repos to make slides with AI (SLIDES)",
+   "made": "2026-12-04",
+   "note": "POST Sun Dec 20, 8:00 PM PKT. Keyword SLIDES: DM https://gopickstack.com/reels/slides",
+   "files": {
+    "main": "files/2026-12-04/reel-144.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "20 free repos to make slides with AI\n⠀\nAI deck makers, slides as code, diagram tools and editors that export to PowerPoint. All free on GitHub.\n⠀\nAI makes the deck:\n→ PPT Master (hugohe3/ppt-master)\n→ Presenton (presenton/presenton)\n→ PPTAgent (icip-cas/PPTAgent)\n→ Paper2Slides (HKUDS/Paper2Slides)\n→ Presentation AI (allweonedev/presentation-ai)\n⠀\nSlides as code:\n→ reveal.js (hakimel/reveal.js)\n→ Slidev (slidevjs/slidev)\n→ impress.js (impress/impress.js)\n→ Marp (marp-team/marp)\n→ Spectacle (FormidableLabs/spectacle)\n⠀\nDiagrams and docs:\n→ Excalidraw (excalidraw/excalidraw)\n→ Typst (typst/typst)\n→ PlantUML (plantuml/plantuml)\n→ remark (gnab/remark)\n→ Quarto (quarto-dev/quarto-cli)\n⠀\nEdit and export:\n→ Anthropic Skills (anthropics/skills)\n→ PPTist (pipipi-pikachu/PPTist)\n→ Paper2Poster (Paper2Poster/Paper2Poster)\n→ Marp CLI (marp-team/marp-cli)\n→ python-pptx (scanny/python-pptx)\n⠀\nPick one from row one and turn your next doc into a deck.\n⠀\nComment SLIDES and I will DM you all 20 links in one page.\n⠀\nSave this so you find it later.\n⠀\n#presentation #powerpoint #ai #claudecode #opensource"
+     },
+     {
+      "label": "DM reply (when someone comments SLIDES)",
+      "text": "Here you go, all 20 links from the reel: 20 free repos to make slides with AI.\nhttps://gopickstack.com/reels/slides\n⠀\nPick one from row one and turn your next doc into a deck."
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "20 Free Repos To Make Slides With AI"
+     },
+     {
+      "label": "Description",
+      "text": "AI deck makers, slides as code, diagram tools and editors that export to PowerPoint. All free on GitHub.\n⠀\nAI makes the deck:\n→ PPT Master (hugohe3/ppt-master)\n→ Presenton (presenton/presenton)\n→ PPTAgent (icip-cas/PPTAgent)\n→ Paper2Slides (HKUDS/Paper2Slides)\n→ Presentation AI (allweonedev/presentation-ai)\n⠀\nSlides as code:\n→ reveal.js (hakimel/reveal.js)\n→ Slidev (slidevjs/slidev)\n→ impress.js (impress/impress.js)\n→ Marp (marp-team/marp)\n→ Spectacle (FormidableLabs/spectacle)\n⠀\nDiagrams and docs:\n→ Excalidraw (excalidraw/excalidraw)\n→ Typst (typst/typst)\n→ PlantUML (plantuml/plantuml)\n→ remark (gnab/remark)\n→ Quarto (quarto-dev/quarto-cli)\n⠀\nEdit and export:\n→ Anthropic Skills (anthropics/skills)\n→ PPTist (pipipi-pikachu/PPTist)\n→ Paper2Poster (Paper2Poster/Paper2Poster)\n→ Marp CLI (marp-team/marp-cli)\n→ python-pptx (scanny/python-pptx)\n⠀\nAll 20 links: https://gopickstack.com/reels/slides\n⠀\n#presentation #powerpoint #ai"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "20 free repos to make slides with AI. Comment SLIDES for all 20 links.\n⠀\n#presentation #powerpoint #ai #claudecode"
+     },
+     {
+      "label": "DM reply (when someone comments SLIDES)",
+      "text": "Here you go, all 20 links from the reel: 20 free repos to make slides with AI.\nhttps://gopickstack.com/reels/slides\n⠀\nPick one from row one and turn your next doc into a deck."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "20 free repos to make slides with AI\n⠀\nAI deck makers, slides as code, diagram tools and editors that export to PowerPoint. All free on GitHub.\n⠀\nAI makes the deck:\n→ PPT Master\n→ Presenton\n→ PPTAgent\n→ Paper2Slides\n→ Presentation AI\n⠀\nSlides as code:\n→ reveal.js\n→ Slidev\n→ impress.js\n→ Marp\n→ Spectacle\n⠀\nDiagrams and docs:\n→ Excalidraw\n→ Typst\n→ PlantUML\n→ remark\n→ Quarto\n⠀\nEdit and export:\n→ Anthropic Skills\n→ PPTist\n→ Paper2Poster\n→ Marp CLI\n→ python-pptx\n⠀\nAll 20 links in one page: https://gopickstack.com/reels/slides"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "20 Free Repos To Make Slides With AI"
+     },
+     {
+      "label": "Description",
+      "text": "20 free repos to make slides with AI. 743K GitHub stars combined, all free and open source. Pick one from row one and turn your next doc into a deck. Full list at https://gopickstack.com/reels/slides"
+     },
+     {
+      "label": "Link",
+      "text": "https://gopickstack.com/reels/slides"
+     }
+    ]
+   },
+   "alt": "Animated rocket launch that loads 20 free presentation repos in 4 stages: AI deck makers, slides as code, diagram and document tools, and editors that export.",
+   "thumb": "assets/thumbs/reel-144.jpg",
+   "duration": 32.4,
+   "style": "rocket",
+   "dm": {
+    "keyword": "SLIDES",
+    "text": "Here you go, all 20 links from the reel: 20 free repos to make slides with AI.\nhttps://gopickstack.com/reels/slides\n⠀\nPick one from row one and turn your next doc into a deck."
+   },
+   "slot": "Sun Dec 20, 8:00 PM PKT"
+  },
+  {
+   "id": "reel-145",
+   "type": "reel",
+   "title": "20 free repos to run AI models fast on your own hardware (GPU)",
+   "made": "2026-12-04",
+   "note": "POST Mon Dec 21, 1:00 PM PKT. Keyword GPU: DM https://gopickstack.com/reels/gpu",
+   "files": {
+    "main": "files/2026-12-04/reel-145.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "20 free repos to run AI models fast on your own hardware\n⠀\nFast serving engines, tricks for small hardware, tools for Mac and CPU, and ways to squeeze models smaller. All free on GitHub.\n⠀\nServe it fast:\n→ vLLM (vllm-project/vllm)\n→ SGLang (sgl-project/sglang)\n→ TensorRT-LLM (NVIDIA/TensorRT-LLM)\n→ LMDeploy (InternLM/lmdeploy)\n→ mistral.rs (EricLBuehler/mistral.rs)\n⠀\nSmall hardware, big models:\n→ exo (exo-explore/exo)\n→ AirLLM (lyogavin/airllm)\n→ BitNet (microsoft/BitNet)\n→ KTransformers (kvcache-ai/ktransformers)\n→ Distributed Llama (b4rtaz/distributed-llama)\n⠀\nMac, CPU and gaming GPUs:\n→ LocalAI (mudler/LocalAI)\n→ MLX (ml-explore/mlx)\n→ Candle (huggingface/candle)\n→ MLX LM (ml-explore/mlx-lm)\n→ ExLlamaV2 (turboderp-org/exllamav2)\n⠀\nSqueeze and scale:\n→ FlashAttention (Dao-AILab/flash-attention)\n→ LMCache (LMCache/LMCache)\n→ SkyPilot (skypilot-org/skypilot)\n→ bitsandbytes (bitsandbytes-foundation/bitsandbytes)\n→ LLM Compressor (vllm-project/llm-compressor)\n⠀\nPick the row that matches your machine and run one model tonight.\n⠀\nComment GPU and I will DM you all 20 links in one page.\n⠀\nSave this so you find it later.\n⠀\n#localai #llm #gpu #opensource #aiengineering"
+     },
+     {
+      "label": "DM reply (when someone comments GPU)",
+      "text": "Here you go, all 20 links from the reel: 20 free repos to run AI models fast on your own hardware.\nhttps://gopickstack.com/reels/gpu\n⠀\nPick the row that matches your machine and run one model tonight."
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "20 Free Repos To Run AI Models Fast On Your Own Hardware"
+     },
+     {
+      "label": "Description",
+      "text": "Fast serving engines, tricks for small hardware, tools for Mac and CPU, and ways to squeeze models smaller. All free on GitHub.\n⠀\nServe it fast:\n→ vLLM (vllm-project/vllm)\n→ SGLang (sgl-project/sglang)\n→ TensorRT-LLM (NVIDIA/TensorRT-LLM)\n→ LMDeploy (InternLM/lmdeploy)\n→ mistral.rs (EricLBuehler/mistral.rs)\n⠀\nSmall hardware, big models:\n→ exo (exo-explore/exo)\n→ AirLLM (lyogavin/airllm)\n→ BitNet (microsoft/BitNet)\n→ KTransformers (kvcache-ai/ktransformers)\n→ Distributed Llama (b4rtaz/distributed-llama)\n⠀\nMac, CPU and gaming GPUs:\n→ LocalAI (mudler/LocalAI)\n→ MLX (ml-explore/mlx)\n→ Candle (huggingface/candle)\n→ MLX LM (ml-explore/mlx-lm)\n→ ExLlamaV2 (turboderp-org/exllamav2)\n⠀\nSqueeze and scale:\n→ FlashAttention (Dao-AILab/flash-attention)\n→ LMCache (LMCache/LMCache)\n→ SkyPilot (skypilot-org/skypilot)\n→ bitsandbytes (bitsandbytes-foundation/bitsandbytes)\n→ LLM Compressor (vllm-project/llm-compressor)\n⠀\nAll 20 links: https://gopickstack.com/reels/gpu\n⠀\n#localai #llm #gpu"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "20 free repos to run AI models fast on your own hardware. Comment GPU for all 20 links.\n⠀\n#localai #llm #gpu #opensource"
+     },
+     {
+      "label": "DM reply (when someone comments GPU)",
+      "text": "Here you go, all 20 links from the reel: 20 free repos to run AI models fast on your own hardware.\nhttps://gopickstack.com/reels/gpu\n⠀\nPick the row that matches your machine and run one model tonight."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "20 free repos to run AI models fast on your own hardware\n⠀\nFast serving engines, tricks for small hardware, tools for Mac and CPU, and ways to squeeze models smaller. All free on GitHub.\n⠀\nServe it fast:\n→ vLLM\n→ SGLang\n→ TensorRT-LLM\n→ LMDeploy\n→ mistral.rs\n⠀\nSmall hardware, big models:\n→ exo\n→ AirLLM\n→ BitNet\n→ KTransformers\n→ Distributed Llama\n⠀\nMac, CPU and gaming GPUs:\n→ LocalAI\n→ MLX\n→ Candle\n→ MLX LM\n→ ExLlamaV2\n⠀\nSqueeze and scale:\n→ FlashAttention\n→ LMCache\n→ SkyPilot\n→ bitsandbytes\n→ LLM Compressor\n⠀\nAll 20 links in one page: https://gopickstack.com/reels/gpu"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "20 Free Repos To Run AI Models Fast On Your Own Hardware"
+     },
+     {
+      "label": "Description",
+      "text": "20 free repos to run AI models fast on your own hardware. 502K GitHub stars combined, all free and open source. Pick the row that matches your machine and run one model tonight. Full list at https://gopickstack.com/reels/gpu"
+     },
+     {
+      "label": "Link",
+      "text": "https://gopickstack.com/reels/gpu"
+     }
+    ]
+   },
+   "alt": "Animated keyboard that lights up 20 free repos for running AI models locally in 4 rows: serving engines, small hardware, Mac and CPU, and compression.",
+   "thumb": "assets/thumbs/reel-145.jpg",
+   "duration": 34.4,
+   "style": "keyboard",
+   "dm": {
+    "keyword": "GPU",
+    "text": "Here you go, all 20 links from the reel: 20 free repos to run AI models fast on your own hardware.\nhttps://gopickstack.com/reels/gpu\n⠀\nPick the row that matches your machine and run one model tonight."
+   },
+   "slot": "Mon Dec 21, 1:00 PM PKT"
+  },
+  {
+   "id": "reel-146",
+   "type": "reel",
+   "title": "One Claude skill makes unlimited animated reels (UNLIMITED)",
+   "made": "2026-12-04",
+   "note": "POST Mon Dec 21, 8:00 PM PKT. Keyword UNLIMITED: DM https://gopickstack.com/reels/unlimited",
+   "files": {
+    "main": "files/2026-12-04/reel-146.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "One Claude skill makes unlimited animated reels. No video AI, zero video credits.\n⠀\nHere is how it works:\n⠀\n1. You give Claude Code one topic\n2. It writes the whole reel in code (layout, motion, sound effects)\n3. A free voice reads the script\n4. A CC0 music bed goes under it\n5. FFmpeg renders the MP4 on your own machine\n⠀\nSame skill, every time. Snake game, rocket launch, vault, keyboard: any style you want.\n⠀\nI made 38 of these in 7 days. This reel is one of them.\n⠀\nComment UNLIMITED and I'll DM you every free tool behind it, step by step.\n⠀\n#claudecode #aitools #opensource #reels #automation"
+     },
+     {
+      "label": "DM reply (when someone comments UNLIMITED)",
+      "text": "Here you go, every free tool behind the reel: one Claude skill, unlimited reels.\nhttps://gopickstack.com/reels/unlimited\n⠀\nIt is the full stack in 4 steps: the brain (Claude Code + skills), code animation, free voice and music, and local rendering. Start with step 1 tonight."
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "One Claude skill = unlimited animated reels. Zero video credits.\n⠀\nTopic in, code out, MP4 rendered locally. 38 reels in 7 days.\n⠀\nComment UNLIMITED for the free tool list.\n⠀\n#claudecode #aitools #opensource #learnontiktok"
+     },
+     {
+      "label": "DM reply (when someone comments UNLIMITED)",
+      "text": "Here you go, every free tool behind the reel: one Claude skill, unlimited reels.\nhttps://gopickstack.com/reels/unlimited\n⠀\nIt is the full stack in 4 steps: the brain (Claude Code + skills), code animation, free voice and music, and local rendering. Start with step 1 tonight."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "One Claude skill makes unlimited animated reels. No video AI, zero video credits.\n⠀\nHere is how it works:\n⠀\n1. You give Claude Code one topic\n2. It writes the whole reel in code (layout, motion, sound effects)\n3. A free voice reads the script\n4. A CC0 music bed goes under it\n5. FFmpeg renders the MP4 on your own machine\n⠀\nSame skill, every time. Snake game, rocket launch, vault, keyboard: any style you want.\n⠀\nI made 38 of these in 7 days. This reel is one of them.\n⠀\nComment UNLIMITED and I'll DM you every free tool behind it, step by step.\n⠀\n#claudecode #aitools #opensource #reels #automation"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin",
+      "text": "One Claude skill = unlimited animated reels. Zero video credits.\n⠀\nTopic in, code out, MP4 rendered locally. 38 reels in 7 days.\n⠀\nComment UNLIMITED for the free tool list.\n⠀\n#claudecode #aitools #opensource #contentcreation"
+     }
+    ]
+   },
+   "alt": "Explainer reel in violet, magenta and orange: a Claude Code terminal writes a reel as code, then real code-made reels play (snake game, rocket, vault, keyboard), a timeline editor shows voice, music and sound tracks, and a grid shows 38 reels made in 7 days.",
+   "thumb": "assets/thumbs/reel-146.jpg",
+   "duration": 47.6,
+   "style": "explainer",
+   "dm": {
+    "keyword": "UNLIMITED",
+    "text": "Here you go, every free tool behind the reel: one Claude skill, unlimited reels.\nhttps://gopickstack.com/reels/unlimited\n⠀\nIt is the full stack in 4 steps: the brain (Claude Code + skills), code animation, free voice and music, and local rendering. Start with step 1 tonight."
+   },
+   "slot": "Mon Dec 21, 8:00 PM PKT"
+  },
+  {
+   "id": "reel-147",
+   "type": "reel",
+   "title": "Lemo-Opuscar: one free Claude plugin, 99 film styles (DIRECTOR)",
+   "made": "2026-12-04",
+   "note": "POST Tue Dec 22, 1:00 PM PKT. Keyword DIRECTOR: DM https://gopickstack.com/reels/director. Films credit: Lemo-Opuscar by Lemomo (LemoLab), CC BY 4.0, trimmed and muted.",
+   "files": {
+    "main": "files/2026-12-04/reel-147.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "One free Claude Code plugin directs films in 99 styles. Not one frame from a video model.\n⠀\nIt's called Lemo-Opuscar. You give Claude Code a style and a topic, and it writes:\n⠀\n1. The story (TREATMENT.md)\n2. The shot list\n3. The music cue map\n4. Every frame, drawn in code (canvas + WebGL)\n⠀\nStained glass, shadow puppets, 80s anime, neon tubes, paper cut, and 94 more. Each style has its own rules for color, camera and sound.\n⠀\nNov 9: 13,937 stars. Today: 25,116.\n⠀\nComment DIRECTOR and I'll DM you the repo and the install steps.\n⠀\nDemo films: Lemo-Opuscar by Lemomo (LemoLab), github.com/lemomo-ai/lemo-opuscar, CC BY 4.0 (creativecommons.org/licenses/by/4.0). Clips trimmed, muted and resized.\n⠀\n#claudecode #aivideo #opensource #animation #motiongraphics"
+     },
+     {
+      "label": "DM reply (when someone comments DIRECTOR)",
+      "text": "Here you go: Lemo-Opuscar, 99 film styles for Claude Code, plus the install steps.\nhttps://gopickstack.com/reels/director\n⠀\nStart with one style you like in the gallery, then ask Claude Code for a 40 second film on your own topic."
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "One free Claude plugin, 99 film styles, zero video models.\n⠀\nLemo-Opuscar writes the story, shots, music cues and every frame in code.\n⠀\nComment DIRECTOR for the repo.\n⠀\nDemo films: Lemo-Opuscar by Lemomo (LemoLab), github.com/lemomo-ai/lemo-opuscar, CC BY 4.0 (creativecommons.org/licenses/by/4.0). Clips trimmed, muted and resized.\n⠀\n#claudecode #aivideo #opensource #learnontiktok"
+     },
+     {
+      "label": "DM reply (when someone comments DIRECTOR)",
+      "text": "Here you go: Lemo-Opuscar, 99 film styles for Claude Code, plus the install steps.\nhttps://gopickstack.com/reels/director\n⠀\nStart with one style you like in the gallery, then ask Claude Code for a 40 second film on your own topic."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "One free Claude Code plugin directs films in 99 styles. Not one frame from a video model.\n⠀\nIt's called Lemo-Opuscar. You give Claude Code a style and a topic, and it writes:\n⠀\n1. The story (TREATMENT.md)\n2. The shot list\n3. The music cue map\n4. Every frame, drawn in code (canvas + WebGL)\n⠀\nStained glass, shadow puppets, 80s anime, neon tubes, paper cut, and 94 more. Each style has its own rules for color, camera and sound.\n⠀\nNov 9: 13,937 stars. Today: 25,116.\n⠀\nComment DIRECTOR and I'll DM you the repo and the install steps.\n⠀\nDemo films: Lemo-Opuscar by Lemomo (LemoLab), github.com/lemomo-ai/lemo-opuscar, CC BY 4.0 (creativecommons.org/licenses/by/4.0). Clips trimmed, muted and resized.\n⠀\n#claudecode #aivideo #opensource #animation #motiongraphics"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin",
+      "text": "One free Claude plugin, 99 film styles, zero video models.\n⠀\nLemo-Opuscar writes the story, shots, music cues and every frame in code.\n⠀\nComment DIRECTOR for the repo.\n⠀\nDemo films: Lemo-Opuscar by Lemomo (LemoLab), github.com/lemomo-ai/lemo-opuscar, CC BY 4.0 (creativecommons.org/licenses/by/4.0). Clips trimmed, muted and resized.\n⠀\n#claudecode #aivideo #opensource #contentcreation"
+     }
+    ]
+   },
+   "alt": "Reel in violet, magenta and orange: a grid of 12 real demo films from the Lemo-Opuscar repo, a build log drawing 1,440 frames with no video model, the GitHub repo card at 25,116 stars, a Claude Code terminal writing a film plan, five styles playing one by one, a STYLE.md rules card, and a star chart from 13,937 to 25,116.",
+   "thumb": "assets/thumbs/reel-147.jpg",
+   "duration": 44.7,
+   "style": "director",
+   "dm": {
+    "keyword": "DIRECTOR",
+    "text": "Here you go: Lemo-Opuscar, 99 film styles for Claude Code, plus the install steps.\nhttps://gopickstack.com/reels/director\n⠀\nStart with one style you like in the gallery, then ask Claude Code for a 40 second film on your own topic."
+   },
+   "slot": "Tue Dec 22, 1:00 PM PKT"
   }
  ],
  "labels": {

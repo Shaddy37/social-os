@@ -53,3 +53,12 @@ PLUGINS (reel-99) and STARS (reel-101) are already posted, so they have no slot.
 - Thu Dec 17, 8:00 PM PKT: reel-138 3D (25 free repos to turn photos into 3D)
 - Fri Dec 18, 1:00 PM PKT: reel-139 AVATAR (25 free repos to make AI talking avatars)
 - Fri Dec 18, 8:00 PM PKT: reel-140 GUARD (20 free repos to stop your AI agent getting hacked)
+
+## Dec 19 to Dec 22 (added Dec 4)
+- Sat Dec 19, 1:00 PM PKT: reel-141 VISION (25 free repos that let AI see)
+- Sat Dec 19, 8:00 PM PKT: reel-142 ROBOT (25 free repos to build your own AI robot)
+- Sun Dec 20, 1:00 PM PKT: reel-143 TRADE (30 free repos for AI trading)
+- Sun Dec 20, 8:00 PM PKT: reel-144 SLIDES (20 free repos to make slides with AI)
+- Mon Dec 21, 1:00 PM PKT: reel-145 GPU (20 free repos to run AI models fast on your own hardware)
+- Mon Dec 21, 8:00 PM PKT: reel-146 UNLIMITED (One Claude skill makes unlimited animated reels)
+- Tue Dec 22, 1:00 PM PKT: reel-147 DIRECTOR (Lemo-Opuscar: one free Claude plugin, 99 film styles)
