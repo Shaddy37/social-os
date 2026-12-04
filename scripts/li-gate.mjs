@@ -144,7 +144,8 @@ export async function gate(dir, opt = {}) {
     else { ok("framework: " + fw); const max1 = fw === "lara" ? 60 : 55;
       if (l1.length > max1) bad(`line 1 is ${l1.length} characters (${fw}: ${max1} max)`, "cut it to one specific claim");
       if (fw === "charlie" && l2.length > 55) bad(`line 2 is ${l2.length} characters (charlie: 55 max)`, "one promise with a number, ending on a colon");
-      if (fw === "charlie" && /^(most people|stop|here|how|the|this)\b/i.test(l1)) bad("line 1 opens with a dead opener (0.77x in Charlie's data)", "open on your claim: a number, a named tool or a stake");
+      if (/^most people\b/i.test(l1)) warn("line 1 opens with 'Most people' (0.77x in Charlie's data, but Shadab's 53,007 and 10,747 posts used it): keep it only if the rest is specific");
+      else if (fw === "charlie" && /^(stop|here|how|the|this)\b/i.test(l1)) bad("line 1 opens with a dead opener (0.77x in Charlie's data)", "open on your claim: a number, a named tool or a stake");
       if (fw === "charlie" && !/:\s*$/.test(l2)) warn("line 2 does not end on a colon (Charlie house hook)");
       if (!/\([^)]{2,30}\)|\b(NEVER|ONE|ALWAYS|EVERY|ONLY|ZERO|NOT)\b/.test(L.slice(0, 3).join(" "))) warn("no (bracket) or CAPS voice mark in lines 1 to 3"); }
     try { const m90 = await import(pathToFileURL(path.join(ROOT, "scripts/li-90.mjs")).href); const s90 = m90.status(folderDate(dir));
@@ -162,7 +163,9 @@ export async function gate(dir, opt = {}) {
   log.push("\nbody (rules 4, 7, 8, 9)");
   const body = blank(li).trim(); const chars = body.length;
   if (chars < 1300 || chars > 2000) warn(`${chars} characters (rule 4: 1,300 to 2,000 when the material is there)`); else ok(`${chars} characters`);
-  const links = body.match(URL_RE) || []; if (links.length) bad("link in the body: " + links[0], "move every link to c1.txt"); else ok("no links in the body");
+  const links = body.match(URL_RE) || [];
+  if (isFrame(dir)) { if (links.length === 1) warn("exactly one link in the body (0.49x in Charlie's data): give the full list inline, or move it to c1.txt"); else if (links.length) ok(links.length + " links in the body (full list inline: Shadab's Nov winners did 9,323 and 5,639)"); else ok("no links in the body"); }
+  else if (links.length) bad("link in the body: " + links[0], "move every link to c1.txt"); else ok("no links in the body");
   const tags = (body.match(/(^|\s)#[A-Za-z]\w*/g) || []).map(t => t.trim().toLowerCase());
   if (isFrame(dir) && tags.length) bad(`${tags.length} hashtag(s): 0 allowed from ${FRAME_FROM} (0.36x in Charlie's data)`, "delete every hashtag"); else if (tags.length > 3) bad(`${tags.length} hashtags (max 3)`, "keep 0 to 3, specific (#ClaudeCode)"); const banned = tags.filter(t => BAD_TAGS.includes(t)); if (banned.length) bad("dropped hashtag: " + banned.join(", "), "delete it (rule 8)");
   const qs = L.slice(2).filter(l => /\?\s*$/.test(l)); if (qs.length > 1) bad(`${qs.length} questions to the reader (one ask per post)`, "keep the one real question, cut the rest");
@@ -224,7 +227,7 @@ export async function gate(dir, opt = {}) {
       if (drift.length) drift.forEach(d => warn("voice: " + d)); else ok(`sounds like your winners (voiceprint from ${V.n} posts)`); } }
 
   log.push("\nlinks are alive (C1, C2)");
-  { const urls = [...new Set(((c1 || "") + "\n" + c2).match(URL_RE) || [])];
+  { const urls = [...new Set(((c1 || "") + "\n" + c2 + (isFrame(dir) ? "\n" + li : "")).match(URL_RE) || [])];
     if (!urls.length) ok("no links to check");
     else if (opt.offline) warn(`${urls.length} links NOT checked (--offline). Run the gate online before posting`);
     else { const res = await Promise.all(urls.map(async u => [u, await alive(u)])); let dead = 0;

@@ -249,3 +249,4 @@ fb183 · 2026-12-02 · captions for the 9 new FB memes
 186 · 2026-12-04 · LinkedIn: two frameworks (Charlie default, Lara stories), daily 90 lock (li:90), gate checks from Dec 5, Post Day 15+5+60+10
 187 · 2026-12-04 · Fri startup 16 caption: Charlie-style rewrite on the board
 188 · 2026-12-04 · Fri startup 16 caption: links in comments
+- 189 (Dec 4): Most people = warning; full link list allowed in the body from Dec 5 (one link = warning)

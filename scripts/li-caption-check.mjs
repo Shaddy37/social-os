@@ -8,13 +8,14 @@ const red = [], amber = [];
 const [l1 = '', l2 = ''] = text;
 if (l1.length > 55) red.push(`hook line 1 is ${l1.length} chars (max 55)`);
 if (l2.length > 55) red.push(`hook line 2 is ${l2.length} chars (max 55)`);
-if (/^(most people|stop|here|how|the|this|99%)\b/i.test(l1)) red.push('hook opens with a dead opener (Most people/Stop/Here/How/The/This/99%)');
+if (/^most people\b/i.test(l1)) amber.push('hook opens with "Most people": allowed (your 53k and 10.7k posts), keep the rest specific');
+else if (/^(stop|here|how|the|this|99%)\b/i.test(l1)) red.push('hook opens with a dead opener (Stop/Here/How/The/This/99%)');
 if (/\?/.test(l1)) red.push('hook line 1 is a question');
 if (!/\d|\b(today|yesterday|this week|just)\b/i.test(l1) && !/[A-Z][a-z]+[A-Z]|\b[A-Z]{2,}\b|Claude|Codex|OpenCode|GoPickStack|AGENTS\.md/.test(l1)) amber.push('hook line 1 has no number, time marker or named thing');
 if (!/:$/.test(l2)) amber.push('hook line 2 should end on a colon');
 const tags = raw.match(/(^|\s)#[A-Za-z]\w*/g) || []; if (tags.length) red.push(`${tags.length} hashtag(s): hashtags score 0.36x, use 0`);
 const links = raw.match(/https?:\/\/\S+|\bwww\.\S+|\b[\w-]+\.(com|io|ai|dev|app|online|org)\/\S*/gi) || []; // brand names like Cal.com are not links
-if (links.length === 1) red.push('exactly one link (0.49x): give the full link list or none');
+if (links.length === 1) amber.push('exactly one link (0.49x): give the full link list inline, or none');
 if (/[\u2014\u2013]/.test(raw)) red.push('em/en dash');
 const slop = ['leverage','utilize','game-changer','game changer','delve',"let's dive in",'what do you think','unlock','revolutionize','in today\'s fast-paced'];
 for (const w of slop) if (raw.toLowerCase().includes(w)) red.push(`slop word: ${w}`);

@@ -115,3 +115,10 @@ lock is LOCKED, line 1 is over 55 characters (charlie) or 60 (lara), line 2 is o
 or a charlie line 1 opens with Most people / Stop / Here / How / The / This.
 It WARNS when a charlie line 2 does not end on a colon, or no bracket or CAPS word sits in lines 1 to 3.
 `node scripts/li-caption-check.mjs <file>` gives the same checks on any caption.
+
+
+## Dec 4 decisions from Shadab's own analytics (beat Charlie's numbers where they disagree)
+- **Links in the body are allowed.** Put the FULL list inline: his 12 Claude certificates (9,323) and 14 OpenAI courses (5,639) had every link inline, while "links in the first comment" posts did 405 and 158. Exactly one link = warning (0.49x). Comment-WORD gates stay banned on LinkedIn (127 and 62, his 2 worst).
+- **"Most people" is a warning, not a fail.** His 53,007 and 10,747 posts opened with it. Stop / Here / How / The / This stay dead openers.
+- **What wins for him (data/me/li-analytics-2026-12-04.md):** a giant brand people already use (Claude, Anthropic, OpenAI, ChatGPT) + free or money-saving + a complete ordered list to act on today. Broad AI learners beat niche dev repo lists (62 to 294).
+- **Never self-repost** your own post (0 reposts counted in 28 days).
