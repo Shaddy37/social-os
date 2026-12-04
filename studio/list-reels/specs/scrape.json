@@ -1,0 +1,152 @@
+{
+ "name": "scrape",
+ "keyword": "SCRAPE",
+ "world": "vending",
+ "board_id": "reel-154",
+ "title": "13 free tools that let AI read any website",
+ "rows": [
+  {
+   "label": "Crawl for AI",
+   "tools": [
+    {
+     "name": "Firecrawl",
+     "repo": "firecrawl/firecrawl",
+     "stars": 216575,
+     "note": "Turns websites into AI-ready data.",
+     "say": "Fire crawl"
+    },
+    {
+     "name": "Scrapling",
+     "repo": "D4Vinci/Scrapling",
+     "stars": 107932,
+     "note": "Scraping from one page to a full crawl.",
+     "say": "Scrape-ling"
+    },
+    {
+     "name": "Crawl4AI",
+     "repo": "unclecode/crawl4ai",
+     "stars": 88477,
+     "note": "An open crawler built for LLMs.",
+     "say": "Crawl for A I"
+    },
+    {
+     "name": "ScrapeGraphAI",
+     "repo": "ScrapeGraphAI/Scrapegraph-ai",
+     "stars": 33057,
+     "note": "Describe what you want, AI scrapes it.",
+     "say": "Scrape Graph A I"
+    },
+    {
+     "name": "Crawlee",
+     "repo": "apify/crawlee",
+     "stars": 26664,
+     "note": "Reliable crawlers in Node.js.",
+     "say": "Crawl-ee"
+    }
+   ]
+  },
+  {
+   "label": "Browsers for agents",
+   "tools": [
+    {
+     "name": "Browser Use",
+     "repo": "browser-use/browser-use",
+     "stars": 122722,
+     "note": "Let an agent drive a real browser."
+    },
+    {
+     "name": "Lightpanda",
+     "repo": "lightpanda-io/browser",
+     "stars": 42884,
+     "note": "A headless browser made for AI.",
+     "say": "Light panda"
+    },
+    {
+     "name": "Playwright MCP",
+     "repo": "microsoft/playwright-mcp",
+     "stars": 40499,
+     "note": "Give any agent a browser over MCP.",
+     "say": "Playwright M C P"
+    },
+    {
+     "name": "Stagehand",
+     "repo": "browserbase/stagehand",
+     "stars": 26248,
+     "note": "Extract data and act on any site.",
+     "say": "Stage hand"
+    },
+    {
+     "name": "Steel Browser",
+     "repo": "steel-dev/steel-browser",
+     "stars": 8059,
+     "note": "A browser sandbox for agents."
+    }
+   ]
+  },
+  {
+   "label": "Pages into clean data",
+   "tools": [
+    {
+     "name": "MarkItDown",
+     "repo": "microsoft/markitdown",
+     "stars": 199731,
+     "note": "Files and pages into Markdown.",
+     "say": "Mark it down"
+    },
+    {
+     "name": "Maxun",
+     "repo": "getmaxun/maxun",
+     "stars": 18622,
+     "note": "Turn any site into an API.",
+     "say": "Max-un"
+    },
+    {
+     "name": "Jina Reader",
+     "repo": "jina-ai/reader",
+     "stars": 12306,
+     "note": "Any URL into LLM-friendly text.",
+     "say": "Jeena Reader"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Thirteen free tools that let your AI read any website.",
+  "cta": [
+   "Don't install all thirteen.",
+   "Start with one crawler, and turn one site into clean data.",
+   "Comment Scrape, and I'll DM you all thirteen links."
+  ]
+ },
+ "text": {
+  "hook1": "13 FREE TOOLS THAT LET",
+  "hook2": "AI READ ANY WEBSITE",
+  "cta1": "Don't install all 13",
+  "cta_strike": "all 13",
+  "cta2": "One crawler. One site. Tonight."
+ },
+ "music": {
+  "file": "ov13.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "13 free tools that let AI read any website",
+  "hook": "Crawlers built for AI, browsers your agent can drive, and tools that turn pages into clean data.",
+  "why": "Start with one crawler and turn one site into clean data.",
+  "tags": "#webscraping #aiagents #opensource #python #llm",
+  "yt": "13 free tools that let AI read any website",
+  "alt": "Animated vending machine where 13 free tools that let AI read websites drop one by one: crawlers, agent browsers and page-to-data tools, with live GitHub stars.",
+  "total": "944 thousand"
+ },
+ "page": {
+  "title": "13 free tools that let AI read any website",
+  "intro": "Start with one crawler and turn one site into clean data."
+ },
+ "checked": "2026-12-04"
+}

@@ -1,0 +1,125 @@
+{
+ "name": "meeting",
+ "keyword": "MEETING",
+ "world": "cassette",
+ "board_id": "reel-157",
+ "title": "10 free tools to record and transcribe your meetings",
+ "rows": [
+  {
+   "label": "Side A: transcribe it",
+   "tools": [
+    {
+     "name": "Whisper",
+     "repo": "openai/whisper",
+     "stars": 114127,
+     "note": "OpenAI's open speech recognition."
+    },
+    {
+     "name": "whisper.cpp",
+     "repo": "ggml-org/whisper.cpp",
+     "stars": 55870,
+     "note": "Whisper on any laptop, fast.",
+     "say": "Whisper C P P"
+    },
+    {
+     "name": "Faster Whisper",
+     "repo": "SYSTRAN/faster-whisper",
+     "stars": 27226,
+     "note": "Up to 4x faster transcription."
+    },
+    {
+     "name": "pyannote",
+     "repo": "pyannote/pyannote-audio",
+     "stars": 10871,
+     "note": "Tells you who said what.",
+     "say": "Pie-a-note"
+    },
+    {
+     "name": "Scriberr",
+     "repo": "rishikanthc/Scriberr",
+     "stars": 3177,
+     "note": "Self-hosted audio transcription.",
+     "say": "Scriber"
+    }
+   ]
+  },
+  {
+   "label": "Side B: live calls",
+   "tools": [
+    {
+     "name": "Jitsi Meet",
+     "repo": "jitsi/jitsi-meet",
+     "stars": 30348,
+     "note": "Free video calls you can host.",
+     "say": "Jitsy Meet"
+    },
+    {
+     "name": "LiveKit",
+     "repo": "livekit/livekit",
+     "stars": 22513,
+     "note": "Realtime audio and video for apps.",
+     "say": "Live Kit"
+    },
+    {
+     "name": "WhisperLive",
+     "repo": "collabora/WhisperLive",
+     "stars": 4372,
+     "note": "Near-live captions while you talk.",
+     "say": "Whisper Live"
+    },
+    {
+     "name": "Whisper Streaming",
+     "repo": "ufal/whisper_streaming",
+     "stars": 3681,
+     "note": "Realtime long-form transcription."
+    },
+    {
+     "name": "Vexa",
+     "repo": "Vexa-ai/vexa",
+     "stars": 3049,
+     "note": "Meeting bots for Meet, Teams and Zoom.",
+     "say": "Vex-a"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Ten free tools to record, transcribe and keep every meeting, on your own machine.",
+  "cta": [
+   "Don't run all ten.",
+   "Transcribe one call from Side A tonight.",
+   "Comment Meeting, and I'll DM you all ten links."
+  ]
+ },
+ "text": {
+  "hook1": "10 FREE TOOLS FOR",
+  "hook2": "YOUR MEETING NOTES",
+  "cta1": "Don't run all 10",
+  "cta_strike": "all 10",
+  "cta2": "One call. Side A. Tonight."
+ },
+ "music": {
+  "file": "chillbeat.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "10 free tools to record and transcribe your meetings",
+  "hook": "Side A transcribes anything, Side B handles live calls.",
+  "why": "Transcribe one call from Side A tonight.",
+  "tags": "#meetings #transcription #opensource #ai #productivity",
+  "yt": "10 free tools to record and transcribe your meetings",
+  "alt": "Animated cassette mixtape: Side A and Side B track lists play 10 free tools to transcribe and run meetings, with live GitHub stars.",
+  "total": "275 thousand"
+ },
+ "page": {
+  "title": "10 free tools to record and transcribe your meetings",
+  "intro": "Transcribe one call from Side A tonight."
+ },
+ "checked": "2026-12-04"
+}

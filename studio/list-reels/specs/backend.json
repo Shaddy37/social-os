@@ -1,0 +1,144 @@
+{
+ "name": "backend",
+ "keyword": "BACKEND",
+ "world": "departures",
+ "board_id": "reel-155",
+ "title": "12 free backends for your vibe-coded app",
+ "rows": [
+  {
+   "label": "Firebase alternatives",
+   "tools": [
+    {
+     "name": "Supabase",
+     "repo": "supabase/supabase",
+     "stars": 115857,
+     "note": "Postgres, auth, storage and realtime.",
+     "say": "Supa-base"
+    },
+    {
+     "name": "Appwrite",
+     "repo": "appwrite/appwrite",
+     "stars": 58837,
+     "note": "Auth, database, storage and functions.",
+     "say": "App-write"
+    },
+    {
+     "name": "Hasura",
+     "repo": "hasura/graphql-engine",
+     "stars": 32124,
+     "note": "Instant GraphQL APIs on your data.",
+     "say": "Ha-sura"
+    },
+    {
+     "name": "Parse Server",
+     "repo": "parse-community/parse-server",
+     "stars": 21402,
+     "note": "The classic open backend for apps."
+    },
+    {
+     "name": "Nhost",
+     "repo": "nhost/nhost",
+     "stars": 9401,
+     "note": "Firebase alternative with GraphQL.",
+     "say": "N host"
+    }
+   ]
+  },
+  {
+   "label": "Admin panel included",
+   "tools": [
+    {
+     "name": "Strapi",
+     "repo": "strapi/strapi",
+     "stars": 73664,
+     "note": "The leading open headless CMS.",
+     "say": "Strap-ee"
+    },
+    {
+     "name": "Payload",
+     "repo": "payloadcms/payload",
+     "stars": 46133,
+     "note": "Full TypeScript backend inside Next.js."
+    },
+    {
+     "name": "Directus",
+     "repo": "directus/directus",
+     "stars": 38845,
+     "note": "Your database becomes an app and API.",
+     "say": "Di-rectus"
+    }
+   ]
+  },
+  {
+   "label": "Auth, data and jobs",
+   "tools": [
+    {
+     "name": "Drizzle ORM",
+     "repo": "drizzle-team/drizzle-orm",
+     "stars": 36566,
+     "note": "Type-safe SQL for TypeScript.",
+     "say": "Drizzle O R M"
+    },
+    {
+     "name": "Better Auth",
+     "repo": "better-auth/better-auth",
+     "stars": 30986,
+     "note": "Full authentication, free and open."
+    },
+    {
+     "name": "Trigger.dev",
+     "repo": "triggerdotdev/trigger.dev",
+     "stars": 16872,
+     "note": "Background jobs and durable agents.",
+     "say": "Trigger dot dev"
+    },
+    {
+     "name": "Inngest",
+     "repo": "inngest/inngest",
+     "stars": 6099,
+     "note": "Step functions and AI workflows.",
+     "say": "Inn-gest"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Twelve free backends for your vibe-coded app, all open source.",
+  "cta": [
+   "Don't wire up all twelve.",
+   "Pick one from row one, and ship your login tonight.",
+   "Comment Backend, and I'll DM you all twelve links."
+  ]
+ },
+ "text": {
+  "hook1": "12 FREE BACKENDS FOR",
+  "hook2": "YOUR VIBE-CODED APP",
+  "cta1": "Don't wire up all 12",
+  "cta_strike": "all 12",
+  "cta2": "One backend. Ship the login."
+ },
+ "music": {
+  "file": "ov12.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "12 free backends for your vibe-coded app",
+  "hook": "Firebase alternatives, backends with an admin panel, and auth, data and job tools.",
+  "why": "Pick one from row one and ship your login tonight.",
+  "tags": "#vibecoding #backend #opensource #supabase #webdev",
+  "yt": "12 free backends for your vibe-coded app",
+  "alt": "Animated airport departure board where 12 free backends flip into place: Firebase alternatives, CMS with admin panels, and auth, data and job tools, with live GitHub stars.",
+  "total": "487 thousand"
+ },
+ "page": {
+  "title": "12 free backends for your vibe-coded app",
+  "intro": "Pick one from row one and ship your login tonight."
+ },
+ "checked": "2026-12-04"
+}

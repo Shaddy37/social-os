@@ -70,6 +70,14 @@ def card(ctx,t,style):
     elif style=='banner':
         draw_shadow(ctx,x,y,w,h,44,30,0.16,al); rr(ctx,x,y,w,h,44); fill(ctx,'#F7F5FB',al)
         text(ctx,'INSTALLED',('Black',20),x+w-36,y+26,GREEN,al,'rt',track=3)
+    elif style=='neon':
+        rr(ctx,x-4,y-4,w+8,h+8,30); ctx.set_source(G(x,y,x+w,y+h,al)); ctx.fill()
+        rr(ctx,x,y,w,h,26); fill(ctx,'#07050F',al); dark=True; fg='#FFFFFF'; sub='#8E84A3'
+        text(ctx,'NEW HIGH SCORE',('MonoB',20),x+w-30,y+22,'#FDE68A',al,'rt')
+    elif style=='flap':
+        rr(ctx,x,y,w,h,16); fill(ctx,'#111014',al); dark=True; fg='#FDE68A'; sub='#9CA3AF'
+        ctx.move_to(x,y+h/2); ctx.line_to(x+w,y+h/2); stroke(ctx,'#000000',3,al)
+        text(ctx,'NOW BOARDING',('MonoB',20),x+w-30,y+22,'#22C55E',al,'rt')
     else:  # ticket
         draw_shadow(ctx,x,y,w,h,22,24,0.14,al); rr(ctx,x,y,w,h,22); ctx.set_source(G(x,y,x+w,y+h,al)); ctx.fill()
         rr(ctx,x+6,y+6,w-12,h-12,18); fill(ctx,'#FFFFFF',al)

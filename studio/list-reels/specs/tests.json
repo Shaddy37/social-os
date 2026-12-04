@@ -1,0 +1,124 @@
+{
+ "name": "tests",
+ "keyword": "TESTS",
+ "world": "bingo",
+ "board_id": "reel-156",
+ "title": "10 free tools that test your app for you",
+ "rows": [
+  {
+   "label": "AI tests like a user",
+   "tools": [
+    {
+     "name": "Midscene",
+     "repo": "web-infra-dev/midscene",
+     "stars": 15861,
+     "note": "E2E tests written in plain language.",
+     "say": "Mid-scene"
+    },
+    {
+     "name": "Keploy",
+     "repo": "keploy/keploy",
+     "stars": 20084,
+     "note": "Records real traffic into tests.",
+     "say": "Key-ploy"
+    },
+    {
+     "name": "Playwright MCP",
+     "repo": "microsoft/playwright-mcp",
+     "stars": 40499,
+     "note": "Your agent clicks through the app.",
+     "say": "Playwright M C P"
+    },
+    {
+     "name": "Shortest",
+     "repo": "antiwork/shortest",
+     "stars": 5710,
+     "note": "QA tests in natural language."
+    },
+    {
+     "name": "Qodo Cover",
+     "repo": "qodo-ai/qodo-cover",
+     "stars": 5692,
+     "note": "AI writes tests to raise coverage.",
+     "say": "Ko-do Cover"
+    }
+   ]
+  },
+  {
+   "label": "The classics",
+   "tools": [
+    {
+     "name": "Playwright",
+     "repo": "microsoft/playwright",
+     "stars": 101740,
+     "note": "Test Chromium, Firefox and WebKit."
+    },
+    {
+     "name": "Cypress",
+     "repo": "cypress-io/cypress",
+     "stars": 51072,
+     "note": "Fast tests for anything in a browser."
+    },
+    {
+     "name": "Selenium",
+     "repo": "SeleniumHQ/selenium",
+     "stars": 34619,
+     "note": "The original browser automation."
+    },
+    {
+     "name": "k6",
+     "repo": "grafana/k6",
+     "stars": 32468,
+     "note": "Load test before launch day.",
+     "say": "K six"
+    },
+    {
+     "name": "Vitest",
+     "repo": "vitest-dev/vitest",
+     "stars": 17648,
+     "note": "Unit tests powered by Vite.",
+     "say": "Vee-test"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Ten free tools that test your app, so your users don't have to.",
+  "cta": [
+   "Don't add all ten.",
+   "Write one test in plain English tonight.",
+   "Comment Tests, and I'll DM you all ten links."
+  ]
+ },
+ "text": {
+  "hook1": "10 FREE TOOLS THAT",
+  "hook2": "TEST YOUR APP FOR YOU",
+  "cta1": "Don't add all 10",
+  "cta_strike": "all 10",
+  "cta2": "One test. Plain English. Tonight."
+ },
+ "music": {
+  "file": "ov5.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "10 free tools that test your app for you",
+  "hook": "AI testers that click through your app like a user, plus the classic frameworks.",
+  "why": "Write one test in plain English tonight.",
+  "tags": "#testing #qa #vibecoding #opensource #webdev",
+  "yt": "10 free tools that test your app for you",
+  "alt": "Animated bingo card where 10 free testing tools get daubed one by one: AI testers that act like users and classic test frameworks, with live GitHub stars.",
+  "total": "325 thousand"
+ },
+ "page": {
+  "title": "10 free tools that test your app for you",
+  "intro": "Write one test in plain English tonight."
+ },
+ "checked": "2026-12-04"
+}

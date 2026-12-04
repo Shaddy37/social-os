@@ -731,3 +731,10 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 - reel-150 TEAM: 15 free tools to run a team of coding agents (world periodic)
 - reel-151 CUT: 19 free video editors you can run yourself, some with AI (world homescreen)
 - reel-152 FILES: 20 free repos to chat with your own files (world slot_machine)
+
+## Reels Dec 4 (new worlds batch 2)
+- reel-153 CODEX: 20 free add-ons that make Codex and Claude Code smarter (world arcade)
+- reel-154 SCRAPE: 13 free tools that let AI read any website (world vending)
+- reel-155 BACKEND: 12 free backends for your vibe-coded app (world departures)
+- reel-156 TESTS: 10 free tools that test your app for you (world bingo)
+- reel-157 MEETING: 10 free tools to record and transcribe your meetings (world cassette)

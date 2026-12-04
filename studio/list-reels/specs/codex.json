@@ -1,0 +1,199 @@
+{
+ "name": "codex",
+ "keyword": "CODEX",
+ "world": "arcade",
+ "board_id": "reel-153",
+ "title": "20 free add-ons that make Codex and Claude Code smarter",
+ "rows": [
+  {
+   "label": "Skills that add taste",
+   "tools": [
+    {
+     "name": "UI UX Pro Max",
+     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "stars": 158486,
+     "note": "Design rules for pro UI on any stack.",
+     "say": "U I U X Pro Max"
+    },
+    {
+     "name": "Taste Skill",
+     "repo": "Leonxlnx/taste-skill",
+     "stars": 125382,
+     "note": "Art direction instead of generic AI pages."
+    },
+    {
+     "name": "Humanizer",
+     "repo": "blader/humanizer",
+     "stars": 76870,
+     "note": "Strips the AI tells out of writing."
+    },
+    {
+     "name": "Hallmark",
+     "repo": "Nutlope/hallmark",
+     "stars": 66538,
+     "note": "An anti-slop design skill."
+    },
+    {
+     "name": "Emil Kowalski Skills",
+     "repo": "emilkowalski/skills",
+     "stars": 62600,
+     "note": "Animation and design engineering skills.",
+     "say": "Emil Kowalski skills"
+    }
+   ]
+  },
+  {
+   "label": "Memory and code maps",
+   "tools": [
+    {
+     "name": "Graphify",
+     "repo": "Graphify-Labs/graphify",
+     "stars": 156859,
+     "note": "Turns your codebase into a knowledge graph."
+    },
+    {
+     "name": "claude-mem",
+     "repo": "thedotmack/claude-mem",
+     "stars": 121686,
+     "note": "Memory that carries across sessions.",
+     "say": "Claude mem"
+    },
+    {
+     "name": "Understand Anything",
+     "repo": "Egonex-AI/Understand-Anything",
+     "stars": 95413,
+     "note": "Explore any code as an interactive graph."
+    },
+    {
+     "name": "CodeGraph",
+     "repo": "colbymchenry/codegraph",
+     "stars": 79530,
+     "note": "Code graph that saves tokens and tool calls.",
+     "say": "Code Graph"
+    },
+    {
+     "name": "Codebase Memory",
+     "repo": "DeusData/codebase-memory-mcp",
+     "stars": 49588,
+     "note": "Local code intelligence over MCP.",
+     "say": "Codebase Memory"
+    }
+   ]
+  },
+  {
+   "label": "Run a fleet",
+   "tools": [
+    {
+     "name": "CC Switch",
+     "repo": "farion1231/cc-switch",
+     "stars": 159117,
+     "note": "One desktop app for every coding agent.",
+     "say": "C C Switch"
+    },
+    {
+     "name": "Orca",
+     "repo": "stablyai/orca",
+     "stars": 155353,
+     "note": "Run a fleet of agents, desktop or phone."
+    },
+    {
+     "name": "Paperclip",
+     "repo": "paperclipai/paperclip",
+     "stars": 119338,
+     "note": "Manage your agents like a team."
+    },
+    {
+     "name": "T3 Code",
+     "repo": "pingdotgg/t3code",
+     "stars": 88936,
+     "note": "Control Codex from any computer or phone.",
+     "say": "T three Code"
+    },
+    {
+     "name": "Herdr",
+     "repo": "herdrdev/herdr",
+     "stars": 54167,
+     "note": "A terminal runtime for coding agents.",
+     "say": "Herder"
+    }
+   ]
+  },
+  {
+   "label": "Ship and explain",
+   "tools": [
+    {
+     "name": "ECC",
+     "repo": "affaan-m/ECC",
+     "stars": 316181,
+     "note": "Skills, memory and security for agent harnesses.",
+     "say": "E C C"
+    },
+    {
+     "name": "gstack",
+     "repo": "garrytan/gstack",
+     "stars": 142462,
+     "note": "Review, QA and PRs with evidence.",
+     "say": "G stack"
+    },
+    {
+     "name": "Agent Skills",
+     "repo": "addyosmani/agent-skills",
+     "stars": 122530,
+     "note": "Production engineering skills by Addy Osmani."
+    },
+    {
+     "name": "Archify",
+     "repo": "tt-a1i/archify",
+     "stars": 103164,
+     "note": "Turn a codebase into a diagram.",
+     "say": "Arch-ify"
+    },
+    {
+     "name": "Diagram Design",
+     "repo": "cathrynlavery/diagram-design",
+     "stars": 78896,
+     "note": "54 clean diagram types, no Mermaid slop."
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-tts",
+   "gemini-3.8-flash-lite-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Twenty free add-ons that make Codex and Claude Code way smarter.",
+  "cta": [
+   "Don't install all twenty.",
+   "Pick one from each row, and test it on one project.",
+   "Comment Codex, and I'll DM you all twenty links."
+  ]
+ },
+ "text": {
+  "hook1": "20 FREE ADD-ONS FOR",
+  "hook2": "CODEX + CLAUDE CODE",
+  "cta1": "Don't install all 20",
+  "cta_strike": "all 20",
+  "cta2": "One per row. One project."
+ },
+ "music": {
+  "file": "ov0.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "20 free add-ons that make Codex and Claude Code smarter",
+  "hook": "Design skills, memory and code maps, agent fleets, and tools to ship and explain.",
+  "why": "Pick one from each row and test it on one project.",
+  "tags": "#codex #claudecode #aicoding #opensource #developer",
+  "yt": "20 free add-ons that make Codex and Claude Code smarter",
+  "alt": "Animated arcade high-score screen where 20 free add-ons for Codex and Claude Code enter the leaderboard level by level: design skills, memory and code maps, agent fleets and ship tools, with live GitHub stars.",
+  "total": "2.33 million"
+ },
+ "page": {
+  "title": "20 free add-ons that make Codex and Claude Code smarter",
+  "intro": "Pick one from each row and test it on one project."
+ },
+ "checked": "2026-12-04"
+}
