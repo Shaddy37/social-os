@@ -1,1 +1,15 @@
 MISSION rl15 RUN, 2026-12-04 15:12 UTC
+avatars 36, failed 0
+VOICE OK auth gemini-3.8-flash-lite-tts 1161680 bytes
+VOICE OK search gemini-3.8-flash-lite-tts 903920 bytes
+VOICE OK support gemini-3.8-flash-lite-tts 893840 bytes
+VOICE OK dbtools gemini-3.8-flash-lite-tts 1294160 bytes
+total 4168
+drwxr-xr-x 2 runner runner    4096 Dec  4 15:12 .
+drwxr-xr-x 4 runner runner    4096 Dec  4 15:12 ..
+-rw-r--r-- 1 runner runner 1161680 Dec  4 15:12 auth_vo.wav
+-rw-r--r-- 1 runner runner 1294160 Dec  4 15:12 dbtools_vo.wav
+-rw-r--r-- 1 runner runner  903920 Dec  4 15:12 search_vo.wav
+-rw-r--r-- 1 runner runner  893840 Dec  4 15:12 support_vo.wav
+zip 3874192
+UPLOADED rl15-assets.zip
