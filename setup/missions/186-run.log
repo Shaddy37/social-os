@@ -1,0 +1,41 @@
+MISSION 186 RUN (os186), 2026-12-04 03:23 UTC
+unzipped 15896 bytes
+OK linkedin/FRAMEWORKS.md 8667 bytes
+OK linkedin/DAILY-90.md 1995 bytes
+OK linkedin/daily-90.json 214 bytes
+OK linkedin/TOPICS-CHARLIE.md 2422 bytes
+OK scripts/li-90.mjs 3923 bytes
+OK setup/missions/186/patch-os.cjs 6573 bytes
+OK setup/missions/186/phases.js 2044 bytes
+OK setup/missions/186/gate-block.js 1623 bytes
+gate selftest BEFORE: exit 0 (22/22 every check sees what it should)
+OK 02 override note
+OK 03 override note
+OK post.md step 0
+OK hooks.md note
+OK brand/HOOKS.md note
+OK SYSTEM-CHARLIE pointer
+OK TEMPLATE-brief Framework line
+OK AGENTS.md law
+OK CLAUDE.md pointer
+OK GEMINI.md pointer
+OK BRAIN-MEMORY section
+OK package.json scripts li:90, li:caption
+OK li-gate: framework + hashtags + 90 lock
+OK postday: 15 before, 5 publish, 60 reply + comment, 10 connections
+PATCH OK
+li-gate syntax ok
+gate selftest AFTER: exit 0 (22/22 every check sees what it should)
+== li:90 status today
+UNLOCKED  last posting day 2026-12-03 is before tracking started (2026-12-04)
+== gate test on a throwaway folder dated 2026-12-05 (expect: framework line + 90 lock)
+framework + daily 90 (linkedin/FRAMEWORKS.md)
+  PASS  framework: charlie
+  FAIL  90-minute lock: no 90 minutes logged for 2026-12-04
+== gate on yesterday's posted folder still behaves as before (info)
+10 passed, 9 failed
+NOT READY. Apply every FIX, then run the gate again.
+page script parses
+LINKCHECK server up true | pieces 1230 | local links 3631 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1228,"bad":0},"main":{"ok":1121,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"note_image":{"ok":1,"bad":0},"slide":{"ok":670,"bad":0},"pin":{"ok":7,"bad":0},"slides":{"ok":110,"bad":0},"cover":{"ok":38,"bad":0},"still":{"ok":5,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":30,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":1,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":1,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":149,"bad":0},"start_here":{"ok":30,"bad":0},"diagram":{"ok":29,"bad":0}}
+COMMITTED
