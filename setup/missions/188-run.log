@@ -1,0 +1,10 @@
+MISSION 188 RUN, 2026-12-04 03:52 UTC
+== caption checks
+li-caption-check linkedin/posts/2026-12-04-startup-16/linkedin.txt: 1454 chars | red 0 | amber 0
+  AMBER Flat sentence rhythm [spread 2 words] : Vary length because the thought needs it
+  ok    Line 1 length [50 chars, 9 words]
+  ok    Length [1454 chars]
+  ok    Has a number
+UPDATED li-2026-12-04-startup-16 | blocks 3 | first line: Firebase, Notion and 14 more apps have free twins.
+LINKCHECK server up true | pieces 1230 | local links 3631 | failing 0 | repo source refs (shown as text, not links) 119
+COMMITTED
