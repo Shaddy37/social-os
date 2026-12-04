@@ -1,5 +1,6 @@
-16 paid apps in a startup stack have a free open source twin.
-I checked every GitHub repo today. Here they are:
+16 paid startup apps have a free open source twin.
+⠀
+I checked every GitHub repo today (all 16):
 ⠀
 Free here means $0 in licences.
 You still pay for a server and an hour of setup.
@@ -32,6 +33,7 @@ Run the team (13 to 16):
 ⠀
 Testing 224+ tools for GoPickStack taught me one rule:
 read the licence before the star count.
-"MIT core" means the main app is open and the enterprise parts are not.
+"MIT core" means the main app is open.
+The enterprise parts are not.
 ⠀
 Save this for your next tool audit.
