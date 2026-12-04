@@ -1,0 +1,98 @@
+MISSION 184 SCOUT, 2026-12-04 02:57 UTC
+TOP KEYS: version, goal, routing, pieces, labels, plan, manual, accounts
+
+== version [number] 1 chars
+2
+
+== goal [object] 66 chars
+{"linkedin":1,"reel":2,"carousel":1,"single":2,"facebook":2,"x":3}
+
+== routing [object] 308 chars
+{"reel":["instagram","youtube","tiktok","facebook","pinterest"],"carousel":["instagram","tiktok","pinterest"],"single":["instagram","facebook","pinterest"],"linkedin":["linkedin","facebook","substack_note","pinterest"],"facebook":["facebook_group"],"x":["x"],"substack":["substack"],"note":["substack_note"]}
+
+== pieces [array(1230)] 300 chars
+[{"id":"reel-22","type":"reel","title":"22 MiroFish v5","made":"2026-11-09","note":"","files":{"main":"https://t9018822343.p.clickup-attachments.com/t9018822343/77f53b23-a765-5003-a2df-12f6a7bb5223/07_mirofish_real_v5.mp4?view=open","texts":"https://t9018822343.p.clickup-attachments.com/t9018822343/
+
+== labels [object] 243 chars
+{"instagram":"Instagram","youtube":"YouTube Shorts","tiktok":"TikTok","facebook":"Facebook profile","facebook_group":"Facebook groups","pinterest":"Pinterest","linkedin":"LinkedIn","substack_note":"Substack Note","substack":"Substack","x":"X"}
+
+== plan [object] 359 chars
+{"instagram":{"reel":2,"carousel":1,"single":1},"facebook":{"reel":2,"carousel":1,"single":1,"linkedin":1},"facebook_group":{"facebook":2},"linkedin":{"linkedin":1},"x":{"x":3,"linkedin":1},"substack_note":{"linkedin":1},"tiktok":{"reel":2,"carousel":1},"youtube":{"reel":2},"pinterest":{"reel":2,"carousel":1,"single":1,"linkedin":1},"threads":{"threads":3}}
+
+== manual [object] 35 chars
+{"2026-11-16":{"x":{"linkedin":1}}}
+
+== accounts [object] 200 chars
+{"tiktok":[{"name":"TikTok account 1 (deleted)","status":"retired","until":"2026-11-21","note":"zero-views account, deleted"},{"name":"TikTok account 2 (new)","status":"active","since":"2026-11-21"}]}
+
+== index.html mentions of laws / rules / reminders / plan (line: text, first 40)
+165:/* laws */
+166:.laws{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+343:  <section class="view" id="v-laws"></section>
+351:<script src="assets/plan.js"></script>
+
+== assets with laws/postday/checklist in the name
+commentcheck.js
+postday.html
+
+== postday.html mentions of comments / counters (first 25)
+3:<!-- Post Day: the LinkedIn routine as a timer (Nov 16, 2026). Rules: .agent/rules/02-linkedin-2026.md, linkedin/ALGORITHM-2026-11.md. State lives in localStorage, per day. -->
+57:<a href="/assets/comments.html" style="position:fixed;right:18px;bottom:18px;z-index:99;background:#fff;color:#111;border:1px solid #E5E5EA;font:700 15px DM Sans,system-ui,sans-serif;padding:11px 1
+78:{id:'before',name:'1 · 20 min before',mins:20,title:'Warm up: comment like a builder',desc:'Start at 11:40. The aim is one reaction from someone outside your network: LinkedIn needs that before it 
+79: ['5 real comments on fresh posts (under 2 h old)','Charlie Hills, Ruben Hassid, Muhammad Ayan, Anthropic / Claude team posts, rising AI dev creators.',5],
+80: ['Every comment: 2 to 3 sentences + your own number or experience','Never "Great post", never AI-written. Slop comments get cut too.'],
+81: ['5 connection requests to relevant builders','AI engineers, dev tool founders, people commenting on Claude Code posts.',5],
+84: why:'<b>Why:</b> "a post needs 1 viral action from an unconnected member" (LinkedIn Engineering, Nov 9). Your comments put your name in front of their audience minutes before your post goes live.'
+87: ['First comment C1 within 1 minute','Repo + Substack link go here, never in the body.'],
+90: why:'<b>Why:</b> the link preview card in the body costs about 15%. A link in the first comment shows no real difference. Posts less than 24 h apart lose about 10%.'},
+92: ['Reply to every real comment within minutes','Add something new: a detail, a number, a question back.',0],
+93: ['SKILL comments: reply in the thread + send the repo by DM','Private sends are a hidden signal that LinkedIn counts.',0],
+94: ['3 to 5 more comments on other creators\' posts','People who see you there come back to yours.',5],
+96: why:'<b>Why:</b> 75% of comments land in the first 12 to 24 hours, and threads with author replies travel further. Skips count against you, so a quiet thread hurts.'},
+98: ['8 to 9 PM: reply to late comments','A reminder fires at 20:00 if this page is open.'],
+99: ['Note your best comment of the day','Your best comments become next week\'s posts.'],
+101: why:'<b>Weekly:</b> post on Sunday (+9%), turn your best comment into a post, one collaboration post a month with a real builder (tag them), and every Friday copy what your top 3 posts have in co
+105:const K='postday:'+day();let S=JSON.parse(localStorage.getItem(K)||'{}');S.ticks=S.ticks||{};S.counts=S.counts||{};S.timers=S.timers||{};S.tab=S.tab||'before';
+106:const save=()=>localStorage.setItem(K,JSON.stringify(S));
+107:const lastPost=()=>Number(localStorage.getItem('postday:lastPost')||0);
+121: const mk=document.getElementById('mark');if(mk)mk.onclick=()=>{localStorage.setItem('postday:lastPost',Date.now());S.ticks.post3=true;S.tab='after';S.timers.after=Date.now();save();render();ping(
+130: S.fired=S.fired||{};for(const q of PH){if(q.mins&&S.timers[q.id]&&left(q)<=0&&!S.fired[q.id]){S.fired[q.id]=1;save();ping(q.id==='before'?'20 minutes done: post now':q.id==='after'?'60 minutes do
+131: if(h===20&&m===0&&!S.fired.evening){S.fired.evening=1;save();ping('Evening sweep','Reply to the late comments on today\'s post.')}}
+134:const F=[['date','Post date'],['impr','Impressions'],['oon','Out-of-network %'],['saves','Saves'],['sends','Sends'],['views','Profile viewers'],['foll','Followers gained'],['comm','Comments'],['li
+137:const LOG=()=>JSON.parse(localStorage.getItem('postday:log')||'[]');
+139:document.getElementById('saveScore').onclick=()=>{const r={};F.forEach(f=>r[f[0]]=document.getElementById('f_'+f[0]).value.trim());const L=LOG().filter(x=>x.date!==r.date);L.push(r);localStorage.s
+
+== top-level docs that look like laws
+AGENTS.md
+BRAIN-MEMORY.md
+CLAUDE.md
+DISTRIBUTION.md
+GEMINI.md
+HANDOFF-2026-11-12.md
+HANDOFF-2026-11-13.md
+OWNER-SETUP.md
+README.md
+brand
+calendar
+dashboard
+data
+design
+examples
+facebook
+instagram
+jobs
+linkedin
+music
+package.json
+posts
+references
+scratch
+scripts
+setup
+stickers
+studio
+substack
+threads
+worlds
+x
+SCOUT DONE (no board changes)
