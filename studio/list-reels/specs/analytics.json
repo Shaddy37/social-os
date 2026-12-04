@@ -1,0 +1,125 @@
+{
+ "name": "analytics",
+ "keyword": "ANALYTICS",
+ "world": "ticker",
+ "board_id": "reel-158",
+ "title": "9 free Google Analytics alternatives",
+ "rows": [
+  {
+   "label": "Private by default",
+   "tools": [
+    {
+     "name": "Umami",
+     "repo": "umami-software/umami",
+     "stars": 40592,
+     "note": "Privacy-first analytics, no cookies.",
+     "say": "Oo-mah-mee"
+    },
+    {
+     "name": "Plausible",
+     "repo": "plausible/analytics",
+     "stars": 30004,
+     "note": "Lightweight, cookie-free analytics."
+    },
+    {
+     "name": "Matomo",
+     "repo": "matomo-org/matomo",
+     "stars": 22090,
+     "note": "The classic open Google Analytics swap.",
+     "say": "Ma-toe-mo"
+    },
+    {
+     "name": "Rybbit",
+     "repo": "rybbit-io/rybbit",
+     "stars": 13385,
+     "note": "Analytics that feels simple.",
+     "say": "Ribbit"
+    },
+    {
+     "name": "GoatCounter",
+     "repo": "arp242/goatcounter",
+     "stars": 6215,
+     "note": "Easy stats, no personal data.",
+     "say": "Goat Counter"
+    }
+   ]
+  },
+  {
+   "label": "See what users do",
+   "tools": [
+    {
+     "name": "PostHog",
+     "repo": "PostHog/posthog",
+     "stars": 41361,
+     "note": "Product analytics, replays and flags.",
+     "say": "Post Hog"
+    },
+    {
+     "name": "OpenReplay",
+     "repo": "openreplay/openreplay",
+     "stars": 13230,
+     "note": "Watch real sessions to find bugs.",
+     "say": "Open Replay"
+    }
+   ]
+  },
+  {
+   "label": "Tiny and simple",
+   "tools": [
+    {
+     "name": "Ackee",
+     "repo": "electerious/Ackee",
+     "stars": 4737,
+     "note": "Self-hosted, privacy-first stats.",
+     "say": "Ack-ee"
+    },
+    {
+     "name": "Swetrix",
+     "repo": "Swetrix/swetrix",
+     "stars": 1235,
+     "note": "Analytics plus error tracking.",
+     "say": "Sweh-trix"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-lite-tts",
+   "gemini-3.8-flash-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Nine free Google Analytics alternatives, and none of them need a cookie banner.",
+  "cta": [
+   "Don't install all nine.",
+   "Add one script tag tonight, and watch your first visitor.",
+   "Comment Analytics, and I'll DM you all nine links."
+  ]
+ },
+ "text": {
+  "hook1": "9 FREE GOOGLE",
+  "hook2": "ANALYTICS ALTERNATIVES",
+  "cta1": "Don't install all 9",
+  "cta_strike": "all 9",
+  "cta2": "One script tag. Tonight."
+ },
+ "music": {
+  "file": "ov1.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "9 free Google Analytics alternatives",
+  "hook": "Private analytics, tools that show what users actually do, and tiny trackers.",
+  "why": "Add one script tag tonight and watch your first visitor.",
+  "tags": "#analytics #opensource #privacy #indiehacker #webdev",
+  "yt": "9 free Google Analytics alternatives",
+  "alt": "Animated stock ticker terminal where 9 free Google Analytics alternatives list like stocks with live GitHub stars as the price: private analytics, session replays and tiny trackers.",
+  "total": "173 thousand"
+ },
+ "page": {
+  "title": "9 free Google Analytics alternatives",
+  "intro": "Add one script tag tonight and watch your first visitor."
+ },
+ "checked": "2026-12-04"
+}

@@ -1,0 +1,160 @@
+{
+ "name": "uikit",
+ "keyword": "UIKIT",
+ "world": "pizza",
+ "board_id": "reel-162",
+ "title": "14 free UI kits so your app doesn't look AI-made",
+ "rows": [
+  {
+   "label": "The base: components",
+   "tools": [
+    {
+     "name": "shadcn/ui",
+     "repo": "shadcn-ui/ui",
+     "stars": 129958,
+     "note": "Components you copy and own.",
+     "say": "Shad-c-n U I"
+    },
+    {
+     "name": "daisyUI",
+     "repo": "saadeghi/daisyui",
+     "stars": 43111,
+     "note": "The free Tailwind component library.",
+     "say": "Daisy U I"
+    },
+    {
+     "name": "Chakra UI",
+     "repo": "chakra-ui/chakra-ui",
+     "stars": 40776,
+     "note": "Components for SaaS, fast.",
+     "say": "Chakra U I"
+    },
+    {
+     "name": "Mantine",
+     "repo": "mantinedev/mantine",
+     "stars": 32073,
+     "note": "A fully featured React library.",
+     "say": "Man-teen"
+    },
+    {
+     "name": "HeroUI",
+     "repo": "heroui-inc/heroui",
+     "stars": 31355,
+     "note": "Beautiful, modern React UI.",
+     "say": "Hero U I"
+    }
+   ]
+  },
+  {
+   "label": "The sauce: motion and blocks",
+   "tools": [
+    {
+     "name": "Motion",
+     "repo": "motiondivision/motion",
+     "stars": 36073,
+     "note": "Animation for React and JavaScript."
+    },
+    {
+     "name": "Magic UI",
+     "repo": "magicuidesign/magicui",
+     "stars": 23907,
+     "note": "Animated components to copy and paste.",
+     "say": "Magic U I"
+    },
+    {
+     "name": "Radix",
+     "repo": "radix-ui/primitives",
+     "stars": 19805,
+     "note": "Accessible building blocks.",
+     "say": "Ray-dix"
+    },
+    {
+     "name": "Sonner",
+     "repo": "emilkowalski/sonner",
+     "stars": 13432,
+     "note": "The toast everyone copies.",
+     "say": "Sonner"
+    },
+    {
+     "name": "Vaul",
+     "repo": "emilkowalski/vaul",
+     "stars": 8831,
+     "note": "A drawer that feels native.",
+     "say": "Vawl"
+    }
+   ]
+  },
+  {
+   "label": "The toppings: icons and charts",
+   "tools": [
+    {
+     "name": "Lucide",
+     "repo": "lucide-icons/lucide",
+     "stars": 26274,
+     "note": "2,000+ clean open icons.",
+     "say": "Loo-cide"
+    },
+    {
+     "name": "Heroicons",
+     "repo": "tailwindlabs/heroicons",
+     "stars": 23937,
+     "note": "MIT icons from Tailwind.",
+     "say": "Hero icons"
+    },
+    {
+     "name": "Tabler Icons",
+     "repo": "tabler/tabler-icons",
+     "stars": 22933,
+     "note": "6,500+ free SVG icons.",
+     "say": "Tabler Icons"
+    },
+    {
+     "name": "Tremor",
+     "repo": "tremorlabs/tremor",
+     "stars": 3759,
+     "note": "Dashboard charts to copy and paste.",
+     "say": "Tremor"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-lite-tts",
+   "gemini-3.8-flash-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Fourteen free UI kits, so your app doesn't look AI-made.",
+  "cta": [
+   "Don't stack all fourteen.",
+   "Pick one base, and one topping, and rebuild one screen.",
+   "Comment UI kit, and I'll DM you all fourteen links."
+  ]
+ },
+ "text": {
+  "hook1": "14 FREE UI KITS SO IT",
+  "hook2": "DOESN'T LOOK AI-MADE",
+  "cta1": "Don't stack all 14",
+  "cta_strike": "all 14",
+  "cta2": "One base. One topping."
+ },
+ "music": {
+  "file": "ov5.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "14 free UI kits so your app doesn't look AI-made",
+  "hook": "Components for the base, motion and blocks for the sauce, icons and charts on top.",
+  "why": "Pick one base and one topping and rebuild one screen.",
+  "tags": "#ui #webdesign #react #tailwindcss #vibecoding",
+  "yt": "14 free UI kits so your app doesn't look AI-made",
+  "alt": "Animated pizza builder where 14 free UI kits stack up as layers: components as the base, motion and blocks as the sauce, icons and charts as toppings, with live GitHub stars.",
+  "total": "456 thousand"
+ },
+ "page": {
+  "title": "14 free UI kits so your app doesn't look AI-made",
+  "intro": "Pick one base and one topping and rebuild one screen."
+ },
+ "checked": "2026-12-04"
+}

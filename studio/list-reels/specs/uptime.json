@@ -1,0 +1,121 @@
+{
+ "name": "uptime",
+ "keyword": "UPTIME",
+ "world": "radar",
+ "board_id": "reel-160",
+ "title": "9 free tools that tell you when your app is down",
+ "rows": [
+  {
+   "label": "Is it up?",
+   "tools": [
+    {
+     "name": "Uptime Kuma",
+     "repo": "louislam/uptime-kuma",
+     "stars": 95197,
+     "note": "A fancy self-hosted uptime monitor.",
+     "say": "Uptime Koo-ma"
+    },
+    {
+     "name": "Gatus",
+     "repo": "TwiN/gatus",
+     "stars": 13044,
+     "note": "Status page with alerts built in.",
+     "say": "Gah-tus"
+    },
+    {
+     "name": "Checkmate",
+     "repo": "bluewave-labs/Checkmate",
+     "stars": 11153,
+     "note": "Uptime and incidents in real time.",
+     "say": "Check mate"
+    },
+    {
+     "name": "OpenStatus",
+     "repo": "openstatusHQ/openstatus",
+     "stars": 9296,
+     "note": "Open status page and uptime checks.",
+     "say": "Open Status"
+    },
+    {
+     "name": "Sentry",
+     "repo": "getsentry/self-hosted",
+     "stars": 9661,
+     "note": "Catch errors, self-hosted.",
+     "say": "Sentry"
+    }
+   ]
+  },
+  {
+   "label": "Why is it slow?",
+   "tools": [
+    {
+     "name": "Netdata",
+     "repo": "netdata/netdata",
+     "stars": 81775,
+     "note": "Live metrics for every server.",
+     "say": "Net data"
+    },
+    {
+     "name": "Grafana",
+     "repo": "grafana/grafana",
+     "stars": 78473,
+     "note": "Dashboards for all your data.",
+     "say": "Gra-fah-na"
+    },
+    {
+     "name": "SigNoz",
+     "repo": "SigNoz/signoz",
+     "stars": 32785,
+     "note": "Logs, metrics and traces in one.",
+     "say": "Sig Noz"
+    },
+    {
+     "name": "Beszel",
+     "repo": "henrygd/beszel",
+     "stars": 27860,
+     "note": "Lightweight server monitoring.",
+     "say": "Bez-el"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-lite-tts",
+   "gemini-3.8-flash-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Nine free tools that tell you your app is down, before your users do.",
+  "cta": [
+   "Don't run all nine.",
+   "Set up one monitor in five minutes tonight.",
+   "Comment Uptime, and I'll DM you all nine links."
+  ]
+ },
+ "text": {
+  "hook1": "9 FREE TOOLS THAT SAY",
+  "hook2": "YOUR APP IS DOWN",
+  "cta1": "Don't run all 9",
+  "cta_strike": "all 9",
+  "cta2": "One monitor. Five minutes."
+ },
+ "music": {
+  "file": "ov14.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "9 free tools that tell you when your app is down",
+  "hook": "Monitors that tell you it is down, and tools that show why it is slow.",
+  "why": "Set up one monitor in five minutes tonight.",
+  "tags": "#devops #monitoring #selfhosted #opensource #indiehacker",
+  "yt": "9 free tools that tell you when your app is down",
+  "alt": "Animated weather radar where 9 free monitoring tools appear as blips on the sweep: uptime monitors and tools that show why your app is slow, with live GitHub stars.",
+  "total": "359 thousand"
+ },
+ "page": {
+  "title": "9 free tools that tell you when your app is down",
+  "intro": "Set up one monitor in five minutes tonight."
+ },
+ "checked": "2026-12-04"
+}

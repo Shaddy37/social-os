@@ -1,0 +1,140 @@
+{
+ "name": "dbtools",
+ "keyword": "DATABASE",
+ "world": "bookshelf",
+ "board_id": "reel-166",
+ "title": "11 free tools to see inside your database",
+ "rows": [
+  {
+   "label": "Database apps",
+   "tools": [
+    {
+     "name": "DBeaver",
+     "repo": "dbeaver/dbeaver",
+     "stars": 52622,
+     "note": "Free universal database tool.",
+     "say": "D B Beaver"
+    },
+    {
+     "name": "DB Browser for SQLite",
+     "repo": "sqlitebrowser/sqlitebrowser",
+     "stars": 24874,
+     "note": "Open SQLite files in a window.",
+     "say": "D B Browser for SQL-ite"
+    },
+    {
+     "name": "Beekeeper Studio",
+     "repo": "beekeeper-studio/beekeeper-studio",
+     "stars": 23961,
+     "note": "Easy SQL client for every database.",
+     "say": "Beekeeper Studio"
+    },
+    {
+     "name": "Adminer",
+     "repo": "vrana/adminer",
+     "stars": 7979,
+     "note": "A full database manager in one PHP file.",
+     "say": "Ad-miner"
+    },
+    {
+     "name": "DbGate",
+     "repo": "dbgate/dbgate",
+     "stars": 7412,
+     "note": "Desktop or web database manager.",
+     "say": "D B Gate"
+    }
+   ]
+  },
+  {
+   "label": "Draw your schema",
+   "tools": [
+    {
+     "name": "drawDB",
+     "repo": "drawdb-io/drawdb",
+     "stars": 40475,
+     "note": "Draw database diagrams and get SQL.",
+     "say": "Draw D B"
+    },
+    {
+     "name": "ChartDB",
+     "repo": "chartdb/chartdb",
+     "stars": 23206,
+     "note": "See your schema from one query.",
+     "say": "Chart D B"
+    }
+   ]
+  },
+  {
+   "label": "A spreadsheet on top",
+   "tools": [
+    {
+     "name": "NocoDB",
+     "repo": "nocodb/nocodb",
+     "stars": 65687,
+     "note": "Free, self-hosted Airtable alternative.",
+     "say": "Noco D B"
+    },
+    {
+     "name": "Teable",
+     "repo": "teableio/teable",
+     "stars": 22054,
+     "note": "A spreadsheet on Postgres.",
+     "say": "Tay-bull"
+    },
+    {
+     "name": "Baserow",
+     "repo": "baserow/baserow",
+     "stars": 6431,
+     "note": "No-code database and apps.",
+     "say": "Base row"
+    },
+    {
+     "name": "Mathesar",
+     "repo": "mathesar-foundation/mathesar",
+     "stars": 5195,
+     "note": "Edit Postgres like a spreadsheet.",
+     "say": "Math-esar"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-lite-tts",
+   "gemini-3.8-flash-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Eleven free tools to finally see what is inside your database.",
+  "cta": [
+   "Don't install all eleven.",
+   "Open your database in one tool tonight.",
+   "Comment Database, and I'll DM you all eleven links."
+  ]
+ },
+ "text": {
+  "hook1": "11 FREE TOOLS TO SEE",
+  "hook2": "INSIDE YOUR DATABASE",
+  "cta1": "Don't install all 11",
+  "cta_strike": "all 11",
+  "cta2": "Open it in one tool. Tonight."
+ },
+ "music": {
+  "file": "chillbeat.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "11 free tools to see inside your database",
+  "hook": "Database apps, schema drawing tools, and a spreadsheet on top.",
+  "why": "Open your database in one tool tonight.",
+  "tags": "#database #sql #postgresql #opensource #webdev",
+  "yt": "11 free tools to see inside your database",
+  "alt": "Animated bookshelf where 11 free database tools are pulled out as books: database apps, schema diagram tools and spreadsheets on top of your data, with live GitHub stars.",
+  "total": "280 thousand"
+ },
+ "page": {
+  "title": "11 free tools to see inside your database",
+  "intro": "Open your database in one tool tonight."
+ },
+ "checked": "2026-12-04"
+}

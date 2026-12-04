@@ -1,0 +1,120 @@
+{
+ "name": "search",
+ "keyword": "SEARCH",
+ "world": "catalog",
+ "board_id": "reel-164",
+ "title": "9 free search engines to add search to your app",
+ "rows": [
+  {
+   "label": "Search for your site",
+   "tools": [
+    {
+     "name": "Meilisearch",
+     "repo": "meilisearch/meilisearch",
+     "stars": 60110,
+     "note": "Lightning-fast search with typo tolerance.",
+     "say": "Meili search"
+    },
+    {
+     "name": "Typesense",
+     "repo": "typesense/typesense",
+     "stars": 27207,
+     "note": "Open alternative to Algolia.",
+     "say": "Type sense"
+    },
+    {
+     "name": "Sonic",
+     "repo": "valeriansaliou/sonic",
+     "stars": 21401,
+     "note": "Search on a few MB of RAM."
+    },
+    {
+     "name": "Orama",
+     "repo": "oramasearch/orama",
+     "stars": 10632,
+     "note": "Full-text and vector search in your browser.",
+     "say": "Oh-rah-ma"
+    }
+   ]
+  },
+  {
+   "label": "Heavy duty",
+   "tools": [
+    {
+     "name": "Tantivy",
+     "repo": "quickwit-oss/tantivy",
+     "stars": 16541,
+     "note": "A Lucene-style engine in Rust.",
+     "say": "Tan-tee-vee"
+    },
+    {
+     "name": "OpenSearch",
+     "repo": "opensearch-project/OpenSearch",
+     "stars": 14113,
+     "note": "Distributed, RESTful search.",
+     "say": "Open Search"
+    },
+    {
+     "name": "Manticore",
+     "repo": "manticoresoftware/manticoresearch",
+     "stars": 12114,
+     "note": "Full-text and vector search with SQL.",
+     "say": "Manti-core"
+    },
+    {
+     "name": "Quickwit",
+     "repo": "quickwit-oss/quickwit",
+     "stars": 11837,
+     "note": "Search for logs and traces.",
+     "say": "Quick wit"
+    },
+    {
+     "name": "ParadeDB",
+     "repo": "paradedb/paradedb",
+     "stars": 9591,
+     "note": "Search inside Postgres.",
+     "say": "Parade D B"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-lite-tts",
+   "gemini-3.8-flash-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Nine free search engines, so your app finds things, even with typos.",
+  "cta": [
+   "Don't index all nine.",
+   "Add one search bar tonight.",
+   "Comment Search, and I'll DM you all nine links."
+  ]
+ },
+ "text": {
+  "hook1": "9 FREE SEARCH ENGINES",
+  "hook2": "FOR YOUR APP",
+  "cta1": "Don't index all 9",
+  "cta_strike": "all 9",
+  "cta2": "One search bar. Tonight."
+ },
+ "music": {
+  "file": "ov13.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "9 free search engines to add search to your app",
+  "hook": "Search for your site, and heavy duty engines for big data.",
+  "why": "Add one search bar tonight.",
+  "tags": "#search #opensource #webdev #postgres #indiehacker",
+  "yt": "9 free search engines to add search to your app",
+  "alt": "Animated library card catalog where 9 free search engines slide out of drawers: site search tools and heavy duty engines, with live GitHub stars.",
+  "total": "184 thousand"
+ },
+ "page": {
+  "title": "9 free search engines to add search to your app",
+  "intro": "Add one search bar tonight."
+ },
+ "checked": "2026-12-04"
+}

@@ -1,0 +1,130 @@
+{
+ "name": "payments",
+ "keyword": "PAYMENTS",
+ "world": "elevator",
+ "board_id": "reel-161",
+ "title": "10 free open-source tools to take payments",
+ "rows": [
+  {
+   "label": "Take payments and sell",
+   "tools": [
+    {
+     "name": "Hyperswitch",
+     "repo": "juspay/hyperswitch",
+     "stars": 45966,
+     "note": "Open payments switch for every provider.",
+     "say": "Hyper switch"
+    },
+    {
+     "name": "Medusa",
+     "repo": "medusajs/medusa",
+     "stars": 37638,
+     "note": "Commerce platform for developers."
+    },
+    {
+     "name": "Saleor",
+     "repo": "saleor/saleor",
+     "stars": 23633,
+     "note": "Headless commerce API.",
+     "say": "Sail-or"
+    },
+    {
+     "name": "Polar",
+     "repo": "polarsource/polar",
+     "stars": 10533,
+     "note": "Billing for digital products and SaaS."
+    }
+   ]
+  },
+  {
+   "label": "Bill by usage",
+   "tools": [
+    {
+     "name": "Lago",
+     "repo": "getlago/lago",
+     "stars": 10962,
+     "note": "Metering and usage-based billing.",
+     "say": "Lah-go"
+    },
+    {
+     "name": "Flexprice",
+     "repo": "flexprice/flexprice",
+     "stars": 6878,
+     "note": "Usage pricing, credits and top-ups.",
+     "say": "Flex price"
+    },
+    {
+     "name": "Kill Bill",
+     "repo": "killbill/killbill",
+     "stars": 5886,
+     "note": "Subscription billing since 2012."
+    },
+    {
+     "name": "OpenMeter",
+     "repo": "openmeterio/openmeter",
+     "stars": 2490,
+     "note": "Meter usage for AI and APIs.",
+     "say": "Open Meter"
+    }
+   ]
+  },
+  {
+   "label": "Invoices and books",
+   "tools": [
+    {
+     "name": "Akaunting",
+     "repo": "akaunting/akaunting",
+     "stars": 10360,
+     "note": "Free online accounting.",
+     "say": "Accounting"
+    },
+    {
+     "name": "InvoicePlane",
+     "repo": "InvoicePlane/InvoicePlane",
+     "stars": 3296,
+     "note": "Invoices, clients and payments.",
+     "say": "Invoice Plane"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-lite-tts",
+   "gemini-3.8-flash-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Ten free, open-source tools to take payments and bill your users.",
+  "cta": [
+   "Don't wire up all ten.",
+   "Pick one, and send your first test invoice tonight.",
+   "Comment Payments, and I'll DM you all ten links."
+  ]
+ },
+ "text": {
+  "hook1": "10 FREE TOOLS TO",
+  "hook2": "TAKE PAYMENTS",
+  "cta1": "Don't wire up all 10",
+  "cta_strike": "all 10",
+  "cta2": "One test invoice. Tonight."
+ },
+ "music": {
+  "file": "ov2.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "10 free open-source tools to take payments",
+  "hook": "Payments and commerce, usage billing, and invoices plus books.",
+  "why": "Pick one and send your first test invoice tonight.",
+  "tags": "#saas #payments #opensource #indiehacker #startup",
+  "yt": "10 free open-source tools to take payments",
+  "alt": "Animated elevator panel where 10 free payment tools light up floor by floor: payment and commerce tools, usage billing, and invoices, with live GitHub stars.",
+  "total": "158 thousand"
+ },
+ "page": {
+  "title": "10 free open-source tools to take payments",
+  "intro": "Pick one and send your first test invoice tonight."
+ },
+ "checked": "2026-12-04"
+}

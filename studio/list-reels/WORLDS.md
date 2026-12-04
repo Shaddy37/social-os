@@ -25,6 +25,15 @@ back-to-back reels; log every reel at the bottom.
 | departures | worlds/departures.py | airport split-flap departure board, letters flip in, gates = rows (v2) | up to 14 items | reel-155 BACKEND |
 | bingo | worlds/bingo.py | bingo card, squares get daubed, full row shouts BINGO (v2) | 2-3 x 5 | reel-156 TESTS |
 | cassette | worlds/cassette.py | cassette mixtape, Side A / Side B track lists, tape flips between rows (v2) | 2 x 1-6 | reel-157 MEETING |
+| ticker | worlds/ticker.py | dark stock-exchange terminal, tools list like stocks, stars = price, sparklines climb, scrolling tape (v2) | up to 12 items | reel-158 ANALYTICS |
+| mailroom | worlds/mailroom.py | wooden mailroom pigeonholes, envelopes slide into A1/B2 slots, shelves = rows (v2) | 2-4 x 1-5 | reel-159 EMAIL |
+| radar | worlds/radar.py | green weather radar, rows = sectors, tools are blips that ping on the sweep (v2) | 2-4 sectors, up to 12 | reel-160 UPTIME |
+| elevator | worlds/elevator.py | brushed-steel elevator panel, floor display climbs, buttons light per tool (v2) | up to 12 items | reel-161 PAYMENTS |
+| pizza | worlds/pizza.py | pizza builder: row 1 base, row 2 sauce, row 3 toppings land on the pizza (v2) | 3 rows x 3-5 | reel-162 UIKIT |
+| keyrack | worlds/keyrack.py | hotel reception key rack, brass keys with round avatar tags on rails, named key swings (v2) | 2-3 rails x 5 | reel-163 AUTH |
+| catalog | worlds/catalog.py | oak library card catalog, named drawer slides out and a big index card drops below (v2) | 2-4 x 1-5 | reel-164 SEARCH |
+| deli | worlds/deli.py | deli counter NOW SERVING red LED + numbered paper tickets on rails (v2) | 2-3 rails x 1-5 | reel-165 SUPPORT |
+| bookshelf | worlds/bookshelf.py | wooden bookshelf, rows = shelves, tools are colored book spines that lift out (v2) | 2-3 shelves x 1-5 | reel-166 DATABASE |
 | slot_machine | worlds/slot_machine.py | slot machine, each row is a spin, reels stop on each tool, paytable below (v2) | 2-5 x 1-5 | reel-152 FILES |
 
 Text you can override per reel in spec "text": hook1, hook2 (frame-1 headline, 2 lines), cta1 (the "Don't ..." line),
@@ -50,3 +59,6 @@ Render fast: `REEL=<name> python3 worlds/<w>.py chunk 0 450` + `chunk 450 9999` 
 - reel-114 SHIP rocket · reel-115 SECURE vault · reel-116 BRAIN pinboard
 - reel-148 TOKENS receipt · reel-149 TRACE subway_map · reel-150 TEAM periodic · reel-151 CUT homescreen · reel-152 FILES slot_machine
 - reel-153 CODEX arcade · reel-154 SCRAPE vending · reel-155 BACKEND departures · reel-156 TESTS bingo · reel-157 MEETING cassette
+- reel-158 ANALYTICS ticker · reel-159 EMAIL mailroom · reel-160 UPTIME radar · reel-161 PAYMENTS elevator · reel-162 UIKIT pizza
+- reel-163 AUTH keyrack · reel-164 SEARCH catalog · reel-165 SUPPORT deli · reel-166 DATABASE bookshelf
+- Voice gotcha (Dec 4): the lite TTS model can read '<short pause>' out loud. Always transcribe the cut track; if it happens, find the island with _speech() and splice it out, then re-cut.

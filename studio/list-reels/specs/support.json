@@ -1,0 +1,107 @@
+{
+ "name": "support",
+ "keyword": "SUPPORT",
+ "world": "deli",
+ "board_id": "reel-165",
+ "title": "7 free help desks to answer your users",
+ "rows": [
+  {
+   "label": "Live chat",
+   "tools": [
+    {
+     "name": "Chatwoot",
+     "repo": "chatwoot/chatwoot",
+     "stars": 40996,
+     "note": "Open alternative to Intercom and Zendesk.",
+     "say": "Chat woot"
+    },
+    {
+     "name": "Papercups",
+     "repo": "papercups-io/papercups",
+     "stars": 6119,
+     "note": "Open-source live customer chat.",
+     "say": "Paper cups"
+    },
+    {
+     "name": "Libredesk",
+     "repo": "abhinavxd/libredesk",
+     "stars": 3257,
+     "note": "Support desk in a single binary.",
+     "say": "Lee-bray desk"
+    }
+   ]
+  },
+  {
+   "label": "Ticket desks",
+   "tools": [
+    {
+     "name": "UVdesk",
+     "repo": "uvdesk/community-skeleton",
+     "stars": 19679,
+     "note": "Open-source ticketing helpdesk.",
+     "say": "U V desk"
+    },
+    {
+     "name": "Zammad",
+     "repo": "zammad/zammad",
+     "stars": 6175,
+     "note": "Web-based helpdesk and support.",
+     "say": "Zam-mad"
+    },
+    {
+     "name": "FreeScout",
+     "repo": "freescout-help-desk/freescout",
+     "stars": 4691,
+     "note": "Free alternative to Help Scout.",
+     "say": "Free Scout"
+    },
+    {
+     "name": "osTicket",
+     "repo": "osTicket/osTicket",
+     "stars": 4024,
+     "note": "The open ticketing classic.",
+     "say": "O S Ticket"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-lite-tts",
+   "gemini-3.8-flash-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Seven free help desks, so no user message gets lost.",
+  "cta": [
+   "Don't open all seven.",
+   "Add one chat bubble to your site tonight.",
+   "Comment Support, and I'll DM you all seven links."
+  ]
+ },
+ "text": {
+  "hook1": "7 FREE HELP DESKS TO",
+  "hook2": "ANSWER YOUR USERS",
+  "cta1": "Don't open all 7",
+  "cta_strike": "all 7",
+  "cta2": "One chat bubble. Tonight."
+ },
+ "music": {
+  "file": "ov0.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "7 free help desks to answer your users",
+  "hook": "Live chat for your site, and ticket desks for your inbox.",
+  "why": "Add one chat bubble to your site tonight.",
+  "tags": "#customersupport #opensource #saas #startup #indiehacker",
+  "yt": "7 free help desks to answer your users",
+  "alt": "Animated deli counter with a now serving display where 7 free help desks take a number: live chat tools and ticket desks, with live GitHub stars.",
+  "total": "85 thousand"
+ },
+ "page": {
+  "title": "7 free help desks to answer your users",
+  "intro": "Add one chat bubble to your site tonight."
+ },
+ "checked": "2026-12-04"
+}

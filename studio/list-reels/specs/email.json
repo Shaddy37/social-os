@@ -1,0 +1,123 @@
+{
+ "name": "email",
+ "keyword": "EMAIL",
+ "world": "mailroom",
+ "board_id": "reel-159",
+ "title": "9 free tools to send email from your app",
+ "rows": [
+  {
+   "label": "Send it",
+   "tools": [
+    {
+     "name": "Novu",
+     "repo": "novuhq/novu",
+     "stars": 40467,
+     "note": "Email, SMS and in-app alerts in one.",
+     "say": "No-voo"
+    },
+    {
+     "name": "Postal",
+     "repo": "postalserver/postal",
+     "stars": 17005,
+     "note": "Your own mail delivery platform."
+    },
+    {
+     "name": "Plunk",
+     "repo": "useplunk/plunk",
+     "stars": 5652,
+     "note": "The open-source email platform."
+    },
+    {
+     "name": "useSend",
+     "repo": "usesend/useSend",
+     "stars": 4843,
+     "note": "Open alternative to Resend and SendGrid.",
+     "say": "use Send"
+    }
+   ]
+  },
+  {
+   "label": "Design it",
+   "tools": [
+    {
+     "name": "React Email",
+     "repo": "resend/react-email",
+     "stars": 20036,
+     "note": "Build emails with React."
+    },
+    {
+     "name": "MJML",
+     "repo": "mjmlio/mjml",
+     "stars": 18312,
+     "note": "Responsive emails made easy.",
+     "say": "M J M L"
+    }
+   ]
+  },
+  {
+   "label": "Newsletters and testing",
+   "tools": [
+    {
+     "name": "listmonk",
+     "repo": "knadh/listmonk",
+     "stars": 24561,
+     "note": "Newsletters from one tiny app.",
+     "say": "List monk"
+    },
+    {
+     "name": "Mautic",
+     "repo": "mautic/mautic",
+     "stars": 11165,
+     "note": "Open marketing automation.",
+     "say": "Maw-tic"
+    },
+    {
+     "name": "Mailpit",
+     "repo": "axllent/mailpit",
+     "stars": 11118,
+     "note": "Catch test emails before users see them.",
+     "say": "Mail pit"
+    }
+   ]
+  }
+ ],
+ "vo": {
+  "voice": "Puck",
+  "models": [
+   "gemini-3.8-flash-lite-tts",
+   "gemini-3.8-flash-tts"
+  ],
+  "mood": "builder energy",
+  "hook": "Nine free tools to send email from your app, without paying per message.",
+  "cta": [
+   "Don't wire up all nine.",
+   "Design one welcome email tonight.",
+   "Comment Email, and I'll DM you all nine links."
+  ]
+ },
+ "text": {
+  "hook1": "9 FREE TOOLS TO SEND",
+  "hook2": "EMAIL FROM YOUR APP",
+  "cta1": "Don't wire up all 9",
+  "cta_strike": "all 9",
+  "cta2": "One welcome email. Tonight."
+ },
+ "music": {
+  "file": "ov7.mp3",
+  "offset": 4
+ },
+ "captions": {
+  "ig_head": "9 free tools to send email from your app",
+  "hook": "Tools that send it, tools that design it, and newsletters plus testing.",
+  "why": "Design one welcome email tonight.",
+  "tags": "#email #opensource #saas #indiehacker #webdev",
+  "yt": "9 free tools to send email from your app",
+  "alt": "Animated mailroom wall of pigeonholes where 9 free email tools get sorted into slots: senders, email design tools, newsletters and testing, with live GitHub stars.",
+  "total": "153 thousand"
+ },
+ "page": {
+  "title": "9 free tools to send email from your app",
+  "intro": "Design one welcome email tonight."
+ },
+ "checked": "2026-12-04"
+}
