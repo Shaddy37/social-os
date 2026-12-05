@@ -1,1 +1,39 @@
 MISSION sh3 RUN, 2026-12-05 17:34 UTC
+OK /tmp/sh3/logo/claude.svg 1921
+OK /tmp/sh3/logo/github.svg 822
+OK /tmp/sh3/logo/google.svg 457
+OK /tmp/sh3/logo/perplexity.svg 618
+OK /tmp/sh3/logo/googlegemini.svg 401
+OK /tmp/sh3/logo/instagram.svg 2101
+STARS coreyhaines31/marketingskills 64528 9539 MIT
+STARS AgriciDaniel/claude-seo 34777 4391 MIT
+STARS zubair-trabzada/geo-seo-claude 12137 1806 MIT
+avatars 4
+VOICE OK traffic gemini-3.8-flash-tts 2477840 bytes
+/tmp/sh3/gh:
+total 464
+drwxr-xr-x 2 runner runner   4096 Dec  5 17:34 .
+drwxr-xr-x 5 runner runner   4096 Dec  5 17:34 ..
+-rw-r--r-- 1 runner runner 278831 Dec  5 17:34 AgriciDaniel.png
+-rw-r--r-- 1 runner runner  11331 Dec  5 17:34 anthropics.png
+-rw-r--r-- 1 runner runner  22321 Dec  5 17:34 coreyhaines31.png
+-rw-r--r-- 1 runner runner 146380 Dec  5 17:34 zubair-trabzada.png
+
+/tmp/sh3/logo:
+total 32
+drwxr-xr-x 2 runner runner 4096 Dec  5 17:34 .
+drwxr-xr-x 5 runner runner 4096 Dec  5 17:34 ..
+-rw-r--r-- 1 runner runner 1921 Dec  5 17:34 claude.svg
+-rw-r--r-- 1 runner runner  822 Dec  5 17:34 github.svg
+-rw-r--r-- 1 runner runner  457 Dec  5 17:34 google.svg
+-rw-r--r-- 1 runner runner  401 Dec  5 17:34 googlegemini.svg
+-rw-r--r-- 1 runner runner 2101 Dec  5 17:34 instagram.svg
+-rw-r--r-- 1 runner runner  618 Dec  5 17:34 perplexity.svg
+
+/tmp/sh3/vo:
+total 2428
+drwxr-xr-x 2 runner runner    4096 Dec  5 17:35 .
+drwxr-xr-x 5 runner runner    4096 Dec  5 17:34 ..
+-rw-r--r-- 1 runner runner 2477840 Dec  5 17:35 traffic_vo.wav
+zip 2575183
+UPLOADED sh3-assets.zip
