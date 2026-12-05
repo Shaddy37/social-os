@@ -1,0 +1,73 @@
+MISSION lk1 RUN, 2026-12-05 16:04 UTC
+top keys: version, goal, routing, pieces, labels, plan, manual, accounts
+pieces 1262 reels 165
+sample keys: id,type,title,made,note,files,status,posted,copy,alt,thumb,format,duration,style,skipped | status: {"instagram":"skipped","youtube":"skipped","tiktok":"skipped","facebook":"skipped","pinterest":"skipped"} | posted field: {}
+not ; reel-100 ; animate ; - ; 2026-11-29 ; 100 10 Claude animation styles that went viral
+not ; reel-101 ; stars ; - ; 2026-11-28 ; 101 9 fastest growing GitHub repos this month
+not ; reel-102 ; agents ; - ; 2026-11-30 ; 102 20 best AI coding agents, sorted by how you work
+not ; reel-103 ; free ; - ; 2026-11-30 ; 103 8 free apps that replace your subscriptions (v2)
+not ; reel-104 ; offline ; - ; 2026-12-01 ; 104 8 free tools to run AI on your laptop, offline (v2)
+not ; reel-105 ; creator ; - ; 2026-12-02 ; 105 20 best free AI tools for creators, sorted by what you m
+not ; reel-106 ; saas ; - ; 2026-12-02 ; 106 8 free tools that replace your startup's SaaS bill
+not ; reel-107 ; mac ; - ; 2026-12-02 ; 107 8 free Mac apps that should come built in
+not ; reel-108 ; learn ; - ; 2026-11-28 ; 25 free GitHub repos to learn AI (LEARN)
+not ; reel-109 ; college ; - ; 2026-11-28 ; 30 free GitHub repos better than college (COLLEGE)
+not ; reel-110 ; design ; - ; 2026-11-28 ; 20 free repos that make your app look expensive (DESIGN)
+not ; reel-111 ; python ; - ; 2026-11-28 ; 25 Python libraries that feel like cheating (PYTHON)
+not ; reel-112 ; terminal ; - ; 2026-11-28 ; 20 terminal tools that make you look like a hacker (TERMINAL
+not ; reel-113 ; stack ; - ; 2026-11-28 ; 25 free repos to build your own AI agent (STACK)
+not ; reel-114 ; ship ; - ; 2026-11-28 ; 20 free repos to ship a SaaS this weekend (SHIP)
+not ; reel-115 ; secure ; - ; 2026-11-28 ; 20 free tools that make you very hard to hack (SECURE)
+not ; reel-116 ; brain ; - ; 2026-11-28 ; 25 free apps to build a second brain (BRAIN)
+not ; reel-117 ; windows ; - ; 2026-11-29 ; 20 free apps that fix Windows 11 (WINDOWS)
+not ; reel-118 ; android ; - ; 2026-11-29 ; 25 free Android apps Google won't show you (ANDROID)
+not ; reel-119 ; extensions ; - ; 2026-11-29 ; 25 free browser extensions that feel illegal to know (EXTENS
+not ; reel-120 ; homelab ; - ; 2026-11-29 ; 30 free apps to replace your cloud subscriptions (HOMELAB)
+not ; reel-121 ; gamedev ; - ; 2026-11-29 ; 25 free tools to make your first game (GAMEDEV)
+not ; reel-122 ; app ; - ; 2026-11-29 ; 20 free repos to build a mobile app this month (APP)
+not ; reel-123 ; data ; - ; 2026-11-29 ; 25 free tools to build dashboards like a data team (DATA)
+not ; reel-124 ; video ; - ; 2026-11-29 ; 20 free repos to make videos with Claude Code (VIDEO)
+not ; reel-125 ; claude ; - ; 2026-11-29 ; 20 free add-ons that make Claude Code 10x better (CLAUDE)
+not ; reel-126 ; connect ; - ; 2026-12-03 ; 25 free MCP servers that plug Claude Code into your apps (CO
+not ; reel-127 ; prompts ; - ; 2026-12-01 ; 20 free repos with the secret prompts behind AI (PROMPTS)
+not ; reel-128 ; memory ; - ; 2026-12-01 ; 25 free repos that give your AI agent a memory (MEMORY)
+not ; reel-129 ; computer ; - ; 2026-12-01 ; 20 free repos that let AI use your computer (COMPUTER)
+not ; reel-130 ; voice ; - ; 2026-12-01 ; 20 free repos to build your own voice AI (VOICE)
+not ; reel-131 ; image ; - ; 2026-12-01 ; 25 free tools to make AI images on your own PC (IMAGE)
+not ; reel-132 ; vibe ; - ; 2026-12-01 ; 25 free repos to vibe code a real app (VIBE)
+not ; reel-133 ; sandbox ; - ; 2026-12-01 ; 20 free sandboxes so your AI agent can't wreck your PC (SAND
+not ; reel-134 ; docs ; - ; 2026-12-01 ; 25 free repos that turn any PDF into AI-ready text (DOCS)
+not ; reel-135 ; research ; - ; 2026-12-01 ; 20 free repos to build your own Perplexity (RESEARCH)
+not ; reel-136 ; aivideo ; - ; 2026-12-04 ; 25 free AI video generators you can run yourself (AIVIDEO)
+not ; reel-137 ; music ; - ; 2026-12-02 ; 20 free repos to make music with AI (MUSIC)
+not ; reel-138 ; 3d ; - ; 2026-12-02 ; 25 free repos to turn photos into 3D (3D)
+not ; reel-139 ; avatar ; - ; 2026-12-02 ; 25 free repos to make AI talking avatars (AVATAR)
+not ; reel-140 ; guard ; - ; 2026-12-02 ; 20 free repos to stop your AI agent getting hacked (GUARD)
+not ; reel-141 ; vision ; - ; 2026-12-04 ; 25 free repos that let AI see (VISION)
+not ; reel-142 ; robot ; - ; 2026-12-04 ; 25 free repos to build your own AI robot (ROBOT)
+not ; reel-143 ; trade ; - ; 2026-12-04 ; 30 free repos for AI trading (TRADE)
+not ; reel-144 ; slides ; - ; 2026-12-04 ; 20 free repos to make slides with AI (SLIDES)
+not ; reel-145 ; gpu ; - ; 2026-12-04 ; 20 free repos to run AI models fast on your own hardware (GP
+not ; reel-146 ; unlimited ; - ; 2026-12-04 ; One Claude skill makes unlimited animated reels (UNLIMITED)
+not ; reel-147 ; director ; - ; 2026-12-04 ; Lemo-Opuscar: one free Claude plugin, 99 film styles (DIRECT
+not ; reel-148 ; tokens ; - ; 2026-12-04 ; 20 free tools to cut your AI coding bill (TOKENS)
+not ; reel-149 ; trace ; - ; 2026-12-04 ; 15 free tools to see what your AI agent is doing (TRACE)
+not ; reel-150 ; team ; - ; 2026-12-04 ; 15 free tools to run a team of coding agents (TEAM)
+not ; reel-151 ; cut ; - ; 2026-12-04 ; 19 free video editors you can run yourself, some with AI (CU
+not ; reel-152 ; files ; - ; 2026-12-04 ; 20 free repos to chat with your own files (FILES)
+not ; reel-153 ; codex ; - ; 2026-12-04 ; 20 free add-ons that make Codex and Claude Code smarter (COD
+not ; reel-154 ; scrape ; - ; 2026-12-04 ; 13 free tools that let AI read any website (SCRAPE)
+not ; reel-155 ; backend ; - ; 2026-12-04 ; 12 free backends for your vibe-coded app (BACKEND)
+not ; reel-156 ; tests ; - ; 2026-12-04 ; 10 free tools that test your app for you (TESTS)
+not ; reel-157 ; meeting ; - ; 2026-12-04 ; 10 free tools to record and transcribe your meetings (MEETIN
+not ; reel-158 ; analytics ; - ; 2026-12-04 ; 9 free Google Analytics alternatives (ANALYTICS)
+not ; reel-159 ; email ; - ; 2026-12-04 ; 9 free tools to send email from your app (EMAIL)
+not ; reel-160 ; uptime ; - ; 2026-12-04 ; 9 free tools that tell you when your app is down (UPTIME)
+not ; reel-161 ; payments ; - ; 2026-12-04 ; 10 free open-source tools to take payments (PAYMENTS)
+not ; reel-162 ; uikit ; - ; 2026-12-04 ; 14 free UI kits so your app doesn't look AI-made (UIKIT)
+not ; reel-163 ; auth ; - ; 2026-12-04 ; 10 free login tools so you never pay per user (AUTH)
+not ; reel-164 ; search ; - ; 2026-12-04 ; 9 free search engines to add search to your app (SEARCH)
+not ; reel-165 ; support ; - ; 2026-12-04 ; 7 free help desks to answer your users (SUPPORT)
+not ; reel-166 ; dbtools ; - ; 2026-12-04 ; 11 free tools to see inside your database (DATABASE)
+not ; reel-99 ; plugins ; - ; 2026-11-29 ; 99 The 30 best Claude plugins, sorted by job
+POSTED with keyword: 0 | not posted: 68
