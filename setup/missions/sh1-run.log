@@ -1,1 +1,24 @@
 MISSION sh1 RUN, 2026-12-05 16:25 UTC
+OK /tmp/sh1/logo/ponytail.png 567655
+OK /tmp/sh1/logo/claude.svg 1921
+FAIL https://cdn.simpleicons.org/claude/D97757
+OK /tmp/sh1/logo/anthropic.svg 281
+OK /tmp/sh1/logo/instagram.svg 2101
+avatars 3
+VOICE OK fix gemini-3.8-flash-tts 1974800 bytes
+/tmp/sh1/logo:
+total 576
+drwxr-xr-x 2 runner runner   4096 Dec  5 16:25 .
+drwxr-xr-x 5 runner runner   4096 Dec  5 16:25 ..
+-rw-r--r-- 1 runner runner    281 Dec  5 16:25 anthropic.svg
+-rw-r--r-- 1 runner runner   1921 Dec  5 16:25 claude.svg
+-rw-r--r-- 1 runner runner   2101 Dec  5 16:25 instagram.svg
+-rw-r--r-- 1 runner runner 567655 Dec  5 16:25 ponytail.png
+
+/tmp/sh1/vo:
+total 1940
+drwxr-xr-x 2 runner runner    4096 Dec  5 16:25 .
+drwxr-xr-x 5 runner runner    4096 Dec  5 16:25 ..
+-rw-r--r-- 1 runner runner 1974800 Dec  5 16:25 fix_vo.wav
+zip 2358339
+UPLOADED sh1-assets.zip
