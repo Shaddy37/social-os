@@ -87,3 +87,6 @@ PLUGINS (reel-99) and STARS (reel-101) are already posted, so they have no slot.
 - Wed Dec 30, 8:00 PM PKT: reel-164 SEARCH (9 free search engines to add search to your app)
 - Thu Dec 31, 1:00 PM PKT: reel-165 SUPPORT (7 free help desks to answer your users)
 - Thu Dec 31, 8:00 PM PKT: reel-166 DATABASE (11 free tools to see inside your database)
+
+## Jan 3 (added Dec 5)
+- Sun Jan 3, 8:00 PM PKT: reel-172 FIX (7 free plugins that fix Claude Code's worst habits)

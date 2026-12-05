@@ -749,3 +749,6 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 - reel-164 SEARCH: 9 free search engines to add search to your app (world catalog)
 - reel-165 SUPPORT: 7 free help desks to answer your users (world deli)
 - reel-166 DATABASE: 11 free tools to see inside your database (world bookshelf)
+
+## Reels Dec 5 (showcase story reel)
+- reel-172 FIX: 7 free plugins that fix Claude Code's worst habits (style showcase)

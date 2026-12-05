@@ -19,3 +19,7 @@ Examples: explainer.py (UNLIMITED), director.py (DIRECTOR). Recipe in studio/sto
 
 ## Ideas for the next new worlds (not built yet)
 chess board · train ticket stubs · recipe card stack · map pins road trip · vinyl record crate · parking garage levels · pinball table · claw machine · jukebox · aquarium · subway turnstile · museum gallery wall.
+
+## Story reels: Showcase (added Dec 5)
+
+- `studio/story-reels/SHOWCASE.md`: dreamy photo backdrop, glass cards, big gradient keywords, one mini demo per tool, comment CTA. Engine `studio/story-reels/showcase.py`, assets in `studio/story-reels/showcase-assets/`. First used on reel 172 (FIX).

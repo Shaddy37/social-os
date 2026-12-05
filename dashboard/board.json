@@ -59324,6 +59324,85 @@
     ]
    },
    "alt": "A white infographic titled 8 free Hugging Face courses, in the order I'd take them. A dark road snakes down the middle with numbered pins 1 to 8 and a START HERE marker. Each pin points to a pastel level card: 1 The Context Course (skills, MCP, plugins, subagents, hooks; taught on Claude Code, Codex and OpenCode; 2 certificates), 2 MCP Course (built with Anthropic; 2 free certificates), 3 AI Agents Course (smolagents, LlamaIndex, LangGraph; 2 free, no deadline), 4 LLM Course (12 chapters; no certificate yet), 5 a smol course (fine-tuning; 2 free certificates), 6 Audio Course (completion and honors), 7 Deep RL Course (Doom and Space Invaders; low maintenance), 8 Computer Vision Course (13 units; no certificate). The road ends at a finish card: 6 free certificates. Byline: Muhammad Shadab Shams with his sticker. Footer: free weekly AI build guide at shadabdoai.substack.com."
+  },
+  {
+   "id": "reel-172",
+   "type": "reel",
+   "title": "7 free plugins that fix Claude Code's worst habits (FIX)",
+   "made": "2026-12-05",
+   "note": "POST Sun Jan 3, 8:00 PM PKT. Keyword FIX: DM https://gopickstack.com/reels/fix",
+   "files": {
+    "main": "files/2026-12-05/reel-172.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "7 free Claude Code plugins that fix its worst habits\n⠀\nWhat each one fixes:\n→ Superpowers: Claude plans with you first, then tests its own work (obra/superpowers, 333K stars)\n→ Hookify: type /hookify and it turns what you keep correcting into warn or block rules\n→ Ralph Loop: feeds Claude the same task until it is finished. Always set --max-iterations\n→ Ponytail: stops over-building. In its own example a 335-line date picker became 10 lines (205K stars)\n→ Frontend Design: UI that does not look like every AI app\n→ Security Guidance: flags risky code like XSS, injection and hardcoded secrets\n→ Code Review: 4 review agents, and only issues scored 80 or higher get reported\n⠀\n5 of the 7 come from Anthropic's official plugin directory. All 7 are free.\n⠀\nTry it tonight: open Claude Code, type /plugin and install one.\n⠀\nComment FIX and I will DM you all 7 install commands in one page.\n⠀\nSave this so you find it later.\n⠀\n#claudecode #claudeai #aicoding #vibecoding #opensource"
+     },
+     {
+      "label": "DM reply (when someone comments FIX)",
+      "text": "Here you go, all 7 plugins with the install commands:\nhttps://gopickstack.com/reels/fix\n⠀\nInstall one tonight and try it on a real task."
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "7 free Claude Code plugins that fix its worst habits"
+     },
+     {
+      "label": "Description",
+      "text": "Seven free plugins, and what each one actually does in Claude Code.\n⠀\n→ Superpowers: plans with you first, then tests its own work (obra/superpowers)\n→ Hookify: turns what you keep correcting into rules\n→ Ralph Loop: repeats the same task until it is finished\n→ Ponytail: stops over-building (DietrichGebert/ponytail)\n→ Frontend Design: UI that does not look AI-made\n→ Security Guidance: flags risky code as it is written\n→ Code Review: 4 agents, only issues scored 80+ get reported\n⠀\nAll 7 install commands: https://gopickstack.com/reels/fix\n⠀\n#claudecode #claudeai #aicoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "7 free Claude Code plugins that fix its worst habits. Comment FIX for all 7 install commands.\n⠀\n#claudecode #claudeai #aicoding #vibecoding"
+     },
+     {
+      "label": "DM reply (when someone comments FIX)",
+      "text": "Here you go, all 7 plugins with the install commands:\nhttps://gopickstack.com/reels/fix\n⠀\nInstall one tonight and try it on a real task."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "7 free Claude Code plugins that fix its worst habits\n⠀\nWhat each one fixes:\n→ Superpowers: Claude plans with you first, then tests its own work\n→ Hookify: turns what you keep correcting into rules\n→ Ralph Loop: repeats the same task until it is finished\n→ Ponytail: stops over-building. A 335-line date picker became 10 lines in its own example\n→ Frontend Design: UI that does not look like every AI app\n→ Security Guidance: flags risky code as it is written\n→ Code Review: 4 review agents, only issues scored 80 or higher get reported\n⠀\nAll 7 install commands in one page: https://gopickstack.com/reels/fix"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "7 free Claude Code plugins that fix its worst habits"
+     },
+     {
+      "label": "Description",
+      "text": "7 free Claude Code plugins and what each one does: Superpowers, Hookify, Ralph Loop, Ponytail, Frontend Design, Security Guidance and Code Review. Install one tonight with a single command. All 7 install commands at https://gopickstack.com/reels/fix"
+     },
+     {
+      "label": "Link",
+      "text": "https://gopickstack.com/reels/fix"
+     }
+    ]
+   },
+   "alt": "Animated explainer over a soft sunrise meadow: 7 free Claude Code plugins, each with a short demo. Superpowers plans and tests, Hookify turns corrections into rules, Ralph Loop repeats a task overnight, Ponytail cuts 335 lines to 10, Frontend Design replaces a generic purple page, Security Guidance flags a risky line, Code Review scores bugs.",
+   "thumb": "assets/thumbs/reel-172.jpg",
+   "duration": 40.8,
+   "style": "showcase",
+   "dm": {
+    "keyword": "FIX",
+    "text": "Here you go, all 7 plugins with the install commands:\nhttps://gopickstack.com/reels/fix\n⠀\nInstall one tonight and try it on a real task."
+   },
+   "slot": "Sun Jan 3, 8:00 PM PKT"
   }
  ],
  "labels": {
