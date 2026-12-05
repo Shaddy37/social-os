@@ -22400,13 +22400,17 @@
     "pack": "files/packs/reel-83.txt"
    },
    "status": {
-    "instagram": "ready",
+    "instagram": "posted",
     "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
+    "tiktok": "posted",
+    "facebook": "posted",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-12-05T10:33",
+    "facebook": "2026-12-05T10:34",
+    "tiktok": "2026-12-05T10:41"
+   },
    "copy": {
     "instagram": [
      {
@@ -22477,7 +22481,8 @@
      "label": "Reply: \"make more like this\"",
      "text": "On it. What should I break down next?"
     }
-   ]
+   ],
+   "skipped": {}
   },
   {
    "id": "reel-84",
@@ -50350,9 +50355,11 @@
     "src_texts": "threads/THREADS-posts-2026-12-05.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-12-05T11:05"
+   },
    "copy": {
     "threads": [
      {
@@ -50364,7 +50371,8 @@
    "alt": "Screenshot of the modelflare-ai/AnyModelBot README on GitHub",
    "thumb": "assets/thumbs/2026-12-05-threads-free-anymodelbot.png",
    "format": "threads",
-   "notes": "18:00 PKT · free\nFACTS (never posted)\n• Team of bots on Windows/macOS/Linux: README\n• Own persona, workspace, memory: README\n• Desktop, CLI, Docker, local web console 127.0.0.1:3600: README\n• No subscription fee for AnyModelBot itself: README\n• 5,011 stars, created 2026-10-27 (GitHub)"
+   "notes": "18:00 PKT · free\nFACTS (never posted)\n• Team of bots on Windows/macOS/Linux: README\n• Own persona, workspace, memory: README\n• Desktop, CLI, Docker, local web console 127.0.0.1:3600: README\n• No subscription fee for AnyModelBot itself: README\n• 5,011 stars, created 2026-10-27 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-12-05-threads-oss-browse",
@@ -58430,7 +58438,7 @@
     "main": "files/2026-12-05/fbg-meme-claude-back-in-5-hours.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
    "copy": {
     "facebook_group": [
@@ -58444,7 +58452,10 @@
    "thumb": "assets/thumbs/fbg-2026-12-05-meme-claude-back-in-5-hours.jpg",
    "due": "2026-12-05",
    "note": "FB group meme on the 700K pencil 2-panel template (Me / Claude). Post evening PKT. No links in the post.",
-   "posted": {}
+   "posted": {
+    "facebook_group": "2026-12-05T10:30"
+   },
+   "skipped": {}
   },
   {
    "id": "fbg-2026-12-06-meme-mom-ai-engineer-fix-it",
