@@ -1,1 +1,47 @@
 MISSION sh2 RUN, 2026-12-05 17:06 UTC
+OK /tmp/sh2/logo/claude.svg 1921
+OK /tmp/sh2/logo/anthropic.svg 281
+OK /tmp/sh2/logo/github.svg 822
+OK /tmp/sh2/logo/applemusic.svg 1735
+OK /tmp/sh2/logo/instagram.svg 2101
+OK /tmp/sh2/fonts/Anton-Regular.ttf 170812
+OK /tmp/sh2/fonts/BebasNeue-Regular.ttf 61400
+OK /tmp/sh2/fonts/InstrumentSerif-Italic.ttf 71592
+OK /tmp/sh2/fonts/InstrumentSerif-Regular.ttf 70012
+FAIL https://raw.githubusercontent.com/google/fonts/main/ofl/leaguegothic/LeagueGothic-Regular.ttf
+OK /tmp/sh2/fonts/LeagueGothic-wdth.ttf 65972
+OK /tmp/sh2/fonts/Oswald-wght.ttf 172088
+OK /tmp/sh2/fonts/BigShoulders.ttf 320800
+OK /tmp/sh2/fonts/JetBrainsMono-wght.ttf 187208
+avatars 3 fonts 8
+VOICE OK origin gemini-3.8-flash-tts 2872400 bytes
+/tmp/sh2/fonts:
+total 1120
+drwxr-xr-x 2 runner runner   4096 Dec  5 17:06 .
+drwxr-xr-x 6 runner runner   4096 Dec  5 17:06 ..
+-rw-r--r-- 1 runner runner 170812 Dec  5 17:06 Anton-Regular.ttf
+-rw-r--r-- 1 runner runner  61400 Dec  5 17:06 BebasNeue-Regular.ttf
+-rw-r--r-- 1 runner runner 320800 Dec  5 17:06 BigShoulders.ttf
+-rw-r--r-- 1 runner runner  71592 Dec  5 17:06 InstrumentSerif-Italic.ttf
+-rw-r--r-- 1 runner runner  70012 Dec  5 17:06 InstrumentSerif-Regular.ttf
+-rw-r--r-- 1 runner runner 187208 Dec  5 17:06 JetBrainsMono-wght.ttf
+-rw-r--r-- 1 runner runner  65972 Dec  5 17:06 LeagueGothic-wdth.ttf
+-rw-r--r-- 1 runner runner 172088 Dec  5 17:06 Oswald-wght.ttf
+
+/tmp/sh2/logo:
+total 28
+drwxr-xr-x 2 runner runner 4096 Dec  5 17:06 .
+drwxr-xr-x 6 runner runner 4096 Dec  5 17:06 ..
+-rw-r--r-- 1 runner runner  281 Dec  5 17:06 anthropic.svg
+-rw-r--r-- 1 runner runner 1735 Dec  5 17:06 applemusic.svg
+-rw-r--r-- 1 runner runner 1921 Dec  5 17:06 claude.svg
+-rw-r--r-- 1 runner runner  822 Dec  5 17:06 github.svg
+-rw-r--r-- 1 runner runner 2101 Dec  5 17:06 instagram.svg
+
+/tmp/sh2/vo:
+total 2816
+drwxr-xr-x 2 runner runner    4096 Dec  5 17:07 .
+drwxr-xr-x 6 runner runner    4096 Dec  5 17:06 ..
+-rw-r--r-- 1 runner runner 2872400 Dec  5 17:07 origin_vo.wav
+zip 2907963
+UPLOADED sh2-assets.zip
