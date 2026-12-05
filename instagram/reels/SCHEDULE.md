@@ -90,3 +90,7 @@ PLUGINS (reel-99) and STARS (reel-101) are already posted, so they have no slot.
 
 ## Jan 3 (added Dec 5)
 - Sun Jan 3, 8:00 PM PKT: reel-172 FIX (7 free plugins that fix Claude Code's worst habits)
+
+## Jan 4 (added Dec 5)
+- Mon Jan 4, 1:00 PM PKT: reel-174 TRAFFIC (3 free Claude skills that turn Claude into a marketing team)
+- Mon Jan 4, 8:00 PM PKT: reel-175 CREW (6 Claude Code agents that run your content pipeline)

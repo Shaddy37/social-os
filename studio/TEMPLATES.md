@@ -23,3 +23,11 @@ chess board · train ticket stubs · recipe card stack · map pins road trip · 
 ## Story reels: Showcase (added Dec 5)
 
 - `studio/story-reels/SHOWCASE.md`: dreamy photo backdrop, glass cards, big gradient keywords, one mini demo per tool, comment CTA. Engine `studio/story-reels/showcase.py`, assets in `studio/story-reels/showcase-assets/`. First used on reel 172 (FIX).
+
+## Story reels: Skills (added Dec 5)
+
+- `studio/story-reels/SKILLS3.md`: dark UI, big top captions with gradient boxes, a SKILL.md folder that opens into the real repo card, one mini demo per claim. Engine `studio/story-reels/skills3.py`, assets in `studio/story-reels/skills3-assets/`. First used on reel 174 (TRAFFIC).
+
+## Story reels: Agent map (added Dec 5)
+
+- `studio/story-reels/AGENTS6.md`: light dotted-grid system map, agent pool of pixel bots, camera flies into each agent card, then a mini demo per agent, bottom outlined captions. Engine `studio/story-reels/agents6.py`, assets in `studio/story-reels/agents6-assets/`. First used on reel 175 (CREW).

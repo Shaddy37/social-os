@@ -752,3 +752,7 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 
 ## Reels Dec 5 (showcase story reel)
 - reel-172 FIX: 7 free plugins that fix Claude Code's worst habits (style showcase)
+
+## Reels Dec 5 (skills + agent map story reels)
+- reel-174 TRAFFIC: 3 free Claude skills that turn Claude into a marketing team (style skills3)
+- reel-175 CREW: 6 Claude Code agents that run your content pipeline (style agents6)
