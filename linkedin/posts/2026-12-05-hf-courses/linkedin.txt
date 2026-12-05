@@ -1,48 +1,37 @@
 Claude Code, Codex and OpenCode got a free course.
-8 free Hugging Face AI courses, in my order:
+8 free Hugging Face courses in order (links below):
 ⠀
-1. The Context Course
-Skills, MCP, plugins, subagents and hooks, taught on Claude Code, Codex and OpenCode.
-2 certificates: pass the Unit 1 and 2 quizzes, or all quizzes plus a project.
+6 of the 8 give you a certificate. All 8 cost $0.
+⠀
+Make your coding agent better (1 to 3):
+⠀
+1. Context Course: skills, MCP, plugins, subagents and hooks. 2 certificates.
 https://huggingface.co/learn/context-course/en/unit0/introduction
 ⠀
-2. MCP Course (built with Anthropic)
-From MCP basics to a deployed MCP app.
-Free fundamentals certificate after Unit 1, completion certificate after Units 2 and 3.
+2. MCP Course (built with Anthropic): basics to a deployed MCP app. 2 free certificates.
 https://huggingface.co/learn/mcp-course/unit0/introduction
 ⠀
-3. AI Agents Course
-smolagents, LlamaIndex and LangGraph, then a final agent challenge on a leaderboard.
-2 free certificates, no deadline.
+3. AI Agents Course: smolagents, LlamaIndex and LangGraph, then a leaderboard challenge. No deadline.
 https://huggingface.co/learn/agents-course/unit0/introduction
 ⠀
-4. LLM Course
-Transformers, fine-tuning, datasets and reasoning models across 12 chapters.
-No certificate yet. Still the best foundation on this list.
+The deep end (4 to 8):
+⠀
+4. LLM Course: 12 chapters, transformers to reasoning models. No certificate yet.
 https://huggingface.co/learn/llm-course/chapter1/1
 ⠀
-5. smol course
-Fine-tuning small models: instruction tuning, evaluation, DPO, vision models.
-2 free certificates.
+5. smol course: fine-tune small models, DPO included. 2 free certificates.
 https://huggingface.co/learn/smol-course/unit0/1
 ⠀
-6. Audio Course
-Speech recognition, text to speech, a music genre classifier.
-Certificate at 80% of the hands-on work, honors at 100%.
+6. Audio Course: speech to text and text to speech. Certificate at 80%.
 https://huggingface.co/learn/audio-course/chapter0/introduction
 ⠀
-7. Deep RL Course
-Train agents to play Doom and Space Invaders.
-Certificate at 80% of assignments. Heads up: it's low maintenance now and the leaderboard is off.
+7. Deep RL Course: train agents to play Doom. Low maintenance now.
 https://huggingface.co/learn/deep-rl-course/unit0/introduction
 ⠀
-8. Computer Vision Course
-13 units written by 60+ community members, from CNNs to 3D vision.
-No certificate.
+8. Computer Vision Course: 13 units by 60+ people. No certificate.
 https://huggingface.co/learn/computer-vision-course/unit0/welcome/welcome
 ⠀
-Why this order: 1 to 3 make your coding agent better this week. 4 to 8 are the deep end.
+I run Claude Code, Codex and OpenCode every day.
+Course 1 teaches the exact stack I use.
 ⠀
-I run Claude Code, Codex and OpenCode every day. Course 1 teaches the exact stack I use.
-⠀
-Save this for the weekend.
+Start with ONE this weekend. Save this so the list doesn't get lost.

@@ -252,3 +252,4 @@ fb183 · 2026-12-02 · captions for the 9 new FB memes
 - 189 (Dec 4): Most people = warning; full link list allowed in the body from Dec 5 (one link = warning)
 fb184 · 2026-12-04 · 5 FB group memes Dec 4 to 8 (pencil template + mom)
 191 · 2026-12-05 · Sat Dec 5: 8 free Hugging Face courses roadmap (LinkedIn, links inline) + FB, Substack Note, X, Pinterest tabs on the board; slop scan follows the Dec 4 body-links rule
+192 · 2026-12-05 · Sat Dec 5: Hugging Face courses caption swapped for the Charlie v2 (one line per course, (links below), 1,506 chars)
