@@ -1,0 +1,89 @@
+MISSION 190 RUN (li190), 2026-12-05 06:27 UTC
+unzipped 4597802 bytes
+OK dashboard/files/2026-12-05/li-hf-courses.gif 989675 bytes
+OK dashboard/files/2026-12-05/li-hf-courses-still.png 866711 bytes
+OK dashboard/assets/thumbs/li-2026-12-05-hf-courses.png 187819 bytes
+OK linkedin/posts/2026-12-05-hf-courses/linkedin.txt 1993 bytes
+OK linkedin/posts/2026-12-05-hf-courses/c1.txt 197 bytes
+OK linkedin/posts/2026-12-05-hf-courses/hooks.txt 360 bytes
+OK linkedin/posts/2026-12-05-hf-courses/brief.txt 1303 bytes
+OK linkedin/posts/2026-12-05-hf-courses/facts.txt 1063 bytes
+OK linkedin/posts/2026-12-05-hf-courses/idea.md 702 bytes
+OK linkedin/posts/2026-12-05-hf-courses/review.md 946 bytes
+OK linkedin/posts/2026-12-05-hf-courses/hf-courses.gif 989675 bytes
+OK linkedin/posts/2026-12-05-hf-courses/hf-courses.png 866711 bytes
+OK linkedin/posts/2026-12-05-hf-courses/_build/v1.html 13259 bytes
+OK linkedin/posts/2026-12-05-hf-courses/_build/face.png 762851 bytes
+OK setup/missions/190/apply190.cjs 3074 bytes
+OK setup/missions/190/copy190.json 7859 bytes
+li-visual-check linkedin/posts/2026-12-05-hf-courses | html 1 | red 0
+OK  page background #fff
+OK  layout "levels-roadmap" is new vs the last 7 posts
+OK  frame "diagram" differs from the previous post (data)
+li-caption-check linkedin/posts/2026-12-05-hf-courses/linkedin.txt: 1959 chars | red 0 | amber 1
+AMBER 16 line(s) over 60 chars
+UNLOCKED  90 minutes logged for 2026-12-04
+
+GATE linkedin/posts/2026-12-05-hf-courses
+
+files
+  PASS  c1.txt
+  PASS  visual: hf-courses.gif
+
+picture check (empty bands, blank first frame, size, edges)
+  FAIL  hf-courses.gif: picture NOT MEASURED (Pillow missing: pip install pillow)
+        FIX  pip install pillow, then run the gate again
+  FAIL  hf-courses.png: picture NOT MEASURED (Pillow missing: pip install pillow)
+        FIX  pip install pillow, then run the gate again
+
+reader brief (brief.txt)
+  PASS  reader brief filled
+  PASS  layout: flow
+
+idea check (idea.md)
+  PASS  idea check: GREENLIGHT (9/10)
+
+hook (rule 3)
+  PASS  line 1: 9 words, 50 chars
+  WARN  line 1: no number (41% of your winners have one)
+  PASS  lines 1 + 2 above the fold
+
+framework + daily 90 (linkedin/FRAMEWORKS.md)
+  PASS  framework: charlie
+  WARN  no (bracket) or CAPS voice mark in lines 1 to 3
+  PASS  90-minute lock: 90 minutes logged for 2026-12-04
+
+hook menu (hooks.txt)
+  PASS  5 hook options, all inside rule 3
+
+body (rules 4, 7, 8, 9)
+  PASS  1959 characters
+  PASS  8 links in the body (full list inline: Shadab's Nov winners did 9,323 and 5,639)
+  PASS  no closing question
+
+slop scan (rule 16)
+  FAIL  slop: Link in the post body [8 link(s)]
+        FIX  Move it to C1, never a preview card
+  WARN  slop: Rule-of-three lists [6 triplets]
+  PASS  brand words, claims and dashes clean in post, C1, C2
+
+numbers need a source (facts.txt)
+  PASS  5 numbers, all sourced
+
+copy fidelity (C1 matches the post)
+
+review vs past winners (review.md)
+  PASS  review done: 0 open defects, matches this version of the post
+
+voice (brand/voiceprint.json)
+  WARN  voice: line 1 is 50 chars, your winners run 56 to 98
+  WARN  voice: median 5 words a line, your winners run 9 to 14
+
+links are alive (C1, C2)
+  WARN  https://shadabdoai.substack.com answered 403 (site blocks checkers, open it once by hand)
+  PASS  9 links alive
+
+17 passed, 3 failed
+NOT READY. Apply every FIX, then run the gate again.
+STEP FAILED: node scripts/li-gate.mjs linkedin/posts/2026-12-05-hf-courses
+NOT COMMITTED
