@@ -31,3 +31,7 @@ chess board · train ticket stubs · recipe card stack · map pins road trip · 
 ## Story reels: Agent map (added Dec 5)
 
 - `studio/story-reels/AGENTS6.md`: light dotted-grid system map, agent pool of pixel bots, camera flies into each agent card, then a mini demo per agent, bottom outlined captions. Engine `studio/story-reels/agents6.py`, assets in `studio/story-reels/agents6-assets/`. First used on reel 175 (CREW).
+
+## Story reels: Showcase, second cut (added Dec 6)
+
+- `studio/story-reels/SHOWCASE2.md`: same look as Showcase (photo backdrop, glass cards, gradient keywords, one mini demo per tool) with a new lake backdrop and seven new demos. Engine `studio/story-reels/showcase2.py`, assets in `studio/story-reels/showcase2-assets/`. First used on reel 176 (UPGRADE).

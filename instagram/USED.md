@@ -756,3 +756,6 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 ## Reels Dec 5 (skills + agent map story reels)
 - reel-174 TRAFFIC: 3 free Claude skills that turn Claude into a marketing team (style skills3)
 - reel-175 CREW: 6 Claude Code agents that run your content pipeline (style agents6)
+
+## Reels Dec 6 (showcase story reel, second cut)
+- reel-176 UPGRADE: 7 free repos that give Claude Code the powers it's missing (style showcase2)

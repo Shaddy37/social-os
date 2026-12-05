@@ -59561,6 +59561,85 @@
     "text": "Here you go, the full setup for all 6 agents with every install command:\nhttps://gopickstack.com/reels/crew\n⠀\nBuild the Researcher first and run it on your niche tonight."
    },
    "slot": "Mon Jan 4, 8:00 PM PKT"
+  },
+  {
+   "id": "reel-176",
+   "type": "reel",
+   "title": "7 free repos that give Claude Code the powers it's missing (UPGRADE)",
+   "made": "2026-12-06",
+   "note": "POST Tue Jan 5, 1:00 PM PKT. Keyword UPGRADE: DM https://gopickstack.com/reels/upgrade",
+   "files": {
+    "main": "files/2026-12-06/reel-176.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "7 free GitHub repos that give Claude Code the powers it's missing\n⠀\nWhat each one adds:\n→ Playwright MCP (41K stars): gives Claude a real browser. It opens your site, clicks through it and takes a screenshot\n→ Context7 (66K stars): hands it up-to-date docs for the version you use, so it stops writing outdated code\n→ Claude Code Router (38K stars): sends any request to another model, like OpenRouter, DeepSeek, Gemini or Mistral\n→ Happy (25K stars): puts Claude Code on your phone (iOS, Android, web) and pings you when it needs you\n→ ccusage (20K stars): shows tokens and cost per day, week, month or session\n→ Serena (32K stars): finds the exact function without reading entire files\n→ Vibe Kanban (29K stars): one board where every agent gets its own branch\n⠀\nAll 7 are free and open source. Claude Code itself needs a Claude plan, and the Router needs a key for the model you send to.\n⠀\nTry it tonight: run npx ccusage@latest and see what last week cost you.\n⠀\nComment UPGRADE and I will DM you all 7 install commands.\n⠀\nSend this to the friend who still copy-pastes errors into Claude.\n⠀\n#claudecode #mcp #opensource #aicoding #devtools"
+     },
+     {
+      "label": "DM reply (when someone comments UPGRADE)",
+      "text": "Here you go, all 7 repos with the install commands:\nhttps://gopickstack.com/reels/upgrade\n⠀\nStart with ccusage. It is one command and shows what last week cost you."
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "7 free repos that upgrade Claude Code"
+     },
+     {
+      "label": "Description",
+      "text": "Seven open source repos that add what Claude Code does not ship with, and what each one does.\n⠀\n→ Playwright MCP (microsoft/playwright-mcp): gives Claude a real browser. It opens your site, clicks through it and takes a screenshot\n→ Context7 (upstash/context7): hands it up-to-date docs for the version you use, so it stops writing outdated code\n→ Claude Code Router (musistudio/claude-code-router): sends any request to another model, like OpenRouter, DeepSeek, Gemini or Mistral\n→ Happy (slopus/happy): puts Claude Code on your phone (iOS, Android, web) and pings you when it needs you\n→ ccusage (ccusage/ccusage): shows tokens and cost per day, week, month or session\n→ Serena (oraios/serena): finds the exact function without reading entire files\n→ Vibe Kanban (BloopAI/vibe-kanban): one board where every agent gets its own branch\n⠀\nAll 7 are free and open source. Claude Code itself needs a Claude plan, and the Router needs a key for the model you send to.\n⠀\nAll 7 links with install commands: https://gopickstack.com/reels/upgrade\n⠀\n#claudecode #mcp #opensource"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "7 free GitHub repos that give Claude Code the powers it's missing. Comment UPGRADE for all 7 install commands.\n⠀\n#claudecode #mcp #opensource #aicoding"
+     },
+     {
+      "label": "DM reply (when someone comments UPGRADE)",
+      "text": "Here you go, all 7 repos with the install commands:\nhttps://gopickstack.com/reels/upgrade\n⠀\nStart with ccusage. It is one command and shows what last week cost you."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "7 free GitHub repos that give Claude Code the powers it's missing\n⠀\n→ Playwright MCP: gives Claude a real browser. It opens your site, clicks through it and takes a screenshot\n→ Context7: hands it up-to-date docs for the version you use, so it stops writing outdated code\n→ Claude Code Router: sends any request to another model, like OpenRouter, DeepSeek, Gemini or Mistral\n→ Happy: puts Claude Code on your phone (iOS, Android, web) and pings you when it needs you\n→ ccusage: shows tokens and cost per day, week, month or session\n→ Serena: finds the exact function without reading entire files\n→ Vibe Kanban: one board where every agent gets its own branch\n⠀\nAll 7 are free and open source. Claude Code itself needs a Claude plan, and the Router needs a key for the model you send to.\n⠀\nAll 7 links with install commands: https://gopickstack.com/reels/upgrade"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "7 free repos that upgrade Claude Code"
+     },
+     {
+      "label": "Description",
+      "text": "7 free open source repos for Claude Code: Playwright MCP (a real browser), Context7 (current docs), Claude Code Router (other models), Happy (Claude Code on your phone), ccusage (cost reports), Serena (exact code search) and Vibe Kanban (a board for your agents). All 7 links with install commands at https://gopickstack.com/reels/upgrade"
+     },
+     {
+      "label": "Link",
+      "text": "https://gopickstack.com/reels/upgrade"
+     }
+    ]
+   },
+   "alt": "Animated showcase of 7 free GitHub repos for Claude Code over a lake at dusk. Playwright MCP fills and submits a signup form in a browser and takes a screenshot. Context7 swaps an outdated line of code for the current one. Claude Code Router sends a request to OpenRouter, DeepSeek, Gemini and Mistral. Happy shows Claude Code on a phone with a notification. ccusage shows a sample cost report per session. Serena highlights one function across three files. Vibe Kanban moves three agent cards across a board, each with its own branch.",
+   "thumb": "assets/thumbs/reel-176.jpg",
+   "duration": 39.6,
+   "style": "showcase2",
+   "dm": {
+    "keyword": "UPGRADE",
+    "text": "Here you go, all 7 repos with the install commands:\nhttps://gopickstack.com/reels/upgrade\n⠀\nStart with ccusage. It is one command and shows what last week cost you."
+   },
+   "slot": "Tue Jan 5, 1:00 PM PKT"
   }
  ],
  "labels": {
