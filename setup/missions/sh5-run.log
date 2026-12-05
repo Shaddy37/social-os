@@ -1,1 +1,26 @@
 MISSION sh5 RUN, 2026-12-05 19:31 UTC
+OK logo claude (latest) 1921
+OK logo github (latest) 822
+OK logo googlechrome (latest) 535
+OK logo openrouter (latest) 684
+OK logo deepseek (latest) 2086
+OK logo googlegemini (latest) 401
+OK logo mistralai (latest) 290
+OK logo apple (latest) 650
+OK logo android (latest) 1084
+OK logo upstash (latest) 814
+STARS microsoft/playwright-mcp 40563 3540 Apache-2.0
+STARS upstash/context7 65937 3311 MIT
+STARS musistudio/claude-code-router 38480 3254 MIT
+STARS slopus/happy 24982 2166 MIT
+STARS ccusage/ccusage 19747 960 MIT
+STARS oraios/serena 31990 2194 NOASSERTION
+STARS BloopAI/vibe-kanban 28913 3079 Apache-2.0
+avatars 8 logos 10
+VOICE OK upgrade gemini-3.8-flash-tts 1793840 bytes
+total 1760
+drwxr-xr-x 2 runner runner    4096 Dec  5 19:31 .
+drwxr-xr-x 5 runner runner    4096 Dec  5 19:31 ..
+-rw-r--r-- 1 runner runner 1793840 Dec  5 19:31 upgrade_vo.wav
+zip 1656803
+UPLOADED sh5-assets.zip
