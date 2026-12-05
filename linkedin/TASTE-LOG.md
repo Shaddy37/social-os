@@ -4,6 +4,11 @@ Every time Shadab approves or rejects a LinkedIn graphic or post, add one line h
 **Rule:** if he rejects the same thing twice, turn it into a check in `scripts/li-visual-check.mjs` and log that here too.
 Agents: read this before every LinkedIn graphic (see `linkedin/VISUALS.md`, step 0).
 
+## 2026-12-05
+- REJECTED: a transcript table (document frame) for the 8 Hugging Face courses: "make image like better visuls on how charlie make".
+- APPROVED: Charlie-style roadmap (r18): a dark road with numbered pins, 8 pastel level cards with 3 checklist rows each, START HERE marker, a finish card, a dot driving the road in the GIF ("this better"). Layout levels-roadmap, frame diagram.
+- LEARNED: the GIF opens on the finished frame (hold frames first), so the feed preview is never an empty road.
+
 ## 2026-12-02
 - REJECTED: the Dec 3 graphic reused the Dec 2 page skeleton (headline, byline, one app window, a row of cards, steps, footer). "dont keep repeating same thing again and again, see from charlie hills design and learn his latest". Check added: `frame:` must differ from the previous post. Rebuilt as an airport security scene (frame `scene`, layout `airport-security-check`).
 - LEARNED: Charlie Hills' current loop (linkedin/CHARLIE-LATEST.md). Check added: no text under 12px ("nothing tiny, it has to read on a phone").

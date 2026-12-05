@@ -73,7 +73,9 @@
     var dash = count(text, /[\u2014\u2013]/);
     if (dash) add('red', 'Em or en dash', 'Use a comma, colon or full stop', dash + ' found');
     var links = count(text, /(https?:\/\/|www\.|lnkd\.in\/)/i);
-    if (links) add('red', 'Link in the post body', 'Move it to C1, never a preview card', links + ' link(s)');
+    // Dec 4 (Shadab, from his own analytics): the full link list inline is allowed (9,323 and 5,639 impressions). Exactly one link = warning (0.49x).
+    if (links === 1) add('amber', 'Exactly one link in the body', 'Give the full list inline, or move it to C1', '1 link');
+    else if (links > 1) add('ok', 'Links inline', '', links + ' links');
     var tags = count(text, /(^|\s)#[A-Za-z][\w]*/);
     if (tags > 3) add('red', 'Too many hashtags', '0 to 3, specific (#ClaudeCode)', tags + ' hashtags');
 

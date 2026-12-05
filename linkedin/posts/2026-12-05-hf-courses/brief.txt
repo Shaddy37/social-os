@@ -1,0 +1,16 @@
+topic: 8 free Hugging Face AI courses in the order I'd take them (the new Context Course first)
+Reader: developers and AI learners who use Claude Code, Codex or OpenCode and want free AI certificates
+Pain: "every good AI course costs money and I don't know which one to take first"
+After reading: they open the Context Course this weekend and know the next 2 courses
+Proof: every unit count and certificate rule read on each course's own page on huggingface.co (Dec 4, 2026); Shadab runs Claude Code, Codex and OpenCode daily
+Idea: Hugging Face has 8 free AI courses and 6 give certificates; start with the new Context Course (taught on Claude Code, Codex and OpenCode), then MCP, then Agents.
+Layout: flow (a levels roadmap, Charlie r18)
+Framework: charlie
+layout: levels-roadmap
+frame: diagram
+pillar: Trend Commentary (TOFU)
+ask: save (no comment word)
+due: LinkedIn Sat 2026-12-05, 12 to 1 PM PKT, GIF
+links: all 8 course links inline in the body (Dec 4 decision from Shadab's analytics), Substack in C1
+visual: Charlie-style roadmap (Shadab, Dec 5: "make image like better visuals on how charlie make", then "this better"). Rejected first: a transcript table (v1).
+rebuild: cd _build && node shot.cjs gif && bash make-gif.sh (then put the 30 hold frames first so the GIF opens on the full graphic)
