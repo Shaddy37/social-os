@@ -1,0 +1,5 @@
+The prompt for check 5 (paste it into Codex, OpenCode or Claude Code):
+
+"Read AGENTS.md and README.md. List every line that does not match the code, config or package.json in this repo, with the line number."
+
+I write up what I build with AI agents every week: https://shadabdoai.substack.com

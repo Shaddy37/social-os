@@ -59649,6 +59649,74 @@
     "text": "Here you go, all 7 repos with the install commands:\nhttps://gopickstack.com/reels/upgrade\n⠀\nStart with ccusage. It is one command and shows what last week cost you."
    },
    "slot": "Tue Jan 5, 1:00 PM PKT"
+  },
+  {
+   "type": "linkedin",
+   "made": "2026-12-06",
+   "files": {
+    "main": "files/2026-12-06/li-agents-md-lie.gif",
+    "cover": "files/2026-12-06/li-agents-md-lie-still.png",
+    "pin": "files/2026-12-06/li-agents-md-lie-still.png"
+   },
+   "thumb": "assets/thumbs/li-2026-12-06-agents-md-lie.png",
+   "style": "Charlie logo roster",
+   "due": "2026-12-06",
+   "id": "li-2026-12-06-agents-md-lie",
+   "title": "LinkedIn: My AI agents followed a lie for 26 days (Lara story, confession GIF)",
+   "note": "Sun Dec 6 · LinkedIn 12 to 1 PM PKT, GIF, Lara SLAY story, no links in the body. C1 = the check-5 prompt + Substack (post it right after publishing). FB profile, Substack Note and Pinterest get the still PNG, X gets the GIF. Every date and number from the gopickstack commits. Do the 90 after posting: npm run li:90 -- done --date 2026-12-06.",
+   "status": {
+    "linkedin": "ready",
+    "facebook": "ready",
+    "substack_note": "ready",
+    "x": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (Sun Dec 6, Lara story, 12 to 1 PM PKT, GIF, no links)",
+      "text": "My AI agents followed a lie for 26 days.\n(And I'm the one who handed it to them.)\n⠀\nJul 15. First commit of GoPickStack.\nIn it: an AGENTS.md, the rulebook my agents read first.\n⠀\nCodex and OpenCode open that file before every task.\nLine 22 told them:\n\"Deploy target: Cloudflare Workers.\"\n⠀\nMy site was never on Cloudflare. It runs on Hostinger.\n⠀\nThe line traced back to Lovable's starter boilerplate.\nNobody caught it. Not me. Not one agent.\n⠀\nSo for 26 days, every agent started from a wrong fact.\nThe README even gave them the deploy command:\nnpx wrangler deploy.\nA Cloudflare command, for a site on Hostinger.\n⠀\nAug 10. I catch it. I fix both files.\n⠀\nDec 4. My AI assistant's memory still says Cloudflare.\n116 days after the fix.\n⠀\nOne line. 3 places. 116 days.\n⠀\nThe lesson:\nAgents never question the rulebook.\nThat's your job.\n⠀\n5 checks I'd run on any repo today:\n⠀\n1. Read AGENTS.md top to bottom, once a month.\n2. Delete every line a starter template wrote.\n3. Keep each fact in one file, then link to it.\n4. After a fix, search the old word across everything.\n5. Ask your agent which line in AGENTS.md is wrong.\n⠀\nWhen did you last read your own AGENTS.md?"
+     },
+     {
+      "label": "5 hook options",
+      "text": "5 HOOK OPTIONS (line 1, Lara: cost, twist, time, number, confession). Line 2 stays: (And I'm the one who handed it to them.)\n\n1) My AI agents followed a lie for 26 days.\n2) I fixed a lie in my repo. 116 days later it was still alive.\n3) For 26 days, every AI agent I ran started from a lie.\n4) One line in my repo fooled my AI agents for 26 days.\n5) Nobody caught line 22. Not me. Not one AI agent."
+     },
+     {
+      "label": "C1 (first comment, right after posting)",
+      "text": "The prompt for check 5 (paste it into Codex, OpenCode or Claude Code):\n\n\"Read AGENTS.md and README.md. List every line that does not match the code, config or package.json in this repo, with the line number.\"\n\nI write up what I build with AI agents every week: https://shadabdoai.substack.com"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "FB profile (attach the still PNG)",
+      "text": "My AI agents followed a lie for 26 days.\n(And I'm the one who handed it to them.)\n⠀\nJul 15. First commit of GoPickStack.\nIn it: an AGENTS.md, the rulebook my agents read first.\n⠀\nCodex and OpenCode open that file before every task.\nLine 22 told them:\n\"Deploy target: Cloudflare Workers.\"\n⠀\nMy site was never on Cloudflare. It runs on Hostinger.\n⠀\nThe line traced back to Lovable's starter boilerplate.\nNobody caught it. Not me. Not one agent.\n⠀\nSo for 26 days, every agent started from a wrong fact.\nThe README even gave them the deploy command:\nnpx wrangler deploy.\nA Cloudflare command, for a site on Hostinger.\n⠀\nAug 10. I catch it. I fix both files.\n⠀\nDec 4. My AI assistant's memory still says Cloudflare.\n116 days after the fix.\n⠀\nOne line. 3 places. 116 days.\n⠀\nThe lesson:\nAgents never question the rulebook.\nThat's your job.\n⠀\n5 checks I'd run on any repo today:\n⠀\n1. Read AGENTS.md top to bottom, once a month.\n2. Delete every line a starter template wrote.\n3. Keep each fact in one file, then link to it.\n4. After a fix, search the old word across everything.\n5. Ask your agent which line in AGENTS.md is wrong.\n⠀\nWhen did you last read your own AGENTS.md?"
+     }
+    ],
+    "substack_note": [
+     {
+      "label": "Substack Note (attach the still PNG)",
+      "text": "My AI agents followed a lie for 26 days.\n⠀\nLine 22 of my AGENTS.md, the rulebook Codex and OpenCode read before every task, said my site deploys to Cloudflare Workers. It runs on Hostinger.\n⠀\nI fixed it on Aug 10. On Dec 4 the same wrong host was still sitting in my AI assistant's memory. 116 days after the fix.\n⠀\nAgents never question the rulebook. That's your job. When did you last read yours?"
+     }
+    ],
+    "x": [
+     {
+      "label": "Post (attach the GIF)",
+      "text": "My AI agents followed a lie for 26 days.\n\nLine 22 of my AGENTS.md said Cloudflare Workers. My site runs on Hostinger.\n\nFixed it Aug 10. 116 days later it was still in my AI assistant's memory.\n\nAgents never question the rulebook. You have to."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "My AGENTS.md Mistake: 5 Checks for Your AI Coding Agent Rules File"
+     },
+     {
+      "label": "Pin description",
+      "text": "One stale line in AGENTS.md told my AI coding agents (Codex, OpenCode) the wrong deploy host for 26 days. 5 checks to keep your agent rules file honest."
+     }
+    ]
+   },
+   "alt": "A personal story graphic on a warm white background. A red tag reads MY MISTAKE, GOPICKSTACK. Title: The line my AI agents trusted for 26 days. A taped printout of AGENTS.md shows lines 19 to 23; line 22, Deploy target: Cloudflare Workers, is circled in red marker with the note WRONG. NEVER WAS. My site runs on Hostinger. Muhammad Shadab Shams appears large on the right with a speech bubble: My agents read this before every single task. Below, a calendar from Jul 15 to Aug 10 has 26 days crossed out in red and Aug 10 circled green as fixed. A yellow sticky note says: Dec 4. Found it again. In my AI assistant's memory. 116 days after the fix. Footer: free weekly AI build guide at shadabdoai.substack.com."
   }
  ],
  "labels": {

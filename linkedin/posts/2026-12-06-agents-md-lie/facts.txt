@@ -1,0 +1,5 @@
+# number | what it is | source
+26 | days AGENTS.md said "Deploy target: Cloudflare Workers": Initial commit Jul 15, 2026 to the fix commit on Aug 10, 2026 | https://github.com/Shaddy37/gopickstack/commit/64fb1c60200be4a23c0f327117cc83a6cf6b2288
+116 | days from the Aug 10 fix to Dec 4, 2026, when the same wrong host was corrected in Brain's memory | fix commit above + Brain memory update, Dec 4, 2026
+22 | the AGENTS.md line number of "- **Deploy target**: Cloudflare Workers (edge runtime, entry point in src/server.ts)" | fix commit diff, hunk @@ -19,7 (4th line)
+15 | Jul 15, 2026, GoPickStack Initial commit cd18733 | https://github.com/Shaddy37/gopickstack/commit/cd18733a621d8c2e3a12359a89f8f9e429b6a99d

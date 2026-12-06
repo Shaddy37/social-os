@@ -1,0 +1,40 @@
+My AI agents followed a lie for 26 days.
+(And I'm the one who handed it to them.)
+⠀
+Jul 15. First commit of GoPickStack.
+In it: an AGENTS.md, the rulebook my agents read first.
+⠀
+Codex and OpenCode open that file before every task.
+Line 22 told them:
+"Deploy target: Cloudflare Workers."
+⠀
+My site was never on Cloudflare. It runs on Hostinger.
+⠀
+The line traced back to Lovable's starter boilerplate.
+Nobody caught it. Not me. Not one agent.
+⠀
+So for 26 days, every agent started from a wrong fact.
+The README even gave them the deploy command:
+npx wrangler deploy.
+A Cloudflare command, for a site on Hostinger.
+⠀
+Aug 10. I catch it. I fix both files.
+⠀
+Dec 4. My AI assistant's memory still says Cloudflare.
+116 days after the fix.
+⠀
+One line. 3 places. 116 days.
+⠀
+The lesson:
+Agents never question the rulebook.
+That's your job.
+⠀
+5 checks I'd run on any repo today:
+⠀
+1. Read AGENTS.md top to bottom, once a month.
+2. Delete every line a starter template wrote.
+3. Keep each fact in one file, then link to it.
+4. After a fix, search the old word across everything.
+5. Ask your agent which line in AGENTS.md is wrong.
+⠀
+When did you last read your own AGENTS.md?

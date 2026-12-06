@@ -4,6 +4,12 @@ Every time Shadab approves or rejects a LinkedIn graphic or post, add one line h
 **Rule:** if he rejects the same thing twice, turn it into a check in `scripts/li-visual-check.mjs` and log that here too.
 Agents: read this before every LinkedIn graphic (see `linkedin/VISUALS.md`, step 0).
 
+## 2026-12-06
+- REJECTED: an editor-window visual (search panel, diff, status bar) for a personal story: "This is a personal story... The visuals is telling nothing."
+- REJECTED: a flat caption: "the hook should get tension. The hook should be very very great."
+- APPROVED: a personal confession scene for a Lara story: MY MISTAKE tag, a taped AGENTS.md printout with line 22 circled in red marker, Shadab sticker BIG with a speech bubble, a calendar with 26 days crossed out, a sticky note twist (116 days later). Layout confession-desk, frame document. Caption: dated present-tense beats (Jul 15, Aug 10, Dec 4), each worse than the last.
+- BAR: references/top-creators-dec6 (Hamza Khalid, Charlie Hills, Muhammad Ayan): one real object that carries the content, one-line title, content complete from frame 1, real details.
+
 ## 2026-12-05
 - REJECTED: a transcript table (document frame) for the 8 Hugging Face courses: "make image like better visuls on how charlie make".
 - APPROVED: Charlie-style roadmap (r18): a dark road with numbered pins, 8 pastel level cards with 3 checklist rows each, START HERE marker, a finish card, a dot driving the road in the GIF ("this better"). Layout levels-roadmap, frame diagram.

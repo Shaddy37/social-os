@@ -1,0 +1,16 @@
+topic: my AGENTS.md told my AI agents GoPickStack deploys to Cloudflare Workers for 26 days (it runs on Hostinger); the same wrong host was still in my AI assistant's memory 116 days after the fix
+Reader: developers who run Codex, OpenCode or Claude Code on their own repos
+Pain: "my agent keeps doing things that don't match my setup and I don't know why"
+After reading: they open their own AGENTS.md today and search it for one stale fact
+Proof: Shaddy37/gopickstack commits: Initial commit cd18733 (Jul 15, 2026); fix 64fb1c6 (Aug 10, 2026) "docs: correct deploy target to Hostinger, remove stale Cloudflare instructions", which names @lovable.dev/vite-tanstack-config boilerplate as the source; Brain memory corrected Dec 4, 2026
+Idea: One stale line from starter boilerplate told my AI agents the wrong host for 26 days, and a copy survived 116 days after the fix; agents never question the rulebook, so read it and search every copy.
+Layout: other (a personal confession scene: taped printout with the line circled, Shadab's sticker big, a calendar with 26 days crossed out, a sticky note twist)
+Framework: lara
+layout: confession-desk
+frame: document
+pillar: Honest Takes (MOFU)
+ask: one real question (Lara Y)
+due: LinkedIn Sun 2026-12-06, 12 to 1 PM PKT, GIF
+links: none in the body; C1 = the prompt for check 5 + Substack
+visual: Shadab, Dec 6: "This is a personal story. So I want it to look like a personal story... Use my image". Rejected first: an editor-window version (search panel, diff, status bar).
+rebuild: cd _build && node shot.cjs && node gif.cjs && ffmpeg palette GIF at 12 fps (18 finished frames first, 52 build frames, 24 hold)

@@ -1,0 +1,15 @@
+{
+ "passed_at": "2026-12-06T05:50:02.731Z",
+ "files": {
+  "agents-md-lie.gif": "f1c471f73f182a079293ddc34db6c39aa58e70b4dffac42ea5a3bae0e0ed6843",
+  "agents-md-lie.png": "ead6f0e102a3c14c90a15355c2ee32b4fa4ba8856b9d736abf8823e606ea5123",
+  "alt_text.txt": "e64ccc4ecc963cf9ca85c6390ef21fa7bef8fdbb1b198f750c19a7d4f099a938",
+  "brief.txt": "c9341be7777fef3fdeb2cca2bc155e91ae212e20503f6b06902d259b951b204e",
+  "c1.txt": "cc440314c2cc8c67183038680b4d51bbfaabc63541f4ffc7a967b46f8eae295e",
+  "facts.txt": "e95d78dea2fbb91ddd978f05cbb50b413ebb6ce59237bdb5e04a5cdcef697fa4",
+  "hooks.txt": "ecb9c37969331b1d4f58f1641ca7fdbdaeb289d363a0ce00fcd7df84fe925d36",
+  "idea.md": "ff992cd9737ad6e7f1f98e19224c7d1f7db956d5c3bdd52cc2c00111119c8037",
+  "linkedin.txt": "20a49ed4b2e4fb3ebecec421547ec065290b4c3cff10e5d433d168234328f0a5",
+  "review.md": "6ec07654e644c3bc9f4255b08511f9c34e9674679442a0a3e0b7b6722093e74b"
+ }
+}
