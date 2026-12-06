@@ -1,1 +1,56 @@
 MISSION rl16 RUN, 2026-12-06 17:20 UTC
+avatars 38, failed 0
+STARS promptfoo/promptfoo promptfoo/promptfoo 28063 active MIT
+STARS comet-ml/opik comet-ml/opik 23574 active Apache-2.0
+STARS confident-ai/deepeval confident-ai/deepeval 19920 active Apache-2.0
+STARS openai/evals openai/evals 19843 active NOASSERTION
+STARS EleutherAI/lm-evaluation-harness EleutherAI/lm-evaluation-harness 14602 active MIT
+STARS UKGovernmentBEIS/inspect_ai UKGovernmentBEIS/inspect_ai 3437 active MIT
+STARS milvus-io/milvus milvus-io/milvus 46817 active Apache-2.0
+STARS qdrant/qdrant qdrant/qdrant 35909 active Apache-2.0
+STARS chroma-core/chroma chroma-core/chroma 29836 active Apache-2.0
+STARS weaviate/weaviate weaviate/weaviate 16984 active NOASSERTION
+STARS vespa-engine/vespa vespa-engine/vespa 7210 active Apache-2.0
+STARS facebookresearch/faiss facebookresearch/faiss 42051 active MIT
+STARS pgvector/pgvector pgvector/pgvector 23945 active NOASSERTION
+STARS lancedb/lancedb lancedb/lancedb 12048 active Apache-2.0
+STARS unslothai/unsloth unslothai/unsloth 81543 active Apache-2.0
+STARS modelscope/ms-swift modelscope/ms-swift 16247 active Apache-2.0
+STARS axolotl-ai-cloud/axolotl axolotl-ai-cloud/axolotl 12778 active Apache-2.0
+STARS ml-explore/mlx-lm ml-explore/mlx-lm 7864 active MIT
+STARS huggingface/peft huggingface/peft 21952 active Apache-2.0
+STARS huggingface/trl huggingface/trl 19910 active Apache-2.0
+STARS OpenRLHF/OpenRLHF OpenRLHF/OpenRLHF 10203 active Apache-2.0
+STARS gohugoio/hugo gohugoio/hugo 90654 active Apache-2.0
+STARS withastro/astro withastro/astro 64559 active NOASSERTION
+STARS jekyll/jekyll jekyll/jekyll 51816 active MIT
+STARS hexojs/hexo hexojs/hexo 41787 active MIT
+STARS getzola/zola getzola/zola 17647 active EUPL-1.2
+STARS TryGhost/Ghost TryGhost/Ghost 55987 active MIT
+STARS gatsbyjs/gatsby gatsbyjs/gatsby 55914 active MIT
+STARS vuejs/vitepress vuejs/vitepress 18551 active MIT
+STARS shuding/nextra shuding/nextra 13956 active MIT
+STARS formbricks/formbricks formbricks/formbricks 13343 active NOASSERTION
+STARS baptisteArno/typebot.io baptisteArno/typebot.io 10697 active NOASSERTION
+STARS heyform/heyform heyform/heyform 9099 active AGPL-3.0
+STARS LimeSurvey/LimeSurvey LimeSurvey/LimeSurvey 3812 active NOASSERTION
+STARS formio/formio formio/formio 2326 active OSL-3.0
+STARS react-hook-form/react-hook-form react-hook-form/react-hook-form 44935 active MIT
+STARS rjsf-team/react-jsonschema-form rjsf-team/react-jsonschema-form 15952 active Apache-2.0
+STARS TanStack/form TanStack/form 6779 active MIT
+STARS surveyjs/survey-library surveyjs/survey-library 4946 active MIT
+VOICE OK evals gemini-3.8-flash-lite-tts 880400 bytes
+VOICE OK vectordb gemini-3.8-flash-lite-tts 1056560 bytes
+VOICE OK finetune gemini-3.8-flash-lite-tts 1122320 bytes
+VOICE OK blog gemini-3.8-flash-lite-tts 946160 bytes
+VOICE OK forms gemini-3.8-flash-lite-tts 1117040 bytes
+total 5016
+drwxr-xr-x 2 runner runner    4096 Dec  6 17:22 .
+drwxr-xr-x 4 runner runner    4096 Dec  6 17:20 ..
+-rw-r--r-- 1 runner runner  946160 Dec  6 17:21 blog_vo.wav
+-rw-r--r-- 1 runner runner  880400 Dec  6 17:20 evals_vo.wav
+-rw-r--r-- 1 runner runner 1122320 Dec  6 17:21 finetune_vo.wav
+-rw-r--r-- 1 runner runner 1117040 Dec  6 17:22 forms_vo.wav
+-rw-r--r-- 1 runner runner 1056560 Dec  6 17:21 vectordb_vo.wav
+zip 4563464
+UPLOADED rl16-assets.zip
