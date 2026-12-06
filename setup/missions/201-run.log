@@ -1,0 +1,93 @@
+MISSION 201 RUN (li201), 2026-12-06 19:23 UTC
+unzipped 8033318 bytes
+taste log updated
+OK linkedin/posts/2026-12-07-linkedin-wrapped/linkedin.txt 2028 bytes
+OK linkedin/posts/2026-12-07-linkedin-wrapped/hooks.txt 409 bytes
+OK linkedin/posts/2026-12-07-linkedin-wrapped/wrapped-drop.gif 2237194 bytes
+OK linkedin/posts/2026-12-07-linkedin-wrapped/wrapped-drop.png 1176731 bytes
+OK linkedin/posts/2026-12-07-linkedin-wrapped/_build/v1.html 4632 bytes
+OK linkedin/posts/2026-12-07-linkedin-wrapped/review.md 2041 bytes
+OK setup/missions/196/copy196.json 10863 bytes
+OK dashboard/files/2026-12-07/li-linkedin-wrapped.gif 2237194 bytes
+OK dashboard/assets/thumbs/li-2026-12-07-linkedin-wrapped.png 187153 bytes
+Make your own LinkedIn Wrapped in Claude Code.
+Paste one prompt. Get a GIF and MP4 from your export.
+li-visual-check linkedin/posts/2026-12-07-linkedin-wrapped | html 1 | red 0
+OK  page background #fff
+OK  layout "prompt-card-phone" is new vs the last 7 posts
+OK  frame "app-ui" differs from the previous post (document)
+li-caption-check linkedin/posts/2026-12-07-linkedin-wrapped/linkedin.txt: 1966 chars | red 0 | amber 3
+AMBER hook line 2 should end on a colon
+AMBER exactly one link (0.49x): give the full link list inline, or none
+AMBER 9 line(s) over 60 chars
+(caption check above is advisory for the Drop format)
+
+GATE linkedin/posts/2026-12-07-linkedin-wrapped
+
+files
+  PASS  c1.txt
+  PASS  visual: wrapped-drop.gif
+
+picture check (empty bands, blank first frame, size, edges)
+  PASS  wrapped-drop.gif: picture check (1080x1350, 0 warnings)
+  PASS  wrapped-drop.png: picture check (2160x2700, 0 warnings)
+
+reader brief (brief.txt)
+  PASS  reader brief filled
+  PASS  layout: screenshot
+
+idea check (idea.md)
+  PASS  idea check: GREENLIGHT (9/10)
+
+hook (rule 3)
+  PASS  line 1: 8 words, 46 chars
+  WARN  line 1: no number (41% of your winners have one)
+  PASS  lines 1 + 2 above the fold
+
+framework + daily 90 (linkedin/FRAMEWORKS.md)
+  PASS  framework: drop
+  WARN  no (bracket) or CAPS voice mark in lines 1 to 3
+  PASS  90-minute lock: 90 minutes logged for 2026-12-06
+
+hook menu (hooks.txt)
+  PASS  5 hook options, all inside rule 3
+
+body (rules 4, 7, 8, 9)
+  PASS  1966 characters
+  PASS  one Substack link in the body (Drop format, linkedin/PROMPT-DROP.md)
+  PASS  no closing question
+
+slop scan (rule 16)
+  WARN  slop: Exactly one link in the body [1 link]
+  WARN  slop: Lecturing tone [6 I/my vs 15 you/your]
+  PASS  slop scan: 0 red, 2 amber
+  PASS  brand words, claims and dashes clean in post, C1, C2
+
+numbers need a source (facts.txt)
+  PASS  5 numbers, all sourced
+
+copy fidelity (C1 matches the post)
+
+review vs past winners (review.md)
+  PASS  review done: 0 open defects, matches this version of the post
+
+voice (brand/voiceprint.json)
+  WARN  voice: line 1 is 46 chars, your winners run 56 to 98
+
+links are alive (C1, C2)
+  WARN  https://shadabdoai.substack.com/p/linkedin-wrapped-claude-code answered 403 (site blocks checkers, open it once by hand)
+  PASS  1 links alive
+
+20 passed, 0 failed
+READY. Stamped .gate.json. Any edit from here voids it: run the gate again, then npm run dashboard:add.
+TEMPLATE li-2026-12-06-agents-md-lie
+UPDATED li-2026-12-07-linkedin-wrapped
+FINAL li-2026-12-07-linkedin-wrapped | tabs linkedin,facebook,substack_note,x,pinterest | blocks linkedin:3 facebook:1 substack_note:2 x:1 pinterest:1
+FILE files/2026-12-07/li-linkedin-wrapped.gif ok
+FILE files/2026-12-07/li-linkedin-wrapped-still.png ok
+FILE assets/thumbs/li-2026-12-07-linkedin-wrapped.png ok
+DUE 2026-12-07 19 | facebook:fbg-2026-12-07-fact-curl-twenty-billion, facebook:fbg-2026-12-07-take-open-source-weekends, facebook:fbg-2026-12-04-meme-duplicate-component, facebook:fbg-2026-12-04-meme-no-emojis, facebook:fbg-2026-12-06-meme-read-the-source, facebook:fbg-2026-12-27-meme-party-deploy-polaroid, facebook:fbg-2027-01-10-meme-drake-commit, single:ig-2026-12-07-px-weekday-weekend-sleep, single:ig-2026-12-07-px-sunday-reset, single:ig-2026-12-07-px-rf-me-at-10-18-26, x:x-2026-12-07-xv-ai-coding-levels, carousel:ig-2026-12-07-mp4-free-ai-image-tools, carousel:ig-2026-12-07-sc-claude-code-subway-map, threads:2026-12-07-threads-oss-linger, threads:2026-12-07-threads-oss-sophon-realtime, threads:2026-12-07-threads-meme-same-thing-better-name, facebook:fbg-2026-12-07-meme-ai-launch-week-poster, facebook:fbg-2026-12-07-meme-one-last-prompt-2am, linkedin:li-2026-12-07-linkedin-wrapped
+board.json valid
+LINKCHECK server up true | pieces 1273 | local links 3723 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1271,"bad":0},"main":{"ok":1164,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"note_image":{"ok":1,"bad":0},"slide":{"ok":670,"bad":0},"pin":{"ok":10,"bad":0},"slides":{"ok":110,"bad":0},"cover":{"ok":41,"bad":0},"still":{"ok":5,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":30,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":1,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":1,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"start_here":{"ok":30,"bad":0},"diagram":{"ok":29,"bad":0},"texts":{"ok":149,"bad":0}}
+COMMITTED
