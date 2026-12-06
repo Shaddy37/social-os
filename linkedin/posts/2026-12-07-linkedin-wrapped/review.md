@@ -9,5 +9,6 @@ post-sha: e3dff2c4584622a68a6b4cc30c0b7742f1205f0af4a8d384c600651a0bfb3896
 - [x] privacy angle: the free Wrapped sites want your data; this runs on your computer -> done
 - [x] one ask: repost -> done
 - [x] no PK/desi signal: the audience slide shows job title and industry, not the top city -> done
+- [x] visual v2 (Shadab, Dec 6 night: "the image does not get tension"): LinkedIn x Claude Code logo lockup, tension headline, a big LinkedIn-feed phone playing the real slides, the real summary card, no AI-looking stage tiles -> done
 ## Accepted trade-offs
 - line 1 has no number: the Wrapped tension carries it, and the numbers land in the tested line

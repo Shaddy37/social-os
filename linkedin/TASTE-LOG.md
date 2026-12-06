@@ -6,6 +6,8 @@ Agents: read this before every LinkedIn graphic (see `linkedin/VISUALS.md`, step
 
 ## 2026-12-06 (evening)
 - LEARNED, Drop format (Dec 6 evening): a Drop = a WORKING thing lots of people want right now (Hamza Khalid Zelva prompt drop, r30), tested before posting, free on Substack. NOT about Shadab's own projects. Weekly: 3 to 4 Drops, 2 Charlie, 1 Lara (Lara can be anyone's real story).
+- REJECTED: Drop card v1 (prompt card + small phone + 6 numbered stage tiles): "The image does not get tension... the phone mock-up is very subtle... steps one, two, three, four are very AI generated".
+- Drop card v2: brand logo lockup (LinkedIn x Claude Code) first, a tension headline (the hook itself), a BIG tilted phone showing the result inside the real app (a LinkedIn post), the real output card, bold Wrapped shapes behind. No numbered stage tiles.
 - FIRST DROP: LinkedIn Wrapped 2026 in Claude Code (prompt card + phone cycling the real Wrapped slides from Shadab's export). Layout prompt-card-phone, frame app-ui.
 
 ## 2026-12-06
