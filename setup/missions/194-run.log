@@ -1,0 +1,102 @@
+MISSION 194 RUN (li194), 2026-12-06 05:49 UTC
+pillow 13.0.0
+unzipped 11995311 bytes
+taste log updated
+VISUALS.md pointer added
+OK dashboard/files/2026-12-06/li-agents-md-lie.gif 396101 bytes
+OK dashboard/files/2026-12-06/li-agents-md-lie-still.png 1035242 bytes
+OK dashboard/assets/thumbs/li-2026-12-06-agents-md-lie.png 147229 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/linkedin.txt 1192 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/c1.txt 293 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/hooks.txt 399 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/brief.txt 1655 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/facts.txt 712 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/idea.md 677 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/review.md 989 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/agents-md-lie.gif 396101 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/agents-md-lie.png 1035242 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/_build/v1.html 3641 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/_build/face.png 762851 bytes
+OK setup/missions/193/apply193.cjs 3072 bytes
+OK setup/missions/193/copy193.json 5395 bytes
+OK references/top-creators-dec6/README.md 2018 bytes
+OK references/top-creators-dec6/r27-hamza-khalid-32-skills.gif 488336 bytes
+OK references/top-creators-dec6/r28-charlie-hills-27-ai-skills.gif 1539766 bytes
+OK references/top-creators-dec6/r29-muhammad-ayan-25-repos.gif 6419660 bytes
+UNLOCKED  90 minutes logged for 2026-12-05
+li-visual-check linkedin/posts/2026-12-06-agents-md-lie | html 1 | red 0
+OK  page background #fff
+OK  layout "confession-desk" is new vs the last 7 posts
+OK  frame "document" differs from the previous post (diagram)
+li-caption-check linkedin/posts/2026-12-06-agents-md-lie/linkedin.txt: 1155 chars | red 0 | amber 1
+AMBER hook line 2 should end on a colon
+
+GATE linkedin/posts/2026-12-06-agents-md-lie
+
+files
+  PASS  c1.txt
+  PASS  visual: agents-md-lie.gif
+
+picture check (empty bands, blank first frame, size, edges)
+  WARN  agents-md-lie.gif: frame 48/94: empty band 161px tall at y=1125 (limit 150) (accepted trade-off in review.md)
+  PASS  agents-md-lie.png: picture check (2160x2700, 0 warnings)
+
+reader brief (brief.txt)
+  PASS  reader brief filled
+  PASS  layout: other
+
+idea check (idea.md)
+  PASS  idea check: GREENLIGHT (9/10)
+
+hook (rule 3)
+  PASS  line 1: 9 words, 40 chars
+  PASS  lines 1 + 2 above the fold
+  WARN  no tool named in the first 3 lines (rule 3)
+
+framework + daily 90 (linkedin/FRAMEWORKS.md)
+  PASS  framework: lara
+  WARN  no (bracket) or CAPS voice mark in lines 1 to 3
+  PASS  90-minute lock: 90 minutes logged for 2026-12-05
+
+hook menu (hooks.txt)
+  PASS  5 hook options, all inside rule 3
+
+body (rules 4, 7, 8, 9)
+  WARN  1155 characters (rule 4: 1,300 to 2,000 when the material is there)
+  PASS  no links in the body
+  PASS  one question: When did you last read your own AGENTS.md?
+
+slop scan (rule 16)
+  WARN  slop: Short for a build story [1155 chars]
+  PASS  slop scan: 0 red, 1 amber
+  PASS  brand words, claims and dashes clean in post, C1, C2
+
+numbers need a source (facts.txt)
+  PASS  6 numbers, all sourced
+
+copy fidelity (C1 matches the post)
+
+review vs past winners (review.md)
+  PASS  review done: 0 open defects, matches this version of the post
+
+voice (brand/voiceprint.json)
+  WARN  voice: line 1 is 40 chars, your winners run 56 to 98
+  WARN  voice: median 8 words a line, your winners run 9 to 14
+
+links are alive (C1, C2)
+  WARN  https://shadabdoai.substack.com answered 403 (site blocks checkers, open it once by hand)
+  PASS  1 links alive
+
+18 passed, 0 failed
+READY. Stamped .gate.json. Any edit from here voids it: run the gate again, then npm run dashboard:add.
+TEMPLATE li-2026-12-05-hf-courses
+ADDED li-2026-12-06-agents-md-lie
+FINAL li-2026-12-06-agents-md-lie | tabs linkedin,facebook,substack_note,x,pinterest | blocks linkedin:3 facebook:1 substack_note:1 x:1 pinterest:2
+FILE files/2026-12-06/li-agents-md-lie.gif ok
+FILE files/2026-12-06/li-agents-md-lie-still.png ok
+FILE assets/thumbs/li-2026-12-06-agents-md-lie.png ok
+DUE 2026-12-06 23 | facebook:fbg-2026-12-08-meme-long-prompt, facebook:fbg-2026-12-01-meme-starred-museum, facebook:fbg-2026-12-06-fact-typescript-number-one, facebook:fbg-2026-12-06-take-vibe-prototype-production, facebook:fbg-2026-12-25-meme-christmas-agent, facebook:fbg-2026-12-31-meme-dont-change-anything, facebook:fbg-2027-01-04-meme-whiteboard-simple-agent, reel:reel-84, reel:reel-85, single:ig-2026-12-06-px-underrated-flex, single:ig-2026-12-06-px-signs-youre-builder, single:ig-2026-12-06-px-rf-make-me-millionaire, substack:substack-2026-12-06-zero-slop-writing-system, x:x-2026-12-06-xv-one-idea-8-platforms, carousel:ig-2026-12-06-mp4-second-brain-apps, carousel:ig-2026-12-06-sc-prompt-injection-bestiary, threads:2026-12-06-threads-oss-mobile-agent-testers, threads:2026-12-06-threads-oss-safe-anything, threads:2026-12-06-threads-meme-extended-thinking-extended-, facebook:fbg-2026-12-06-meme-claude-court-absolutely-right, facebook:fbg-2026-12-06-meme-mom-ai-engineer-fix-it, reel:reel-176, linkedin:li-2026-12-06-agents-md-lie
+board.json valid
+LINKCHECK server up true | pieces 1267 | local links 3709 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1265,"bad":0},"main":{"ok":1158,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"note_image":{"ok":1,"bad":0},"slide":{"ok":670,"bad":0},"pin":{"ok":9,"bad":0},"slides":{"ok":110,"bad":0},"cover":{"ok":40,"bad":0},"still":{"ok":5,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":30,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":1,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":1,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":149,"bad":0},"start_here":{"ok":30,"bad":0},"diagram":{"ok":29,"bad":0}}
+COMMITTED
