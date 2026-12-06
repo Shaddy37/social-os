@@ -321,3 +321,4 @@ Limit jokes land (the costume meme), but the Claude limit card itself is used up
 | 2026-12-06 | fbg-meme-mom-ai-engineer-fix-it | My mom: my son is an AI engineer | My mom tells the whole family I build AI. I type "bro please fix it" at 3 AM. Who else is the family AI engineer? 😂 |
 | 2026-12-07 | fbg-meme-one-last-prompt-2am | Me at 2 AM: one last prompt | "One last prompt" is the biggest lie in vibe coding. What time did you finally sleep last night? |
 | 2026-12-08 | fbg-meme-claude-button-color-repaint | Me: change the button color. Nothing else. | I asked for one color change. I got a new codebase, a refactor, and 14 new files. The button is still the same color. |
+| 2026-12-10 | fbg-meme-claude-readme-typo-summary-md | Claude turns one typo fix into 5 .md files | Asked Claude Code to fix one typo. Got SUMMARY.md, CHANGES.md, NOTES.md and FINAL_SUMMARY_v2.md. How many .md files did yours make today? |
