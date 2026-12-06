@@ -1,0 +1,120 @@
+[
+ {
+  "t0": 0.14,
+  "t1": 2.62,
+  "text": "Five free repos that make short videos for you.",
+  "anc": []
+ },
+ {
+  "t0": 2.98,
+  "t1": 5.96,
+  "text": "Number one turns a single topic into a finished video.",
+  "anc": []
+ },
+ {
+  "t0": 6.32,
+  "t1": 12.44,
+  "text": "Number five, Short Video Maker, lets Claude make videos over M_C_P, with voice, captions and footage.",
+  "anc": [
+   [
+    5,
+    8.2
+   ],
+   [
+    11,
+    10.61
+   ],
+   [
+    13,
+    11.34
+   ]
+  ]
+ },
+ {
+  "t0": 12.8,
+  "t1": 17.3,
+  "text": "Four, Open Shorts, cuts a long video into vertical clips, and scores each one.",
+  "anc": [
+   [
+    1,
+    13.51
+   ],
+   [
+    3,
+    14.41
+   ],
+   [
+    10,
+    16.51
+   ]
+  ]
+ },
+ {
+  "t0": 18.2,
+  "t1": 21.66,
+  "text": "Three, Reddit Video Maker Bot, turns a Reddit thread into a video.",
+  "anc": [
+   [
+    1,
+    18.73
+   ],
+   [
+    5,
+    20.1
+   ]
+  ]
+ },
+ {
+  "t0": 23.2,
+  "t1": 27.01,
+  "text": "Two, Video Lingo, translates the subtitles, and dubs the voice.",
+  "anc": [
+   [
+    1,
+    23.77
+   ],
+   [
+    3,
+    24.79
+   ],
+   [
+    6,
+    26.2
+   ]
+  ]
+ },
+ {
+  "t0": 28.4,
+  "t1": 35.56,
+  "text": "And number one, Money Printer Turbo, writes the script, finds the footage, and adds subtitles and music.",
+  "anc": [
+   [
+    3,
+    29.4
+   ],
+   [
+    6,
+    31.25
+   ],
+   [
+    9,
+    32.34
+   ],
+   [
+    12,
+    33.48
+   ]
+  ]
+ },
+ {
+  "t0": 35.92,
+  "t1": 39.53,
+  "text": "Comment Shorts, and I'll send you all five with the setup steps.",
+  "anc": [
+   [
+    2,
+    37.06
+   ]
+  ]
+ }
+]

@@ -35,3 +35,9 @@ chess board · train ticket stubs · recipe card stack · map pins road trip · 
 ## Story reels: Showcase, second cut (added Dec 6)
 
 - `studio/story-reels/SHOWCASE2.md`: same look as Showcase (photo backdrop, glass cards, gradient keywords, one mini demo per tool) with a new lake backdrop and seven new demos. Engine `studio/story-reels/showcase2.py`, assets in `studio/story-reels/showcase2-assets/`. First used on reel 176 (UPGRADE).
+
+## Story reels: Showcase countdown + Agent map, spec driven (added Dec 6)
+
+- `studio/story-reels/SHOWCASE3.md`: the Showcase look as a countdown by GitHub stars, with number 1 locked on a rank rail until the end. Spec driven: world `studio/list-reels/worlds/showcase3.py`, one spec per reel in `studio/list-reels/specs/sc_<name>.py`. First used on reels 177 (PLAN), 179 (SKILLS), 181 (SHORTS).
+- `studio/story-reels/AGENTS7.md`: the Agent map look with a progress bar on top and a six-checks payoff. Spec driven: world `studio/list-reels/worlds/agents7.py`, specs `studio/list-reels/specs/mp_<name>.py`. First used on reels 178 (MERGE), 180 (AUDIT).
+- Shared: `studio/list-reels/engine/demokit.py` (27 ready demo scenes) and `studio/list-reels/engine/align.py` (auto-sync from a one-take voice). Assets in `studio/story-reels/b6-assets/`.

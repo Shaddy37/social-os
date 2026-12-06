@@ -1,0 +1,98 @@
+[
+ {
+  "t0": 0.14,
+  "t1": 3.95,
+  "text": "Six free skill packs that teach Claude Code a whole new job.",
+  "anc": []
+ },
+ {
+  "t0": 4.31,
+  "t1": 6.68,
+  "text": "Number one has over two hundred thousand stars.",
+  "anc": []
+ },
+ {
+  "t0": 7.04,
+  "t1": 10.14,
+  "text": "Number six, Trail of Bits, turns it into a security auditor.",
+  "anc": [
+   [
+    2,
+    7.67
+   ],
+   [
+    5,
+    8.39
+   ]
+  ]
+ },
+ {
+  "t0": 11.84,
+  "t1": 15.22,
+  "text": "Five, the Remotion skills, make a promo video from one prompt.",
+  "anc": []
+ },
+ {
+  "t0": 16.84,
+  "t1": 20.01,
+  "text": "Four, Hugging Face skills, build datasets and train models.",
+  "anc": [
+   [
+    1,
+    17.31
+   ],
+   [
+    4,
+    18.48
+   ]
+  ]
+ },
+ {
+  "t0": 21.64,
+  "t1": 24.79,
+  "text": "Three, Vercel's agent skills, bring React best practices.",
+  "anc": [
+   [
+    4,
+    23.37
+   ]
+  ]
+ },
+ {
+  "t0": 26.44,
+  "t1": 32.6,
+  "text": "Two, U_I U_X Pro Max, carries eighty U_I styles, and a hundred ninety four color palettes.",
+  "anc": [
+   [
+    1,
+    27.05
+   ]
+  ]
+ },
+ {
+  "t0": 32.96,
+  "t1": 37.38,
+  "text": "And number one, Anthropic's own skills, pull the form fields out of any P_D_F.",
+  "anc": [
+   [
+    3,
+    33.77
+   ],
+   [
+    6,
+    35.29
+   ]
+  ]
+ },
+ {
+  "t0": 38.56,
+  "t1": 41.22,
+  "text": "Comment Skills, and I'll send you all six install commands.",
+  "anc": [
+   [
+    2,
+    39.38
+   ]
+  ]
+ }
+]

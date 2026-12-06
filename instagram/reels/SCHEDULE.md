@@ -97,3 +97,10 @@ PLUGINS (reel-99) and STARS (reel-101) are already posted, so they have no slot.
 
 ## Jan 5 (added Dec 6)
 - Tue Jan 5, 1:00 PM PKT: reel-176 UPGRADE (7 free repos that give Claude Code the powers it's missing)
+
+## Jan 5 to Jan 7 (added Dec 6)
+- Tue Jan 5, 8:00 PM PKT: reel-177 PLAN (6 free repos that make Claude Code plan first)
+- Wed Jan 6, 1:00 PM PKT: reel-178 MERGE (Build 6 agents that check every pull request before you open it)
+- Wed Jan 6, 8:00 PM PKT: reel-179 SKILLS (6 free skill packs that teach Claude Code a new job)
+- Thu Jan 7, 1:00 PM PKT: reel-180 AUDIT (Build 6 agents that audit any website from one command)
+- Thu Jan 7, 8:00 PM PKT: reel-181 SHORTS (5 free repos that make short videos for you)

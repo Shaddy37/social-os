@@ -759,3 +759,10 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 
 ## Reels Dec 6 (showcase story reel, second cut)
 - reel-176 UPGRADE: 7 free repos that give Claude Code the powers it's missing (style showcase2)
+
+## Reels Dec 6 (showcase countdown + agent map, spec driven)
+- reel-177 PLAN: 6 free repos that make Claude Code plan first (style showcase3)
+- reel-178 MERGE: Build 6 agents that check every pull request before you open it (style agents7)
+- reel-179 SKILLS: 6 free skill packs that teach Claude Code a new job (style showcase3)
+- reel-180 AUDIT: Build 6 agents that audit any website from one command (style agents7)
+- reel-181 SHORTS: 5 free repos that make short videos for you (style showcase3)

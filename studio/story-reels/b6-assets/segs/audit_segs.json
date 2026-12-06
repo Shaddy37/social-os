@@ -1,0 +1,86 @@
+[
+ {
+  "t0": 0.14,
+  "t1": 6.05,
+  "text": "Build these six agents once, in Claude Code, and any website gets a full audit report, from one command.",
+  "anc": [
+   [
+    8,
+    2.72
+   ],
+   [
+    16,
+    5.27
+   ]
+  ]
+ },
+ {
+  "t0": 6.41,
+  "t1": 9.09,
+  "text": "First, the Crawler turns your pages into clean markdown.",
+  "anc": [
+   [
+    1,
+    6.83
+   ]
+  ]
+ },
+ {
+  "t0": 11.01,
+  "t1": 13.16,
+  "text": "The Speed Tester scores performance with Lighthouse.",
+  "anc": []
+ },
+ {
+  "t0": 15.41,
+  "t1": 18.35,
+  "text": "The Accessibility Checker flags what people can't read or click.",
+  "anc": []
+ },
+ {
+  "t0": 20.01,
+  "t1": 21.66,
+  "text": "The Link Checker finds the broken links.",
+  "anc": []
+ },
+ {
+  "t0": 24.21,
+  "t1": 26.47,
+  "text": "The S_E_O Auditor runs a full S_E_O audit.",
+  "anc": []
+ },
+ {
+  "t0": 28.61,
+  "t1": 31.85,
+  "text": "And the Report Writer turns it all into one P_D_F.",
+  "anc": []
+ },
+ {
+  "t0": 33.21,
+  "t1": 34.04,
+  "text": "One command in.",
+  "anc": []
+ },
+ {
+  "t0": 34.91,
+  "t1": 37.41,
+  "text": "One report out, ready to send to a client.",
+  "anc": [
+   [
+    3,
+    36.12
+   ]
+  ]
+ },
+ {
+  "t0": 38.11,
+  "t1": 40.49,
+  "text": "Comment Audit, and I'll send you the full setup.",
+  "anc": [
+   [
+    2,
+    39.19
+   ]
+  ]
+ }
+]

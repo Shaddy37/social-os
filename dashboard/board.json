@@ -59741,6 +59741,401 @@
     ]
    },
    "alt": "A personal story graphic on a warm white background. A red tag reads MY MISTAKE, GOPICKSTACK. Title: The line my AI agents trusted for 26 days. A taped printout of AGENTS.md shows lines 19 to 23; line 22, Deploy target: Cloudflare Workers, is circled in red marker with the note WRONG. NEVER WAS. My site runs on Hostinger. Muhammad Shadab Shams appears large on the right with a speech bubble: My agents read this before every single task. Below, a calendar from Jul 15 to Aug 10 has 26 days crossed out in red and Aug 10 circled green as fixed. A yellow sticky note says: Dec 4. Found it again. In my AI assistant's memory. 116 days after the fix. Footer: free weekly AI build guide at shadabdoai.substack.com."
+  },
+  {
+   "id": "reel-177",
+   "type": "reel",
+   "title": "6 free repos that make Claude Code plan first (PLAN)",
+   "made": "2026-12-06",
+   "note": "POST Tue Jan 5, 8:00 PM PKT. Keyword PLAN: DM https://gopickstack.com/reels/plan",
+   "files": {
+    "main": "files/2026-12-06/reel-177.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "6 free GitHub repos that make Claude Code plan before it writes a line of code\n⠀\nCounted down by GitHub stars:\n→ AI Dev Tasks (7.8K stars): turns your idea into a PRD, then a task list\n→ CCPM (8.5K stars): turns that PRD into GitHub issues\n→ Task Master (28.6K stars): tells Claude which task comes next\n→ BMAD Method (56.3K stars): goes from brief to spec to architecture to tickets\n→ OpenSpec (76.5K stars): you approve the proposal before any code is written\n→ Spec Kit by GitHub (154K stars): four commands: specify, plan, tasks, implement\n⠀\nAll 6 are free to use. Claude Code itself needs a Claude plan. Task Master's license adds a Commons Clause (use it freely, do not resell it). Spec Kit's README does not list a Claude Code command, so follow its setup steps for your agent.\n⠀\nTry it tonight: add create-prd.md from AI Dev Tasks to your project and tell Claude Code: Use @create-prd.md.\n⠀\nComment PLAN and I will DM you all 6 with the install commands.\n⠀\nSend this to the friend whose agent keeps building the wrong thing.\n⠀\n#claudecode #specdrivendevelopment #opensource #aicoding #devtools"
+     },
+     {
+      "label": "DM reply (when someone comments PLAN)",
+      "text": "Here you go, all 6 repos with the install commands:\nhttps://gopickstack.com/reels/plan\n⠀\nStart with AI Dev Tasks. It is two markdown files, no install."
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "6 free repos that make Claude Code plan first"
+     },
+     {
+      "label": "Description",
+      "text": "Six open source repos that make Claude Code write the plan before the code, counted down by GitHub stars.\n⠀\n→ AI Dev Tasks (snarktank/ai-dev-tasks): turns your idea into a PRD, then a task list\n→ CCPM (automazeio/ccpm): turns that PRD into GitHub issues\n→ Task Master (eyaltoledano/claude-task-master): tells Claude which task comes next\n→ BMAD Method (bmad-code-org/BMAD-METHOD): goes from brief to spec to architecture to tickets\n→ OpenSpec (Fission-AI/OpenSpec): you approve the proposal before any code is written\n→ Spec Kit by GitHub (github/spec-kit): four commands: specify, plan, tasks, implement\n⠀\nAll 6 are free to use. Claude Code itself needs a Claude plan. Task Master's license adds a Commons Clause (use it freely, do not resell it). Spec Kit's README does not list a Claude Code command, so follow its setup steps for your agent.\n⠀\nAll 6 links with install commands: https://gopickstack.com/reels/plan\n⠀\n#claudecode #specdrivendevelopment #opensource"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Claude Code keeps building the wrong thing? 6 free repos that make it plan first. Comment PLAN for all 6 install commands.\n⠀\n#claudecode #specdrivendevelopment #opensource #aicoding"
+     },
+     {
+      "label": "DM reply (when someone comments PLAN)",
+      "text": "Here you go, all 6 repos with the install commands:\nhttps://gopickstack.com/reels/plan\n⠀\nStart with AI Dev Tasks. It is two markdown files, no install."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "6 free GitHub repos that make Claude Code plan before it writes a line of code\n⠀\n→ AI Dev Tasks: turns your idea into a PRD, then a task list\n→ CCPM: turns that PRD into GitHub issues\n→ Task Master: tells Claude which task comes next\n→ BMAD Method: goes from brief to spec to architecture to tickets\n→ OpenSpec: you approve the proposal before any code is written\n→ Spec Kit by GitHub: four commands: specify, plan, tasks, implement\n⠀\nAll 6 are free to use. Claude Code itself needs a Claude plan. Task Master's license adds a Commons Clause (use it freely, do not resell it). Spec Kit's README does not list a Claude Code command, so follow its setup steps for your agent.\n⠀\nAll 6 links with install commands: https://gopickstack.com/reels/plan"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "6 free repos that make Claude Code plan first"
+     },
+     {
+      "label": "Description",
+      "text": "6 free open source repos that make Claude Code plan first: AI Dev Tasks (idea to PRD to tasks), CCPM (PRD to GitHub issues), Task Master (what to build next), BMAD Method (brief to tickets), OpenSpec (approve the proposal first) and Spec Kit by GitHub (specify, plan, tasks, implement). All 6 links with install commands at https://gopickstack.com/reels/plan"
+     },
+     {
+      "label": "Link",
+      "text": "https://gopickstack.com/reels/plan"
+     }
+    ]
+   },
+   "alt": "Animated countdown of 6 free GitHub repos for planning with Claude Code, over snowy mountain ridges at dawn. A rail at the bottom fills from number 6 to number 1, with number 1 locked until the end. AI Dev Tasks turns a PRD document into a checklist. CCPM fans one PRD out into GitHub issues. Task Master shows a task table with one row marked next. BMAD Method steps from brief to spec to architecture to tickets. OpenSpec shows an Approve proposal button with the code panel locked. Spec Kit runs four commands in a row: specify, plan, tasks, implement.",
+   "thumb": "assets/thumbs/reel-177.jpg",
+   "duration": 45.1,
+   "style": "showcase3",
+   "dm": {
+    "keyword": "PLAN",
+    "text": "Here you go, all 6 repos with the install commands:\nhttps://gopickstack.com/reels/plan\n⠀\nStart with AI Dev Tasks. It is two markdown files, no install."
+   },
+   "slot": "Tue Jan 5, 8:00 PM PKT"
+  },
+  {
+   "id": "reel-178",
+   "type": "reel",
+   "title": "Build 6 agents that check every pull request before you open it (MERGE)",
+   "made": "2026-12-06",
+   "note": "POST Wed Jan 6, 1:00 PM PKT. Keyword MERGE: DM https://gopickstack.com/reels/merge",
+   "files": {
+    "main": "files/2026-12-06/reel-178.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Build these 6 agents once in Claude Code and every pull request gets checked before you open it\n⠀\nEach agent runs on one free tool from GitHub:\n→ Tester: Playwright (101.9K stars): runs your app in a real browser and screenshots what breaks\n→ Linter: Biome (26.4K stars): formats the code and fixes the small stuff\n→ Security Scanner: Semgrep (18.2K stars): reads every line for risky code\n→ Secret Hunter: Gitleaks (31.6K stars): catches the API key you almost pushed\n→ Dependency Checker: OSV-Scanner (11.7K stars): flags packages with known holes\n→ Reviewer: Claude Code Action (10.2K stars): leaves comments right on the pull request\n⠀\nThe agents never merge anything. You press merge. All 6 tools are free and open source on GitHub. Semgrep also sells paid tiers, and Claude Code Action runs on your own Claude access.\n⠀\nTry it tonight: run gitleaks git -v inside one repo and see what it finds.\n⠀\nComment MERGE and I will DM you the full setup.\n⠀\nSend this to the teammate who reviews every pull request by hand.\n⠀\n#claudecode #aiagents #codereview #opensource #devtools"
+     },
+     {
+      "label": "DM reply (when someone comments MERGE)",
+      "text": "Here you go, the full setup for all 6 agents:\nhttps://gopickstack.com/reels/merge\n⠀\nStart with Gitleaks. It is one command and it finds leaked keys in minutes."
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "6 Claude Code agents that check every pull request"
+     },
+     {
+      "label": "Description",
+      "text": "Six agents you build once in Claude Code, each one running a free open source tool, so every pull request is tested, linted, scanned and reviewed before you open it.\n⠀\n→ Tester: Playwright (microsoft/playwright): runs your app in a real browser and screenshots what breaks\n→ Linter: Biome (biomejs/biome): formats the code and fixes the small stuff\n→ Security Scanner: Semgrep (semgrep/semgrep): reads every line for risky code\n→ Secret Hunter: Gitleaks (gitleaks/gitleaks): catches the API key you almost pushed\n→ Dependency Checker: OSV-Scanner (google/osv-scanner): flags packages with known holes\n→ Reviewer: Claude Code Action (anthropics/claude-code-action): leaves comments right on the pull request\n⠀\nThe agents never merge anything. You press merge. All 6 tools are free and open source on GitHub. Semgrep also sells paid tiers, and Claude Code Action runs on your own Claude access.\n⠀\nAll 6 tools with the commands: https://gopickstack.com/reels/merge\n⠀\n#claudecode #aiagents #codereview"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Build these 6 agents once in Claude Code and every pull request gets checked before you open it. Comment MERGE for the full setup.\n⠀\n#claudecode #aiagents #codereview #opensource"
+     },
+     {
+      "label": "DM reply (when someone comments MERGE)",
+      "text": "Here you go, the full setup for all 6 agents:\nhttps://gopickstack.com/reels/merge\n⠀\nStart with Gitleaks. It is one command and it finds leaked keys in minutes."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Build these 6 agents once in Claude Code and every pull request gets checked before you open it\n⠀\n→ Tester: Playwright: runs your app in a real browser and screenshots what breaks\n→ Linter: Biome: formats the code and fixes the small stuff\n→ Security Scanner: Semgrep: reads every line for risky code\n→ Secret Hunter: Gitleaks: catches the API key you almost pushed\n→ Dependency Checker: OSV-Scanner: flags packages with known holes\n→ Reviewer: Claude Code Action: leaves comments right on the pull request\n⠀\nThe agents never merge anything. You press merge. All 6 tools are free and open source on GitHub. Semgrep also sells paid tiers, and Claude Code Action runs on your own Claude access.\n⠀\nAll 6 tools with the commands: https://gopickstack.com/reels/merge"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "6 Claude Code agents that check every pull request"
+     },
+     {
+      "label": "Description",
+      "text": "6 agents for Claude Code that check every pull request: a Tester (Playwright), a Linter (Biome), a Security Scanner (Semgrep), a Secret Hunter (Gitleaks), a Dependency Checker (OSV-Scanner) and a Reviewer (Claude Code Action). All free tools on GitHub. Full setup at https://gopickstack.com/reels/merge"
+     },
+     {
+      "label": "Link",
+      "text": "https://gopickstack.com/reels/merge"
+     }
+    ]
+   },
+   "alt": "Animated system map of 6 agents on a light dotted grid, with a progress bar across the top. The camera zooms into each agent card, then shows a short demo. The Tester runs browser tests and marks one failed with a screenshot. The Linter reformats messy code. The Security Scanner flags one risky line. The Secret Hunter blocks a commit that holds an API key. The Dependency Checker lists packages and flags one with a known issue. The Reviewer leaves comments on a pull request. A final card fills with six green checks and a cursor presses Merge once.",
+   "thumb": "assets/thumbs/reel-178.jpg",
+   "duration": 42.7,
+   "style": "agents7",
+   "dm": {
+    "keyword": "MERGE",
+    "text": "Here you go, the full setup for all 6 agents:\nhttps://gopickstack.com/reels/merge\n⠀\nStart with Gitleaks. It is one command and it finds leaked keys in minutes."
+   },
+   "slot": "Wed Jan 6, 1:00 PM PKT"
+  },
+  {
+   "id": "reel-179",
+   "type": "reel",
+   "title": "6 free skill packs that teach Claude Code a new job (SKILLS)",
+   "made": "2026-12-06",
+   "note": "POST Wed Jan 6, 8:00 PM PKT. Keyword SKILLS: DM https://gopickstack.com/reels/skills",
+   "files": {
+    "main": "files/2026-12-06/reel-179.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "6 free skill packs that teach Claude Code a whole new job\n⠀\nCounted down by GitHub stars:\n→ Trail of Bits Skills (8.7K stars): turns Claude Code into a security auditor\n→ Remotion Skills (8.9K stars): makes a promo video from one prompt\n→ Hugging Face Skills (11.5K stars): builds datasets and trains models\n→ Vercel Agent Skills (35.5K stars): brings React best practices\n→ UI UX Pro Max (159.7K stars): carries 80 UI styles and 194 color palettes\n→ Anthropic Skills (205K stars): pulls the form fields out of any PDF, plus Word, PowerPoint and Excel skills\n⠀\nAll 6 packs are free on GitHub. Claude Code itself needs a Claude plan. The demo screens in the reel are examples, not real audit results.\n⠀\nTry it tonight: run /plugin marketplace add anthropics/skills, install document-skills, then ask it to extract the form fields from a PDF.\n⠀\nComment SKILLS and I will DM you all 6 install commands.\n⠀\nSend this to the friend who still uses Claude Code with zero skills.\n⠀\n#claudecode #claudeskills #opensource #aicoding #devtools"
+     },
+     {
+      "label": "DM reply (when someone comments SKILLS)",
+      "text": "Here you go, all 6 skill packs with the install commands:\nhttps://gopickstack.com/reels/skills\n⠀\nStart with Anthropic Skills. Two commands and Claude Code can read PDFs, Word, PowerPoint and Excel files."
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "6 free skill packs for Claude Code"
+     },
+     {
+      "label": "Description",
+      "text": "Six free skill packs that teach Claude Code a new job, counted down by GitHub stars.\n⠀\n→ Trail of Bits Skills (trailofbits/skills): turns Claude Code into a security auditor\n→ Remotion Skills (remotion-dev/skills): makes a promo video from one prompt\n→ Hugging Face Skills (huggingface/skills): builds datasets and trains models\n→ Vercel Agent Skills (vercel-labs/agent-skills): brings React best practices\n→ UI UX Pro Max (nextlevelbuilder/ui-ux-pro-max-skill): carries 80 UI styles and 194 color palettes\n→ Anthropic Skills (anthropics/skills): pulls the form fields out of any PDF, plus Word, PowerPoint and Excel skills\n⠀\nAll 6 packs are free on GitHub. Claude Code itself needs a Claude plan. The demo screens in the reel are examples, not real audit results.\n⠀\nAll 6 links with install commands: https://gopickstack.com/reels/skills\n⠀\n#claudecode #claudeskills #opensource"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "6 free skill packs that teach Claude Code a whole new job. Number 1 has over 200,000 stars. Comment SKILLS for all 6 install commands.\n⠀\n#claudecode #claudeskills #opensource #aicoding"
+     },
+     {
+      "label": "DM reply (when someone comments SKILLS)",
+      "text": "Here you go, all 6 skill packs with the install commands:\nhttps://gopickstack.com/reels/skills\n⠀\nStart with Anthropic Skills. Two commands and Claude Code can read PDFs, Word, PowerPoint and Excel files."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "6 free skill packs that teach Claude Code a whole new job\n⠀\n→ Trail of Bits Skills: turns Claude Code into a security auditor\n→ Remotion Skills: makes a promo video from one prompt\n→ Hugging Face Skills: builds datasets and trains models\n→ Vercel Agent Skills: brings React best practices\n→ UI UX Pro Max: carries 80 UI styles and 194 color palettes\n→ Anthropic Skills: pulls the form fields out of any PDF, plus Word, PowerPoint and Excel skills\n⠀\nAll 6 packs are free on GitHub. Claude Code itself needs a Claude plan. The demo screens in the reel are examples, not real audit results.\n⠀\nAll 6 links with install commands: https://gopickstack.com/reels/skills"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "6 free skill packs for Claude Code"
+     },
+     {
+      "label": "Description",
+      "text": "6 free skill packs for Claude Code: Trail of Bits (security audits), Remotion (video from a prompt), Hugging Face (datasets and training), Vercel Agent Skills (React best practices), UI UX Pro Max (80 UI styles, 194 palettes) and Anthropic Skills (PDF, Word, PowerPoint, Excel). All 6 links with install commands at https://gopickstack.com/reels/skills"
+     },
+     {
+      "label": "Link",
+      "text": "https://gopickstack.com/reels/skills"
+     }
+    ]
+   },
+   "alt": "Animated countdown of 6 free skill packs for Claude Code, over a lavender field at dusk. A rail at the bottom fills from number 6 to number 1, with number 1 locked until the end. Trail of Bits Skills flags one risky line in a code sample. Remotion Skills turns a typed prompt into a video timeline. Hugging Face Skills shows labelled dataset rows and a falling training curve. Vercel Agent Skills turns four React issues into fixes. UI UX Pro Max shows a grid of color palettes. Anthropic Skills pulls four form fields out of a sample PDF.",
+   "thumb": "assets/thumbs/reel-179.jpg",
+   "duration": 43.4,
+   "style": "showcase3",
+   "dm": {
+    "keyword": "SKILLS",
+    "text": "Here you go, all 6 skill packs with the install commands:\nhttps://gopickstack.com/reels/skills\n⠀\nStart with Anthropic Skills. Two commands and Claude Code can read PDFs, Word, PowerPoint and Excel files."
+   },
+   "slot": "Wed Jan 6, 8:00 PM PKT"
+  },
+  {
+   "id": "reel-180",
+   "type": "reel",
+   "title": "Build 6 agents that audit any website from one command (AUDIT)",
+   "made": "2026-12-06",
+   "note": "POST Thu Jan 7, 1:00 PM PKT. Keyword AUDIT: DM https://gopickstack.com/reels/audit",
+   "files": {
+    "main": "files/2026-12-06/reel-180.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Build these 6 agents once in Claude Code and any website gets a full audit report from one command\n⠀\nEach agent runs on one free tool from GitHub:\n→ Crawler: Crawl4AI (88.6K stars): turns your pages into clean markdown\n→ Speed Tester: Lighthouse (31.3K stars): scores performance\n→ Accessibility Checker: Pa11y (4.6K stars): flags what people cannot read or click\n→ Link Checker: lychee (4.2K stars): finds the broken links\n→ SEO Auditor: Claude SEO (34.9K stars): runs a full SEO audit\n→ Report Writer: Typst (57.8K stars): turns it all into one PDF\n⠀\nAll 6 tools are free and open source on GitHub. The scores and findings in the reel are examples. Pa11y's automated checks are a first pass, not a full accessibility review.\n⠀\nTry it tonight: run lychee on your homepage URL and see which links are dead.\n⠀\nComment AUDIT and I will DM you the full setup.\n⠀\nSend this to the friend who still audits websites by hand.\n⠀\n#claudecode #aiagents #seo #webdev #opensource"
+     },
+     {
+      "label": "DM reply (when someone comments AUDIT)",
+      "text": "Here you go, the full setup for all 6 agents:\nhttps://gopickstack.com/reels/audit\n⠀\nStart with lychee. One command and you see every broken link on a page."
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "6 Claude Code agents that audit any website"
+     },
+     {
+      "label": "Description",
+      "text": "Six agents you build once in Claude Code, each one running a free open source tool, so one command gives you a full website audit as a PDF.\n⠀\n→ Crawler: Crawl4AI (unclecode/crawl4ai): turns your pages into clean markdown\n→ Speed Tester: Lighthouse (GoogleChrome/lighthouse): scores performance\n→ Accessibility Checker: Pa11y (pa11y/pa11y): flags what people cannot read or click\n→ Link Checker: lychee (lycheeverse/lychee): finds the broken links\n→ SEO Auditor: Claude SEO (AgriciDaniel/claude-seo): runs a full SEO audit\n→ Report Writer: Typst (typst/typst): turns it all into one PDF\n⠀\nAll 6 tools are free and open source on GitHub. The scores and findings in the reel are examples. Pa11y's automated checks are a first pass, not a full accessibility review.\n⠀\nAll 6 tools with the commands: https://gopickstack.com/reels/audit\n⠀\n#claudecode #aiagents #seo"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Build these 6 agents once in Claude Code and any website gets a full audit report from one command. Comment AUDIT for the full setup.\n⠀\n#claudecode #aiagents #seo #webdev"
+     },
+     {
+      "label": "DM reply (when someone comments AUDIT)",
+      "text": "Here you go, the full setup for all 6 agents:\nhttps://gopickstack.com/reels/audit\n⠀\nStart with lychee. One command and you see every broken link on a page."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "Build these 6 agents once in Claude Code and any website gets a full audit report from one command\n⠀\n→ Crawler: Crawl4AI: turns your pages into clean markdown\n→ Speed Tester: Lighthouse: scores performance\n→ Accessibility Checker: Pa11y: flags what people cannot read or click\n→ Link Checker: lychee: finds the broken links\n→ SEO Auditor: Claude SEO: runs a full SEO audit\n→ Report Writer: Typst: turns it all into one PDF\n⠀\nAll 6 tools are free and open source on GitHub. The scores and findings in the reel are examples. Pa11y's automated checks are a first pass, not a full accessibility review.\n⠀\nAll 6 tools with the commands: https://gopickstack.com/reels/audit"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "6 Claude Code agents that audit any website"
+     },
+     {
+      "label": "Description",
+      "text": "6 agents for Claude Code that audit any website: a Crawler (Crawl4AI), a Speed Tester (Lighthouse), an Accessibility Checker (Pa11y), a Link Checker (lychee), an SEO Auditor (Claude SEO) and a Report Writer (Typst). All free tools on GitHub. Full setup at https://gopickstack.com/reels/audit"
+     },
+     {
+      "label": "Link",
+      "text": "https://gopickstack.com/reels/audit"
+     }
+    ]
+   },
+   "alt": "Animated system map of 6 agents on a light dotted grid, with a progress bar across the top. The camera zooms into each agent card, then shows a short demo. The Crawler turns web pages into markdown files. The Speed Tester fills four score dials. The Accessibility Checker outlines problems on a sample page. The Link Checker ticks through a list of links and flags one broken link. The SEO Auditor runs a checklist of passes and issues. The Report Writer assembles everything into one PDF report. A final card fills with six green checks after one command.",
+   "thumb": "assets/thumbs/reel-180.jpg",
+   "duration": 42.4,
+   "style": "agents7",
+   "dm": {
+    "keyword": "AUDIT",
+    "text": "Here you go, the full setup for all 6 agents:\nhttps://gopickstack.com/reels/audit\n⠀\nStart with lychee. One command and you see every broken link on a page."
+   },
+   "slot": "Thu Jan 7, 1:00 PM PKT"
+  },
+  {
+   "id": "reel-181",
+   "type": "reel",
+   "title": "5 free repos that make short videos for you (SHORTS)",
+   "made": "2026-12-06",
+   "note": "POST Thu Jan 7, 8:00 PM PKT. Keyword SHORTS: DM https://gopickstack.com/reels/shorts",
+   "files": {
+    "main": "files/2026-12-06/reel-181.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "5 free GitHub repos that make short videos for you\n⠀\nCounted down by GitHub stars:\n→ Short Video Maker (1.5K stars): lets Claude make videos over MCP, with voice, captions and footage\n→ OpenShorts (10.3K stars): cuts a long video into vertical clips and scores each one\n→ Reddit Video Maker Bot (12.6K stars): turns a Reddit thread into a video\n→ VideoLingo (19.5K stars): translates the subtitles and dubs the voice\n→ MoneyPrinterTurbo (147.8K stars): writes the script, finds the footage, adds subtitles and music\n⠀\nAll 5 are free and open source. Some need a free Pexels key for stock footage or your own model key. The clips and scores in the reel are examples.\n⠀\nTry it tonight: python -m pip install mpt, then mpt webui, and give MoneyPrinterTurbo one topic.\n⠀\nComment SHORTS and I will DM you all 5 with the setup steps.\n⠀\nSend this to the friend who edits every short by hand.\n⠀\n#aivideo #shorts #opensource #contentcreator #aitools"
+     },
+     {
+      "label": "DM reply (when someone comments SHORTS)",
+      "text": "Here you go, all 5 repos with the setup steps:\nhttps://gopickstack.com/reels/shorts\n⠀\nStart with MoneyPrinterTurbo. Give it one topic and watch it build the video."
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title",
+      "text": "5 free repos that make short videos for you"
+     },
+     {
+      "label": "Description",
+      "text": "Five open source repos that make short videos, counted down by GitHub stars.\n⠀\n→ Short Video Maker (gyoridavid/short-video-maker): lets Claude make videos over MCP, with voice, captions and footage\n→ OpenShorts (mutonby/openshorts): cuts a long video into vertical clips and scores each one\n→ Reddit Video Maker Bot (elebumm/RedditVideoMakerBot): turns a Reddit thread into a video\n→ VideoLingo (Huanshere/VideoLingo): translates the subtitles and dubs the voice\n→ MoneyPrinterTurbo (harry0703/MoneyPrinterTurbo): writes the script, finds the footage, adds subtitles and music\n⠀\nAll 5 are free and open source. Some need a free Pexels key for stock footage or your own model key. The clips and scores in the reel are examples.\n⠀\nAll 5 links with setup steps: https://gopickstack.com/reels/shorts\n⠀\n#aivideo #shorts #opensource"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "5 free GitHub repos that make short videos for you. Number 1 turns one topic into a finished video. Comment SHORTS for all 5.\n⠀\n#aivideo #shorts #opensource #contentcreator"
+     },
+     {
+      "label": "DM reply (when someone comments SHORTS)",
+      "text": "Here you go, all 5 repos with the setup steps:\nhttps://gopickstack.com/reels/shorts\n⠀\nStart with MoneyPrinterTurbo. Give it one topic and watch it build the video."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "5 free GitHub repos that make short videos for you\n⠀\n→ Short Video Maker: lets Claude make videos over MCP, with voice, captions and footage\n→ OpenShorts: cuts a long video into vertical clips and scores each one\n→ Reddit Video Maker Bot: turns a Reddit thread into a video\n→ VideoLingo: translates the subtitles and dubs the voice\n→ MoneyPrinterTurbo: writes the script, finds the footage, adds subtitles and music\n⠀\nAll 5 are free and open source. Some need a free Pexels key for stock footage or your own model key. The clips and scores in the reel are examples.\n⠀\nAll 5 links with setup steps: https://gopickstack.com/reels/shorts"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Title",
+      "text": "5 free repos that make short videos for you"
+     },
+     {
+      "label": "Description",
+      "text": "5 free open source repos that make short videos: Short Video Maker (videos over MCP), OpenShorts (long video to clips), Reddit Video Maker Bot (thread to video), VideoLingo (translate and dub) and MoneyPrinterTurbo (topic to finished video). All 5 links with setup steps at https://gopickstack.com/reels/shorts"
+     },
+     {
+      "label": "Link",
+      "text": "https://gopickstack.com/reels/shorts"
+     }
+    ]
+   },
+   "alt": "Animated countdown of 5 free GitHub repos that make short videos, over a beach at sunset. A rail at the bottom fills from number 5 to number 1, with number 1 locked until the end. Short Video Maker connects Claude Code to a video maker over MCP with voice, captions and footage. OpenShorts marks three clips on a long video timeline. Reddit Video Maker Bot turns a sample Reddit post into a phone video. VideoLingo switches subtitles between languages and dubs the voice. MoneyPrinterTurbo ticks through script, footage, subtitles and music for one topic.",
+   "thumb": "assets/thumbs/reel-181.jpg",
+   "duration": 41.7,
+   "style": "showcase3",
+   "dm": {
+    "keyword": "SHORTS",
+    "text": "Here you go, all 5 repos with the setup steps:\nhttps://gopickstack.com/reels/shorts\n⠀\nStart with MoneyPrinterTurbo. Give it one topic and watch it build the video."
+   },
+   "slot": "Thu Jan 7, 8:00 PM PKT"
   }
  ],
  "labels": {
