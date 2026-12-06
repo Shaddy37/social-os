@@ -10,6 +10,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const STRICT_FROM = "2026-11-22";
 // Round 2 of Charlie's winners (Nov 22): idea check, Idea + Layout in the brief, picture check. Folders dated 2026-11-23 or later.
 export const NEXT_FROM = "2026-11-23";
+// Dec 6 (owner): + Framework: drop (linkedin/PROMPT-DROP.md): line 1 up to 60, one Substack link in the body is fine.
 // Dec 4 (owner): two frameworks + the daily 90 (linkedin/FRAMEWORKS.md). Folders dated 2026-12-05 or later.
 export const FRAME_FROM = "2026-12-05";
 export const isFrame = dir => folderDate(dir) >= FRAME_FROM;
@@ -140,8 +141,8 @@ export async function gate(dir, opt = {}) {
 
   if (isFrame(dir)) { log.push("\nframework + daily 90 (linkedin/FRAMEWORKS.md)");
     const fw = (((brief || "").match(/^Framework[^:\n]*:\s*(\w+)/mi) || [])[1] || "").toLowerCase();
-    if (!["charlie", "lara"].includes(fw)) bad('brief.txt has no "Framework: charlie" or "Framework: lara" line', "pick it with linkedin/FRAMEWORKS.md step 1");
-    else { ok("framework: " + fw); const max1 = fw === "lara" ? 60 : 55;
+    if (!["charlie", "lara", "drop"].includes(fw)) bad('brief.txt has no "Framework: charlie", "Framework: lara" or "Framework: drop" line', "pick it with linkedin/FRAMEWORKS.md step 1 (drop: linkedin/PROMPT-DROP.md)");
+    else { ok("framework: " + fw); const max1 = fw === "charlie" ? 55 : 60;
       if (l1.length > max1) bad(`line 1 is ${l1.length} characters (${fw}: ${max1} max)`, "cut it to one specific claim");
       if (fw === "charlie" && l2.length > 55) bad(`line 2 is ${l2.length} characters (charlie: 55 max)`, "one promise with a number, ending on a colon");
       if (/^most people\b/i.test(l1)) warn("line 1 opens with 'Most people' (0.77x in Charlie's data, but Shadab's 53,007 and 10,747 posts used it): keep it only if the rest is specific");
@@ -164,7 +165,7 @@ export async function gate(dir, opt = {}) {
   const body = blank(li).trim(); const chars = body.length;
   if (chars < 1300 || chars > 2000) warn(`${chars} characters (rule 4: 1,300 to 2,000 when the material is there)`); else ok(`${chars} characters`);
   const links = body.match(URL_RE) || [];
-  if (isFrame(dir)) { if (links.length === 1) warn("exactly one link in the body (0.49x in Charlie's data): give the full list inline, or move it to c1.txt"); else if (links.length) ok(links.length + " links in the body (full list inline: Shadab's Nov winners did 9,323 and 5,639)"); else ok("no links in the body"); }
+  if (isFrame(dir)) { const fwB = (((brief || "").match(/^Framework[^:\n]*:\s*(\w+)/mi) || [])[1] || "").toLowerCase(); if (links.length === 1 && fwB === "drop") ok("one Substack link in the body (Drop format, linkedin/PROMPT-DROP.md)"); else if (links.length === 1) warn("exactly one link in the body (0.49x in Charlie's data): give the full list inline, or move it to c1.txt"); else if (links.length) ok(links.length + " links in the body (full list inline: Shadab's Nov winners did 9,323 and 5,639)"); else ok("no links in the body"); }
   else if (links.length) bad("link in the body: " + links[0], "move every link to c1.txt"); else ok("no links in the body");
   const tags = (body.match(/(^|\s)#[A-Za-z]\w*/g) || []).map(t => t.trim().toLowerCase());
   if (isFrame(dir) && tags.length) bad(`${tags.length} hashtag(s): 0 allowed from ${FRAME_FROM} (0.36x in Charlie's data)`, "delete every hashtag"); else if (tags.length > 3) bad(`${tags.length} hashtags (max 3)`, "keep 0 to 3, specific (#ClaudeCode)"); const banned = tags.filter(t => BAD_TAGS.includes(t)); if (banned.length) bad("dropped hashtag: " + banned.join(", "), "delete it (rule 8)");

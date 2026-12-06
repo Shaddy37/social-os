@@ -1,0 +1,14 @@
+topic: LinkedIn Wrapped 2026 made in Claude Code from your own analytics export (the first Drop)
+Reader: LinkedIn users who saw Spotify Wrapped this week and want their own LinkedIn year in review, and who use or can install Claude Code
+Pain: "Every app is sending me a Wrapped right now. But where's my LinkedIn Wrapped?" (and the free Wrapped sites want your data uploaded)
+After reading: they export their analytics, paste one prompt into Claude Code and post their own Wrapped the same day
+Proof: tested end to end by Brain on Shadab's real export (Dec 5, 2025 to Dec 4, 2026): stats table with every sheet and cell, 8 slides, MP4 (20 s) and GIF (684 KB). Demand: Spotify Wrapped launched Dec 2, 2026; LinkedIn Wrapped tools and "made my own Wrapped" posts Dec 1 to 6
+Idea: Paste one prompt into Claude Code and it turns your LinkedIn analytics export into a Spotify-style 2026 Wrapped (GIF + MP4) on your own computer, every number traced to a cell.
+Layout: screenshot (prompt card + phone showing the real Wrapped slides)
+Framework: drop
+layout: prompt-card-phone
+frame: app-ui
+pillar: Tool Breakdowns (MOFU), Drop format (linkedin/PROMPT-DROP.md)
+ask: repost
+substack: publish FIRST at https://shadabdoai.substack.com/p/linkedin-wrapped-claude-code (text in _substack/substack-post.md)
+due: LinkedIn Mon 2026-12-07, 12 to 1 PM PKT

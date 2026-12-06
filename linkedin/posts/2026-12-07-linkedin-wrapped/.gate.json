@@ -1,0 +1,15 @@
+{
+ "passed_at": "2026-12-06T17:23:52.226Z",
+ "files": {
+  "alt_text.txt": "2b4f30bf45c4c6c1a2e8fde2f537339dbbca3a68c3248316238b99a5292a906a",
+  "brief.txt": "573d3855b0167d7fc88e05e334e28e8209dd6dcb7d64042b0c99184f98a5b9f5",
+  "c1.txt": "767b7ee1adbcab0ac8dce8649b44afa8e9293dafdc1541769d9a558ef51ff3df",
+  "facts.txt": "b2426d9d55de093ce9a03b74a9082f4b0612d38aeb011108ccd8de8b8e867cd7",
+  "hooks.txt": "39a8dfe0484f7c0331f4f7edc0eb134f71bd80172197fdb594d8f338dfb61c00",
+  "idea.md": "753443d062e4df6a8caae2f8a7cbfa9f845a6d957acac584c1827e87a69ad7e0",
+  "linkedin.txt": "e3dff2c4584622a68a6b4cc30c0b7742f1205f0af4a8d384c600651a0bfb3896",
+  "review.md": "b48504cfb8455ce6a68c70204e88fff46051ab42ed5b360d2009fc3d3e9069ea",
+  "wrapped-drop.gif": "33158d812a0a52cc6d3edcc3da6869c5f72f055daaf10b07e6193ef25b5ad966",
+  "wrapped-drop.png": "8484f8b810bdf1adb4214fceff8e94994c25b3b09714de16af216faf5a5a2d02"
+ }
+}

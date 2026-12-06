@@ -1,0 +1,5 @@
+# number | what | source
+552,100 | impressions, Dec 5, 2025 to Dec 4, 2026 | Shadab's LinkedIn export, DISCOVERY!B2 (stats table in _build/drafts/wrapped-test/stats.json)
+256,808 | members reached in the same year | LinkedIn export, DISCOVERY!B3
+6,956 | followers gained in the same year (+6,956) | LinkedIn export, FOLLOWERS!B4:B summed
+1080x1350 | slide size the prompt asks for (LinkedIn portrait 4:5) | the prompt itself, _substack/prompt.txt

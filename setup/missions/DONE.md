@@ -257,3 +257,4 @@ fb184 · 2026-12-04 · 5 FB group memes Dec 4 to 8 (pencil template + mom)
 fb185 · 2026-12-06 · Dec 10 purple meme swapped for README typo meme
 li186 · 2026-12-06 · diagram-design example stills fetched for OSS card
 195 · 2026-12-06 · Prompt Drop saved as the 3rd LinkedIn format (linkedin/PROMPT-DROP.md, FRAMEWORKS.md router, reference r30)
+196 · 2026-12-06 · Mon Dec 7: first Drop, LinkedIn Wrapped 2026 in Claude Code (prompt card + real Wrapped GIF, Substack post copy) + FB, Substack, X, Pinterest tabs; gate learns Framework: drop.

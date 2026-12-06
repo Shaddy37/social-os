@@ -1,0 +1,13 @@
+# Review (Mon Dec 7)
+Compared against: Hamza Khalid's Dec 6 prompt drop (references/top-creators-dec6/r30) and Shadab's 12 free Claude certificates post (9,323, held out)
+post-sha: e3dff2c4584622a68a6b4cc30c0b7742f1205f0af4a8d384c600651a0bfb3896
+## Defects
+- [x] demand: tied to this week's Wrapped wave (Spotify Dec 2, LinkedIn Wrapped posts Dec 1 to 6), not a stale list -> done
+- [x] it works: the whole pipeline was run on Shadab's real export before writing a word (stats table, 8 slides, MP4, GIF) -> done
+- [x] proof: the phone in the visual shows the real slides from that run, nothing mocked -> done
+- [x] honesty: "Tested on my own export" instead of "I made it in Claude Code" until Shadab runs it there himself -> done
+- [x] privacy angle: the free Wrapped sites want your data; this runs on your computer -> done
+- [x] one ask: repost -> done
+- [x] no PK/desi signal: the audience slide shows job title and industry, not the top city -> done
+## Accepted trade-offs
+- line 1 has no number: the Wrapped tension carries it, and the numbers land in the tested line

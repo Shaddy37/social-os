@@ -4,6 +4,10 @@ Every time Shadab approves or rejects a LinkedIn graphic or post, add one line h
 **Rule:** if he rejects the same thing twice, turn it into a check in `scripts/li-visual-check.mjs` and log that here too.
 Agents: read this before every LinkedIn graphic (see `linkedin/VISUALS.md`, step 0).
 
+## 2026-12-06 (evening)
+- LEARNED, Drop format (Dec 6 evening): a Drop = a WORKING thing lots of people want right now (Hamza Khalid Zelva prompt drop, r30), tested before posting, free on Substack. NOT about Shadab's own projects. Weekly: 3 to 4 Drops, 2 Charlie, 1 Lara (Lara can be anyone's real story).
+- FIRST DROP: LinkedIn Wrapped 2026 in Claude Code (prompt card + phone cycling the real Wrapped slides from Shadab's export). Layout prompt-card-phone, frame app-ui.
+
 ## 2026-12-06
 - REJECTED: an editor-window visual (search panel, diff, status bar) for a personal story: "This is a personal story... The visuals is telling nothing."
 - REJECTED: a flat caption: "the hook should get tension. The hook should be very very great."

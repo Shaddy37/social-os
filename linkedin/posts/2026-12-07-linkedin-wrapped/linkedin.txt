@@ -1,0 +1,49 @@
+LinkedIn won't give you a Wrapped. Claude Code will.
+Paste this prompt and get yours from one export file.
+⠀
+Get the copy-paste prompt here: https://shadabdoai.substack.com/p/linkedin-wrapped-claude-code
+⠀
+It runs your export through 6 stages:
+⠀
+- Reads only the numbers in your file
+- Shows every stat with the cell it came from
+- Waits for your "Go" before drawing anything
+- Draws 8 slides, one big number each
+- Counts the numbers up and slides the shapes in
+- Exports a GIF, an MP4 and 8 PNGs
+⠀
+(Your data never leaves your computer. No upload, no login, no third-party site.)
+⠀
+You also get:
+⠀
+- Your best month and best day of the year
+- Your top post by impressions
+- Who your readers are (top job title and industry)
+- A summary card made for sharing
+- A one-line fix for any slide
+⠀
+Tested on my own export: 552,100 impressions, 256,808 people reached, +6,956 followers.
+⠀
+Here's the prompt:
+⠀
+"ROLE: You are my LinkedIn Wrapped studio inside Claude Code. One analytics file in, one shareable 2026 Wrapped out. Run everything on my computer. Free tools only: Python, HTML, Playwright, ffmpeg.
+⠀
+INPUT: My LinkedIn analytics export: [./linkedin-2026.xlsx]
+⠀
+READ: Use only numbers in the file: impressions, members reached, followers, best month, best day, top post, top job title and industry. Never invent, round up or estimate a number.
+⠀
+CHECK: Before you draw anything, show me every stat with the sheet and cell it came from. Wait for "Go".
+⠀
+SLIDES: [8] slides, 1080x1350. One stat per slide: a huge number, one short line. Last slide = a summary card.
+⠀
+STYLE: Spotify Wrapped energy. Flat bold colour blocks in [violet, magenta, orange], a chunky upright font, big simple shapes.
+⠀
+MOTION: 2.5 seconds per slide. Numbers count up. Shapes slide in.
+⠀
+NAME: Put [Your Name] on the first and last slide.
+⠀
+OUTPUT: 8 PNGs, wrapped.mp4 and wrapped.gif under 8 MB.
+⠀
+FIX: When I write "Fix: [slide] [issue]", change only that."
+⠀
+♻️ Repost so your network gets their Wrapped too.
