@@ -1,1 +1,65 @@
 MISSION sh6 RUN, 2026-12-06 15:04 UTC
+OK logo claude (latest) 1921
+OK logo github (latest) 822
+OK logo git (latest) 426
+OK logo reddit (latest) 1233
+OK logo youtube (latest) 459
+OK logo tiktok (latest) 707
+OK logo instagram (latest) 2101
+OK logo react (latest) 2926
+OK logo vercel (latest) 132
+OK logo huggingface (latest) 3027
+OK logo googlechrome (latest) 535
+OK logo lighthouse (latest) 243
+OK logo markdown (latest) 401
+OK logo html5 (latest) 327
+OK logo typst (latest) 406
+OK logo biome (latest) 327
+FAIL logo semgrep
+OK logo playwright (latest) 1000
+OK logo pexels (latest) 332
+STARS snarktank/ai-dev-tasks 7797 1696 Apache-2.0
+STARS automazeio/ccpm 8487 838 MIT
+STARS eyaltoledano/claude-task-master 28598 2641 NOASSERTION
+STARS bmad-code-org/BMAD-METHOD 56259 6234 NOASSERTION
+STARS Fission-AI/OpenSpec 76524 5255 MIT
+STARS github/spec-kit 154078 13841 MIT
+STARS trailofbits/skills 8668 761 CC-BY-SA-4.0
+STARS remotion-dev/skills 8874 1004 None
+STARS huggingface/skills 11476 819 Apache-2.0
+STARS vercel-labs/agent-skills 35516 3108 None
+STARS nextlevelbuilder/ui-ux-pro-max-skill 159740 16811 MIT
+STARS anthropics/skills 205007 24032 None
+STARS gyoridavid/short-video-maker 1538 474 MIT
+STARS mutonby/openshorts 10307 2195 MIT
+STARS elebumm/RedditVideoMakerBot 12574 2852 GPL-3.0
+STARS Huanshere/VideoLingo 19498 2156 Apache-2.0
+STARS harry0703/MoneyPrinterTurbo 147822 23883 MIT
+STARS microsoft/playwright 101949 7094 Apache-2.0
+STARS biomejs/biome 26374 1551 Apache-2.0
+STARS semgrep/semgrep 18217 1244 LGPL-2.1
+STARS gitleaks/gitleaks 31594 2454 MIT
+STARS google/osv-scanner 11717 889 Apache-2.0
+STARS anthropics/claude-code-action 10221 2334 MIT
+STARS unclecode/crawl4ai 88564 9250 Apache-2.0
+STARS GoogleChrome/lighthouse 31316 9814 Apache-2.0
+STARS pa11y/pa11y 4608 316 LGPL-3.0
+STARS lycheeverse/lychee 4183 255 Apache-2.0
+STARS AgriciDaniel/claude-seo 34890 4421 MIT
+STARS typst/typst 57784 1825 Apache-2.0
+avatars 28 logos 18
+VOICE OK plan gemini-3.8-flash-tts 2093840 bytes
+VOICE OK merge gemini-3.8-flash-tts 1726160 bytes
+VOICE OK skills gemini-3.8-flash-tts 1781840 bytes
+VOICE OK audit gemini-3.8-flash-tts 1546640 bytes
+VOICE OK shorts gemini-3.8-flash-tts 1906640 bytes
+total 8864
+drwxr-xr-x 2 runner runner    4096 Dec  6 15:07 .
+drwxr-xr-x 5 runner runner    4096 Dec  6 15:04 ..
+-rw-r--r-- 1 runner runner 1546640 Dec  6 15:06 audit_vo.wav
+-rw-r--r-- 1 runner runner 1726160 Dec  6 15:05 merge_vo.wav
+-rw-r--r-- 1 runner runner 2093840 Dec  6 15:05 plan_vo.wav
+-rw-r--r-- 1 runner runner 1906640 Dec  6 15:07 shorts_vo.wav
+-rw-r--r-- 1 runner runner 1781840 Dec  6 15:06 skills_vo.wav
+zip 8550837
+UPLOADED sh6-assets.zip
