@@ -6,6 +6,7 @@ Three LinkedIn GIFs Shadab sent as the standard to beat. Every agent reads this 
 | r27-hamza-khalid-32-skills.gif | Hamza Khalid | a code editor window: folder tree = the sections, 5 coloured section cards, sources panel with stars, status bar | 3 text weights per row (coloured bold name, plain 5-word line, grey repo/meta on the right); a moving cursor row is the only motion |
 | r28-charlie-hills-27-ai-skills.gif | Charlie Hills | a line-drawn building, one floor per day, each floor holds a full copy-paste prompt | the payoff is usable inside the visual; small real-world details (trees, a van, antenna) |
 | r29-muhammad-ayan-25-repos.gif | Muhammad Ayan | GitHub mascot hub with string-art lines to 25 repo cards (avatar, name, one line, stars, tag) | seasonal touch (Santa hat, snow), real avatars and star counts, glowing borders cycle |
+| r30-hamza-khalid-prompt-drop-shorts.gif | Hamza Khalid (Dec 6) | a prompt card: the full copy-paste prompt in 2 columns with marker highlights, a Copy prompt chip, and a proof panel of 4 Shorts he made with it cycling | THE PROMPT DROP (linkedin/PROMPT-DROP.md): trending outcome + full prompt + his own outputs + Substack link to copy it |
 
 Shared rules they all follow:
 1. ONE real object holds everything, and it is how you navigate the content (not decoration).

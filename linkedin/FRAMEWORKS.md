@@ -122,3 +122,8 @@ It WARNS when a charlie line 2 does not end on a colon, or no bracket or CAPS wo
 - **"Most people" is a warning, not a fail.** His 53,007 and 10,747 posts opened with it. Stop / Here / How / The / This stay dead openers.
 - **What wins for him (data/me/li-analytics-2026-12-04.md):** a giant brand people already use (Claude, Anthropic, OpenAI, ChatGPT) + free or money-saving + a complete ordered list to act on today. Broad AI learners beat niche dev repo lists (62 to 294).
 - **Never self-repost** your own post (0 reposts counted in 28 days).
+
+## Prompt Drop: the 3rd format (Shadab, Dec 6, 2026)
+- Router: a post that hands the reader ONE full copy-paste prompt for an outcome trending this week ("Paste this prompt into Claude Code") uses linkedin/PROMPT-DROP.md, not Charlie, not Lara.
+- It needs Shadab own outputs from that exact prompt (no proof = no post) and the prompt on his Substack, linked in the body.
+- Gate support for "Framework: prompt" ships with the first Prompt Drop.
