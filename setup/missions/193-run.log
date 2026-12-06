@@ -1,0 +1,94 @@
+MISSION 193 RUN (li193), 2026-12-06 05:43 UTC
+pillow 13.0.0
+unzipped 11995313 bytes
+taste log updated
+VISUALS.md pointer added
+OK dashboard/files/2026-12-06/li-agents-md-lie.gif 396101 bytes
+OK dashboard/files/2026-12-06/li-agents-md-lie-still.png 1035242 bytes
+OK dashboard/assets/thumbs/li-2026-12-06-agents-md-lie.png 147229 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/linkedin.txt 1192 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/c1.txt 293 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/hooks.txt 399 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/brief.txt 1655 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/facts.txt 712 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/idea.md 678 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/review.md 989 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/agents-md-lie.gif 396101 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/agents-md-lie.png 1035242 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/_build/v1.html 3641 bytes
+OK linkedin/posts/2026-12-06-agents-md-lie/_build/face.png 762851 bytes
+OK setup/missions/193/apply193.cjs 3072 bytes
+OK setup/missions/193/copy193.json 5395 bytes
+OK references/top-creators-dec6/README.md 2018 bytes
+OK references/top-creators-dec6/r27-hamza-khalid-32-skills.gif 488336 bytes
+OK references/top-creators-dec6/r28-charlie-hills-27-ai-skills.gif 1539766 bytes
+OK references/top-creators-dec6/r29-muhammad-ayan-25-repos.gif 6419660 bytes
+UNLOCKED  90 minutes logged for 2026-12-05
+li-visual-check linkedin/posts/2026-12-06-agents-md-lie | html 1 | red 0
+OK  page background #fff
+OK  layout "confession-desk" is new vs the last 7 posts
+OK  frame "document" differs from the previous post (diagram)
+li-caption-check linkedin/posts/2026-12-06-agents-md-lie/linkedin.txt: 1155 chars | red 0 | amber 1
+AMBER hook line 2 should end on a colon
+
+GATE linkedin/posts/2026-12-06-agents-md-lie
+
+files
+  PASS  c1.txt
+  PASS  visual: agents-md-lie.gif
+
+picture check (empty bands, blank first frame, size, edges)
+  WARN  agents-md-lie.gif: frame 48/94: empty band 161px tall at y=1125 (limit 150) (accepted trade-off in review.md)
+  PASS  agents-md-lie.png: picture check (2160x2700, 0 warnings)
+
+reader brief (brief.txt)
+  PASS  reader brief filled
+  PASS  layout: other
+
+idea check (idea.md)
+  FAIL  idea.md is not scored: First-hand edge
+        FIX  each line: Name: <number> : <one-line reason>
+
+hook (rule 3)
+  PASS  line 1: 9 words, 40 chars
+  PASS  lines 1 + 2 above the fold
+  WARN  no tool named in the first 3 lines (rule 3)
+
+framework + daily 90 (linkedin/FRAMEWORKS.md)
+  PASS  framework: lara
+  WARN  no (bracket) or CAPS voice mark in lines 1 to 3
+  PASS  90-minute lock: 90 minutes logged for 2026-12-05
+
+hook menu (hooks.txt)
+  PASS  5 hook options, all inside rule 3
+
+body (rules 4, 7, 8, 9)
+  WARN  1155 characters (rule 4: 1,300 to 2,000 when the material is there)
+  PASS  no links in the body
+  PASS  one question: When did you last read your own AGENTS.md?
+
+slop scan (rule 16)
+  WARN  slop: Short for a build story [1155 chars]
+  PASS  slop scan: 0 red, 1 amber
+  PASS  brand words, claims and dashes clean in post, C1, C2
+
+numbers need a source (facts.txt)
+  PASS  6 numbers, all sourced
+
+copy fidelity (C1 matches the post)
+
+review vs past winners (review.md)
+  PASS  review done: 0 open defects, matches this version of the post
+
+voice (brand/voiceprint.json)
+  WARN  voice: line 1 is 40 chars, your winners run 56 to 98
+  WARN  voice: median 8 words a line, your winners run 9 to 14
+
+links are alive (C1, C2)
+  WARN  https://shadabdoai.substack.com answered 403 (site blocks checkers, open it once by hand)
+  PASS  1 links alive
+
+17 passed, 1 failed
+NOT READY. Apply every FIX, then run the gate again.
+STEP FAILED: node scripts/li-gate.mjs linkedin/posts/2026-12-06-agents-md-lie
+NOT COMMITTED
