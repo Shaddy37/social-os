@@ -1,0 +1,25 @@
+MISSION 200 RUN (li200), 2026-12-06 19:14 UTC
+unzipped 8033320 bytes
+taste log updated
+OK linkedin/posts/2026-12-07-linkedin-wrapped/linkedin.txt 2032 bytes
+OK linkedin/posts/2026-12-07-linkedin-wrapped/hooks.txt 413 bytes
+OK linkedin/posts/2026-12-07-linkedin-wrapped/wrapped-drop.gif 2237194 bytes
+OK linkedin/posts/2026-12-07-linkedin-wrapped/wrapped-drop.png 1176731 bytes
+OK linkedin/posts/2026-12-07-linkedin-wrapped/_build/v1.html 4632 bytes
+OK linkedin/posts/2026-12-07-linkedin-wrapped/review.md 2041 bytes
+OK setup/missions/196/copy196.json 10875 bytes
+OK dashboard/files/2026-12-07/li-linkedin-wrapped.gif 2237194 bytes
+OK dashboard/assets/thumbs/li-2026-12-07-linkedin-wrapped.png 187153 bytes
+Make your own LinkedIn Wrapped in Claude Code.
+Paste one prompt. Get a GIF and MP4 from your own export.
+li-visual-check linkedin/posts/2026-12-07-linkedin-wrapped | html 1 | red 0
+OK  page background #fff
+OK  layout "prompt-card-phone" is new vs the last 7 posts
+OK  frame "app-ui" differs from the previous post (document)
+li-caption-check linkedin/posts/2026-12-07-linkedin-wrapped/linkedin.txt: 1970 chars | red 1 | amber 3
+RED   hook line 2 is 57 chars (max 55)
+AMBER hook line 2 should end on a colon
+AMBER exactly one link (0.49x): give the full link list inline, or none
+AMBER 9 line(s) over 60 chars
+STEP FAILED: node scripts/li-caption-check.mjs linkedin/posts/2026-12-07-linkedin-wrapped/linkedin.txt
+NOT COMMITTED
