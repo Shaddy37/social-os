@@ -12974,9 +12974,11 @@
     "main": "files/2026-12-06/fbg-take-vibe-prototype-production.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-12-06T19:46"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -13000,7 +13002,8 @@
    "tags": [
     "backup",
     "optional"
-   ]
+   ],
+   "skipped": {}
   },
   {
    "id": "fbg-2026-12-07-fact-curl-twenty-billion",
@@ -29550,11 +29553,15 @@
    "thumb": "assets/thumbs/ig-2026-12-06-px-rf-make-me-millionaire.jpg",
    "alt": "White graphic: a simple black stick figure smiling and walking the orange Claude pixel mascot on a leash. Text: Come on, make me a millionaire. It’s been 3 hours.",
    "status": {
-    "instagram": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook": "2026-12-06T10:37",
+    "instagram": "2026-12-06T19:43",
+    "pinterest": "2026-12-06T19:44"
+   },
    "copy": {
     "instagram": [
      {
@@ -29582,7 +29589,8 @@
       "text": "https://shadabdoai.substack.com"
      }
     ]
-   }
+   },
+   "skipped": {}
   },
   {
    "id": "ig-2026-12-07-px-rf-me-at-10-18-26",
@@ -50444,9 +50452,11 @@
     "src_texts": "threads/THREADS-posts-2026-12-06.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-12-06T10:29"
+   },
    "copy": {
     "threads": [
      {
@@ -50458,7 +50468,8 @@
    "alt": "Screenshot of the erkamyaman/safe-anything README on GitHub",
    "thumb": "assets/thumbs/2026-12-06-threads-oss-safe-anything.png",
    "format": "threads",
-   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 92 rules: README\n• Claude Code and Codex MCP registration: README\n• 1,195 Juice Shop files, 67 findings: README\n• 726 stars, created 2026-11-22 (GitHub)"
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 92 rules: README\n• Claude Code and Codex MCP registration: README\n• 1,195 Juice Shop files, 67 findings: README\n• 726 stars, created 2026-11-22 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-12-07-threads-oss-linger",
@@ -59581,13 +59592,19 @@
     "main": "files/2026-12-06/reel-176.mp4"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-12-06T10:08",
+    "facebook": "2026-12-06T10:12",
+    "tiktok": "2026-12-06T10:14",
+    "youtube": "2026-12-06T10:18",
+    "pinterest": "2026-12-06T10:19"
+   },
    "copy": {
     "instagram": [
      {
@@ -59648,7 +59665,8 @@
     "keyword": "UPGRADE",
     "text": "Here you go, all 7 repos with the install commands:\nhttps://gopickstack.com/reels/upgrade\n⠀\nStart with ccusage. It is one command and shows what last week cost you."
    },
-   "slot": "Tue Jan 5, 1:00 PM PKT"
+   "slot": "Tue Jan 5, 1:00 PM PKT",
+   "skipped": {}
   },
   {
    "type": "linkedin",
