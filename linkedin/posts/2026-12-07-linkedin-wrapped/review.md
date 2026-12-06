@@ -11,5 +11,6 @@ post-sha: e3dff2c4584622a68a6b4cc30c0b7742f1205f0af4a8d384c600651a0bfb3896
 - [x] no PK/desi signal: the audience slide shows job title and industry, not the top city -> done
 - [x] visual v2 (Shadab, Dec 6 night: "the image does not get tension"): LinkedIn x Claude Code logo lockup, tension headline, a big LinkedIn-feed phone playing the real slides, the real summary card, no AI-looking stage tiles -> done
 - [x] visual v3 (Shadab, Dec 6 11:19 PM: "add the full prompt... no need for the box under the prompt... logos Charlie style"): the FULL prompt on the card, summary box removed, big faded LinkedIn + Claude Code logos in the background (Charlie style) -> done
+- [x] pro pass v4 (Shadab, Dec 6 11:52 PM: "act like a pro designer"): phone-size test at 390 px, one left edge, no widows, sticker no longer covers the prompt, violet disc so the orange slide pops, faded logos moved off the headline -> done
 ## Accepted trade-offs
 - line 1 has no number: the Wrapped tension carries it, and the numbers land in the tested line

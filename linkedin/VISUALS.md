@@ -105,3 +105,7 @@ These graphics need a strong design model. In Antigravity, use Claude Opus (or C
 ## The visual bar and story posts (Shadab, Dec 6, 2026)
 - Before ANY LinkedIn visual, open references/top-creators-dec6/README.md and the 3 GIFs. Beat them: one real object that carries the content, a one-line title, content complete from frame 1, real details.
 - Lara or personal story posts: the visual tells the story by itself. Sticker face.png BIG (300px or more), the real object of the moment (printout, screen, receipt) with red marker, the cost as something countable (crossed-out calendar days), the twist on a sticky note. Never a plain tool screenshot for a story.
+
+
+## The pro designer pass (Shadab, Dec 6, 2026)
+Before ANY LinkedIn visual is shown to Shadab, run linkedin/DESIGN-QA.md: the phone test at 390 px, the 1-second test, one left edge, no widows, no overlaps, colour contrast, faded background logos, frame 1 = thumbnail. A visual that fails one check is not shown.

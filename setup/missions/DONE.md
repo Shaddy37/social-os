@@ -260,3 +260,4 @@ li186 · 2026-12-06 · diagram-design example stills fetched for OSS card
 196 · 2026-12-06 · Mon Dec 7: first Drop, LinkedIn Wrapped 2026 in Claude Code (prompt card + real Wrapped GIF, Substack post copy) + FB, Substack, X, Pinterest tabs; gate learns Framework: drop.
 197 · 2026-12-06 · Mon Dec 7 Drop: visual v2 (LinkedIn x Claude Code lockup, tension headline, LinkedIn-feed phone, real summary card).
 198 · 2026-12-06 · Mon Dec 7 Drop: visual v3 (full prompt, Charlie-style faded logos, no summary box).
+199 · 2026-12-06 · Mon Dec 7 Drop visual v4 (pro pass) + linkedin/DESIGN-QA.md (the pro designer pass, standing rule).

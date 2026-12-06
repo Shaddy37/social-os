@@ -5,7 +5,7 @@
 <div class="pre">LinkedIn won't give you a Wrapped.</div>
 <h1><span class="acc">Claude Code will.</span></h1>
 <main class="hero">
- <div class="blob b1"></div><svg class="blob b3" viewBox="0 0 100 100"><polygon points="50,2 61,36 98,36 68,58 79,94 50,72 21,94 32,58 2,36 39,36" fill="#7C3AED"/></svg>
+ <div class="blob b1"></div>
  <section class="sheet">
   <div class="shd"><span class="dots"><i></i><i></i><i></i></span><span class="fn">wrapped-prompt.txt</span><span class="copy"><b class="ic"></b>Copy prompt</span></div>
   <p><b class="t v">ROLE</b>You are my LinkedIn Wrapped studio inside Claude Code. One analytics file in, one shareable 2026 Wrapped out. Run everything on my computer. <mark>Free tools only</mark>: Python, HTML, Playwright, ffmpeg.</p>
@@ -43,8 +43,8 @@ window.seek=function(t){const T=6.4,per=T/8,tt=((t%T)+T)%T,k=Math.floor(tt/per),
  document.querySelector('.l1').style.transform=`translate(${-14*Math.sin(t*0.98)}px,${10*Math.sin(t*0.98)}px) rotate(-8deg)`;
  document.querySelector('.l2').style.transform=`translate(${12*Math.sin(t*0.98)}px,${-8*Math.sin(t*0.98)}px) rotate(10deg)`;
  document.querySelector('.b1').style.transform=`scale(${1+.04*Math.sin(t*2)})`;
- document.querySelector('.b3').style.transform=`rotate(${t*14}deg)`;
- document.querySelector('.badge').style.transform=`rotate(${-8+2*Math.sin(t*3)}deg)`;
+ 
+ 
  document.querySelector('.copy').style.transform=`scale(${1+.05*Math.max(0,Math.sin(t*Math.PI*1.25))})`;}
-seek(0.2);document.body.dataset.fit='1';
+;document.fonts.ready.then(()=>{const s=document.querySelector('.sheet'),b=document.querySelector('.badge'),c=document.querySelector('.cap');const y=s.offsetHeight+28;b.style.top=y+'px';c.style.top=(y+b.offsetHeight+24)+'px';seek(0.2);document.body.dataset.fit='1';});
 </script></body></html>
