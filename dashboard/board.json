@@ -22401,15 +22401,17 @@
    },
    "status": {
     "instagram": "posted",
-    "youtube": "ready",
+    "youtube": "posted",
     "tiktok": "posted",
     "facebook": "posted",
-    "pinterest": "ready"
+    "pinterest": "posted"
    },
    "posted": {
     "instagram": "2026-12-05T10:33",
     "facebook": "2026-12-05T10:34",
-    "tiktok": "2026-12-05T10:41"
+    "tiktok": "2026-12-05T10:41",
+    "youtube": "2026-12-05T12:09",
+    "pinterest": "2026-12-05T12:10"
    },
    "copy": {
     "instagram": [
@@ -59264,13 +59266,19 @@
    "title": "LinkedIn: 8 free Hugging Face AI courses, in the order I'd take them (roadmap GIF, links inline)",
    "note": "Sat Dec 5 · LinkedIn 12 to 1 PM PKT, GIF, all 8 course links inline (Dec 4 decision). C1 = Context Course tip + Substack. FB profile, Substack Note and Pinterest get the still PNG, X gets the GIF with links in 2 replies. Charlie-style roadmap (r18), framework charlie, every detail from the course pages Dec 4. Do the 90 after posting: npm run li:90 -- done --date 2026-12-05.",
    "status": {
-    "linkedin": "ready",
-    "facebook": "ready",
-    "substack_note": "ready",
-    "x": "ready",
-    "pinterest": "ready"
+    "linkedin": "posted",
+    "facebook": "posted",
+    "substack_note": "posted",
+    "x": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-12-05T11:57",
+    "facebook": "2026-12-05T12:02",
+    "substack_note": "2026-12-05T12:03",
+    "x": "2026-12-05T12:07",
+    "pinterest": "2026-12-05T12:09"
+   },
    "copy": {
     "linkedin": [
      {
@@ -59323,7 +59331,8 @@
      }
     ]
    },
-   "alt": "A white infographic titled 8 free Hugging Face courses, in the order I'd take them. A dark road snakes down the middle with numbered pins 1 to 8 and a START HERE marker. Each pin points to a pastel level card: 1 The Context Course (skills, MCP, plugins, subagents, hooks; taught on Claude Code, Codex and OpenCode; 2 certificates), 2 MCP Course (built with Anthropic; 2 free certificates), 3 AI Agents Course (smolagents, LlamaIndex, LangGraph; 2 free, no deadline), 4 LLM Course (12 chapters; no certificate yet), 5 a smol course (fine-tuning; 2 free certificates), 6 Audio Course (completion and honors), 7 Deep RL Course (Doom and Space Invaders; low maintenance), 8 Computer Vision Course (13 units; no certificate). The road ends at a finish card: 6 free certificates. Byline: Muhammad Shadab Shams with his sticker. Footer: free weekly AI build guide at shadabdoai.substack.com."
+   "alt": "A white infographic titled 8 free Hugging Face courses, in the order I'd take them. A dark road snakes down the middle with numbered pins 1 to 8 and a START HERE marker. Each pin points to a pastel level card: 1 The Context Course (skills, MCP, plugins, subagents, hooks; taught on Claude Code, Codex and OpenCode; 2 certificates), 2 MCP Course (built with Anthropic; 2 free certificates), 3 AI Agents Course (smolagents, LlamaIndex, LangGraph; 2 free, no deadline), 4 LLM Course (12 chapters; no certificate yet), 5 a smol course (fine-tuning; 2 free certificates), 6 Audio Course (completion and honors), 7 Deep RL Course (Doom and Space Invaders; low maintenance), 8 Computer Vision Course (13 units; no certificate). The road ends at a finish card: 6 free certificates. Byline: Muhammad Shadab Shams with his sticker. Footer: free weekly AI build guide at shadabdoai.substack.com.",
+   "skipped": {}
   },
   {
    "id": "reel-172",
