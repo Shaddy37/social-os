@@ -56875,14 +56875,14 @@
    "posted": {}
   },
   {
-   "id": "fbg-2026-12-10-meme-claude-readme-typo-summary-md",
+   "id": "fbg-2026-12-10-meme-claude-no-yes-purple",
    "type": "facebook",
-   "title": "FB group meme: Claude turns one typo fix into 5 .md files",
-   "made": "2026-12-06",
-   "format": "pencil 2-panel meme (700K template)",
+   "title": "FB group meme: Claude says no to clean UI, yes to purple",
+   "made": "2026-12-02",
+   "format": "new-format meme (logo heads, Dec 2 strategy)",
    "style": "meme",
    "files": {
-    "main": "files/2026-12-10/fbg-meme-claude-readme-typo-summary-md.png"
+    "main": "files/2026-12-10/fbg-meme-claude-no-yes-purple.png"
    },
    "status": {
     "facebook_group": "ready"
@@ -56891,14 +56891,14 @@
     "facebook_group": [
      {
       "label": "Version 1 (post in every AI group)",
-      "text": "Asked Claude Code to fix one typo. Got SUMMARY.md, CHANGES.md, NOTES.md and FINAL_SUMMARY_v2.md.\nHow many .md files did yours make today?"
+      "text": "Claude's design process in one picture."
      }
     ]
    },
-   "alt": "Two-panel pencil meme. Me: fix one typo in the README: a developer hands Claude a tiny scrap of paper. Claude: pushes a wheelbarrow of binders labeled SUMMARY.md, CHANGES.md, NOTES.md, FINAL_SUMMARY.md, FINAL_SUMMARY_v2.md while the developer is buried in paper.",
-   "thumb": "assets/thumbs/fbg-2026-12-10-meme-claude-readme-typo-summary-md.jpg",
+   "alt": "Two-row pencil meme: Claude rejects a clean simple UI and happily points at purple gradient on everything.",
+   "thumb": "assets/thumbs/fbg-2026-12-10-meme-claude-no-yes-purple.jpg",
    "due": "2026-12-10",
-   "note": "FB group meme on the 700K pencil 2-panel template (Me / Claude). Replaces the purple Drake meme (purple jokes retired). Post evening PKT. No links in the post.",
+   "note": "FB group meme, new logo-head format (Dec 2 strategy). Post evening PKT. No links in the post.",
    "posted": {}
   },
   {
@@ -59580,7 +59580,13 @@
     "keyword": "CREW",
     "text": "Here you go, the full setup for all 6 agents with every install command:\nhttps://gopickstack.com/reels/crew\n⠀\nBuild the Researcher first and run it on your niche tonight."
    },
-   "slot": "Mon Jan 4, 8:00 PM PKT"
+   "slot": "Mon Jan 4, 8:00 PM PKT",
+   "moved": {
+    "from": "2026-12-05",
+    "at": "2026-12-06T19:59"
+   },
+   "due": "2026-12-06",
+   "planned": "2026-12-06T19:59"
   },
   {
    "id": "reel-176",

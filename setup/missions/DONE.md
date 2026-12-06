@@ -255,4 +255,3 @@ fb184 · 2026-12-04 · 5 FB group memes Dec 4 to 8 (pencil template + mom)
 192 · 2026-12-05 · Sat Dec 5: Hugging Face courses caption swapped for the Charlie v2 (one line per course, (links below), 1,506 chars)
 194 · 2026-12-06 · Sun Dec 6: Lara story, my AGENTS.md lied to my AI agents for 26 days (confession GIF) + FB, Substack Note, X, Pinterest tabs; top-creator visual bar saved (references/top-creators-dec6). Retry of 193.
 fb185 · 2026-12-06 · Dec 10 purple meme swapped for README typo meme
-li186 · 2026-12-06 · diagram-design example stills fetched for OSS card
