@@ -1,0 +1,25 @@
+MISSION li186 RUN, 2026-12-06 14:59 UTC
+REPO stars 79789 forks 5607 license MIT desc Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+MIT License
+
+Copyright (c) 2025 Cathryn Lavery
+SHOT example-architecture {"x":84,"y":187.390625,"width":1232,"height":608}
+SHOT example-flowchart {"x":84,"y":115.390625,"width":1232,"height":752}
+SHOT example-sequence {"x":84,"y":125,"width":1232,"height":732.796875}
+SHOT example-quadrant {"x":84,"y":175.390625,"width":1232,"height":632}
+SHOT example-timeline {"x":84,"y":223.390625,"width":1232,"height":536}
+SHOT example-sankey {"x":84,"y":139.390625,"width":1232,"height":704}
+SHOT example-radar {"x":84,"y":175.390625,"width":1232,"height":632}
+SHOT example-git-graph {"x":44,"y":115.390625,"width":1312,"height":752}
+SHOT example-exploded-ai-stack {"x":84,"y":114.796875,"width":1232,"height":900}
+SHOT example-swimlane {"x":84,"y":187.390625,"width":1232,"height":608}
+SHOT example-gantt {"x":84,"y":175.390625,"width":1232,"height":632}
+SHOT example-er {"x":84,"y":187.390625,"width":1232,"height":608}
+SHOT example-wardley {"x":84,"y":199.390625,"width":1232,"height":584}
+SHOT example-venn {"x":84,"y":187.390625,"width":1232,"height":608}
+SHOT example-heatmap {"x":84,"y":175.390625,"width":1232,"height":632}
+SHOT example-axonometric-plan-coffee-shop {"x":84,"y":199.390625,"width":1232,"height":584}
+SHOT example-pyramid {"x":84,"y":175.390625,"width":1232,"height":632}
+SHOT example-kanban {"x":84,"y":239.6875,"width":1232,"height":503.421875}
+ZIP 4.0M files 40
+UPLOAD id=6d82147c-6276-420f-8139-a4f22bbb74ce.zip title=li186-dd-stills.zip
