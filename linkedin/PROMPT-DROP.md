@@ -1,53 +1,56 @@
-# The Drop: Shadab's #1 LinkedIn format (Dec 6, 2026)
+# The Drop: Shadab's #1 LinkedIn format (v3, Dec 6, 2026, 8:30 PM PKT)
 
-Shadab, Dec 6: "I am not just posting prompts... I want to give something to the audience... something real...
-People will follow me because I am giving something unique. Lots of people are talking about repos. I want to treat myself as a top person.
-I want to give something that people always need."
+Shadab, Dec 6 (correcting v2): "Get out of GoPickStack or ApePublish or this OS. I am not focusing on something that I build.
+Lots of people want to make a Zelva style animation because it is trending. He gave something that is working...
+We do not care if I built it or some other person built it, but it is working. I want an authentic thing that can work simply."
 
-The principle: GIVE, don't list. Every Drop hands the reader ONE real, ready-to-use thing from Shadab's own system,
-with proof that he built it and uses it, free to copy from his Substack. A repo list says "I read GitHub". A Drop says "I build, here's my thing".
-It builds his name in the niche, and it is the same thing he can later give (or sell) to users.
+The principle: find what lots of people want RIGHT NOW, and hand them a thing that WORKS for it.
+A repo list says "here are links". A Drop says "here is the working thing you were looking for, copy it".
+That is what makes him the top person in the niche, gets the Substack subscribe, and becomes something he can give or sell to users later.
 
 Trigger example: Hamza Khalid, Dec 6, "Paste this prompt into Claude Code. It makes animated folklore Shorts like Zelva Studio from one command."
-(references/top-creators-dec6/r30-hamza-khalid-prompt-drop-shorts.gif). A prompt is only ONE shape of a Drop.
+(references/top-creators-dec6/r30-hamza-khalid-prompt-drop-shorts.gif). Zelva had ~9.3M views in 14 videos by Nov 29, so people wanted it.
+
+## NOT about Shadab's own projects
+Do not build Drops (or Lara stories) around GoPickStack, ApePublish or the social OS unless Shadab asks. Topics come from what people want and discuss.
 
 ## Shapes a Drop can take
-- a prompt (Claude Code, Codex, OpenCode)
-- a file or template (AGENTS.md, CLAUDE.md, SKILL.md, a brief, a style guide)
-- a script or small tool (a checker, a generator, a gate)
-- a checklist or playbook (a routine, a review list)
-- a setup or config (an MCP config, a folder structure, an agent team)
-- a workflow or system (how a piece of his OS works, end to end)
+a prompt (Claude Code, Codex, OpenCode) · a workflow · a skill file · a script or small tool · a template · a checklist · a setup or config
 
-## The 5 rules (all 5 or it is not a Drop)
-1. It is HIS. Built or used in his own work (social-os, gopickstack, ApePublish). Never a repackaged list of other people's things.
-2. People always need it, or it is about something trending this week. Never stale, never an old model.
-3. It works today: copy, paste, done. Free tools only. [brackets] on every fill-in.
-4. Proof from his own work: his outputs, his commits, his numbers, his before/after. No proof = no post. Never fake or borrow proof.
+## The 5 rules
+1. Demand first: lots of people want it right now (trending this week, or asked about everywhere). Show Brain's proof of the demand in the brief.
+2. It WORKS: tested end to end before it ships (Brain runs it in the sandbox, and Shadab runs it once in Claude Code when it is a Claude Code prompt). Never post an untested prompt.
+3. Simple: copy, paste, done. Free or local tools only. [brackets] on every fill-in. A plan-first approval step and a one-line fix command for anything long.
+4. Real output in the visual: what the tested run actually produced. Never fake or borrow outputs.
 5. Free on Substack (shadabdoai.substack.com), linked in the post body. Shadab publishes the Substack post himself; Brain writes it copy-ready.
+Anyone's method is fine as long as it works; never copy another creator's text word for word, and never name the source in the post.
 
-## Caption skeleton
-Line 1: what it is + the tool, as a command or a claim ("Paste this into Claude Code." / "The AGENTS.md I use after my agents got lied to.")
-Line 2: what it does for the reader, in one line.
-Get it free here: [Substack link]
-What's inside: 5 to 7 dashes, one line each
-(bracket line: why it is safe or different, for example the approval step or the real mistake it fixes)
-Where I use it: 1 to 3 lines of proof from his own work
-The thing itself (or its best part) in the body when it fits
+## Caption skeleton (Hamza's order)
+Paste this prompt into [tool].
+It makes [the thing people want] from one command.
+⠀
+Get the copy-paste prompt here: [Substack link]
+⠀
+It runs your [input] through [N] stages: (5 to 7 dashes, one line each)
+(bracket line: the approval step, or why it is safe)
+⠀
+You also get: (4 to 5 dashes)
+⠀
+Here's the prompt: "[the full prompt]" (when it fits the 3,000 character limit)
+⠀
 One ask: save or repost
 
 ## Visual: the drop card (GIF)
-- One real object that IS the thing: a prompt card, a file card, a checklist, a terminal, a board. Not decoration.
-- Sticker face.png + one-line title + a "Copy" or "Get it free" chip + the tool's mark.
-- The real content, readable, key lines highlighted like a marker, with short margin notes on WHY a line exists.
-- A proof panel from his own work (outputs cycling, commits, numbers). That panel is usually the GIF motion.
-- Footer: name + Shadab Do AI newsletter + shadabdoai.substack.com.
+One window card that IS the thing (the prompt, the file, the tool), readable, with marker highlights on the key lines, sticker face.png,
+a one-line title "Make [thing] in [tool]", a "Copy prompt" chip, the tool's mark, and a proof panel cycling the REAL outputs of the tested run
+(the cycle is the GIF motion). Footer: name + Shadab Do AI newsletter + shadabdoai.substack.com.
+
+## Weekly mix (Shadab, Dec 6)
+7 LinkedIn posts a week: 3 to 4 Drops, 2 Charlie, 1 Lara.
+Lara stories are NOT limited to Shadab or GoPickStack: use any real story or problem people are discussing (another person's public story, with the facts checked), told in SLAY.
 
 ## Workflow
-1. Brain proposes the Drop from Shadab's real system (or a trending outcome) and Shadab picks.
-2. If it is a prompt or tool: Shadab runs it once and sends the outputs. If it is a file or system: Brain reads the real one in his repos.
-3. Brain writes the Substack post, the LinkedIn caption and the drop card GIF.
-4. Gate + board as usual. Gate support for "Framework: drop" ships with the first Drop (exactly 1 Substack link allowed).
-
-## Cadence
-Shadab decides. Proposal: 2 to 3 Drops a week inside the daily LinkedIn slot; a Lara story can set up the next day's Drop (problem story, then the fix).
+1. Brain finds what people want this week (with proof of demand) and proposes the Drop. Shadab picks.
+2. Brain builds and tests it in the sandbox. If it is a Claude Code prompt, Shadab runs it once and sends the output (or Brain's sandbox run is shown and labelled honestly).
+3. Brain writes the Substack post, the LinkedIn caption and the drop card GIF from the real output.
+4. Gate + board as usual. Gate support for "Framework: drop" ships with the first Drop (exactly 1 Substack link allowed in the body).
