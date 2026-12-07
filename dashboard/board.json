@@ -59513,13 +59513,19 @@
     "main": "files/2026-12-05/reel-175.mp4"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-12-06T22:49",
+    "facebook": "2026-12-06T22:49",
+    "youtube": "2026-12-06T23:02",
+    "tiktok": "2026-12-06T23:02",
+    "pinterest": "2026-12-06T23:06"
+   },
    "copy": {
     "instagram": [
      {
@@ -59586,7 +59592,8 @@
     "at": "2026-12-06T19:59"
    },
    "due": "2026-12-06",
-   "planned": "2026-12-06T19:59"
+   "planned": "2026-12-06T19:59",
+   "skipped": {}
   },
   {
    "id": "reel-176",
@@ -59689,13 +59696,15 @@
    "title": "LinkedIn: My AI agents followed a lie for 26 days (Lara story, confession GIF)",
    "note": "Sun Dec 6 · LinkedIn 12 to 1 PM PKT, GIF, Lara SLAY story, no links in the body. C1 = the check-5 prompt + Substack (post it right after publishing). FB profile, Substack Note and Pinterest get the still PNG, X gets the GIF. Every date and number from the gopickstack commits. Do the 90 after posting: npm run li:90 -- done --date 2026-12-06.",
    "status": {
-    "linkedin": "ready",
+    "linkedin": "posted",
     "facebook": "ready",
     "substack_note": "ready",
     "x": "ready",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-12-06T22:36"
+   },
    "copy": {
     "linkedin": [
      {
@@ -59740,7 +59749,8 @@
      }
     ]
    },
-   "alt": "A personal story graphic on a warm white background. A red tag reads MY MISTAKE, GOPICKSTACK. Title: The line my AI agents trusted for 26 days. A taped printout of AGENTS.md shows lines 19 to 23; line 22, Deploy target: Cloudflare Workers, is circled in red marker with the note WRONG. NEVER WAS. My site runs on Hostinger. Muhammad Shadab Shams appears large on the right with a speech bubble: My agents read this before every single task. Below, a calendar from Jul 15 to Aug 10 has 26 days crossed out in red and Aug 10 circled green as fixed. A yellow sticky note says: Dec 4. Found it again. In my AI assistant's memory. 116 days after the fix. Footer: free weekly AI build guide at shadabdoai.substack.com."
+   "alt": "A personal story graphic on a warm white background. A red tag reads MY MISTAKE, GOPICKSTACK. Title: The line my AI agents trusted for 26 days. A taped printout of AGENTS.md shows lines 19 to 23; line 22, Deploy target: Cloudflare Workers, is circled in red marker with the note WRONG. NEVER WAS. My site runs on Hostinger. Muhammad Shadab Shams appears large on the right with a speech bubble: My agents read this before every single task. Below, a calendar from Jul 15 to Aug 10 has 26 days crossed out in red and Aug 10 circled green as fixed. A yellow sticky note says: Dec 4. Found it again. In my AI assistant's memory. 116 days after the fix. Footer: free weekly AI build guide at shadabdoai.substack.com.",
+   "skipped": {}
   },
   {
    "id": "reel-177",
