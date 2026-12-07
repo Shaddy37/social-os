@@ -1,0 +1,176 @@
+﻿[IMAGE: images/cover.jpg]
+
+Spotify Wrapped dropped on December 2 and took over every timeline overnight. LinkedIn still does not give you one.
+
+Every December, a fresh wave of third-party LinkedIn Wrapped websites pops up to fill that gap. Almost all of them want one of three things: your browser session cookies, an OAuth login to your profile, or a paid subscription just to format numbers LinkedIn already hands you for free in three clicks.
+
+You do not need any of those sites. LinkedIn lets every account download a complete 365-day analytics spreadsheet (.xlsx) straight from your profile. Drop that file into an empty folder, open Claude Code, and paste one short prompt. Five minutes later you have 8 bold slides, an animated MP4, and a shareable GIF built entirely on your own computer with free local tools.
+
+A quick proof note before we start: I ran this exact prompt on my own 12-month export (Dec 5, 2025 to Dec 4, 2026) before writing a single word of this guide. Every stat, sheet reference, and slide shown below came straight out of that run.
+
+## What you get in this build
+
+- The exact click path to download your real 365-day LinkedIn analytics .xlsx file with zero browser extensions or third-party logins.
+- The verbatim single prompt tested end to end in Claude Code using only free local tools (Python, HTML, Playwright, and ffmpeg).
+- The "Go" verification gate that forces Claude to print every number alongside its exact Excel sheet and cell before drawing a single pixel.
+- My complete 8-slide 2026 output so you can see what comes out of a real export before you run it on yours.
+- Five surgical Fix commands to swap colors, tweak pacing, or change one slide without rebuilding the whole deck.
+- The downloadable reader-kit containing prompt.txt and ready-to-paste Fix commands.
+
+👉 Want one working AI build like this in your inbox every week? No fluff, no spam, no paywall. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+## Pick your lane before you start
+
+- The 5-minute lane (run it as-is): Download your LinkedIn .xlsx file, drop it in a blank folder, paste the prompt below, type "Go" after checking your numbers, and post your finished 8-slide deck or GIF.
+- The custom-brand lane (15 minutes): Swap the three palette colors inside the prompt to your own hex codes, pick which audience metric lands on slide 7, and use targeted Fix lines until every card matches your brand at phone width.
+
+## Step 1: Download your real 365-day LinkedIn export
+
+Skip every third-party wrapper and grab the source file straight from LinkedIn on desktop:
+
+1. Open your LinkedIn profile and click Post impressions inside your Analytics box (or go straight to Analytics from your creator dashboard).
+2. Change the date range dropdown at the top right from 7 days to Past 365 days.
+3. Click Export in the top-right corner. LinkedIn downloads a single Excel workbook named something like AggregateAnalytics_YourName_2025-12-05_2026-12-04.xlsx.
+
+Inside that one workbook sit five tabs: DISCOVERY (total impressions and unique members reached), ENGAGEMENT (every single day's impressions and engagements), TOP POSTS (your top posts ranked by impressions and engagements with URLs), FOLLOWERS (your total followers plus daily net gains), and AUDIENCE DEMOGRAPHICS (job titles, industries, seniority levels, company sizes, and top companies).
+
+Because the file stays in a local folder on your machine, nothing touches an external SaaS server and no sketchy browser extension ever sees your LinkedIn cookie.
+
+## Step 2: Set up a clean folder and open Claude Code
+
+Create a fresh folder on your desktop (for example linkedin-wrapped), copy your exported spreadsheet inside, and rename it to linkedin-2026.xlsx so the prompt matches it cleanly.
+
+Open your terminal inside that folder and launch Claude Code with claude. You do not need paid APIs, paid video SaaS, or Canva templates. The prompt restricts Claude Code to four free local tools: Python (to read the spreadsheet cleanly with openpyxl), HTML and CSS (to build the 8 crisp 1080x1350 slides), Playwright (to screenshot and capture smooth frame animations in Chromium), and ffmpeg (to stitch wrapped.mp4 and compress wrapped.gif under 8 MB).
+
+If Python, Playwright, or ffmpeg is missing on your machine, Claude Code checks first and tells you the exact install command (or installs the local package when you approve it).
+
+## Step 3: Paste the exact tested prompt
+
+Replace the three bracketed spots ([./linkedin-2026.xlsx] if you kept another filename, [violet, magenta, orange] if you want your own colors, and [Your Name]), then paste the whole block into Claude Code:
+
+```
+ROLE: You are my LinkedIn Wrapped studio inside Claude Code. One analytics file in, one shareable 2026 Wrapped out. Run everything on my computer. Free tools only: Python, HTML, Playwright, ffmpeg.
+
+INPUT: My LinkedIn analytics export: [./linkedin-2026.xlsx]
+
+READ: Use only numbers in the file: impressions, members reached, followers, best month, best day, top post, top job title and industry. Never invent, round up or estimate a number.
+
+CHECK: Before you draw anything, show me every stat with the sheet and cell it came from. Wait for "Go".
+
+SLIDES: [8] slides, 1080x1350. One stat per slide: a huge number, one short line. Last slide = a summary card.
+
+STYLE: Spotify Wrapped energy. Flat bold colour blocks in [violet, magenta, orange], a chunky upright font, big simple shapes.
+
+MOTION: 2.5 seconds per slide. Numbers count up. Shapes slide in.
+
+NAME: Put [Your Name] on the first and last slide.
+
+OUTPUT: 8 PNGs, wrapped.mp4 and wrapped.gif under 8 MB.
+
+FIX: When I write "Fix: [slide] [issue]", change only that.
+```
+
+Keep every section label intact. Each one blocks a specific AI failure mode: READ keeps the agent focused on the numbers people actually care about, CHECK stops hallucinated math cold, SLIDES enforces one stat per screen so slides stay readable on mobile, and FIX prevents Claude from rewriting seven good slides when you only wanted to nudge slide four.
+
+## Step 4: Why the "Go" gate is the most important line
+
+Most people skip straight to visuals and never notice the AI quietly misread a date column or summed a header row. On a public LinkedIn post, one wrong follower number wrecks your credibility in ten seconds.
+
+> Never let an AI draw a chart before it shows you the exact sheet and cell every number came from.
+
+When you run the prompt above, Claude Code reads your workbook with Python and stops cold before writing a single line of HTML. Here is the exact verification ledger it printed from my real export before I typed Go:
+
+Date window
+Dec 5, 2025 to Dec 4, 2026 · source: DISCOVERY!B1
+
+Total impressions
+552,100 total (1,513 a day average) · source: DISCOVERY!B2
+
+Members reached
+256,808 unique people · source: DISCOVERY!B3
+
+Total engagements
+14,325 reactions, comments, and clicks · source: ENGAGEMENT!C summed
+
+Best month
+March 2026 with 283,465 impressions (51% of the whole year) · source: ENGAGEMENT!A:B summed by month
+
+Best single day
+March 16, 2026 with 50,666 impressions in 24 hours · source: ENGAGEMENT!A103 and B103
+
+Top post
+March 14, 2026 with 79,372 impressions and 2,735 engagements · source: TOP POSTS!F4, G4, and C4
+
+Network growth
++6,956 new followers gained, reaching 8,817 total · source: FOLLOWERS!B4:B summed and FOLLOWERS!B1
+
+Top reader profile
+Founder (8%, AUDIENCE DEMOGRAPHICS!B40) · IT Services and IT Consulting (26%, B50) · 11 to 50 employees (15%, B22) · Entry seniority (31%, B31)
+
+Spend thirty seconds scanning that list against your spreadsheet. If every cell matches, type Go and let Claude Code render the full pack.
+
+👉 Know a founder or creator who posted on LinkedIn all year and still has no idea which single month carried their growth? Forward them this prompt.
+
+## Step 5: What comes out (my real 2026 run)
+
+Once I typed Go, Claude Code wrote a clean HTML deck, captured all eight 1080x1350 PNG slides in headless Chromium, and rendered both an animated wrapped.mp4 (1.1 MB) and a looping wrapped.gif (684 KB). Here are all eight slides from my actual run:
+
+[IMAGE: images/wrapped-8-slides.png] Caption: All 8 slides rendered straight from my Dec 5, 2025 to Dec 4, 2026 LinkedIn analytics export.
+
+Looking at your year on eight bold cards exposes patterns a raw spreadsheet hides. Three numbers jumped out at me immediately:
+
+- One month carried half the year: March alone brought 283,465 impressions, which is 51% of the entire 365-day total. My single biggest day (March 16, 50,666 views) rode the tail of my top post from March 14 (79,372 views).
+- Unique reach beats vanity impressions: 256,808 different people saw my posts across the year, not just the same small circle scrolling past twice.
+- Pick the demographic that fits your audience: LinkedIn's export includes city, company, seniority, job title, and industry. I put Job Title (Founder, 8%) and Industry (IT Services, 26%) on slide 7 and left city out so the deck speaks to a global readership.
+
+Slide 8 pulls the six headline numbers onto one summary card so readers who do not watch the whole loop still get the full picture in two seconds:
+
+[IMAGE: images/wrapped-summary-card.png] Caption: Slide 8 summary card: clean enough to post as a single image on X, Threads, or the end of a LinkedIn PDF carousel.
+
+## Step 6: Polish one slide without rebuilding the deck
+
+Never reply with "make it look better." That triggers a full rewrite and usually breaks slides you already liked. Use the Fix: format wired into the last line of the prompt so Claude Code edits only the exact slide or setting you name:
+
+```
+Fix: [slide 1] Change the background to #0F172A and the accent circle to #38BDF8.
+Fix: [slide 4] Highlight the second-highest month in magenta too so the two spikes compare cleanly.
+Fix: [slide 7] Swap job title for top company size from AUDIENCE DEMOGRAPHICS!B22.
+Fix: [slide 8] Replace the bottom-right footer text with my Substack handle.
+Fix: [motion] Slow every slide hold from 2.5 seconds to 3.0 seconds and keep wrapped.gif under 8 MB.
+```
+
+You can post the output three ways on LinkedIn: upload the 8 PNGs merged into a vertical PDF carousel, upload wrapped.mp4 as a native video, or upload wrapped.gif as a looping image card so the slides turn automatically in the feed without anyone clicking play.
+
+## What to skip
+
+- Skip cookie-based Wrapped web apps: Any site asking for your li_at session cookie or unofficial Chrome extension access is a security and account-restriction risk you do not need.
+- Skip live browser-scraping prompts: Do not tell an agent to log into LinkedIn and scrape your analytics dashboard. The official Export button gives cleaner data in five seconds and stays completely inside LinkedIn's rules.
+- Skip 30 MB uncompressed GIFs: LinkedIn caps GIF uploads at 500 frames and compresses heavy files aggressively. Keeping wrapped.gif under 8 MB with a clean 256-color palette per run keeps the typography sharp.
+
+## Honest limits and what breaks in practice
+
+- 365-day rolling window: LinkedIn's analytics export caps at the past 365 days, not a strict Jan 1 to Dec 31 calendar year unless you export right on December 31.
+- Top 50 posts cap: The TOP POSTS tab only includes your top 50 posts by impressions and top 50 by engagements, not every single post you published all year.
+- Slightly different tab names on some accounts: Older or non-English LinkedIn exports occasionally label a column differently. Because the prompt runs a Python inspection and stops at the CHECK gate, Claude surfaces the exact column names before drawing anything.
+- First-time setup takes two extra minutes: If Playwright Chromium or ffmpeg is not installed yet on your laptop, the very first run spends a couple of minutes installing them. Every run after that takes seconds.
+- Check mobile legibility before posting: Open your rendered PNGs on your phone or shrink your browser window to 390px wide. If a long job title or industry name wraps onto three lines, fire one Fix: [slide 7] line to shorten the label.
+
+## Quick answers
+
+Does this work on both Mac and Windows? Yes. Python, Playwright, and ffmpeg all run natively on macOS, Windows, and Linux inside Claude Code.
+
+Does any of my analytics data get uploaded to a third-party website? No external analytics tool ever sees your file. Python parses the spreadsheet locally, Chromium renders the HTML locally, and ffmpeg builds the video and GIF locally. (Claude Code reads the sheet summary in your terminal session to verify the numbers and write the HTML.)
+
+Can I run this in Codex or OpenCode instead of Claude Code? Yes. Swap "Claude Code" in the first sentence for Codex or OpenCode. The workflow uses standard local Python, HTML, Playwright, and ffmpeg, with zero vendor lock-in.
+
+What if I only started posting a few months ago? It still works. LinkedIn's export simply has zero-impression rows for earlier months, and Claude highlights your actual active peak month and best day.
+
+## If you only do one thing tonight
+
+Download your 365-day LinkedIn .xlsx export right now and run the prompt up to the CHECK stop, even if you wait until tomorrow to render the slides. Seeing which exact month and single post carried half your year is worth five minutes on its own.
+
+👉 Run the prompt on your own export and drop the one stat that surprised you most in the comments. Mine was March carrying 51% of the entire year. I read and reply to every one.
+
+👉 Next Sunday (Dec 13), I am showing how to reverse-engineer any winning visual design with Claude Vision: turning a layout reference into clean JSON specs, binding your own brand colors, and running automatic Playwright pixel checks. Subscribe to Shadab Do AI (https://shadabdoai.substack.com) so it lands in your inbox free.
+
+P.S. Spotify Wrapped owns every timeline in December. If you want to see real LinkedIn Wrapped decks built from real exports instead of generic year-in-review threads, restack this so more builders try it.

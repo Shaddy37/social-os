@@ -115,3 +115,7 @@ Models default to polite flattery and the same safe '7/10' answers. Run one loca
 
 ## 2027-03-30 · Inbox Zero Without a Paid Tool: Claude Sorts a Week of Email, Drafts the Replies in Your Voice, and Never Sends Anything (Plus a Checker That Catches Phishing and AI-Aimed Emails)
 - Files: dashboard/files/substack/2027-03-30-inbox-zero-no-paid-tool/ · 1,862 words · reader kit 12 tests
+
+## 2026-12-07 · Make Your Own 2026 LinkedIn Wrapped in Claude Code (1 Prompt, 100% Local) [POSTED]
+LinkedIn still won't give you a Wrapped, and third-party apps want your login. Drop your free 365-day export into a folder, paste one prompt, and get 8 slides, an MP4, and a GIF in 5 minutes.
+2,317 words · reader kit 3 files · Live: https://shadabdoai.substack.com/p/make-your-own-2026-linkedin-wrapped · `dashboard/files/substack/2026-12-07-linkedin-wrapped/` · board card `substack-2026-12-07-linkedin-wrapped`

@@ -1,0 +1,5 @@
+﻿Fix: [slide 1] Change the background to #0F172A and the accent circle to #38BDF8.
+Fix: [slide 4] Highlight the second-highest month in magenta too so the two spikes compare cleanly.
+Fix: [slide 7] Swap job title for top company size from AUDIENCE DEMOGRAPHICS!B22.
+Fix: [slide 8] Replace the bottom-right footer text with my Substack handle.
+Fix: [motion] Slow every slide hold from 2.5 seconds to 3.0 seconds and keep wrapped.gif under 8 MB.

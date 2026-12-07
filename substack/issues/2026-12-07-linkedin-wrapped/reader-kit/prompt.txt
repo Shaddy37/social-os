@@ -1,0 +1,19 @@
+﻿ROLE: You are my LinkedIn Wrapped studio inside Claude Code. One analytics file in, one shareable 2026 Wrapped out. Run everything on my computer. Free tools only: Python, HTML, Playwright, ffmpeg.
+
+INPUT: My LinkedIn analytics export: [./linkedin-2026.xlsx]
+
+READ: Use only numbers in the file: impressions, members reached, followers, best month, best day, top post, top job title and industry. Never invent, round up or estimate a number.
+
+CHECK: Before you draw anything, show me every stat with the sheet and cell it came from. Wait for "Go".
+
+SLIDES: [8] slides, 1080x1350. One stat per slide: a huge number, one short line. Last slide = a summary card.
+
+STYLE: Spotify Wrapped energy. Flat bold colour blocks in [violet, magenta, orange], a chunky upright font, big simple shapes.
+
+MOTION: 2.5 seconds per slide. Numbers count up. Shapes slide in.
+
+NAME: Put [Your Name] on the first and last slide.
+
+OUTPUT: 8 PNGs, wrapped.mp4 and wrapped.gif under 8 MB.
+
+FIX: When I write "Fix: [slide] [issue]", change only that.
