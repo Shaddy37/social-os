@@ -1,0 +1,13 @@
+MISSION 203 RUN (sb203), 2026-12-07 05:22 UTC
+unzipped 4378418 bytes
+OK dashboard/files/substack/2026-12-07-linkedin-wrapped/02-ARTICLE-TO-PASTE.html 1636132 bytes
+OK dashboard/files/substack/2026-12-07-linkedin-wrapped/images/cover.jpg 566165 bytes
+OK setup/missions/203/pieces.json 19870 bytes
+OK setup/missions/203/apply203.cjs 2289 bytes
+FINAL ADDED substack-2026-12-07-linkedin-wrapped | status {"substack":"posted"} | posted {"substack":"2026-12-07"} | url https://shadabdoai.substack.com/p/make-your-own-2026-linkedin-wrapped | missing none
+UPDATED substack/ALL-ISSUES.md
+SUBSTACK CARDS ON BOARD: 34
+board.json valid
+LINKCHECK server up true | pieces 1274 | local links 3731 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1272,"bad":0},"main":{"ok":1165,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"note_image":{"ok":1,"bad":0},"pin":{"ok":10,"bad":0},"slide":{"ok":670,"bad":0},"slides":{"ok":111,"bad":0},"cover":{"ok":42,"bad":0},"still":{"ok":5,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":31,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":1,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":1,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":150,"bad":0},"start_here":{"ok":31,"bad":0},"diagram":{"ok":29,"bad":0},"summary":{"ok":1,"bad":0}}
+COMMITTED
