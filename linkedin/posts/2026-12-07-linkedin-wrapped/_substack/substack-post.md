@@ -5,7 +5,7 @@ COVER IMAGE: slide-8.png (the summary card)
 
 ---
 
-Spotify Wrapped landed on December 2. Since then my feed has been full of the same question: where is my LinkedIn Wrapped?
+Spotify Wrapped landed on December 2. Since then LinkedIn has been full of the same question: where is my LinkedIn Wrapped?
 
 LinkedIn doesn't make one. The free Wrapped sites that popped up this week ask you to upload your analytics or paste your profile into their tool.
 
@@ -17,7 +17,7 @@ I tested it on my own export before sharing it. These are the real slides it mad
 
 ## What you need
 
-- Claude Code (it installs Python, Playwright and ffmpeg for you if they're missing)
+- Claude Code (if Python, Playwright or ffmpeg are missing, it asks to install them)
 - Your LinkedIn analytics export (an .xlsx file)
 - About 15 minutes
 
@@ -80,9 +80,9 @@ Type: Fix: [slide number] [what's wrong]. For example: Fix: slide 4 the number i
 
 Every Wrapped is a list of claims about you. If one number is invented or rounded up, your network will be the first to notice. The prompt only uses numbers from your file, and it shows you where each one came from.
 
-## What I changed on mine
+## Make it yours
 
-My top city was on the audience slide. I swapped it for job title and industry, because who reads me matters more than where. You can do the same: write "Fix: slide 7 use job title and industry".
+The audience slide uses your top job title and industry, because who reads you matters more than where they live. Want your top location instead? Type: Fix: slide 7 use my top location. Want your own colours? Change [violet, magenta, orange] in the STYLE line before you paste.
 
 ---
 

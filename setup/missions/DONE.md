@@ -262,3 +262,4 @@ li186 · 2026-12-06 · diagram-design example stills fetched for OSS card
 198 · 2026-12-06 · Mon Dec 7 Drop: visual v3 (full prompt, Charlie-style faded logos, no summary box).
 199 · 2026-12-06 · Mon Dec 7 Drop visual v4 (pro pass) + linkedin/DESIGN-QA.md (the pro designer pass, standing rule).
 201 · 2026-12-06 · Mon Dec 7 Drop v5 on the board: headline + line 1 'Make your own LinkedIn Wrapped in Claude Code', mascot, slower eased swipe, no kicker strip.
+202 · 2026-12-07 · Mon Dec 7: final Substack post text on the board (no unverified lines).
