@@ -22,8 +22,8 @@ The only Instagram account is now **@shadabdo.ai** (https://www.instagram.com/sh
   as his character inside comics.
 
 ## Name field (searchable, 30 chars max, Dec 8)
-Recommended: Shadab | Claude Code & AI Tools
-Alt: Shadab | AI Agents & Vibe Coding
+Recommended (30): Shadab | Claude Code, AI Tools
+Alt (25): Shadab | Vibe Coding + AI
 
 ## Bio (Instagram max 150 characters, Dec 8)
 Recommended (A):
