@@ -11956,9 +11956,11 @@
     "main": "files/2026-11-27/fbg-meme-vibe-day-30.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-12-08T20:58"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -11977,7 +11979,8 @@
    },
    "alt": "Two-panel pencil meme. Top: Vibe coding day 1, a cocky developer in sunglasses throwing a programming book in the trash while the Claude-head man types. Bottom: Day 30, the developer crying at night digging the book out while the Claude-head man pats their shoulder.",
    "thumb": "assets/thumbs/fbg-2026-11-27-meme-vibe-day-30.png",
-   "due": "2026-12-05"
+   "due": "2026-12-05",
+   "skipped": {}
   },
   {
    "id": "fbg-2026-11-27-meme-dark-mode-rust",
@@ -50539,9 +50542,11 @@
     "src_texts": "threads/THREADS-posts-2026-12-08.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-12-08T21:16"
+   },
    "copy": {
     "threads": [
      {
@@ -50553,7 +50558,8 @@
    "alt": "Screenshot of the neuregex/freefield README on GitHub",
    "thumb": "assets/thumbs/2026-12-08-threads-free-freefield.png",
    "format": "threads",
-   "notes": "18:00 PKT · free\nFACTS (never posted)\n• Rebuilds Higgsfield creative apps on ComfyUI: README\n• 120 apps (119 ready): README\n• 64 apps, 22.9 GB default packs: README\n• FLUX 3 Image Klein: README\n• 1,759 stars, created 2026-10-20 (GitHub)"
+   "notes": "18:00 PKT · free\nFACTS (never posted)\n• Rebuilds Higgsfield creative apps on ComfyUI: README\n• 120 apps (119 ready): README\n• 64 apps, 22.9 GB default packs: README\n• FLUX 3 Image Klein: README\n• 1,759 stars, created 2026-10-20 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-12-08-threads-oss-reason-network",
@@ -51055,9 +51061,11 @@
     "src_texts": "threads/THREADS-posts-2026-12-08.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-12-08T21:19"
+   },
    "copy": {
     "threads": [
      {
@@ -51069,7 +51077,8 @@
    "alt": "clown meme: Let the AI write the code / Let the AI write the tests / Let the AI review the PR / Get paged at 3 AM",
    "thumb": "assets/thumbs/2026-12-08-threads-meme-full-automation.jpg",
    "format": "threads",
-   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"clown\" template, no factual claim. Spec: threads/memes/2026-12-08-clown.json"
+   "notes": "20:30 PKT · meme\nFACTS (never posted)\n• Meme on the real \"clown\" template, no factual claim. Spec: threads/memes/2026-12-08-clown.json",
+   "skipped": {}
   },
   {
    "id": "2026-12-09-threads-meme-galaxy-brain-move",
@@ -60162,13 +60171,19 @@
    "title": "LinkedIn Drop: LinkedIn Wrapped 2026 in Claude Code (prompt card + real Wrapped GIF)",
    "note": "Mon Dec 7 · FIRST publish the Substack post (slug linkedin-wrapped-claude-code, text + images in the Substack tab), THEN LinkedIn 12 to 1 PM PKT with the GIF. One Substack link in the body (Drop format). C1 = export steps + fix command. Do the 90 before posting (Shadab). Tested on Shadab's real export: 8 slides, MP4, GIF.",
    "status": {
-    "linkedin": "ready",
-    "facebook": "ready",
-    "substack_note": "ready",
-    "x": "ready",
-    "pinterest": "ready"
+    "linkedin": "posted",
+    "facebook": "posted",
+    "substack_note": "posted",
+    "x": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-12-07T10:20",
+    "substack_note": "2026-12-07T10:29",
+    "facebook": "2026-12-07T10:29",
+    "pinterest": "2026-12-07T10:32",
+    "x": "2026-12-07T10:33"
+   },
    "copy": {
     "linkedin": [
      {
@@ -60212,7 +60227,8 @@
       "text": "Title: Make Your LinkedIn Wrapped 2026 in Claude Code (Free Prompt)\nDescription: Turn your LinkedIn analytics export into a Spotify Wrapped style year in review with one Claude Code prompt. 8 animated slides, GIF and MP4, free tools, your data stays on your computer.\nLink: https://shadabdoai.substack.com/p/linkedin-wrapped-claude-code"
      }
     ]
-   }
+   },
+   "skipped": {}
   },
   {
    "id": "substack-2026-12-07-linkedin-wrapped",
