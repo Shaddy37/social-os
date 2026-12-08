@@ -1,0 +1,102 @@
+MISSION 204 RUN (li204), 2026-12-08 16:44 UTC
+unzipped 16422904 bytes
+OK dashboard/files/2026-12-09/li-pixel-claude-pet.gif 398927 bytes
+OK dashboard/files/2026-12-09/li-pixel-claude-pet-still.png 232327 bytes
+OK dashboard/assets/thumbs/li-2026-12-09-pixel-claude-pet.png 132487 bytes
+OK linkedin/posts/2026-12-09-pixel-claude-pet/linkedin.txt 1063 bytes
+OK linkedin/posts/2026-12-09-pixel-claude-pet/c1.txt 288 bytes
+OK linkedin/posts/2026-12-09-pixel-claude-pet/hooks.txt 601 bytes
+OK linkedin/posts/2026-12-09-pixel-claude-pet/brief.txt 1607 bytes
+OK linkedin/posts/2026-12-09-pixel-claude-pet/facts.txt 327 bytes
+OK linkedin/posts/2026-12-09-pixel-claude-pet/idea.md 647 bytes
+OK linkedin/posts/2026-12-09-pixel-claude-pet/review.md 1475 bytes
+OK linkedin/posts/2026-12-09-pixel-claude-pet/alt_text.txt 493 bytes
+OK linkedin/posts/2026-12-09-pixel-claude-pet/pixel-claude-pet.gif 398927 bytes
+OK linkedin/posts/2026-12-09-pixel-claude-pet/pixel-claude-pet.png 232327 bytes
+OK linkedin/posts/2026-12-09-pixel-claude-pet/_build/v1.html 14783 bytes
+OK linkedin/posts/2026-12-09-pixel-claude-pet/_build/a/face.png 762851 bytes
+OK dashboard/files/substack/2026-12-09-pixel-claude-pet/02-ARTICLE-TO-PASTE.html 3699032 bytes
+OK dashboard/files/substack/2026-12-09-pixel-claude-pet/images/cover.gif 2541747 bytes
+OK setup/missions/204/apply204.cjs 4379 bytes
+OK setup/missions/204/copy204.json 6425 bytes
+OK setup/missions/204/pieces.json 14843 bytes
+UNLOCKED  90 minutes logged for 2026-12-07
+li-visual-check linkedin/posts/2026-12-09-pixel-claude-pet | html 1 | red 0
+OK  layout "laptop-world" is new vs the last 7 posts
+OK  frame "scene" differs from the previous post (app-ui)
+li-caption-check linkedin/posts/2026-12-09-pixel-claude-pet/linkedin.txt: 1036 chars | red 0 | amber 2
+AMBER exactly one link (0.49x): give the full link list inline, or none
+AMBER 2 line(s) over 60 chars
+
+GATE linkedin/posts/2026-12-09-pixel-claude-pet
+
+files
+  PASS  c1.txt
+  PASS  visual: pixel-claude-pet.gif
+
+picture check (empty bands, blank first frame, size, edges)
+  WARN  pixel-claude-pet.gif: 810px wide, LinkedIn wants 1080
+  PASS  pixel-claude-pet.gif: picture check (810x1013, 1 warnings)
+  PASS  pixel-claude-pet.png: picture check (1080x1350, 0 warnings)
+
+reader brief (brief.txt)
+  PASS  reader brief filled
+  PASS  layout: screenshot
+
+idea check (idea.md)
+  PASS  idea check: GREENLIGHT (8/10)
+
+hook (rule 3)
+  PASS  line 1: 11 words, 49 chars
+  WARN  line 1: no number (41% of your winners have one)
+  PASS  lines 1 + 2 above the fold
+
+framework + daily 90 (linkedin/FRAMEWORKS.md)
+  PASS  framework: drop
+  WARN  no (bracket) or CAPS voice mark in lines 1 to 3
+  PASS  90-minute lock: 90 minutes logged for 2026-12-07
+
+hook menu (hooks.txt)
+  PASS  5 hook options, all inside rule 3
+
+body (rules 4, 7, 8, 9)
+  WARN  1036 characters (rule 4: 1,300 to 2,000 when the material is there)
+  PASS  one Substack link in the body (Drop format, linkedin/PROMPT-DROP.md)
+  PASS  no closing question
+
+slop scan (rule 16)
+  WARN  slop: Short for a build story [1036 chars]
+  WARN  slop: Exactly one link in the body [1 link]
+  PASS  slop scan: 0 red, 2 amber
+  PASS  brand words, claims and dashes clean in post, C1, C2
+
+numbers need a source (facts.txt)
+  PASS  2 numbers, all sourced
+
+copy fidelity (C1 matches the post)
+
+review vs past winners (review.md)
+  PASS  review done: 0 open defects, matches this version of the post
+
+voice (brand/voiceprint.json)
+  WARN  voice: line 1 is 49 chars, your winners run 56 to 98
+
+links are alive (C1, C2)
+  WARN  https://shadabdoai.substack.com/p/pixel-claude-pet answered 403 (site blocks checkers, open it once by hand)
+  PASS  1 links alive
+
+19 passed, 0 failed
+READY. Stamped .gate.json. Any edit from here voids it: run the gate again, then npm run dashboard:add.
+TEMPLATE li-2026-12-07-linkedin-wrapped
+ADDED li-2026-12-09-pixel-claude-pet
+FINAL li-2026-12-09-pixel-claude-pet | tabs linkedin,facebook,substack_note,x,pinterest | blocks linkedin:3 facebook:1 substack_note:2 x:1 pinterest:1
+FILE files/2026-12-09/li-pixel-claude-pet.gif ok
+FILE files/2026-12-09/li-pixel-claude-pet-still.png ok
+FILE assets/thumbs/li-2026-12-09-pixel-claude-pet.png ok
+FINAL ADDED substack-2026-12-09-pixel-claude-pet | due 2026-12-09 | words 1639 | missing none
+UPDATED substack/ALL-ISSUES.md
+DUE 2026-12-09 19 | facebook:fbg-2026-12-09-fact-left-pad-eleven-lines, facebook:fbg-2026-12-09-take-distribution-kills, facebook:fbg-2026-12-05-meme-tightrope-production, facebook:fbg-2026-12-05-meme-claude-therapy, facebook:fbg-2026-12-22-meme-tests-pass-quiz, facebook:fbg-2026-12-26-meme-cave-chatgpt, facebook:fbg-2027-01-12-meme-dictn-agent, single:ig-2026-12-09-px-me-7pm-11pm, single:ig-2026-12-09-px-best-under-20, carousel:ig-2026-12-09-px-rf-asked-vs-built, x:x-2026-12-09-xv-bug-report, carousel:ig-2026-12-09-mp4-ai-search-tools, carousel:ig-2026-12-09-sc-chatbot-deck, threads:2026-12-09-threads-oss-agy-fast, threads:2026-12-09-threads-oss-minicpm-ocr, threads:2026-12-09-threads-meme-galaxy-brain-move, facebook:fbg-2026-12-09-meme-deepseek-interview-free, linkedin:li-2026-12-09-pixel-claude-pet, substack:substack-2026-12-09-pixel-claude-pet
+board.json valid
+LINKCHECK server up true | pieces 1276 | local links 3746 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1274,"bad":0},"main":{"ok":1167,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"note_image":{"ok":1,"bad":0},"slide":{"ok":670,"bad":0},"pin":{"ok":11,"bad":0},"slides":{"ok":112,"bad":0},"cover":{"ok":44,"bad":0},"still":{"ok":6,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":32,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":2,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":2,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":151,"bad":0},"start_here":{"ok":32,"bad":0},"diagram":{"ok":30,"bad":0},"summary":{"ok":1,"bad":0}}
+COMMITTED
