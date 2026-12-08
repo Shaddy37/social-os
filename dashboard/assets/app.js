@@ -18,7 +18,7 @@ const PL = {
   threads: { n: 'Threads', a: '@', c: '#101010' }
 };
 const TYPES = { linkedin: 'LinkedIn', reel: 'Reel', carousel: 'Carousel', single: 'Single', facebook: 'Facebook', x: 'X post', substack: 'Substack', note: 'Note', threads: 'Threads' };
-const GOALT = { linkedin: 'LinkedIn', reel: 'Reels', carousel: 'Carousel', single: 'Singles', facebook: 'Facebook', x: 'X posts' };
+const GOALT = { post: 'Carousel or single', linkedin: 'LinkedIn', reel: 'Reels', carousel: 'Carousel', single: 'Singles', facebook: 'Facebook', x: 'X posts' };
 const STATUS = ['ready', 'scheduled', 'posted'];
 const STATUS_ALL = ['ready', 'scheduled', 'posted', 'skipped'];
 const BANNED = ['—', '–', 'leverage', 'utilize', 'game-changer', 'game changer', 'delve', "let's dive in", 'what do you think?'];
@@ -98,8 +98,8 @@ function renderAgora() {
   const today = B.pieces.filter(p => dueOf(p) === day);
   const hr = new Date().getHours();
   const greet = hr < 12 ? 'Καλημέρα' : 'Καλησπέρα';
-  const tiles = Object.entries(B.goal).map(([t, g]) => {
-    const ps = today.filter(p => p.type === t), made = ps.length;
+  const tiles = Object.entries(goal()).map(([t, g]) => {
+    const ps = today.filter(p => isT(p, t)), made = ps.length;
     const tot = ps.reduce((a, p) => a + plats(p).length, 0), pd = ps.reduce((a, p) => a + done(p), 0);
     const pctPost = tot ? pd / tot : 0, pctMade = Math.min(1, made / g);
     return `<div class="card tile ${made >= g ? 'done' : ''}"><div class="lab">${(GOALT[t] || t).toUpperCase()}</div>
@@ -107,7 +107,7 @@ function renderAgora() {
       <div class="bar"><i style="width:${pctMade * 100 * (1 - pctPost)}%;background:var(--aegean)"></i><i style="width:${pctMade * 100 * pctPost}%;background:var(--olive)"></i></div>
       <div class="meta">${tot ? `${pd} of ${tot} platform posts live` : 'nothing made yet'}</div></div>`;
   }).join('');
-  const madeN = today.filter(p => B.goal[p.type]).length, goalN = Object.values(B.goal).reduce((a, b) => a + b, 0);
+  const madeN = today.filter(p => Object.keys(goal()).some(t => isT(p, t))).length, goalN = Object.values(goal()).reduce((a, b) => a + b, 0);
   const q = B.pieces.filter(p => !allPosted(p)).sort((a, b) => order(a) - order(b));
   const todayQ = q.filter(p => dueOf(p) === day);
   const later = q.filter(p => dueOf(p) > realToday && dueOf(p) !== day).sort((a, b) => dueOf(a).localeCompare(dueOf(b)) || order(a) - order(b));
@@ -165,11 +165,16 @@ const PLAN_DEFAULT = {
   pinterest: { reel: 2, carousel: 1, single: 1, linkedin: 1 },
   threads: { threads: 3 }
 };
-const plan = () => B.plan || PLAN_DEFAULT;
-const TN = { threads: ['Threads post', 'Threads posts'], reel: ['reel', 'reels'], carousel: ['carousel', 'carousels'], single: ['single image', 'single images'], linkedin: ['LinkedIn post', 'LinkedIn posts'], x: ['X post', 'X posts'], facebook: ['group post', 'group posts'], substack: ['article', 'articles'], note: ['note', 'notes'] };
+// Warm-up (mission 205): B.warmup = { from, until, plan, goal, note } overrides the plan between those days, then the normal plan comes back by itself.
+const warm = () => { const t = iso(new Date()); return B.warmup && t >= (B.warmup.from || '') && t <= B.warmup.until ? B.warmup : null; };
+const plan = () => warm()?.plan || B.plan || PLAN_DEFAULT;
+const goal = () => warm()?.goal || B.goal;
+// A 'post' slot is filled by a carousel or a single.
+const isT = (p, t) => t === 'post' ? (p.type === 'carousel' || p.type === 'single') : p.type === t;
+const TN = { post: ['carousel or single', 'carousels or singles'], threads: ['Threads post', 'Threads posts'], reel: ['reel', 'reels'], carousel: ['carousel', 'carousels'], single: ['single image', 'single images'], linkedin: ['LinkedIn post', 'LinkedIn posts'], x: ['X post', 'X posts'], facebook: ['group post', 'group posts'], substack: ['article', 'articles'], note: ['note', 'notes'] };
 const tn = (t, n) => (TN[t] || [t, t + 's'])[n === 1 ? 0 : 1];
 const nowLocal = () => new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 16);
-const postedOn = (d, pl, t) => B.pieces.filter(p => p.type === t && p.status?.[pl] === 'posted' && (p.posted?.[pl] || '').slice(0, 10) === d);
+const postedOn = (d, pl, t) => B.pieces.filter(p => isT(p, t) && p.status?.[pl] === 'posted' && (p.posted?.[pl] || '').slice(0, 10) === d);
 const manualN = (d, pl, t) => B.manual?.[d]?.[pl]?.[t] || 0;
 const setManual = (d, pl, t, n) => { B.manual = B.manual || {}; const o = (B.manual[d] = B.manual[d] || {}); (o[pl] = o[pl] || {})[t] = Math.max(0, n); };
 function dayScore(d) {
@@ -180,7 +185,7 @@ function dayScore(d) {
   return { need, got, left };
 }
 const rankDue = p => { const t = iso(new Date()), d = dueOf(p); return d === day ? 0 : d < t ? 1 : 2; };
-const candidates = (pl, t) => B.pieces.filter(p => p.type === t && p.status?.[pl] && !closed(p, pl)).sort((a, b) => rankDue(a) - rankDue(b) || dueOf(a).localeCompare(dueOf(b)));
+const candidates = (pl, t) => B.pieces.filter(p => isT(p, t) && p.status?.[pl] && !closed(p, pl)).sort((a, b) => rankDue(a) - rankDue(b) || dueOf(a).localeCompare(dueOf(b)));
 function trackerHTML() {
   const P = plan(), realToday = iso(new Date()), isToday = day === realToday;
   const cards = Object.entries(P).map(([pl, ts]) => {
@@ -208,7 +213,7 @@ function trackerHTML() {
     return `<button class="wd ${d === day ? 'on' : ''} ${d > realToday ? 'fut' : ''} ${d < realToday && pct < 1 ? 'short' : ''}" data-day="${d}" title="${nice(d)}: ${sc.got} of ${sc.need} posted"><span>${new Date(d + 'T12:00').toLocaleDateString('en-US', { weekday: 'short', day: 'numeric' }).toUpperCase()}</span><i style="--p:${Math.round(pct * 100)}%"></i><b>${sc.got}/${sc.need}</b></button>`;
   }).join('');
   return `<h2 class="sec">${isToday ? "TODAY'S" : nice(day).toUpperCase()} CHECKLIST</h2><p class="sub">One box per post. Tick it the moment you post. Boxes also fill by themselves when you mark a piece posted. Click a day to see what went out.</p>
-   <div class="wstrip">${strip}</div>${banner}<div class="trk">${cards}</div>`;
+   <div class="wstrip">${strip}</div>${warm() ? `<div class="tban"><b>Instagram warm-up until ${nice(B.warmup.until)}.</b> ${esc(B.warmup.note || '')}</div>` : ''}${banner}<div class="trk">${cards}</div>`;
 }
 function missedHTML() {
   const today = iso(new Date());
@@ -640,3 +645,4 @@ load().then(() => {
   const [v, ...kv] = location.hash.slice(1).split('&'); const a = Object.fromEntries(kv.map(x => x.split('=').map(decodeURIComponent)));
   if (VIEWS.some(x => x[0] === v)) view = v; if (a.day) day = a.day; render(); if (a.open) openPiece(a.open, a.pl);
 }).catch(e => { document.body.innerHTML = `<div style="padding:40px;font:16px sans-serif">Could not load the board: ${esc(e.message)}. Start it with <b>npm run dashboard</b>.</div>`; });
+/* m205 */

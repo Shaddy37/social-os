@@ -78,3 +78,6 @@ Open `/assets/vault.html` (sidebar: THE VAULT). The database of every piece on t
 - **Everywhere map**: per platform routed / posted / not yet / lost / re-posted, plus pieces posted everywhere and pieces never posted.
 - **Accounts**: `board.json -> accounts.<platform>` list. Retire the old one, add the new one. TikTok account 1 was retired on Nov 21 (zero-views account) and account 2 started the same day.
 - **Local videos**: download the MP4s once, run `node dashboard/vault-import.mjs ~/Downloads` (matches files to pieces by name, copies to `dashboard/files/vault/`, not in git). `--missing` lists what still has no local copy. The Vault then plays them offline.
+
+## Warm-up (Dec 8)
+`board.json -> warmup` = { from, until, plan, goal, note } overrides the daily plan between those two days, then `plan` comes back by itself. A `post` slot is filled by a carousel OR a single. Mission 205 set it for the new Instagram account @shadabdo.ai: 2026-12-08 to 2027-01-07, 1 reel + 1 carousel or single a day. Agents: make only those two Instagram pieces a day while it is on.

@@ -48,9 +48,9 @@
   const wd = d => new Date(d + 'T12:00').toLocaleDateString('en-US', { weekday: 'short' });
   const md = d => new Date(d + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
   const label = d => d === TODAY() ? 'today' : d === addD(TODAY(), 1) ? 'tomorrow' : nice(d);
-  const quota = t => Math.max(0, ...Object.values(plan()).map(o => o[t] || 0));
+  const quota = t => Math.max(0, ...Object.values(plan()).map(o => o[t] || ((t === 'carousel' || t === 'single') ? o.post : 0) || 0));
   const dead = p => plats(p).length > 0 && plats(p).every(k => p.status[k] === 'skipped');
-  const plannedOn = (d, t, not) => B.pieces.filter(p => p.type === t && dueOf(p) === d && !dead(p) && p.id !== not);
+  const plannedOn = (d, t, not) => B.pieces.filter(p => isT(p, t) && dueOf(p) === d && !dead(p) && p.id !== not);
   const neverPosted = p => !plats(p).some(k => p.status[k] === 'posted');
   const shelf = () => { const t = TODAY(), cut = addD(t, -60); return B.pieces.filter(p => dueOf(p) < t && neverPosted(p) && (p.made || '') >= cut).sort((a, b) => (b.made || '').localeCompare(a.made || '') || order(a) - order(b)); };
   const ageTxt = p => { const n = Math.round((new Date(TODAY() + 'T12:00') - new Date((p.made || TODAY()) + 'T12:00')) / DAY); return n <= 0 ? 'made today' : n === 1 ? 'made yesterday' : `made ${n} days ago`; };
@@ -90,7 +90,7 @@
 
   /* ---------- pick a shelf piece for one free slot ---------- */
   function fillPicker(d, t) {
-    const sh = shelf().filter(p => p.type === t), later = B.pieces.filter(p => p.type === t && dueOf(p) > d && !allPosted(p) && !dead(p)).sort((a, b) => dueOf(a).localeCompare(dueOf(b)));
+    const sh = shelf().filter(p => isT(p, t)), later = B.pieces.filter(p => isT(p, t) && dueOf(p) > d && !allPosted(p) && !dead(p)).sort((a, b) => dueOf(a).localeCompare(dueOf(b)));
     const item = (p, why) => `<button data-fp="${esc(p.id)}">${thumbOf(p) ? `<img src="${thumbOf(p)}" alt="">` : '<img alt="">'}<span><b>${esc(p.title)}</b><br><small>${why}</small></span></button>`;
     const el = document.createElement('div'); el.className = 'pickwrap';
     el.innerHTML = `<div class="pick card"><div class="ph"><b>${wd(d).toUpperCase()} ${md(d).toUpperCase()} · ${tn(t, 1).toUpperCase()}</b><span>Which one goes out ${label(d)}?</span></div>
@@ -103,7 +103,7 @@
   }
   function fillDay(d) {
     const sh = shelf(); let n = 0;
-    for (const t of typesInPlan()) { let gap = quota(t) - plannedOn(d, t).length; for (const p of sh.filter(x => x.type === t)) { if (gap <= 0) break; if (dueOf(p) >= TODAY()) continue; planOne(p, d); gap--; n++; } }
+    for (const t of typesInPlan()) { let gap = quota(t) - plannedOn(d, t).length; for (const p of sh.filter(x => isT(x, t))) { if (gap <= 0) break; if (dueOf(p) >= TODAY()) continue; planOne(p, d); gap--; n++; } }
     done1(n ? `${n} shelf ${n === 1 ? 'piece' : 'pieces'} planned for ${label(d)}` : 'Nothing on the shelf fits those slots');
   }
   function spread(d, t) {
@@ -115,10 +115,10 @@
 
   /* ---------- week ahead + nudge ---------- */
   function weekHTML() {
-    const T = TODAY(), types = typesInPlan(), sh = shelf(), shN = t => sh.filter(p => p.type === t).length;
+    const T = TODAY(), types = typesInPlan(), sh = shelf(), shN = t => sh.filter(p => isT(p, t)).length;
     const cards = [0, 1, 2, 3, 4, 5, 6].map(i => { const d = addD(T, i); let gaps = 0, fillable = 0;
       const rows = types.map(t => { const q = quota(t), n = plannedOn(d, t).length, g = Math.max(0, q - n); gaps += g; if (g && shN(t)) fillable += Math.min(g, shN(t));
-        return `<div class="wrow ${n >= q ? 'ok' : ''}"><span>${tn(t, q)}</span>${g && (shN(t) || B.pieces.some(p => p.type === t && dueOf(p) > d && !allPosted(p) && !dead(p))) ? `<button class="pq mini" data-fill="${d}|${t}" title="Pick an unposted ${tn(t, 1)} for ${nice(d)}">+ add</button>` : ''}<b>${Math.min(n, q)}/${q}</b></div>`; }).join('');
+        return `<div class="wrow ${n >= q ? 'ok' : ''}"><span>${tn(t, q)}</span>${g && (shN(t) || B.pieces.some(p => isT(p, t) && dueOf(p) > d && !allPosted(p) && !dead(p))) ? `<button class="pq mini" data-fill="${d}|${t}" title="Pick an unposted ${tn(t, 1)} for ${nice(d)}">+ add</button>` : ''}<b>${Math.min(n, q)}/${q}</b></div>`; }).join('');
       return `<div class="card wkd ${i === 0 ? 'today' : ''}"><div class="h"><b>${i === 0 ? 'TODAY' : i === 1 ? 'TMRW' : wd(d).toUpperCase()}</b><span>${md(d)}</span></div>${rows}${fillable ? `<button class="pq" data-fillday="${d}" title="Fill the free slots with the newest pieces on the shelf">Fill from shelf</button>` : gaps ? `<span style="font-size:11px;color:var(--terra);margin-top:4px">${gaps} to build</span>` : '<span style="font-size:11px;color:var(--olive);margin-top:4px">All planned</span>'}</div>`; }).join('');
     const tg = types.map(t => [t, Math.max(0, quota(t) - plannedOn(T, t).length)]).filter(([, g]) => g);
     const fits = tg.map(([t, g]) => [t, g, shN(t)]).filter(([, , s]) => s);
@@ -203,3 +203,4 @@
   }
   setInterval(remindTick, 60e3); setTimeout(remindTick, 5000);
 })();
+/* m205 */

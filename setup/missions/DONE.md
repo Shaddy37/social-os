@@ -265,3 +265,4 @@ li186 · 2026-12-06 · diagram-design example stills fetched for OSS card
 202 · 2026-12-07 · Mon Dec 7: final Substack post text on the board (no unverified lines).
 203 · 2026-12-07 · Substack article (Make Your Own 2026 LinkedIn Wrapped in Claude Code) logged to board as POSTED (https://shadabdoai.substack.com/p/make-your-own-2026-linkedin-wrapped).
 204 · 2026-12-08 · Wed Dec 9: pixel Claude pet Drop (Charlie OS world GIF + Charlie OS caption, prompt on Substack) + FB, Note, X, Pinterest tabs + Substack issue card with the one-shot kit.
+205 · 2026-12-08 · Instagram warm-up for @shadabdo.ai: board plan 1 reel + 1 carousel or single a day, Dec 8 to Jan 7, then the full plan returns by itself.
