@@ -7,10 +7,14 @@ Shadab's words: "last one get disabled made this now https://www.instagram.com/s
 The only Instagram account is now **@shadabdo.ai** (https://www.instagram.com/shadabdo.ai/).
 - @shadab.do.ai was disabled by Instagram. Do not track it, link it or put it on graphics.
 - Every NEW graphic, reel end card and caption carries **@shadabdo.ai** (Dec 9 onward). No re-renders of old posts.
-- Warm-up 7 days (Dec 8 to Dec 14): profile complete on day 1, then 1 post a day, normal scrolling, 5 to 10 real comments a day.
-  No follow sprees, no follow/unfollow, no third-party growth or scheduling tools that log in, no mass DMs, no link in every caption.
-  Full daily plan (2 reels, carousels, singles) starts Dec 15.
-- Reposting old content: originals only (his own reels/graphics, re-exported files, not downloaded IG copies with watermarks). Max 1 repost a day during warm-up.
+
+## WARM-UP MONTH (Dec 8 to Jan 7, mission 205)
+Shadab, Dec 8: "update board for one reel and one carousels or single just these 2 for a month lets warm my account".
+- Instagram gets exactly **1 reel + 1 carousel OR single a day**. Agents make only those two Instagram pieces a day. No extra reels, no second single.
+- The board (`board.json -> warmup`) shows that plan until Jan 7 and goes back to the full plan (2 reels + carousel + singles) on Jan 8 by itself.
+- Reels still route to YouTube, TikTok, Facebook profile and Pinterest as usual. LinkedIn, Facebook groups, X, Threads and Substack Note are not part of the warm-up.
+- Daily habits: normal scrolling, 5 to 10 real comments a day. No follow sprees, no follow/unfollow, no third-party growth or scheduling tools that log in, no mass DMs.
+- Reposting old content: originals only (re-exported files, not downloaded IG copies). It counts as that day's reel or post.
 
 ## Photo: CHOSEN Nov 6, on every social
 - **`instagram/library/profile/profile-sticker.png`**: his real photo as a white-bordered sticker on the violet to
@@ -46,11 +50,11 @@ Retired: any "Pakistan"/flag bio, "chai" bio, "200+ Workflows" bio (banned claim
 
 ## Also
 - Professional account: Creator, category Digital creator (shown on profile).
-- Posting window 20:00 to 23:00 PKT = 10 AM to 1 PM New York, 3 to 6 PM London. Reels 1PM + 8PM PKT after warm-up.
+- Posting window 20:00 to 23:00 PKT = 10 AM to 1 PM New York, 3 to 6 PM London. During the warm-up: reel at 1 PM PKT, carousel or single at 8 PM PKT.
 - Captions are written for search (PLAYBOOK.md section 5, CAPTIONS.md).
 
 ## History
 - Nov 5: @shadabdoai fresh start (no reach penalty, 0 views came from content and followers).
 - Nov 13: moved to @shadab.do.ai because @shadabdoai still got near-zero views.
 - Nov 15: @shadabdoai removed from tracking.
-- Dec 8: @shadab.do.ai disabled. New account @shadabdo.ai.
+- Dec 8: @shadab.do.ai disabled. New account @shadabdo.ai. Warm-up month starts (mission 205).
