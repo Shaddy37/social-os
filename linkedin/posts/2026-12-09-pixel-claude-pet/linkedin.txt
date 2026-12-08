@@ -1,0 +1,29 @@
+I keep Claude Code open in a side window all day.
+⠀
+So I gave it a pixel pet that waves when it needs me:
+⠀
+It's a free prompt you paste into Claude Code.
+It builds the pet on your own laptop in minutes.
+⠀
+What the pet shows you:
+- Asleep: the session ended, so the pet naps
+- Ready: it sits waiting for your next prompt
+- Stopped: you hit a usage limit or API error
+- Done: confetti, plus how long the whole job took
+- Needs you: a red flag, a soft chime and a pop-up
+- Working: the live step, like "Editing pricing.tsx"
+⠀
+How the prompt builds it:
+1. It reads 9 hooks Claude Code already fires
+2. It draws the pet on a small page in Chrome
+3. It pops that page out so it floats over every app
+⠀
+(Hooks: small scripts Claude Code runs at each step.)
+⠀
+The slow part of my day is never Claude. It's me noticing it stopped.
+⠀
+It backs up your settings first and waits for your Go.
+In my test run, each hook took 21 to 61 ms.
+⠀
+The full prompt and setup are free on my Substack.
+Get the prompt → https://shadabdoai.substack.com/p/pixel-claude-pet

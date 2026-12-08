@@ -1,0 +1,17 @@
+﻿images/cover.gif
+Placement: very top of the body. Upload images/cover.jpg as the post cover / social preview in Substack Settings.
+Caption: none
+Alt text: Risograph illustration in violet, magenta and orange: a laptop with a dark terminal on a desk, and a floating window above it holding the orange pixel Claude Code mascot, with an exclamation badge and chime rings pulsing around it.
+
+images/how-it-works.png
+Placement: under "How it works, in plain words", after "...turns each one into a mood:"
+Caption: The whole loop: four small parts, and nothing leaves your laptop.
+Alt text: Four-step diagram: Claude Code fires a hook, hook.js writes state.json, server.js serves the pet page on 127.0.0.1, and a Chrome or Edge Picture-in-Picture window keeps the pet on top.
+
+images/pet-6-states.png
+Placement: inside "Step 4: Start the pet and pop it out", after the paragraph about clicking Pop out
+Caption: All 6 states from my test run, each one triggered by a real hook event shape.
+Alt text: Six screenshots of the pixel Claude pet from a test run: Ready waiting for your prompt, Working editing pricing.tsx, Needs you asking to allow npm test with a red exclamation badge, Done in 5s with confetti, Stopped on a limit or API error in grey, and Asleep after the session ended.
+
+images/cover.mp4
+Optional: use instead of the GIF anywhere Substack accepts video.

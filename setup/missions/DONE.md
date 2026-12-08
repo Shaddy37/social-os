@@ -264,3 +264,4 @@ li186 · 2026-12-06 · diagram-design example stills fetched for OSS card
 201 · 2026-12-06 · Mon Dec 7 Drop v5 on the board: headline + line 1 'Make your own LinkedIn Wrapped in Claude Code', mascot, slower eased swipe, no kicker strip.
 202 · 2026-12-07 · Mon Dec 7: final Substack post text on the board (no unverified lines).
 203 · 2026-12-07 · Substack article (Make Your Own 2026 LinkedIn Wrapped in Claude Code) logged to board as POSTED (https://shadabdoai.substack.com/p/make-your-own-2026-linkedin-wrapped).
+204 · 2026-12-08 · Wed Dec 9: pixel Claude pet Drop (Charlie OS world GIF + Charlie OS caption, prompt on Substack) + FB, Note, X, Pinterest tabs + Substack issue card with the one-shot kit.

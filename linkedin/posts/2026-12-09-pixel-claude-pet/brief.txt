@@ -1,0 +1,15 @@
+topic: A pixel Claude pet that watches Claude Code for you (Drop)
+Reader: Claude Code users who send a task, switch tabs, and miss the permission prompt or the finish
+Pain: "I came back and Claude had been waiting on my yes the whole time" (the Touchbar Claude clip passed 1M views on Nov 28 because people want this)
+After reading: they paste one prompt, type Go after checking the hooks, and have a floating pet that flags every permission prompt the same day
+Proof: built and tested by Brain on Dec 8 from the prompt: 12 fake hook events (event names and fields from code.claude.com/docs/en/hooks), all 6 states captured live in Chromium, each hook 21 to 61 ms, exit 0, no stdout, install keeps existing hooks, remove keeps them too. Shadab runs it once in real Claude Code before posting.
+Idea: Paste one prompt into Claude Code and it builds a pixel Claude pet that floats over every window, shows 6 states from 9 Claude Code hooks, and chimes the second Claude needs your OK.
+Layout: screenshot (Charlie OS /world: one laptop on a desk, the prompt on its screen, the real pet window floating on top, the 6 states on the keyboard deck)
+Framework: drop
+Design: charlie world (Shadab, Dec 8: visuals from Charlie OS, his gradient + sticker face)
+layout: laptop-world
+frame: scene
+pillar: Tool Breakdowns (MOFU), Drop format (linkedin/PROMPT-DROP.md)
+ask: Substack link (the prompt lives there, not in the post)
+substack: publish FIRST at https://shadabdoai.substack.com/p/pixel-claude-pet (board card substack-2026-12-09-pixel-claude-pet, one-shot paste kit)
+due: LinkedIn Wed 2026-12-09, 12 to 1 PM PKT

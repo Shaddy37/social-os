@@ -1,0 +1,9 @@
+﻿1. Open 02-ARTICLE-TO-PASTE.html in Chrome (double-click it, not a text editor).
+2. Ctrl+A, Ctrl+C (Cmd on Mac), then paste into the Substack post body.
+3. Paste the title and subtitle from 04-TITLE-AND-SUBTITLE.txt into their own fields.
+4. Settings -> Post URL: set the slug to pixel-claude-pet (matches the LinkedIn link https://shadabdoai.substack.com/p/pixel-claude-pet).
+5. Upload images/cover.jpg as the social preview image.
+6. Optional 30 seconds: swap the 👉 Subscribe lines and the middle Send-them-this line for Substack's native Subscribe and Share buttons.
+7. Optional: attach reader-kit files (or link them) where the article mentions the reader kit.
+8. If an image did not paste, upload it from images/ at the spot in IMAGE-PLACEMENT.txt.
+9. Preview on desktop and phone, check the 2 prompt blocks and links, then publish before the LinkedIn post.

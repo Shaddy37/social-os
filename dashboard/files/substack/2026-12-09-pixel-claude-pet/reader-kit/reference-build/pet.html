@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel Claude</title>
+<style>
+:root{--ink:#1D1D1F;--muted:#6E6E73;--claude:#D97757;--blue:#6D28D9;--green:#34C759;--red:#FF3B30}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#fff;font-family:Inter,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink)}
+#home{min-height:100%;display:grid;place-items:center;padding:12px}
+.card{width:240px;padding:14px 14px 12px;border-radius:22px;background:#fff;border:1px solid #E5E5EA;box-shadow:0 8px 24px rgba(0,0,0,.08);text-align:center;position:relative;overflow:hidden}
+.stage{height:104px;display:grid;place-items:center;position:relative}
+svg.claude{width:120px;height:90px;overflow:visible;shape-rendering:crispEdges}
+.b{fill:var(--claude)}.eye{fill:var(--ink);transform-box:fill-box;transform-origin:center}
+.leg,.arm,.bod{transform-box:fill-box;transform-origin:center}
+.chip{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:13px;letter-spacing:-.01em;padding:4px 10px;border-radius:99px;background:#F5F5F7}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--muted)}
+.line{margin-top:6px;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.proj{margin-top:2px;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.inpip .pop{display:none}
+.pop{position:absolute;bottom:8px;right:8px;border:0;background:#F5F5F7;border-radius:99px;font:600 11px Inter,sans-serif;padding:4px 8px;cursor:pointer;color:var(--muted)}
+.bubble{position:absolute;top:2px;left:calc(50% + 34px);font:800 18px Inter,sans-serif;color:#fff;background:var(--red);width:26px;height:26px;border-radius:8px;display:none;place-items:center}
+.zz{position:absolute;top:6px;left:calc(50% + 40px);font:800 14px Inter,sans-serif;color:var(--muted);display:none}
+.conf{position:absolute;inset:0;pointer-events:none;display:none}
+.conf i{position:absolute;left:50%;top:55%;width:6px;height:6px}
+/* ready: breathe + blink */
+.ready .bod{animation:breathe 3.2s ease-in-out infinite}.ready .eye{animation:blink 4s infinite}
+/* working: legs scurry, body bobs, arms tap */
+.working .dot{background:var(--blue)}.working .chip{color:var(--blue)}
+.working .bod{animation:bob .5s ease-in-out infinite}
+.working .leg.a{animation:step .32s steps(2) infinite}.working .leg.b{animation:step .32s steps(2) infinite reverse}
+.working .arm{animation:tap .4s ease-in-out infinite alternate}
+/* needs you: shake, arms up, red flag */
+.needs .dot{background:var(--red)}.needs .chip{color:var(--red);background:#FFF1F0}
+.needs .bod{animation:shake .45s ease-in-out infinite}.needs .arm{transform:translateY(-2.5px)}.needs .bubble{display:grid;animation:pulse 1s ease-in-out infinite}
+.needs .card{border-color:var(--red)}
+/* done: hop + confetti */
+.done .dot{background:var(--green)}.done .chip{color:#248A3D;background:#EFFAF2}
+.done .bod{animation:hop .9s ease-out 3}.done .conf{display:block}
+.done .conf i{animation:burst 1.4s ease-out forwards}
+/* error + sleep */
+.error svg.claude{filter:grayscale(.85)}.error .bod{transform:translateY(2px)}.error .chip{color:var(--muted)}
+.sleep .eye{transform:scaleY(.15)}.sleep .zz{display:block;animation:float 2.4s ease-in-out infinite}.sleep svg.claude{opacity:.75}
+@keyframes breathe{50%{transform:translateY(-1.2px)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes bob{50%{transform:translateY(-1.4px)}}
+@keyframes step{0%{transform:translateY(0)}100%{transform:translateY(-1.6px)}}
+@keyframes tap{to{transform:translateY(-1.5px)}}
+@keyframes shake{25%{transform:translateX(-1.2px)}75%{transform:translateX(1.2px)}}
+@keyframes pulse{50%{transform:scale(1.12)}}
+@keyframes hop{30%{transform:translateY(-5px)}60%{transform:translateY(0)}}
+@keyframes burst{0%{opacity:1;transform:translate(0,0) rotate(0)}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(200deg)}}
+@keyframes float{50%{transform:translateY(-4px)}}
+</style></head>
+<body class="ready"><div id="home"><div class="card" id="card">
+  <button class="pop" id="pop" title="Keep me on top of every window">Pop out</button>
+  <div class="stage">
+    <svg class="claude" viewBox="-1 3 26 19" aria-label="Pixel Claude">
+      <g class="bod">
+        <rect class="b arm" x="0" y="10.95" width="3.2" height="3.1"/>
+        <rect class="b arm" x="20.8" y="10.95" width="3.2" height="3.1"/>
+        <rect class="b" x="3" y="5" width="18" height="12.08"/>
+        <rect class="eye" x="6" y="8.1" width="1.49" height="2.85"/>
+        <rect class="eye" x="16.51" y="8.1" width="1.49" height="2.85"/>
+      </g>
+      <rect class="b leg a" x="4.49" y="17" width="1.51" height="3"/>
+      <rect class="b leg b" x="7.49" y="17" width="1.51" height="3"/>
+      <rect class="b leg a" x="15" y="17" width="1.51" height="3"/>
+      <rect class="b leg b" x="18" y="17" width="1.51" height="3"/>
+    </svg>
+    <div class="bubble">!</div><div class="zz">z z</div>
+    <div class="conf" id="conf"></div>
+  </div>
+  <div class="chip"><span class="dot"></span><span id="name">Ready</span></div>
+  <div class="line" id="line">Waiting for your prompt</div>
+  <div class="proj" id="proj"></div>
+</div></div>
+<script>
+const NAMES={ready:'Ready',working:'Working',needs:'Needs you',done:'Done',error:'Stopped',sleep:'Asleep'};
+const q=new URLSearchParams(location.search);
+let pipWin=null,last='',audio=null;
+const bodies=()=>[document.body,pipWin&&pipWin.document.body].filter(Boolean);
+const $=id=>(pipWin&&pipWin.document.getElementById(id))||document.getElementById(id);
+function confetti(){const c=$('conf');c.innerHTML='';const cols=['#D97757','#0071E3','#34C759','#FFCC00','#AF52DE'];
+  for(let i=0;i<18;i++){const p=document.createElement('i');const a=(i/18)*Math.PI*2;p.style.setProperty('--x',Math.cos(a)*(60+i%3*14)+'px');p.style.setProperty('--y',Math.sin(a)*(40+i%4*8)-20+'px');p.style.background=cols[i%5];c.appendChild(p);}}
+function chime(){try{if(!audio)return;const o=audio.createOscillator(),g=audio.createGain();o.frequency.value=880;o.connect(g);g.connect(audio.destination);g.gain.setValueAtTime(.0001,audio.currentTime);g.gain.exponentialRampToValueAtTime(.2,audio.currentTime+.02);g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.5);o.start();o.stop(audio.currentTime+.55);}catch(e){}}
+function show(s){
+  let st=s.state||'ready';
+  if(st==='done'&&s.at&&Date.now()-s.at>12000){st='ready';s.line='Waiting for your prompt';}
+  if(st==='working'&&s.at&&Date.now()-s.at>10*60000){st='ready';s.line='Waiting for your prompt';}
+  bodies().forEach(b=>b.className=st);
+  $('name').textContent=NAMES[st]||st; $('line').textContent=s.line||''; $('proj').textContent=s.project?('in '+s.project):'';
+  const key=st+'|'+(s.at||'');
+  if(key!==last){
+    if(st==='done')confetti();
+    if(st==='needs'){chime();if(window.Notification&&Notification.permission==='granted')new Notification('Claude needs you',{body:(s.line||'')+(s.project?' · '+s.project:'')});}
+    (pipWin||window).document.title=st==='needs'?'(!) Claude needs you':'Pixel Claude';
+    last=key;
+  }
+}
+async function poll(){try{const r=await fetch('/state',{cache:'no-store'});show(await r.json());}catch(e){}}
+if(q.get('state')){show({state:q.get('state'),line:q.get('line')||'',project:q.get('project')||'',at:Date.now()});}
+else{poll();setInterval(poll,400);}
+$('pop').onclick=async()=>{
+  try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();}catch(e){}
+  if(window.Notification&&Notification.permission==='default')Notification.requestPermission();
+  if(!('documentPictureInPicture' in window)){alert('For the always-on-top window, open this page in Chrome or Edge. Here it still works as a normal small window.');return;}
+  pipWin=await documentPictureInPicture.requestWindow({width:270,height:230});
+  for(const ss of document.styleSheets){const st=pipWin.document.createElement('style');st.textContent=[...ss.cssRules].map(r=>r.cssText).join('\n');pipWin.document.head.appendChild(st);}
+  pipWin.document.body.className=document.body.className;pipWin.document.documentElement.classList.add('inpip');
+  const holder=pipWin.document.createElement('div');holder.id='home';holder.append(document.getElementById('card'));pipWin.document.body.append(holder);
+  pipWin.addEventListener('pagehide',()=>{document.getElementById('home').append(pipWin.document.getElementById('card'));pipWin=null;});
+};
+</script></body></html>

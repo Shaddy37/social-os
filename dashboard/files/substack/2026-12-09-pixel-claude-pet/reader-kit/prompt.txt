@@ -1,0 +1,10 @@
+﻿Build me a pixel Claude pet that watches Claude Code for me. Local and free: Node, no npm packages, no accounts.
+
+1. HOOK: ~/.claude/pet/hook.js reads the hook JSON from stdin and writes ~/.claude/pet/state.json. No output, always exit 0, done in under 100 ms.
+2. STATES: SessionStart = Ready. UserPromptSubmit and PreToolUse = Working (show the tool, like "Editing pricing.tsx"). PermissionRequest and Notification permission_prompt = Needs you. Stop = Done (with how long it took). StopFailure = Stopped. SessionEnd = Asleep.
+3. PAGE: ~/.claude/pet/server.js on 127.0.0.1:[4777] serves one page. Draw the Claude mascot in pixels with SVG, one small animation per state. A "Pop out" button opens it in an always-on-top Picture-in-Picture window ([Chrome or Edge]). Needs you plays a soft chime.
+4. SAFE: Back up ~/.claude/settings.json, then merge the hooks in. Never remove my hooks. Show me the exact JSON you will add and wait for "Go".
+5. TEST: Fake every event with echo '{...}' | node hook.js and show me the pet in each state.
+6. DONE: Give me the start command, the stop command, and the one command that removes the hooks.
+
+Fix: "[state] [issue]" changes only that.

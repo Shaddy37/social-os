@@ -1,0 +1,138 @@
+﻿[IMAGE: images/cover.gif]
+
+Claude Code is fast. The slow part is me noticing it stopped.
+
+You hand it a task, switch to your browser, and come back ten minutes later. Either it finished in 40 seconds and sat there quietly, or it has been waiting the whole time on one permission prompt you never saw.
+
+The fix fits in one prompt. Paste it into Claude Code and it builds a tiny pixel Claude that floats above every window on your screen. It shows what Claude is doing right now, chimes the second it needs a yes, and throws confetti when the job is done. It runs on your own laptop with Node, no npm packages and no accounts.
+
+A proof note before we start: I built the pet from this prompt and fired 12 fake Claude Code hook events at it, one for every state. Each hook finished in 21 to 61 ms, printed nothing back to Claude, and the install left my existing hooks untouched. The screenshots below come from that run.
+
+## What you get
+
+- The full prompt, tested, ready to paste into Claude Code.
+- 6 states: Ready, Working, Needs you, Done, Stopped and Asleep, each with its own small animation.
+- An always-on-top window through Chrome or Edge Picture-in-Picture, so the pet floats over your editor and browser.
+- A safety gate: it backs up your settings and waits for your "Go" before it touches anything.
+- One remove command and five Fix lines to change any single state.
+- The reader kit: prompt.txt, fix-lines.txt and my 4 tested reference files.
+
+👉 Want one working AI build like this every week? No fluff, no spam, no paywall. Subscribe to Shadab Do AI (https://shadabdoai.substack.com)
+
+## Pick your lane
+
+- The 5-minute lane: paste the prompt, check the hooks it shows you, type Go, then click Pop out.
+- The reference lane: skip the build. Copy my 4 tested files from the reader kit into ~/.claude/pet and run the install command in the kit README.
+
+## How it works, in plain words
+
+Claude Code has a feature called hooks: small scripts it runs at set moments in every session, like when you send a prompt, before a tool runs, or when it stops. Each hook receives a short JSON message about what just happened, including the session, the project folder and the tool name.
+
+The pet listens to 9 of those moments and turns each one into a mood:
+
+[IMAGE: images/how-it-works.png] Caption: The whole loop: four small parts, and nothing leaves your laptop.
+
+Ready
+SessionStart, or a Notification of type idle_prompt
+
+Working
+UserPromptSubmit and every PreToolUse, named by tool: "Editing pricing.tsx", "Running npm test"
+
+Needs you
+PermissionRequest, plus a Notification of type permission_prompt
+
+Done
+Stop, with how long the job took since your prompt
+
+Stopped
+StopFailure, when a turn ends on a usage limit or an API error
+
+Asleep
+SessionEnd
+
+## Step 1: Check you have Node
+
+Run node -v in a terminal. Node 18 or newer is plenty, because the pet only uses modules built into Node. If you get "command not found", install the LTS version from nodejs.org first. Claude Code itself can be installed without Node, so do not assume you already have it.
+
+## Step 2: Paste the prompt
+
+Open Claude Code in any folder. The pet installs into your home folder, so it works in every project afterwards. The two bracketed bits are optional: [4777] is the local port and [Chrome or Edge] is your browser.
+
+```
+Build me a pixel Claude pet that watches Claude Code for me. Local and free: Node, no npm packages, no accounts.
+
+1. HOOK: ~/.claude/pet/hook.js reads the hook JSON from stdin and writes ~/.claude/pet/state.json. No output, always exit 0, done in under 100 ms.
+2. STATES: SessionStart = Ready. UserPromptSubmit and PreToolUse = Working (show the tool, like "Editing pricing.tsx"). PermissionRequest and Notification permission_prompt = Needs you. Stop = Done (with how long it took). StopFailure = Stopped. SessionEnd = Asleep.
+3. PAGE: ~/.claude/pet/server.js on 127.0.0.1:[4777] serves one page. Draw the Claude mascot in pixels with SVG, one small animation per state. A "Pop out" button opens it in an always-on-top Picture-in-Picture window ([Chrome or Edge]). Needs you plays a soft chime.
+4. SAFE: Back up ~/.claude/settings.json, then merge the hooks in. Never remove my hooks. Show me the exact JSON you will add and wait for "Go".
+5. TEST: Fake every event with echo '{...}' | node hook.js and show me the pet in each state.
+6. DONE: Give me the start command, the stop command, and the one command that removes the hooks.
+
+Fix: "[state] [issue]" changes only that.
+```
+
+Each part blocks one way this goes wrong. HOOK keeps the pet from slowing Claude down: no output, always exit 0, under 100 ms. STATES maps every event so nothing is guessed. SAFE stops it from overwriting your settings. TEST makes it prove every state before you trust it. DONE gives you a clean way out.
+
+## Step 3: Read the JSON, then type Go
+
+Claude Code stops and shows you the hooks it plans to add. You should see 9 entries, each one running node with the path to hook.js. If it says it will replace your hooks block instead of adding to it, say no and ask it to merge.
+
+> A status hook should never be able to block Claude. No output, always exit 0.
+
+After you type Go, restart Claude Code so it picks up the new hooks. You can review them any time with the /hooks command.
+
+## Step 4: Start the pet and pop it out
+
+In my build, you start it with node ~/.claude/pet/server.js and open http://127.0.0.1:4777 in Chrome or Edge. Click Pop out. The pet moves into a small Picture-in-Picture window that stays on top of everything. That same click lets the page play the chime and ask for notification permission, because browsers block sound until you click once.
+
+[IMAGE: images/pet-6-states.png] Caption: All 6 states from my test run, each one triggered by a real hook event shape.
+
+Now send Claude a real task and watch. Working names each step as it happens. Needs you turns red with an "!" badge and a chime. Done throws confetti and tells you how long the job took.
+
+👉 Know someone who keeps coming back to a Claude Code session that has been waiting on them for ages? Send them this.
+
+## Step 5: Change one state without breaking the rest
+
+Never reply "make it nicer". That invites a rewrite of the parts you already like. The last line of the prompt sets up a Fix format, so Claude Code changes only what you name:
+
+```
+Fix: [Working] Show only the file name, not the whole tool label.
+Fix: [Needs you] Repeat the chime every 20 seconds until I answer.
+Fix: [Done] Keep the Done state on screen for 30 seconds, not 12.
+Fix: [Asleep] Turn the pet grey instead of pale orange.
+Fix: [port] Move the server from 4777 to 4888 and update the hooks.
+```
+
+## What to skip
+
+- Skip hooks that print text or exit with code 2. On PreToolUse, exit code 2 blocks the tool call, and text a hook prints on some events gets added to what Claude sees. A status pet should do neither.
+- Skip apps that ask for screen recording or accessibility access just to show status. The hooks already tell you everything, for free.
+- Skip scraping the terminal. Hooks fire on the exact event. Reading terminal text only guesses.
+
+## Honest limits
+
+- Chrome or Edge only for the floating window. Safari and Firefox do not support this kind of Picture-in-Picture. The page still works there in a small normal window.
+- One click each time. Browsers only open Picture-in-Picture after a click, so you press Pop out whenever you reopen the page.
+- One pet for every session. It shows the latest event from any Claude Code session, so two sessions at once share the same pet.
+- My test used fake events. I fired the event names and fields from the Claude Code hooks docs at the hook. Run your first real task with the pet open and check each state appears.
+- Node is required. Check it in Step 1 before you paste the prompt.
+
+## Quick answers
+
+Does it slow Claude Code down? In my test, each hook took 21 to 61 ms, wrote one small file and exited. You will not feel it.
+
+Does it work on Mac, Windows and Linux? Yes. Node and Chrome or Edge run on all three, and the hook events are the same.
+
+Does anything leave my laptop? No. The server listens on 127.0.0.1, which only your own machine can open. There are no accounts and no outside calls.
+
+How do I remove it? Ask Claude Code for the remove command it gave you in the DONE step. In my build it is node ~/.claude/pet/install.js --remove, which takes out only the pet hooks and keeps yours.
+
+## If you only do one thing tonight
+
+Paste the prompt and stop at the JSON check. Even if you never pop the pet out, you will see the exact moments in a Claude Code session you can hook into, and that list is useful for every automation you build after this.
+
+👉 Which state would you change first? Drop your Fix line in the comments. I reply to every one.
+
+👉 This Sunday (Dec 13), I am showing how to reverse-engineer any winning visual design with Claude: turn a layout you like into a JSON spec, swap in your own brand colours, and let Playwright check every pixel. Subscribe to Shadab Do AI (https://shadabdoai.substack.com) so it lands in your inbox free.
+
+P.S. If a friend keeps missing Claude Code permission prompts, restack this so it reaches them.

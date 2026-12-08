@@ -1,0 +1,5 @@
+﻿Fix: [Working] Show only the file name, not the whole tool label.
+Fix: [Needs you] Repeat the chime every 20 seconds until I answer.
+Fix: [Done] Keep the Done state on screen for 30 seconds, not 12.
+Fix: [Asleep] Turn the pet grey instead of pale orange.
+Fix: [port] Move the server from 4777 to 4888 and update the hooks.

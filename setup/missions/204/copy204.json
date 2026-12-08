@@ -1,0 +1,45 @@
+{
+ "linkedin": [
+  {
+   "label": "Post (Wed Dec 9, 12 to 1 PM PKT, GIF, Drop, Charlie OS caption). Publish the Substack issue FIRST at /p/pixel-claude-pet",
+   "text": "I keep Claude Code open in a side window all day.\n⠀\nSo I gave it a pixel pet that waves when it needs me:\n⠀\nIt's a free prompt you paste into Claude Code.\nIt builds the pet on your own laptop in minutes.\n⠀\nWhat the pet shows you:\n- Asleep: the session ended, so the pet naps\n- Ready: it sits waiting for your next prompt\n- Stopped: you hit a usage limit or API error\n- Done: confetti, plus how long the whole job took\n- Needs you: a red flag, a soft chime and a pop-up\n- Working: the live step, like \"Editing pricing.tsx\"\n⠀\nHow the prompt builds it:\n1. It reads 9 hooks Claude Code already fires\n2. It draws the pet on a small page in Chrome\n3. It pops that page out so it floats over every app\n⠀\n(Hooks: small scripts Claude Code runs at each step.)\n⠀\nThe slow part of my day is never Claude. It's me noticing it stopped.\n⠀\nIt backs up your settings first and waits for your Go.\nIn my test run, each hook took 21 to 61 ms.\n⠀\nThe full prompt and setup are free on my Substack.\nGet the prompt → https://shadabdoai.substack.com/p/pixel-claude-pet\n"
+  },
+  {
+   "label": "5 hooks (picked: 1)",
+   "text": "5 HOOK OPTIONS (line 1, line 2 under it). Picked: 1.\n\n1) I keep Claude Code open in a side window all day.\n   So I gave it a pixel pet that waves when it needs me:\n2) Paste this prompt into Claude Code and get a pixel pet.\n   It builds a pixel Claude that waves when it needs you.\n3) I fired 12 fake events at a pixel Claude last night.\n   It changed mood on every one in under 70 ms:\n4) My Claude Code pet runs on 0 npm packages and 9 hooks.\n   It still flags every permission prompt I'd miss:\n5) I gave Claude Code a face that sits on my screen.\n   It has 6 moods, and 1 of them means \"I need you\":\n"
+  },
+  {
+   "label": "First comment (C1), right after posting",
+   "text": "The full prompt, the 6 states and my tested files are free here: https://shadabdoai.substack.com/p/pixel-claude-pet\n⠀\nYou need Node 18 or newer, and Chrome or Edge for the always-on-top window.\n⠀\nWant one state to look different? Type: Fix: [state] [issue]. It changes only that one.\n"
+  }
+ ],
+ "facebook": [
+  {
+   "label": "Facebook profile (still PNG)",
+   "text": "I keep Claude Code open in a side window all day.\n⠀\nSo I gave it a pixel pet that waves when it needs me:\n⠀\nIt's a free prompt you paste into Claude Code.\nIt builds the pet on your own laptop in minutes.\n⠀\nWhat the pet shows you:\n- Asleep: the session ended, so the pet naps\n- Ready: it sits waiting for your next prompt\n- Stopped: you hit a usage limit or API error\n- Done: confetti, plus how long the whole job took\n- Needs you: a red flag, a soft chime and a pop-up\n- Working: the live step, like \"Editing pricing.tsx\"\n⠀\nHow the prompt builds it:\n1. It reads 9 hooks Claude Code already fires\n2. It draws the pet on a small page in Chrome\n3. It pops that page out so it floats over every app\n⠀\n(Hooks: small scripts Claude Code runs at each step.)\n⠀\nThe slow part of my day is never Claude. It's me noticing it stopped.\n⠀\nIt backs up your settings first and waits for your Go.\nIn my test run, each hook took 21 to 61 ms.\n⠀\nThe full prompt and setup are free on my Substack.\nGet the prompt → https://shadabdoai.substack.com/p/pixel-claude-pet\n"
+  }
+ ],
+ "substack_note": [
+  {
+   "label": "Substack issue: publish first. Full one-shot paste kit is on the Substack card substack-2026-12-09-pixel-claude-pet",
+   "text": "TITLE:\nMake a Pixel Claude Pet That Waves When Claude Code Needs You\n\nSUBTITLE:\nClaude Code finishes, or stops for your OK, while you're in another tab. One tested prompt builds a tiny always-on-top pet that shows every state, chimes when it needs you, and runs on your laptop with zero npm packages.\n\nURL SLUG (Settings -> Post URL, so the LinkedIn link works):\npixel-claude-pet\nFull URL: https://shadabdoai.substack.com/p/pixel-claude-pet\n\nALTERNATE TITLES:\n- Give Claude Code a Pixel Pet That Floats Over Every Window (1 Prompt, Free)\n- Never Miss a Claude Code Permission Prompt Again: Build a 6-State Desktop Pet\n\nSEO TITLE:\nHow to Build a Claude Code Status Pet With Hooks (Free, Local, Always on Top)\n\nSEO DESCRIPTION:\nOne tested Claude Code prompt builds a pixel Claude pet that reads 9 hook events, shows 6 states, chimes on permission prompts and floats on top in Chrome or Edge. Node only, no npm packages.\n\nTAGS:\nClaude Code, AI Agents, Developer Tools, Productivity, Prompts\n"
+  },
+  {
+   "label": "Substack Note (after the issue is live)",
+   "text": "Claude Code is fast. The slow part is noticing it stopped.\n⠀\nSo I made a pixel Claude pet that floats over every window. It shows 6 states from 9 Claude Code hooks, chimes the second Claude needs your OK, and throws confetti when the job is done.\n⠀\nOne free prompt. Runs on your laptop with Node, no npm packages, no accounts.\n⠀\nThe full prompt and my tested files: https://shadabdoai.substack.com/p/pixel-claude-pet"
+  }
+ ],
+ "x": [
+  {
+   "label": "X post (GIF)",
+   "text": "I gave Claude Code a pixel pet that floats over every window.\n\n6 moods. It chimes the second Claude needs a yes, and throws confetti when the job is done.\n\nOne free prompt, runs on your laptop: https://shadabdoai.substack.com/p/pixel-claude-pet"
+  }
+ ],
+ "pinterest": [
+  {
+   "label": "Pinterest pin (still PNG)",
+   "text": "Title: Make a Pixel Claude Pet in Claude Code (Free Prompt)\nDescription: One Claude Code prompt builds a pixel Claude pet that floats over every window, shows 6 states from Claude Code hooks, and chimes when Claude needs your OK. Node only, no npm packages, runs on your laptop.\nLink: https://shadabdoai.substack.com/p/pixel-claude-pet"
+  }
+ ],
+ "alt": "Animated graphic: \"Make a Pixel Claude Pet in Claude Code\". A laptop on a desk shows the full prompt in a Claude Code window, and a small always-on-top window floats over it with the orange pixel Claude mascot cycling 6 states: Ready, Working (Editing pricing.tsx), Needs you with a red badge and a notification, Done in 5s with confetti, Stopped, and Asleep. The 6 states also glow in turn on the keyboard deck. Footer: sticker photo of Muhammad Shadab Shams and the Shadab Do AI newsletter."
+}

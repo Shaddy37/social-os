@@ -1,0 +1,3 @@
+# number | what | source
+21 | fastest hook run (ms) in the Dec 8 test | Brain sandbox test log, 12 fake hook events, linkedin/posts/2026-12-09-pixel-claude-pet/brief.txt Proof
+61 | slowest hook run (ms) in the Dec 8 test | Brain sandbox test log, 12 fake hook events, linkedin/posts/2026-12-09-pixel-claude-pet/brief.txt Proof
