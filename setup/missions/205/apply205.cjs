@@ -87,19 +87,24 @@ B.warmup = {
   note: 'Instagram: 1 reel + 1 carousel or single a day. Reels also go to YouTube, TikTok, Facebook and Pinterest as usual. Full plan comes back on Jan 8.',
   plan, goal
 };
+// Vault accounts: only when accounts.instagram is a plain list (never reshape another format)
 B.accounts = B.accounts || {};
-const ig = Array.isArray(B.accounts.instagram) ? B.accounts.instagram : [];
-if (!ig.some(a => (a.handle || a.name || a) === 'shadabdo.ai')) {
-  for (const a of ig) if (a && typeof a === 'object' && !a.retired) a.retired = '2026-12-08';
-  ig.push({ handle: 'shadabdo.ai', url: 'https://www.instagram.com/shadabdo.ai/', started: '2026-12-08', note: 'shadab.do.ai was disabled by Instagram on Dec 8' });
-  B.accounts.instagram = ig;
-}
+const ig = B.accounts.instagram;
+if (ig === undefined || Array.isArray(ig)) {
+  const L = ig || [];
+  if (!L.some(a => a === 'shadabdo.ai' || (a && (a.handle === 'shadabdo.ai' || a.name === 'shadabdo.ai')))) {
+    const obj = L.length && typeof L[0] === 'object';
+    if (obj) for (const a of L) if (a && !a.retired) a.retired = '2026-12-08';
+    L.push(obj || !L.length ? { handle: 'shadabdo.ai', name: 'shadabdo.ai', url: 'https://www.instagram.com/shadabdo.ai/', started: '2026-12-08', note: 'shadab.do.ai was disabled by Instagram on Dec 8' } : 'shadabdo.ai');
+    B.accounts.instagram = L;
+  }
+  console.log('IG ACCOUNTS', JSON.stringify(B.accounts.instagram));
+} else console.log('IG ACCOUNTS left as is (not a list):', JSON.stringify(ig).slice(0, 300));
 fs.copyFileSync(F, F + '.bak');
 fs.writeFileSync(F, JSON.stringify(B, null, ind) + (raw.endsWith('\n') ? '\n' : ''));
 console.log('WARMUP', FROM, 'to', UNTIL);
 console.log('PLAN', JSON.stringify(plan));
 console.log('GOAL', JSON.stringify(goal));
-console.log('IG ACCOUNTS', JSON.stringify(B.accounts.instagram));
 
 // ---- dashboard README note ----
 const R = 'dashboard/README.md';
