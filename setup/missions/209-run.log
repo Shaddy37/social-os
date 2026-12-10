@@ -1,0 +1,87 @@
+MISSION 209 RUN (li209), 2026-12-10 17:37 UTC
+unzipped 2252989 bytes
+OK dashboard/files/2026-12-11/li-free-ai-path-2027.gif 522312 bytes
+OK dashboard/files/2026-12-11/li-free-ai-path-2027-still.png 268558 bytes
+OK dashboard/assets/thumbs/li-2026-12-11-free-ai-path-2027.png 178426 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/linkedin.txt 1781 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/c1.txt 196 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/hooks.txt 646 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/brief.txt 1353 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/facts.txt 1165 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/idea.md 762 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/review.md 1105 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/alt_text.txt 760 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/free-ai-path-2027.gif 522312 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/free-ai-path-2027.png 268558 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/_build/v1.html 37331 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/_build/a/face.png 762851 bytes
+OK setup/missions/209/apply209.cjs 3008 bytes
+OK setup/missions/209/copy209.json 6654 bytes
+review stamped 96a5f5cc7924
+UNLOCKED  90 minutes logged for 2026-12-09
+li-visual-check linkedin/posts/2026-12-11-free-ai-path-2027 | html 1 | red 0
+OK  layout "playlist-tracks" is new vs the last 7 posts
+OK  frame "app-ui" differs from the previous post (scene)
+li-caption-check linkedin/posts/2026-12-11-free-ai-path-2027/linkedin.txt: 1748 chars | red 0 | amber 1
+AMBER 5 line(s) over 60 chars
+
+GATE linkedin/posts/2026-12-11-free-ai-path-2027
+
+files
+  PASS  c1.txt
+  PASS  visual: free-ai-path-2027.gif
+
+picture check (empty bands, blank first frame, size, edges)
+  PASS  free-ai-path-2027.gif: picture check (1080x1350, 0 warnings)
+  PASS  free-ai-path-2027.png: picture check (1080x1350, 0 warnings)
+
+reader brief (brief.txt)
+  PASS  reader brief filled
+  PASS  layout: grid
+
+idea check (idea.md)
+  PASS  idea check: GREENLIGHT (9/10)
+
+hook (rule 3)
+  PASS  line 1: 9 words, 51 chars
+  WARN  line 1: no number (41% of your winners have one)
+  PASS  lines 1 + 2 above the fold
+
+framework + daily 90 (linkedin/FRAMEWORKS.md)
+  PASS  framework: drop
+  WARN  no (bracket) or CAPS voice mark in lines 1 to 3
+  PASS  90-minute lock: 90 minutes logged for 2026-12-09
+
+hook menu (hooks.txt)
+  PASS  5 hook options, all inside rule 3
+
+body (rules 4, 7, 8, 9)
+  PASS  1748 characters
+  PASS  no links in the body
+  PASS  one question: Which course would you add as number 11?
+
+slop scan (rule 16)
+  WARN  slop: AI words [harness > use]
+  PASS  slop scan: 0 red, 1 amber
+  PASS  brand words, claims and dashes clean in post, C1, C2
+
+numbers need a source (facts.txt)
+  FAIL  numbers with no source: 80%
+        FIX  add each to facts.txt with its source, or cut it from the post
+
+copy fidelity (C1 matches the post)
+
+review vs past winners (review.md)
+  PASS  review done: 0 open defects, matches this version of the post
+
+voice (brand/voiceprint.json)
+  WARN  voice: line 1 is 51 chars, your winners run 56 to 98
+
+links are alive (C1, C2)
+  WARN  https://shadabdoai.substack.com answered 403 (site blocks checkers, open it once by hand)
+  PASS  2 links alive
+
+19 passed, 1 failed
+NOT READY. Apply every FIX, then run the gate again.
+STEP FAILED: node scripts/li-gate.mjs linkedin/posts/2026-12-11-free-ai-path-2027
+NOT COMMITTED
