@@ -1,0 +1,12 @@
+5 HOOK OPTIONS (line 1, line 2 under it). Picked: 1.
+
+1) Paste this prompt into Claude Code before it codes.
+   It asks 5 edge case questions before editing 1 file:
+2) I stopped Claude Code from editing 12 files blind.
+   Now it grills me on 5 edge cases before coding:
+3) One prompt forces Claude Code to grill you first.
+   5 questions, 1 plan, and 0 edits until you say Go:
+4) Claude Code broke my layout before I could read it.
+   These 4 rules force 5 checks before any file edit:
+5) Never let Claude Code touch files on the first turn.
+   Paste these 4 rules and make it wait for your Go:

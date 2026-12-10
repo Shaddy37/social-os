@@ -1,0 +1,32 @@
+Paste this prompt into Claude Code before it codes.
+⠀
+It asks 5 edge case questions before editing 1 file:
+⠀
+Free prompt for Claude Code or Codex (0 setup).
+It stops the agent from breaking files blind.
+⠀
+Get it here: https://shadabdoai.substack.com
+⠀
+What the 4 rules force it to do:
+- Read only the relevant files first, 0 edits yet
+- Ask 5 sharp edge case questions, one at a time
+- Check scope, failure modes, auth limits, and rollback
+- Write a 1 page PLAN.md with the exact test command
+- Stop and wait for your "Go" before touching any file
+⠀
+You also get:
+- A one line fix command: Fix: [step] [what to change]
+- A ready SKILL.md file for /grill-me-first in Claude Code
+- The same SKILL.md format for ChatGPT Codex and OpenCode
+- Clean rollback notes before any migration or refactor
+⠀
+(In my sandbox test, 0 files changed before "Go".)
+⠀
+Here's the prompt to paste:
+Before editing ANY code for: [your task]
+1. Read relevant files only. Change 0 files yet.
+2. Ask 5 edge case questions, one at a time.
+3. Write a 1 page PLAN.md with the test command.
+4. Wait for me to type "Go" before any edit.
+⠀
+Save this before your next build.

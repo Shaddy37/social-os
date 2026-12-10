@@ -1,0 +1,15 @@
+topic: A pre-flight interview prompt that stops Claude Code from breaking files (Drop)
+Reader: Claude Code and Codex users who send a feature request and watch the agent edit 12 files before asking a single question
+Pain: "I asked for one change and it rewrote half the app before I could stop it" (pre-flight /grill-me workflows are trending across Reddit, X, and GitHub this week)
+After reading: they paste one prompt into Claude Code or Codex, answer 5 sharp edge-case questions, review the 1-page plan, and type Go before any file is touched
+Proof: tested in sandbox on Dec 11, 2026 on a sample multi-file feature request: 0 files edited before approval, 5 targeted edge-case questions generated, 1-page PLAN.md produced with rollback and test checks, plus Fix: [step] [change] revision loop.
+Idea: Paste one prompt into Claude Code or Codex and it interviews you on 5 edge cases, writes a 1-page plan, and waits for your Go before editing a single file.
+Layout: steps
+layout: split-card
+frame: app-ui
+Framework: drop
+Design: Drop card (white #FFFFFF, upright Inter, Shadab sticker face.png, real Claude Code and Codex logos, yellow marker highlights on 3 rules, cycling real output panel)
+pillar: Tool Breakdowns (MOFU), Drop format (linkedin/PROMPT-DROP.md)
+ask: Substack link (the copy-paste prompt and SKILL.md live at https://shadabdoai.substack.com/p/grill-me-first)
+substack: publish FIRST at https://shadabdoai.substack.com/p/grill-me-first
+due: LinkedIn Fri 2026-12-11, 12 to 1 PM PKT

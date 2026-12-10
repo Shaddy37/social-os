@@ -1,0 +1,11 @@
+Before writing or editing ANY code for this task: [your task]
+
+Follow these 4 rules strictly:
+1. Read only the relevant files first. Change 0 files yet.
+2. Ask me 5 sharp edge-case questions, one at a time, about scope, failure modes, auth or data limits, rollback, and what NOT to touch.
+3. After I answer, write a 1-page PLAN.md listing the exact files to edit, what could break, and the exact verification command to prove it works.
+4. Stop and wait for me to type "Go" before touching any file.
+
+If I want to adjust any part of the plan before "Go", I will reply:
+Fix: [step] [what to change]
+Update only that step and wait for "Go" again.

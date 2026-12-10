@@ -60550,6 +60550,77 @@
     ]
    },
    "alt": "Playlist-style graphic titled \"Learn AI for Free in 2027\": a gradient cover tile with Google, OpenAI, Claude and Kaggle logos, a play button and progress bar to 12 hours, then 10 free courses in 4 levels with real logos, badge or certificate chips and times: Introduction to Generative AI (Google Skills, 45 min), AI Foundations, Claude 101, Applied AI Foundations, Agents and Workflows (certificate), Claude Code 101, Get Started with Codex, Agent Harness Engineering (DeepLearning.AI), Evaluate AI Applications, and the Google and Kaggle 5-Day AI Evaluation Intensive (live, Jan 25 to 29). A strip lists where to start tonight: skills.google, academy.openai.com, academy.claude.com. Footer: sticker photo of Muhammad Shadab Shams and shadabdoai.substack.com."
+  },
+  {
+   "id": "li-2026-12-11-grill-me-first",
+   "type": "linkedin",
+   "title": "LinkedIn: Make Claude Code Grill You First (Drop, 5 edge case questions)",
+   "made": "2026-12-11",
+   "due": "2026-12-11",
+   "note": "Fri Dec 11 · LinkedIn 12 to 1 PM PKT, Drop GIF, 4-rule pre-flight prompt. Publish Substack paste kit (dashboard/files/substack/2026-12-11-grill-me-first/) first. C1 = Substack link + Fix: command. Do the 90 after posting: npm run li:90 -- done --date 2026-12-11.",
+   "file": "files/2026-12-11/li-grill-me-first.gif",
+   "files": {
+    "main": "files/2026-12-11/li-grill-me-first.gif",
+    "still": "files/2026-12-11/li-grill-me-first-still.png",
+    "facebook": "files/2026-12-11/li-grill-me-first-still.png",
+    "substack_note": "files/2026-12-11/li-grill-me-first-still.png",
+    "x": "files/2026-12-11/li-grill-me-first.gif",
+    "pinterest": "files/2026-12-11/li-grill-me-first-still.png"
+   },
+   "thumb": "assets/thumbs/li-2026-12-11-grill-me-first.png",
+   "status": {
+    "linkedin": "ready",
+    "facebook": "ready",
+    "substack_note": "ready",
+    "x": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (Fri Dec 11, 12 to 1 PM PKT, Drop GIF)",
+      "text": "Paste this prompt into Claude Code before it codes.\n⠀\nIt asks 5 edge case questions before editing 1 file:\n⠀\nFree prompt for Claude Code or Codex (0 setup).\nIt stops the agent from breaking files blind.\n⠀\nGet it here: https://shadabdoai.substack.com\n⠀\nWhat the 4 rules force it to do:\n- Read only the relevant files first, 0 edits yet\n- Ask 5 sharp edge case questions, one at a time\n- Check scope, failure modes, auth limits, and rollback\n- Write a 1 page PLAN.md with the exact test command\n- Stop and wait for your \"Go\" before touching any file\n⠀\nYou also get:\n- A one line fix command: Fix: [step] [what to change]\n- A ready SKILL.md file for /grill-me-first in Claude Code\n- The same SKILL.md format for ChatGPT Codex and OpenCode\n- Clean rollback notes before any migration or refactor\n⠀\n(In my sandbox test, 0 files changed before \"Go\".)\n⠀\nHere's the prompt to paste:\nBefore editing ANY code for: [your task]\n1. Read relevant files only. Change 0 files yet.\n2. Ask 5 edge case questions, one at a time.\n3. Write a 1 page PLAN.md with the test command.\n4. Wait for me to type \"Go\" before any edit.\n⠀\nSave this before your next build."
+     },
+     {
+      "label": "5 hooks (picked: 1)",
+      "text": "5 HOOK OPTIONS (line 1, line 2 under it). Picked: 1.\n\n1) Paste this prompt into Claude Code before it codes.\n   It asks 5 edge case questions before editing 1 file:\n2) I stopped Claude Code from editing 12 files blind.\n   Now it grills me on 5 edge cases before coding:\n3) One prompt forces Claude Code to grill you first.\n   5 questions, 1 plan, and 0 edits until you say Go:\n4) Claude Code broke my layout before I could read it.\n   These 4 rules force 5 checks before any file edit:\n5) Never let Claude Code touch files on the first turn.\n   Paste these 4 rules and make it wait for your Go:"
+     },
+     {
+      "label": "First comment (C1), right after posting",
+      "text": "The full copy paste prompt and SKILL.md are free here: https://shadabdoai.substack.com\n⠀\nWorks in Claude Code, ChatGPT Codex, and OpenCode with 0 dependencies.\n⠀\nWant to tweak one step of the plan before it writes code? Type: Fix: [step] [change]. It updates only that step."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile post (use still PNG)",
+      "text": "Paste this prompt into Claude Code before it codes.\n⠀\nIt asks 5 edge case questions before editing 1 file:\n⠀\nFree prompt for Claude Code or Codex (0 setup).\nIt stops the agent from breaking files blind.\n⠀\nGet it here: https://shadabdoai.substack.com\n⠀\nWhat the 4 rules force it to do:\n- Read only the relevant files first, 0 edits yet\n- Ask 5 sharp edge case questions, one at a time\n- Check scope, failure modes, auth limits, and rollback\n- Write a 1 page PLAN.md with the exact test command\n- Stop and wait for your \"Go\" before touching any file\n⠀\nYou also get:\n- A one line fix command: Fix: [step] [what to change]\n- A ready SKILL.md file for /grill-me-first in Claude Code\n- The same SKILL.md format for ChatGPT Codex and OpenCode\n- Clean rollback notes before any migration or refactor\n⠀\n(In my sandbox test, 0 files changed before \"Go\".)\n⠀\nHere's the prompt to paste:\nBefore editing ANY code for: [your task]\n1. Read relevant files only. Change 0 files yet.\n2. Ask 5 edge case questions, one at a time.\n3. Write a 1 page PLAN.md with the test command.\n4. Wait for me to type \"Go\" before any edit.\n⠀\nSave this before your next build."
+     }
+    ],
+    "substack_note": [
+     {
+      "label": "Substack Note (attach still PNG)",
+      "text": "Stop letting Claude Code edit 12 files before asking one question. Free 4-rule pre-flight prompt and SKILL.md here: https://shadabdoai.substack.com"
+     }
+    ],
+    "x": [
+     {
+      "label": "X post (attach GIF)",
+      "text": "Paste this 4-rule prompt into Claude Code before it touches any file.\n⠀\nIt asks 5 edge case questions, writes a 1 page PLAN.md, and waits for your Go.\n⠀\nFree prompt + SKILL.md: https://shadabdoai.substack.com"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin title",
+      "text": "Make Claude Code Grill You First (Free Pre-Flight Prompt)"
+     },
+     {
+      "label": "Pin description (attach still PNG)",
+      "text": "Stop Claude Code and Codex from editing files blind. Paste this free 4-rule pre-flight prompt to force 5 edge case questions and a 1 page plan before coding."
+     }
+    ]
+   },
+   "alt": "White Drop card titled \"Grill Me First in Claude Code\" showing Shadab Shams sticker portrait, the 4-rule pre-flight prompt with yellow marker highlights, a Copy prompt chip, and a cycling output panel showing 5 edge case questions, 1-page PLAN.md, and Waiting for Go."
   }
  ],
  "labels": {

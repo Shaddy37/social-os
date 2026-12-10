@@ -1,0 +1,47 @@
+Every Claude Code or Codex user knows this exact moment.
+
+You ask for one small feature. You switch tabs for two minutes. When you look back, the agent has edited 12 files, renamed a helper you needed, and broken two unrelated pages.
+
+The problem is not that the model cannot code. The problem is that it starts coding before it knows what could go wrong.
+
+Here is the free pre-flight prompt I use to stop that cold. Paste it once, answer 5 sharp questions, review a 1-page plan, and type "Go" only when it makes sense.
+
+---
+
+### The Copy-Paste Prompt
+
+Before writing or editing ANY code for this task: [your task]
+
+Follow these 4 rules strictly:
+1. Read only the relevant files first. Change 0 files yet.
+2. Ask me 5 sharp edge-case questions, one at a time, about scope, failure modes, auth or data limits, rollback, and what NOT to touch.
+3. After I answer, write a 1-page PLAN.md listing the exact files to edit, what could break, and the exact verification command to prove it works.
+4. Stop and wait for me to type "Go" before touching any file.
+
+If I want to adjust any part of the plan before "Go", I will reply:
+Fix: [step] [what to change]
+Update only that step and wait for "Go" again.
+
+---
+
+### Why the 4 Rules Work
+
+Rule 1 stops premature edits. Reading only the relevant files keeps context clean and prevents random refactors.
+
+Rule 2 surfaces hidden assumptions. Asking 5 questions one at a time catches auth boundaries, missing error states, and files you never wanted touched.
+
+Rule 3 creates a paper trail. Writing a 1-page PLAN.md forces the agent to name the exact verification command before writing code.
+
+Rule 4 keeps you in charge. Nothing changes until you type "Go". If step 3 looks risky, reply `Fix: step 3 keep the existing schema` and it updates only that step.
+
+---
+
+### Optional: Save It as a Reusable Skill
+
+If you want `/grill-me-first` available in every project, save `SKILL.md` (included in the reader kit) to:
+
+- Claude Code: `~/.claude/skills/grill-me-first/SKILL.md`
+- Codex: `~/.codex/skills/grill-me-first/SKILL.md`
+
+Then type `/grill-me-first` before any big change and it runs the same 4-step gate automatically.
+

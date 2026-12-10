@@ -1,0 +1,15 @@
+{
+ "passed_at": "2026-12-10T20:04:55.484Z",
+ "files": {
+  "alt_text.txt": "5256b16829007a6110b5deed18a6b9da95dec839d744f089c7f7df1e5ac34dcc",
+  "brief.txt": "948e7a40f842014337a19a7d80ea8ee2bcef307b07df6d50b8d84b64d3803249",
+  "c1.txt": "e9d629860a70ec9b20faabe091f0f2d18ec9e46d81243bb651aa0ba15976e1c9",
+  "facts.txt": "cc4e925e87dd487c67ddfe69948d2543180cd2be4d130c8cc490a4d507c59784",
+  "grill-me-first.gif": "c607c8e0090aad7e765609f8a2928fba0cac9d46588f790f2a2eabdc2d7b1548",
+  "grill-me-first.png": "844f9125075050e6dbb17c031da21a12a4aa5f148b4f5a92675222d5cf0a9e44",
+  "hooks.txt": "b2e3ceb1f1f1593e787b512ce4e6eee903af0a2436a75bf1624f2d27f1f7cb94",
+  "idea.md": "45ee955f9857ebee5f30ef2f8fcb3b97160d5a50e7c11eb6fffeb8cc0ae2b699",
+  "linkedin.txt": "762c7cfb51b930de070810141b82ab7d56412ea27c812cbab241215edd23a6c6",
+  "review.md": "58e49f29b41a34fc88e19210a39308ad99bd66cd1da83cbb543137b739225aa0"
+ }
+}

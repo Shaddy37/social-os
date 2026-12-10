@@ -1,0 +1,170 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="post.css">
+</head>
+<body>
+<div class="bg-logos">
+  <img class="bg-logo a" src="logos/claudecode.svg" alt="">
+  <img class="bg-logo b" src="logos/codex.svg" alt="">
+</div>
+<div class="page">
+  <h1>Make Claude Code<br><span class="acc">Grill You First</span></h1>
+  <div class="subrow">
+    <p class="sub"><b>Free pre-flight prompt</b> that asks 5 edge case questions, writes a 1 page plan, and waits for your Go.</p>
+    <div class="me">
+      <div class="bub">Tested Drop<br><b>0 files touched</b></div>
+      <div class="stk"><div class="ring"></div><img src="face.png" alt="Shadab Shams"></div>
+      <div class="nm">Shadab Shams<br><span style="color:#64748B;font-weight:600">AI Builder</span></div>
+    </div>
+  </div>
+
+  <div class="split">
+    <div class="card">
+      <div class="card-hd">
+        <div class="hd-left">
+          <img src="logos/claudecode.svg" alt="Claude Code">
+          <img src="logos/codex.svg" alt="Codex">
+          <span class="hd-title">Prompt to Paste</span>
+        </div>
+        <span class="chip ok">Copy prompt</span>
+      </div>
+      <div class="card-bd">
+        <div class="task-line">Before editing code for: <span>[your task]</span></div>
+        <div class="rules">
+          <div class="rule">
+            <div class="num">1</div>
+            <div class="rtxt">Read relevant files only. <span class="hl">Change 0 files yet.</span></div>
+          </div>
+          <div class="rule">
+            <div class="num">2</div>
+            <div class="rtxt">Ask <span class="hl">5 edge case questions</span>, one at a time, on scope, failures, auth, and rollback.</div>
+          </div>
+          <div class="rule">
+            <div class="num">3</div>
+            <div class="rtxt">Write a 1 page PLAN.md with the exact test command to prove it works.</div>
+          </div>
+          <div class="rule">
+            <div class="num">4</div>
+            <div class="rtxt">Stop and <span class="hl">wait for "Go"</span> before touching any file.</div>
+          </div>
+        </div>
+        <div class="checks-strip">
+          <div class="cs-k">5 checks locked before Go</div>
+          <div class="cs-pills">
+            <span>Scope</span><span>Failures</span><span>Auth</span><span>Rollback</span><span>Tests</span>
+          </div>
+        </div>
+        <div class="fix-bar"><b>Quick edit:</b> Reply <b>Fix: [step] [change]</b> to update one step before Go.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-hd">
+        <div class="hd-left">
+          <span class="hd-title">Sandbox Run Output</span>
+        </div>
+        <span class="chip" id="stage-badge">Step 1 of 3</span>
+      </div>
+      <div class="stage-tabs">
+        <div class="stab on" id="t0">1. Grill</div>
+        <div class="stab" id="t1">2. Plan</div>
+        <div class="stab" id="t2">3. Gate</div>
+      </div>
+      <div class="out-bd" id="out-bd">
+        <div class="out-kicker" id="out-kicker">5 Edge Case Questions</div>
+        <div class="out-h" id="out-h">Asked before 1 line of code</div>
+        <div class="q-list" id="q-list"></div>
+        <div class="proof-foot">
+          <b id="pf-left">0 files modified</b>
+          <span id="pf-right">Waiting for answers</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="sub-cta">
+    <img src="logos/substack.svg" alt="Substack">
+    <div><b>Get the prompt and SKILL.md free</b><span>shadabdoai.substack.com</span></div>
+    <em>Get it free</em>
+  </footer>
+</div>
+
+<script>
+const STAGES = [
+  {
+    badge: 'Step 1 of 3',
+    kicker: '5 Edge Case Questions',
+    heading: 'Asked before 1 line of code',
+    left: '0 files modified',
+    right: 'Waiting for answers',
+    items: [
+      ['Q1 · Scope', 'Which existing routes stay untouched?'],
+      ['Q2 · Failure', 'What happens if the webhook times out?'],
+      ['Q3 · Auth', 'Can a guest hit this endpoint directly?'],
+      ['Q4 · Rollback', 'How do we revert if migration fails?'],
+      ['Q5 · Proof', 'Which test command proves it passed?']
+    ]
+  },
+  {
+    badge: 'Step 2 of 3',
+    kicker: '1 Page PLAN.md',
+    heading: 'Exact scope locked in writing',
+    left: '0 files modified',
+    right: 'Ready for review',
+    items: [
+      ['Files (3)', 'routes/checkout.ts, webhook.ts, test.ts'],
+      ['Untouched', 'Auth middleware and billing schema'],
+      ['Failure Guard', 'Idempotency key + 5s retry timeout'],
+      ['Rollback', 'Revert single migration, 0 data loss'],
+      ['Verify', 'Run npm test -- checkout.test.ts']
+    ]
+  },
+  {
+    badge: 'Step 3 of 3',
+    kicker: 'Hard Approval Gate',
+    heading: 'Stopped until you type Go',
+    left: '0 files modified',
+    right: 'Fix: or Go ready',
+    items: [
+      ['Fix loop', 'Fix: step 3 keep existing retry limit'],
+      ['Updated', 'Only step 3 changed, rest preserved'],
+      ['Status', 'Paused safely before any file edit'],
+      ['Your call', 'Type "Go" to start step 1'],
+      ['Result', 'Clean diff, 0 surprise rewrites']
+    ]
+  }
+];
+
+function renderStage(idx) {
+  const s = STAGES[idx];
+  document.getElementById('stage-badge').textContent = s.badge;
+  document.getElementById('out-kicker').textContent = s.kicker;
+  document.getElementById('out-h').textContent = s.heading;
+  document.getElementById('pf-left').textContent = s.left;
+  document.getElementById('pf-right').textContent = s.right;
+  for (let i = 0; i < 3; i++) {
+    document.getElementById('t' + i).classList.toggle('on', i === idx);
+  }
+  const list = document.getElementById('q-list');
+  list.innerHTML = s.items.map(([tag, txt]) =>
+    `<div class="q-item"><div class="q-tag">${tag}</div><div class="q-txt">${txt}</div></div>`
+  ).join('');
+}
+
+window.seek = function(t) {
+  const idx = t < 2 ? 0 : (t < 4 ? 1 : 2);
+  renderStage(idx);
+  const dy1 = Math.sin(t / 6 * Math.PI * 2) * 10;
+  const dy2 = Math.cos(t / 6 * Math.PI * 2) * 10;
+  document.documentElement.style.setProperty('--dy1', dy1.toFixed(1) + 'px');
+  document.documentElement.style.setProperty('--dy2', dy2.toFixed(1) + 'px');
+};
+
+renderStage(0);
+document.body.dataset.fit = '1';
+</script>
+</body>
+</html>
