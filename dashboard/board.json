@@ -13918,7 +13918,12 @@
    },
    "alt": "Two-panel pencil meme. Top: Claude Code saying let me understand your codebase first, a Claude-head detective stepping in. Bottom: Claude Code 10 minutes later, lying on a therapist couch, the messy room visible behind.",
    "thumb": "assets/thumbs/fbg-2026-12-05-meme-claude-therapy.png",
-   "due": "2026-12-09"
+   "due": "2026-12-10",
+   "moved": {
+    "from": "2026-12-09",
+    "at": "2026-12-10T13:44"
+   },
+   "planned": "2026-12-10T13:44"
   },
   {
    "id": "fbg-2026-12-06-meme-brutally-honest",
@@ -50657,9 +50662,11 @@
     "src_texts": "threads/THREADS-posts-2026-12-10.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-12-10T14:02"
+   },
    "copy": {
     "threads": [
      {
@@ -50671,7 +50678,8 @@
    "alt": "Screenshot of the D3voz/openjutsu README on GitHub",
    "thumb": "assets/thumbs/2026-12-10-threads-oss-openjutsu.png",
    "format": "threads",
-   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• MiniMax H3, SAM 3.1, Qwen3-VL 8B: README\n• RTX 4060 Ti 16 GB + 64 GB RAM: README\n• 6 s 480p in ~6-13 min: README\n• 2,668 stars, created 2026-10-26 (GitHub)"
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• MiniMax H3, SAM 3.1, Qwen3-VL 8B: README\n• RTX 4060 Ti 16 GB + 64 GB RAM: README\n• 6 s 480p in ~6-13 min: README\n• 2,668 stars, created 2026-10-26 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-12-10-threads-oss-songe",
@@ -57630,7 +57638,13 @@
     "keyword": "DIRECTOR",
     "text": "Here you go: Lemo-Opuscar, 99 film styles for Claude Code, plus the install steps.\nhttps://gopickstack.com/reels/director\n⠀\nStart with one style you like in the gallery, then ask Claude Code for a 40 second film on your own topic."
    },
-   "slot": "Tue Dec 22, 1:00 PM PKT"
+   "slot": "Tue Dec 22, 1:00 PM PKT",
+   "due": "2026-12-10",
+   "moved": {
+    "from": "2026-12-04",
+    "at": "2026-12-10T14:32"
+   },
+   "planned": "2026-12-10T14:32"
   },
   {
    "id": "reel-148",
@@ -60298,13 +60312,17 @@
    "note": "Wed Dec 9 · FIRST publish the Substack issue (slug pixel-claude-pet, card substack-2026-12-09-pixel-claude-pet), THEN LinkedIn 12 to 1 PM PKT with the GIF. Caption from Charlie OS post-writer, prompt NOT in the post (Shadab, Dec 8). C1 = link + needs + fix line. Run the prompt once in real Claude Code first. Do the 90 and log it.",
    "status": {
     "linkedin": "posted",
-    "facebook": "ready",
-    "substack_note": "ready",
-    "x": "ready",
-    "pinterest": "ready"
+    "facebook": "posted",
+    "substack_note": "posted",
+    "x": "posted",
+    "pinterest": "posted"
    },
    "posted": {
-    "linkedin": "2026-12-09"
+    "linkedin": "2026-12-09T11:42",
+    "facebook": "2026-12-10T13:05",
+    "substack_note": "2026-12-10T13:49",
+    "x": "2026-12-10T13:55",
+    "pinterest": "2026-12-10T13:59"
    },
    "copy": {
     "linkedin": [
@@ -60350,7 +60368,8 @@
      }
     ]
    },
-   "alt": "Animated graphic: \"Make a Pixel Claude Pet in Claude Code\". A laptop on a desk shows the full prompt in a Claude Code window, and a small always-on-top window floats over it with the orange pixel Claude mascot cycling 6 states: Ready, Working (Editing pricing.tsx), Needs you with a red badge and a notification, Done in 5s with confetti, Stopped, and Asleep. The 6 states also glow in turn on the keyboard deck. Footer: sticker photo of Muhammad Shadab Shams and the Shadab Do AI newsletter."
+   "alt": "Animated graphic: \"Make a Pixel Claude Pet in Claude Code\". A laptop on a desk shows the full prompt in a Claude Code window, and a small always-on-top window floats over it with the orange pixel Claude mascot cycling 6 states: Ready, Working (Editing pricing.tsx), Needs you with a red badge and a notification, Done in 5s with confetti, Stopped, and Asleep. The 6 states also glow in turn on the keyboard deck. Footer: sticker photo of Muhammad Shadab Shams and the Shadab Do AI newsletter.",
+   "skipped": {}
   },
   {
    "id": "substack-2026-12-09-pixel-claude-pet",
@@ -60380,7 +60399,7 @@
     "substack": "posted"
    },
    "posted": {
-    "substack": "2026-12-09"
+    "substack": "2026-12-10T13:44"
    },
    "copy": {
     "substack": [
@@ -60401,7 +60420,8 @@
       "text": "1. Open 02-ARTICLE-TO-PASTE.html in Chrome (double-click it, not a text editor).\n2. Ctrl+A, Ctrl+C (Cmd on Mac), then paste into the Substack post body.\n3. Paste the title and subtitle from 04-TITLE-AND-SUBTITLE.txt into their own fields.\n4. Settings -> Post URL: set the slug to pixel-claude-pet (matches the LinkedIn link https://shadabdoai.substack.com/p/pixel-claude-pet).\n5. Upload images/cover.jpg as the social preview image.\n6. Optional 30 seconds: swap the 👉 Subscribe lines and the middle Send-them-this line for Substack's native Subscribe and Share buttons.\n7. Optional: attach reader-kit files (or link them) where the article mentions the reader kit.\n8. If an image did not paste, upload it from images/ at the spot in IMAGE-PLACEMENT.txt.\n9. Preview on desktop and phone, check the 2 prompt blocks and links, then publish before the LinkedIn post.\n"
      }
     ]
-   }
+   },
+   "skipped": {}
   },
   {
    "type": "linkedin",
