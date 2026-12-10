@@ -1,6 +1,5 @@
 # number | what it is | source
 1K | 1024 px tier, $0.0336 per image standard, small text blurs here per the model card | https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api
-2K | 2048 px tier, $0.0504 per image standard (1.68 cents more than 1K) | https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api
+2K | 2048 px tier, $0.0504 per image standard | https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api
 8K | 8192 px tier, $0.3402 per image standard, Batch half | https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api
 224+ | AI tools tested for GoPickStack | brand/PROOF.md
-99 | Elo lead over GPT-Image-2.5 Sunburst on Layered SVG (1093 vs 994, Google human eval) | https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api

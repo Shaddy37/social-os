@@ -1,13 +1,14 @@
-# Review (Sat Dec 12)
-Compared against: Thu Dec 10 skills podium post (Charlie OS) and Charlie's 40-opus-4-8-cheatsheet (references/infographics/40-opus-4-8-cheatsheet)
-post-sha: bcbac25d3847b2c5eb555995fda0943336c924e2ba9d03f27e96b1c47c7bf9c4
+# Review (Sat Dec 12, v2 caption)
+Compared against: Shadab's Mar 16 winner "Anthropic just dropped 13 free AI courses" (72,182, data/me/li-analytics-2026-12-04.md) and Charlie's 40-opus-4-8-cheatsheet (references/infographics/40-opus-4-8-cheatsheet)
+post-sha: 70c2788153c57e3ebcfacffb5a89d741ad328fbe3eff1364ffb73f573a8e6d51
 ## Defects
-- [x] hook from Charlie OS hook-patterns (bold tip with a stake + number), line 1 does not repeat the graphic title -> done
-- [x] facts: every feature from Google's Dec 8 post, prices and Elo from VentureBeat's model-card read, unverified chips removed from the visual -> done
-- [x] honesty: no "I tested it" claim, Nano Banana 3 was not run -> done
-- [x] owns the weak point: "Fine for photos. Bad for anything with words." under the 1K tip -> done
-- [x] stranger context: what Nano Banana is, and what Elo means, in brackets -> done
-- [x] one ask: Repost line, Substack link only in C1 -> done
-- [x] visual (Shadab, Dec 10): live demo per card, "from Google's Dec 8 post" tag removed, sticker face + Substack footer -> done
+- [x] v1 hooks rejected (Shadab, Dec 10, 6:50 PM: "all hooks are bad"): v1 led with jargon ("1K"), hid the brand, no tension -> v2 leads with Google + "just" + the pain every AI image user knows (one fix redraws the whole picture) -> done
+- [x] 5 hooks copy HIS winning shapes first ("just dropped", "Most people", money saved), then Charlie's credential turn -> done
+- [x] facts: every feature from Google's Dec 8 post, prices from VentureBeat's read of Google's pricing docs, "anyone" = Google's "For everyone" list (Gemini app, Search, Notebook) -> done
+- [x] honesty: no "I tested it" claim; "Layers are the part I'd try first" is an opinion line Shadab signs off -> done
+- [x] owns the weak points: 2 catches from Google's own model card -> done
+- [x] close: one easy question (Dec 4 audit: 283 saves vs 39 comments, end on one specific question) -> done
+- [x] caption mirrors the visual: 6 features in card order 01 to 06 -> done
 ## Accepted trade-offs
-- three dash sets plus one numbered list: the cheat sheet is a dense reference and the caption mirrors its sections
+- line 1 has no number: the tension hook beat every numbered option for Shadab, and line 2 carries ONE plus 5
+- 1,273 characters, just under 1,300: the cheat sheet carries the detail
