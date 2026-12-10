@@ -1,0 +1,14 @@
+topic: Nano Banana 3 cheat sheet (Google's new image model, out Dec 8)
+Reader: designers, marketers and builders who make images with AI and just saw the Nano Banana 3 launch
+Pain: "Google shipped another image model, what actually changed and what will it cost me?"
+After reading: they know the 6 new features, which app to open, what each size costs on the API, and to render text-heavy images at 2K
+Proof: every feature and the availability list from Google's Dec 8 launch post; prices, Elo scores and weak spots from VentureBeat's Dec 8 read of Google's pricing page and model card. Not tested by Shadab or Brain (Nano Banana 3 is not in Brain's tools), so the post claims no test.
+Idea: A cheat sheet for Google's Nano Banana 3: the 6 new features with a try-this line each, where it works, the API price per size, and where it still slips, led by one practical tip (skip 1K, small text blurs, 2K is 1.7 cents more).
+Layout: grid (Charlie OS cheat sheet, modelled on references/infographics/40-opus-4-8-cheatsheet: title row, navy section bars, 2x3 feature cards each with a live mini demo, 3-column where-to-use, price bars, slips table)
+Framework: charlie
+Design: charlie cheat sheet in Shadab's brand (white grid, Inter, violet-magenta-orange, sticker face.png on the gradient ring, Substack footer)
+layout: cheatsheet-demo-cards
+frame: document
+pillar: Tool Breakdowns (MOFU)
+ask: Repost line (no link in the body, Substack link in C1)
+due: LinkedIn Sat 2026-12-12, 12 to 1 PM PKT

@@ -1,0 +1,41 @@
+{
+ "linkedin": [
+  {
+   "label": "Post (Sat Dec 12, 12 to 1 PM PKT, GIF, Charlie OS caption). Hook picked: 1",
+   "text": "I'd skip 1K on Google's new image model.\n⠀\nThe fix costs 1.7 cents. Plus 6 features worth using:\n⠀\nNano Banana 3 landed in Gemini on Tuesday (Dec 8).\nI've tested 224+ AI tools for my review site.\nSo I went through every line of Google's launch.\n⠀\nWhy I'd skip 1K:\n- Small text blurs at 1K, per Google's model card\n- 2K costs $0.0504, only 1.7 cents more per image\n⠀\nFine for photos. Bad for anything with words.\n⠀\nThe 6 new features:\n1. Tap one object and edit only that part\n2. Split an image into background, object and text\n3. Recolor with a hex code, restyle with a font name\n4. Cut out stickers and icons on a clear background\n5. Export layered SVGs with text you can still edit\n6. Labels wrap curves, shadows and reflections react\n⠀\nWhere it works:\n- Everyone: Gemini app, Search, Gemini Notebook\n- Creatives: Google Flow, Adobe Firefly, Figma Weave\n- Builders: AI Studio, the paid Gemini API, Antigravity\n⠀\nAPI price runs $0.0336 at 1K up to $0.3402 at 8K.\nBatch mode is half. There's no free API tier.\n⠀\nWhere it still slips:\n- It sometimes mixes up left and right\n- GPT-Image-2.5 Sunburst still wins on color control\n⠀\nLayered SVG with live text is the one I'd try first.\nGoogle's own eval puts it 99 Elo ahead of Sunburst.\n(Elo is a head-to-head score from human votes.)\n⠀\nPick the size before you write the prompt.\nRepost this for the designer on your team.\n⠀"
+  },
+  {
+   "label": "5 hooks (picked: 1)",
+   "text": "5 HOOK OPTIONS (line 1, line 2 under it). Picked: 1.\n\n1) I'd skip 1K on Google's new image model.\n   The fix costs 1.7 cents. Plus 6 features worth using:\n\n2) Google's image model got layers on Tuesday. I mapped it.\n   6 new features, 4 prices, 3 weak spots:\n\n3) I've tested 224+ AI tools for my review site.\n   Google's new image model just shipped 6 worth using:\n\n4) I priced every size of Google's new image model.\n   8K costs 10x more than 1K. The 6 features worth it:\n\n5) I think flat AI images just got old.\n   Google's new model splits one into 3 layers:\n"
+  },
+  {
+   "label": "First comment (C1), right after posting",
+   "text": "Free every week: one new AI tool, broken down like this.\nShadab Do AI → https://shadabdoai.substack.com\n⠀\nFacts from Google's Dec 8 launch post and the Nano Banana 3 model card.\nGoogle's post → https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\n"
+  }
+ ],
+ "facebook": [
+  {
+   "label": "Facebook profile (still PNG)",
+   "text": "I'd skip 1K on Google's new image model.\n⠀\nThe fix costs 1.7 cents. Plus 6 features worth using:\n⠀\nNano Banana 3 landed in Gemini on Tuesday (Dec 8).\nI've tested 224+ AI tools for my review site.\nSo I went through every line of Google's launch.\n⠀\nWhy I'd skip 1K:\n- Small text blurs at 1K, per Google's model card\n- 2K costs $0.0504, only 1.7 cents more per image\n⠀\nFine for photos. Bad for anything with words.\n⠀\nThe 6 new features:\n1. Tap one object and edit only that part\n2. Split an image into background, object and text\n3. Recolor with a hex code, restyle with a font name\n4. Cut out stickers and icons on a clear background\n5. Export layered SVGs with text you can still edit\n6. Labels wrap curves, shadows and reflections react\n⠀\nWhere it works:\n- Everyone: Gemini app, Search, Gemini Notebook\n- Creatives: Google Flow, Adobe Firefly, Figma Weave\n- Builders: AI Studio, the paid Gemini API, Antigravity\n⠀\nAPI price runs $0.0336 at 1K up to $0.3402 at 8K.\nBatch mode is half. There's no free API tier.\n⠀\nWhere it still slips:\n- It sometimes mixes up left and right\n- GPT-Image-2.5 Sunburst still wins on color control\n⠀\nLayered SVG with live text is the one I'd try first.\nGoogle's own eval puts it 99 Elo ahead of Sunburst.\n(Elo is a head-to-head score from human votes.)\n⠀\nPick the size before you write the prompt.\nRepost this for the designer on your team.\n⠀"
+  }
+ ],
+ "substack_note": [
+  {
+   "label": "Substack Note (still PNG)",
+   "text": "I'd skip 1K on Google's new image model.\n⠀\nNano Banana 3 came out Dec 8. Google's own model card says small text blurs at 1K, and 2K costs $0.0504 a picture, 1.7 cents more.\n⠀\nWhat's new: tap one object and edit only that, split any image into background, object and text layers, exact hex colours and font names, clear backgrounds, and layered SVGs with text you can still edit.\n⠀\nWhere it slips: left and right still get mixed up, and GPT-Image-2.5 Sunburst wins on colour control in Google's own eval."
+  }
+ ],
+ "x": [
+  {
+   "label": "X post (GIF)",
+   "text": "I'd skip 1K on Google's new image model, Nano Banana 3. Small text blurs there, and 2K costs only 1.7 cents more.\n\n6 new features, API price per size ($0.0336 at 1K to $0.3402 at 8K) and where it still slips:"
+  }
+ ],
+ "pinterest": [
+  {
+   "label": "Pinterest pin (still PNG)",
+   "text": "Title: How to Use Nano Banana 3: Google's New Image Model Cheat Sheet\nDescription: Every new Nano Banana 3 feature (isolate objects, split into layers, hex and font control, transparent backgrounds, live SVG, scene-aware effects), where to use it, API cost per image from $0.0336 at 1K to $0.3402 at 8K, and where it still slips.\nLink: https://shadabdoai.substack.com"
+  }
+ ],
+ "alt": "Animated cheat sheet titled \"How to use Nano Banana 3\", Google's new image model. Six numbered cards each play a small demo: isolate one object (a mug turns violet inside a dashed selection), split into layers (text, object and background layers fan apart), hex and font control (a swatch turns #6D28D9 and \"Aa\" switches to Inter Bold), clear backgrounds (a checkerboard appears behind a sticker), live SVG output (editable \"SALE 30%\" text with bezier handles) and scene-aware effects (a light moves and the bottle's shadow shifts above its reflection). Below: where to use it (Gemini app, Flow and creative tools, API and Antigravity), API cost bars from $0.0336 at 1K to $0.3402 at 8K, and where it still slips. Footer: sticker photo of Muhammad Shadab Shams and shadabdoai.substack.com."
+}

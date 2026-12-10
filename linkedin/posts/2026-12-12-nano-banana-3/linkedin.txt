@@ -1,0 +1,41 @@
+I'd skip 1K on Google's new image model.
+⠀
+The fix costs 1.7 cents. Plus 6 features worth using:
+⠀
+Nano Banana 3 landed in Gemini on Tuesday (Dec 8).
+I've tested 224+ AI tools for my review site.
+So I went through every line of Google's launch.
+⠀
+Why I'd skip 1K:
+- Small text blurs at 1K, per Google's model card
+- 2K costs $0.0504, only 1.7 cents more per image
+⠀
+Fine for photos. Bad for anything with words.
+⠀
+The 6 new features:
+1. Tap one object and edit only that part
+2. Split an image into background, object and text
+3. Recolor with a hex code, restyle with a font name
+4. Cut out stickers and icons on a clear background
+5. Export layered SVGs with text you can still edit
+6. Labels wrap curves, shadows and reflections react
+⠀
+Where it works:
+- Everyone: Gemini app, Search, Gemini Notebook
+- Creatives: Google Flow, Adobe Firefly, Figma Weave
+- Builders: AI Studio, the paid Gemini API, Antigravity
+⠀
+API price runs $0.0336 at 1K up to $0.3402 at 8K.
+Batch mode is half. There's no free API tier.
+⠀
+Where it still slips:
+- It sometimes mixes up left and right
+- GPT-Image-2.5 Sunburst still wins on color control
+⠀
+Layered SVG with live text is the one I'd try first.
+Google's own eval puts it 99 Elo ahead of Sunburst.
+(Elo is a head-to-head score from human votes.)
+⠀
+Pick the size before you write the prompt.
+Repost this for the designer on your team.
+⠀
