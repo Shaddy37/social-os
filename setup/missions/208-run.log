@@ -1,0 +1,82 @@
+MISSION 208 RUN, 2026-12-10 13:56 UTC
+OK linkedin/posts/2026-12-12-nano-banana-3/linkedin.txt 1304 bytes
+OK linkedin/posts/2026-12-12-nano-banana-3/hooks.txt 587 bytes
+OK linkedin/posts/2026-12-12-nano-banana-3/facts.txt 705 bytes
+OK linkedin/posts/2026-12-12-nano-banana-3/review.md 1478 bytes
+OK linkedin/posts/2026-12-12-nano-banana-3/c1.txt 287 bytes
+OK linkedin/posts/2026-12-12-nano-banana-3/brief.txt 1490 bytes
+OK linkedin/posts/2026-12-12-nano-banana-3/idea.md 685 bytes
+OK linkedin/posts/2026-12-12-nano-banana-3/nano-banana-3.gif 381236 bytes
+OK setup/missions/208/apply208.cjs 3173 bytes
+OK setup/missions/208/copy208.json 5971 bytes
+review stamped 70c2788153c5
+li-caption-check linkedin/posts/2026-12-12-nano-banana-3/linkedin.txt: 1273 chars | red 0 | amber 0
+
+GATE linkedin/posts/2026-12-12-nano-banana-3
+
+files
+  PASS  c1.txt
+  PASS  visual: nano-banana-3.gif
+
+picture check (empty bands, blank first frame, size, edges)
+  PASS  nano-banana-3.gif: picture check (1080x1350, 0 warnings)
+  PASS  nano-banana-3.png: picture check (1080x1350, 0 warnings)
+
+reader brief (brief.txt)
+  PASS  reader brief filled
+  PASS  layout: grid
+
+idea check (idea.md)
+  PASS  idea check: GREENLIGHT (9/10)
+
+hook (rule 3)
+  PASS  line 1: 9 words, 46 chars
+  WARN  line 1: no number (41% of your winners have one)
+  PASS  lines 1 + 2 above the fold
+  WARN  no tool named in the first 3 lines (rule 3)
+
+framework + daily 90 (linkedin/FRAMEWORKS.md)
+  PASS  framework: charlie
+  PASS  90-minute lock: 90 minutes logged for 2026-12-09
+
+hook menu (hooks.txt)
+  PASS  5 hook options, all inside rule 3
+
+body (rules 4, 7, 8, 9)
+  WARN  1273 characters (rule 4: 1,300 to 2,000 when the material is there)
+  PASS  no links in the body
+  PASS  one question: Which would you try first, layers or cutouts?
+
+slop scan (rule 16)
+  WARN  slop: Short for a build story [1273 chars]
+  PASS  slop scan: 0 red, 1 amber
+  PASS  brand words, claims and dashes clean in post, C1, C2
+
+numbers need a source (facts.txt)
+  PASS  5 numbers, all sourced
+
+copy fidelity (C1 matches the post)
+
+review vs past winners (review.md)
+  PASS  review done: 0 open defects, matches this version of the post
+
+voice (brand/voiceprint.json)
+  WARN  voice: line 1 is 46 chars, your winners run 56 to 98
+
+links are alive (C1, C2)
+  WARN  https://shadabdoai.substack.com answered 403 (site blocks checkers, open it once by hand)
+  PASS  2 links alive
+
+19 passed, 0 failed
+READY. Stamped .gate.json. Any edit from here voids it: run the gate again, then npm run dashboard:add.
+TEMPLATE li-2026-12-09-pixel-claude-pet
+UPDATED li-2026-12-12-nano-banana-3
+FINAL li-2026-12-12-nano-banana-3 | tabs linkedin,facebook,substack_note,x,pinterest | blocks linkedin:3 facebook:1 substack_note:1 x:1 pinterest:1
+FILE files/2026-12-12/li-nano-banana-3.gif ok
+FILE files/2026-12-12/li-nano-banana-3-still.png ok
+FILE assets/thumbs/li-2026-12-12-nano-banana-3.png ok
+DUE 2026-12-12 17 | facebook:fbg-2026-12-12-vsfact-apollo-4kb, facebook:fbg-2026-12-12-take-four-subscriptions, facebook:fbg-2026-12-13-meme-agent-flights, facebook:fbg-2026-12-30-meme-no-ai-january, facebook:fbg-2027-01-04-meme-imsg-ai-girlfriend-code, facebook:fbg-2027-01-10-meme-align-prompts, facebook:fbg-2027-01-11-meme-horo-vibe, single:ig-2026-12-12-px-developer-bag, single:ig-2026-12-12-px-two-minute-rule, single:ig-2026-12-12-px-rf-five-more-minutes, x:x-2026-12-12-xv-expensive-ai-app, carousel:ig-2026-12-12-mp4-chat-with-your-files, carousel:ig-2026-12-12-sc-weather-app-developers, threads:2026-12-12-threads-meme-every-single-weekend, threads:2026-12-12-threads-oss-poki-okay-wait-claude-code-c, threads:2026-12-12-threads-free-cicada-holy-shit-free-live-, linkedin:li-2026-12-12-nano-banana-3
+board.json valid
+LINKCHECK server up true | pieces 1277 | local links 3750 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1275,"bad":0},"main":{"ok":1168,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":2,"bad":0},"note_image":{"ok":1,"bad":0},"pin":{"ok":12,"bad":0},"slide":{"ok":670,"bad":0},"slides":{"ok":112,"bad":0},"cover":{"ok":45,"bad":0},"still":{"ok":6,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":32,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":2,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":2,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":151,"bad":0},"start_here":{"ok":32,"bad":0},"diagram":{"ok":30,"bad":0},"summary":{"ok":1,"bad":0}}
+COMMITTED
