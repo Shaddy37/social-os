@@ -60297,13 +60297,15 @@
    "title": "LinkedIn Drop: Make a Pixel Claude Pet in Claude Code (Charlie OS world GIF)",
    "note": "Wed Dec 9 · FIRST publish the Substack issue (slug pixel-claude-pet, card substack-2026-12-09-pixel-claude-pet), THEN LinkedIn 12 to 1 PM PKT with the GIF. Caption from Charlie OS post-writer, prompt NOT in the post (Shadab, Dec 8). C1 = link + needs + fix line. Run the prompt once in real Claude Code first. Do the 90 and log it.",
    "status": {
-    "linkedin": "ready",
+    "linkedin": "posted",
     "facebook": "ready",
     "substack_note": "ready",
     "x": "ready",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-12-09"
+   },
    "copy": {
     "linkedin": [
      {
@@ -60375,9 +60377,11 @@
    "thumb": "/files/substack/2026-12-09-pixel-claude-pet/images/cover.jpg",
    "alt": "Risograph illustration in violet, magenta and orange: a laptop with a dark terminal on a desk, and a floating window above it holding the orange pixel Claude Code mascot, with an exclamation badge and chime rings pulsing around it.",
    "status": {
-    "substack": "ready"
+    "substack": "posted"
    },
-   "posted": {},
+   "posted": {
+    "substack": "2026-12-09"
+   },
    "copy": {
     "substack": [
      {

@@ -120,5 +120,5 @@ Models default to polite flattery and the same safe '7/10' answers. Run one loca
 LinkedIn still won't give you a Wrapped, and third-party apps want your login. Drop your free 365-day export into a folder, paste one prompt, and get 8 slides, an MP4, and a GIF in 5 minutes.
 2,317 words · reader kit 3 files · Live: https://shadabdoai.substack.com/p/make-your-own-2026-linkedin-wrapped · `dashboard/files/substack/2026-12-07-linkedin-wrapped/` · board card `substack-2026-12-07-linkedin-wrapped`
 
-## 2026-12-09 · Make a Pixel Claude Pet That Waves When Claude Code Needs You [READY]
+## 2026-12-09 · Make a Pixel Claude Pet That Waves When Claude Code Needs You [POSTED]
 1,639 words · reader kit (prompt, fix lines, 4 tested files) · target https://shadabdoai.substack.com/p/pixel-claude-pet · `dashboard/files/substack/2026-12-09-pixel-claude-pet/` · board card `substack-2026-12-09-pixel-claude-pet`
