@@ -268,3 +268,4 @@ li186 · 2026-12-06 · diagram-design example stills fetched for OSS card
 205 · 2026-12-08 · Instagram warm-up for @shadabdo.ai: board plan 1 reel + 1 carousel or single a day, Dec 8 to Jan 7, then the full plan returns by itself.
 206 · 2026-12-10 · Wed Dec 9 pixel Claude pet LinkedIn Drop + Substack issue marked posted; Dec 9 90 logged.
 207 · 2026-12-10 · Sat Dec 12: Nano Banana 3 cheat sheet (Charlie OS cheat sheet GIF, live demo per card + Charlie OS caption) + FB, Note, X, Pinterest tabs.
+208 · 2026-12-10 · Sat Dec 12 Nano Banana 3: v2 caption + 5 hooks (v1 rejected), taste log updated.

@@ -4,6 +4,12 @@ Every time Shadab approves or rejects a LinkedIn graphic or post, add one line h
 **Rule:** if he rejects the same thing twice, turn it into a check in `scripts/li-visual-check.mjs` and log that here too.
 Agents: read this before every LinkedIn graphic (see `linkedin/VISUALS.md`, step 0).
 
+## 2026-12-10
+- REJECTED (6:50 PM): the Nano Banana 3 caption and all 5 hooks ("veyr veyr bad... why you bad at writing hooks"). v1 opened on jargon ("I'd skip 1K on Google's new image model"), hid the brand behind "Google's new image model", and had no tension a normal reader feels.
+- RULE: write hooks from HIS winners first (data/me/li-analytics-2026-12-04.md): a giant brand + "just" + a plain win or a pain everyone knows ("Anthropic just dropped 13 free AI courses" 72,182). Charlie's patterns come second. Never open on a spec, a price tier or a setting.
+- APPROVED v2 hook: "Google just fixed the worst part of AI images." / "Edit ONE object, keep the rest. Plus 5 more tricks:"
+- REJECTED (2:27 PM): text-only cheat sheet cards ("make the visusl better"). APPROVED: a live mini demo inside every feature card (layout cheatsheet-demo-cards).
+
 ## 2026-12-06 (evening)
 - LEARNED, Drop format (Dec 6 evening): a Drop = a WORKING thing lots of people want right now (Hamza Khalid Zelva prompt drop, r30), tested before posting, free on Substack. NOT about Shadab's own projects. Weekly: 3 to 4 Drops, 2 Charlie, 1 Lara (Lara can be anyone's real story).
 - REJECTED: Drop card v1 (prompt card + small phone + 6 numbered stage tiles): "The image does not get tension... the phone mock-up is very subtle... steps one, two, three, four are very AI generated".
