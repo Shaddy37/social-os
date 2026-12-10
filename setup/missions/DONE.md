@@ -269,3 +269,4 @@ li186 · 2026-12-06 · diagram-design example stills fetched for OSS card
 206 · 2026-12-10 · Wed Dec 9 pixel Claude pet LinkedIn Drop + Substack issue marked posted; Dec 9 90 logged.
 207 · 2026-12-10 · Sat Dec 12: Nano Banana 3 cheat sheet (Charlie OS cheat sheet GIF, live demo per card + Charlie OS caption) + FB, Note, X, Pinterest tabs.
 208 · 2026-12-10 · Sat Dec 12 Nano Banana 3: v2 caption + 5 hooks (v1 rejected), taste log updated.
+210 · 2026-12-10 · Fri Dec 11: Learn AI for Free in 2027 Drop (playlist GIF, 10 free courses + Donnelly caption) + FB, Note, X, Pinterest tabs.
