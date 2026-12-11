@@ -60511,13 +60511,15 @@
    "title": "LinkedIn Drop: Learn AI for Free in 2027 (10 free courses in order, playlist GIF)",
    "note": "Fri Dec 11 · LinkedIn 12 to 1 PM PKT with the GIF. Donnelly-system caption, hook 1 (\"Google, OpenAI and Anthropic now teach AI for free.\"). C1 = Google Skills link + Substack home, right after posting. Substack article on hold. Do the 90 and log it. Task z8ygby0r6g.",
    "status": {
-    "linkedin": "ready",
+    "linkedin": "posted",
     "facebook": "ready",
     "substack_note": "ready",
     "x": "ready",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-12-11"
+   },
    "copy": {
     "linkedin": [
      {

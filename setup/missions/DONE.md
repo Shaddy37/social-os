@@ -271,3 +271,4 @@ li186 · 2026-12-06 · diagram-design example stills fetched for OSS card
 208 · 2026-12-10 · Sat Dec 12 Nano Banana 3: v2 caption + 5 hooks (v1 rejected), taste log updated.
 210 · 2026-12-10 · Fri Dec 11: Learn AI for Free in 2027 Drop (playlist GIF, 10 free courses + Donnelly caption) + FB, Note, X, Pinterest tabs.
 211 · 2026-12-11 · Fri Dec 11: caption v3 (SHADAB-COACH) + no-face, no-CTA GIF; byline: off switch in li-visual-check.
+212 · 2026-12-11 · Fri Dec 11 Learn AI for Free in 2027 LinkedIn Drop marked posted.
