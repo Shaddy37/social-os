@@ -274,3 +274,4 @@ li186 · 2026-12-06 · diagram-design example stills fetched for OSS card
 212 · 2026-12-11 · Fri Dec 11 Learn AI for Free in 2027 LinkedIn Drop marked posted.
 214 · 2026-12-11 · Donnelly caption coach installed as default (linkedin/COACH.md + TONE-OF-VOICE.md + coach-source); Charlie Hills on request.
 215 · 2026-12-11 · Sat Dec 12 MUST IG pack: Personality options in AI single + AI vs daily coffee (Substack setup/missions/215-run.sh/day) carousel + How I See AI Coding Users 8-slide carousel (existing Dec 12 posts kept).
+- Mission 216 (2026-12-11): Pushed Sun Dec 13 Free Money for Startups carousel (Cover A + Cover B options + verified CREDITS DM pack) to dashboard/board.json (existing Dec 13 items preserved).
