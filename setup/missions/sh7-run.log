@@ -1,1 +1,36 @@
 MISSION sh7 RUN, 2026-12-11 17:23 UTC
+OK logo claude (latest) 1921
+OK logo anthropic (latest) 281
+OK logo googlegemini (latest) 401
+OK logo openai (latest) 1570
+OK logo github (latest) 822
+OK icon message-square-text
+OK icon palette
+OK icon mouse-pointer-click
+OK icon bug
+OK icon shield-check
+OK icon rocket
+OK icon file-text
+OK icon flask-conical
+OK icon search
+OK icon folder
+OK icon circle-help
+OK icon check
+OK icon x
+OK icon triangle-alert
+OK icon user
+OK icon arrow-up
+OK icon sparkle
+OK icon mic
+OK icon plus
+OK icon list-checks
+OK icon circle-x
+OK hand solid
+OK hand regular
+VOICE OK spec gemini-3.8-flash-tts 2152400 bytes
+total 2112
+drwxr-xr-x 2 runner runner    4096 Dec 11 17:23 .
+drwxr-xr-x 6 runner runner    4096 Dec 11 17:23 ..
+-rw-r--r-- 1 runner runner 2152400 Dec 11 17:23 spec_vo.wav
+zip 1713003
+UPLOADED sh7-assets.zip
