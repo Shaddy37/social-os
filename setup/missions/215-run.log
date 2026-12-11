@@ -1,0 +1,32 @@
+MISSION 215 RUN (ig215), 2026-12-11 17:25 UTC
+unzipped 13610340 bytes
+OK dashboard/files/2026-12-12/ig-personality-options-ai.png 1455184 bytes
+OK dashboard/files/2026-12-12/sc-ai-vs-daily-coffee/s01.png 1234863 bytes
+OK dashboard/files/2026-12-12/sc-ai-vs-daily-coffee/s02.png 1252288 bytes
+OK dashboard/files/2026-12-12/sc-ai-vs-daily-coffee/s03.png 1235818 bytes
+OK dashboard/files/2026-12-12/sc-ai-vs-daily-coffee/s04.png 1217169 bytes
+OK dashboard/files/2026-12-12/sc-ai-coding-users/s01.png 1426680 bytes
+OK dashboard/files/2026-12-12/sc-ai-coding-users/s02.png 1188771 bytes
+OK dashboard/files/2026-12-12/sc-ai-coding-users/s03.png 1202231 bytes
+OK dashboard/files/2026-12-12/sc-ai-coding-users/s04.png 1204999 bytes
+OK dashboard/files/2026-12-12/sc-ai-coding-users/s05.png 1204923 bytes
+OK dashboard/files/2026-12-12/sc-ai-coding-users/s06.png 1233259 bytes
+OK dashboard/files/2026-12-12/sc-ai-coding-users/s07.png 1322633 bytes
+OK dashboard/files/2026-12-12/sc-ai-coding-users/s08.png 568719 bytes
+OK dashboard/assets/thumbs/ig-2026-12-12-personality-options-ai.jpg 61777 bytes
+OK dashboard/assets/thumbs/ig-2026-12-12-ai-vs-daily-coffee-substack.jpg 34618 bytes
+OK dashboard/assets/thumbs/ig-2026-12-12-how-i-see-ai-coding-users.jpg 66873 bytes
+OK setup/missions/215/apply215.cjs 5953 bytes
+OK setup/missions/215/copy215.json 5137 bytes
+ADDED ig-2026-12-12-personality-options-ai
+FINAL ig-2026-12-12-personality-options-ai | tabs instagram,facebook,pinterest | blocks instagram:1 facebook:1 pinterest:3
+ADDED ig-2026-12-12-ai-vs-daily-coffee-substack
+FINAL ig-2026-12-12-ai-vs-daily-coffee-substack | tabs instagram,tiktok,pinterest | blocks instagram:1 tiktok:1 pinterest:3
+ADDED ig-2026-12-12-how-i-see-ai-coding-users
+FINAL ig-2026-12-12-how-i-see-ai-coding-users | tabs instagram,tiktok,pinterest | blocks instagram:1 tiktok:1 pinterest:3
+LOGGED to instagram/USED.md
+DUE 2026-12-12 total: 20 | IG pieces: ig-2026-12-12-px-developer-bag, ig-2026-12-12-px-two-minute-rule, ig-2026-12-12-px-rf-five-more-minutes, ig-2026-12-12-mp4-chat-with-your-files, ig-2026-12-12-sc-weather-app-developers, ig-2026-12-12-personality-options-ai, ig-2026-12-12-ai-vs-daily-coffee-substack, ig-2026-12-12-how-i-see-ai-coding-users
+board.json valid
+LINKCHECK server up true | pieces 1282 | local links 3784 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1280,"bad":0},"main":{"ok":1173,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":4,"bad":0},"note_image":{"ok":1,"bad":0},"slide":{"ok":682,"bad":0},"pin":{"ok":12,"bad":0},"slides":{"ok":114,"bad":0},"cover":{"ok":45,"bad":0},"still":{"ok":8,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":32,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":2,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":2,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":151,"bad":0},"start_here":{"ok":32,"bad":0},"diagram":{"ok":30,"bad":0},"summary":{"ok":1,"bad":0},"substack_note":{"ok":2,"bad":0},"x":{"ok":2,"bad":0},"pinterest":{"ok":2,"bad":0}}
+COMMITTED
