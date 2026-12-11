@@ -4,11 +4,12 @@ Pain: "There are so many free AI courses, I never know where to start, so I star
 After reading: they start course 1 tonight (45 min, a Google account) and know the full order to agents and evals by late January
 Proof: every course, time, badge and the 80% certificate rule checked on Dec 10 on OpenAI's help page (updated Dec 10), Claude Academy, Google Skills, DeepLearning.AI, and Google's Dec 7 post for the Kaggle dates
 Idea: One ordered path through 10 free courses from Google, OpenAI, Anthropic, DeepLearning.AI and Kaggle, in 4 levels from understanding AI to evaluating what you build, about 12 hours plus one live week.
-Layout: grid (playlist app UI: cover tile, play bar, 10 tracks in 4 levels with real logos, badge chips, times, a start-tonight strip)
+Layout: grid (playlist app UI: cover tile, play bar, 10 tracks in 4 levels with real logos, badge chips, times, no CTA strip, no footer)
 Framework: drop
-Design: playlist UI in Shadab's brand (white grid, Inter, violet-magenta-orange, sticker face.png on the gradient ring, Substack footer); caption from Chris Donnelly's system (Shadab, Dec 10)
+Design: playlist UI in Shadab's brand (white grid, Inter, violet-magenta-orange). No face, no CTA, no Substack footer on the image (Shadab, Dec 11 9:03 AM: "remove my cta add no cta in image no image of me i wanna try something new today"); caption v3 from SHADAB-COACH (Donnelly + my data), scored 49/60
 layout: playlist-tracks
 frame: app-ui
 pillar: Trend Commentary (TOFU), Drop format
 ask: Save (Substack article on hold, Shadab Dec 10)
 due: LinkedIn Fri 2026-12-11, 12 to 1 PM PKT
+byline: off (Shadab, Dec 11: test a post with no face and no CTA on the image)

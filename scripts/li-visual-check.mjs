@@ -11,14 +11,17 @@ const files = walk(dir);
 const html = files.filter(f => /\.html?$/i.test(f) && !/drafts|charlie/.test(f));
 const css = files.filter(f => /\.css$/i.test(f)).map(f => fs.readFileSync(f, 'utf8')).join('\n');
 const red = [], ok = [];
+// Dec 11 (Shadab: "no cta in image no image of me i wanna try something new today"): brief.txt "byline: off" skips the face + Substack footer rule for that post only.
+const BYLINE_OFF = ['brief.txt', path.join('_build','brief.txt')].map(f => path.join(dir, f)).some(f => fs.existsSync(f) && /^byline:\s*off\b/mi.test(fs.readFileSync(f, 'utf8')));
+if (BYLINE_OFF) ok.push('byline off by brief (Shadab call): no face, no Substack footer on this image');
 if (!html.length) red.push('no .html build file found (bespoke build required, VISUALS.md)');
 for (const f of html) {
   const s = fs.readFileSync(f, 'utf8'); const n = path.relative(dir, f);
   const t = (re, msg) => re.test(s) ? red.push(`${n}: ${msg}`) : null;
   t(/<pre[\s>]|<code[\s>]|class="[^"]*\b(term|terminal|cmd|codeblock)\b/i, 'code block or terminal in the image (move commands to the post or C1)');
   t(/headshot\.jpe?g|avatars\.githubusercontent|github\.com\/[^"']+\.png|me\.jpe?g/i, 'wrong face: use the sticker face.png, never headshot.jpg or a GitHub avatar');
-  if (!/face\.png/i.test(s)) red.push(`${n}: byline sticker face.png missing`);
-  if (!/substack/i.test(s)) red.push(`${n}: Substack footer CTA missing (shadabdoai.substack.com)`);
+  if (!BYLINE_OFF && !/face\.png/i.test(s)) red.push(`${n}: byline sticker face.png missing`);
+  if (!BYLINE_OFF && !/substack/i.test(s)) red.push(`${n}: Substack footer CTA missing (shadabdoai.substack.com)`);
   t(/aifloxium|@shadabdoai/i, 'aifloxium or @shadabdoai on a LinkedIn visual');
   t(/[\u2014\u2013]/, 'em or en dash in the image text');
   t(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u, 'emoji in a static visual');

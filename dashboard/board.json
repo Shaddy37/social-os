@@ -60490,14 +60490,17 @@
   {
    "type": "linkedin",
    "made": "2026-12-10",
+   "due": "2026-12-11",
+   "file": "files/2026-12-11/li-free-ai-path-2027.gif",
    "files": {
     "main": "files/2026-12-11/li-free-ai-path-2027.gif",
-    "cover": "files/2026-12-11/li-free-ai-path-2027-still.png",
-    "pin": "files/2026-12-11/li-free-ai-path-2027-still.png"
+    "still": "files/2026-12-11/li-free-ai-path-2027-still.png",
+    "facebook": "files/2026-12-11/li-free-ai-path-2027-still.png",
+    "substack_note": "files/2026-12-11/li-free-ai-path-2027-still.png",
+    "x": "files/2026-12-11/li-free-ai-path-2027.gif",
+    "pinterest": "files/2026-12-11/li-free-ai-path-2027-still.png"
    },
    "thumb": "assets/thumbs/li-2026-12-11-free-ai-path-2027.png",
-   "style": "Charlie logo roster",
-   "due": "2026-12-11",
    "id": "li-2026-12-11-free-ai-path-2027",
    "title": "LinkedIn Drop: Learn AI for Free in 2027 (10 free courses in order, playlist GIF)",
    "note": "Fri Dec 11 · LinkedIn 12 to 1 PM PKT with the GIF. Donnelly-system caption, hook 1 (\"Google, OpenAI and Anthropic now teach AI for free.\"). C1 = Google Skills link + Substack home, right after posting. Substack article on hold. Do the 90 and log it. Task z8ygby0r6g.",
@@ -60512,12 +60515,12 @@
    "copy": {
     "linkedin": [
      {
-      "label": "Post (Fri Dec 11, 12 to 1 PM PKT, GIF, Donnelly caption). Hook picked: 1",
-      "text": "Google, OpenAI and Anthropic now teach AI for free.\nI put 10 of their courses in order. About 12 hours, $0:\n⠀\nMost people bookmark the free courses and never start. Or they open one that assumes knowledge they don't have yet, and close the tab ten minutes in. The ones who do start often jump from an intro video straight into building agents, and get lost by lesson two.\n⠀\nOrder is what makes free courses stick. I checked every course page on 10 December, so the times below are current.\n⠀\nLevel 1, understand AI (no tech skills needed)\n1. Introduction to Generative AI, Google Skills, 45 min\n2. AI Foundations, OpenAI Academy, 60 to 75 min\n3. Claude 101, Claude Academy, 2.5 hr\n⠀\nLevel 2, use AI at work\n4. Applied AI Foundations, OpenAI Academy, 75 to 90 min\n5. Agents and Workflows, OpenAI Academy, 75 to 90 min\n⠀\nPass courses 2, 4 and 5 with 80% or more and OpenAI gives you its Foundations certificate of completion.\n⠀\nLevel 3, build with AI\n6. Claude Code 101, Claude Academy, 1.5 hr (needs a paid Claude plan or API access)\n7. Get Started with Codex, OpenAI Academy, 80 min\n8. Agent Harness Engineering, DeepLearning.AI, taught by Andrew Ng, 1 hr\n⠀\nLevel 4, prove it works\n9. Evaluate AI Applications, OpenAI Academy, 70 min\n10. The 5-Day AI Evaluation Intensive from Google and Kaggle, live from 25 to 29 January\n⠀\nStart with course 1 tonight. It takes 45 minutes and needs nothing more than a Google account.\n⠀\nAt 2 hours a week you finish all 9 self-paced courses before Kaggle goes live on 25 January. By then your LinkedIn profile carries 7 badges from OpenAI and Anthropic plus an OpenAI certificate, and you have built an agent and tested it properly.\n⠀\nWhich course would you add as number 11?\n⠀\nSave this so the order is here when you start."
+      "label": "Post (Fri Dec 11, 12 to 1 PM PKT, GIF, caption v3, no face or CTA on image). Hook picked: 1",
+      "text": "10 free courses, straight from Google, OpenAI and Anthropic.\nMy AI learning path for 2027, in order. About 12 hours:\n⠀\nYou save a free AI course on a Sunday night. On Monday it asks you to build an agent before it has explained what a prompt is, and the tab stays open for three weeks. Then you save another one.\n⠀\nMost free courses are good. The trouble is the order people take them in.\n⠀\nSo I put the best ten in a sequence, from your first prompt to an agent you have tested. Every time below comes from the providers' own pages.\n⠀\nLevel 1, understand AI (no tech skills needed)\n1. Introduction to Generative AI, Google Skills, 45 min\n2. AI Foundations, OpenAI Academy, 60 to 75 min\n3. Claude 101, Claude Academy, 2.5 hr\n⠀\nLevel 2, use AI at work\n4. Applied AI Foundations, OpenAI Academy, 75 to 90 min\n5. Agents and Workflows, OpenAI Academy, 75 to 90 min\n⠀\nScore 80% or more on courses 2, 4 and 5 and OpenAI adds its Foundations certificate of completion to your account.\n⠀\nLevel 3, build with AI\n6. Claude Code 101, Claude Academy, 1.5 hr (needs a paid Claude plan or API access)\n7. Get Started with Codex, OpenAI Academy, 80 min\n8. Agent Harness Engineering, DeepLearning.AI, taught by Andrew Ng, 1 hr\n⠀\nLevel 4, prove it works\n9. Evaluate AI Applications, OpenAI Academy, 70 min\n10. The 5-Day AI Evaluation Intensive from Google and Kaggle, live from 25 to 29 January\n⠀\nCourse 1 is the one to open tonight. It takes 45 minutes and only needs a Google account.\n⠀\nTwo hours a week gets you through all nine self-paced courses before the Kaggle week starts on 25 January. You walk into it with an agent you built in course 8 and tested in course 9. Your profile already shows 7 badges from OpenAI and Anthropic, plus OpenAI's certificate.\n⠀\nWhich course would you add as number 11?\n⠀\nSave this so the order is here when you open course 1."
      },
      {
       "label": "5 hooks (picked: 1)",
-      "text": "5 HOOK OPTIONS (line 1, line 2 under it). Picked: 1.\n\n1) Google, OpenAI and Anthropic now teach AI for free.\n   I put 10 of their courses in order. About 12 hours, $0:\n\n2) Most people collect free AI courses and finish none of them.\n   The fix is the order. 10 free courses, about 12 hours:\n\n3) You do not need a paid AI bootcamp in 2027.\n   10 free courses from the labs themselves cover it in about 12 hours:\n\n4) Ten free AI courses I would take in order, starting tonight.\n   Level 1 takes under 5 hours and needs only a Google account:\n\n5) 12 free hours can take you from AI basics to agents.\n   The order, from Google, OpenAI and Anthropic:\n"
+      "text": "5 HOOK OPTIONS (Shadab coach v2: Donnelly templates + my winner shapes, no question hooks). Picked: 1.\n\n1) 10 free courses, straight from Google, OpenAI and Anthropic.\n   My AI learning path for 2027, in order. About 12 hours:\n\n2) Most people use free AI courses like a bookmark folder.\n   The order is what gets them finished. 10 courses, about 12 hours:\n\n3) You do not need a paid AI bootcamp to start 2027 properly.\n   10 free courses from the labs themselves cover it in about 12 hours:\n\n4) 10 free AI courses I would take in order if I started today.\n   Level 1 takes under 5 hours and only needs a Google account:\n\n5) There is a reason your saved AI courses never get finished.\n   It has nothing to do with time. 10 courses, in the right order:\n"
      },
      {
       "label": "First comment (C1), right after posting",
@@ -60527,19 +60530,19 @@
     "facebook": [
      {
       "label": "Facebook profile (still PNG)",
-      "text": "Google, OpenAI and Anthropic now teach AI for free.\nI put 10 of their courses in order. About 12 hours, $0:\n⠀\nMost people bookmark the free courses and never start. Or they open one that assumes knowledge they don't have yet, and close the tab ten minutes in. The ones who do start often jump from an intro video straight into building agents, and get lost by lesson two.\n⠀\nOrder is what makes free courses stick. I checked every course page on 10 December, so the times below are current.\n⠀\nLevel 1, understand AI (no tech skills needed)\n1. Introduction to Generative AI, Google Skills, 45 min\n2. AI Foundations, OpenAI Academy, 60 to 75 min\n3. Claude 101, Claude Academy, 2.5 hr\n⠀\nLevel 2, use AI at work\n4. Applied AI Foundations, OpenAI Academy, 75 to 90 min\n5. Agents and Workflows, OpenAI Academy, 75 to 90 min\n⠀\nPass courses 2, 4 and 5 with 80% or more and OpenAI gives you its Foundations certificate of completion.\n⠀\nLevel 3, build with AI\n6. Claude Code 101, Claude Academy, 1.5 hr (needs a paid Claude plan or API access)\n7. Get Started with Codex, OpenAI Academy, 80 min\n8. Agent Harness Engineering, DeepLearning.AI, taught by Andrew Ng, 1 hr\n⠀\nLevel 4, prove it works\n9. Evaluate AI Applications, OpenAI Academy, 70 min\n10. The 5-Day AI Evaluation Intensive from Google and Kaggle, live from 25 to 29 January\n⠀\nStart with course 1 tonight. It takes 45 minutes and needs nothing more than a Google account.\n⠀\nAt 2 hours a week you finish all 9 self-paced courses before Kaggle goes live on 25 January. By then your LinkedIn profile carries 7 badges from OpenAI and Anthropic plus an OpenAI certificate, and you have built an agent and tested it properly.\n⠀\nWhich course would you add as number 11?\n⠀\nSave this so the order is here when you start."
+      "text": "10 free courses, straight from Google, OpenAI and Anthropic.\nMy AI learning path for 2027, in order. About 12 hours:\n⠀\nYou save a free AI course on a Sunday night. On Monday it asks you to build an agent before it has explained what a prompt is, and the tab stays open for three weeks. Then you save another one.\n⠀\nMost free courses are good. The trouble is the order people take them in.\n⠀\nSo I put the best ten in a sequence, from your first prompt to an agent you have tested. Every time below comes from the providers' own pages.\n⠀\nLevel 1, understand AI (no tech skills needed)\n1. Introduction to Generative AI, Google Skills, 45 min\n2. AI Foundations, OpenAI Academy, 60 to 75 min\n3. Claude 101, Claude Academy, 2.5 hr\n⠀\nLevel 2, use AI at work\n4. Applied AI Foundations, OpenAI Academy, 75 to 90 min\n5. Agents and Workflows, OpenAI Academy, 75 to 90 min\n⠀\nScore 80% or more on courses 2, 4 and 5 and OpenAI adds its Foundations certificate of completion to your account.\n⠀\nLevel 3, build with AI\n6. Claude Code 101, Claude Academy, 1.5 hr (needs a paid Claude plan or API access)\n7. Get Started with Codex, OpenAI Academy, 80 min\n8. Agent Harness Engineering, DeepLearning.AI, taught by Andrew Ng, 1 hr\n⠀\nLevel 4, prove it works\n9. Evaluate AI Applications, OpenAI Academy, 70 min\n10. The 5-Day AI Evaluation Intensive from Google and Kaggle, live from 25 to 29 January\n⠀\nCourse 1 is the one to open tonight. It takes 45 minutes and only needs a Google account.\n⠀\nTwo hours a week gets you through all nine self-paced courses before the Kaggle week starts on 25 January. You walk into it with an agent you built in course 8 and tested in course 9. Your profile already shows 7 badges from OpenAI and Anthropic, plus OpenAI's certificate.\n⠀\nWhich course would you add as number 11?\n⠀\nSave this so the order is here when you open course 1."
      }
     ],
     "substack_note": [
      {
       "label": "Substack Note (still PNG)",
-      "text": "Google, OpenAI and Anthropic now teach AI for free.\n\nI put 10 of their courses in an order that works, from what AI is to testing an agent you built. About 12 hours, $0.\n\nCourse 1 is Google's Introduction to Generative AI. It takes 45 minutes and needs only a Google account."
+      "text": "10 free courses, straight from Google, OpenAI and Anthropic.\n\nI put 10 of their courses in an order that works, from what AI is to testing an agent you built. About 12 hours, $0.\n\nCourse 1 is Google's Introduction to Generative AI. It takes 45 minutes and needs only a Google account."
      }
     ],
     "x": [
      {
       "label": "X post (GIF)",
-      "text": "Google, OpenAI and Anthropic now teach AI for free. 10 courses in order, about 12 hours, $0. Start with Google's 45-minute Introduction to Generative AI, end with the free Google and Kaggle evaluation week, 25 to 29 January."
+      "text": "10 free courses, straight from Google, OpenAI and Anthropic. 10 courses in order, about 12 hours, $0. Start with Google's 45-minute Introduction to Generative AI, end with the free Google and Kaggle evaluation week, 25 to 29 January."
      }
     ],
     "pinterest": [
