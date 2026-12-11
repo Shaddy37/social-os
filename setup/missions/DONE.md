@@ -273,3 +273,4 @@ li186 · 2026-12-06 · diagram-design example stills fetched for OSS card
 211 · 2026-12-11 · Fri Dec 11: caption v3 (SHADAB-COACH) + no-face, no-CTA GIF; byline: off switch in li-visual-check.
 212 · 2026-12-11 · Fri Dec 11 Learn AI for Free in 2027 LinkedIn Drop marked posted.
 214 · 2026-12-11 · Donnelly caption coach installed as default (linkedin/COACH.md + TONE-OF-VOICE.md + coach-source); Charlie Hills on request.
+215 · 2026-12-11 · Sat Dec 12 MUST IG pack: Personality options in AI single + AI vs daily coffee (Substack setup/missions/215-run.sh/day) carousel + How I See AI Coding Users 8-slide carousel (existing Dec 12 posts kept).

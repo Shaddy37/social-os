@@ -766,3 +766,8 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 - reel-179 SKILLS: 6 free skill packs that teach Claude Code a new job (style showcase3)
 - reel-180 AUDIT: Build 6 agents that audit any website from one command (style agents7)
 - reel-181 SHORTS: 5 free repos that make short videos for you (style showcase3)
+
+## IG Dec 12 MUST pack (mission 215)
+- `ig-2026-12-12-personality-options-ai`: 2x2 Wojak grid "Personality options in AI" (The Builder, The Prompt Guru, The Local Nerd, Corporate AI Lead)
+- `ig-2026-12-12-ai-vs-daily-coffee-substack`: 4-slide editorial comparison "AI tools vs your daily coffee" (Claude Max, ChatGPT Pro, Mac Mini M4, Shadab Do AI Substack $0.00/day)
+- `ig-2026-12-12-how-i-see-ai-coding-users`: 8-slide Wojak roast "How I See AI Coding Users" (Claude Code, Cursor, Codex, Copilot, Lovable, Replit + Which one are you?)

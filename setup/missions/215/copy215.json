@@ -1,0 +1,89 @@
+{
+  "single": {
+    "alt": "White 2x2 Instagram meme titled Personality options in AI. Top-left The Builder: MacBook Pro, dark terminal showing > claude, GitHub logo, coffee mug, tired hoodie character with headphones. Top-right The Prompt Guru: Notion logo, blue folder labeled 1000 prompts, ring light, X logo, smug turtleneck character on a phone. Bottom-left The Local Nerd: sticker-covered ThinkPad, Mac Studio, Ollama llama icon, smiling bearded character in beanie and glasses. Bottom-right Corporate AI Lead: ID badge lanyard, 99+ notification bell, black mug, Windows laptop, stressed suit character rubbing forehead. Footer @shadabdo.ai.",
+    "instagram": [
+      {
+        "label": "Caption",
+        "text": "Four AI personalities in 2026, and everyone knows at least three of them.\n⠀\nThe Builder living inside Claude Code and GitHub. The Prompt Guru selling a Notion folder of 1000 prompts. The Local Nerd running Ollama on a ThinkPad. And the Corporate AI Lead stuck in 99+ notifications.\n⠀\nWhich square are you? Tag the friend who owns another quadrant.\n⠀\n#aitools #claudecode #buildinpublic #devhumor"
+      }
+    ],
+    "facebook": [
+      {
+        "label": "Profile caption",
+        "text": "Four AI personalities in 2026: The Builder, The Prompt Guru, The Local Nerd, and Corporate AI Lead. Which square are you?"
+      }
+    ],
+    "pinterest": [
+      {
+        "label": "Pin title",
+        "text": "Personality options in AI (2026 developer meme)"
+      },
+      {
+        "label": "Pin description",
+        "text": "2x2 AI personality grid comparing The Builder using Claude Code and GitHub, The Prompt Guru with Notion prompt folders, The Local Nerd running local models, and the Corporate AI Lead."
+      },
+      {
+        "label": "Link",
+        "text": "https://shadabdoai.substack.com"
+      }
+    ]
+  },
+  "car1": {
+    "alt": "4-slide editorial comparison carousel matching AI tools against a $6 daily iced coffee ($2,190/year). Slide 1: Claude Max $200/month ($6.67/day). Slide 2: ChatGPT Pro $200/month ($6.67/day). Slide 3: Mac Mini M4 $599 once ($1.64/day) running local agents. Slide 4: Shadab Do AI Substack ($0, 2 guides/week, highlighted in lime green as $0.00/day) at shadabdoai.substack.com.",
+    "instagram": [
+      {
+        "label": "Caption",
+        "text": "AI tools look expensive until you put them next to a $6 iced coffee.\n⠀\nClaude Max ($6.67/day), ChatGPT Pro ($6.67/day), and a Mac Mini M4 ($1.64/day) all cost less than a habit most people forget by Friday. And learning real AI workflows on Shadab Do AI costs $0.00/day.\n⠀\nSwipe to slide 4, then grab the free guides at shadabdoai.substack.com (link in bio).\n⠀\n#aitools #claudecode #chatgptpro #ailearning"
+      }
+    ],
+    "tiktok": [
+      {
+        "label": "Caption",
+        "text": "Everyone calls $200/month for AI crazy while spending $2,190 a year on iced coffee. Slide 4 is $0/day (link in bio). #aitools #claudecode #tech"
+      }
+    ],
+    "pinterest": [
+      {
+        "label": "Pin title",
+        "text": "AI Tools vs Your Daily Coffee: Claude Max, ChatGPT Pro, Mac Mini M4 and Free AI Guides"
+      },
+      {
+        "label": "Pin description",
+        "text": "Daily cost breakdown comparing Claude Max ($6.67/day), ChatGPT Pro ($6.67/day), Mac Mini M4 ($1.64/day), and free weekly AI guides on Shadab Do AI Substack ($0.00/day) against a $6 daily coffee."
+      },
+      {
+        "label": "Link",
+        "text": "https://shadabdoai.substack.com"
+      }
+    ]
+  },
+  "car2": {
+    "alt": "8-slide illustrated Wojak carousel titled How I See AI Coding Users. Slide 1 cover with lime-green highlight, 6 logos, and 3 characters. Slides 2 to 7 roast users of Claude Code, Cursor, OpenAI Codex, GitHub Copilot, Lovable, and Replit with matching bottom icon progress bars. Slide 8 shows all 6 characters with their logos asking Which one are you?",
+    "instagram": [
+      {
+        "label": "Caption",
+        "text": "How I see AI coding tool users in 2026: Claude Code, Cursor, Codex, GitHub Copilot, Lovable, and Replit.\n⠀\nEvery tool has a dead-giveaway stereotype, from terminal-only hoodie devs watching text scroll to founders shipping 12-minute SaaS landing pages with zero backend.\n⠀\nWhich slide is you? Drop your tool below and tag the friend who belongs on another slide.\n⠀\n#aicoding #claudecode #cursorai #vibecoding"
+      }
+    ],
+    "tiktok": [
+      {
+        "label": "Caption",
+        "text": "How I see AI coding tool users (Claude Code, Cursor, Codex, Copilot, Lovable, Replit). Which slide is you? #aicoding #claudecode #cursor #programming"
+      }
+    ],
+    "pinterest": [
+      {
+        "label": "Pin title",
+        "text": "How I See AI Coding Users: Claude Code, Cursor, Codex, Copilot, Lovable and Replit"
+      },
+      {
+        "label": "Pin description",
+        "text": "8-slide illustrated developer humor carousel comparing stereotypes of Claude Code, Cursor, OpenAI Codex, GitHub Copilot, Lovable, and Replit users."
+      },
+      {
+        "label": "Link",
+        "text": "https://shadabdoai.substack.com"
+      }
+    ]
+  }
+}
