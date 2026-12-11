@@ -13897,9 +13897,11 @@
     "main": "files/2026-12-05/fbg-meme-claude-therapy.png"
    },
    "status": {
-    "facebook_group": "ready"
+    "facebook_group": "posted"
    },
-   "posted": {},
+   "posted": {
+    "facebook_group": "2026-12-11T08:55"
+   },
    "copy": {
     "facebook_group": [
      {
@@ -13923,7 +13925,8 @@
     "from": "2026-12-09",
     "at": "2026-12-10T13:44"
    },
-   "planned": "2026-12-10T13:44"
+   "planned": "2026-12-10T13:44",
+   "skipped": {}
   },
   {
    "id": "fbg-2026-12-06-meme-brutally-honest",
@@ -52444,9 +52447,11 @@
     "src_texts": "threads/THREADS-posts-2026-12-11.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-12-11T08:33"
+   },
    "copy": {
     "threads": [
      {
@@ -52458,7 +52463,8 @@
    "alt": "Screenshot of the hyperionaidev/smolmaxxing README on GitHub",
    "thumb": "assets/thumbs/2026-12-11-threads-oss-smolmaxxing-no-way-someone-r.png",
    "format": "threads",
-   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Qwen3-Next-80B-A3B on a phone: README\n• Qwen3.5-2B 7.7 tok/s on Xiaomi TV Box S: README\n• Eight-device results table: README\n• 1,133 stars, created 2026-11-04 (GitHub)"
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Qwen3-Next-80B-A3B on a phone: README\n• Qwen3.5-2B 7.7 tok/s on Xiaomi TV Box S: README\n• Eight-device results table: README\n• 1,133 stars, created 2026-11-04 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-12-11-threads-oss-phonebox-wtf-your-old-androi",
