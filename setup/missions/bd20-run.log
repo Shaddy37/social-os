@@ -8,3 +8,18 @@ REELS ADDED 1 of 1
 linkcheck exit 0
 LINKCHECK server up true | pieces 1285 | local links 3804 | failing 0 | repo source refs (shown as text, not links) 119
 COMMITTED
+OK icon bandage
+OK icon hourglass
+OK icon crosshair
+OK icon terminal
+OK icon git-pull-request
+OK icon list-ordered
+OK icon scan-search
+OK icon code-xml
+VOICE OK debug gemini-3.8-flash-tts 1719920 bytes
+total 1688
+drwxr-xr-x 2 runner runner    4096 Dec 11 18:54 .
+drwxr-xr-x 4 runner runner    4096 Dec 11 18:54 ..
+-rw-r--r-- 1 runner runner 1719920 Dec 11 18:54 debug_vo.wav
+zip 1416126
+UPLOADED sh8-assets.zip
