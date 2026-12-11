@@ -24,3 +24,7 @@ Recreates the "If AI writes your video scripts" reference beat for beat in my br
 3. Swap the words in each scene function, swap backdrops (new world every batch, never reuse these three).
 4. Music: reel 182 used a track Shadab supplied, starting 23.437 s in so the drop hits at 0.65 s; hard cuts were snapped to its kick grid (every 0.75 s). The track itself is not stored here.
 5. Render: `python3 spec.py chunk A B` in 4 parallel chunks, concat, mux with the mix.
+
+## Variants
+
+- `spec-method/variants/debug/`: reel 183 DEBUG (peach dunes, pink cloud sea, wisteria). Shows how to re-theme the world and snap cuts to the music.

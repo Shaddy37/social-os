@@ -60986,6 +60986,73 @@
     "text": "Here you go, all 6 prompts from the reel: the Spec method for Claude Code.\nhttps://gopickstack.com/reels/spec\n⠀\nRun prompt 1 tonight and answer the 10 questions."
    },
    "slot": "Sat Dec 12, 1:00 PM PKT"
+  },
+  {
+   "id": "reel-183",
+   "type": "reel",
+   "title": "Stop typing fix it in Claude Code: the Debug method (DEBUG)",
+   "made": "2026-12-11",
+   "note": "POST Sun Dec 13, 1:00 PM PKT. Keyword DEBUG: DM https://gopickstack.com/reels/debug",
+   "files": {
+    "main": "files/2026-12-11/reel-183.mp4"
+   },
+   "status": {
+    "instagram": "ready",
+    "youtube": "ready",
+    "tiktok": "ready",
+    "facebook": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "instagram": [
+     {
+      "label": "Caption",
+      "text": "Claude Code debugging tip: stop pasting the error and typing \"fix it\".\n⠀\nIt patches the symptom, breaks two other things, and the bug comes back.\n⠀\nThe Debug method fixes it in 6 copy-paste prompts:\n1. Claude reproduces the bug first\n2. It lists 10 suspects, ranked\n3. It writes a failing test\n4. It finds the real root cause with evidence\n5. It fixes the cause, not the symptom\n6. It proves the fix stays fixed\n⠀\nComment DEBUG and I'll DM you all 6 prompts, free.\n⠀\n#claudecode #debugging #aicoding #vibecoding #webdev"
+     },
+     {
+      "label": "DM reply (when someone comments DEBUG)",
+      "text": "Here you go, all 6 prompts from the reel: the Debug method for Claude Code.\nhttps://gopickstack.com/reels/debug\n⠀\nRun prompt 1 on your next bug before you touch the code."
+     }
+    ],
+    "youtube": [
+     {
+      "label": "Title + description",
+      "text": "Claude Code: stop typing \"fix it\" (the Debug method) #shorts\n⠀\nPasting the error and typing \"fix it\" patches the symptom, breaks two other things, and the bug comes back.\n⠀\nThe Debug method is 6 copy-paste prompts for Claude Code: reproduce the bug first, list 10 suspects, write a failing test, find the root cause with evidence, fix the cause, and prove it stays fixed.\n⠀\nAll 6 prompts, free: https://gopickstack.com/reels/debug\n⠀\n#claudecode #debugging #aicoding"
+     }
+    ],
+    "tiktok": [
+     {
+      "label": "Caption",
+      "text": "Stop typing \"fix it\" into Claude Code. Use the Debug method: 6 copy-paste prompts, Claude lists 10 suspects, writes a failing test, then proves the fix.\n⠀\nComment DEBUG and I'll send you all 6 prompts, free.\n⠀\n#claudecode #debugging #aicoding #codingtips"
+     },
+     {
+      "label": "DM reply (when someone comments DEBUG)",
+      "text": "Here you go, all 6 prompts from the reel: the Debug method for Claude Code.\nhttps://gopickstack.com/reels/debug\n⠀\nRun prompt 1 on your next bug before you touch the code."
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Profile caption",
+      "text": "If Claude Code fixes your bugs, you're probably prompting it wrong.\n⠀\n\"Fix it\" gets you a patch on the symptom, two new bugs, and the old one back next week.\n⠀\nI put together the Debug method: 6 copy-paste prompts. Claude reproduces the bug, lists 10 suspects, writes a failing test, finds the real root cause, and proves the fix before you ship.\n⠀\nAll 6 prompts, free: https://gopickstack.com/reels/debug"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pin",
+      "text": "The Debug method: 6 Claude Code prompts for bugs that stay fixed\n⠀\nStop typing \"fix it\". These 6 copy-paste prompts make Claude Code reproduce the bug, list 10 suspects, write a failing test, find the root cause and prove the fix. Free prompts at the link.\n⠀\nhttps://gopickstack.com/reels/debug"
+     }
+    ]
+   },
+   "alt": "Animated vertical video in pink, violet and orange. Over pastel dunes the text reads \"If Claude Code fixes your bugs, I bet you're doing it wrong\". A glass prompt box over pink clouds shows a pasted TypeError and the words \"Fix it\", and the reply says \"It patches the symptom\". A dark screen shows \"the bug comes back\" and roast comments from a team. A card reveals \"Debug method\" with 6 numbered steps orbiting it in a wisteria garden, Claude lists 10 suspects, and a node map links to \"The real root cause\", \"A test that proves it\" and \"A fix that stays fixed\". Big text says \"One fix, not five\". It ends with \"Comment DEBUG\" and the link gopickstack.com/reels/debug.",
+   "thumb": "assets/thumbs/reel-183.jpg",
+   "duration": 37,
+   "style": "spec-method debug variant (dunes, cloud sea, wisteria)",
+   "dm": {
+    "keyword": "DEBUG",
+    "text": "Here you go, all 6 prompts from the reel: the Debug method for Claude Code.\nhttps://gopickstack.com/reels/debug\n⠀\nRun prompt 1 on your next bug before you touch the code."
+   },
+   "slot": "Sun Dec 13, 1:00 PM PKT"
   }
  ],
  "labels": {

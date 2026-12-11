@@ -1,0 +1,117 @@
+[
+[
+0.17,
+0.42,
+"If"
+],
+[
+0.47,
+1.1,
+"Claude Code"
+],
+[
+1.18,
+2.2,
+"fixes your bugs,"
+],
+[
+2.41,
+3.16,
+"I bet you're doing it wrong."
+],
+[
+3.549,
+4.399,
+"Let me guess,"
+],
+[
+4.419,
+5.109,
+"you paste"
+],
+[
+5.192,
+7.899,
+"the error, type fix it, it patches the symptom, breaks two other things, and"
+],
+[
+7.919,
+8.83,
+"the bug comes back."
+],
+[
+9.128,
+10.008,
+"Then your team roasts you."
+],
+[
+11.474,
+11.852,
+"So"
+],
+[
+11.906,
+12.932,
+"I built the Debug method."
+],
+[
+13.135,
+13.742,
+"Six steps,"
+],
+[
+13.842,
+14.712,
+"copy paste prompts."
+],
+[
+15.037,
+18.547,
+"Claude lists ten suspects, writes a failing test, then proves the fix."
+],
+[
+18.889,
+22.069,
+"Vague error, random patches, new bugs, hours of guessing."
+],
+[
+22.396,
+23.337,
+"Debug method."
+],
+[
+23.336,
+25.481,
+"The real root cause, a test that proves it,"
+],
+[
+25.481,
+27.106,
+"and a fix that stays fixed."
+],
+[
+27.429,
+29.249,
+"One fix, not five."
+],
+[
+29.592,
+31.469,
+"It works for any codebase."
+],
+[
+31.469,
+32.625,
+"Comment Debug,"
+],
+[
+32.845,
+35.202,
+"and I'll send you all six prompts for free."
+],
+[
+35.204,
+36.144,
+"Or grab them here."
+]
+]

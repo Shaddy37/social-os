@@ -107,3 +107,6 @@ PLUGINS (reel-99) and STARS (reel-101) are already posted, so they have no slot.
 
 ## Dec 12 (added Dec 11)
 - Sat Dec 12, 1:00 PM PKT: reel-182 SPEC (Stop typing build me an app in Claude Code: the Spec method)
+
+## Dec 13 (added Dec 12)
+- Sun Dec 13, 1:00 PM PKT: reel-183 DEBUG (Stop typing fix it in Claude Code: the Debug method)

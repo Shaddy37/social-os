@@ -778,3 +778,6 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 
 ## Reels Dec 11 (spec-method world)
 - reel-182 SPEC: Stop typing build me an app in Claude Code: the Spec method (style spec-method (dreamy glass story))
+
+## Reels Dec 12 (spec-method world, debug variant)
+- reel-183 DEBUG: Stop typing fix it in Claude Code: the Debug method (style spec-method debug variant (dunes, cloud sea, wisteria))
