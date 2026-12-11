@@ -41,3 +41,7 @@ chess board · train ticket stubs · recipe card stack · map pins road trip · 
 - `studio/story-reels/SHOWCASE3.md`: the Showcase look as a countdown by GitHub stars, with number 1 locked on a rank rail until the end. Spec driven: world `studio/list-reels/worlds/showcase3.py`, one spec per reel in `studio/list-reels/specs/sc_<name>.py`. First used on reels 177 (PLAN), 179 (SKILLS), 181 (SHORTS).
 - `studio/story-reels/AGENTS7.md`: the Agent map look with a progress bar on top and a six-checks payoff. Spec driven: world `studio/list-reels/worlds/agents7.py`, specs `studio/list-reels/specs/mp_<name>.py`. First used on reels 178 (MERGE), 180 (AUDIT).
 - Shared: `studio/list-reels/engine/demokit.py` (27 ready demo scenes) and `studio/list-reels/engine/align.py` (auto-sync from a one-take voice). Assets in `studio/story-reels/b6-assets/`.
+
+## Story reel: Spec-method world (added Dec 11)
+
+- `studio/story-reels/SPEC-METHOD.md`: beat-for-beat "If AI does X, I bet you are doing it wrong" method reel in my brand (dreamy glass backdrops, cloud wipe, prompt + keycaps, roast card, orbiting 6 steps, Claude list, node canvas, keyword CTA). Code + assets in `studio/story-reels/spec-method/` (uses `studio/list-reels/engine`). First used on reel 182 (SPEC).

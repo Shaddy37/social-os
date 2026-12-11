@@ -104,3 +104,6 @@ PLUGINS (reel-99) and STARS (reel-101) are already posted, so they have no slot.
 - Wed Jan 6, 8:00 PM PKT: reel-179 SKILLS (6 free skill packs that teach Claude Code a new job)
 - Thu Jan 7, 1:00 PM PKT: reel-180 AUDIT (Build 6 agents that audit any website from one command)
 - Thu Jan 7, 8:00 PM PKT: reel-181 SHORTS (5 free repos that make short videos for you)
+
+## Dec 12 (added Dec 11)
+- Sat Dec 12, 1:00 PM PKT: reel-182 SPEC (Stop typing build me an app in Claude Code: the Spec method)

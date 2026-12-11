@@ -775,3 +775,6 @@ Topics now used: "10 art movements" sailboat; "6 Claude skills to install".
 
 ## 2026-12-13 (Free Startup Money Carousel - Mission 216, Cover A + Cover B options)
 - **Carousel (Cover A + Cover B)**: Free money for startups ($2M+ verified 2026 cloud/AI credits: Google, Cloudflare, AWS, Microsoft, Neon, Akamai, Deepgram, Backblaze, PostHog, Notion + Shadab Do AI free Substack + CREDITS DM pack) (`ig-2026-12-13-free-startup-money-optA` / `optB`)
+
+## Reels Dec 11 (spec-method world)
+- reel-182 SPEC: Stop typing build me an app in Claude Code: the Spec method (style spec-method (dreamy glass story))
