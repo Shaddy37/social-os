@@ -1,5 +1,11 @@
 ## LinkedIn graphics routing (Dec 1, 2026: read this before any LinkedIn visual)
 
+<!-- caption-default-dec11 -->
+## LinkedIn captions: default system (Shadab, Dec 11 2026)
+Every LinkedIn caption is written and scored with **linkedin/COACH.md** (Chris Donnelly's coach system, adapted to Shadab's own data) and **linkedin/TONE-OF-VOICE.md**: hook, pain, value, dream picture, one question, one CTA; the merged anti-AI rules; a score out of 60 in a fresh pass (ship at 48+, no part under 7). Post types (drop, charlie, lara) still set the format and the board gate.
+Charlie Hills captions **only** when Shadab says "make me charlie hills version": then use linkedin/SYSTEM-CHARLIE.md and the charlie--os post-writer.
+
+
 For any LinkedIn graphic, read `linkedin/VISUALS.md` first. It overrides law 22, `npm run design`, `npm run variants` and `references/templates/` for LinkedIn. Build a bespoke page per post like `linkedin/posts/2026-11-26-claude-plugin-store/_build/` and `linkedin/posts/2026-12-02-lemo-opuscar/_build/`. Never refill the pyramid, iceberg, tree, hub, versus or rulesfile templates by default. White `#FFFFFF` only (never dark unless Shadab types "dark"), upright Inter, real logos, 20 to 40 packed items, no layout from the last 7 posts.
 
 Hard rules (Shadab, Dec 1): the byline is ALWAYS the sticker `brand/assets/face.png` (never headshot.jpg, never a GitHub avatar). NO code blocks or terminals in the image. Every LinkedIn graphic ends on the Substack footer (shadabdoai.substack.com). Resource posts get the small Comment WORD bubble by the sticker. Before you show Shadab ANY LinkedIn graphic, run `npm run li:check -- linkedin/posts/<folder>` until it says red 0. A graphic that fails it is never shown.

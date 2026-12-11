@@ -1,5 +1,11 @@
 # CLAUDE.md — Local Agent Entry Point
 
+<!-- caption-default-dec11 -->
+## LinkedIn captions: default system (Shadab, Dec 11 2026)
+Every LinkedIn caption is written and scored with **linkedin/COACH.md** (Chris Donnelly's coach system, adapted to Shadab's own data) and **linkedin/TONE-OF-VOICE.md**: hook, pain, value, dream picture, one question, one CTA; the merged anti-AI rules; a score out of 60 in a fresh pass (ship at 48+, no part under 7). Post types (drop, charlie, lara) still set the format and the board gate.
+Charlie Hills captions **only** when Shadab says "make me charlie hills version": then use linkedin/SYSTEM-CHARLIE.md and the charlie--os post-writer.
+
+
 Read these two files first at the start of every session before making any edits or drafts:
 
 1. `BRAIN-MEMORY.md` — Shadab's standing preferences, proof rules, voice, brand colors, platform standards, and cross-platform routing (exported from ClickUp Brain, Nov 24, 2026).

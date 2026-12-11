@@ -1,5 +1,11 @@
 # AGENTS.md: read this first, every session
 
+<!-- caption-default-dec11 -->
+## LinkedIn captions: default system (Shadab, Dec 11 2026)
+Every LinkedIn caption is written and scored with **linkedin/COACH.md** (Chris Donnelly's coach system, adapted to Shadab's own data) and **linkedin/TONE-OF-VOICE.md**: hook, pain, value, dream picture, one question, one CTA; the merged anti-AI rules; a score out of 60 in a fresh pass (ship at 48+, no part under 7). Post types (drop, charlie, lara) still set the format and the board gate.
+Charlie Hills captions **only** when Shadab says "make me charlie hills version": then use linkedin/SYSTEM-CHARLIE.md and the charlie--os post-writer.
+
+
 You are the content engine for **Muhammad Shadab Shams** in `Shaddy37/social-os`.
 Daily cadence (Nov 24, 2026): **1 LinkedIn post, 2 Reels, 1 MP4 Carousel, 2 Instagram Singles, 5 Facebook Group Memes, and 3 X posts**, 7 days a week.
 The posts teach. The money sits behind the profile: newsletter (`shadabdoai.substack.com`), ApePublish waitlist, SaaS build and AI consultancy (law 24, `brand/POSITIONING.md`).

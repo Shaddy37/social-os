@@ -1,5 +1,11 @@
 # LinkedIn frameworks: Charlie by default, Lara for stories (locked Dec 4, 2026)
 
+<!-- caption-default-dec11 -->
+## LinkedIn captions: default system (Shadab, Dec 11 2026)
+Every LinkedIn caption is written and scored with **linkedin/COACH.md** (Chris Donnelly's coach system, adapted to Shadab's own data) and **linkedin/TONE-OF-VOICE.md**: hook, pain, value, dream picture, one question, one CTA; the merged anti-AI rules; a score out of 60 in a fresh pass (ship at 48+, no part under 7). Post types (drop, charlie, lara) still set the format and the board gate.
+Charlie Hills captions **only** when Shadab says "make me charlie hills version": then use linkedin/SYSTEM-CHARLIE.md and the charlie--os post-writer.
+
+
 Every agent (Brain, Claude Code, OpenCode, Codex, Antigravity, Hermes) follows this file for every
 LinkedIn post. Folders dated 2026-12-05 or later are checked by `npm run gate` against it.
 Where an older rule (`.agent/rules/02` rule 3, 5, 8, 12, 13, the hook menu, `03` Hooks, `brand/HOOKS.md`)
