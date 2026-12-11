@@ -1,0 +1,98 @@
+MISSION 211 RUN (li211), 2026-12-11 04:08 UTC
+unzipped 1468948 bytes
+OK dashboard/files/2026-12-11/li-free-ai-path-2027.gif 554428 bytes
+OK dashboard/files/2026-12-11/li-free-ai-path-2027-still.png 236540 bytes
+OK dashboard/assets/thumbs/li-2026-12-11-free-ai-path-2027.png 152326 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/linkedin.txt 1868 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/c1.txt 196 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/hooks.txt 751 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/brief.txt 1547 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/facts.txt 1494 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/idea.md 762 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/review.md 1417 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/alt_text.txt 697 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/free-ai-path-2027.gif 554428 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/free-ai-path-2027.png 236540 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/_build/v1.html 36756 bytes
+OK linkedin/posts/2026-12-11-free-ai-path-2027/_build/a/face.png 762851 bytes
+OK setup/missions/209/apply209.cjs 3008 bytes
+OK setup/missions/209/copy209.json 6974 bytes
+visual check patched: 4 refs
+review stamped 36ac19822bb3
+UNLOCKED  90 minutes logged for 2026-12-09
+li-visual-check linkedin/posts/2026-12-11-free-ai-path-2027 | html 1 | red 0
+OK  byline off by brief (Shadab call): no face, no Substack footer on this image
+OK  layout "playlist-tracks" is new vs the last 7 posts
+OK  frame "app-ui" differs from the previous post (scene)
+li-caption-check linkedin/posts/2026-12-11-free-ai-path-2027/linkedin.txt: 1832 chars | red 1 | amber 1
+RED   hook line 1 is 60 chars (max 55)
+AMBER 6 line(s) over 60 chars
+
+GATE linkedin/posts/2026-12-11-free-ai-path-2027
+
+files
+  PASS  c1.txt
+  PASS  visual: free-ai-path-2027.gif
+
+picture check (empty bands, blank first frame, size, edges)
+  PASS  free-ai-path-2027.gif: picture check (1080x1350, 0 warnings)
+  PASS  free-ai-path-2027.png: picture check (1080x1350, 0 warnings)
+
+reader brief (brief.txt)
+  PASS  reader brief filled
+  PASS  layout: grid
+
+idea check (idea.md)
+  PASS  idea check: GREENLIGHT (9/10)
+
+hook (rule 3)
+  PASS  line 1: 9 words, 60 chars
+  PASS  lines 1 + 2 above the fold
+
+framework + daily 90 (linkedin/FRAMEWORKS.md)
+  PASS  framework: drop
+  WARN  no (bracket) or CAPS voice mark in lines 1 to 3
+  PASS  90-minute lock: 90 minutes logged for 2026-12-09
+
+hook menu (hooks.txt)
+  PASS  5 hook options, all inside rule 3
+
+body (rules 4, 7, 8, 9)
+  PASS  1832 characters
+  PASS  no links in the body
+  PASS  one question: Which course would you add as number 11?
+
+slop scan (rule 16)
+  WARN  slop: AI words [harness > use]
+  WARN  slop: Lecturing tone [2 I/my vs 12 you/your]
+  PASS  slop scan: 0 red, 2 amber
+  PASS  brand words, claims and dashes clean in post, C1, C2
+
+numbers need a source (facts.txt)
+  PASS  16 numbers, all sourced
+
+copy fidelity (C1 matches the post)
+
+review vs past winners (review.md)
+  PASS  review done: 0 open defects, matches this version of the post
+
+voice (brand/voiceprint.json)
+  PASS  sounds like your winners (voiceprint from 250 posts)
+
+links are alive (C1, C2)
+  WARN  https://shadabdoai.substack.com answered 403 (site blocks checkers, open it once by hand)
+  PASS  2 links alive
+
+21 passed, 0 failed
+READY. Stamped .gate.json. Any edit from here voids it: run the gate again, then npm run dashboard:add.
+TEMPLATE li-2026-12-11-grill-me-first
+UPDATED li-2026-12-11-free-ai-path-2027
+FINAL li-2026-12-11-free-ai-path-2027 | tabs linkedin,facebook,substack_note,x,pinterest | blocks linkedin:3 facebook:1 substack_note:1 x:1 pinterest:1
+FILE files/2026-12-11/li-free-ai-path-2027.gif ok
+FILE files/2026-12-11/li-free-ai-path-2027-still.png ok
+FILE assets/thumbs/li-2026-12-11-free-ai-path-2027.png ok
+DUE 2026-12-11 19 | facebook:fbg-2026-12-11-meme-dark-mode-vampire, facebook:fbg-2026-12-02-meme-in-my-voice, facebook:fbg-2026-12-11-fact-mars-orbiter-units, facebook:fbg-2026-12-11-take-explaining-clearly, facebook:fbg-2026-12-05-meme-self-host-10, facebook:fbg-2026-12-13-meme-keynote-features, facebook:fbg-2027-01-12-meme-search-claude-code, single:ig-2026-12-11-px-notifications-16-21-27, single:ig-2026-12-11-px-open-on-laptop, single:ig-2026-12-11-px-rf-ceo-cat, x:x-2026-12-11-xv-seo-files, carousel:ig-2026-12-11-mp4-browser-ai-agents, carousel:ig-2026-12-11-sc-what-is-an-api, threads:2026-12-11-threads-meme-look-closer, threads:2026-12-11-threads-oss-smolmaxxing-no-way-someone-r, threads:2026-12-11-threads-oss-phonebox-wtf-your-old-androi, facebook:fbg-2026-12-11-meme-expanding-brain-make-it-work, linkedin:li-2026-12-11-free-ai-path-2027, linkedin:li-2026-12-11-grill-me-first
+board.json valid
+LINKCHECK server up true | pieces 1279 | local links 3764 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1277,"bad":0},"main":{"ok":1170,"bad":0},"pin":{"ok":12,"bad":0},"slide":{"ok":670,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":4,"bad":0},"note_image":{"ok":1,"bad":0},"slides":{"ok":112,"bad":0},"cover":{"ok":45,"bad":0},"still":{"ok":8,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":32,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":2,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":2,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":151,"bad":0},"start_here":{"ok":32,"bad":0},"diagram":{"ok":30,"bad":0},"summary":{"ok":1,"bad":0},"substack_note":{"ok":2,"bad":0},"x":{"ok":2,"bad":0},"pinterest":{"ok":2,"bad":0}}
+COMMITTED
