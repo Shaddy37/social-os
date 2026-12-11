@@ -1,0 +1,49 @@
+MISSION 216 START 2026-12-11T18:12:20Z
+FETCH attachment list from ClickUp task z8ygby0vc4
+DOWNLOAD ig216.zip
+-rw-r--r-- 1 runner runner 10M Dec 11 18:12 /tmp/ig216.zip
+Archive:  /tmp/ig216.zip
+  inflating: ./setup/missions/216/apply216.cjs  
+  inflating: ./setup/missions/216/copy216.json  
+  inflating: ./dashboard/assets/thumbs/ig-2026-12-13-free-startup-money-optA.jpg  
+  inflating: ./dashboard/assets/thumbs/ig-2026-12-13-free-startup-money-optB.jpg  
+  inflating: ./dashboard/files/2026-12-13/sc-free-startup-money-optA/s01.png  
+  inflating: ./dashboard/files/2026-12-13/sc-free-startup-money-optA/s02.png  
+  inflating: ./dashboard/files/2026-12-13/sc-free-startup-money-optA/s03.png  
+  inflating: ./dashboard/files/2026-12-13/sc-free-startup-money-optA/s04.png  
+  inflating: ./dashboard/files/2026-12-13/sc-free-startup-money-optA/s05.png  
+  inflating: ./dashboard/files/2026-12-13/sc-free-startup-money-optA/s06.png  
+  inflating: ./dashboard/files/2026-12-13/sc-free-startup-money-optB/s01.png  
+  inflating: ./dashboard/files/2026-12-13/sc-free-startup-money-optB/s02.png  
+  inflating: ./dashboard/files/2026-12-13/sc-free-startup-money-optB/s03.png  
+  inflating: ./dashboard/files/2026-12-13/sc-free-startup-money-optB/s04.png  
+  inflating: ./dashboard/files/2026-12-13/sc-free-startup-money-optB/s05.png  
+  inflating: ./dashboard/files/2026-12-13/sc-free-startup-money-optB/s06.png  
+FILES VERIFIED OK
+ADDED ig-2026-12-13-free-startup-money-optA | tabs instagram,tiktok,pinterest | blocks instagram:2 tiktok:1 pinterest:3 | thumb assets/thumbs/ig-2026-12-13-free-startup-money-optA.jpg | main files/2026-12-13/sc-free-startup-money-optA/s01.png
+ADDED ig-2026-12-13-free-startup-money-optB | tabs instagram,tiktok,pinterest | blocks instagram:2 tiktok:1 pinterest:3 | thumb assets/thumbs/ig-2026-12-13-free-startup-money-optB.jpg | main files/2026-12-13/sc-free-startup-money-optB/s01.png
+LOGGED to instagram/USED.md
+board.json valid
+LINKCHECK
+LINKCHECK server up true | pieces 1284 | local links 3802 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1282,"bad":0},"main":{"ok":1175,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":4,"bad":0},"note_image":{"ok":1,"bad":0},"slide":{"ok":694,"bad":0},"pin":{"ok":12,"bad":0},"slides":{"ok":116,"bad":0},"cover":{"ok":45,"bad":0},"still":{"ok":8,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":32,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":2,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":2,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":151,"bad":0},"start_here":{"ok":32,"bad":0},"diagram":{"ok":30,"bad":0},"summary":{"ok":1,"bad":0},"substack_note":{"ok":2,"bad":0},"pinterest":{"ok":2,"bad":0},"x":{"ok":2,"bad":0}}
+[main c7e4868a] mission 216: Sun Dec 13 Free Money for Startups carousel (Cover A + B options)
+ 19 files changed, 61177 insertions(+), 60928 deletions(-)
+ create mode 100644 dashboard/assets/thumbs/ig-2026-12-13-free-startup-money-optA.jpg
+ create mode 100644 dashboard/assets/thumbs/ig-2026-12-13-free-startup-money-optB.jpg
+ create mode 100644 dashboard/files/2026-12-13/sc-free-startup-money-optA/s01.png
+ create mode 100644 dashboard/files/2026-12-13/sc-free-startup-money-optA/s02.png
+ create mode 100644 dashboard/files/2026-12-13/sc-free-startup-money-optA/s03.png
+ create mode 100644 dashboard/files/2026-12-13/sc-free-startup-money-optA/s04.png
+ create mode 100644 dashboard/files/2026-12-13/sc-free-startup-money-optA/s05.png
+ create mode 100644 dashboard/files/2026-12-13/sc-free-startup-money-optA/s06.png
+ create mode 100644 dashboard/files/2026-12-13/sc-free-startup-money-optB/s01.png
+ create mode 100644 dashboard/files/2026-12-13/sc-free-startup-money-optB/s02.png
+ create mode 100644 dashboard/files/2026-12-13/sc-free-startup-money-optB/s03.png
+ create mode 100644 dashboard/files/2026-12-13/sc-free-startup-money-optB/s04.png
+ create mode 100644 dashboard/files/2026-12-13/sc-free-startup-money-optB/s05.png
+ create mode 100644 dashboard/files/2026-12-13/sc-free-startup-money-optB/s06.png
+ create mode 100644 setup/missions/216/apply216.cjs
+ create mode 100644 setup/missions/216/copy216.json
+COMMITTED
+MISSION 216 DONE 2026-12-11T18:12:29Z
