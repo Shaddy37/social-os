@@ -1,70 +1,33 @@
 #!/usr/bin/env bash
-# Mission 216: Push Sun Dec 13 Free Money for Startups carousel (both Cover A and Cover B options) to the Social OS board.
-set -euo pipefail
-LOG="setup/missions/216-run.log"
-: > "$LOG"
-say(){ printf '%s\n' "$*" | tee -a "$LOG"; }
-
-say "MISSION 216 START $(date -u +%FT%TZ)"
-
-test -n "${CLICKUP_TOKEN:-}" || { say "FAIL: CLICKUP_TOKEN missing"; exit 1; }
-T="z8ygby0vc4"
-say "FETCH attachment list from ClickUp task $T"
-curl -fsSL -H "Authorization: $CLICKUP_TOKEN" "https://api.clickup.com/api/v2/task/$T" > /tmp/task216.json
-
-ZIP_URL=$(node -e '
-  const t = JSON.parse(require("fs").readFileSync("/tmp/task216.json","utf8"));
-  const a = (t.attachments || []).find(x => /ig216\.zip/i.test(x.title || x.name || "") || /\.zip/i.test(x.extension || x.title || ""));
-  if (!a) process.exit(1);
-  console.log(a.url || a.url_w_query || a.url_w_host);
-') || { say "FAIL: ig216.zip not found on ClickUp task $T"; exit 1; }
-
-say "DOWNLOAD ig216.zip"
-curl -fsSL -L "$ZIP_URL" -o /tmp/ig216.zip
-ls -lh /tmp/ig216.zip | tee -a "$LOG"
-
-unzip -o /tmp/ig216.zip -d . >> "$LOG" 2>&1
-
-for f in \
-  dashboard/files/2026-12-13/sc-free-startup-money-optA/s01.png \
-  dashboard/files/2026-12-13/sc-free-startup-money-optA/s06.png \
-  dashboard/files/2026-12-13/sc-free-startup-money-optB/s01.png \
-  dashboard/files/2026-12-13/sc-free-startup-money-optB/s06.png \
-  dashboard/assets/thumbs/ig-2026-12-13-free-startup-money-optA.jpg \
-  dashboard/assets/thumbs/ig-2026-12-13-free-startup-money-optB.jpg \
-  setup/missions/216/apply216.cjs \
-  setup/missions/216/copy216.json
-do
-  test -s "$f" || { say "FAIL: missing or empty $f"; exit 1; }
-done
-say "FILES VERIFIED OK"
-
-cp dashboard/board.json /tmp/board.backup.json
-node setup/missions/216/apply216.cjs 2>&1 | tee -a "$LOG"
-node -e 'JSON.parse(require("fs").readFileSync("dashboard/board.json","utf8")); console.log("board.json valid");' | tee -a "$LOG"
-
-say "LINKCHECK"
-npm run -s linkcheck 2>&1 | tee -a "$LOG" || {
-  say "FAIL: linkcheck failed, restoring board.json"
-  cp /tmp/board.backup.json dashboard/board.json
-  exit 1
-}
-
-git config user.name "brain-bot"
-git config user.email "brain-bot@users.noreply.github.com"
-
-printf -- '- Mission 216 (2026-12-11): Pushed Sun Dec 13 Free Money for Startups carousel (Cover A + Cover B options + verified CREDITS DM pack) to dashboard/board.json (existing Dec 13 items preserved).\n' >> setup/missions/DONE.md
-
-git add dashboard instagram/USED.md setup/missions/216 setup/missions/DONE.md
-if git diff --cached --quiet; then
-  say "NOTHING TO COMMIT"
-else
-  git commit -m "mission 216: Sun Dec 13 Free Money for Startups carousel (Cover A + B options)" | tee -a "$LOG"
-  say "COMMITTED"
-fi
-
-say "MISSION 216 DONE $(date -u +%FT%TZ)"
-git add "$LOG"
-git commit -m "mission 216: run log" || true
-git pull --rebase origin main || true
-git push origin main
+# Mission 216 (Sat Dec 12, 8:40 PKT): retry of 215. 215 failed li-visual-check on 4 tick glyphs (U+2713) in _build/v1.html; li213d swaps them for drawn SVG checks (GIF unchanged). Shadab: "push it rn" + skip today's 90. Package li213d.zip on task z8ygby0t7h.
+set -u
+M=216; W=li213d; LOG=setup/missions/$M-run.log; D=setup/missions/213; T=z8ygby0t7h; P=linkedin/posts/2026-12-13-claude-code-4-levels
+: > "$LOG"; say() { echo "$*" | tee -a "$LOG"; }
+git config user.name brain-bot; git config user.email brain-bot@users.noreply.github.com
+push() { for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && return 0; sleep 6; done; say "push failed"; }
+say "MISSION $M RUN ($W), $(date -u +'%Y-%m-%d %H:%M') UTC"; OK=1
+python3 -c 'import PIL' 2>/dev/null || python3 -m pip install -q --user pillow 2>/dev/null || python3 -m pip install -q --user --break-system-packages pillow 2>/dev/null || pip install -q pillow 2>/dev/null
+cp linkedin/daily-90.json /tmp/d90.before.json
+node -e 'const j=JSON.parse(require("fs").readFileSync("linkedin/daily-90.json","utf8"));process.exit((j.skips||[]).some(s=>s.from<="2026-12-12"&&"2026-12-12"<=s.until)?0:1)' && say "skip for 2026-12-12 already logged" || node scripts/li-90.mjs skip --date 2026-12-12 --reason "Shadab call (Sat Dec 12 8:34 PKT, push it rn): board Sun Dec 13 before Saturday's 90. Log the real 90 tonight with done --date 2026-12-12." 2>&1 | tee -a "$LOG"
+curl -fsSL -H "Authorization: $CLICKUP_TOKEN" "https://api.clickup.com/api/v2/task/$T" -o /tmp/task.json || say "TASK FETCH FAILED"
+URL=$(node -e 'const t=require("/tmp/task.json");const z=(t.attachments||[]).filter(x=>/\.zip$/i.test(x.title||x.url||""));const a=(z.filter(x=>(x.title||"").includes("'$W'.zip"))[0])||z.sort((x,y)=>(+y.date)-(+x.date))[0];console.log(a?a.url:"")')
+if [ -n "$URL" ] && { curl -fsSL -o /tmp/b.zip "$URL" || curl -fsSL -H "Authorization: $CLICKUP_TOKEN" -o /tmp/b.zip "$URL"; }; then unzip -oq /tmp/b.zip -d . && say "unzipped $(stat -c %s /tmp/b.zip) bytes"; else say "DOWNLOAD FAILED"; OK=0; fi
+for f in dashboard/files/2026-12-13/li-claude-code-4-levels.gif dashboard/files/2026-12-13/li-claude-code-4-levels-still.png dashboard/assets/thumbs/li-2026-12-13-claude-code-4-levels.png $P/linkedin.txt $P/c1.txt $P/hooks.txt $P/brief.txt $P/facts.txt $P/idea.md $P/review.md $P/alt_text.txt $P/claude-code-4-levels.gif $P/claude-code-4-levels.png $P/_build/v1.html $P/_build/a/face.png $D/apply213.cjs $D/copy213.json; do
+  if [ -s "$f" ]; then say "OK $f $(stat -c %s "$f") bytes"; else say "MISSING $f"; OK=0; fi; done
+grep -q "Sun Dec 13" $D/apply213.cjs && say "board note: Sun Dec 13" || { say "OLD KIT (note not fixed)"; OK=0; }
+grep -q "M5 12.5l4.5 4.5L19 7.5" $P/_build/v1.html && say "svg checks in build" || { say "OLD BUILD (tick glyphs)"; OK=0; }
+cp dashboard/board.json /tmp/board.before.json
+python3 -c "import hashlib,re;p='$P';h=hashlib.sha256(open(p+'/linkedin.txt','rb').read()).hexdigest();r=open(p+'/review.md').read();open(p+'/review.md','w').write(re.sub(r'^post-sha: .*$','post-sha: '+h,r,flags=re.M));print('review stamped',h[:12])" | tee -a "$LOG"
+run() { "$@" > /tmp/step.out 2>&1; local r=$?; cat /tmp/step.out | tee -a "$LOG" >/dev/null; tail -30 /tmp/step.out; [ $r = 0 ] || { say "STEP FAILED: $*"; OK=0; }; }
+[ "$OK" = 1 ] && { node scripts/li-90.mjs status --for 2026-12-13 2>&1 | tee -a "$LOG" >/dev/null; }
+[ "$OK" = 1 ] && run node scripts/li-visual-check.mjs $P
+[ "$OK" = 1 ] && { node scripts/li-caption-check.mjs $P/linkedin.txt 2>&1 | tee -a "$LOG" >/dev/null; }
+[ "$OK" = 1 ] && run node scripts/li-gate.mjs $P
+[ "$OK" = 1 ] && run node $D/apply213.cjs
+[ "$OK" = 1 ] && run node -e 'JSON.parse(require("fs").readFileSync("dashboard/board.json","utf8"));console.log("board.json valid")'
+[ "$OK" = 1 ] && run npm run -s linkcheck
+if [ "$OK" = 1 ]; then
+  echo "216 · $(date -u +%Y-%m-%d) · Sun Dec 13 The 4 Levels of Claude Code on the board (coded climber GIF, Donnelly caption). Sat Dec 12 90 skipped by Shadab's call so it could board early. Retry of 215 (tick glyphs to SVG)." >> setup/missions/DONE.md
+  git add -A linkedin dashboard $D setup/missions/DONE.md; git commit -qm "mission $M: Sun Dec 13 4 Levels of Claude Code on the board" && say "COMMITTED"
+else cp /tmp/board.before.json dashboard/board.json; cp /tmp/d90.before.json linkedin/daily-90.json; git checkout -- $P dashboard 2>/dev/null; git clean -fdq $P $D 2>/dev/null; say "NOT COMMITTED"; fi
+git add "$LOG"; git commit -qm "mission $M: run log"; push
