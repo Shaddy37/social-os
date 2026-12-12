@@ -1,0 +1,15 @@
+{
+ "passed_at": "2026-12-12T03:46:23.065Z",
+ "files": {
+  "alt_text.txt": "243442ab2b3d8172d63deb9b5ea491af875e7b03fa495821856df2c3a76f35ed",
+  "brief.txt": "66a59bc5b56b8a423d2fcd24ced39d8146b75a33e109e5e11752d3cd13e70abd",
+  "c1.txt": "dcd083818bb20fa2c9988d273689611a2c64195d0546c0c95d813adb57ba135f",
+  "claude-code-4-levels.gif": "02d9042545e19231cc6d50fc8c2fa558932ede4cbdfc07e68d970d4474668845",
+  "claude-code-4-levels.png": "20022c8942e84fc3b63a8cd1d4e03d7128b9216d14ad0fd21a8fec90d560a8d9",
+  "facts.txt": "8819d712c526f41cb2a36bc82416cf0c3e5ae955e0b19effe51208ce1f70071a",
+  "hooks.txt": "d4852ea8bbbcad7cf8f71f4f4e103cffdc3e294ad7e174c55fdf0796943028b8",
+  "idea.md": "bc749626c5a678526fb1db89b8b6dd382c1f5d4da3089155d866959b6419dade",
+  "linkedin.txt": "66e866b874dc979895a981b84f8193aae42edd58dd640b225b8815748afe11ca",
+  "review.md": "0ccc26c5fbde1cce4056c995cc9f73ac656aed588a555f6cee2e57d2af274f7f"
+ }
+}

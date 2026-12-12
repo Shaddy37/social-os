@@ -1,0 +1,24 @@
+Most people use Claude Code like a chat window.
+That's level 1 of 4. The other 3 take one move each:
+⠀
+You ask in chat, copy the code, paste it into your editor, and spend the evening fixing what broke. The next day you start a new session and explain your project all over again.
+⠀
+Level 1, the copy-paster
+Install Claude Code so it edits your files itself, instead of you moving code between two windows.
+⠀
+Level 2, the prompt writer
+Press Shift+Tab for plan mode. Read the plan, fix it, then let it build. When something breaks, paste the exact error and the file it came from. Typing "fix it" gets you a guess.
+⠀
+Level 3, the context engineer
+Put your rules in a CLAUDE.md file, so every session starts with them. Turn the jobs you repeat into skills, and they load only when the task needs them.
+⠀
+Level 4, the agent architect
+Subagents split the work between them. A hook runs your tests on every edit, so a failing test blocks the commit before you ever see it.
+⠀
+Stack Overflow's 2026 survey found 80% of developers use AI for at least an hour a day, yet only 6.6% trust it with important decisions. Level 4 is how that gap closes. The tests check the work, so you stop checking every line yourself.
+⠀
+Get there and you hand Claude a task before lunch, then come back to finished work that has already passed your tests.
+⠀
+Which level are you on right now?
+⠀
+Repost this for someone still copy-pasting code from chat.

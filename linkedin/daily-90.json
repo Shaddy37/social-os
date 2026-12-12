@@ -75,5 +75,12 @@
       "by": "Shadab via Brain (chat, Dec 11 21:57 PKT: today i did it)"
     }
   ],
-  "skips": []
+  "skips": [
+    {
+      "from": "2026-12-12",
+      "until": "2026-12-12",
+      "reason": "Shadab call (Sat Dec 12 8:34 PKT, push it rn): board Sun Dec 13 before Saturday's 90. Log the real 90 tonight with done --date 2026-12-12.",
+      "logged_at": "2026-12-12T03:46:19.294Z"
+    }
+  ]
 }

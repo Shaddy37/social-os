@@ -61058,6 +61058,73 @@
     "text": "Here you go, all 6 prompts from the reel: the Debug method for Claude Code.\nhttps://gopickstack.com/reels/debug\n⠀\nRun prompt 1 on your next bug before you touch the code."
    },
    "slot": "Sun Dec 13, 1:00 PM PKT"
+  },
+  {
+   "type": "linkedin",
+   "made": "2026-12-11",
+   "due": "2026-12-13",
+   "file": "files/2026-12-13/li-claude-code-4-levels.gif",
+   "files": {
+    "main": "files/2026-12-13/li-claude-code-4-levels.gif",
+    "still": "files/2026-12-13/li-claude-code-4-levels-still.png",
+    "facebook": "files/2026-12-13/li-claude-code-4-levels-still.png",
+    "substack_note": "files/2026-12-13/li-claude-code-4-levels-still.png",
+    "x": "files/2026-12-13/li-claude-code-4-levels.gif",
+    "pinterest": "files/2026-12-13/li-claude-code-4-levels-still.png"
+   },
+   "thumb": "assets/thumbs/li-2026-12-13-claude-code-4-levels.png",
+   "id": "li-2026-12-13-claude-code-4-levels",
+   "title": "LinkedIn Charlie: The 4 Levels of Claude Code (building GIF, coded climber)",
+   "note": "Sun Dec 13 · LinkedIn 12 to 1 PM PKT with the GIF. Donnelly-system caption, hook 1. C1 right after posting. Do the 90 and log it. Task z8ygby0t7h.",
+   "status": {
+    "linkedin": "ready",
+    "facebook": "ready",
+    "substack_note": "ready",
+    "x": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (Sun Dec 13, 12 to 1 PM PKT, GIF). Hook picked: 1",
+      "text": "Most people use Claude Code like a chat window.\nThat's level 1 of 4. The other 3 take one move each:\n⠀\nYou ask in chat, copy the code, paste it into your editor, and spend the evening fixing what broke. The next day you start a new session and explain your project all over again.\n⠀\nLevel 1, the copy-paster\nInstall Claude Code so it edits your files itself, instead of you moving code between two windows.\n⠀\nLevel 2, the prompt writer\nPress Shift+Tab for plan mode. Read the plan, fix it, then let it build. When something breaks, paste the exact error and the file it came from. Typing \"fix it\" gets you a guess.\n⠀\nLevel 3, the context engineer\nPut your rules in a CLAUDE.md file, so every session starts with them. Turn the jobs you repeat into skills, and they load only when the task needs them.\n⠀\nLevel 4, the agent architect\nSubagents split the work between them. A hook runs your tests on every edit, so a failing test blocks the commit before you ever see it.\n⠀\nStack Overflow's 2026 survey found 80% of developers use AI for at least an hour a day, yet only 6.6% trust it with important decisions. Level 4 is how that gap closes. The tests check the work, so you stop checking every line yourself.\n⠀\nGet there and you hand Claude a task before lunch, then come back to finished work that has already passed your tests.\n⠀\nWhich level are you on right now?\n⠀\nRepost this for someone still copy-pasting code from chat."
+     },
+     {
+      "label": "5 hooks",
+      "text": "5 HOOK OPTIONS (SHADAB-COACH bank: your winners first, then Donnelly). Picked: 1.\n\n1) Most people use Claude Code like a chat window.\n   That's level 1 of 4. The other 3 take one move each:\n\n2) Claude Code has 4 levels, and plan mode is only level 2.\n   The jump to level 4 comes down to 2 features:\n\n3) Only 6.6% of developers trust AI with important decisions.\n   Level 4 of Claude Code is how you earn that trust:\n\n4) Your CLAUDE.md file is worth more than your best prompt.\n   It is level 3 of 4. The full climb:\n\n5) 4 levels of Claude Code, from copy-paste to agents.\n   Each one takes a single move to climb:"
+     },
+     {
+      "label": "C1 (first comment, right after posting)",
+      "text": "The hook setup from level 4 is in Anthropic's docs: https://code.claude.com/docs/en/hooks\n\nI write up one Claude Code workflow like this every week, free: https://shadabdoai.substack.com"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Facebook profile post (still PNG)",
+      "text": "Most people use Claude Code like a chat window.\nThat's level 1 of 4. The other 3 take one move each:\n⠀\nYou ask in chat, copy the code, paste it into your editor, and spend the evening fixing what broke. The next day you start a new session and explain your project all over again.\n⠀\nLevel 1, the copy-paster\nInstall Claude Code so it edits your files itself, instead of you moving code between two windows.\n⠀\nLevel 2, the prompt writer\nPress Shift+Tab for plan mode. Read the plan, fix it, then let it build. When something breaks, paste the exact error and the file it came from. Typing \"fix it\" gets you a guess.\n⠀\nLevel 3, the context engineer\nPut your rules in a CLAUDE.md file, so every session starts with them. Turn the jobs you repeat into skills, and they load only when the task needs them.\n⠀\nLevel 4, the agent architect\nSubagents split the work between them. A hook runs your tests on every edit, so a failing test blocks the commit before you ever see it.\n⠀\nStack Overflow's 2026 survey found 80% of developers use AI for at least an hour a day, yet only 6.6% trust it with important decisions. Level 4 is how that gap closes. The tests check the work, so you stop checking every line yourself.\n⠀\nGet there and you hand Claude a task before lunch, then come back to finished work that has already passed your tests.\n⠀\nWhich level are you on right now?\n⠀\nRepost this for someone still copy-pasting code from chat."
+     }
+    ],
+    "substack_note": [
+     {
+      "label": "Substack Note (still PNG)",
+      "text": "Most people use Claude Code like a chat window.\n\nThere are 4 levels above copy-paste. Plan mode with Shift+Tab. A CLAUDE.md file so every session starts with your rules. Then subagents, with a hook that runs your tests on every edit so a failing test blocks the commit.\n\nWhich level are you on?"
+     }
+    ],
+    "x": [
+     {
+      "label": "X post (GIF)",
+      "text": "Most people use Claude Code like a chat window. That's level 1 of 4. Then plan mode, then CLAUDE.md + skills, then subagents with hooks that run your tests. Each floor takes one move. Which level are you on?"
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pinterest pin (still PNG)",
+      "text": "Title: The 4 Levels of Claude Code: From Copy-Paste to Agents\nDescription: A visual guide to the 4 levels of Claude Code users: copy-paster, prompt writer with plan mode, context engineer with CLAUDE.md and skills, and agent architect with subagents and test hooks. One move to climb each level.\nLink: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Animated infographic titled \"The 4 Levels of Claude Code\" with the Claude logo. A cartoon climber in a violet hoodie climbs a ladder up a 4-floor building toward a glowing Claude badge on the roof. Floor 1, the copy-paster: ask in chat, copy, paste, fix by hand. Floor 2, the prompt writer: plan mode with Shift+Tab, read and fix the plan, then build. Floor 3, the context engineer: CLAUDE.md rules, skills on demand, MCP tools. Floor 4, the agent architect: subagents split the work and hooks run the tests before shipping. Each floor has a goal, a mindset, a real stat and a stop and do tip."
   }
  ],
  "labels": {
