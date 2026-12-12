@@ -52509,9 +52509,11 @@
     "src_texts": "threads/THREADS-posts-2026-12-12.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-12-12T08:30"
+   },
    "copy": {
     "threads": [
      {
@@ -52523,7 +52525,8 @@
    "alt": "Screenshot of the JosssphZhou/poki README on GitHub",
    "thumb": "assets/thumbs/2026-12-12-threads-oss-poki-okay-wait-claude-code-c.png",
    "format": "threads",
-   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Claude Code and Codex install prompts: README\n• iOS 18 or later: README\n• Poki Setup renews free 7-day signatures: README\n• 2,102 stars, created 2026-11-05 (GitHub)"
+   "notes": "18:00 PKT · oss\nFACTS (never posted)\n• Claude Code and Codex install prompts: README\n• iOS 18 or later: README\n• Poki Setup renews free 7-day signatures: README\n• 2,102 stars, created 2026-11-05 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-12-12-threads-free-cicada-holy-shit-free-live-",
@@ -60772,10 +60775,12 @@
    "alt": "8-slide illustrated Wojak carousel titled How I See AI Coding Users. Slide 1 cover with lime-green highlight, 6 logos, and 3 characters. Slides 2 to 7 roast users of Claude Code, Cursor, OpenAI Codex, GitHub Copilot, Lovable, and Replit with matching bottom icon progress bars. Slide 8 shows all 6 characters with their logos asking Which one are you?",
    "status": {
     "instagram": "ready",
-    "tiktok": "ready",
+    "tiktok": "posted",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "tiktok": "2026-12-12T09:10"
+   },
    "copy": {
     "instagram": [
      {
@@ -60803,7 +60808,8 @@
       "text": "https://shadabdoai.substack.com"
      }
     ]
-   }
+   },
+   "skipped": {}
   },
   {
    "id": "ig-2026-12-13-free-startup-money-optA",
@@ -60935,13 +60941,19 @@
     "main": "files/2026-12-11/reel-182.mp4"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-12-12T08:09",
+    "facebook": "2026-12-12T08:10",
+    "tiktok": "2026-12-12T08:15",
+    "youtube": "2026-12-12T08:22",
+    "pinterest": "2026-12-12T08:28"
+   },
    "copy": {
     "instagram": [
      {
@@ -60990,7 +61002,14 @@
     "keyword": "SPEC",
     "text": "Here you go, all 6 prompts from the reel: the Spec method for Claude Code.\nhttps://gopickstack.com/reels/spec\n⠀\nRun prompt 1 tonight and answer the 10 questions."
    },
-   "slot": "Sat Dec 12, 1:00 PM PKT"
+   "slot": "Sat Dec 12, 1:00 PM PKT",
+   "skipped": {},
+   "due": "2026-12-12",
+   "moved": {
+    "from": "2026-12-11",
+    "at": "2026-12-12T08:01"
+   },
+   "planned": "2026-12-12T08:01"
   },
   {
    "id": "reel-183",
@@ -61057,7 +61076,13 @@
     "keyword": "DEBUG",
     "text": "Here you go, all 6 prompts from the reel: the Debug method for Claude Code.\nhttps://gopickstack.com/reels/debug\n⠀\nRun prompt 1 on your next bug before you touch the code."
    },
-   "slot": "Sun Dec 13, 1:00 PM PKT"
+   "slot": "Sun Dec 13, 1:00 PM PKT",
+   "due": "2026-12-14",
+   "moved": {
+    "from": "2026-12-11",
+    "at": "2026-12-12T08:01"
+   },
+   "planned": "2026-12-12T08:01"
   },
   {
    "type": "linkedin",
