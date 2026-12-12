@@ -1,0 +1,105 @@
+MISSION 218 RUN (li218), 2026-12-12 18:33 UTC
+unzipped 9536361 bytes
+OK dashboard/files/2026-12-13/li-claude-limit-leaks.gif 3919648 bytes
+OK dashboard/files/2026-12-13/li-claude-limit-leaks-still.png 495448 bytes
+OK dashboard/assets/thumbs/li-2026-12-13-claude-limit-leaks.png 186289 bytes
+OK linkedin/posts/2026-12-13-bucket-leaks/linkedin.txt 736 bytes
+OK linkedin/posts/2026-12-13-bucket-leaks/c1.txt 276 bytes
+OK linkedin/posts/2026-12-13-bucket-leaks/hooks.txt 609 bytes
+OK linkedin/posts/2026-12-13-bucket-leaks/brief.txt 1351 bytes
+OK linkedin/posts/2026-12-13-bucket-leaks/facts.txt 898 bytes
+OK linkedin/posts/2026-12-13-bucket-leaks/idea.md 630 bytes
+OK linkedin/posts/2026-12-13-bucket-leaks/review.md 1057 bytes
+OK linkedin/posts/2026-12-13-bucket-leaks/alt_text.txt 741 bytes
+OK linkedin/posts/2026-12-13-bucket-leaks/claude-limit-leaky-bucket.gif 3919648 bytes
+OK linkedin/posts/2026-12-13-bucket-leaks/claude-limit-leaky-bucket.png 495448 bytes
+OK linkedin/posts/2026-12-13-bucket-leaks/_build/v1.html 28674 bytes
+OK linkedin/posts/2026-12-13-bucket-leaks/_build/face.png 762851 bytes
+OK linkedin/posts/2026-12-13-bucket-leaks/_build/logos/substack.svg 205 bytes
+OK setup/missions/218/apply218.cjs 3162 bytes
+OK setup/missions/218/copy218.json 4584 bytes
+review stamped 46ff3f9edeae
+UNLOCKED  2026-12-12 was skipped (Shadab call (Sat Dec 12 8:34 PKT, push it rn): board Sun Dec 13 before Saturday's 90. Log the real 90 tonight with done --date 2026-12-12.)
+li-visual-check linkedin/posts/2026-12-13-bucket-leaks | html 1 | red 0
+OK  layout "leaky-bucket-world" is new vs the last 7 posts
+OK  frame "scene" differs from the previous post (document)
+li-caption-check linkedin/posts/2026-12-13-bucket-leaks/linkedin.txt: 705 chars | red 0 | amber 1
+AMBER length 705 chars (sweet spot 1,000 to 2,000)
+
+GATE linkedin/posts/2026-12-13-bucket-leaks
+
+files
+  PASS  c1.txt
+  PASS  visual: claude-limit-leaky-bucket.gif
+
+picture check (empty bands, blank first frame, size, edges)
+  WARN  claude-limit-leaky-bucket.gif: frame 1/216: content touches the side edge on 53% of rows
+  WARN  claude-limit-leaky-bucket.gif: frame 109/216: content touches the side edge on 53% of rows
+  WARN  claude-limit-leaky-bucket.gif: frame 216/216: content touches the side edge on 53% of rows
+  PASS  claude-limit-leaky-bucket.gif: picture check (1080x1350, 3 warnings)
+  WARN  claude-limit-leaky-bucket.png: content touches the side edge on 52% of rows
+  PASS  claude-limit-leaky-bucket.png: picture check (1080x1350, 1 warnings)
+
+reader brief (brief.txt)
+  PASS  reader brief filled
+  PASS  layout: other
+
+idea check (idea.md)
+  PASS  idea check: GREENLIGHT (8/10)
+
+hook (rule 3)
+  PASS  line 1: 10 words, 50 chars
+  WARN  line 1: no number (41% of your winners have one)
+  PASS  lines 1 + 2 above the fold
+
+framework + daily 90 (linkedin/FRAMEWORKS.md)
+  PASS  framework: charlie
+  WARN  no (bracket) or CAPS voice mark in lines 1 to 3
+  PASS  90-minute lock: 2026-12-12 was skipped (Shadab call (Sat Dec 12 8:34 PKT, push it rn): board Sun Dec 13 before Saturday's 90. Log the real 90 tonight with done --date 2026-12-12.)
+
+hook menu (hooks.txt)
+  PASS  5 hook options, all inside rule 3
+
+body (rules 4, 7, 8, 9)
+  WARN  705 characters (rule 4: 1,300 to 2,000 when the material is there)
+  PASS  3 links in the body (full list inline: Shadab's Nov winners did 9,323 and 5,639)
+  PASS  no closing question
+
+slop scan (rule 16)
+  WARN  slop: Short for a build story [705 chars]
+  WARN  slop: Staccato rhythm [72% of lines under 45 chars]
+  WARN  slop: Flat sentence rhythm [spread 2.7 words]
+  PASS  slop scan: 0 red, 3 amber
+  PASS  brand words, claims and dashes clean in post, C1, C2
+
+numbers need a source (facts.txt)
+  PASS  8 numbers, all sourced
+
+copy fidelity (C1 matches the post)
+  PASS  C1 links line up with the 3 items
+
+review vs past winners (review.md)
+  PASS  review done: 0 open defects, matches this version of the post
+
+voice (brand/voiceprint.json)
+  WARN  voice: line 1 is 50 chars, your winners run 56 to 98
+  WARN  voice: median 7 words a line, your winners run 9 to 14
+
+links are alive (C1, C2)
+  WARN  https://shadabdoai.substack.com answered 403 (site blocks checkers, open it once by hand)
+  PASS  7 links alive
+
+20 passed, 0 failed
+READY. Stamped .gate.json. Any edit from here voids it: run the gate again, then npm run dashboard:add.
+TEMPLATE li-2026-12-13-claude-code-4-levels
+ADDED li-2026-12-13-claude-limit-leaks
+FINAL li-2026-12-13-claude-limit-leaks | tabs linkedin,facebook,substack_note,x,pinterest | blocks linkedin:3 facebook:1 substack_note:1 x:1 pinterest:1
+FILE files/2026-12-13/li-claude-limit-leaks.gif ok
+FILE files/2026-12-13/li-claude-limit-leaks-still.png ok
+FILE assets/thumbs/li-2026-12-13-claude-limit-leaks.png ok
+4 LEVELS marked posted 2026-12-12
+DUE 2026-12-13 21 | facebook:fbg-2026-11-29-meme-codebase-elephant, facebook:fbg-2026-12-13-fact-linux-top500, facebook:fbg-2026-12-13-take-local-models-control, facebook:fbg-2026-12-14-meme-second-opinion, facebook:fbg-2026-12-16-meme-change-my-mind-subs, facebook:fbg-2026-12-21-meme-wild-vibe-coder, facebook:fbg-2026-12-29-meme-launch-video-label, single:ig-2026-12-13-px-weekend-plans-did, single:ig-2026-12-13-px-year-in-objects, single:ig-2026-12-13-px-rf-pick-your-setup, substack:substack-2026-12-13-reverse-engineer-visual-design, x:x-2026-12-13-xv-youtube-week, carousel:ig-2026-12-13-mp4-give-ai-memory, carousel:ig-2026-12-13-sc-red-pen-ai-landing-page, threads:2026-12-13-threads-meme-evolution-but-backwards, threads:2026-12-13-threads-oss-open-artifact-bro-your-agent, threads:2026-12-13-threads-oss-llm-asm-holy-shit-an-llm-tha, carousel:ig-2026-12-13-free-startup-money-optA, carousel:ig-2026-12-13-free-startup-money-optB, linkedin:li-2026-12-13-claude-code-4-levels, linkedin:li-2026-12-13-claude-limit-leaks
+board.json valid
+LINKCHECK server up true | pieces 1288 | local links 3820 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1286,"bad":0},"main":{"ok":1179,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":6,"bad":0},"note_image":{"ok":1,"bad":0},"pin":{"ok":12,"bad":0},"slide":{"ok":694,"bad":0},"slides":{"ok":116,"bad":0},"cover":{"ok":45,"bad":0},"still":{"ok":10,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":32,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":2,"bad":0},"map":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"placement":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"start":{"ok":1,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":151,"bad":0},"start_here":{"ok":32,"bad":0},"diagram":{"ok":30,"bad":0},"summary":{"ok":1,"bad":0},"substack_note":{"ok":4,"bad":0},"x":{"ok":4,"bad":0},"pinterest":{"ok":4,"bad":0}}
+COMMITTED
