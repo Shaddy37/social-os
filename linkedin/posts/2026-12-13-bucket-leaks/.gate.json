@@ -1,0 +1,15 @@
+{
+ "passed_at": "2026-12-12T18:34:08.007Z",
+ "files": {
+  "alt_text.txt": "b4b5022af235c5bf4837e042cbe48a1c5cde6b79ff1954ad8418707a821f1388",
+  "brief.txt": "7b95a495ace43c512b9f26e382d41c326e7f6d7a73745c362dfe97b4b5c7f969",
+  "c1.txt": "ae3069e91fd199cc8cc2ce9ab780f80b7a339f4b59ebdad606dd6de8a152e795",
+  "claude-limit-leaky-bucket.gif": "f90e1d9313daad0503ed73267dc04b86f50c3e3c419aa81d4e4390f91bc98571",
+  "claude-limit-leaky-bucket.png": "cde5717a78c418fb1a66faa0620a8df19c8aae298b437c059381c0f098ca7bcb",
+  "facts.txt": "4c60f9a27c896e0ad501875337059c023fa2cb55d8321adc76db3a81f878b850",
+  "hooks.txt": "d747b0983689832bab0f73dc6555c39ae3adf5d7e552f93d1537582a0bdd4b8f",
+  "idea.md": "f0acee1a6df8c8e891d05cd1dd64a0d049098eb4b183f8f44b7efcd15c7e0168",
+  "linkedin.txt": "46ff3f9edeae4ef9c3d567760d81eb591fb1deeee622a1a34e5f67191329f97a",
+  "review.md": "d611ea390170aad6fad414f51ac40acee150ce4800a58ce9adfb7d002fc2287a"
+ }
+}

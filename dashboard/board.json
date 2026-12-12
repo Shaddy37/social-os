@@ -61102,13 +61102,15 @@
    "title": "LinkedIn Charlie: The 4 Levels of Claude Code (building GIF, coded climber)",
    "note": "Sun Dec 13 · LinkedIn 12 to 1 PM PKT with the GIF. Donnelly-system caption, hook 1. C1 right after posting. Do the 90 and log it. Task z8ygby0t7h.",
    "status": {
-    "linkedin": "ready",
+    "linkedin": "posted",
     "facebook": "ready",
     "substack_note": "ready",
     "x": "ready",
     "pinterest": "ready"
    },
-   "posted": {},
+   "posted": {
+    "linkedin": "2026-12-12"
+   },
    "copy": {
     "linkedin": [
      {
@@ -61150,6 +61152,73 @@
     ]
    },
    "alt": "Animated infographic titled \"The 4 Levels of Claude Code\" with the Claude logo. A cartoon climber in a violet hoodie climbs a ladder up a 4-floor building toward a glowing Claude badge on the roof. Floor 1, the copy-paster: ask in chat, copy, paste, fix by hand. Floor 2, the prompt writer: plan mode with Shift+Tab, read and fix the plan, then build. Floor 3, the context engineer: CLAUDE.md rules, skills on demand, MCP tools. Floor 4, the agent architect: subagents split the work and hooks run the tests before shipping. Each floor has a goal, a mindset, a real stat and a stop and do tip."
+  },
+  {
+   "type": "linkedin",
+   "made": "2026-12-12",
+   "due": "2026-12-13",
+   "file": "files/2026-12-13/li-claude-limit-leaks.gif",
+   "files": {
+    "main": "files/2026-12-13/li-claude-limit-leaks.gif",
+    "still": "files/2026-12-13/li-claude-limit-leaks-still.png",
+    "facebook": "files/2026-12-13/li-claude-limit-leaks-still.png",
+    "substack_note": "files/2026-12-13/li-claude-limit-leaks-still.png",
+    "x": "files/2026-12-13/li-claude-limit-leaks.gif",
+    "pinterest": "files/2026-12-13/li-claude-limit-leaks-still.png"
+   },
+   "thumb": "assets/thumbs/li-2026-12-13-claude-limit-leaks.png",
+   "id": "li-2026-12-13-claude-limit-leaks",
+   "title": "LinkedIn Charlie OS: 3 Leaks Draining Your Claude Limit (leaky-bucket world GIF)",
+   "note": "Sun Dec 13 · LinkedIn 12 to 1 PM PKT with the GIF. Charlie OS caption, hook 1, links inline. C1 right after posting. Do the 90 and log it. Task z8ygby0wka.",
+   "status": {
+    "linkedin": "ready",
+    "facebook": "ready",
+    "substack_note": "ready",
+    "x": "ready",
+    "pinterest": "ready"
+   },
+   "posted": {},
+   "copy": {
+    "linkedin": [
+     {
+      "label": "Post (Sun Dec 13, 12 to 1 PM PKT, GIF). Hook picked: 1",
+      "text": "I thought my Claude plan was too small. It wasn't.\n⠀\n3 free repos fixed where my tokens went. One each:\n⠀\nI build with Claude Code most days.\nA session spends tokens on more than code.\n⠀\nWhere they leak:\n- Long, padded replies\n- Logs and JSON the agent reads\n- Raw tool output it never needed\n⠀\nThe fixes:\n1. caveman: the same fix in 20 tokens, not 63\n2. headroom: up to 95% fewer tokens on JSON\n3. context-mode: a debug session, 70K tokens to 817\n⠀\nStars on GitHub today: 126K, 82K and 37K.\n⠀\nMy take: start with ONE. Two proxies can clash.\n⠀\nSame plan. Fewer wasted tokens.\n⠀\ncaveman → github.com/JuliusBrussee/caveman\nheadroom → github.com/headroomlabs-ai/headroom\ncontext-mode → github.com/mksglu/context-mode\n"
+     },
+     {
+      "label": "5 hooks",
+      "text": "5 HOOK OPTIONS (Charlie OS house hook: first person line 1, promise with a number on line 2). Picked: 1.\n\n1) I thought my Claude plan was too small. It wasn't.\n   3 free repos fixed where my tokens went. One each:\n\n2) I stopped blaming Anthropic for my usage limit.\n   3 free repos showed me where it actually goes:\n\n3) 3 leaks were eating my Claude Code sessions every day.\n   Each one has a free repo that plugs it:\n\n4) My agent was reading 70K tokens to debug once.\n   One free plugin got that down to 817. Plus 2 more:\n\n5) I pay for the same Claude plan as last month.\n   3 free repos make it go further:\n"
+     },
+     {
+      "label": "C1 (first comment, right after posting)",
+      "text": "The 3 repos:\n1. caveman: https://github.com/JuliusBrussee/caveman\n2. headroom: https://github.com/headroomlabs-ai/headroom\n3. context-mode: https://github.com/mksglu/context-mode\n\nI write up one Claude Code workflow like this every week, free: https://shadabdoai.substack.com\n"
+     }
+    ],
+    "facebook": [
+     {
+      "label": "Facebook profile post (still PNG)",
+      "text": "I thought my Claude plan was too small. It wasn't.\n⠀\n3 free repos fixed where my tokens went. One each:\n⠀\nI build with Claude Code most days.\nA session spends tokens on more than code.\n⠀\nWhere they leak:\n- Long, padded replies\n- Logs and JSON the agent reads\n- Raw tool output it never needed\n⠀\nThe fixes:\n1. caveman: the same fix in 20 tokens, not 63\n2. headroom: up to 95% fewer tokens on JSON\n3. context-mode: a debug session, 70K tokens to 817\n⠀\nStars on GitHub today: 126K, 82K and 37K.\n⠀\nMy take: start with ONE. Two proxies can clash.\n⠀\nSame plan. Fewer wasted tokens.\n⠀\nLinks: github.com/JuliusBrussee/caveman, github.com/headroomlabs-ai/headroom, github.com/mksglu/context-mode\n"
+     }
+    ],
+    "substack_note": [
+     {
+      "label": "Substack Note (still PNG)",
+      "text": "My Claude plan wasn't too small. My agent was wasting it.\n\nA session spends tokens on more than code. Three free repos plug the leaks: caveman for padded replies, headroom for logs and JSON, context-mode for raw tool output.\n\nStart with one. Two token proxies on one agent can clash."
+     }
+    ],
+    "x": [
+     {
+      "label": "X post (GIF)",
+      "text": "My Claude limit wasn't too small. My agent was wasting it.\n\n3 free repos plug the leaks:\ncaveman: same fix in 20 tokens, not 63\nheadroom: up to 95% fewer tokens on JSON\ncontext-mode: a debug session, 70K tokens to 817\n\nStart with one."
+     }
+    ],
+    "pinterest": [
+     {
+      "label": "Pinterest pin (still PNG)",
+      "text": "Title: 3 Free Repos That Stop Claude Code Wasting Your Usage Limit\nDescription: A visual guide to the 3 leaks that drain a Claude Code session and the free GitHub repo that plugs each one: caveman for long padded replies, headroom for bulky logs and JSON, context-mode for raw tool output. Start with one.\nLink: https://shadabdoai.substack.com"
+     }
+    ]
+   },
+   "alt": "Animated infographic titled \"3 Leaks Draining Your Claude Limit\" with the Claude logo, on a white grid with large faded Claude marks. A steel bucket labelled \"Your 5-hour Claude limit\" is full of blue water and leaks from three holes. On the bucket sit three cards: 1, caveman (126K stars): leak, long padded replies; same fix in 20 tokens instead of 63. 2, headroom (82K stars): leak, bulky logs and JSON; up to 95% fewer tokens on JSON it reads. 3, context-mode (37K stars): leak, raw tool output; one debug session, about 70K tokens down to 817. A gradient patch with a check mark plugs each hole in turn and the water stops. Footer tip: start with one, two token proxies on one agent can clash. Substack footer: shadabdoai.substack.com."
   }
  ],
  "labels": {

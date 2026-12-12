@@ -276,3 +276,4 @@ li186 · 2026-12-06 · diagram-design example stills fetched for OSS card
 215 · 2026-12-11 · Sat Dec 12 MUST IG pack: Personality options in AI single + AI vs daily coffee (Substack setup/missions/215-run.sh/day) carousel + How I See AI Coding Users 8-slide carousel (existing Dec 12 posts kept).
 - Mission 216 (2026-12-11): Pushed Sun Dec 13 Free Money for Startups carousel (Cover A + Cover B options + verified CREDITS DM pack) to dashboard/board.json (existing Dec 13 items preserved).
 217 · 2026-12-12 · Sun Dec 13 The 4 Levels of Claude Code on the board (coded climber GIF, Donnelly caption). Sat Dec 12 90 skipped by Shadab's call so it could board early. Retry of 215/216.
+218 · 2026-12-12 · Sun Dec 13 3 Leaks Draining Your Claude Limit on the board (Charlie OS leaky-bucket world GIF, Charlie caption). 4 Levels marked posted Dec 12.

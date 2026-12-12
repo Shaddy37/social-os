@@ -1,0 +1,14 @@
+topic: 3 free repos that stop Claude Code wasting your usage limit (Charlie OS version, leaky-bucket world GIF)
+Reader: developers and builders on a Claude plan who hit the usage limit mid-task and blame the plan
+Pain: "I hit my Claude limit halfway through the feature and have to wait for the reset"
+After reading: they install one of the 3 repos tonight and rerun a task on the same plan
+Proof: each repo's own README and GitHub page, checked Dec 12 2026 (caveman 126,326 stars, 20 vs 63 tokens; headroom 81,961 stars, up to 95% fewer JSON tokens; context-mode 37K stars, 70K tokens to 817 in its debug-session bench)
+Idea: A leaking-bucket GIF: your 5-hour Claude limit leaks through padded replies, bulky logs and JSON, and raw tool output, and 3 free GitHub repos (caveman, headroom, context-mode) plug one leak each.
+Layout: other (world: one steel bucket labelled Your 5-hour Claude limit, 3 leaks, a repo card on each, gradient patches plug the holes)
+Framework: charlie
+Design: Charlie OS infographic-lean + /world, Shadab picked it over the my-OS version Dec 12 21:27 PKT ("so so better"); his gradient, sticker headshot, Claude-only background marks like Charlie's, Substack footer
+layout: leaky-bucket-world
+frame: scene
+pillar: Tool Breakdowns (MOFU)
+ask: none (links inline, Substack in C1)
+due: LinkedIn Sun 2026-12-13, 12 to 1 PM PKT

@@ -1,0 +1,8 @@
+20 | caveman: same fix in 20 tokens instead of 63 (README example) | https://github.com/JuliusBrussee/caveman
+63 | caveman: the normal reply used 63 tokens for the same fix (README example) | https://github.com/JuliusBrussee/caveman
+95% | headroom: 60 to 95% fewer tokens for JSON (repo description) | https://github.com/headroomlabs-ai/headroom
+70K | context-mode: full debugging session, about 70K tokens raw (README bench, 281,261 B) | https://github.com/mksglu/context-mode
+817 | context-mode: the same session kept 817 tokens in context (README bench, 3,266 B) | https://github.com/mksglu/context-mode
+126K | caveman GitHub stars, 126,326 on Dec 12 2026 | https://github.com/JuliusBrussee/caveman
+82K | headroom GitHub stars, 81,961 on Dec 12 2026 | https://github.com/headroomlabs-ai/headroom
+37K | context-mode GitHub stars, about 37K on Dec 12 2026 | https://github.com/mksglu/context-mode

@@ -1,0 +1,26 @@
+I thought my Claude plan was too small. It wasn't.
+⠀
+3 free repos fixed where my tokens went. One each:
+⠀
+I build with Claude Code most days.
+A session spends tokens on more than code.
+⠀
+Where they leak:
+- Long, padded replies
+- Logs and JSON the agent reads
+- Raw tool output it never needed
+⠀
+The fixes:
+1. caveman: the same fix in 20 tokens, not 63
+2. headroom: up to 95% fewer tokens on JSON
+3. context-mode: a debug session, 70K tokens to 817
+⠀
+Stars on GitHub today: 126K, 82K and 37K.
+⠀
+My take: start with ONE. Two proxies can clash.
+⠀
+Same plan. Fewer wasted tokens.
+⠀
+caveman → github.com/JuliusBrussee/caveman
+headroom → github.com/headroomlabs-ai/headroom
+context-mode → github.com/mksglu/context-mode
