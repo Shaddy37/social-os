@@ -52478,9 +52478,11 @@
     "src_texts": "threads/THREADS-posts-2026-12-11.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-12-11T21:47"
+   },
    "copy": {
     "threads": [
      {
@@ -52492,7 +52494,8 @@
    "alt": "Screenshot of the ersinkoc/phonebox README on GitHub",
    "thumb": "assets/thumbs/2026-12-11-threads-oss-phonebox-wtf-your-old-androi.png",
    "format": "threads",
-   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 136 widgets: README\n• 30 templates: README\n• Answers Claude Code permission prompts: README\n• 6,606 stars, created 2026-11-07 (GitHub)"
+   "notes": "23:00 PKT · oss\nFACTS (never posted)\n• 136 widgets: README\n• 30 templates: README\n• Answers Claude Code permission prompts: README\n• 6,606 stars, created 2026-11-07 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-12-12-threads-oss-poki-okay-wait-claude-code-c",
@@ -60514,11 +60517,12 @@
     "linkedin": "posted",
     "facebook": "ready",
     "substack_note": "ready",
-    "x": "ready",
+    "x": "posted",
     "pinterest": "ready"
    },
    "posted": {
-    "linkedin": "2026-12-11"
+    "linkedin": "2026-12-11T09:39",
+    "x": "2026-12-11T09:40"
    },
    "copy": {
     "linkedin": [
@@ -60560,7 +60564,8 @@
      }
     ]
    },
-   "alt": "Playlist-style graphic titled \"Learn AI for Free in 2027\": a gradient cover tile with Google, OpenAI, Claude and Kaggle logos, a play button and progress bar to 12 hours, then 10 free courses in 4 levels with real logos, badge or certificate chips and times: Introduction to Generative AI (Google Skills, 45 min), AI Foundations, Claude 101, Applied AI Foundations, Agents and Workflows (certificate), Claude Code 101, Get Started with Codex, Agent Harness Engineering (DeepLearning.AI), Evaluate AI Applications, and the Google and Kaggle 5-Day AI Evaluation Intensive (live, Jan 25 to 29). A strip lists where to start tonight: skills.google, academy.openai.com, academy.claude.com. Footer: sticker photo of Muhammad Shadab Shams and shadabdoai.substack.com."
+   "alt": "Playlist-style graphic titled \"Learn AI for Free in 2027\": a gradient cover tile with Google, OpenAI, Claude and Kaggle logos, a play button and progress bar to 12 hours, then 10 free courses in 4 levels with real logos, badge or certificate chips and times: Introduction to Generative AI (Google Skills, 45 min), AI Foundations, Claude 101, Applied AI Foundations, Agents and Workflows (certificate), Claude Code 101, Get Started with Codex, Agent Harness Engineering (DeepLearning.AI), Evaluate AI Applications, and the Google and Kaggle 5-Day AI Evaluation Intensive (live, Jan 25 to 29). A strip lists where to start tonight: skills.google, academy.openai.com, academy.claude.com. Footer: sticker photo of Muhammad Shadab Shams and shadabdoai.substack.com.",
+   "skipped": {}
   },
   {
    "id": "li-2026-12-11-grill-me-first",
