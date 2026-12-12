@@ -1,0 +1,100 @@
+MISSION 217 RUN (li213e), 2026-12-12 03:46 UTC
+SKIP  2026-12-12 to 2026-12-12: Shadab call (Sat Dec 12 8:34 PKT, push it rn): board Sun Dec 13 before Saturday's 90. Log the real 90 tonight with done --date 2026-12-12.
+unzipped 4551166 bytes
+OK dashboard/files/2026-12-13/li-claude-code-4-levels.gif 1441244 bytes
+OK dashboard/files/2026-12-13/li-claude-code-4-levels-still.png 381058 bytes
+OK dashboard/assets/thumbs/li-2026-12-13-claude-code-4-levels.png 192811 bytes
+OK linkedin/posts/2026-12-13-claude-code-4-levels/linkedin.txt 1443 bytes
+OK linkedin/posts/2026-12-13-claude-code-4-levels/c1.txt 187 bytes
+OK linkedin/posts/2026-12-13-claude-code-4-levels/hooks.txt 615 bytes
+OK linkedin/posts/2026-12-13-claude-code-4-levels/brief.txt 1203 bytes
+OK linkedin/posts/2026-12-13-claude-code-4-levels/facts.txt 417 bytes
+OK linkedin/posts/2026-12-13-claude-code-4-levels/idea.md 670 bytes
+OK linkedin/posts/2026-12-13-claude-code-4-levels/review.md 1147 bytes
+OK linkedin/posts/2026-12-13-claude-code-4-levels/alt_text.txt 594 bytes
+OK linkedin/posts/2026-12-13-claude-code-4-levels/claude-code-4-levels.gif 1441244 bytes
+OK linkedin/posts/2026-12-13-claude-code-4-levels/claude-code-4-levels.png 381058 bytes
+OK linkedin/posts/2026-12-13-claude-code-4-levels/_build/v1.html 28617 bytes
+OK linkedin/posts/2026-12-13-claude-code-4-levels/_build/a/face.png 762851 bytes
+OK setup/missions/213/apply213.cjs 2877 bytes
+OK setup/missions/213/copy213.json 5759 bytes
+board note: Sun Dec 13
+svg checks in build
+facts + idea fixed
+review stamped 66e866b874dc
+UNLOCKED  2026-12-12 was skipped (Shadab call (Sat Dec 12 8:34 PKT, push it rn): board Sun Dec 13 before Saturday's 90. Log the real 90 tonight with done --date 2026-12-12.)
+li-visual-check linkedin/posts/2026-12-13-claude-code-4-levels | html 1 | red 0
+OK  layout "building-levels" is new vs the last 7 posts
+OK  frame "scene" differs from the previous post (document)
+li-caption-check linkedin/posts/2026-12-13-claude-code-4-levels/linkedin.txt: 1416 chars | red 0 | amber 2
+AMBER hook opens with "Most people": allowed (your 53k and 10.7k posts), keep the rest specific
+AMBER 7 line(s) over 60 chars
+
+GATE linkedin/posts/2026-12-13-claude-code-4-levels
+
+files
+  PASS  c1.txt
+  PASS  visual: claude-code-4-levels.gif
+
+picture check (empty bands, blank first frame, size, edges)
+  PASS  claude-code-4-levels.gif: picture check (1080x1350, 0 warnings)
+  PASS  claude-code-4-levels.png: picture check (1080x1350, 0 warnings)
+
+reader brief (brief.txt)
+  PASS  reader brief filled
+  PASS  layout: grid
+
+idea check (idea.md)
+  PASS  idea check: GREENLIGHT (8/10)
+
+hook (rule 3)
+  PASS  line 1: 9 words, 47 chars
+  WARN  line 1: no number (41% of your winners have one)
+  PASS  lines 1 + 2 above the fold
+
+framework + daily 90 (linkedin/FRAMEWORKS.md)
+  PASS  framework: charlie
+  WARN  line 1 opens with 'Most people' (0.77x in Charlie's data, but Shadab's 53,007 and 10,747 posts used it): keep it only if the rest is specific
+  WARN  no (bracket) or CAPS voice mark in lines 1 to 3
+  PASS  90-minute lock: 2026-12-12 was skipped (Shadab call (Sat Dec 12 8:34 PKT, push it rn): board Sun Dec 13 before Saturday's 90. Log the real 90 tonight with done --date 2026-12-12.)
+
+hook menu (hooks.txt)
+  PASS  5 hook options, all inside rule 3
+
+body (rules 4, 7, 8, 9)
+  PASS  1416 characters
+  PASS  no links in the body
+  PASS  one question: Which level are you on right now?
+
+slop scan (rule 16)
+  WARN  slop: No first person
+  PASS  slop scan: 0 red, 1 amber
+  PASS  brand words, claims and dashes clean in post, C1, C2
+
+numbers need a source (facts.txt)
+  PASS  2 numbers, all sourced
+
+copy fidelity (C1 matches the post)
+
+review vs past winners (review.md)
+  PASS  review done: 0 open defects, matches this version of the post
+
+voice (brand/voiceprint.json)
+  WARN  voice: line 1 is 47 chars, your winners run 56 to 98
+
+links are alive (C1, C2)
+  PASS  2 links alive
+
+20 passed, 0 failed
+READY. Stamped .gate.json. Any edit from here voids it: run the gate again, then npm run dashboard:add.
+TEMPLATE li-2026-12-11-grill-me-first
+ADDED li-2026-12-13-claude-code-4-levels
+FINAL li-2026-12-13-claude-code-4-levels | tabs linkedin,facebook,substack_note,x,pinterest | blocks linkedin:3 facebook:1 substack_note:1 x:1 pinterest:1
+FILE files/2026-12-13/li-claude-code-4-levels.gif ok
+FILE files/2026-12-13/li-claude-code-4-levels-still.png ok
+FILE assets/thumbs/li-2026-12-13-claude-code-4-levels.png ok
+DUE 2026-12-13 20 | facebook:fbg-2026-11-29-meme-codebase-elephant, facebook:fbg-2026-12-13-fact-linux-top500, facebook:fbg-2026-12-13-take-local-models-control, facebook:fbg-2026-12-14-meme-second-opinion, facebook:fbg-2026-12-16-meme-change-my-mind-subs, facebook:fbg-2026-12-21-meme-wild-vibe-coder, facebook:fbg-2026-12-29-meme-launch-video-label, single:ig-2026-12-13-px-weekend-plans-did, single:ig-2026-12-13-px-year-in-objects, single:ig-2026-12-13-px-rf-pick-your-setup, substack:substack-2026-12-13-reverse-engineer-visual-design, x:x-2026-12-13-xv-youtube-week, carousel:ig-2026-12-13-mp4-give-ai-memory, carousel:ig-2026-12-13-sc-red-pen-ai-landing-page, threads:2026-12-13-threads-meme-evolution-but-backwards, threads:2026-12-13-threads-oss-open-artifact-bro-your-agent, threads:2026-12-13-threads-oss-llm-asm-holy-shit-an-llm-tha, carousel:ig-2026-12-13-free-startup-money-optA, carousel:ig-2026-12-13-free-startup-money-optB, linkedin:li-2026-12-13-claude-code-4-levels
+board.json valid
+LINKCHECK server up true | pieces 1287 | local links 3813 | failing 0 | repo source refs (shown as text, not links) 119
+LINKCHECK by kind {"thumb":{"ok":1285,"bad":0},"main":{"ok":1178,"bad":0},"mp4":{"ok":56,"bad":0},"facebook":{"ok":5,"bad":0},"note_image":{"ok":1,"bad":0},"pin":{"ok":12,"bad":0},"slide":{"ok":694,"bad":0},"slides":{"ok":116,"bad":0},"cover":{"ok":45,"bad":0},"still":{"ok":9,"bad":0},"video":{"ok":2,"bad":0},"reading":{"ok":32,"bad":0},"text":{"ok":1,"bad":0},"title":{"ok":2,"bad":0},"map":{"ok":1,"bad":0},"placement":{"ok":2,"bad":0},"start":{"ok":1,"bad":0},"zip":{"ok":2,"bad":0},"pack":{"ok":37,"bad":0},"linkedin_pdf":{"ok":106,"bad":0},"poster":{"ok":1,"bad":0},"repost":{"ok":1,"bad":0},"freebie":{"ok":1,"bad":0},"texts":{"ok":151,"bad":0},"start_here":{"ok":32,"bad":0},"diagram":{"ok":30,"bad":0},"summary":{"ok":1,"bad":0},"substack_note":{"ok":3,"bad":0},"x":{"ok":3,"bad":0},"pinterest":{"ok":3,"bad":0}}
+COMMITTED
