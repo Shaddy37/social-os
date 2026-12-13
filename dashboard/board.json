@@ -52540,9 +52540,11 @@
     "src_texts": "threads/THREADS-posts-2026-12-12.txt"
    },
    "status": {
-    "threads": "ready"
+    "threads": "posted"
    },
-   "posted": {},
+   "posted": {
+    "threads": "2026-12-12T20:10"
+   },
    "copy": {
     "threads": [
      {
@@ -52554,7 +52556,8 @@
    "alt": "Screenshot of the wquguru/cicada README on GitHub",
    "thumb": "assets/thumbs/2026-12-12-threads-free-cicada-holy-shit-free-live-.png",
    "format": "threads",
-   "notes": "23:00 PKT · free\nFACTS (never posted)\n• macOS 14.4+ Apple silicon on-device speech: README\n• Zoom, Teams, Google Meet, Discord, YouTube: README\n• Voice cloning 8-30 s sample: README\n• 3,347 stars, created 2026-11-01 (GitHub)"
+   "notes": "23:00 PKT · free\nFACTS (never posted)\n• macOS 14.4+ Apple silicon on-device speech: README\n• Zoom, Teams, Google Meet, Discord, YouTube: README\n• Voice cloning 8-30 s sample: README\n• 3,347 stars, created 2026-11-01 (GitHub)",
+   "skipped": {}
   },
   {
    "id": "2026-12-13-threads-oss-open-artifact-bro-your-agent",
@@ -60695,7 +60698,7 @@
    "type": "carousel",
    "title": "Carousel: AI tools vs your daily coffee (Substack $0/day payoff) · MUST",
    "made": "2026-12-11",
-   "due": "2026-12-12",
+   "due": "2026-12-13",
    "note": "MUST for Sat Dec 12 (Shadab, Dec 11). 4-slide editorial comparison carousel selling Shadab Do AI Substack ($0.00/day) on Slide 4 instead of Skool. Keep existing Dec 12 posts on board.",
    "format": "editorial vs-coffee comparison · 4 slides · Substack CTA · MUST",
    "style": "editorial vs-coffee comparison · 4 slides · Substack CTA · MUST",
@@ -60745,7 +60748,12 @@
       "text": "https://shadabdoai.substack.com"
      }
     ]
-   }
+   },
+   "moved": {
+    "from": "2026-12-12",
+    "at": "2026-12-12T20:02"
+   },
+   "planned": "2026-12-12T20:02"
   },
   {
    "id": "ig-2026-12-12-how-i-see-ai-coding-users",
@@ -60774,12 +60782,14 @@
    "thumb": "assets/thumbs/ig-2026-12-12-how-i-see-ai-coding-users.jpg",
    "alt": "8-slide illustrated Wojak carousel titled How I See AI Coding Users. Slide 1 cover with lime-green highlight, 6 logos, and 3 characters. Slides 2 to 7 roast users of Claude Code, Cursor, OpenAI Codex, GitHub Copilot, Lovable, and Replit with matching bottom icon progress bars. Slide 8 shows all 6 characters with their logos asking Which one are you?",
    "status": {
-    "instagram": "ready",
+    "instagram": "posted",
     "tiktok": "posted",
-    "pinterest": "ready"
+    "pinterest": "posted"
    },
    "posted": {
-    "tiktok": "2026-12-12T09:10"
+    "tiktok": "2026-12-12T09:10",
+    "instagram": "2026-12-12T18:28",
+    "pinterest": "2026-12-12T18:32"
    },
    "copy": {
     "instagram": [
@@ -61087,7 +61097,7 @@
   {
    "type": "linkedin",
    "made": "2026-12-11",
-   "due": "2026-12-13",
+   "due": "2026-12-12",
    "file": "files/2026-12-13/li-claude-code-4-levels.gif",
    "files": {
     "main": "files/2026-12-13/li-claude-code-4-levels.gif",
@@ -61104,12 +61114,14 @@
    "status": {
     "linkedin": "posted",
     "facebook": "ready",
-    "substack_note": "ready",
-    "x": "ready",
+    "substack_note": "posted",
+    "x": "posted",
     "pinterest": "ready"
    },
    "posted": {
-    "linkedin": "2026-12-12"
+    "linkedin": "2026-12-12T18:38",
+    "substack_note": "2026-12-12T18:56",
+    "x": "2026-12-12T20:14"
    },
    "copy": {
     "linkedin": [
@@ -61151,7 +61163,13 @@
      }
     ]
    },
-   "alt": "Animated infographic titled \"The 4 Levels of Claude Code\" with the Claude logo. A cartoon climber in a violet hoodie climbs a ladder up a 4-floor building toward a glowing Claude badge on the roof. Floor 1, the copy-paster: ask in chat, copy, paste, fix by hand. Floor 2, the prompt writer: plan mode with Shift+Tab, read and fix the plan, then build. Floor 3, the context engineer: CLAUDE.md rules, skills on demand, MCP tools. Floor 4, the agent architect: subagents split the work and hooks run the tests before shipping. Each floor has a goal, a mindset, a real stat and a stop and do tip."
+   "alt": "Animated infographic titled \"The 4 Levels of Claude Code\" with the Claude logo. A cartoon climber in a violet hoodie climbs a ladder up a 4-floor building toward a glowing Claude badge on the roof. Floor 1, the copy-paster: ask in chat, copy, paste, fix by hand. Floor 2, the prompt writer: plan mode with Shift+Tab, read and fix the plan, then build. Floor 3, the context engineer: CLAUDE.md rules, skills on demand, MCP tools. Floor 4, the agent architect: subagents split the work and hooks run the tests before shipping. Each floor has a goal, a mindset, a real stat and a stop and do tip.",
+   "skipped": {},
+   "moved": {
+    "from": "2026-12-13",
+    "at": "2026-12-12T18:37"
+   },
+   "planned": "2026-12-12T18:37"
   },
   {
    "type": "linkedin",
