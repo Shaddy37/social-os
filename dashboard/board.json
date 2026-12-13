@@ -55195,13 +55195,19 @@
     "main": "files/2026-11-29/reel-124.mp4"
    },
    "status": {
-    "instagram": "ready",
-    "youtube": "ready",
-    "tiktok": "ready",
-    "facebook": "ready",
-    "pinterest": "ready"
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted",
+    "facebook": "posted",
+    "pinterest": "posted"
    },
-   "posted": {},
+   "posted": {
+    "instagram": "2026-12-13T09:29",
+    "pinterest": "2026-12-13T09:30",
+    "facebook": "2026-12-13T09:34",
+    "tiktok": "2026-12-13T09:40",
+    "youtube": "2026-12-13T09:41"
+   },
    "copy": {
     "instagram": [
      {
@@ -55262,7 +55268,8 @@
     "keyword": "VIDEO",
     "text": "Here you go, all 20 links from the reel: 20 free repos to make videos with Claude Code.\nhttps://gopickstack.com/reels/video\n⠀\nStart with one studio and post your first AI edit tonight."
    },
-   "slot": "Thu Dec 10, 8:00 PM PKT"
+   "slot": "Thu Dec 10, 8:00 PM PKT",
+   "skipped": {}
   },
   {
    "id": "reel-125",
@@ -61164,12 +61171,12 @@
     ]
    },
    "alt": "Animated infographic titled \"The 4 Levels of Claude Code\" with the Claude logo. A cartoon climber in a violet hoodie climbs a ladder up a 4-floor building toward a glowing Claude badge on the roof. Floor 1, the copy-paster: ask in chat, copy, paste, fix by hand. Floor 2, the prompt writer: plan mode with Shift+Tab, read and fix the plan, then build. Floor 3, the context engineer: CLAUDE.md rules, skills on demand, MCP tools. Floor 4, the agent architect: subagents split the work and hooks run the tests before shipping. Each floor has a goal, a mindset, a real stat and a stop and do tip.",
-   "skipped": {},
    "moved": {
     "from": "2026-12-13",
     "at": "2026-12-12T18:37"
    },
-   "planned": "2026-12-12T18:37"
+   "planned": "2026-12-12T18:37",
+   "skipped": {}
   },
   {
    "type": "linkedin",
